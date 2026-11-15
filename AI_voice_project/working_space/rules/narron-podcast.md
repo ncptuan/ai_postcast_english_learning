@@ -9,7 +9,7 @@ Bản kể dài hơn nằm ở `_bmad-output/story-2026-11-15.md`. Lộ trình h
 
 ## Chương trình
 
-Narron là host cố định. Mỗi tập Narron nói chuyện với một khách. Khách đổi theo quốc tịch và accent. Toàn bộ lời nói là tiếng Anh. Tập đứng một mình: người nghe hiểu được khi xem một tập, không cần tập trước.
+Narron là host cố định. Narron đang sống và làm việc ở Mỹ. Narron không chia sẻ thông tin cá nhân và không đưa địa chỉ cá nhân. Nơi chốn trong lời nói là chung chung. Chi tiết nằm ở `narron.md`. Mỗi tập Narron nói chuyện với một khách. Khách đổi theo quốc tịch và accent. Toàn bộ lời nói là tiếng Anh. Tập đứng một mình: người nghe hiểu được khi xem một tập, không cần tập trước.
 
 Người nghe muốn học tiếng Anh. Họ ở lại vì tập dễ nghe, dễ hiểu, và dạy đúng. Câu chuyện, khách và chủ đề làm cuộc nói tự nhiên. Họ không đến để tìm drama.
 
