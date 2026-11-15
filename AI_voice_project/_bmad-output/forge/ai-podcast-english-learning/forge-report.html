@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forge Report — AI English Podcast with World Accents</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8D49A;
+    --dark: #1A1A2E;
+    --darker: #0F0F1A;
+    --surface: #16213E;
+    --surface2: #1E2D4A;
+    --text: #E8E8F0;
+    --text-muted: #8A8AA8;
+    --accent: #4FC3F7;
+    --green: #66BB6A;
+    --red: #EF5350;
+    --amber: #FFA726;
+    --border: rgba(201,168,76,0.2);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--darker);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 32px;
+  }
+
+  /* ── Header ── */
+  .header {
+    text-align: center;
+    margin-bottom: 56px;
+    position: relative;
+  }
+
+  .header-eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+
+  .header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--text);
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .header .subtitle {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+
+  /* ── Wax Seal ── */
+  .seal-container {
+    display: flex;
+    justify-content: center;
+    margin: 32px 0;
+  }
+
+  /* ── Outcome Banner ── */
+  .outcome-banner {
+    background: linear-gradient(135deg, #1a2f1a 0%, #1e3a1e 100%);
+    border: 1px solid rgba(102,187,106,0.4);
+    border-radius: 12px;
+    padding: 20px 28px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+
+  .outcome-icon {
+    font-size: 32px;
+    flex-shrink: 0;
+  }
+
+  .outcome-text h2 {
+    font-size: 18px;
+    color: var(--green);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .outcome-text p {
+    font-size: 13px;
+    color: #A5D6A7;
+    line-height: 1.5;
+  }
+
+  /* ── Section ── */
+  .section {
+    margin-bottom: 40px;
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section-header h3 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  .section-icon {
+    font-size: 16px;
+  }
+
+  /* ── Lock Cards ── */
+  .locks-grid {
+    display: grid;
+    gap: 12px;
+  }
+
+  .lock-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--gold);
+    border-radius: 8px;
+    padding: 14px 18px;
+  }
+
+  .lock-card .lock-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .lock-card .lock-text {
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.5;
+  }
+
+  /* ── Rejected ── */
+  .rejected-list {
+    display: grid;
+    gap: 10px;
+  }
+
+  .rejected-item {
+    background: var(--surface);
+    border: 1px solid rgba(239,83,80,0.2);
+    border-left: 3px solid var(--red);
+    border-radius: 8px;
+    padding: 12px 16px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 12px;
+  }
+
+  .rejected-item .what {
+    font-size: 13px;
+    font-weight: 600;
+    color: #EF9A9A;
+    text-decoration: line-through;
+    text-decoration-color: rgba(239,83,80,0.5);
+  }
+
+  .rejected-item .why {
+    font-size: 12px;
+    color: var(--text-muted);
+    grid-column: 1 / -1;
+    padding-left: 0;
+  }
+
+  /* ── Cracks ── */
+  .crack-list {
+    display: grid;
+    gap: 10px;
+  }
+
+  .crack-item {
+    background: var(--surface);
+    border: 1px solid rgba(255,167,38,0.25);
+    border-left: 3px solid var(--amber);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: #FFE0A3;
+    line-height: 1.5;
+  }
+
+  .crack-item .crack-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--amber);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  /* ── Comparison Table ── */
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+
+  .compare-table th {
+    background: var(--surface2);
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 10px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .compare-table td {
+    padding: 10px 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    vertical-align: top;
+  }
+
+  .compare-table tr:last-child td { border-bottom: none; }
+
+  .compare-table .col-them { color: var(--text-muted); }
+  .compare-table .col-us { color: #A5D6A7; font-weight: 500; }
+  .compare-table .col-label { color: var(--text); font-weight: 500; }
+
+  /* ── Personas ── */
+  .personas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+  }
+
+  .persona-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+
+  .persona-card .p-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .persona-card .p-icon { font-size: 20px; }
+
+  .persona-card .p-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .persona-card .p-title {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  .persona-card .p-contribution {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-style: italic;
+    line-height: 1.4;
+  }
+
+  /* ── Revenue Timeline ── */
+  .timeline {
+    display: grid;
+    gap: 0;
+    position: relative;
+    padding-left: 24px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gold), rgba(201,168,76,0.1));
+  }
+
+  .timeline-item {
+    position: relative;
+    padding: 0 0 20px 24px;
+  }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -17px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--gold);
+    border: 2px solid var(--darker);
+  }
+
+  .timeline-item .t-time {
+    font-size: 11px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+  }
+
+  .timeline-item .t-desc {
+    font-size: 13px;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+
+  .timeline-item .t-revenue {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* ── Footer ── */
+  .footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: gap;
+    gap: 12px;
+  }
+
+  .footer-left {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  .footer-left strong { color: var(--gold); }
+
+  .status-badge {
+    background: rgba(102,187,106,0.15);
+    border: 1px solid rgba(102,187,106,0.4);
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 20px;
+  }
+
+  /* ── Divider ── */
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--border), transparent);
+    margin: 32px 0;
+  }
+
+  /* ── Metric grid ── */
+  .metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+  }
+
+  .metric-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+
+  .metric-card .m-label {
+    font-size: 11px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+
+  .metric-card .m-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 2px;
+  }
+
+  .metric-card .m-desc {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  .metric-card.stop { border-color: rgba(239,83,80,0.3); }
+  .metric-card.stop .m-value { color: var(--red); }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="header-eyebrow">BMad Forge Report</div>
+    <h1>AI English Podcast<br>with World Accents</h1>
+    <p class="subtitle">Phiên forge với Narron · 13–14/11/2026 · <em>AI_voice_project</em></p>
+
+    <!-- Wax Seal SVG -->
+    <div class="seal-container">
+      <svg width="140" height="140" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="sealGrad" cx="50%" cy="40%" r="60%">
+            <stop offset="0%" stop-color="#E8D49A"/>
+            <stop offset="60%" stop-color="#C9A84C"/>
+            <stop offset="100%" stop-color="#8B6914"/>
+          </radialGradient>
+          <filter id="shadow">
+            <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="rgba(0,0,0,0.5)"/>
+          </filter>
+        </defs>
+        <!-- Outer ring -->
+        <circle cx="70" cy="70" r="66" fill="none" stroke="#8B6914" stroke-width="2" opacity="0.6"/>
+        <!-- Main seal blob -->
+        <path d="M70 8 L82 20 L96 15 L100 29 L114 30 L112 44 L124 51 L117 64 L126 75 L115 83 L118 97 L105 100 L102 114 L88 112 L80 124 L70 118 L60 124 L52 112 L38 114 L35 100 L22 97 L25 83 L14 75 L23 64 L16 51 L28 44 L26 30 L40 29 L44 15 L58 20 Z" fill="url(#sealGrad)" filter="url(#shadow)"/>
+        <!-- Inner ring -->
+        <circle cx="70" cy="70" r="50" fill="none" stroke="#8B6914" stroke-width="1.5" opacity="0.5"/>
+        <!-- Star burst lines -->
+        <g stroke="#8B6914" stroke-width="0.8" opacity="0.4">
+          <line x1="70" y1="22" x2="70" y2="118"/>
+          <line x1="22" y1="70" x2="118" y2="70"/>
+          <line x1="36" y1="36" x2="104" y2="104"/>
+          <line x1="104" y1="36" x2="36" y2="104"/>
+        </g>
+        <!-- Main text: HARDENED -->
+        <text x="70" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#1A1A00" letter-spacing="2">HARDENED</text>
+        <!-- Sub text -->
+        <text x="70" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#3A2800" letter-spacing="1" opacity="0.8">IDEA FORGE</text>
+        <!-- Mic icon simplified -->
+        <rect x="64" y="84" width="12" height="18" rx="6" fill="none" stroke="#3A2800" stroke-width="1.5" opacity="0.7"/>
+        <path d="M58 94 Q58 104 70 104 Q82 104 82 94" fill="none" stroke="#3A2800" stroke-width="1.5" opacity="0.7"/>
+        <line x1="70" y1="104" x2="70" y2="110" stroke="#3A2800" stroke-width="1.5" opacity="0.7"/>
+        <line x1="64" y1="110" x2="76" y2="110" stroke="#3A2800" stroke-width="1.5" opacity="0.7"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Outcome Banner -->
+  <div class="outcome-banner">
+    <div class="outcome-icon">🔒</div>
+    <div class="outcome-text">
+      <h2>KẾT QUẢ: HARDENED</h2>
+      <p>Ý tưởng đã qua áp lực và còn lại một sản phẩm đủ cụ thể để bắt tay vào làm. Competitor (Walk&Talk) đã validate thị trường. Ba differentiators thực sự và chưa bị chiếm. Phương pháp sư phạm sound. Production pipeline rõ ràng. Revenue expectations realistic. Pilot có thể bắt đầu ngay.</p>
+    </div>
+  </div>
+
+  <!-- Locked Decisions -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">🔐</span>
+      <h3>Những quyết định đã được khóa</h3>
+    </div>
+    <div class="locks-grid">
+      <div class="lock-card">
+        <div class="lock-label">Format</div>
+        <div class="lock-text">Standalone interview podcast. <strong>Narron</strong> (host cố định, tiếng Anh chuẩn, B2 Vietnamese professional) phỏng vấn <strong>rotating guests theo quốc tịch</strong> (Ấn Độ, Hàn Quốc, Nhật Bản, Thái Lan, Việt Nam…). Mỗi tập độc lập — không cần xem theo thứ tự.</div>
+      </div>
+      <div class="lock-card">
+        <div class="lock-label">Phương pháp sư phạm</div>
+        <div class="lock-text"><strong>Input flooding</strong> (grammar pattern lặp 7–10 lần tự nhiên) → <strong>Noticing prompt</strong> (Narron phá vỡ màn hình: "Did you notice Kelvin kept saying made, called, ate?") → <strong>Explicit explanation</strong> bằng tiếng Anh đơn giản. End-segment 30–60s: recap + 2–3 example sentences + shadowing prompt.</div>
+      </div>
+      <div class="lock-card">
+        <div class="lock-label">Ngôn ngữ & Thị trường</div>
+        <div class="lock-text">100% tiếng Anh — cả hội thoại lẫn giải thích. Nhắm thị trường <strong>global</strong>, không phải Việt Nam. RPM cao hơn, audience rộng hơn.</div>
+      </div>
+      <div class="lock-card">
+        <div class="lock-label">Target Level & Format</div>
+        <div class="lock-text">A2–B1 (intermediate plateau). 5–15 phút/tập. <strong>2–3 từ vựng mới/tập</strong> — ít nhưng nhớ được.</div>
+      </div>
+      <div class="lock-card">
+        <div class="lock-label">Quality Gate</div>
+        <div class="lock-text">Narron B2 by immersion review (instinct về "sounds natural") + LLM second review với criteria rõ: level phù hợp A2-B1? grammar pattern lặp đủ? explanation clear?</div>
+      </div>
+      <div class="lock-card">
+        <div class="lock-label">Revenue Priority</div>
+        <div class="lock-text">Chất lượng content trước, kiếm tiền tính sau. <strong>12–18 tháng</strong> là timeline realistic cho revenue đáng kể. Không phải get-rich-quick.</div>
+      </div>
+      <div class="lock-card">
+        <div class="lock-label">Approach</div>
+        <div class="lock-text">Iterative: pilot 3–5 tập → phân tích YouTube Analytics → cải thiện. Không commit toàn bộ từ đầu.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Competitor Analysis -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">⚔️</span>
+      <h3>Competitor — Walk&Talk đã validate thị trường</h3>
+    </div>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Tiêu chí</th>
+          <th>Walk&Talk</th>
+          <th>Kênh của Narron</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="col-label">Hosts</td>
+          <td class="col-them">Andrew + Jessica (Mỹ cố định)</td>
+          <td class="col-us">Narron + guest đổi theo quốc tịch</td>
+        </tr>
+        <tr>
+          <td class="col-label">Accent</td>
+          <td class="col-them">100% American English</td>
+          <td class="col-us">Ấn, Hàn, Nhật, Thái, Việt… world accents</td>
+        </tr>
+        <tr>
+          <td class="col-label">End-segment</td>
+          <td class="col-them">Không có structured recap</td>
+          <td class="col-us">30–60s recap + shadowing prompt</td>
+        </tr>
+        <tr>
+          <td class="col-label">Host identity</td>
+          <td class="col-them">Generic AI characters</td>
+          <td class="col-us">Narron = Vietnamese B2 by immersion = embodies target audience</td>
+        </tr>
+        <tr>
+          <td class="col-label">Growth signal</td>
+          <td class="col-them">12.5K subs, 23 videos, +400 subs/ngày từ Ep01</td>
+          <td class="col-us">Chưa có — cần pilot để validate</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Pilot Metrics -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">📊</span>
+      <h3>Pilot Success Signals — YouTube Analytics</h3>
+    </div>
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="m-label">AVD Target</div>
+        <div class="m-value">&gt; 40%</div>
+        <div class="m-desc">Content engaging, algorithm sẽ đẩy tiếp</div>
+      </div>
+      <div class="metric-card">
+        <div class="m-label">CTR Target</div>
+        <div class="m-value">&gt; 4%</div>
+        <div class="m-desc">Thumbnail + title đang hoạt động</div>
+      </div>
+      <div class="metric-card">
+        <div class="m-label">Traffic Source</div>
+        <div class="m-value">↑ Browse</div>
+        <div class="m-desc">"Browse/Suggested" tăng = algorithm picking up</div>
+      </div>
+      <div class="metric-card stop">
+        <div class="m-label">Stop Signal</div>
+        <div class="m-value">&lt; 30%</div>
+        <div class="m-desc">AVD liên tục sau 10 tập → format cần thay đổi lớn</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Revenue Timeline -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">💰</span>
+      <h3>Revenue Timeline thực tế</h3>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="t-time">Tháng 1–3</div>
+        <div class="t-desc">Pilot → phân tích → cải thiện format. 300–1,000 subscribers.</div>
+        <div class="t-revenue">Revenue: $0–20/tháng (chưa đủ YPP). YouTube Memberships mở ở 500 subs.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="t-time">Tháng 4–6</div>
+        <div class="t-desc">1,000–3,000 subscribers. Vào YPP. Memberships ra mắt.</div>
+        <div class="t-revenue">Revenue: $50–150/tháng (AdSense + Memberships)</div>
+      </div>
+      <div class="timeline-item">
+        <div class="t-time">Tháng 6–12</div>
+        <div class="t-desc">3,000–10,000 subscribers. Format đã được validate.</div>
+        <div class="t-revenue">Revenue: $100–400/tháng</div>
+      </div>
+      <div class="timeline-item">
+        <div class="t-time">18–24 tháng</div>
+        <div class="t-desc">10,000–30,000 subscribers. Audience loyal. Membership model mạnh hơn.</div>
+        <div class="t-revenue">Revenue: $400–1,500/tháng</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rejected Options -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">🚫</span>
+      <h3>Những thứ đã bị loại — và tại sao</h3>
+    </div>
+    <div class="rejected-list">
+      <div class="rejected-item">
+        <div class="what">Giải thích bằng tiếng Việt</div>
+        <div class="why">→ Giới hạn thị trường Việt Nam, RPM thấp hơn nhiều (~$0.5–1.5 vs $3–8). Mất cơ hội global.</div>
+      </div>
+      <div class="rejected-item">
+        <div class="what">Curriculum có lộ trình (tập 1 trước tập 2)</div>
+        <div class="why">→ Standalone episodes tốt hơn cho YouTube algorithm — mỗi video có thể được recommend độc lập.</div>
+      </div>
+      <div class="rejected-item">
+        <div class="what">UI cho người dùng chọn accent</div>
+        <div class="why">→ YouTube không support interactive customization. Rotating guest format giải quyết vấn đề này elegant hơn.</div>
+      </div>
+      <div class="rejected-item">
+        <div class="what">4–5 từ vựng mới mỗi tập</div>
+        <div class="why">→ Giảm còn 2–3 vì retention thực sự quan trọng hơn volume từ vựng. Ít hơn nhưng nhớ được.</div>
+      </div>
+      <div class="rejected-item">
+        <div class="what">"Đăng nhiều nền tảng + quality wins" làm marketing</div>
+        <div class="why">→ Không phải strategy. YouTube algorithm metrics (AVD, CTR, traffic source) là feedback loop thực sự. Walk&Talk với 23 tập vẫn phải dùng buymeacoffee để bù AdSense.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Weak Points -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">⚠️</span>
+      <h3>Điểm yếu còn lại — chưa được giải quyết hoàn toàn</h3>
+    </div>
+    <div class="crack-list">
+      <div class="crack-item">
+        <div class="crack-label">Hypothesis chưa validated</div>
+        Accent diversity là differentiator chính nhưng chưa có data lớn. Có signal (55K views trên Indian accent practice video sau 2 năm) nhưng chưa đủ để confirm là channel-defining. <strong>Pilot 3–5 tập sẽ test điều này.</strong>
+      </div>
+      <div class="crack-item">
+        <div class="crack-label">First-mover advantage đang hình thành</div>
+        Walk&Talk tăng 12.1K → 12.5K chỉ trong 1 ngày từ Episode 01. Họ đang build momentum. Narron cần bắt đầu sớm với differentiators rõ ràng.
+      </div>
+      <div class="crack-item">
+        <div class="crack-label">Stop criterion chưa định lượng</div>
+        Narron chưa set con số cụ thể ngoài YouTube Analytics signals. Rủi ro: tiếp tục không có traction mà không nhận ra. Mitigated bởi AVD/CTR metrics đã được define.
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- Personas -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">🎭</span>
+      <h3>Personas đã tham gia pressure-test</h3>
+    </div>
+    <div class="personas-grid">
+      <div class="persona-card">
+        <div class="p-header">
+          <span class="p-icon">⚡</span>
+          <div>
+            <div class="p-name">Victor</div>
+            <div class="p-title">Innovation Strategist</div>
+          </div>
+        </div>
+        <div class="p-contribution">"Production efficiency là lợi thế vận hành, không phải lợi thế sản phẩm." Đã phân biệt rõ operational vs product differentiator. Đã xác nhận accent diversity + rotating guests là blue ocean thực sự.</div>
+      </div>
+      <div class="persona-card">
+        <div class="p-header">
+          <span class="p-icon">📋</span>
+          <div>
+            <div class="p-name">John</div>
+            <div class="p-title">Product Manager</div>
+          </div>
+        </div>
+        <div class="p-contribution">Đã hỏi "Ai sẽ trả tiền cho bạn?" từ đầu. Đã dùng Jobs-to-be-Done để phân biệt "nhiều người nghe" vs "học được tiếng Anh thực sự". Đã đặt vấn đề discoverability.</div>
+      </div>
+      <div class="persona-card">
+        <div class="p-header">
+          <span class="p-icon">🔬</span>
+          <div>
+            <div class="p-name">Dr. Quinn</div>
+            <div class="p-title">Problem Solver</div>
+          </div>
+        </div>
+        <div class="p-contribution">Đã ép Narron define target level cụ thể (A2-B1 thay vì "ai cũng nghe được"). Đã surface vấn đề "nghe ≠ nói" và production pipeline gaps.</div>
+      </div>
+      <div class="persona-card">
+        <div class="p-header">
+          <span class="p-icon">📏</span>
+          <div>
+            <div class="p-name">Level</div>
+            <div class="p-title">Claim Checker</div>
+          </div>
+        </div>
+        <div class="p-contribution">Đã kiểm tra claim "Walk&Talk chưa lớn = cơ hội". Đã validate World Englishes research. Đã cung cấp data thực từ YouTube search về Indian accent demand.</div>
+      </div>
+      <div class="persona-card">
+        <div class="p-header">
+          <span class="p-icon">📖</span>
+          <div>
+            <div class="p-name">Sophia</div>
+            <div class="p-title">Storyteller</div>
+          </div>
+        </div>
+        <div class="p-contribution">"Format là cái bình. Nội dung bên trong mới giữ người nghe đến tập thứ 10." Đã surface rằng Narron B2 by immersion chính là identity thực sự của host — không chỉ là AI character.</div>
+      </div>
+      <div class="persona-card">
+        <div class="p-header">
+          <span class="p-icon">💻</span>
+          <div>
+            <div class="p-name">Amelia</div>
+            <div class="p-title">Senior Engineer</div>
+          </div>
+        </div>
+        <div class="p-contribution">Đã map production pipeline cụ thể và xác định Step 4 (video assembly) là chỗ 80% thời gian biến vào. Đã giải quyết: CapCut + Whisper + Pexels = ~30-45 phút/tập.</div>
+      </div>
+      <div class="persona-card">
+        <div class="p-header">
+          <span class="p-icon">🃏</span>
+          <div>
+            <div class="p-name">Wildcard</div>
+            <div class="p-title">Option Generator</div>
+          </div>
+        </div>
+        <div class="p-contribution">Đã đặt câu hỏi về hiệu quả thực sự của AI-generated podcasts trong language acquisition. Đã propose keyword strategy cho accent-specific content.</div>
+      </div>
+      <div class="persona-card">
+        <div class="p-header">
+          <span class="p-icon">👤</span>
+          <div>
+            <div class="p-name">Lan / Hana</div>
+            <div class="p-title">Target Users</div>
+          </div>
+        </div>
+        <div class="p-contribution">Vietnamese learner B1 đã thử nhiều podcasts. Japanese professional cần luyện nghe accent đa dạng trước khi đi làm cho cty nước ngoài. Đã xác nhận pain point là thật.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div class="footer-left">
+      <strong>Narron</strong> · AI_voice_project<br>
+      Forge session · 13–14/11/2026 · <em>bmad-forge-idea</em><br>
+      Workspace: <code style="font-size:10px; color:#8A8AA8">_bmad-output/forge/ai-podcast-english-learning/</code>
+    </div>
+    <div class="status-badge">✓ HARDENED</div>
+  </div>
+
+</div>
+</body>
+</html>

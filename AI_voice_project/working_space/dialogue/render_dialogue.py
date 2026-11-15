@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""Render a two-speaker script to one mp3 via the ElevenLabs Text to Dialogue API.
+
+Script format — one turn per line:
+
+    Narron: [warmly] Hey Kelvin, how was your first week?
+    Kelvin: [tired] Oh man, it was hectic. [sigh] I am managing, slowly.
+
+Speaker names must match keys in voices.json. The website Dialogue box is only
+for auditioning a short scene. This script sends the whole episode.
+
+Usage:
+    cp .env.example .env          # put ELEVENLABS_API_KEY in .env
+    cp voices.example.json voices.json
+    python render_dialogue.py episode.example.txt
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import shutil
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+API = "https://api.elevenlabs.io/v1/text-to-dialogue"
+HERE = Path(__file__).resolve().parent
+CHAR_LIMIT = 1800
+
+
+def load_env(path: Path) -> None:
+    if not path.exists():
+        return
+    for raw in path.read_text().splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
+def parse_script(text: str, voices: dict[str, str]) -> list[tuple[str, str]]:
+    turns: list[tuple[str, str]] = []
+    speaker: str | None = None
+    buf: list[str] = []
+
+    def flush() -> None:
+        if speaker is None:
+            return
+        line = " ".join(buf).strip()
+        if line:
+            turns.append((speaker, line))
+
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        name, sep, rest = line.partition(":")
+        if sep and name in voices:
+            flush()
+            speaker, buf = name, [rest.strip()]
+        elif speaker is None:
+            raise SystemExit(f"Line has no known speaker: {line}")
+        else:
+            buf.append(line)
+    flush()
+    if not turns:
+        raise SystemExit("Script has no dialogue lines.")
+    return turns
+
+
+def chunk_turns(turns: list[tuple[str, str]], voices: dict[str, str]) -> list[list[dict[str, str]]]:
+    batches: list[list[dict[str, str]]] = []
+    batch: list[dict[str, str]] = []
+    size = 0
+    for speaker, text in turns:
+        if len(text) > CHAR_LIMIT:
+            raise SystemExit(f"{speaker} has a turn longer than {CHAR_LIMIT} characters. Split it.")
+        if batch and size + len(text) > CHAR_LIMIT:
+            batches.append(batch)
+            batch, size = [], 0
+        batch.append({"text": text, "voice_id": voices[speaker]})
+        size += len(text)
+    if batch:
+        batches.append(batch)
+    return batches
+
+
+def render_batch(api_key: str, inputs: list[dict[str, str]], model_id: str, previous_request_id: str | None) -> tuple[bytes, str | None]:
+    body: dict = {"inputs": inputs, "model_id": model_id}
+    if previous_request_id:
+        body["previous_request_ids"] = [previous_request_id]
+    req = urllib.request.Request(
+        API,
+        data=json.dumps(body).encode(),
+        headers={
+            "xi-api-key": api_key,
+            "Content-Type": "application/json",
+            "Accept": "audio/mpeg",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=180) as resp:
+            audio = resp.read()
+            request_id = resp.headers.get("request-id")
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="replace")
+        raise SystemExit(f"ElevenLabs {exc.code}: {detail}") from exc
+    return audio, request_id
+
+
+def stitch(parts: list[Path], out: Path) -> None:
+    ffmpeg = shutil.which("ffmpeg")
+    if ffmpeg:
+        listing = out.with_suffix(".txt")
+        listing.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+        subprocess.run(
+            [ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(out)],
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        listing.unlink(missing_ok=True)
+        return
+    out.write_bytes(b"".join(p.read_bytes() for p in parts))
+    print("ffmpeg not found; parts were joined by appending mp3 bytes.", file=sys.stderr)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Render a Narron/guest script to one mp3.")
+    parser.add_argument("script", type=Path, help="Script file, one 'Name: line' per turn")
+    parser.add_argument("--voices", type=Path, default=HERE / "voices.json")
+    parser.add_argument("--out", type=Path, default=None, help="Output mp3 (default: out/<script name>.mp3)")
+    parser.add_argument("--model", default="eleven_v4")
+    args = parser.parse_args()
+
+    load_env(HERE / ".env")
+    api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not api_key:
+        raise SystemExit("Set ELEVENLABS_API_KEY in working_space/dialogue/.env")
+    if not args.voices.exists():
+        raise SystemExit(f"Missing {args.voices}. Copy voices.example.json to voices.json and paste voice IDs.")
+
+    voices = json.loads(args.voices.read_text())
+    missing = [name for name, voice_id in voices.items() if not str(voice_id).strip() or "PASTE_" in str(voice_id)]
+    if missing:
+        raise SystemExit(f"Paste real voice IDs for: {', '.join(missing)}")
+
+    turns = parse_script(args.script.read_text(), voices)
+    batches = chunk_turns(turns, voices)
+    out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
+    part_dir = out.parent / f"{out.stem}-parts"
+    part_dir.mkdir(parents=True, exist_ok=True)
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    parts: list[Path] = []
+    previous_request_id: str | None = None
+    for index, inputs in enumerate(batches, 1):
+        audio, previous_request_id = render_batch(api_key, inputs, args.model, previous_request_id)
+        part = part_dir / f"part_{index:02d}.mp3"
+        part.write_bytes(audio)
+        parts.append(part)
+        print(f"{part.name}: {len(inputs)} turns, {sum(len(item['text']) for item in inputs)} chars")
+
+    stitch(parts, out)
+    print(out)
+
+
+if __name__ == "__main__":
+    main()
