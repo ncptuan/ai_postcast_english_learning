@@ -22,15 +22,15 @@ claims_overturned: 1
 
 ## Tóm tắt
 
-Dạy hiện tại của to be trọn bộ ngôi, kể cả phủ định và câu hỏi yes/no với be, cộng bốn câu hỏi wh- đã có câu chữ trong nguồn: What's your name?, Where are you from?, How old are you?, Who is she?, và câu hỏi chào How are you?. Ba từ của tập là **country**, **France**, **French**. Câu dạy là France is a country, I am from France, I am French.
+Dạy hiện tại của to be trọn bộ ngôi, kể cả phủ định và câu hỏi yes/no với be, cộng năm câu hỏi wh- đã có câu chữ trong nguồn: What's your name?, Where are you from?, How old are you?, Who is she?, và câu hỏi chào How are you?. Ba từ của tập là **country**, **France**, **French**. Câu dạy là France is a country, I am from France, I am French.
 
 Không dạy I amn't, Yes I'm, Does she be, Are you live, bảng tính từ sở hữu, đại từ tân ngữ, hiện tại đơn, số điện thoại, địa chỉ, nơi ở, việc làm. Những mục đó có mặt ở A1 trong CEFR hoặc Core Inventory, và thuộc trục khác.
 
-Ba chỗ chưa khóa: câu trả lời cố định cho How are you?, câu chào khi ra về, và nhãn A1 của tính từ French trên trang từ điển đã mở.
+Việc còn mở: nhãn A1 của tính từ French và của tên France trên trang từ điển đã mở, bậc Cambridge của from, và dạng đọc của chữ số 32. I'm fine và Bye. See you có trên trang Unit 2B trong file [15]. Tập này không lấy hai câu đó.
 
 ## Chuẩn A1 lấy vào tập
 
-Thang CEFR: người ở A1 giới thiệu bản thân và người khác, hỏi và trả lời thông tin cá nhân, trong đó có nơi mình sống, với điều kiện người kia nói chậm, rõ, và sẵn sàng giúp [1]. Poster EAQUALS 2018 khóa hai câu hỏi nói khi người kia nói chậm: «What's your name?» và «How old are you?» [3]. Inventory 2011 có các câu A1: My name is Carlos, I am from the north of China, Are you French? No I'm not, What is your name?, France is a wonderful country, This is Mary, Pleased to meet you, How are you today? [2].
+Thang CEFR: người ở A1 giới thiệu bản thân và người khác, hỏi và trả lời thông tin cá nhân, trong đó có nơi mình sống, với điều kiện người kia nói chậm, rõ, và sẵn sàng giúp [1]. Nơi mình sống là I live…, không phải I'm from France. Poster EAQUALS 2018 đưa «What's your name?» và «How old are you?» làm ví dụ, chữ like, khi người kia nói chậm và very helpful [3]. Đó không phải một cặp câu khép kín. Cùng mục nói còn có chào, chào ra về, và I can ask how people are [3]. Inventory 2011 có các câu A1: My name is Carlos, I am from the north of China, Are you French? No I'm not, What is your name?, France is a wonderful country, This is Mary, Pleased to meet you, How are you today? [2]. Inventory không in câu I am from France.
 
 Poster 2018 vẫn liệt kê đúng các mục ngữ pháp To be, including questions and negatives, Pronouns: simple, personal, Questions, và chủ đề từ Nationalities and countries, Personal information [3]. Bản 2011 và bản 2018 khớp nhau ở các mục này [2] [3].
 
@@ -38,15 +38,15 @@ Poster 2018 vẫn liệt kê đúng các mục ngữ pháp To be, including ques
 
 British Council và Cambridge cùng cho bảng: I am, you/we/they are, he/she/it is. Câu hỏi đảo be lên trước chủ ngữ. Phủ định đặt not sau be [4] [5] [14].
 
-I am not chỉ rút thành I'm not. Cambridge ghi không dùng I'm n't hoặc I am n't [6]. British Council cũng ghi I amn't is not possible [4]. Câu trả lời ngắn khẳng định không rút ở cuối câu: Yes, I am. Yes, she is. Yes, they are [4] [6] [14]. Câu trả lời ngắn phủ định được rút: No, I'm not. No, she isn't. No, they aren't [4] [14].
+I am not chỉ rút thành I'm not. Cambridge ghi không dùng I'm n't hoặc I am n't [6]. British Council cũng ghi I amn't is not possible [4]. Câu trả lời ngắn khẳng định không rút ở cuối câu: Yes, I am. Yes, you are. Yes, he is. Yes, she is. Yes, it is. Yes, we are. Yes, they are [4] [6] [14]. Câu trả lời lấy ngôi của người được hỏi về: Am I…? trả lời bằng you, Are you…? hỏi một người thì trả lời bằng I, hỏi nhiều người thì trả lời bằng we [4] [8]. Câu trả lời ngắn phủ định được rút. Với I chỉ có No, I'm not. Với các ngôi khác, British Council in cả hai cách, ví dụ No, she's not và No, she isn't [4].
 
 isn't và aren't hay gặp hơn sau danh từ. 's not và 're not hay gặp hơn sau đại từ. Cả hai cách đều đúng với he, she, it, we, you, they [6] [14]. Không ghép hai lần rút [6].
 
-Câu hỏi wh- của be là từ hỏi + be + chủ ngữ: Where are you from?, What's your name?, How old are you?, Who's she? [4] [14].
+Câu hỏi wh- của be không gom thành một công thức từ hỏi + be + chủ ngữ. British Council chỉ nói đưa từ hỏi lên đầu [4]. Where are you from? có from ở cuối. How old are you? có old trước be. What time is it? trên cùng trang có danh từ đứng giữa what và be, và giờ không thuộc tập này [4].
 
 Be khi là động từ chính không đi với do: Is she your sister? Không nói Does she be your sister? [7]. Be không dùng để hỏi động từ thường: Do you live near here? Không nói Are you live near here? [5] [16].
 
-Đại từ chủ ngữ là I, you, he, she, it, we, they. You dùng cho một người hoặc nhiều người. It dùng cho vật và thường dùng để chỉ lại một đất nước. Đại từ chủ ngữ không bỏ trước động từ [8]. Core Inventory xếp «Pronouns: simple, personal» ở A1, tách khỏi tính từ sở hữu [2] [3].
+Đại từ chủ ngữ là I, you, he, she, it, we, they. You dùng cho một người hoặc nhiều người. Trong câu trần thuật, đại từ chủ ngữ đứng trước động từ và không bỏ [8]. Trong câu hỏi, be đứng trước đại từ [4]. It dùng cho vật và thường dùng để chỉ lại một đất nước. She cho đất nước là lối cũ. Cambridge ghi nay nhiều người xem là không phù hợp [8]. Core Inventory xếp «Pronouns: simple, personal» ở A1, tách khỏi tính từ sở hữu [2] [3].
 
 Tên nước như France không có the. Một nhóm nhỏ có the, trong đó có the United Kingdom và the USA [9].
 
@@ -54,7 +54,7 @@ Tên nước như France không có the. Một nhóm nhỏ có the, trong đó c
 
 Cambridge gắn country, nghĩa đơn vị chính trị, là A1, và gắn nghĩa nông thôn là A2 [10]. Cambridge gắn nationality là A1, với câu What nationality are you? [11]. Trang French đã mở tách tên tiếng, the French, và tính từ, với ví dụ Natalie's mother is French. Trang đó không hiện nhãn A1 cho tính từ [12]. Trang France không hiện nhãn A1 [13].
 
-Ba từ khóa cho tập là country, France, French. nationality để lát sau của cùng chủ đề, vì quy tắc tập là hai hoặc ba từ. From là giới từ trong câu I am from France của Inventory, không phải từ nội dung thứ tư [2].
+Ba từ khóa cho tập là country, France, French. nationality để lát sau của cùng chủ đề, vì quy tắc tập là hai hoặc ba từ. From là giới từ trong câu Inventory «I am from the north of China», không phải từ nội dung thứ tư, và Inventory không in «I am from France» [2]. I'm from France ghép mẫu from đó với France. the trong the north of là mạo từ của vùng, không áp vào France.
 
 Dạng tính từ không có a/an: Are you French?, I'm American, She's French [2] [12] [14].
 
@@ -62,7 +62,7 @@ Dạng tính từ không có a/an: Are you French?, I'm American, She's French [
 
 Thang CEFR và poster đều có nơi mình sống và việc mình làm [1] [3]. Poster còn có địa chỉ, điện thoại, gia đình, sở thích, surname và date of birth trên form [3]. Inventory có I live in Beirut cạnh I am from… [2]. Đó là A1 thật. Tập này không lấy, vì những câu đó không phải to be.
 
-English File Beginner tách I/you, he/she/it, quốc gia, quốc tịch và câu hỏi wh- ra vài bài, và Unit 1 đã dùng What's your name? cùng Nice to meet you [15] [17]. Việc tách đó là thứ tự một giáo trình. Bảng be trong Cambridge và British Council là một hệ [4] [5]. Tập này dạy cả hệ, và chỉ lấy ba từ.
+English File Beginner tách I/you, he/she/it, quốc gia, quốc tịch và câu hỏi wh- ra vài bài, và Unit 1 đã dùng What's your name? cùng Nice to meet you [15] [17]. Việc tách đó là thứ tự một giáo trình. Bảng be trong Cambridge và British Council là một hệ [4] [5]. Tập này dạy cả hệ, và chỉ lấy ba từ. Trang ghi Student's Book Unit 2B trong cùng file [15] có I'm fine, and you?, I'm fine, too, và Bye. See you, cùng số điện thoại và How old is he? Tập này không lấy các dòng đó.
 
 ## Bằng chứng ngược
 
@@ -82,8 +82,7 @@ Lát từ sau của cùng chủ đề nên lấy nationality, vì Cambridge đã
 
 ## Việc còn mở
 
-- Câu trả lời cố định cho How are you? không có trong các trang đã đọc. Poster chỉ khóa việc hỏi thăm [3].
-- Can-do chào khi ra về có trên poster [3]. Câu cố định của lời chào đó không có trong các đoạn Inventory đã đọc.
+- Dạng đọc của chữ số 32 trong I'm 32 years old chưa thấy trên các trang đã mở. Không điền bằng trí nhớ.
 - Nhãn A1 của tính từ French và của tên France không thấy trên hai trang từ điển đã mở [12] [13].
 - Bậc Cambridge của from chưa được mở. From chỉ được giữ vì nằm trong câu A1 của Inventory [2].
 
