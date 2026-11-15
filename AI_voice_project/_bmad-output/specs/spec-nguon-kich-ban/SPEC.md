@@ -52,6 +52,7 @@ sources:
 - Sàn một nửa số câu, và khoảng 5 đến 7 lần, không được đạt bằng cách xếp bảng. Nếu xếp bảng mới đủ số, bỏ dạng chuyện không tới và giữ dạng chuyện thực sự nói. Một câu không ai nói trong việc đang kể, chỉ để lấp một ô, là hỏng. Đời là lý do câu được nói.
 - Ví dụ cách cắt một phần lớn, không phải danh sách việc được dừng: một thì có thể thành ba nội dung, câu khẳng định, câu phủ định, rồi câu hỏi. Nghĩa và lúc dùng của thì nằm ở lần khẳng định. Lần phủ định chỉ giải thích phủ định. Lần câu hỏi chỉ giải thích câu hỏi. Narron không dừng để giải thích lại nội dung đã giải thích. Số lần dừng bằng số phần quan trọng của tập.
 - Narron nói đúng khi chào, khi nghe, khi đáp, khi gloss và khi dạy. Giọng rõ. Narron được nói tắt nếu người đúng bậc vẫn nghe ra. Lời chỉ phức tạp hơn khi cách dễ không còn chính xác; lúc đó Narron giải thích cho trọn.
+- Khi file thoại có tag cảm xúc, `[clear]` khoảng 3 đến 4 lần trong cả tập. Một lần ở câu mở nói hôm nay học gì. Mỗi lần dừng chỉ một câu `[clear]`, đúng câu chỉ chỗ người nghe hay lẫn. Câu gọi người nghe, câu liệt kê, và phần giải thích còn lại dùng tag khác. Cả lần dừng gắn `[clear]` làm Narron nghe như máy.
 - Chuyện phải còn mạch lạc. Lời giải không bị cắt thành câu sai và không bị nói qua loa.
 - Mỗi video nằm trong 5–15 phút. Phần cắt để vừa khung là chuyện sáng tạo nằm ngoài câu của bài. Không thêm chuyện cho đủ phút.
 - Ít nhất 50% số câu của cả tập, và ít nhất 50% số câu của phần chuyện, là câu của bài. Phần chuyện bắt đầu sau mở đầu và kết thúc trước lời chào khép. Đoạn shadow cuối không kéo tỷ lệ của phần chuyện. Một câu kết thúc bằng dấu chấm, dấu hỏi hoặc dấu chấm than, sau khi bỏ tên người nói và tag cảm xúc. Câu của bài là câu file lesson của ID đã khóa, gồm dạng đủ, dạng rút và dạng ngôi; câu chào, câu giới thiệu và câu trả lời ngắn mà file đó khóa; câu sai mà file đó nêu để sửa khi cuộc nói sửa ngay. Câu lặp vẫn tính. Không tính câu chỉ mượn một từ của bài, câu dùng be cho nội dung file không khóa, và câu dùng ngữ pháp hoặc từ file ghi là để ngoài.
@@ -67,11 +68,11 @@ sources:
 - Không dựng giọng, nhạc nền, hậu kỳ, hay pipeline render.
 - Không phát trực tiếp và không bắt người nghe shadow.
 - Không mở tập bằng drama hoặc câu giật.
-- Không biến cuộc nói thành bài giảng. Lời giảng nằm ở ba ý ngắn trong mở đầu, và ở mỗi lần dừng cho một nội dung mới. Giữa các lần đó, hai người vẫn đang nói chuyện. Không giảng lại cùng một nội dung. Không thêm lần dừng chỉ để nâng tỷ lệ. Không đọc bảng ngôi, bảng rút gọn, hay hết ví dụ trong file lesson để đủ số lần.
+- Không biến cuộc nói thành bài giảng. Lời giảng nằm ở ba ý ngắn trong mở đầu, và ở mỗi lần dừng cho một nội dung mới. Giữa các lần đó, hai người vẫn đang nói chuyện. Không giảng lại cùng một nội dung. Không thêm lần dừng chỉ để nâng tỷ lệ. Không đọc bảng ngôi, bảng rút gọn, hay hết ví dụ trong file lesson để đủ số lần. Không gắn `[clear]` cho cả lần dừng.
 
 ## Success signal
 
-Inject SPEC này cùng một hàng trong bảng Tập, và file lesson plan của ID đó nếu có. Kịch bản đạt khi một người đọc chỉ ra được bậc khớp tiêu đề, một trong ba hướng chuyện, mở đầu có ba ý học, 2 hoặc 3 từ được gloss trong nhịp, và mỗi nội dung được khách nói khoảng 5 đến 7 lần thì Narron dừng một lần, hỏi, liệt kê, giải nghĩa nội dung đó, rồi chuyện sang nội dung kế, không giảng lại, không có câu dễ-mà-sai, và giữa các lần dừng câu của bài gắn vào việc đang kể. Khách không đọc bảng ngôi và không tự hỏi rồi tự trả lời trên một tờ giấy. Cuối tập có hai câu "Say it with me." và "Say it with us if you want." Ít nhất một nửa số câu của cả tập và của phần chuyện là câu của bài theo Constraints. Tập nằm trong 5–15 phút. Một tập sau, khác khách và khác bậc, vẫn nhận ra cùng nhịp.
+Inject SPEC này cùng một hàng trong bảng Tập, và file lesson plan của ID đó nếu có. Kịch bản đạt khi một người đọc chỉ ra được bậc khớp tiêu đề, một trong ba hướng chuyện, mở đầu có ba ý học, 2 hoặc 3 từ được gloss trong nhịp, và mỗi nội dung được khách nói khoảng 5 đến 7 lần thì Narron dừng một lần, hỏi, liệt kê, giải nghĩa nội dung đó, rồi chuyện sang nội dung kế, không giảng lại, không có câu dễ-mà-sai, và giữa các lần dừng câu của bài gắn vào việc đang kể. Khách không đọc bảng ngôi và không tự hỏi rồi tự trả lời trên một tờ giấy. Cuối tập có hai câu "Say it with me." và "Say it with us if you want." Ít nhất một nửa số câu của cả tập và của phần chuyện là câu của bài theo Constraints. Tập nằm trong 5–15 phút. Nếu file thoại có tag, `[clear]` khoảng 3 đến 4 lần cả tập. Một tập sau, khác khách và khác bậc, vẫn nhận ra cùng nhịp.
 
 ## Assumptions
 
@@ -82,4 +83,4 @@ Inject SPEC này cùng một hàng trong bảng Tập, và file lesson plan củ
 
 - `planning.md` vẫn ghi mỗi tập nằm thoải mái trong 8–15 phút. Hợp đồng kịch bản đã khóa 5–15 phút. Sổ bài chưa sửa trong lần này.
 - Số lần dừng: hợp đồng kịch bản dừng một lần cho mỗi nội dung, sau khoảng 5 đến 7 lần khách nói nội dung đó. `planning.md` vẫn ghi một lần dừng chính cho trục. Sổ bài chưa sửa trong lần này.
-- Kịch bản có bắt buộc chỉ dẫn cảm xúc trong ngoặc, kiểu `Narron: [warmly] ...` như `working_space/dialogue/episodes/episode.example.txt`, hay chỉ cần lời thoại nghe như hai người thật?
+- Kịch bản có bắt buộc chỉ dẫn cảm xúc trong ngoặc, kiểu `Narron: [warmly] ...` như `working_space/dialogue/episodes/episode.example.txt`, hay chỉ cần lời thoại nghe như hai người thật? Khi file đã có tag, số lần `[clear]` không còn mở: khoảng 3 đến 4 lần cả tập, theo Constraints.
