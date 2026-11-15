@@ -29,7 +29,7 @@ Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp 
 
 **Mở.** Khoảng 30 giây, nhiều nhất 1 phút. Trần 1 phút là đủ. Không nới mở đầu. Narron nói thẳng đây là podcast học tiếng Anh. Narron chào khán giả, chào khách, nói khách là ai, mối liên hệ một câu, và chủ đề. Narron nêu hôm nay học gì, vấn đề người nghe đang gặp, và bài học xử lý vấn đề đó thế nào. Mỗi ý một hoặc hai câu. Khách chào lại. Ví dụ: "Welcome back to Narron podcast. This is a podcast for learning English."
 
-**Nói.** Hai người nói như đang ngồi với nhau. Narron và khách nói đúng. Nếu một người nói lệch, họ sửa ngay trong chuyện. Chỗ đó không thành lần dừng để dạy.
+**Nói.** Hai người nói như đang ngồi với nhau. Narron và khách nói đúng. Nếu một người nói lệch, họ sửa ngay trong chuyện. Chỗ đó không thành lần dừng để dạy. Khoảng 5 đến 7 lần là câu việc đang kể cần, không phải một lượt đủ ngôi. "You're not French." rồi "He's not French." rồi "She's not French." là bảng. Một nhóm người là một câu. Ngôi chuyện không tới thì để ngoài. Form do Narron đọc và hỏi, khách trả lời, rồi khách được hỏi lại từng câu. Khách không tự hỏi rồi tự trả lời trong một hơi. Câu quay lại trỏ việc khách nói ngay sau. Sàn một nửa số câu không được đạt bằng cách xếp bảng. Chi tiết nằm ở `narron-podcast.md`.
 
 **Từ vựng.** Từ thì dễ. Narron hoặc khách nói nối nghĩa ngay trong nhịp, rồi chuyện kể tiếp. Không gọi người nghe. Không dừng. Khách không đứng ra dạy phần quan trọng của bài.
 

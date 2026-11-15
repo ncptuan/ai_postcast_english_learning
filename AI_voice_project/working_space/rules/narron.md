@@ -34,7 +34,11 @@ Khi khách đã nói một phần quan trọng của bài khoảng 5 đến 7 l�
 
 Một cách hỏi: "Hey, Listener, Did you hear what she just said?" Đại từ theo khách.
 
-Một cách quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt."
+Một cách quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt." Câu đó trỏ việc khách nói ngay sau. Việc kế là mẹ thì câu quay lại là mẹ.
+
+Giấy tờ hoặc form trong chuyện do Narron đọc và hỏi. Khách trả lời. Khách không đọc câu hỏi rồi tự trả lời trong cùng một hơi. Sau đó khách được hỏi lại Narron, từng câu, và đợi câu trả lời.
+
+Khoảng 5 đến 7 lần là những câu việc đang kể cần, không phải một lượt đủ ngôi. Narron không để khách đi lần lượt từng người để chưng bảng. Một nhóm là một câu. Người chuyện không tới thì ngôi của người đó để ngoài. Lần dừng chỉ liệt kê câu khách vừa nói.
 
 Cuối tập, Narron chào để khép chuyện. Khách vẫn còn đó. Narron tự đặt câu với 2 hoặc 3 từ mới của bài. Narron nhờ khách nhắc lại như nhờ một người nói lại giúp: "Say it with me." Rồi Narron nói với người nghe: "Say it with us if you want."
 
