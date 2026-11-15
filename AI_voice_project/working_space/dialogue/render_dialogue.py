@@ -114,13 +114,21 @@ def render_batch(api_key: str, inputs: list[dict[str, str]], model_id: str, prev
     return audio, request_id
 
 
+# ElevenLabs dialogue sits around -28 dB mean with peaks already near full
+# scale. +6 dB doubles amplitude; the limiter keeps those rare peaks from clipping.
+SPEECH_GAIN = "volume=6dB,alimiter=limit=0.95:attack=5:release=50:level=disabled"
+
+
 def stitch(parts: list[Path], out: Path) -> None:
     ffmpeg = shutil.which("ffmpeg")
     if ffmpeg:
         listing = out.with_suffix(".txt")
         listing.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
         subprocess.run(
-            [ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(out)],
+            [
+                ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(listing),
+                "-af", SPEECH_GAIN, "-c:a", "libmp3lame", "-b:a", "128k", str(out),
+            ],
             check=True,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,

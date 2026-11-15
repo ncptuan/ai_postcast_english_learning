@@ -23,16 +23,16 @@ sources:
   - **success:** Người đúng bậc hiểu tập khi không xem tập trước. Mọi lời thoại là tiếng Anh. Tiêu đề ghi bậc, và bài cùng từ thuộc đúng bậc đó.
 - **CAP-2**
   - **intent:** Trước khi viết, người viết chọn một hàng trong bảng Tập, lấy 2 hoặc 3 từ ở cột chủ đề từ, rồi chọn một chuyện mạch lạc để bài và các từ đó có lý do được nói.
-  - **success:** Kịch bản gắn một ID. Đúng 2 hoặc 3 từ mới của hàng đó. Chuyện ở quá khứ, hiện tại, hoặc tương lai theo chủ đề. Hướng là một trong ba: khách xin lời khuyên của Narron, Narron học một kinh nghiệm của khách, hoặc khách tâm sự.
+  - **success:** Kịch bản gắn một ID. Đúng 2 hoặc 3 từ mới của hàng đó. Chuyện ở quá khứ, hiện tại, hoặc tương lai theo chủ đề, và kể được bằng câu của bài. Ít nhất một nửa số câu của phần chuyện là câu của bài. Hướng là một trong ba: khách xin lời khuyên của Narron, Narron học một kinh nghiệm của khách, hoặc khách tâm sự. Tập nằm trong 5–15 phút.
 - **CAP-3**
-  - **intent:** Mọi tập đi một nhịp: lời chào thường, một chuyện đời, gloss từ mới trong nhịp nói, dừng khi việc quan trọng, khép chuyện rồi mời shadow.
-  - **success:** Đọc kịch bản chỉ ra đúng thứ tự đó. Mở khoảng 30 giây, không quá 1 phút, và không mở bằng drama hay câu để lửng. Cuối tập Narron đặt câu với đúng các từ mới, nói "Say it with me." rồi "Say it with us if you want." Người nghe nói theo hoặc không.
+  - **intent:** Mọi tập đi một nhịp: mở đầu nói thẳng bài hôm nay, một chuyện đời, gloss từ mới trong nhịp nói, mỗi lần dừng một nội dung mới, khép chuyện rồi mời shadow.
+  - **success:** Đọc kịch bản chỉ ra đúng thứ tự đó. Mở khoảng 30 giây, không quá 1 phút, nói đây là podcast học tiếng Anh, hôm nay học gì, vấn đề là gì, và bài xử lý thế nào. Không mở bằng drama hay câu để lửng. Mỗi nội dung được khách nói khoảng 5 đến 7 lần thì Narron dừng một lần, hỏi, liệt kê, giải nghĩa nội dung đó, rồi chuyện sang nội dung kế. Không có lần dừng giảng lại cùng một nội dung. Cuối tập Narron đặt câu với đúng các từ mới, nói "Say it with me." rồi "Say it with us if you want." Người nghe nói theo hoặc không.
 - **CAP-4**
   - **intent:** Narron dạy chính xác trước, và trong các cách đúng chọn cách dễ nhất mà người đúng bậc vẫn nghe ra.
   - **success:** Không có câu giải thích dễ mà sai. Không đọc định nghĩa học thuật. Chỗ đã phải nói phức tạp thì được nói trọn. Từ quanh bài nằm trong bậc trên tiêu đề, không có từ IELTS đưa vào để khoe.
 - **CAP-5**
-  - **intent:** Từ mới được gloss ngay trong nhịp bởi Narron hoặc khách; chỉ việc quan trọng mới thành lần Narron dừng để dạy người nghe.
-  - **success:** Gloss là một mệnh đề tiếng Anh đời thường, không gọi người nghe và không dừng. Khách được gloss một từ và không dạy thì. Lần dừng có câu gọi người nghe và một câu quay lại đúng chỗ chuyện đang tới. Nếu Narron hoặc khách nói lệch, hai người sửa ngay trong chuyện; chỗ đó không thành lần dừng.
+  - **intent:** Từ mới được gloss ngay trong nhịp bởi Narron hoặc khách. Mỗi lần Narron dừng dạy đúng một nội dung mới, sau khi khách nói nội dung đó khoảng 5 đến 7 lần.
+  - **success:** Gloss từ vựng là một mệnh đề tiếng Anh đời thường, nói nghĩa của từ, không gọi người nghe và không dừng. Khách được nói nối một từ và không đứng ra dạy phần quan trọng của bài. Lần dừng hỏi người nghe có nghe những câu khách vừa nói không, bằng một câu cùng ý, không phải một câu cố định. Narron liệt kê các câu đó, giải thích nội dung này, để khách đợi, rồi chuyện sang nội dung kế. Nếu Narron hoặc khách nói lệch, hai người sửa ngay trong chuyện; chỗ đó không thành lần dừng.
 - **CAP-6**
   - **intent:** Người nghe nhận ra cùng một chương trình nhờ giọng Narron và nhịp này, dù khách, accent, chủ đề và bậc đổi.
   - **success:** Hai tập khác khách và khác bậc vẫn cùng năm bước của CAP-3 và cùng cách Narron nói ở CAP-4. Mô tả kênh và mô tả tập điền vào hai mẫu YouTube ở Constraints.
@@ -44,14 +44,17 @@ sources:
 - Tiêu đề ghi bậc. Sổ bài chạy từ A1 đến C2. Người đang ở một bậc chọn tập bậc đó, rồi tập bậc sau khi đã khá hơn. Kênh phát là YouTube. Tập là podcast và video đã thu. Người nghe hỏi bằng comment.
 - Trước khi viết, chọn một hàng trong bảng Tập của `working_space/english-learning-path-c2/planning.md`. Trục của hàng là bài của tập. Chất liệu của hàng đi trong lời giải của trục khi chuyện cần, và không thành tập riêng. Hàng Practice không thành tập. Nghe và đọc là tình huống trong cuộc nói. Chuẩn nói của bậc, như hội thoại ngắn hay bài nói đã chuẩn bị, không thành tập riêng. Không viết tập ôn trừ khi hàng mang tên ôn. Khác bậc thì không gộp. Một chủ đề từ kéo dài nhiều tập; tập này chỉ lấy một lát, đúng 2 hoặc 3 từ.
 - Nếu ID đã có file trong `working_space/lesson_plan/`, kịch bản chỉ dạy các dạng file đó đã khóa. Chủ đề do Narron đưa, hoặc do AI nghĩ ra, sau khi hàng đã chọn. Chuyện được vui. Chuyện cũng được buồn.
-- Mở đầu Narron chào kênh, chào khách, nói khách là ai, mối liên hệ một câu, và chủ đề. Khách chào lại. Mẫu chào kênh: "Welcome back to Narron podcast."
-- Việc đơn giản, gồm một từ mới: Narron hoặc khách thêm một mệnh đề ngay trong câu rồi kể tiếp. Mẫu: "I'm planning to explore Canada. Explore, you know, walk around a new place and get to know it."
-- Việc quan trọng: Narron dừng, gọi người nghe, giải thích đúng, và có thể nói chỗ người nghe ở bậc đó hay lẫn. "Hay lẫn" là chỗ người nghe hay hiểu nhầm, không phải chỗ Narron hay khách đang nói sai. Hết lời giải, Narron hỏi lại khách đang đến đâu bằng một câu cụ thể, rồi khách nói tiếp. Câu gọi: "Wait. If you're learning this, listen for a second." Câu quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt."
-- Khi bài là một thì, lời giải thường đi qua câu khẳng định, câu phủ định và câu hỏi. Nghĩa và lúc dùng nằm ở phần khẳng định.
+- Mở đầu Narron nói thẳng đây là podcast học tiếng Anh. Narron chào kênh, chào khách, nói khách là ai, mối liên hệ một câu, và chủ đề. Narron nêu hôm nay học gì, vấn đề người nghe đang gặp, và bài học xử lý vấn đề đó thế nào. Mỗi ý một hoặc hai câu. Phần giải nghĩa đầy đủ để ở lần dừng. Khách chào lại. Mở khoảng 30 giây, không quá 1 phút. Trần 1 phút là đủ cho cả ba ý. Không nới mở đầu. Mẫu chào kênh: "Welcome back to Narron podcast. This is a podcast for learning English."
+- Từ vựng thì dễ. Narron hoặc khách nói nối nghĩa của từ ngay trong câu, rồi kể tiếp. Không gọi người nghe. Không dừng. Mẫu: "I'm planning to explore Canada. Explore, you know, walk around a new place and get to know it."
+- Một nội dung là một phần quan trọng của bài hôm đó, lấy từ file lesson của tập. Khi khách đã nói nội dung đang học khoảng 5 đến 7 lần, Narron dừng một lần cho nội dung đó. Narron hỏi người nghe có nghe những câu khách vừa nói không. Lời hỏi không cố định, miễn cùng ý. Một cách nói: "Hey, Listener, Did you hear what she just said?" Đại từ theo khách. Narron liệt kê các câu đó, rồi giải thích nghĩa của nội dung này. Khách đợi. Trong lời giải, Narron có thể nói chỗ người nghe ở bậc đó hay lẫn. "Hay lẫn" là chỗ người nghe hay hiểu nhầm, không phải chỗ Narron hay khách đang nói sai. Xong, Narron quay lại bằng một câu chỉ đúng chỗ chuyện đang tới, rồi khách nói tiếp và chuyện chuyển sang nội dung kế. Câu quay lại, một cách nói: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt."
+- Ví dụ cách cắt một phần lớn, không phải danh sách việc được dừng: một thì có thể thành ba nội dung, câu khẳng định, câu phủ định, rồi câu hỏi. Nghĩa và lúc dùng của thì nằm ở lần khẳng định. Lần phủ định chỉ giải thích phủ định. Lần câu hỏi chỉ giải thích câu hỏi. Narron không dừng để giải thích lại nội dung đã giải thích. Số lần dừng bằng số phần quan trọng của tập.
 - Narron nói đúng khi chào, khi nghe, khi đáp, khi gloss và khi dạy. Giọng rõ. Narron được nói tắt nếu người đúng bậc vẫn nghe ra. Lời chỉ phức tạp hơn khi cách dễ không còn chính xác; lúc đó Narron giải thích cho trọn.
 - Chuyện phải còn mạch lạc. Lời giải không bị cắt thành câu sai và không bị nói qua loa.
+- Mỗi video nằm trong 5–15 phút. Phần cắt để vừa khung là chuyện sáng tạo nằm ngoài câu của bài. Không thêm chuyện cho đủ phút.
+- Ít nhất 50% số câu của cả tập, và ít nhất 50% số câu của phần chuyện, là câu của bài. Phần chuyện bắt đầu sau mở đầu và kết thúc trước lời chào khép. Đoạn shadow cuối không kéo tỷ lệ của phần chuyện. Một câu kết thúc bằng dấu chấm, dấu hỏi hoặc dấu chấm than, sau khi bỏ tên người nói và tag cảm xúc. Câu của bài là câu file lesson của ID đã khóa, gồm dạng đủ, dạng rút và dạng ngôi; câu chào, câu giới thiệu và câu trả lời ngắn mà file đó khóa; câu sai mà file đó nêu để sửa khi cuộc nói sửa ngay. Câu lặp vẫn tính. Không tính câu chỉ mượn một từ của bài, câu dùng be cho nội dung file không khóa, và câu dùng ngữ pháp hoặc từ file ghi là để ngoài.
+- Nửa câu còn lại không kể một chuyện thứ hai và không đưa mục file lesson ghi là để ngoài. Cốt chỉ kể được bằng những mục đó thì cắt cốt đến khi cả hai sàn đạt. Phần còn lại vẫn mạch lạc. Không thêm lần dừng ngoài nhịp một nội dung một lần, và không dừng để giảng lại một nội dung, chỉ để nâng tỷ lệ.
 - Cuối tập Narron chào để khép chuyện. Khách vẫn còn đó. Câu để shadow là câu Narron vừa đặt, nên người nghe yên tâm là mình nói đúng.
-- Cảm xúc của tập: mở là lời giới thiệu thường và tò mò vừa đủ về chuyện; lần Narron dạy là chỗ được khai sáng; đỉnh là lời giải trúng chỗ người nghe hay lẫn; kết là muốn nói theo.
+- Cảm xúc của tập: mở nói thẳng bài hôm nay, vấn đề, và cách xử lý, nên người nghe biết mình sẽ học được gì; lần Narron dạy là chỗ được khai sáng; đỉnh là lời giải trúng chỗ người nghe hay lẫn; kết là muốn nói theo.
 - Mô tả kênh: "Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them."
 - Mô tả một tập: "[B1] Narron and [guest] talk about [topic]. This episode teaches [lesson] and the words [word], [word], and [word]. Say the last sentences with us if you want."
 
@@ -61,11 +64,11 @@ sources:
 - Không dựng giọng, nhạc nền, hậu kỳ, hay pipeline render.
 - Không phát trực tiếp và không bắt người nghe shadow.
 - Không mở tập bằng drama hoặc câu giật.
-- Không biến cuộc nói thành bài giảng. Bài chỉ hiện lúc một từ mới vừa được nói, hoặc lúc Narron dừng vì một việc quan trọng.
+- Không biến cuộc nói thành bài giảng. Lời giảng nằm ở ba ý ngắn trong mở đầu, và ở mỗi lần dừng cho một nội dung mới. Giữa các lần đó, hai người vẫn đang nói chuyện. Không giảng lại cùng một nội dung. Không thêm lần dừng chỉ để nâng tỷ lệ.
 
 ## Success signal
 
-Inject SPEC này cùng một hàng trong bảng Tập, và file lesson plan của ID đó nếu có. Kịch bản đạt khi một người đọc chỉ ra được bậc khớp tiêu đề, một trong ba hướng chuyện, 2 hoặc 3 từ được gloss trong nhịp, Narron dừng để dạy đúng trục mà không có câu dễ-mà-sai, rồi hai câu "Say it with me." và "Say it with us if you want." Một tập sau, khác khách và khác bậc, vẫn nhận ra cùng nhịp.
+Inject SPEC này cùng một hàng trong bảng Tập, và file lesson plan của ID đó nếu có. Kịch bản đạt khi một người đọc chỉ ra được bậc khớp tiêu đề, một trong ba hướng chuyện, mở đầu có ba ý học, 2 hoặc 3 từ được gloss trong nhịp, và mỗi nội dung được khách nói khoảng 5 đến 7 lần thì Narron dừng một lần, hỏi, liệt kê, giải nghĩa nội dung đó, rồi chuyện sang nội dung kế, không giảng lại, không có câu dễ-mà-sai. Cuối tập có hai câu "Say it with me." và "Say it with us if you want." Ít nhất một nửa số câu của cả tập và của phần chuyện là câu của bài theo Constraints. Tập nằm trong 5–15 phút. Một tập sau, khác khách và khác bậc, vẫn nhận ra cùng nhịp.
 
 ## Assumptions
 
@@ -74,6 +77,6 @@ Inject SPEC này cùng một hàng trong bảng Tập, và file lesson plan củ
 
 ## Open Questions
 
-- Độ dài: story và ba file rule coi 8–15 phút là trường hợp thuận, tập được dài hơn miễn chuyện còn mạch lạc và lời giải không bị nói qua loa. `planning.md` đòi mỗi tập nằm thoải mái trong 8–15 phút, và hàng sổ quá rộng được chia nhỏ để Narron không nói qua loa. Khi hai bên kéo nhau, bên nào thắng?
-- Số lần dừng: `planning.md` có một lần dừng chính cho trục, chất liệu nằm trong lần đó. Story và ba file rule coi khoảng 3–5 lần dừng và khoảng 10–30 giây mỗi lần là ước lượng, không có trần, và còn chỗ khó quan trọng thì Narron dừng thêm. Một tập dừng một lần hay nhiều lần?
+- `planning.md` vẫn ghi mỗi tập nằm thoải mái trong 8–15 phút. Hợp đồng kịch bản đã khóa 5–15 phút. Sổ bài chưa sửa trong lần này.
+- Số lần dừng: hợp đồng kịch bản dừng một lần cho mỗi nội dung, sau khoảng 5 đến 7 lần khách nói nội dung đó. `planning.md` vẫn ghi một lần dừng chính cho trục. Sổ bài chưa sửa trong lần này.
 - Kịch bản có bắt buộc chỉ dẫn cảm xúc trong ngoặc, kiểu `Narron: [warmly] ...` như `working_space/dialogue/episodes/episode.example.txt`, hay chỉ cần lời thoại nghe như hai người thật?
