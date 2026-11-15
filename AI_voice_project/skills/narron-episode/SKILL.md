@@ -26,7 +26,7 @@ Write three files:
 
 - `{project-root}/working_space/lesson_plan/beginning_to_c2/conversations/{ID}/scenario.md` in Vietnamese: the life, which of the three directions it is (the guest wants advice, Narron is learning from the guest, or the guest is confiding), where the glosses fall, the stop quoted in full, the shadow lines, and the YouTube description.
 - `{project-root}/working_space/lesson_plan/beginning_to_c2/conversations/{ID}/guest_into.md` in Vietnamese, for the voice: speaker key, name, gender, nationality, accent, age, pace, and emotion by beat. The speaker key matches the name at the start of their lines.
-- `{project-root}/working_space/dialogue/episodes/{ID}.txt` in English. One turn a line, `Name: [tag] words`. Lines starting with `#` are not spoken. Tags are delivery, as in `{project-root}/working_space/dialogue/episodes/episode.example.txt`.
+- `{project-root}/working_space/dialogue/episodes/{ID}.txt` in English. One turn a line, `Name: [tag] words`. Only spoken turns. No `#` lines, no title, no guest name, no description. This file is sent for voice editing, so anything that is not a spoken turn would travel with the job. Tags are delivery, as in `{project-root}/working_space/dialogue/episodes/episode.example.txt`.
 
 Spoken lines are English. Narron lives and works in the United States. He may mention the country, the kind of workplace, or being near home. He does not give a street, an apartment number, a postal code, a phone number, an email, or the name of the workplace.
 
@@ -42,7 +42,7 @@ Teach only forms the lesson locks. Do not teach what that file sets aside. Words
 
 At the end the guest is still there. Narron makes sentences that use the lesson's two or three words, says `Say it with me.`, the guest says them, then Narron says `Say it with us if you want.`
 
-The YouTube lines, filled in, go in the scenario and in a `#` line of the episode:
+The episode ID, the guest's name, and the YouTube lines, filled in, go only in the scenario. They do not go in the episode file:
 
 Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
 
