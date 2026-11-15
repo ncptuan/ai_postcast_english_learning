@@ -2,7 +2,7 @@
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại và trong `voices.json`: **Emilia**
+Speaker key trong thoại và trong `voices.json`: **Emilia**. Key đã có trong `working_space/dialogue/voices.json`.
 
 | Mục | Giá trị |
 | --- | --- |
@@ -24,13 +24,10 @@ Trước đây cô làm văn phòng ở Lyon. Chủ nhật cô nấu ăn. Cô b�
 | --- | --- | --- |
 | Chào, tuần đầu | Mệt, vẫn cười được | `[tired]` `[laughing]` |
 | Văn phòng, ngày thứ Ba | Thẳng, không diễn | `[serious]` `[tired]` |
-| Bố mẹ, sân bay, bữa trưa một mình | Buồn, có một tiếng thở | `[sad]` `[soft]` `[sigh]` |
-| Áo len, nắng, cà phê to | Cười | `[laughing]` `[smiling]` |
+| Bố mẹ, sân bay | Buồn | `[sad]` `[soft]` |
+| Áo khoác len, nắng, cà phê to | Cười | `[laughing]` `[smiling]` |
+| Bữa trưa một mình | Buồn, có một tiếng thở | `[sad]` `[sigh]` |
 | Tờ giấy viết lệch | Không chắc, rồi nhẹ | `[unsure]` `[relieved]` |
 | Cuối, câu shadow | Vững | `[steady]` |
 
 Không giả giọng bằng chính tả sai. Không cười vào câu cô viết lệch.
-
-## Voice
-
-Nữ, khoảng 30, giọng Anh của người Pháp. Thêm key `Emilia` vào `working_space/dialogue/voices.json`.
