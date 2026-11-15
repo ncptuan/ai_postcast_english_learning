@@ -30,7 +30,7 @@ Các hàng hội thoại ngắn, bài nói đã chuẩn bị, hội thoại chư
 
 | ID | Tập | Trục | Chất liệu trong cùng lần dừng | Chủ đề từ, mỗi tập 2–3 từ | Nghe hoặc viết trong chuyện | Đã tạo research chưa | Chi tiết |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| A1-01 | Gặp một người | to be, câu hỏi và phủ định | Câu hỏi, đại từ, chào, giới thiệu, thông tin cá nhân | Quốc tịch và đất nước | Nghe câu về bản thân, điền form | Rồi | [A1-01](../lesson_plan/beginning_to_c2/A1-01.md) |
+| A1-01 | Gặp một người | to be, câu hỏi và phủ định | Câu hỏi, đại từ, chào, giới thiệu, thông tin cá nhân | Quốc tịch và đất nước | Nghe câu về bản thân, điền form | Reviewed | [A1-01](../lesson_plan/beginning_to_c2/A1-01.md) |
 | A1-02 | Một ngày của tôi | Hiện tại đơn | Trạng từ tần suất, and, but, because | Sở thích | Câu rất ngắn về người | Rồi | [A1-02](../lesson_plan/beginning_to_c2/A1-02.md) |
 | A1-03 | Ngay lúc này | Hiện tại tiếp diễn | Động từ cơ bản đã biết | Động từ cơ bản | | Chưa | |
 | A1-04 | Nhà và gia đình | there is / there are | Sở hữu, tính từ thông dụng | Gia đình | | Chưa | |
