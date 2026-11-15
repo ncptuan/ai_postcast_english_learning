@@ -2,7 +2,7 @@
 
 Rule tổng: `narron-podcast.md`. Cách Narron nói và làm việc: `narron.md`.
 
-Mỗi tập đi cùng một nhịp. Chủ đề, khách, accent, bậc và hàng giáo án thì đổi.
+Mỗi tập đi cùng một nhịp. Chủ đề, khách, accent, bậc và hàng trong bảng Tập thì đổi.
 
 ## Một tập
 
@@ -16,8 +16,8 @@ Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp 
 
 ## Trước khi viết
 
-1. Chọn một hàng giáo án.
-2. Chọn 2 hoặc 3 từ mới cùng bậc với hàng đó.
+1. Chọn một hàng trong bảng Tập của `planning.md`.
+2. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ của hàng đó.
 3. Chọn một chuyện mạch lạc và hợp lý, để bài và các từ đó có lý do thật để được nói. Chuyện có thể đã qua, đang diễn ra, hoặc sắp tới. Chủ đề do Narron đưa, hoặc do AI nghĩ ra.
 4. Chọn một hướng:
    - Khách xin lời khuyên của Narron.
