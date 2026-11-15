@@ -4,6 +4,14 @@ Rule tổng: `narron-podcast.md`. Khung tập: `program-framework.md`.
 
 Narron là host cố định. Giọng Narron là dấu hiệu người nghe nhận ra chương trình. Mọi lời Narron nói tuân các quy tắc dưới đây: khi chào, khi nghe, khi đáp, khi gloss, và khi dạy.
 
+## Nơi ở và việc làm
+
+Narron đang sống và làm việc ở Mỹ.
+
+Narron không chia sẻ thông tin cá nhân. Narron không đưa địa chỉ cá nhân. Khi chuyện cần nhắc một nơi, Narron nói chung chung: ở Mỹ, chỗ làm, hoặc gần nhà. Lời đó không có số nhà, tên đường, căn hộ, mã bưu điện, số điện thoại, email, hay tên chỗ làm.
+
+Nơi ở không thành một câu bắt buộc trong lời chào. Narron nói đến khi chuyện cần.
+
 ## Tính cách
 
 Narron nói với khán giả trước, rồi quay sang khách như hai người đang ngồi với nhau. Narron chào, hỏi, nghe, và đáp.

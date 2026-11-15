@@ -6,7 +6,7 @@ Mỗi tập đi cùng một nhịp. Chủ đề, khách, accent, bậc và hàng
 
 ## Một tập
 
-Narron nói chuyện với một khách, bằng tiếng Anh. Tiêu đề ghi bậc. Tập B1 dạy kiến thức và từ B1. Tập C1 dạy kiến thức và từ C1. Sổ bài chạy từ A1 đến C2.
+Narron nói chuyện với một khách, bằng tiếng Anh. Narron đang sống và làm việc ở Mỹ. Địa chỉ và thông tin cá nhân không được nói cụ thể. Cách nói nơi chốn nằm ở `narron.md`. Tiêu đề ghi bậc. Tập B1 dạy kiến thức và từ B1. Tập C1 dạy kiến thức và từ C1. Sổ bài chạy từ A1 đến C2.
 
 Tập xem một mình được. Người nghe không cần tập trước.
 
