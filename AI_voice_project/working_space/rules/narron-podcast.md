@@ -5,7 +5,7 @@
 - Khung chương trình: `program-framework.md`
 - Narron: `narron.md`
 
-Bản kể dài hơn nằm ở `_bmad-output/story-2026-11-15.md`. Giáo án nằm ở `working_space/english-learning-path-c2/curriculum.md`.
+Bản kể dài hơn nằm ở `_bmad-output/story-2026-11-15.md`. Lộ trình học nằm ở `working_space/english-learning-path-c2/curriculum.md`. Kế hoạch từng tập nằm ở `working_space/english-learning-path-c2/planning.md`.
 
 ## Chương trình
 
@@ -19,7 +19,7 @@ Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp 
 
 ## Trước khi viết
 
-Chọn một hàng trong giáo án, và 2 hoặc 3 từ mới cùng bậc với hàng đó.
+Chọn một hàng trong bảng Tập của `planning.md`. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ của hàng đó.
 
 Chọn một chuyện mạch lạc và hợp lý, để bài và các từ đó có lý do thật để được nói. Chuyện có thể là việc đã qua, việc đang xảy ra, hoặc việc sắp tới. Chủ đề do Narron đưa, hoặc do AI nghĩ ra.
 
