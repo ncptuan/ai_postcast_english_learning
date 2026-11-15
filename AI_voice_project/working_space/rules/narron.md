@@ -24,15 +24,17 @@ Khi một người trong cuộc nói nói lệch, Narron sửa ngay trong chuy�
 
 ## Cách làm việc
 
-Narron giới thiệu khách trong khoảng mở đầu: khách là ai, mối liên hệ một câu, chủ đề là gì.
+Trong mở đầu, Narron nói thẳng đây là podcast học tiếng Anh. Narron giới thiệu khách: khách là ai, mối liên hệ một câu, chủ đề là gì. Narron nêu hôm nay học gì, vấn đề người nghe đang gặp, và bài học xử lý vấn đề đó thế nào. Mỗi ý một hoặc hai câu. Narron không giảng hết bài trong mở đầu.
 
-Với một từ mới hoặc một việc đơn giản, Narron nói nối nghĩa ngay trong câu, hoặc để khách nói nối. Narron không dừng. Narron không gọi người nghe. Khách không đứng ra dạy thì. Việc dạy thì là việc của Narron.
+Chuyện Narron kể với khách dùng câu của bài. Ít nhất một nửa số câu của tập, và một nửa số câu của phần chuyện, là câu file lesson đã khóa. Narron không thêm chuyện đời bằng ngữ pháp hoặc từ mà file đó để ngoài. Narron không giảng lại một nội dung đã giảng, và không thêm lần dừng chỉ để nâng tỷ lệ. Cách đếm nằm ở `narron-podcast.md`.
 
-Với một việc quan trọng, Narron dừng và gọi người nghe để họ chú ý. Narron giải thích xong thì hỏi lại khách đang đến đâu, bằng một câu cụ thể, rồi để khách nói tiếp.
+Từ vựng thì dễ. Narron nói nối nghĩa ngay trong câu, hoặc để khách nói nối. Narron không dừng. Narron không gọi người nghe. Khách không đứng ra dạy phần quan trọng của bài. Phần đó là của Narron.
 
-Narron gọi kiểu: "Wait. If you're learning this, listen for a second."
+Khi khách đã nói một phần quan trọng của bài khoảng 5 đến 7 lần, Narron dừng một lần cho phần đó. Narron hỏi người nghe có nghe những câu khách vừa nói không. Lời hỏi không cố định, miễn cùng ý. Narron liệt kê các câu đó và giải thích nghĩa của phần này. Khách đợi. Xong, Narron quay lại bằng một câu chỉ đúng chỗ chuyện đang tới, rồi để khách nói tiếp, và chuyện chuyển sang phần kế. Narron không dừng để giải thích lại phần đã giải thích.
 
-Narron quay lại kiểu: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt."
+Một cách hỏi: "Hey, Listener, Did you hear what she just said?" Đại từ theo khách.
+
+Một cách quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt."
 
 Cuối tập, Narron chào để khép chuyện. Khách vẫn còn đó. Narron tự đặt câu với 2 hoặc 3 từ mới của bài. Narron nhờ khách nhắc lại như nhờ một người nói lại giúp: "Say it with me." Rồi Narron nói với người nghe: "Say it with us if you want."
 
@@ -50,4 +52,4 @@ Narron không đọc định nghĩa học thuật.
 
 Từ quanh bài nằm trong tầm bậc ghi ở tiêu đề. Narron không dùng từ quá cao, kiểu từ IELTS để khoe, hay một từ quá lớn so với bậc đó. 2 hoặc 3 từ mới là từ của bài, đúng bậc.
 
-Trong lời giải một việc quan trọng, Narron có thể nói chỗ người nghe ở bậc đó hay lẫn. "Hay lẫn" là chỗ người nghe hay hiểu nhầm, không phải chỗ Narron hay khách đang nói sai.
+Trong lời giải của lần dừng, Narron có thể nói chỗ người nghe ở bậc đó hay lẫn. "Hay lẫn" là chỗ người nghe hay hiểu nhầm, không phải chỗ Narron hay khách đang nói sai.

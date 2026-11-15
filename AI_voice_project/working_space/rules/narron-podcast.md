@@ -21,7 +21,7 @@ Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp 
 
 Chọn một hàng trong bảng Tập của `planning.md`. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ của hàng đó.
 
-Chọn một chuyện mạch lạc và hợp lý, để bài và các từ đó có lý do thật để được nói. Chuyện có thể là việc đã qua, việc đang xảy ra, hoặc việc sắp tới. Chủ đề do Narron đưa, hoặc do AI nghĩ ra.
+Chọn một chuyện mạch lạc và hợp lý, để bài và các từ đó có lý do thật để được nói. Chuyện kể được bằng câu của bài. Chuyện có thể là việc đã qua, việc đang xảy ra, hoặc việc sắp tới. Chủ đề do Narron đưa, hoặc do AI nghĩ ra.
 
 Hướng chuyện là một trong ba:
 
@@ -33,11 +33,11 @@ Chuyện được vui. Chuyện cũng được buồn.
 
 ## Mở đầu
 
-Dài khoảng 30 giây. Nhiều nhất 1 phút.
+Dài khoảng 30 giây. Nhiều nhất 1 phút. Trần 1 phút là đủ cho cả ba ý học. Không nới mở đầu.
 
-Narron chào khán giả, chào khách, nói khách là ai, mối liên hệ một câu, và chủ đề. Khách chào lại. Giới thiệu bình thường. Không mở bằng drama, không để lửng một câu cho giật.
+Narron nói thẳng đây là podcast học tiếng Anh. Narron chào khán giả, chào khách, nói khách là ai, mối liên hệ một câu, và chủ đề. Rồi Narron nêu hôm nay học gì, vấn đề người nghe đang gặp, và bài học xử lý vấn đề đó thế nào. Mỗi ý một hoặc hai câu. Phần giải nghĩa đầy đủ để ở lần dừng, không giảng hết trong mở đầu. Khách chào lại. Không mở bằng drama, không để lửng một câu cho giật.
 
-Ví dụ lời chào kênh: "Welcome back to Narron podcast."
+Ví dụ lời chào kênh: "Welcome back to Narron podcast. This is a podcast for learning English."
 
 ## Cuộc nói
 
@@ -45,25 +45,27 @@ Hai người nói như đang ngồi với nhau. Nhịp, ngắt, cười và đá
 
 Narron và khách nói đúng tiếng Anh trong cuộc nói. Nếu một trong hai người nói lệch, họ sửa với nhau ngay trong chuyện. Chỗ đó không thành một lần dừng để dạy.
 
-### Từ mới và việc đơn giản
+### Từ vựng
 
-Gloss ngay trong nhịp nói, bằng một mệnh đề tiếng Anh đời thường. Narron hoặc khách đều có thể gloss. Rồi kể tiếp. Không gọi người nghe. Không dừng.
+Từ vựng thì dễ. Narron hoặc khách nói nối nghĩa của từ ngay trong nhịp, bằng một mệnh đề tiếng Anh đời thường. Rồi kể tiếp. Không gọi người nghe. Không dừng.
 
-Khách được gloss một từ mình vừa nói. Khách không dạy thì.
+Khách được nói nối một từ mình vừa nói. Khách không đứng ra dạy phần quan trọng của bài.
 
 Ví dụ: "I'm planning to explore Canada. Explore, you know, walk around a new place and get to know it."
 
-### Việc quan trọng
+### Lần dừng
 
-Narron dừng lại và gọi người nghe, để họ chú ý. Narron giải thích cho đúng. Trong lời giải, Narron có thể nói chỗ người nghe ở bậc đó hay lẫn. Hết lời giải, Narron quay lại khách bằng một câu cụ thể, rồi khách nói tiếp.
+Một nội dung là một phần quan trọng của bài hôm đó, lấy từ file lesson của tập. Từ vựng không nằm trong các phần này.
 
-Ví dụ gọi: "Wait. If you're learning this, listen for a second."
+Khi khách đã nói nội dung đang học khoảng 5 đến 7 lần, Narron dừng một lần cho nội dung đó. Narron hỏi người nghe có nghe những câu khách vừa nói không. Lời hỏi không cố định, miễn cùng ý. Narron liệt kê các câu đó. Narron giải thích nghĩa của nội dung này. Khách đợi. Trong lời giải, Narron có thể nói chỗ người nghe ở bậc đó hay lẫn. Xong, Narron quay lại chuyện bằng một câu chỉ đúng chỗ đang tới, rồi khách nói tiếp, và chuyện chuyển sang nội dung kế.
 
-Ví dụ quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt."
+Một cách hỏi: "Hey, Listener, Did you hear what she just said?" Đại từ theo khách.
 
-Khi bài là một thì, lời giải thường đi qua câu khẳng định, câu phủ định và câu hỏi. Nghĩa của thì và lúc nào dùng nằm ở phần khẳng định. Đó là cách dạy thì, không phải số lần dừng tối đa của cả tập.
+Một cách quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt."
 
-Trong chuyện còn chỗ khó quan trọng khác thì Narron vẫn dừng thêm.
+Ví dụ cách cắt một phần lớn, không phải danh sách việc được dừng: một thì có thể thành ba nội dung, câu khẳng định, câu phủ định, rồi câu hỏi. Nghĩa và lúc dùng của thì nằm ở lần khẳng định. Lần phủ định chỉ giải thích phủ định. Lần câu hỏi chỉ giải thích câu hỏi.
+
+Narron không dừng để giải thích lại nội dung đã giải thích. Số lần dừng bằng số phần quan trọng của tập. Không thêm lần dừng ngoài nhịp này chỉ để nâng tỷ lệ.
 
 ## Mục Narron
 
@@ -77,15 +79,29 @@ Giọng Narron rõ ràng, dễ nghe. Narron có thể nói tắt, với điều 
 
 Từ quanh bài nằm trong tầm bậc ghi ở tiêu đề. Narron không dùng từ quá cao, kiểu từ IELTS để khoe, hay một từ quá lớn so với bậc đó. 2 hoặc 3 từ mới là các từ của bài, đúng bậc.
 
+## Câu của bài
+
+Ít nhất 50% số câu của cả tập là câu của bài. Ít nhất 50% số câu của phần chuyện cũng vậy. Phần chuyện bắt đầu sau mở đầu và kết thúc trước lời chào khép. Đoạn shadow cuối không được kéo tỷ lệ của phần chuyện.
+
+Một câu là một đoạn kết thúc bằng dấu chấm, dấu hỏi hoặc dấu chấm than. Bỏ tên người nói và tag cảm xúc.
+
+Câu của bài là câu file lesson của ID đã khóa. Gồm dạng đủ, dạng rút và dạng ngôi trong bảng của bài. Gồm câu chào, câu giới thiệu và câu trả lời ngắn mà file đó khóa. Gồm câu sai mà file đó nêu để sửa, khi cuộc nói sửa ngay. Câu lặp vẫn tính.
+
+Không tính câu chỉ mượn một từ của bài. Không tính câu dùng be cho nội dung file không khóa. Không tính câu dùng ngữ pháp hoặc từ mà file ghi là để ngoài tập.
+
+Nửa câu còn lại không kể một chuyện thứ hai. Nửa đó không đưa thì, cấu trúc hay từ mà file lesson ghi là để ngoài. Nếu cốt chỉ kể được bằng những thứ đó, cắt cốt đến khi cả hai sàn đạt. Phần còn lại vẫn mạch lạc.
+
+Không thêm lần dừng ngoài nhịp một nội dung một lần, và không dừng để giảng lại một nội dung, chỉ để nâng tỷ lệ.
+
 ## Độ dài
 
-8–15 phút là trường hợp thuận, không phải ràng buộc. Tập được dài hơn.
+Mỗi video nằm trong 5–15 phút. Đây là khung.
 
-Chuyện phải mạch lạc và hợp lý. Không cắt chuyện chỉ để tập ngắn lại, nếu cắt xong chuyện hết hợp lý.
+Phần cắt để vừa khung, và để đạt sàn câu của bài, là chuyện sáng tạo nằm ngoài câu của bài. Phần còn lại vẫn mạch lạc. Không thêm chuyện cho đủ phút.
 
 Lời giải không bị cắt thành câu sai, và không bị nói qua loa.
 
-Khoảng 10–30 giây cho một lần dừng, và khoảng 3–5 lần dừng trong một tập, đều là ước lượng. Không có số lần dừng tối đa bắt buộc. Không có chỉ tiêu phải chạm đủ số lần.
+Khoảng 10–30 giây cho một lần dừng là ước lượng. Liệt kê và giải nghĩa được dài hơn, và không nói qua loa. Số lần dừng bằng số nội dung của tập, mỗi nội dung một lần. Không có chỉ tiêu phải chạm đủ một số lần cho trước.
 
 ## Cuối tập
 
