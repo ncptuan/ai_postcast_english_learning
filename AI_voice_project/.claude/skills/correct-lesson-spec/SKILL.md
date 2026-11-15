@@ -15,6 +15,11 @@ Default: edit the file. If the user said to review only, report the defects and 
 
 This skill corrects an existing spec. It does not start a lesson from an ID, and it does not stop because the file already exists.
 
+## Resolution rules
+
+- `{skill-root}` is this skill's installed directory.
+- `{project-root}` is the project working directory.
+
 ## The file you are given
 
 The input is the markdown path in the message. If none is named, ask for the path and stop.
@@ -41,3 +46,11 @@ When the research profile repeats a sentence you have shown to be false, correct
 Do not restructure the file for length or scanability. Move or retitle a passage only when that is what stops a false lock.
 
 After editing, re-read the sentences you changed. A fix that leaves the old claim anywhere the file still points is not done.
+
+## Mark the planning row
+
+When the review is finished, mark that lesson and no other. A review-only run marks the row too. Do not edit `planning.md` yourself.
+
+Run `uv run {skill-root}/scripts/mark_reviewed.py --spec <path> --project-root {project-root}`.
+
+The script writes `Reviewed` in cột `Đã tạo research chưa` of the one row whose ID cell equals the spec filename. The file's first heading must contain that same ID. If the filename is not an ID, the heading differs, or the ID is missing or repeated, the script writes nothing. Report its JSON. Do not repair a refusal by editing the table.
