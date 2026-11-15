@@ -1,8 +1,38 @@
 # English learning path to C2
 
-Mỗi bảng là một nhóm nội dung. Cột **Độ khó** là bậc CEFR lúc bắt đầu học mục đó. Làm từ **A1** trở lên. Khi đã có file bài giảng, đổi **Chưa** thành **Rồi**.
+File này cho người viết bài. Mỗi bảng là một nhóm nội dung. Cột **Độ khó** là bậc CEFR lúc bắt đầu học mục đó. Khi đã có file bài giảng, đổi **Chưa** thành **Rồi**.
+
+Người đã làm được việc của một bậc thì bắt đầu tại bậc đó, rồi học nốt các hàng còn thiếu của bậc đó và của các bậc dưới. Không học lại mọi hàng A1 cho đủ.
 
 Bậc trên gồm các mục của bậc dưới. C2 không có thêm một danh sách ngữ pháp riêng.
+
+## Cách học một bậc
+
+Trong một bậc, lấy mọi hàng có cùng độ khó từ mọi bảng. Nghe, nói, đọc, viết, ngữ pháp và từ đi cùng lúc.
+
+Cột **Đã tạo research chưa** chỉ nghĩa là đã có file bài giảng. Người học chưa cần thuần thục một mục ngữ pháp ngay tại bậc nó xuất hiện.
+
+Một bậc xong khi làm được các việc ở bảng Giao tiếp, Nghe và đọc, và Viết của bậc đó, bằng ngữ pháp và từ của bậc đó. Chuẩn lời nói là người nghe hiểu được, theo North và Piccardo 2019, một nguồn. Câu chữ từng bậc chưa có, nên chưa dùng câu này để chấm một bậc là xong.
+
+Ba bảng Giao tiếp, Nghe và đọc, Viết là việc người học làm được. Các bảng ngữ pháp, từ vựng, collocation và Practice là chất liệu. Một bài học ghép chất liệu với một việc cùng bậc. Nếu việc cùng bậc không dùng chất liệu đó, gắn với việc của bậc dưới còn cần nó. Thì kể chuyện ở B2 gắn với kể chuyện ở B1. Hàng chỉ có một từ, như very hay subsequently, không đứng thành một bài riêng. File research của một việc mô tả việc đó và phần tiếng cần để làm, không viết bài chỉ giải thích can-do.
+
+## Thứ tự viết bài
+
+Số hàng không phải khối lượng việc. A1–B2 nhiều hàng vì danh mục liệt kê cấu trúc. C1–C2 ít hàng vì việc là dùng lại chất liệu đã có cho sắc thái, thành ngữ và collocation. Thời gian viết bài ở C1–C2 không ngắn hơn A1–B2.
+
+Viết theo một bậc: việc của bậc đó trước, chất liệu gắn vào việc. Không viết lần lượt từ đầu bảng Tenses đến cuối bảng Practice.
+
+«Bậc trên gồm các mục của bậc dưới» nghĩa là người học vẫn làm được việc của bậc dưới. Mỗi bài không nhắc lại mọi hàng bậc dưới.
+
+Hàng đã dạy được dùng lại trong bài của bậc sau, bên trong việc của bậc sau. Không mở bài ôn riêng, trừ hàng đã mang tên ôn.
+
+Mục Chưa thành hàng không chặn các hàng đã có. Ô **Rồi** của bậc dưới không chặn viết bài ở bậc trên.
+
+## Đích C2
+
+C2 là hiểu gần như mọi thứ nghe hoặc đọc, tóm tắt nhiều nguồn, nói trôi và tách được sắc thái nghĩa. C2 không phải trình độ người bản ngữ. Giọng có thể còn, miễn người nghe hiểu.
+
+Độ tin của đích C2 và của việc không có menu ngữ pháp C2 là cao đối với câu CEFR và Core Inventory, trung bình đối với sổ tay C2. Thể loại nói và viết theo Companion Volume 2020, một nguồn, chưa mở lại toàn bộ PDF. Phụ tố và việc lấy nghĩa thường gặp ở A1–A2 theo bài English Profile 2010, một nguồn.
 
 ## Tenses
 
@@ -32,6 +62,8 @@ Bậc trên gồm các mục của bậc dưới. C2 không có thêm một danh
 | Ôn các thì tương lai | C1 | Chưa |
 | Thì kể chuyện, kể cả bị động | C1 | Chưa |
 
+Hàng «Câu hỏi» ở bảng Grammar, bậc A1, gồm câu hỏi wh ở hiện tại. Hàng «Câu hỏi wh ở quá khứ» chỉ thêm thì quá khứ.
+
 ## Modals
 
 | Tiêu đề | Độ khó | Đã tạo research chưa |
@@ -48,6 +80,8 @@ Bậc trên gồm các mục của bậc dưới. C2 không có thêm một danh
 | Động từ khuyết thiếu khi suy đoán | B2 | Chưa |
 | Động từ khuyết thiếu ở quá khứ | C1 | Chưa |
 
+«should have / might have» là nhận xét về việc đã xảy ra. «can't have, needn't have» và hàng suy đoán là suy đoán. Hàng «Động từ khuyết thiếu ở quá khứ» ở C1 là độ tinh của các hàng trước, không dạy lại từ đầu.
+
 ## Conditionals
 
 | Tiêu đề | Độ khó | Đã tạo research chưa |
@@ -60,7 +94,7 @@ Bậc trên gồm các mục của bậc dưới. C2 không có thêm một danh
 | wish / if only cho nuối tiếc | C1 | Chưa |
 | Câu điều kiện hỗn hợp ở quá khứ, hiện tại và tương lai | C1 | Chưa |
 
-Câu điều kiện loại 3 nằm ở B1 trong danh mục dạy. Sổ tay B1 Preliminary 2024 dừng ở loại 2.
+Câu điều kiện loại 3 nằm ở B1 trong danh mục dạy. Sổ tay B1 Preliminary 2024 dừng ở loại 2. Dạy loại 3 ở B1, như Core Inventory. Trong file research ghi là sổ tay Preliminary chưa nêu loại 3. Chưa dời hàng cho đến khi mở lại sổ tay.
 
 ## Grammar
 
@@ -88,6 +122,7 @@ Câu điều kiện loại 3 nằm ở B1 trong danh mục dạy. Sổ tay B1 Pr
 | Cụm động từ thông dụng (phrasal verbs) | A2 | Chưa |
 | Sở hữu ’s và s’ | A2 | Chưa |
 | Cụm giới từ nơi chốn, thời gian, chuyển động | A2 | Chưa |
+| Cụm trạng từ chỉ thời gian, nơi chốn, tần suất, và trật tự từ | A2 | Chưa |
 | Từ nối thứ tự khi kể quá khứ | A2 | Chưa |
 | too / enough | B1 | Chưa |
 | Câu hỏi đuôi phức (question tags) | B1 | Chưa |
@@ -106,9 +141,8 @@ Câu điều kiện loại 3 nằm ở B1 trong danh mục dạy. Sổ tay B1 Pr
 | Cụm động từ dạng tách | C1 | Chưa |
 | Từ nối logic | C1 | Chưa |
 | Cụm đánh dấu bài nói và bài viết | C1 | Chưa |
-| Trạng từ mức độ và mệnh đề giới hạn ý | C2 | Chưa |
 
-Câu bị động đơn được dạy ở B1. Sổ tay A2 Key 2024 đã liệt kê bị động thì hiện tại đơn và quá khứ đơn.
+Câu bị động đơn được dạy ở B1. Sổ tay A2 Key 2024 đã liệt kê bị động thì hiện tại đơn và quá khứ đơn. Dạy bị động đơn ở B1. Trong file research ghi sổ tay A2 Key đã liệt kê bị động hiện tại đơn và quá khứ đơn. Chưa dời hàng cho đến khi mở lại sổ tay.
 
 ## Communication
 
@@ -170,6 +204,8 @@ Câu bị động đơn được dạy ở B1. Sổ tay A2 Key 2024 đã liệt 
 
 ## Listening and reading
 
+Hàng «Ý chính của tin nhắn và thông báo ngắn» gồm cả nghe và đọc. File research có hai phần, chỉ đổi **Rồi** khi cả hai có. Nghe nhiều và đọc nhiều ở Practice phục vụ các việc trong bảng này, không thay các việc đó.
+
 | Tiêu đề | Độ khó | Đã tạo research chưa |
 | --- | --- | --- |
 | Từ và câu về bản thân, người nói chậm và rõ | A1 | Chưa |
@@ -227,6 +263,7 @@ Câu bị động đơn được dạy ở B1. Sổ tay A2 Key 2024 đã liệt 
 | Động từ cơ bản | A1 | Chưa |
 | Sở thích | A1 | Chưa |
 | Ngày lễ | A1 | Chưa |
+| Giải trí | A1 | Chưa |
 | Mua sắm | A1 | Chưa |
 | Công việc | A1 | Chưa |
 | Tính từ tính cách, mô tả, cảm xúc | A2 | Chưa |
@@ -236,9 +273,16 @@ Câu bị động đơn được dạy ở B1. Sổ tay A2 Key 2024 đã liệt 
 | Phim | B1 | Chưa |
 | Báo và truyền thông | B1 | Chưa |
 | Tin tức và đời sống | B1 | Chưa |
+| Phụ tố và họ từ | B1 | Chưa |
 | Nghệ thuật | B2 | Chưa |
 | Tiến bộ khoa học | C1 | Chưa |
 | Ngôn ngữ kỹ thuật và pháp lý | C1 | Chưa |
+
+English Profile nêu phụ tố và họ từ là trọng tâm từ bậc B trở lên, không khóa một bậc. B1 trong bảng là bậc bắt đầu.
+
+Mỗi hàng là một chủ đề, chưa phải danh sách từ. Chưa có chỉ tiêu số từ từng bậc. Bài ở A1–A2 lấy nghĩa thường gặp và cụm cố định. Từ bậc B trở đi mới thêm nghĩa khác, cụm và collocation.
+
+«Đồ trong thị trấn và cửa hàng» là chỗ và đồ. «Mua sắm» là việc mua. Phụ tố và họ từ không phải một chủ đề: từ B1 trở đi, khi dạy một từ thì chỉ ra họ từ của nó.
 
 ## Collocation
 
@@ -254,9 +298,13 @@ Câu bị động đơn được dạy ở B1. Sổ tay A2 Key 2024 đã liệt 
 | Thành ngữ và cách nói đời thường, có ý hàm ẩn | C2 | Chưa |
 | Collocation và từ ở vùng nghĩa hẹp | C2 | Chưa |
 
+Hàng «Collocation» không phải một danh sách chung. Gắn collocation vào chủ đề từ của cùng bậc. False friends cần một cặp ngôn ngữ của chính bài học. Nghiên cứu có tiêu đề này ở C1, không có danh sách. Không viết một danh sách phổ quát, và file này chưa chốt cặp Anh–Việt.
+
 ## Practice
 
-Làm với tiếng đúng tầm mình đang có. Độ khó là bậc có thể bắt đầu.
+Làm với tiếng đúng tầm mình đang có. Độ khó là bậc có thể bắt đầu. Mỗi cách luyện dùng tiếp ở mọi bậc sau, với tiếng đúng tầm bậc đang học. Từ C1 trở đi, các cách này phục vụ sắc thái, thành ngữ và collocation.
+
+«Đọc nhiều, khoảng 2% từ lạ» theo Nation, một nguồn; chưa có nguồn thứ hai cho con số 2%. Hàng «Đọc sách dễ hơn mức hiện tại» không có trong nghiên cứu 15/11/2026. Giữ hàng để không mất chỗ, chưa coi là việc bắt buộc. Shadowing lấy từ một blog chưa mở đủ, độ tin thấp; không chặn các cách luyện khác. Trao đổi ngôn ngữ cần người thật. Khi không có người, dùng tự ghi âm và shadowing.
 
 | Tiêu đề | Độ khó | Đã tạo research chưa |
 | --- | --- | --- |
@@ -270,3 +318,12 @@ Làm với tiếng đúng tầm mình đang có. Độ khó là bậc có thể 
 | Nghe một đoạn ngắn, chép lại, rồi nhắc lại | A2 | Chưa |
 | Tập các âm dễ lẫn | A2 | Chưa |
 | Shadowing | A2 | Chưa |
+
+## Chưa thành hàng
+
+Những mục đã thấy tên nhưng chưa có mô tả từng bậc, nên chưa thành hàng:
+
+- Mediation và tương tác trực tuyến. Companion Volume 2020 thêm hai mảng này. Lượt nghiên cứu 15/11/2026 chưa lấy câu chữ từng bậc.
+- Thang phát âm từng bậc. Ba mặt là kiểm soát chung, phát âm âm, và ngữ điệu. Chuẩn là người nghe hiểu. Câu chữ từng bậc chưa lấy được. Trước mắt, luyện âm nằm ở hàng âm dễ lẫn.
+- `ought to`, `used to`, bị động với động từ khuyết thiếu, causative `have/get`. Có trong sổ tay B1 Preliminary, không có trong Core Inventory. English Grammar Profile chưa mở. Chưa thành hàng cho đến khi đối chiếu xong. Bài «Kể việc đã qua» nên đối chiếu sổ tay B1 Preliminary. Sổ tay chưa được mở lại, nên các mục này chưa thành hàng và chưa phải điều kiện để coi bảng thì là đủ. Chỗ lệch bị động A2 và điều kiện loại 3 vẫn nằm ở ghi chú các bảng Grammar và Conditionals.
+- Trạng từ mức độ và mệnh đề giới hạn ý. Từng nằm ở bảng Grammar bậc C2 nhưng không có trong nghiên cứu 15/11/2026. C2 không có menu ngữ pháp. Chưa thành hàng.
