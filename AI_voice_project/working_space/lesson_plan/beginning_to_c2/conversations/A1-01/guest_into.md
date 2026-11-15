@@ -20,14 +20,20 @@ Trước đây cô làm văn phòng ở Lyon. Chủ nhật cô nấu ăn. Cô b�
 
 ## Cảm xúc
 
+Ba lần Narron dừng, Emilia im và đợi. Không nói chen vào lời giải.
+
 | Lúc | Cảm xúc | Tag |
 | --- | --- | --- |
-| Chào, tuần đầu | Mệt, vẫn cười được | `[tired]` `[laughing]` |
-| Văn phòng, ngày thứ Ba | Thẳng, không diễn | `[serious]` `[tired]` |
-| Bố mẹ, sân bay | Buồn | `[sad]` `[soft]` |
-| Áo khoác len, nắng, cà phê to | Cười | `[laughing]` `[smiling]` |
-| Bữa trưa một mình | Buồn, có một tiếng thở | `[sad]` `[sigh]` |
-| Tờ giấy viết lệch | Không chắc, rồi nhẹ | `[unsure]` `[relieved]` |
-| Cuối, câu shadow | Vững | `[steady]` |
+| Chào người nghe | Ấm | `[warmly]` |
+| Nhà, Pháp, bố mẹ | Mềm, vững | `[soft]` `[steady]` |
+| Văn phòng, ngày thứ Ba | Mệt, thẳng | `[tired]` `[serious]` |
+| Vé, mẹ, sân bay | Khẽ, buồn | `[quiet]` `[sad]` `[soft]` |
+| Áo khoác, cà phê | Cười | `[laughing]` `[smiling]` |
+| Chủ nhật một mình, lạc, tủ lạnh | Buồn | `[sad]` |
+| Người quanh quán | Cười, vững | `[smiling]` `[laughing]` `[steady]` |
+| Bánh cháy, Sam, Emily | Cười, vui | `[laughing]` `[smiling]` `[pleased]` |
+| Tờ giấy viết lệch | Không chắc, vững, rồi nhẹ | `[unsure]` `[steady]` `[relieved]` |
+| Câu hỏi trên tờ giấy | Tò mò, cười | `[curious]` `[smiling]` `[laughing]` |
+| Mùa xuân, câu shadow | Ấm, vững | `[smiling]` `[warmly]` `[steady]` |
 
 Không giả giọng bằng chính tả sai. Không cười vào câu cô viết lệch.

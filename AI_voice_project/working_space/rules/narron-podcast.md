@@ -43,6 +43,12 @@ Ví dụ lời chào kênh: "Welcome back to Narron podcast. This is a podcast f
 
 Hai người nói như đang ngồi với nhau. Nhịp, ngắt, cười và đáp lại giống người thật.
 
+Khoảng 5 đến 7 lần là số lần khách nói nội dung đó vì việc đang kể cần câu đó, không phải số ô trong bảng của bài phải đọc cho đủ. Khách không đi lần lượt từng người để chưng đủ ngôi. "You're not French." rồi "He's not French." rồi "She's not French." là bảng, dù từng câu đều đúng. Một nhóm người là một câu. Một người có mặt trong chuyện được một câu khi việc của người đó cần câu đó. Ngôi hoặc dạng mà chuyện không tới thì để ngoài.
+
+Giấy tờ, form, hoặc một danh sách câu hỏi nằm trong chuyện: Narron đọc và hỏi, khách trả lời. Khách không đọc một câu hỏi rồi tự trả lời trong cùng một hơi. Sau đó khách được hỏi lại Narron, từng câu, và đợi Narron trả lời. Những câu khách hỏi vẫn tính vào khoảng 5 đến 7 lần của nội dung câu hỏi.
+
+Sàn một nửa số câu, và khoảng 5 đến 7 lần, không được đạt bằng cách xếp bảng. Nếu xếp bảng mới đủ số, bỏ dạng chuyện không tới và giữ dạng chuyện thực sự nói. Một câu không ai nói trong việc đang kể, chỉ để lấp một ô, là hỏng. Đời là lý do câu được nói.
+
 Narron và khách nói đúng tiếng Anh trong cuộc nói. Nếu một trong hai người nói lệch, họ sửa với nhau ngay trong chuyện. Chỗ đó không thành một lần dừng để dạy.
 
 ### Từ vựng
@@ -61,7 +67,7 @@ Khi khách đã nói nội dung đang học khoảng 5 đến 7 lần, Narron d�
 
 Một cách hỏi: "Hey, Listener, Did you hear what she just said?" Đại từ theo khách.
 
-Một cách quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt."
+Một cách quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt." Câu đó trỏ việc khách nói ngay sau. Việc kế là mẹ thì câu quay lại là mẹ, không gọi một tờ giấy câu kế đã rời. Lần dừng liệt kê đúng những câu khách vừa nói, không đọc nốt các ô còn lại của bảng.
 
 Ví dụ cách cắt một phần lớn, không phải danh sách việc được dừng: một thì có thể thành ba nội dung, câu khẳng định, câu phủ định, rồi câu hỏi. Nghĩa và lúc dùng của thì nằm ở lần khẳng định. Lần phủ định chỉ giải thích phủ định. Lần câu hỏi chỉ giải thích câu hỏi.
 
