@@ -37,7 +37,7 @@ Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp 
 
 Ví dụ, không phải danh sách việc được dừng: một thì có thể thành ba nội dung, khẳng định, phủ định, rồi câu hỏi. Nghĩa và lúc dùng nằm ở lần khẳng định. Số lần dừng bằng số phần quan trọng của tập. Không thêm lần dừng ngoài nhịp này chỉ để nâng tỷ lệ.
 
-**Cuối.** Narron chào để khép chuyện. Khách còn đó. Narron đặt câu với đúng 2 hoặc 3 từ mới. "Say it with me." Rồi "Say it with us if you want." Người nghe làm theo hoặc không. Tập hết.
+**Cuối.** Thứ tự: chào khép chuyện, shadow, rồi lời kết với khán giả. Narron chào để khép chuyện. Khách còn đó đến hết lời chào tạm biệt. Narron đặt câu với đúng 2 hoặc 3 từ mới. "Say it with me." Rồi "Say it with us if you want." Người nghe làm theo hoặc không. Sau shadow, Narron báo bài học đã hết, mời follow Facebook và TikTok hoặc donate, không đọc URL vì link nằm trong mô tả tập, nói đúng một câu động lực, hẹn tập sau và chào tạm biệt. Bốn ý không bị cắt để đạt sàn. Chi tiết nằm ở `narron-podcast.md`.
 
 ## Câu của bài và độ dài
 
@@ -55,7 +55,7 @@ Lời giải không bị cắt thành câu sai, và không bị nói qua loa.
 
 Lúc Narron gọi và giải thích, họ thấy được khai sáng. Chỗ cao là lời giải trúng chỗ họ hay lẫn.
 
-Cuối tập, họ muốn nói theo, và yên tâm là mình đúng.
+Cuối tập, họ muốn nói theo, và yên tâm là mình đúng. Sau shadow, họ biết bài đã hết, được mời theo dõi hoặc ủng hộ, nghe một câu động lực, và được chào tạm biệt.
 
 ## Ngoài tập
 
@@ -67,4 +67,4 @@ Narron talks with one guest about real life, in clear English. The title shows t
 
 Mô tả một tập:
 
-[B1] Narron and [guest] talk about [topic]. This episode teaches [lesson] and the words [word], [word], and [word]. Say the last sentences with us if you want.
+[B1] Narron and [guest] talk about [topic]. This episode teaches [lesson] and the words [word], [word], and [word]. Say the last sentences with us if you want. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].

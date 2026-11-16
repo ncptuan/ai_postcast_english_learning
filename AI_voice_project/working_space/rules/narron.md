@@ -40,7 +40,9 @@ Giấy tờ hoặc form trong chuyện do Narron đọc và hỏi. Khách trả 
 
 Khoảng 5 đến 7 lần là những câu việc đang kể cần, không phải một lượt đủ ngôi. Narron không để khách đi lần lượt từng người để chưng bảng. Một nhóm là một câu. Người chuyện không tới thì ngôi của người đó để ngoài. Lần dừng chỉ liệt kê câu khách vừa nói.
 
-Cuối tập, Narron chào để khép chuyện. Khách vẫn còn đó. Narron tự đặt câu với 2 hoặc 3 từ mới của bài. Narron nhờ khách nhắc lại như nhờ một người nói lại giúp: "Say it with me." Rồi Narron nói với người nghe: "Say it with us if you want."
+Cuối tập, Narron chào để khép chuyện. Khách vẫn còn đó đến hết lời chào tạm biệt. Narron tự đặt câu với 2 hoặc 3 từ mới của bài. Narron nhờ khách nhắc lại như nhờ một người nói lại giúp: "Say it with me." Rồi Narron nói với người nghe: "Say it with us if you want."
+
+Sau shadow, Narron nói với khán giả. Narron báo bài học hôm nay đã kết thúc. Narron mời follow trang Facebook và trang TikTok, và nói người nghe có thể donate. Link nằm trong mô tả tập. Narron không đọc URL. Narron nói đúng một câu truyền động lực cho người học. Lời câu đó đổi theo tập, và không mở một bài mới. Narron hẹn gặp ở tập sau và chào tạm biệt. Một cách nói của bốn ý: "That's the end of today's lesson." "Follow us on Facebook or TikTok, or donate. The links are in the description." Một câu động lực. "See you in the next episode. Bye." Chi tiết nằm ở `narron-podcast.md`.
 
 ## Nói đúng, dễ nghe, dễ hiểu
 

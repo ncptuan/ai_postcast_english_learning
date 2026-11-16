@@ -87,7 +87,7 @@ Từ quanh bài nằm trong tầm bậc ghi ở tiêu đề. Narron không dùng
 
 ## Câu của bài
 
-Ít nhất 50% số câu của cả tập là câu của bài. Ít nhất 50% số câu của phần chuyện cũng vậy. Phần chuyện bắt đầu sau mở đầu và kết thúc trước lời chào khép. Đoạn shadow cuối không được kéo tỷ lệ của phần chuyện.
+Ít nhất 50% số câu của cả tập là câu của bài. Ít nhất 50% số câu của phần chuyện cũng vậy. Phần chuyện bắt đầu sau mở đầu và kết thúc trước lời chào khép chuyện. Đoạn shadow cuối và lời kết với khán giả không được kéo tỷ lệ của phần chuyện.
 
 Một câu là một đoạn kết thúc bằng dấu chấm, dấu hỏi hoặc dấu chấm than. Bỏ tên người nói và tag cảm xúc.
 
@@ -111,15 +111,19 @@ Khoảng 10–30 giây cho một lần dừng là ước lượng. Liệt kê v�
 
 ## Cuối tập
 
-Narron chào để khép chuyện. Khách vẫn còn đó.
+Thứ tự: chào khép chuyện, shadow, rồi lời kết với khán giả.
+
+Narron chào để khép chuyện. Khách vẫn còn đó đến hết lời chào tạm biệt.
 
 Narron tự đặt câu với đúng 2 hoặc 3 từ mới, và nhờ khách nhắc lại như nhờ một người nói lại giúp: "Say it with me."
 
 Rồi Narron nói với người nghe: "Say it with us if you want."
 
-Người nghe làm theo hoặc không. Rồi tập hết.
+Người nghe làm theo hoặc không. Họ muốn nói theo, và yên tâm là mình đúng, vì câu Narron vừa đặt là câu đúng.
 
-Họ muốn nói theo, và yên tâm là mình đúng, vì câu Narron vừa đặt là câu đúng.
+Sau shadow, Narron nói với khán giả bốn ý, rồi tập hết. Narron báo bài học hôm nay đã kết thúc. Một cách nói: "That's the end of today's lesson." Narron mời follow trang Facebook và trang TikTok, và nói người nghe có thể donate. Cả ba link nằm trong mô tả tập. Narron không đọc URL. Một cách nói: "Follow us on Facebook or TikTok, or donate. The links are in the description." Narron nói đúng một câu truyền động lực cho người học. Lời câu đó không cố định, đổi theo tập, và không mở một bài mới. Narron hẹn gặp ở tập sau và chào tạm biệt. Một cách nói: "See you in the next episode. Bye."
+
+Mỗi ý một hoặc hai câu, trừ câu động lực là đúng một câu. Narron không gloss bốn ý này và không mở lần dừng cho chúng. Lời kết không dùng `[clear]`. Bốn ý không bị cắt để đạt sàn câu của bài. Nếu cả tập xuống dưới một nửa, cắt chuyện ngoài câu của bài. Đoạn shadow và bốn ý này không kéo tỷ lệ của phần chuyện.
 
 ## Cảm xúc người nghe
 
@@ -127,7 +131,7 @@ Họ muốn nói theo, và yên tâm là mình đúng, vì câu Narron vừa đ�
 
 Khi Narron gọi và giải thích: họ thấy được khai sáng. Chỗ cao là lúc lời giải trúng chỗ họ hay lẫn.
 
-Cuối tập: họ muốn nói theo, và yên tâm là mình đúng.
+Cuối tập: họ muốn nói theo, và yên tâm là mình đúng. Sau shadow, họ biết bài đã hết, được mời theo dõi hoặc ủng hộ, nghe một câu động lực, và được chào tạm biệt.
 
 ## Ngoài tập
 
@@ -141,4 +145,4 @@ Narron talks with one guest about real life, in clear English. The title shows t
 
 Mô tả một tập, điền vào chỗ trống:
 
-[B1] Narron and [guest] talk about [topic]. This episode teaches [lesson] and the words [word], [word], and [word]. Say the last sentences with us if you want.
+[B1] Narron and [guest] talk about [topic]. This episode teaches [lesson] and the words [word], [word], and [word]. Say the last sentences with us if you want. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].
