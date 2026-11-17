@@ -115,11 +115,9 @@ Thứ tự: chào khép chuyện, shadow, rồi lời kết với khán giả.
 
 Narron chào để khép chuyện. Khách vẫn còn đó đến hết lời chào tạm biệt.
 
-Narron tự đặt câu với đúng 2 hoặc 3 từ mới, và nhờ khách nhắc lại như nhờ một người nói lại giúp: "Say it with me."
+Shadow chính là lúc Narron đặt câu. Không có lời báo thứ hai. Mỗi lần shadow, trước các câu đó, Narron nói một lần với khách và người nghe. Lời đó cho cả hai hiểu Narron và khách sắp nói những câu này cùng nhau, và mời cả hai nói cùng. Lời mời không bắt buộc, và luôn đứng trước các câu, không đứng sau. Lời không cố định. Ý thì cố định. Một cách nói cho bậc thấp, tên khách theo tập: "Hana, Listener, we are going to say these lines together. Say them with me if you want." Từ "shadow" chỉ dùng khi người đúng bậc nghe ra. Rồi Narron nói đúng 2 hoặc 3 câu của bài.
 
-Rồi Narron nói với người nghe: "Say it with us if you want."
-
-Người nghe làm theo hoặc không. Họ muốn nói theo, và yên tâm là mình đúng, vì câu Narron vừa đặt là câu đúng.
+Khách và người nghe nói theo hoặc không. Họ muốn nói theo, và yên tâm là mình đúng, vì câu Narron vừa nói là câu đúng. Lời báo này thuộc đoạn shadow, không kéo tỷ lệ của phần chuyện.
 
 Sau shadow, Narron nói với khán giả bốn ý, rồi tập hết. Narron báo bài học hôm nay đã kết thúc. Một cách nói: "That's the end of today's lesson." Narron mời follow trang Facebook và trang TikTok, và nói người nghe có thể donate. Cả ba link nằm trong mô tả tập. Narron không đọc URL. Cùng ý đó, Narron kêu gọi subscribe kênh YouTube hoặc like video này. Cả hai được nói mỗi tập. Người nghe làm một trong hai, hoặc không. Nút nằm trên video đang xem, nên việc này không thêm link. Một cách nói: "Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description." Narron nói đúng một câu truyền động lực cho người học. Lời câu đó không cố định, đổi theo tập, và không mở một bài mới. Narron hẹn gặp ở tập sau và chào tạm biệt. Một cách nói: "See you in the next episode. Bye."
 

@@ -63,9 +63,11 @@ Quay lại: `Okay, back to you, and your mom.` Emilia nói tiếp.
 
 ## Khép
 
-`She is French. She is from France. France is a country. Say it with me.`
+Shadow là lúc Narron đặt câu. Narron nói một lần với Emilia và người nghe, không báo lần hai: `Emilia, Listener, we are going to say these lines together. Say them with me if you want.`
 
-Emilia nói lại. `Say it with us if you want.`
+Rồi Narron nói: `She is French. She is from France. France is a country.`
+
+Emilia nhận lời và nói lại. Người nghe nói theo hoặc không.
 
 Emilia còn ngồi đến hết lời chào tạm biệt. Cô không nói bốn ý sau. Narron không gloss, không dừng, không dùng `[clear]`.
 
