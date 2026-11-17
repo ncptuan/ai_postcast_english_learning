@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-01.txt` — chỉ câu nói. ID, 
 | Chỗ làm | Quán cà phê Narron đang làm. Không nêu tên quán, không địa chỉ |
 | Mở | Chào kênh, đây là podcast học tiếng Anh, Emilia, quan hệ một câu, chủ đề. Hôm nay học am, is, are: câu có, câu không, câu hỏi. Ba câu I am French / I'm from France / France is a country hay bị nghe thành một, nên nhìn từng loại. Emilia: Hi. Nice to meet you. Khoảng 30 giây. |
 
-Lời thoại 923 từ. Nói rõ, khoảng 6 phút. Ba lần dừng, mỗi lần một nội dung.
+Lời thoại 960 từ. Nói rõ, khoảng 6 phút. Ba lần dừng, mỗi lần một nội dung.
 
 ## Chuyện
 
@@ -67,6 +67,16 @@ Quay lại: `Okay, back to you, and your mom.` Emilia nói tiếp.
 
 Emilia nói lại. `Say it with us if you want.`
 
+Emilia còn ngồi đến hết lời chào tạm biệt. Cô không nói bốn ý sau. Narron không gloss, không dừng, không dùng `[clear]`.
+
+`That's the end of today's lesson.`
+
+`Follow us on Facebook or TikTok, or donate, and the links are in the description.`
+
+`One clear line today is a good start.`
+
+`See you in the next episode. Bye.`
+
 ## YouTube
 
 Chỉ ở file này.
@@ -75,4 +85,4 @@ ID: A1-01. Khách: Emilia.
 
 Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
 
-[A1] Narron and Emilia talk about leaving her office job in France for a new life in America. This episode teaches the verb to be, with questions and negatives, and the words country, France, and French. Say the last sentences with us if you want.
+[A1] Narron and Emilia talk about leaving her office job in France for a new life in America. This episode teaches the verb to be, with questions and negatives, and the words country, France, and French. Say the last sentences with us if you want. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].

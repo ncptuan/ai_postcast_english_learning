@@ -24,10 +24,9 @@ Narron: [warmly] Okay, back to the office, the Tuesday you cried.
 Emilia: [tired] I sat at a computer all day, same chair, same cup.
 Emilia: [serious] One Tuesday I cried in the bathroom for four minutes, then I went back to the meeting.
 Emilia: [quiet] The café pays less, but I still bought the ticket.
-Emilia: [sad] I told Mom, and she went quiet. Then she asked about you and about a coat for the plane.
+Emilia: [sad] I told Mom, and she went quiet, then she asked about you and about a coat for the plane.
 Emilia: [sad] At the door she cried, and I cried on the plane.
-Emilia: [laughing] The first morning I had my winter coat, and people had T-shirts.
-Emilia: [laughing] The coat still smells like Lyon, and I don't wash it.
+Emilia: [laughing] The first morning I had my winter coat, and people had T-shirts, and the coat still smells like Lyon, and I don't wash it.
 Emilia: [smiling] I got a big cup, and at home I still make a small cup, like Dad.
 Emilia: [sad] On Sunday here, I eat from the pan, standing, with one chair.
 Emilia: [soft] A dog lives upstairs, and at night I talk to the dog.
@@ -53,7 +52,7 @@ Emilia: [unsure] The café gave a form, and I wrote a bad line. I am from the Fr
 Narron: [gently] Are you French?
 Emilia: [steady] Yes, I am.
 Narron: [gently] That line is wrong. You're French. You're from France.
-Narron: [gently] I'll read the form. You answer.
+Narron: [gently] I'll read the form, and you answer.
 Narron: [gently] What's your name?
 Emilia: [steady] My name is Emilia.
 Emilia: [smiling] What's your name?
@@ -90,3 +89,7 @@ Emilia: [steady] I am glad too.
 Narron: [warmly] She is French. She is from France. France is a country. Say it with me.
 Emilia: [steady] She is French. She is from France. France is a country.
 Narron: [warmly] Say it with us if you want.
+Narron: [warmly] That's the end of today's lesson.
+Narron: [warmly] Follow us on Facebook or TikTok, or donate, and the links are in the description.
+Narron: [gently] One clear line today is a good start.
+Narron: [warmly] See you in the next episode. Bye.
