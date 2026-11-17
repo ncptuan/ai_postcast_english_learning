@@ -37,7 +37,7 @@ Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp 
 
 Ví dụ, không phải danh sách việc được dừng: một thì có thể thành ba nội dung, khẳng định, phủ định, rồi câu hỏi. Nghĩa và lúc dùng nằm ở lần khẳng định. Số lần dừng bằng số phần quan trọng của tập. Không thêm lần dừng ngoài nhịp này chỉ để nâng tỷ lệ.
 
-**Cuối.** Thứ tự: chào khép chuyện, shadow, rồi lời kết với khán giả. Narron chào để khép chuyện. Khách còn đó đến hết lời chào tạm biệt. Narron đặt câu với đúng 2 hoặc 3 từ mới. "Say it with me." Rồi "Say it with us if you want." Người nghe làm theo hoặc không. Sau shadow, Narron báo bài học đã hết, kêu gọi subscribe YouTube hoặc like video, mời follow Facebook và TikTok hoặc donate, không đọc URL vì link nằm trong mô tả tập, nói đúng một câu động lực, hẹn tập sau và chào tạm biệt. Bốn ý không bị cắt để đạt sàn. Chi tiết nằm ở `narron-podcast.md`.
+**Cuối.** Thứ tự: chào khép chuyện, shadow, rồi lời kết với khán giả. Narron chào để khép chuyện. Khách còn đó đến hết lời chào tạm biệt. Shadow chính là lúc Narron đặt câu. Không có lời báo thứ hai. Trước các câu, Narron nói một lần với khách và người nghe rằng hai người sắp nói những câu này cùng nhau, và mời cả hai nói cùng. Lời mời không bắt buộc. Rồi Narron nói đúng 2 hoặc 3 câu đó. Khách và người nghe nói theo hoặc không. Sau shadow, Narron báo bài học đã hết, kêu gọi subscribe YouTube hoặc like video, mời follow Facebook và TikTok hoặc donate, không đọc URL vì link nằm trong mô tả tập, nói đúng một câu động lực, hẹn tập sau và chào tạm biệt. Bốn ý không bị cắt để đạt sàn. Chi tiết nằm ở `narron-podcast.md`.
 
 ## Câu của bài và độ dài
 

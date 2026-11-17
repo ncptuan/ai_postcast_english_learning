@@ -40,6 +40,8 @@ Ba lần Narron dừng, Hana im và đợi. Không nói chen vào lời giải.
 | Có, cô chơi bóng thứ Bảy | Vững | `[steady]` |
 | Nhạc ban đêm | Mềm | `[soft]` |
 | Thứ Bảy: tennis của hai người, bóng của cô | Cười, vững | `[smiling]` `[steady]` |
+| Một lời báo shadow, rồi Narron đặt câu | Im, còn ngồi | không nói |
+| Nhận lời, nói lại ba câu | Vững | `[steady]` |
 | Sau shadow, Narron chào khán giả | Im, còn ngồi | không nói |
 
 Không giả giọng bằng chính tả sai. Không cười vào câu `My brother go`.

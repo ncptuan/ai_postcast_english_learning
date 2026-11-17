@@ -34,7 +34,9 @@ Ba lần Narron dừng, Emilia im và đợi. Không nói chen vào lời giải
 | Bánh cháy, Sam, Emily | Cười, vui | `[laughing]` `[smiling]` `[pleased]` |
 | Tờ giấy viết lệch | Không chắc, vững, rồi nhẹ | `[unsure]` `[steady]` `[relieved]` |
 | Câu hỏi trên tờ giấy | Tò mò, cười | `[curious]` `[smiling]` `[laughing]` |
-| Mùa xuân, câu shadow | Ấm, vững | `[smiling]` `[warmly]` `[steady]` |
+| Mùa xuân | Ấm | `[smiling]` `[warmly]` |
+| Một lời báo shadow, rồi Narron đặt câu | Im, còn ngồi | không nói |
+| Nhận lời, nói lại ba câu | Vững | `[steady]` |
 | Sau shadow, Narron chào khán giả | Im, còn ngồi | không nói |
 
 Không giả giọng bằng chính tả sai. Không cười vào câu cô viết lệch.

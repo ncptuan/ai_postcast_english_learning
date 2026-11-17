@@ -63,9 +63,11 @@ Quay lại: `Okay, back to you and Karim, this Saturday.` Hana nói tiếp.
 
 ## Khép
 
-`I play football every weekend. He likes tennis but he doesn't like football. What kind of music do you listen to? Say it with me.`
+Shadow là lúc Narron đặt câu. Narron nói một lần với Hana và người nghe, không báo lần hai: `Hana, Listener, we are going to say these lines together. Say them with me if you want.`
 
-Hana nói lại. `Say it with us if you want.`
+Rồi Narron nói: `I play football every weekend. He likes tennis but he doesn't like football. What kind of music do you listen to?`
+
+Hana nhận lời và nói lại. Người nghe nói theo hoặc không.
 
 Hana còn ngồi đến hết lời chào tạm biệt. Cô không nói bốn ý sau. Narron không gloss, không dừng, không dùng `[clear]`.
 
