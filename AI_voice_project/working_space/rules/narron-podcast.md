@@ -121,7 +121,7 @@ Rồi Narron nói với người nghe: "Say it with us if you want."
 
 Người nghe làm theo hoặc không. Họ muốn nói theo, và yên tâm là mình đúng, vì câu Narron vừa đặt là câu đúng.
 
-Sau shadow, Narron nói với khán giả bốn ý, rồi tập hết. Narron báo bài học hôm nay đã kết thúc. Một cách nói: "That's the end of today's lesson." Narron mời follow trang Facebook và trang TikTok, và nói người nghe có thể donate. Cả ba link nằm trong mô tả tập. Narron không đọc URL. Một cách nói: "Follow us on Facebook or TikTok, or donate. The links are in the description." Narron nói đúng một câu truyền động lực cho người học. Lời câu đó không cố định, đổi theo tập, và không mở một bài mới. Narron hẹn gặp ở tập sau và chào tạm biệt. Một cách nói: "See you in the next episode. Bye."
+Sau shadow, Narron nói với khán giả bốn ý, rồi tập hết. Narron báo bài học hôm nay đã kết thúc. Một cách nói: "That's the end of today's lesson." Narron mời follow trang Facebook và trang TikTok, và nói người nghe có thể donate. Cả ba link nằm trong mô tả tập. Narron không đọc URL. Cùng ý đó, Narron kêu gọi subscribe kênh YouTube hoặc like video này. Cả hai được nói mỗi tập. Người nghe làm một trong hai, hoặc không. Nút nằm trên video đang xem, nên việc này không thêm link. Một cách nói: "Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description." Narron nói đúng một câu truyền động lực cho người học. Lời câu đó không cố định, đổi theo tập, và không mở một bài mới. Narron hẹn gặp ở tập sau và chào tạm biệt. Một cách nói: "See you in the next episode. Bye."
 
 Mỗi ý một hoặc hai câu, trừ câu động lực là đúng một câu. Narron không gloss bốn ý này và không mở lần dừng cho chúng. Lời kết không dùng `[clear]`. Bốn ý không bị cắt để đạt sàn câu của bài. Nếu cả tập xuống dưới một nửa, cắt chuyện ngoài câu của bài. Đoạn shadow và bốn ý này không kéo tỷ lệ của phần chuyện.
 
@@ -131,7 +131,7 @@ Mỗi ý một hoặc hai câu, trừ câu động lực là đúng một câu. 
 
 Khi Narron gọi và giải thích: họ thấy được khai sáng. Chỗ cao là lúc lời giải trúng chỗ họ hay lẫn.
 
-Cuối tập: họ muốn nói theo, và yên tâm là mình đúng. Sau shadow, họ biết bài đã hết, được mời theo dõi hoặc ủng hộ, nghe một câu động lực, và được chào tạm biệt.
+Cuối tập: họ muốn nói theo, và yên tâm là mình đúng. Sau shadow, họ biết bài đã hết, được mời subscribe hoặc like, theo dõi hoặc ủng hộ, nghe một câu động lực, và được chào tạm biệt.
 
 ## Ngoài tập
 
