@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-01.txt` — chỉ câu nói. ID, 
 | Chỗ làm | Quán cà phê Narron đang làm. Không nêu tên quán, không địa chỉ |
 | Mở | Chào kênh, đây là podcast học tiếng Anh, Emilia, quan hệ một câu, chủ đề. Hôm nay học am, is, are: câu có, câu không, câu hỏi. Ba câu I am French / I'm from France / France is a country hay bị nghe thành một, nên nhìn từng loại. Emilia: Hi. Nice to meet you. Khoảng 30 giây. |
 
-Lời thoại 960 từ. Nói rõ, khoảng 6 phút. Ba lần dừng, mỗi lần một nội dung.
+Lời thoại 968 từ. Nói rõ, khoảng 6 phút. Ba lần dừng, mỗi lần một nội dung.
 
 ## Chuyện
 
@@ -71,7 +71,7 @@ Emilia còn ngồi đến hết lời chào tạm biệt. Cô không nói bốn 
 
 `That's the end of today's lesson.`
 
-`Follow us on Facebook or TikTok, or donate, and the links are in the description.`
+`Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.`
 
 `One clear line today is a good start.`
 
