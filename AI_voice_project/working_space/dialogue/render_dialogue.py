@@ -116,7 +116,8 @@ def render_batch(api_key: str, inputs: list[dict[str, str]], model_id: str, prev
 
 # ElevenLabs dialogue sits around -28 dB mean with peaks already near full
 # scale. +6 dB doubles amplitude; the limiter keeps those rare peaks from clipping.
-SPEECH_GAIN = "volume=6dB,alimiter=limit=0.95:attack=5:release=50:level=disabled"
+# atempo=0.9 is 10% slower and does not change pitch.
+SPEECH_FILTER = "atempo=0.9,volume=6dB,alimiter=limit=0.95:attack=5:release=50:level=disabled"
 
 
 def stitch(parts: list[Path], out: Path) -> None:
@@ -127,7 +128,7 @@ def stitch(parts: list[Path], out: Path) -> None:
         subprocess.run(
             [
                 ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(listing),
-                "-af", SPEECH_GAIN, "-c:a", "libmp3lame", "-b:a", "128k", str(out),
+                "-af", SPEECH_FILTER, "-c:a", "libmp3lame", "-b:a", "128k", str(out),
             ],
             check=True,
             stdout=subprocess.DEVNULL,
@@ -136,7 +137,7 @@ def stitch(parts: list[Path], out: Path) -> None:
         listing.unlink(missing_ok=True)
         return
     out.write_bytes(b"".join(p.read_bytes() for p in parts))
-    print("ffmpeg not found; parts were joined by appending mp3 bytes.", file=sys.stderr)
+    print("ffmpeg not found; parts were joined by appending mp3 bytes. Speech was not slowed.", file=sys.stderr)
 
 
 def main() -> None:
