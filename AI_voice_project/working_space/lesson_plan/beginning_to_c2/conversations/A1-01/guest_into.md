@@ -35,5 +35,6 @@ Ba lần Narron dừng, Emilia im và đợi. Không nói chen vào lời giải
 | Tờ giấy viết lệch | Không chắc, vững, rồi nhẹ | `[unsure]` `[steady]` `[relieved]` |
 | Câu hỏi trên tờ giấy | Tò mò, cười | `[curious]` `[smiling]` `[laughing]` |
 | Mùa xuân, câu shadow | Ấm, vững | `[smiling]` `[warmly]` `[steady]` |
+| Sau shadow, Narron chào khán giả | Im, còn ngồi | không nói |
 
 Không giả giọng bằng chính tả sai. Không cười vào câu cô viết lệch.
