@@ -100,25 +100,45 @@ def matching_rows(lines: list[str], lesson_id: str) -> list[tuple[dict, int, lis
     return matches
 
 
+def courses_dir(project_root: Path) -> Path:
+    return project_root / "working_space" / "courses"
+
+
+def planning_files(project_root: Path) -> list[Path]:
+    root = courses_dir(project_root)
+    if not root.is_dir():
+        return []
+    return sorted(path for path in root.glob("*/planning.md") if path.is_file())
+
+
 def mark(project_root: Path, spec: Path, dry_run: bool) -> dict:
     spec = spec.resolve()
     lesson_id, error = lesson_id_from_spec(spec)
     if error:
         return {"ok": False, "error": error}
-    plan = project_root / "working_space" / "english-learning-path-c2" / "planning.md"
-    if not plan.is_file():
-        return {"ok": False, "id": lesson_id, "error": f"Không thấy {plan}"}
-    original = plan.read_text(encoding="utf-8")
-    lines = original.splitlines()
-    matches = matching_rows(lines, lesson_id)
-    if len(matches) != 1:
+    courses = courses_dir(project_root)
+    if not courses.is_dir():
+        return {"ok": False, "id": lesson_id, "error": f"Không thấy {courses}"}
+    found = []
+    cached: dict[Path, tuple[str, list[str]]] = {}
+    for plan in planning_files(project_root):
+        original = plan.read_text(encoding="utf-8")
+        lines = original.splitlines()
+        matches = matching_rows(lines, lesson_id)
+        if not matches:
+            continue
+        cached[plan] = (original, lines)
+        for match in matches:
+            found.append((plan, match))
+    if len(found) != 1:
         return {
             "ok": False,
             "id": lesson_id,
-            "matches": len(matches),
-            "error": f"Cần đúng một hàng ID {lesson_id}, thấy {len(matches)}",
+            "matches": len(found),
+            "error": f"Cần đúng một hàng ID {lesson_id}, thấy {len(found)}",
         }
-    table, line_no, row = matches[0]
+    plan, (table, line_no, row) = found[0]
+    original, lines = cached[plan]
     header = table["header"]
     research_at = header.index(RESEARCH)
     while len(row) < len(header):

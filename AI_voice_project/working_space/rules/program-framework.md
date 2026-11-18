@@ -16,7 +16,7 @@ Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp 
 
 ## Trước khi viết
 
-1. Chọn một hàng trong bảng Tập của `planning.md`.
+1. Chọn khoá trong `working_space/courses/`, rồi chọn một hàng trong bảng Tập của `planning.md` khoá đó.
 2. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ của hàng đó.
 3. Chọn một chuyện mạch lạc và hợp lý, để bài và các từ đó có lý do thật để được nói. Chuyện kể được bằng câu của bài. Chuyện có thể đã qua, đang diễn ra, hoặc sắp tới. Chủ đề do Narron đưa, hoặc do AI nghĩ ra.
 4. Chọn một hướng:

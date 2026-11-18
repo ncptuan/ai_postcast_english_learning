@@ -31,10 +31,11 @@ def run(root: Path, *args: str) -> subprocess.CompletedProcess[str]:
     )
 
 
-def write_project(root: Path, planning: str) -> None:
-    plan = root / "working_space" / "english-learning-path-c2"
+def write_project(root: Path, planning: str, course: str = "sample-course") -> Path:
+    plan = root / "working_space" / "courses" / course
     plan.mkdir(parents=True)
     (plan / "planning.md").write_text(planning, encoding="utf-8")
+    return plan
 
 
 class ShowTests(unittest.TestCase):
@@ -43,7 +44,7 @@ class ShowTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         payload = json.loads(result.stdout)
         self.assertEqual(payload["row"]["Trục"], "to be, câu hỏi và phủ định")
-        self.assertEqual(payload["research"], "Rồi")
+        self.assertEqual(payload["research"], "Reviewed")
         self.assertIn("A1-01.md", payload["detail"])
         self.assertTrue(payload["spec_exists"])
         ids = [item["id"] for item in payload["level_rows"]]
@@ -74,24 +75,36 @@ class MarkTests(unittest.TestCase):
 
             dry = run(root, "mark", "A2-01", "--dry-run")
             self.assertEqual(dry.returncode, 0, dry.stderr)
-            text = (root / "working_space" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
+            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             self.assertNotIn("Chi tiết", text)
 
             marked = run(root, "mark", "A2-01")
             self.assertEqual(marked.returncode, 0, marked.stderr)
-            text = (root / "working_space" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
+            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             self.assertIn("| Chi tiết |", text)
-            self.assertIn("[A2-01](../lesson_plan/beginning_to_c2/A2-01.md)", text)
+            self.assertIn("[A2-01](../../lesson_plan/beginning_to_c2/A2-01.md)", text)
             a2_02 = next(line for line in text.splitlines() if line.startswith("| A2-02 |"))
             self.assertTrue(a2_02.rstrip().endswith("| Chưa |  |"))
             self.assertNotIn("[A2-02]", text)
 
             again = run(root, "mark", "A2-01")
             self.assertEqual(again.returncode, 0, again.stderr)
-            again_text = (root / "working_space" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
+            again_text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             self.assertEqual(text, again_text)
             payload = json.loads(again.stdout)
             self.assertFalse(payload["added_detail_column"])
+
+    def test_same_id_in_two_courses_writes_nothing(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            first = write_project(root, SAMPLE, "one-course")
+            second = write_project(root, SAMPLE, "other-course")
+            before = first.joinpath("planning.md").read_text(encoding="utf-8")
+            result = run(root, "show", "A2-01")
+            self.assertEqual(result.returncode, 1, result.stdout)
+            self.assertFalse(json.loads(result.stdout)["ok"])
+            self.assertEqual(first.joinpath("planning.md").read_text(encoding="utf-8"), before)
+            self.assertEqual(second.joinpath("planning.md").read_text(encoding="utf-8"), before)
 
 
 if __name__ == "__main__":
