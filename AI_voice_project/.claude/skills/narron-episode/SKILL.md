@@ -13,28 +13,35 @@ The consumer is Narron, who will record the talk and configure the guest voice w
 
 - Bare paths and `{skill-root}` resolve from this skill's installed directory.
 - `{project-root}` → the project working directory.
+- `{course}` is the directory of the lesson file the user gave, under `working_space/lesson_plan/`. Path C2 stays `beginning_to_c2`. The listening course stays `english-listening-speaking-practice`. The episode is written in that same directory. It is not written into another course's folder.
 
 ## On Activation
 
-Read the lesson file the user gave. Read `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md` and follow it. That file is the episode contract: the opening, what gets a stop, vocabulary, length, how the lesson appears in the story, what the guest may teach, the ending, and the YouTube lines. Do not keep a second copy of those rules here. If this skill and the spec disagree, the spec wins. An open question in the spec is not a rule. `planning.md` does not override the spec.
+Read the lesson file the user gave. Read `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md` and follow it. That file is the episode contract: the opening, what gets a stop, vocabulary, length, how the lesson appears in the story, what the guest may teach, the ending, and the YouTube lines. Do not keep a second copy of those rules here. If this skill and the spec disagree, the spec wins. An open question in the spec is not a rule. `planning.md` does not override the spec. The files in `{project-root}/working_space/rules/` are the same contract written for a person. When they disagree with the spec, the spec wins.
 
-If `{project-root}/working_space/lesson_plan/beginning_to_c2/conversations/{ID}/scenario.md` already exists and the user is correcting that episode, revise those files. Do not invent a new guest unless they reject the topic.
+If `{project-root}/working_space/lesson_plan/{course}/conversations/{ID}/scenario.md` already exists and the user is correcting that episode, revise those files. Do not invent a new guest unless they reject the topic.
 
-The lesson's ID is the heading or filename, like `A1-01`. Its axis, its two or three words, and its exclusion list are the only language facts. Everything else about the people is invented for this lesson.
+The lesson's ID is the heading or filename, like `A1-01`. Its axis, its two or three words, and its exclusion list are the only language facts. Everything else about the people is invented for this lesson. The lesson's `Giọng:` line selects the voice. What that value sounds like is in the spec.
 
 ## The episode
 
 Write three files:
 
-- `{project-root}/working_space/lesson_plan/beginning_to_c2/conversations/{ID}/scenario.md` in Vietnamese: the life, which of the three directions it is (the guest wants advice, Narron is learning from the guest, or the guest is confiding), where the glosses fall, each stop quoted in full, the shadow lines, and the YouTube description.
-- `{project-root}/working_space/lesson_plan/beginning_to_c2/conversations/{ID}/guest_into.md` in Vietnamese, for the voice: speaker key, name, gender, nationality, accent, age, pace, and emotion by beat. The speaker key matches the name at the start of their lines.
+- `{project-root}/working_space/lesson_plan/{course}/conversations/{ID}/scenario.md` in Vietnamese: the life, which of the three directions it is (the guest wants advice, Narron is learning from the guest, or the guest is confiding), where the glosses fall, each stop quoted in full, the shadow lines, and the YouTube description.
+- `{project-root}/working_space/lesson_plan/{course}/conversations/{ID}/guest_into.md` in Vietnamese, for the voice: speaker key, name, gender, nationality, accent, age, pace, and emotion by beat. The speaker key matches the name at the start of their lines.
 - `{project-root}/working_space/dialogue/episodes/{ID}.txt` in English. One turn a line, `Name: [tag] words`. Only spoken turns. No `#` lines, no title, no guest name, no description. This file is sent for voice editing, so anything that is not a spoken turn would travel with the job. Tags are delivery, as in `{project-root}/working_space/dialogue/episodes/episode.example.txt`.
 
 Spoken lines are English. Where Narron may speak about home is in the spec.
 
-After drafting, count spoken words with the bracket tags removed. At about 150 to 170 words a minute, check the length window in the spec. If the talk misses that window, change the story the way the spec says.
+After drafting, count spoken words by stripping the speaker names and the bracket tags, then divide by 160. That is the same rate `review-narron-episode` uses, so both skills see the same minutes. The window itself stays in the spec.
 
-Teach only forms the lesson locks. Do not teach what that file sets aside. Do not recite a pronoun table, a contraction table, or every example the lesson lists. A wrong line that the two of them repair stays in the story. It does not become a stop. A gloss that defines a word by a nonsense contrast is a failure.
+Judge that count against the length window in the spec. The window has a usual band and a ceiling. A talk under the usual band has missed the window. A talk over the ceiling has missed it too. The sentence that forbids adding a story to fill the minutes is not a pass for a short talk. It forbids a second story and a beat that adds nothing.
+
+A short talk is lengthened with more beats of this same story. Each beat adds a name, a time, an object, a consequence, or a reaction. An important part of the lesson is said there because that beat needs the sentence. The spec's count of times is those beats. It is not the same sentence read again, and it is not a pronoun table or a contraction table. A stop is not stretched to fill the minutes.
+
+A talk over the ceiling is split the way the spec says. It is not crammed, and it is not pushed toward the limit the spec forbids.
+
+Teach only forms the lesson locks. Do not teach what that file sets aside. Do not recite a pronoun table, a contraction table, or every example the lesson lists. A wrong line that the two of them repair stays in the story. It does not become a stop. One repair does not end the story. A form or a greeting built to show every error in the lesson is a worksheet. A gloss that defines a word by a nonsense contrast is a failure.
 
 The episode ID, the guest's name, and the YouTube lines from the spec, filled in, go only in the scenario. They do not go in the episode file.
 
