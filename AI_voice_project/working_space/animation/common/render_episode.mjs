@@ -1,5 +1,6 @@
 // Shared episode renderer. A lesson folder only supplies lesson.json and the guest.
-//   node animation/common/render_episode.mjs animation/A1-01
+//   node animation/common/render_episode.mjs animation/A1-01 [both|landscape|portrait]
+// Default is both: 1920x1080 for YouTube, and 1080x1920 cutting to the speaker.
 import { mkdirSync, readFileSync, writeFileSync } from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
@@ -10,7 +11,7 @@ import { drawCharacter } from '../../RicksClipsSkill/RicksClips_Skill_V1.1/templ
 
 const lessonDir = path.resolve(process.argv[2] || '');
 if (!lessonDir) {
-  console.error('Usage: node render_episode.mjs <lesson-folder>');
+  console.error('Usage: node render_episode.mjs <lesson-folder> [landscape|portrait|both]');
   process.exit(1);
 }
 const lesson = JSON.parse(readFileSync(path.join(lessonDir, 'lesson.json'), 'utf8'));
@@ -44,6 +45,7 @@ for (const person of lesson.cast) {
   }
 }
 
+const mode = process.argv[3] || 'both';
 const py = path.join(path.dirname(fileURLToPath(import.meta.url)), 'render_video.py');
-const run = spawnSync('python3', [py, lessonDir], { stdio: 'inherit' });
+const run = spawnSync('python3', [py, lessonDir, mode], { stdio: 'inherit' });
 process.exit(run.status ?? 1);
