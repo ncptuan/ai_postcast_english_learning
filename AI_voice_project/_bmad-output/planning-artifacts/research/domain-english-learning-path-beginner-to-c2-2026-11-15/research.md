@@ -24,7 +24,7 @@ Lộ trình kết thúc ở **C2**. C2 là bậc cao nhất trên thang sáu m�
 
 Ngữ pháp, chức năng và chủ đề A1–C1 lấy từ British Council–EAQUALS Core Inventory, bản 2015 [3]. Bản này không có cột ngữ pháp C2, vì các syllabus C2 không đồng thuận ngoài việc luyện thi CPE [3][8]. Ở C1–C2, việc cần học là độ tinh, sắc thái, thành ngữ, collocation và lập luận, không phải một menu ngữ pháp mới [3][8][18].
 
-Mốc giờ của Cambridge chỉ là tham chiếu của một nhà xuất bản, và các con số của chính Cambridge không khớp nhau [2][4]. Không dùng chúng làm lịch. Bản danh mục để học nằm ở `working_space/english-learning-path-c2/curriculum.md`.
+Mốc giờ của Cambridge chỉ là tham chiếu của một nhà xuất bản, và các con số của chính Cambridge không khớp nhau [2][4]. Không dùng chúng làm lịch. Bản danh mục để học nằm ở `working_space/courses/english-learning-path-c2/curriculum.md`.
 
 ## Chuẩn bậc và đích C2
 
@@ -127,7 +127,7 @@ Các mốc giờ cũng không đồng thuận với nhau, xem mục khuyến ngh
 
 ## Khuyến nghị
 
-Dùng danh mục trong `working_space/english-learning-path-c2/curriculum.md` làm danh sách việc cần học đến hết C2. Độ tin của xương sống A1–C1 là cao đối với câu “đây là phần lớp học người lớn thường dạy”, vì đã đọc bảng 2015 [3], và trung bình đối với chỗ lệch đề thi, vì hai sổ tay Cambridge chưa được mở lại [5][6].
+Dùng danh mục trong `working_space/courses/english-learning-path-c2/curriculum.md` làm danh sách việc cần học đến hết C2. Độ tin của xương sống A1–C1 là cao đối với câu “đây là phần lớp học người lớn thường dạy”, vì đã đọc bảng 2015 [3], và trung bình đối với chỗ lệch đề thi, vì hai sổ tay Cambridge chưa được mở lại [5][6].
 
 Không xếp lộ trình này vào 3–6 tháng. Trang Cambridge ngày 14 tháng 11 năm 2026 vừa nói khoảng 200 giờ có hướng dẫn để lên một bậc, vừa đưa bảng tích lũy từ người mới bắt đầu: A1 90–100, A2 180–200, B1 350–400, B2 500–600, C1 700–800, C2 1.000–1.200 giờ, và nói rõ bảng đó không phải số giờ giữa hai bậc [2]. Bài Cambridge năm 2018 ghi A1 sang A2 thường 100–150 giờ và B1 sang B2 là 180–260 giờ [4]. Hội đồng Châu Âu không công bố số giờ. Đây là một nhà xuất bản, chưa có nguồn độc lập, nên con số ở trạng thái chưa xác minh. Không lấy trung bình.
 

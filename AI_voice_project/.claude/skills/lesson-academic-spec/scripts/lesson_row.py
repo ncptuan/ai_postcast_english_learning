@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -23,7 +24,6 @@ from pathlib import Path
 ID_RE = re.compile(r"^(?:A1|A2|B1|B2|C1|C2)-\d{2}$")
 RESEARCH = "Đã tạo research chưa"
 DETAIL = "Chi tiết"
-SPEC_REL = "../lesson_plan/beginning_to_c2/{id}.md"
 
 
 def cells(line: str) -> list[str]:
@@ -43,12 +43,42 @@ def is_separator(row: list[str]) -> bool:
     return bool(row) and all(re.fullmatch(r":?-{3,}:?", cell) for cell in row)
 
 
-def planning_path(project_root: Path) -> Path:
-    return project_root / "working_space" / "english-learning-path-c2" / "planning.md"
+def courses_dir(project_root: Path) -> Path:
+    return project_root / "working_space" / "courses"
+
+
+def planning_files(project_root: Path) -> list[Path]:
+    root = courses_dir(project_root)
+    if not root.is_dir():
+        return []
+    return sorted(path for path in root.glob("*/planning.md") if path.is_file())
 
 
 def spec_path(project_root: Path, lesson_id: str) -> Path:
     return project_root / "working_space" / "lesson_plan" / "beginning_to_c2" / f"{lesson_id}.md"
+
+
+def detail_href(plan: Path, project_root: Path, lesson_id: str) -> str:
+    spec = spec_path(project_root, lesson_id)
+    return Path(os.path.relpath(spec, plan.parent)).as_posix()
+
+
+def locate_plan(project_root: Path, lesson_id: str) -> tuple[Path | None, list[str], str]:
+    root = courses_dir(project_root)
+    if not root.is_dir():
+        return None, [], f"Không thấy {root}"
+    hits: list[tuple[Path, list[str]]] = []
+    for path in planning_files(project_root):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        if find_row(lines, lesson_id) is not None:
+            hits.append((path, lines))
+    if len(hits) == 1:
+        path, lines = hits[0]
+        return path, lines, ""
+    if not hits:
+        return None, [], "ID không có trong planning.md"
+    names = ", ".join(path.parent.name for path, _lines in hits)
+    return None, [], f"ID {lesson_id} có ở nhiều khoá: {names}"
 
 
 def tables(lines: list[str]) -> list[dict]:
@@ -101,10 +131,11 @@ def theme_key(theme: str) -> str:
 
 
 def show_payload(project_root: Path, lesson_id: str) -> dict:
-    path = planning_path(project_root)
-    lines = path.read_text(encoding="utf-8").splitlines()
+    path, lines, error = locate_plan(project_root, lesson_id)
+    if error:
+        return {"ok": False, "id": lesson_id, "error": error}
     found = find_row(lines, lesson_id)
-    if found is None:
+    if path is None or found is None:
         return {"ok": False, "id": lesson_id, "error": "ID không có trong planning.md"}
     table, line_no, row = found
     header = table["header"]
@@ -144,7 +175,7 @@ def show_payload(project_root: Path, lesson_id: str) -> dict:
         "level_rows": neighbors,
         "spec_path": str(spec),
         "spec_exists": spec.is_file(),
-        "detail_href": SPEC_REL.format(id=lesson_id),
+        "detail_href": detail_href(path, project_root, lesson_id),
     }
 
 
@@ -156,8 +187,9 @@ def mark(project_root: Path, lesson_id: str, dry_run: bool) -> dict:
             "id": lesson_id,
             "error": f"Chưa có file đặc tả: {spec}",
         }
-    path = planning_path(project_root)
-    lines = path.read_text(encoding="utf-8").splitlines()
+    path, lines, error = locate_plan(project_root, lesson_id)
+    if error or path is None:
+        return {"ok": False, "id": lesson_id, "error": error or "ID không có trong planning.md"}
     found = find_row(lines, lesson_id)
     if found is None:
         return {"ok": False, "id": lesson_id, "error": "ID không có trong planning.md"}
@@ -186,7 +218,7 @@ def mark(project_root: Path, lesson_id: str, dry_run: bool) -> dict:
     while len(row) < len(header):
         row.append("")
     row[research_at] = "Rồi"
-    row[detail_at] = f"[{lesson_id}]({SPEC_REL.format(id=lesson_id)})"
+    row[detail_at] = f"[{lesson_id}]({detail_href(path, project_root, lesson_id)})"
     lines[line_no] = join(row)
     if not dry_run:
         path.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -221,9 +253,9 @@ def main(argv: list[str] | None = None) -> int:
     if not ID_RE.fullmatch(lesson_id):
         return emit({"ok": False, "id": lesson_id, "error": "ID phải có dạng A1-01"}, 2)
     root = args.project_root.resolve()
-    plan = planning_path(root)
-    if not plan.is_file():
-        return emit({"ok": False, "id": lesson_id, "error": f"Không thấy {plan}"}, 2)
+    courses = courses_dir(root)
+    if not courses.is_dir():
+        return emit({"ok": False, "id": lesson_id, "error": f"Không thấy {courses}"}, 2)
     if args.command == "show":
         payload = show_payload(root, lesson_id)
         return emit(payload, 1)

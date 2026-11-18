@@ -20,7 +20,7 @@ The episode title is a label for a later interview script. It is not the lesson.
 
 The ID is the only input. If the message has none, ask for the ID and stop.
 
-Run `uv run {skill-root}/scripts/lesson_row.py show <ID> --project-root {project-root}`. The JSON is the row, the other rows of that level, and whether the spec already exists. If the command cannot run, read the same row in `{project-root}/working_space/english-learning-path-c2/planning.md` yourself.
+Run `uv run {skill-root}/scripts/lesson_row.py show <ID> --project-root {project-root}`. The JSON is the row, the other rows of that level, and whether the spec already exists. If the command cannot run, find the same row in the `planning.md` of the course under `{project-root}/working_space/courses/`. One row is the lesson. Zero rows, or the same ID in two courses, is a stop.
 
 If `research` is `Rồi` and `spec_exists` is true, give the path and stop. Continue only when the user said to redo, refresh, or sửa: read the existing spec once, keep what the new reading still supports, and say what changed.
 
