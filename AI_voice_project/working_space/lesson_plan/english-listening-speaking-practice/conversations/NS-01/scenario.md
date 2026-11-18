@@ -17,9 +17,9 @@ Tập này thuộc phiếu luyện nghe nói. Không nằm trong sổ A1–C2.
 | Chỗ ngồi | Ghế ngoài tòa nhà, gần nhà. Không số nhà, không tên đường |
 | Mở | Chào kênh, đây là podcast học tiếng Anh, Priya, quan hệ một câu, chủ đề. Hôm nay học một thứ tự: nghe và ghi, đối chiếu chữ trên trang, rồi mới nhại. Vấn đề: đọc thì hiểu, người nói thì không nghe ra, nên nhại trước khi nghĩa vào đầu. Cách xử lý: giữ thứ tự đó. Priya: Hi. Khoảng 40 giây |
 
-Lời thoại 1228 từ. Nói rõ, khoảng 8 phút. Ba lần dừng, mỗi lần một nội dung. `[clear]` bốn lần: câu mở nói hôm nay học gì, và mỗi lần dừng đúng một câu chỉ chỗ hay lẫn.
+Lời thoại 1066 từ. Nói rõ, khoảng 7 phút. Ba lần dừng, mỗi lần một nội dung. `[clear]` bốn lần: câu mở nói hôm nay học gì, và mỗi lần dừng đúng một câu chỉ chỗ hay lẫn.
 
-Năm câu của bài giữ nguyên chữ trong file bài. Câu lặp vẫn tính. Cả tập 33/80 câu là câu của bài. Phần chuyện 23/55. Hàng không khóa từ, nên không gloss.
+Năm câu của bài giữ nguyên chữ trong file bài. Câu lặp vẫn tính. Cả tập 25/75 câu là câu của bài. Phần chuyện 15/50. Hàng không khóa từ, nên không gloss.
 
 ## Chuyện
 
@@ -41,7 +41,7 @@ Không có. Hàng không khóa từ mới. Không gloss script, shadowing, audio
 
 Priya im. Mỗi lần Narron hỏi, liệt kê đúng các câu cô vừa nói, giải nội dung đó, rồi quay lại đúng chỗ. Không giảng lại nội dung đã giảng.
 
-Nghe và ghi, sau khi Priya nói sáu lần câu nghe và ghi. Ba mục ghi không gộp một: what you notice, words you could hear, parts you couldn't hear. Chỗ hay lẫn: chỉ ghi chỗ mình không nghe, bỏ qua chỗ mình để ý và từ mình đã nghe. Đoán một từ vào chỗ trống không phải mục ghi.
+Nghe và ghi, sau khi Priya nói hai lần câu nghe và ghi. Ba mục ghi không gộp một: what you notice, words you could hear, parts you couldn't hear. Chỗ hay lẫn: chỉ ghi chỗ mình không nghe, bỏ qua chỗ mình để ý và từ mình đã nghe. Đoán một từ vào chỗ trống không phải mục ghi.
 
 `Hey, Listener, did you hear what she just said? First, play the audio and take notes on what you notice, words you could hear, and parts you couldn't hear. This is the first step: you play the audio, and you write three notes, not one. What you notice is anything you noticed, like the beep or that he sounds tired, words you could hear are the words you really got, and parts you couldn't hear are the bits you missed, not a guess in the blank. People write only the missed bit, and they skip what they noticed and the words they could hear. Okay, back to his email, the second time through the note.`
 
@@ -53,7 +53,7 @@ Quay lại: email, lần nghe thứ hai.
 
 Quay lại: giọng Alvarez, lúc cô bắt đầu nhại.
 
-Rồi mới nhại, sau khi Priya nói sáu lần câu định nghĩa. Nhại ở đây là bắt chước và nói đúng tiếng Anh vừa nghe, không thay bằng lời của mình. Cất tiếng khi nghĩa đã ở trong đầu, cùng tốc độ với audio. Đã hiểu là sau bước script. Từ chưa biết vẫn được ghi trên giấy, không chặn lần nhại khi nghĩa của note đã ở trong đầu. Chỗ hay lẫn: nhại ngay lần nghe đầu, khi nghĩa chưa vào đầu.
+Rồi mới nhại, sau khi Priya nói hai lần câu định nghĩa. Nhại ở đây là bắt chước và nói đúng tiếng Anh vừa nghe, không thay bằng lời của mình. Cất tiếng khi nghĩa đã ở trong đầu, cùng tốc độ với audio. Đã hiểu là sau bước script. Từ chưa biết vẫn được ghi trên giấy, không chặn lần nhại khi nghĩa của note đã ở trong đầu. Chỗ hay lẫn: nhại ngay lần nghe đầu, khi nghĩa chưa vào đầu.
 
 `Hey, Listener, did you hear those lines she just gave us? Shadowing is a simple practice method where you just imitate and pronounce the English you hear exactly as it is. This is when you copy the voice: you copy the voice after the meaning is already in your head, you keep the same speed as the audio, you say the English exactly the way you heard it, not in your own words, and an unknown word can stay written on the paper. People copy the voice on the first listen, before the meaning is in their head. Okay, back to Ben, and eight o'clock.`
 
