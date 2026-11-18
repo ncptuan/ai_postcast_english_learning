@@ -1,0 +1,12 @@
+{
+  "claims": [
+    {"claim": "LingQ shadowing split Aug 2026", "class": "sentiment", "pub_date": "2026-08"},
+    {"claim": "note.com shadowing and self-reported TOEFL", "class": "verbatim", "pub_date": "2025-08"},
+    {"claim": "2023 personal blog daily shadowing", "class": "method", "pub_date": "2023-03"},
+    {"claim": "Whitworth and Rose shadowing review abstract", "class": "survey", "pub_date": "2025-04"},
+    {"claim": "Karlin extensive versus intensive listening", "class": "empirical", "pub_date": "2023-07"},
+    {"claim": "Loschky comprehensible input abstract", "class": "empirical", "pub_date": "2008-11"},
+    {"claim": "Stones seven-day challenge", "class": "empirical", "pub_date": "2023-06"},
+    {"claim": "Kaneko shadowing and oral dictation grant report", "class": "empirical", "pub_date": "2016-09"}
+  ]
+}
