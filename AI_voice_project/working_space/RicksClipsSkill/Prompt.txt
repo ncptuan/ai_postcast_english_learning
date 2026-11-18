@@ -1,0 +1,11 @@
+Make a Ricks Clips film: "[TITLE]". Voice file attached.
+STEP 0: read CB_RULES.md, SKILL.md, HANDOFF.md, run refresh, say "Skill checked, up to date".
+TARGET: Rick's quality. Tokens are a guide, never a reason to skip a check.
+VOICE: use my file exactly, no trims. Transcribe it and put the start/end second of every beat in the picture plan.
+BEATS: [exact words] = [what we see, one action on a named word]   (one line per beat)
+CAST: [each character, one signature colour on the hero only]
+SETS: [each place, period, named props with wear]
+LIGHT: [source + mood per beat, how it changes]
+STILLNESS: [the one planned freeze]
+SIGNATURE SHOT: [the one shot Rick would never make]
+Before I see anything: pre-build checks, check.mjs 0 FAIL, Rick side-by-side. Show me the prop list and look card first, then the hook moving, then the whole rough film.
