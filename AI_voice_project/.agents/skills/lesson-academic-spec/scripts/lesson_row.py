@@ -21,9 +21,13 @@ import re
 import sys
 from pathlib import Path
 
-ID_RE = re.compile(r"^(?:A1|A2|B1|B2|C1|C2)-\d{2}$")
+ID_RE = re.compile(r"^(?:A1|A2|B1|B2|C1|C2|NS)-\d{2}$")
 RESEARCH = "Đã tạo research chưa"
 DETAIL = "Chi tiết"
+# Path C2 giữ tên thư mục cũ. Khoá khác dùng tên thư mục khoá, không ghi vào beginning_to_c2.
+SPEC_DIR = {
+    "english-learning-path-c2": "beginning_to_c2",
+}
 
 
 def cells(line: str) -> list[str]:
@@ -54,12 +58,16 @@ def planning_files(project_root: Path) -> list[Path]:
     return sorted(path for path in root.glob("*/planning.md") if path.is_file())
 
 
-def spec_path(project_root: Path, lesson_id: str) -> Path:
-    return project_root / "working_space" / "lesson_plan" / "beginning_to_c2" / f"{lesson_id}.md"
+def spec_dir(course: str) -> str:
+    return SPEC_DIR.get(course, course)
+
+
+def spec_path(project_root: Path, lesson_id: str, course: str) -> Path:
+    return project_root / "working_space" / "lesson_plan" / spec_dir(course) / f"{lesson_id}.md"
 
 
 def detail_href(plan: Path, project_root: Path, lesson_id: str) -> str:
-    spec = spec_path(project_root, lesson_id)
+    spec = spec_path(project_root, lesson_id, plan.parent.name)
     return Path(os.path.relpath(spec, plan.parent)).as_posix()
 
 
@@ -162,7 +170,7 @@ def show_payload(project_root: Path, lesson_id: str) -> dict:
         for item in neighbors
         if item["id"] != lesson_id and key and theme_key(item["theme"]) == key
     ]
-    spec = spec_path(project_root, lesson_id)
+    spec = spec_path(project_root, lesson_id, path.parent.name)
     return {
         "ok": True,
         "id": lesson_id,
@@ -180,16 +188,16 @@ def show_payload(project_root: Path, lesson_id: str) -> dict:
 
 
 def mark(project_root: Path, lesson_id: str, dry_run: bool) -> dict:
-    spec = spec_path(project_root, lesson_id)
+    path, lines, error = locate_plan(project_root, lesson_id)
+    if error or path is None:
+        return {"ok": False, "id": lesson_id, "error": error or "ID không có trong planning.md"}
+    spec = spec_path(project_root, lesson_id, path.parent.name)
     if not spec.is_file():
         return {
             "ok": False,
             "id": lesson_id,
             "error": f"Chưa có file đặc tả: {spec}",
         }
-    path, lines, error = locate_plan(project_root, lesson_id)
-    if error or path is None:
-        return {"ok": False, "id": lesson_id, "error": error or "ID không có trong planning.md"}
     found = find_row(lines, lesson_id)
     if found is None:
         return {"ok": False, "id": lesson_id, "error": "ID không có trong planning.md"}
@@ -251,7 +259,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     lesson_id = args.lesson_id.strip()
     if not ID_RE.fullmatch(lesson_id):
-        return emit({"ok": False, "id": lesson_id, "error": "ID phải có dạng A1-01"}, 2)
+        return emit({"ok": False, "id": lesson_id, "error": "ID phải có dạng A1-01 hoặc NS-01"}, 2)
     root = args.project_root.resolve()
     courses = courses_dir(root)
     if not courses.is_dir():

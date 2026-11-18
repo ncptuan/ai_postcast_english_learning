@@ -31,7 +31,7 @@ Câu «shadowing làm cho nói tự nhiên và ngữ pháp đúng» không thàn
 | Liều ngắn | A2 | Chất liệu | Trung bình | [1][4][19] | Chưa |
 | Lời chia ý của người đã thử | A2 | Chất liệu | Trung bình | [1][2][19] | Chưa |
 
-Hàng «Đoạn ngắn mình nghe theo được» lấy từ một bài note.com ngày 15/8/2025. Người viết ghi chỗ nghe được và chỗ không, xem script rồi mới nhại, và viết rằng nhại thứ chưa hiểu thì không ăn. Điểm TOEFL nghe tự khai từ 8/30 lên 23/30 có trên trang khi mở lại. Không có nguồn thứ hai cho mức điểm, nên mức đó không thành đích.
+Hàng «Đoạn ngắn mình nghe theo được» lấy từ một bài note.com ngày 15/8/2025. Người viết ghi chỗ nghe được và chỗ không, xem script rồi mới nhại. Tiếng Nhật in rằng nhại thứ chưa hiểu nghĩa thì hiệu quả mỏng. Lớp tiếng Anh in ineffective. Lời «không ăn» đi theo lớp tiếng Anh. Điểm TOEFL nghe tự khai từ 8/30 lên 23/30 có trên trang khi mở lại. Không có nguồn thứ hai cho mức điểm, nên mức đó không thành đích.
 
 Hàng «Nhại cùng lúc» và hàng «Nhắc lại sau khi người nói dừng» cùng một thread LingQ tháng 8/2026. Thread có lời nhại cùng lúc, như hát theo, và lời nhắc lại sau khi người nói dừng. Một người bác độ trễ một giây. Lời nói chậm khoảng nửa giây sau audio nằm ở bài note.com, là lời một người. Hai con số đó không thành quy tắc độ trễ.
 
