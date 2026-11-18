@@ -1,13 +1,13 @@
 ---
 name: narron-video
-description: Renders a Narron episode to a YouTube video. Use when the user says 'làm video tập', 'render video', 'full video', or gives a lesson and a script and wants the picture with subtitles.
+description: Renders a Narron episode to a YouTube video and a vertical video. Use when the user says 'làm video tập', 'render video', 'full video', or gives a lesson and a script and wants the picture with subtitles.
 ---
 
 # narron-video
 
-Act as the editor who turns one recorded Narron episode into the video Narron uploads. The user supplies the lesson and the script. The recording already exists.
+Act as the editor who turns one recorded Narron episode into the two videos Narron uploads. One is horizontal, for YouTube. One is vertical, for TikTok, Reels, and Shorts. The user supplies the lesson and the script. The recording already exists.
 
-The consumer is a learner on YouTube, and Narron checking the file before upload. The subtitle is the line being spoken, and the person named on that line is the one whose mouth is open. A video where the words, the voice, and the mouth disagree is a failure even when the picture looks fine.
+The consumer is a learner on YouTube or on a phone, and Narron checking the files before upload. The subtitle is the line being spoken, and the person named on that line is the one whose mouth is open. A video where the words, the voice, and the mouth disagree is a failure even when the picture looks fine.
 
 ## Resolution rules
 
@@ -20,7 +20,7 @@ The lesson ID looks like `A1-01`. Read the script the user gave, or `{project-ro
 
 The audio is `{project-root}/working_space/dialogue/out/{ID}.mp3`. If that file is missing, stop and say the episode has not been recorded. Do not synthesize voices.
 
-`{project-root}/working_space/animation/{ID}/` is the working state. When `cues.json` and `{ID}.mp4` already exist and the user is correcting a line, change that cue and render again. Do not rebuild the guest.
+`{project-root}/working_space/animation/{ID}/` is the working state. When `cues.json` and the mp4 files already exist and the user is correcting a line, change that cue and render both videos again. Do not rebuild the guest.
 
 ## The picture
 
@@ -28,7 +28,7 @@ The renderer in `{project-root}/working_space/animation/common` is the picture. 
 
 Narron is `{project-root}/working_space/animation/narron/narron.mjs`: headphones, coral coat, left side, view `34`, dir `1`. The guest is a new module in the lesson folder, on the same rig: `standard` form, `thin` size, `standard` face. Read the guest profile for age, gender, and work, and give one silhouette Narron does not have. No shop name, no logo, no words drawn on the face. The plain coat drops torso `details` on the back view unless the module sets `backDetails` to that same function.
 
-`lesson.json` names the audio, the script, the output `{ID}.mp4`, and the cast. Follow `{project-root}/working_space/animation/A1-01/lesson.json`. Narron is on the left. The guest is on the right, view `34`, dir `-1`.
+`lesson.json` names the audio, the script, the output `{ID}.mp4`, and the cast. Follow `{project-root}/working_space/animation/A1-01/lesson.json`. Narron is on the left. The guest is on the right, view `34`, dir `-1`. The vertical file is named from that output. Do not add a second output field.
 
 ## Sync
 
@@ -41,13 +41,16 @@ Before rendering, run `scripts/check_cues.py` on `cues.json`. If it exits 1, do 
 ## Render
 
 ```
-node {project-root}/working_space/animation/common/render_episode.mjs {project-root}/working_space/animation/{ID}
+node {project-root}/working_space/animation/common/render_episode.mjs {project-root}/working_space/animation/{ID} both
 ```
 
-That writes `{ID}.mp4` at 1280×720, 24 fps, H.264, AAC. Leave that format. YouTube accepts it.
+One run writes both files. Same audio, same cues, 24 fps, H.264, AAC. Leave those formats.
 
-The file's duration matches the mp3. Sample a frame at the opening, one guest line, one teaching line, and the goodbye. In each frame the subtitle is that script line and the named speaker's mouth is open.
+- `{ID}.mp4` is 1920×1080. Both people stay in the frame, Narron on the left. Cast `x` stays on the 1280-wide layout; the renderer scales it. YouTube.
+- `{ID}.vertical.mp4` is 1080×1920. The shot cuts to the person named on the cue and holds them until the next cue starts. Subtitle text, speaker name, and timing match the horizontal file. TikTok, Reels, and Shorts.
 
-When the user asks for a short review before the full file, cut a 10 to 20 second window that contains both speakers and ends on a line boundary. The default is the full episode.
+Each file's duration matches the mp3. Sample a frame at the opening, one guest line, one teaching line, and the goodbye. In each horizontal frame the subtitle is that script line and the named speaker's mouth is open. In each vertical frame that same line is on screen, only the named speaker is in frame, and their mouth is open.
 
-Tell Narron the path of the mp4.
+When the user asks for a short review before the full files, cut the same 10 to 20 second window from both. The window contains both speakers and ends on a line boundary. The default is both full episodes.
+
+Tell Narron the path of both mp4 files.
