@@ -11,7 +11,7 @@ Bản kể dài hơn nằm ở `_bmad-output/story-2026-11-15.md`. Các khoá n�
 
 Narron là host cố định. Narron đang sống và làm việc ở Mỹ. Narron không chia sẻ thông tin cá nhân và không đưa địa chỉ cá nhân. Nơi chốn trong lời nói là chung chung. Chi tiết nằm ở `narron.md`. Mỗi tập Narron nói chuyện với một khách. Khách đổi theo quốc tịch và accent. Toàn bộ lời nói là tiếng Anh. Tập đứng một mình: người nghe hiểu được khi xem một tập, không cần tập trước.
 
-Người nghe muốn học tiếng Anh. Họ ở lại vì tập dễ nghe, dễ hiểu, và dạy đúng. Câu chuyện, khách và chủ đề làm cuộc nói tự nhiên. Họ không đến để tìm drama.
+Người nghe muốn học tiếng Anh. Họ ở lại vì tập dễ nghe, dễ hiểu, và dạy đúng. Câu chuyện, khách và chủ đề làm cuộc nói tự nhiên. Họ không đến để tìm drama. Khi file bài ghi `Giọng: thoải mái`, họ còn ở lại vì cuộc nói thoải mái và có câu đùa. Kiến thức vẫn tới, khéo.
 
 Tiêu đề ghi bậc. Tập B1 dùng kiến thức và từ của B1. Tập C1 dùng kiến thức và từ của C1. Sổ bài chạy từ A1 đến C2. Người đang ở một bậc chọn tập bậc đó, rồi lên bậc sau khi đã khá hơn.
 
@@ -42,6 +42,14 @@ Ví dụ lời chào kênh: "Welcome back to Narron podcast. This is a podcast f
 ## Cuộc nói
 
 Hai người nói như đang ngồi với nhau. Nhịp, ngắt, cười và đáp lại giống người thật.
+
+### Giọng
+
+Dòng `Giọng:` nằm trên file bài. Cùng dòng nằm ở `planning.md` của khoá, để bài mới chép xuống. Thiếu dòng thì coi là `học`.
+
+`học`: Narron và khách giữ giọng đang có. Chuyện được vui hoặc buồn. Câu đùa không phải việc của tập.
+
+`thoải mái`: Narron và khách nói thoải mái, như đang ngồi tám, và chen nhiều câu đùa vào trong chuyện. Câu đùa nằm trong nhịp nói, để người xem ở lại trên nền tảng giải trí. Bài vẫn tới qua chuyện và qua lần dừng, khéo. Câu đùa không làm sai nghĩa, không chế giễu người học, không mở tập bằng drama, và không thay lời giải. Nhịp tập, sàn câu của bài, và độ chính xác giữ nguyên.
 
 Khoảng 5 đến 7 lần là số lần khách nói nội dung đó vì việc đang kể cần câu đó, không phải số ô trong bảng của bài phải đọc cho đủ. Khách không đi lần lượt từng người để chưng đủ ngôi. "You're not French." rồi "He's not French." rồi "She's not French." là bảng, dù từng câu đều đúng. Một nhóm người là một câu. Một người có mặt trong chuyện được một câu khi việc của người đó cần câu đó. Ngôi hoặc dạng mà chuyện không tới thì để ngoài.
 

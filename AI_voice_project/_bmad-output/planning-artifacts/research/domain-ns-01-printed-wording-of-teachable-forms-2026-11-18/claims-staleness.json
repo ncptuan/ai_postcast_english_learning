@@ -1,0 +1,39 @@
+{
+  "claims": [
+    {
+      "claim": "structured overview local geography",
+      "class": "regulatory",
+      "pub_date": "2026-11-18"
+    },
+    {
+      "claim": "assessment grid local area and immediate needs",
+      "class": "regulatory",
+      "pub_date": "2026-11-18"
+    },
+    {
+      "claim": "language passport 2011",
+      "class": "regulatory",
+      "pub_date": "2011-01-01"
+    },
+    {
+      "claim": "europass reprint",
+      "class": "regulatory",
+      "pub_date": "2026-11-18"
+    },
+    {
+      "claim": "cambridge script levels",
+      "class": "glossary",
+      "pub_date": "2026-11-18"
+    },
+    {
+      "claim": "core inventory no shadow",
+      "class": "glossary",
+      "pub_date": "2011-01-01"
+    },
+    {
+      "claim": "shadowing sentences unconfirmed",
+      "class": "glossary",
+      "pub_date": "2026-11-18"
+    }
+  ]
+}

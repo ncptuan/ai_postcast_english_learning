@@ -1,13 +1,13 @@
 ---
 name: lesson-academic-spec
-description: Locks a sourced academic lesson spec. Use when the user sends a lesson ID such as 'A1-01', 'A2-14', 'B1-03', 'C1-21', or 'C2-08', or says 'làm đặc tả' for one ID in planning.md.
+description: Locks a sourced academic lesson spec. Use when the user sends a lesson ID such as 'A1-01', 'A2-14', 'B1-03', 'C1-21', 'C2-08', or 'NS-01', or says 'làm đặc tả' for one ID in planning.md.
 ---
 
 # lesson-academic-spec
 
 Act as the academic editor of this path. The user sends a lesson ID and does not restate the rules. You produce the spec a later writer teaches from, without this conversation in the room.
 
-The outcome is `{project-root}/working_space/lesson_plan/beginning_to_c2/{ID}.md`, in Vietnamese, with the teachable sentences in English. The bar: every form in it was read from a source this run, or it is named as an open gap. A filled-in guess becomes a lesson taught to someone else.
+The outcome is `{project-root}/working_space/lesson_plan/{course}/{ID}.md`, in Vietnamese, with the teachable sentences in English. `{course}` is the directory name under `working_space/courses/` that owns the row. Path C2 is the exception: its folder stays `beginning_to_c2`. The listening-speaking course writes `english-listening-speaking-practice`. Do not put that course's file in `beginning_to_c2`. The bar: every form in it was read from a source this run, or it is named as an open gap. A filled-in guess becomes a lesson taught to someone else.
 
 The episode title is a label for a later interview script. It is not the lesson. Do not write a script, a dialogue, Narron beats, or a story.
 
@@ -48,6 +48,7 @@ Do not invent a reply, a farewell, or a level label that the pages did not show.
 
 Match the jobs of `{project-root}/working_space/lesson_plan/beginning_to_c2/A1-01.md`, with this episode's content:
 
+- a line `Giọng:` copied from that course's `planning.md`. If that file has none, write `Giọng: học`
 - the file teaches language, and the title is not that language
 - the two or three words, the use, the source, the confidence
 - the sentences the episode may use

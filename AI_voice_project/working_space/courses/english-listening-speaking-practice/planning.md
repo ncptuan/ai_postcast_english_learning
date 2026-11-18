@@ -1,5 +1,7 @@
 # Planning
 
+Giọng: thoải mái
+
 File này cho kế hoạch làm việc của phiếu thực hành nghe nói. Lộ trình nằm ở `curriculum.md`.
 
 Mỗi hàng trong bảng Tập là một video. Sổ kiểm kê, cột **Vai**, cột **Độ khó** và cột **Độ tin** nằm ở curriculum.
@@ -24,7 +26,7 @@ Phiếu này không có cột từ mới và không có cột thể loại viế
 
 | ID | Tập | Trục | Chất liệu trong cùng lần dừng | Nguồn của lần dừng | Đã tạo research chưa | Chi tiết |
 | --- | --- | --- | --- | --- | --- | --- |
-| NS-01 | Đoạn nghe theo được | Đoạn ngắn mình nghe theo được | Ghi chỗ nghe được và chỗ không, rồi xem script, rồi mới nhại. Lời «nhại thứ chưa hiểu thì không ăn» là lời một bài. Điểm TOEFL tự khai không thành đích của tập | [4] | Chưa | |
+| NS-01 | Đoạn nghe theo được | Đoạn ngắn mình nghe theo được | Ghi chỗ nghe được và chỗ không, rồi xem script, rồi mới nhại. Tiếng Nhật là hiệu quả mỏng. Lớp tiếng Anh in ineffective. Lời «không ăn» đi theo lớp tiếng Anh. Điểm TOEFL tự khai không thành đích của tập | [4] | Rồi | [NS-01](../../lesson_plan/english-listening-speaking-practice/NS-01.md) |
 | NS-02 | Nhại cùng lúc | Nhại cùng lúc | Liều ngắn. Lời 5–10 phút với audio ngắn là lời một người. Lời chia ý đi trong lần dừng: chấm cao rồi làm ít đi, bỏ vì căng, không chạy, chỉ audio ngắn. Bình luận Reddit có lời kiệt sức và lời thấy có ích | [1][19] | Chưa | |
 | NS-03 | Nhắc khi dừng | Nhắc lại sau khi người nói dừng | Một người trong thread bác độ trễ một giây. Lời khoảng nửa giây nằm ở bài note.com, là lời một người. Hai con số không thành quy tắc độ trễ | [1][4] | Chưa | |
 | NS-04 | Lặp một khúc | Lặp một khúc ngắn | Liều ngắn. Ít nhất mười lần, lặp nhiều ngày, và năm lần đoạn 2–3 phút là lời một bài. Đoạn podcast khoảng 30 giây, khoảng 5–10 phút, là lời một bình luận. Video 10–15 phút không dừng từng câu được một người gọi là phiền | [2][4][19] | Chưa | |

@@ -1,5 +1,7 @@
 # Planning
 
+Giọng: học
+
 File này cho kế hoạch làm việc của dự án. Lộ trình học nằm ở `curriculum.md`.
 
 Mỗi hàng trong bảng Tập là một video. Sổ kiểm kê, cột **Vai** và cột **Độ khó** nằm ở curriculum.

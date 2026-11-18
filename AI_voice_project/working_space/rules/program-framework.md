@@ -14,6 +14,8 @@ Người nghe đến vì muốn học tiếng Anh. Câu chuyện, khách và ch�
 
 Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp dưới đây.
 
+Giọng lấy từ dòng `Giọng:` của file bài. Cách nói nằm ở `narron-podcast.md`.
+
 ## Trước khi viết
 
 1. Chọn khoá trong `working_space/courses/`, rồi chọn một hàng trong bảng Tập của `planning.md` khoá đó.
