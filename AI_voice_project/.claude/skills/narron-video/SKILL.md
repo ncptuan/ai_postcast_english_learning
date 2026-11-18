@@ -13,10 +13,11 @@ The consumer is a learner on YouTube or on a phone, and Narron checking the file
 
 - Bare paths and `{skill-root}` resolve from this skill's installed directory.
 - `{project-root}` → the project working directory.
+- `{course}` is the directory of the lesson file the user gave, under `working_space/lesson_plan/`. Path C2 stays `beginning_to_c2`. The listening course stays `english-listening-speaking-practice`.
 
 ## On Activation
 
-The lesson ID looks like `A1-01`. Read the script the user gave, or `{project-root}/working_space/dialogue/episodes/{ID}.txt`. Read the guest profile at `{project-root}/working_space/lesson_plan/beginning_to_c2/conversations/{ID}/guest_into.md` when that file exists. The user may point at another guest file.
+The lesson ID looks like `A1-01` or `NS-01`. Read the script the user gave, or `{project-root}/working_space/dialogue/episodes/{ID}.txt`. Read the guest profile at `{project-root}/working_space/lesson_plan/{course}/conversations/{ID}/guest_into.md` when that file exists. The user may point at another guest file.
 
 The audio is `{project-root}/working_space/dialogue/out/{ID}.mp3`. If that file is missing, stop and say the episode has not been recorded. Do not synthesize voices.
 
