@@ -19,8 +19,8 @@ import re
 import sys
 from pathlib import Path
 
-ID_RE = re.compile(r"^(?:A1|A2|B1|B2|C1|C2)-\d{2}$")
-ID_TOKEN = re.compile(r"(?:A1|A2|B1|B2|C1|C2)-\d{2}")
+ID_RE = re.compile(r"^(?:A1|A2|B1|B2|C1|C2|NS)-\d{2}$")
+ID_TOKEN = re.compile(r"(?:A1|A2|B1|B2|C1|C2|NS)-\d{2}")
 RESEARCH = "Đã tạo research chưa"
 REVIEWED = "Reviewed"
 
