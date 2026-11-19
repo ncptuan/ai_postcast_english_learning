@@ -122,7 +122,7 @@ Một tiêu đề của Học Tiếng Anh Langmaster trộn tiếng Việt với
 
 ### 8. Ảnh thumbnail mỗi video
 
-Ảnh này là bức người xem thấy trong kết quả tìm, trước khi đọc hết tiêu đề. Bố cục, tên file và chữ trên ảnh nằm ở `images/design.md`. File để tải lên là `images/{ID}/wide.png` cho video ngang và `images/{ID}/short.png` cho video dọc.
+Ảnh này là bức người xem thấy trong kết quả tìm, trước khi đọc hết tiêu đề. Bố cục và chữ trên ảnh nằm ở `images/design.md`. File để tải lên nằm trong thư mục của tập: `{ID}/wide.png` cho video ngang, `{ID}/short.png` cho video dọc, và `{ID}/upload.md` cho tiêu đề với mô tả.
 
 Trang Help thumbnail, mở ngày 19/11/2026, không nằm trong báo cáo gốc:
 

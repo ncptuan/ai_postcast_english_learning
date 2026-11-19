@@ -44,7 +44,9 @@ class FindLessonTest(unittest.TestCase):
         self.assertEqual(found["course"], "beginning_to_c2")
         self.assertTrue(found["lesson"].endswith("beginning_to_c2/A1-01.md"))
         self.assertTrue(found["scenario"].endswith("conversations/A1-01/scenario.md"))
-        self.assertTrue(found["thumbnail"].endswith("youtube/images/A1-01/wide.png"))
+        self.assertTrue(found["thumbnail"].endswith("youtube/A1-01/wide.png"))
+        self.assertTrue(found["thumbnail_short"].endswith("youtube/A1-01/short.png"))
+        self.assertTrue(found["upload"].endswith("youtube/A1-01/upload.md"))
 
     def test_missing_lesson(self) -> None:
         import tempfile

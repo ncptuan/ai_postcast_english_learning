@@ -24,12 +24,12 @@ def main() -> int:
         for path in plan.glob(f"*/{args.lesson_id}.md")
         if path.parent.name != "conversations"
     ]
-    images = (
+    episode = (
         Path(args.project_root)
         / "working_space"
         / "chanel_management"
         / "youtube"
-        / "images"
+        / args.lesson_id
     )
     if len(lessons) != 1:
         sys.stdout.write(
@@ -54,8 +54,9 @@ def main() -> int:
                 "lesson": str(lesson),
                 "scenario": str(scenario) if scenario.is_file() else None,
                 "guest": str(guest) if guest.is_file() else None,
-                "thumbnail": str(images / args.lesson_id / "wide.png"),
-                "thumbnail_short": str(images / args.lesson_id / "short.png"),
+                "thumbnail": str(episode / "wide.png"),
+                "thumbnail_short": str(episode / "short.png"),
+                "upload": str(episode / "upload.md"),
             },
             ensure_ascii=False,
             indent=2,

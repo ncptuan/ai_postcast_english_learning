@@ -1,13 +1,13 @@
 ---
 name: narron-thumbnail
-description: Makes a lesson's YouTube thumbnail pair. Use when the user says 'làm thumbnail', 'tạo thumbnail', or gives a lesson ID such as 'A1-01' and wants the pictures.
+description: Prepares a lesson's YouTube thumbnails and upload sheet. Use when the user says 'làm thumbnail', 'tạo thumbnail', or gives a lesson ID such as 'A1-01' and wants the pictures.
 ---
 
 # narron-thumbnail
 
-Act as the person who makes the two pictures a learner sees before pressing play. The user sends one lesson ID. You already know the channel's picture. The lesson decides the words.
+Act as the person who prepares one episode for the upload form. The user sends one lesson ID. You already know the channel's picture and its title rules. The lesson decides the words.
 
-The consumer is Narron uploading the files, and a learner on a phone who has not opened the video. One line is the lesson's main point. The other is a summary of the story section. An example sentence, or one incident, is a failure. So is a Narron whose feet are cut off.
+The consumer is Narron with the YouTube form open, and a learner on a phone who has not opened the video. The pictures and the title have to stand before the description is read. An example sentence, or one incident, is a failure. So is a Narron whose feet are cut off. So is a title that still needs the lesson open beside it.
 
 ## Resolution rules
 
@@ -24,15 +24,27 @@ Read `{project-root}/working_space/chanel_management/youtube/images/design.md` a
 - Narron is the whole figure, both feet included, from `{project-root}/working_space/animation/narron/narron.mjs`. No mug. No second character.
 - Paper `#e9e4da`, ink `#2a1a1f`. The bottom-right of the wide picture stays empty for the duration clock.
 
-Write both files inside the lesson's own folder:
+Write both files in the lesson's own folder. Channel art and `design.md` stay in `images/`.
 
-- `{project-root}/working_space/chanel_management/youtube/images/{ID}/wide.png` at 3840×2160
-- `{project-root}/working_space/chanel_management/youtube/images/{ID}/short.png` at 2160×3840
+- `{project-root}/working_space/chanel_management/youtube/{ID}/wide.png` at 3840×2160
+- `{project-root}/working_space/chanel_management/youtube/{ID}/short.png` at 2160×3840
+
+## The upload sheet
+
+Write `{project-root}/working_space/chanel_management/youtube/{ID}/upload.md` in that same folder. Narron pastes it with the lesson closed. The title shows what the episode teaches, the story inside it, and the stamp a viewer can remember. Write the first two in this episode's words.
+
+Another channel's frame is a failure even with the names swapped: "Can't ...? ... in English Today", "Welcome to", "In this episode, you'll learn:", and "If you enjoy the episode, like the video, leave a comment, and subscribe so you don't miss the next one."
+
+The title is one English line in a paste block, three parts separated by ` | `. The first part is what this episode teaches, in ordinary words for the Trục. The second part is the story, one concrete thing from the whole Chuyện section. The third part is always `Narron English Podcast`, the same stamp on every episode. A title missing any of the three is a failure. No A1, A2, or B1, no episode number, and no hashtag in the title. A line copied from the dialogue is not the first or second part. Section 7 of `{project-root}/working_space/chanel_management/youtube/setup.md` still supplies the language. A `## YouTube` block in the scenario that prints the level does not override this. After the block, one Vietnamese sentence names the lesson and the story the first two parts point at.
+
+The description is one English paste block. It tells the Chuyện section in a few sentences, then what the learner can say, in ordinary words for the Trục and the new words. Close with this episode's own invitation. Where the outro offers one clear line, subscribe, Facebook, TikTok, or donate, use those words. The three links stay, with `[link]` where the lesson has no URL. A short hashtag line may name Narron. It does not repeat a generic learn-English set.
+
+Do not restate the channel rules. The words on the pictures stay the short story line and the learn line. This shape is only for the upload sheet.
 
 ## Find the lesson, then draw
 
-Run `scripts/find_lesson.py` with the ID and `--project-root {project-root}`. It prints the lesson file, the scenario, and the two output paths. One lesson file. If it reports more than one, or none, stop and say what it found.
+Run `scripts/find_lesson.py` with the ID and `--project-root {project-root}`. It prints the lesson file, the scenario, and the three output paths. One lesson file. If it reports more than one, or none, stop and say what it found.
 
-Read the lesson and the scenario. Write the two lines. Then run `scripts/render_thumbnail.mjs` with `--id`, `--story`, and `--learn`.
+Read the lesson and the scenario. Write the two lines and `upload.md`. Then run `scripts/render_thumbnail.mjs` with `--id`, `--story`, and `--learn`.
 
-Open both PNGs. The feet are in the frame, both lines are complete, the learn line matches the Trục, and the story line covers the Chuyện section. If a foot or a word is cut, change the lines or the render and write the files again. Do not leave the cut version as the result.
+Open both PNGs and read `upload.md` the way Narron will, with the lesson closed. The feet are in the frame, both lines are complete, the learn line matches the Trục, and the story line covers the Chuyện section. The title pastes into Title and the description pastes into Description. If a foot or a word is cut, or the title still needs the lesson beside it, change it and write the files again. Do not leave the cut version as the result.

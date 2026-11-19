@@ -1,0 +1,31 @@
+# A1-01
+
+## Tiêu đề
+
+Dán vào ô Title.
+
+```text
+Who you are, and where you're from | The country box says Lyon | Narron English Podcast
+```
+
+Vế đầu là việc tập dạy: nói mình là ai và mình từ đâu. Vế giữa là chuyện: Emilia viết Lyon vào ô country rồi gạch. Vế cuối là dấu ấn của kênh.
+
+## Mô tả
+
+Dán vào ô Description.
+
+```text
+Emilia has just left Lyon. After work, at the café, the new-employee paper is on the table. The country box says Lyon. She crosses it out. Narron sits with her.
+
+You can say who you are, and where you are from. That is the verb to be, with questions and negatives, and the words country, France, and French.
+
+One clear line about you is a good start. Say it here if you want.
+
+Like this video, subscribe, and follow on Facebook or TikTok. The links are below, with a way to donate.
+
+Follow on Facebook: [link]
+Follow on TikTok: [link]
+Donate: [link]
+
+#Narron #OneClearLine
+```
