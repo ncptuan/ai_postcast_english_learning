@@ -1,0 +1,25 @@
+{
+  "audio": "../../dialogue/out/A1-02.mp3",
+  "script": "../../dialogue/episodes/A1-02.txt",
+  "out": "A1-02.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "module": "../narron/narron.mjs",
+      "export": "NARRONS",
+      "view": "34",
+      "dir": 1,
+      "x": 390,
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Hana",
+      "module": "./hana.mjs",
+      "export": "HANA",
+      "view": "34",
+      "dir": -1,
+      "x": 890,
+      "color": [176, 214, 168]
+    }
+  ]
+}

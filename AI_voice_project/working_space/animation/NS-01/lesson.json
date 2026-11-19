@@ -1,0 +1,26 @@
+{
+  "audio": "../../dialogue/out/NS-01.mp3",
+  "script": "../../dialogue/episodes/NS-01.txt",
+  "out": "NS-01.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "module": "../narron/narron.mjs",
+      "export": "NARRONS",
+      "view": "34",
+      "dir": 1,
+      "x": 390,
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Leila",
+      "module": "./leila.mjs",
+      "export": "LEILA",
+      "finish": "finishLeila",
+      "view": "34",
+      "dir": -1,
+      "x": 890,
+      "color": [186, 220, 196]
+    }
+  ]
+}
