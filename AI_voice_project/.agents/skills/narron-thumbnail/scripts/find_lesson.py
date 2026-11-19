@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.9"
+# ///
+"""Find one Narron lesson by ID and print the paths a thumbnail run needs."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("lesson_id")
+    parser.add_argument("--project-root", required=True)
+    args = parser.parse_args()
+
+    plan = Path(args.project_root) / "working_space" / "lesson_plan"
+    lessons = [
+        path
+        for path in plan.glob(f"*/{args.lesson_id}.md")
+        if path.parent.name != "conversations"
+    ]
+    images = (
+        Path(args.project_root)
+        / "working_space"
+        / "chanel_management"
+        / "youtube"
+        / "images"
+    )
+    if len(lessons) != 1:
+        sys.stdout.write(
+            json.dumps(
+                {"id": args.lesson_id, "found": [str(path) for path in lessons]},
+                ensure_ascii=False,
+                indent=2,
+            )
+            + "\n"
+        )
+        return 1
+
+    lesson = lessons[0]
+    conv = lesson.parent / "conversations" / args.lesson_id
+    scenario = conv / "scenario.md"
+    guest = conv / "guest_into.md"
+    sys.stdout.write(
+        json.dumps(
+            {
+                "id": args.lesson_id,
+                "course": lesson.parent.name,
+                "lesson": str(lesson),
+                "scenario": str(scenario) if scenario.is_file() else None,
+                "guest": str(guest) if guest.is_file() else None,
+                "thumbnail": str(images / args.lesson_id / "wide.png"),
+                "thumbnail_short": str(images / args.lesson_id / "short.png"),
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

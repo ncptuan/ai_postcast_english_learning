@@ -83,6 +83,30 @@ class MarkReviewedTests(unittest.TestCase):
             self.assertEqual(result.returncode, 1)
             self.assertEqual(plan.read_text(encoding="utf-8"), before)
 
+    def test_marks_ns_id(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            spec = write_spec(root, "NS-01", "NS-01 — Đoạn nghe theo được")
+            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
+            plan.write_text(
+                """# Planning
+
+| ID | Tập | Đã tạo research chưa | Chi tiết |
+| --- | --- | --- | --- |
+| NS-01 | Đoạn nghe theo được | Rồi | [NS-01](../lesson_plan/english-listening-speaking-practice/NS-01.md) |
+| NS-02 | Nhại cùng lúc | Chưa | |
+""",
+                encoding="utf-8",
+            )
+            result = run(root, spec)
+            self.assertEqual(result.returncode, 0, result.stdout)
+            text = plan.read_text(encoding="utf-8")
+            self.assertIn(
+                "| NS-01 | Đoạn nghe theo được | Reviewed | [NS-01](../lesson_plan/english-listening-speaking-practice/NS-01.md) |",
+                text,
+            )
+            self.assertIn("| NS-02 | Nhại cùng lúc | Chưa |", text)
+
     def test_unknown_id_writes_nothing(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

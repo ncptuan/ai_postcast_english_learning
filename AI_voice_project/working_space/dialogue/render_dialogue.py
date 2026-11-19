@@ -12,7 +12,7 @@ for auditioning a short scene. This script sends the whole episode.
 Usage:
     cp .env.example .env          # put ELEVENLABS_API_KEY in .env
     cp voices.example.json voices.json
-    python render_dialogue.py episode.example.txt
+    python3 render_dialogue.py episodes/episode.example.txt
 """
 
 from __future__ import annotations

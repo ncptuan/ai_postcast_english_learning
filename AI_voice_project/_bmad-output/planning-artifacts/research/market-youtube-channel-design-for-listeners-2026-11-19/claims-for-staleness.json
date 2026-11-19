@@ -1,0 +1,24 @@
+{
+  "claims": [
+    {"claim": "Banner sizes and safe area", "class": "spec", "pub_date": "2026-11", "ref": 1},
+    {"claim": "Profile picture rules, no 4 MB on Help", "class": "spec", "pub_date": "2026-11", "ref": 1},
+    {"claim": "Description max 1000 characters", "class": "spec", "pub_date": "2026-11", "ref": 2},
+    {"claim": "Channel name twice in 14 days", "class": "policy", "pub_date": "2026-11", "ref": 3},
+    {"claim": "Trailer for unsubscribed; Home up to 12", "class": "spec", "pub_date": "2026-11", "ref": 4},
+    {"claim": "Homepage watch history and Up Next", "class": "policy", "pub_date": "2026-11", "ref": 5},
+    {"claim": "Search uses title, tags, description, content", "class": "policy", "pub_date": "2026-11", "ref": 6},
+    {"claim": "Handle 3-30, distinct from channel name", "class": "spec", "pub_date": "2026-11", "ref": 7},
+    {"claim": "Subscriptions feed and highlight notifications", "class": "policy", "pub_date": "2026-11", "ref": 8},
+    {"claim": "Banner API matches Help sizes", "class": "spec", "pub_date": "2026-11", "ref": 9},
+    {"claim": "VOZ everyday listening request and replies", "class": "behavior", "pub_date": "2023-09", "ref": 10},
+    {"claim": "YouTube mainly for listening; switch when bored", "class": "pain", "pub_date": "2023-09", "ref": 10},
+    {"claim": "CI wiki level and accent index", "class": "behavior", "pub_date": "2026-11", "ref": 11},
+    {"claim": "Korea 2021 subscribe motives", "class": "quantitative", "pub_date": "2021-11", "ref": 12},
+    {"claim": "Japan 2022 subscribe motives", "class": "behavior", "pub_date": "2022-10", "ref": 13},
+    {"claim": "BBC About via vidIQ", "class": "competitive", "pub_date": "2026-11", "ref": 14},
+    {"claim": "BBC RSS titles", "class": "competitive", "pub_date": "2026-11", "ref": 15},
+    {"claim": "Luke site promise", "class": "competitive", "pub_date": "2026-11", "ref": 16},
+    {"claim": "Langmaster Vietnamese about", "class": "competitive", "pub_date": "2026-11", "ref": 17},
+    {"claim": "Langmaster bilingual title", "class": "competitive", "pub_date": "2026-11", "ref": 18}
+  ]
+}
