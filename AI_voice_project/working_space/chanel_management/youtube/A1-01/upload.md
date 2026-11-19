@@ -21,11 +21,11 @@ You can say who you are, and where you are from. That is the verb to be, with qu
 
 One clear line about you is a good start. Say it here if you want.
 
-Like this video, subscribe, and follow on Facebook or TikTok. The links are below, with a way to donate.
+Like this video, subscribe, and follow on Facebook or TikTok. The links are below.
 
-Follow on Facebook: [link]
-Follow on TikTok: [link]
-Donate: [link]
+YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
+TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
+Facebook: https://www.facebook.com/profile.php?id=61596346096803
 
 #Narron #OneClearLine
 ```

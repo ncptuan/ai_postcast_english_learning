@@ -1,0 +1,23 @@
+{
+  "claims": [
+    {"ref": 1, "class": "policy", "pub_date": "2026-11-19", "claim": "YouTube Help primary recommendation signals"},
+    {"ref": 2, "class": "policy", "pub_date": "2026-11-19", "claim": "YouTube search relevance and no paid placement"},
+    {"ref": 3, "class": "policy", "pub_date": "2026-11-19", "claim": "TikTok For You rules, page undated"},
+    {"ref": 4, "class": "policy", "pub_date": "2025-06", "claim": "Meta Feed ranking"},
+    {"ref": 5, "class": "policy", "pub_date": "2026-06", "claim": "Meta Facebook Reels ranking"},
+    {"ref": 6, "class": "policy", "pub_date": "2021-09", "claim": "YouTube blog 2021 signal list"},
+    {"ref": 7, "class": "policy", "pub_date": "2026-11-19", "claim": "YouTube multi-language audio and translated titles"},
+    {"ref": 8, "class": "policy", "pub_date": "2026-11-19", "claim": "YouTube territory block for Content Manager"},
+    {"ref": 9, "class": "policy", "pub_date": "2026-11-19", "claim": "YouTube preferred language does not change recommendations"},
+    {"ref": 10, "class": "policy", "pub_date": "2026-11-19", "claim": "YouTube video unavailable by country"},
+    {"ref": 11, "class": "policy", "pub_date": "2026-11-19", "claim": "How YouTube Works lists tags as relevance"},
+    {"ref": 12, "class": "policy", "pub_date": "2026-11-19", "claim": "Tags play a minimal role"},
+    {"ref": 13, "class": "spec", "pub_date": "2026-11-19", "claim": "Search FAQ omits tags"},
+    {"ref": 14, "class": "quantitative", "pub_date": "2026-11-19", "claim": "Description maximum 5000 characters"},
+    {"ref": 15, "class": "policy", "pub_date": "2026-11-19", "claim": "Misleading titles can be removed"},
+    {"ref": 16, "class": "spec", "pub_date": "2026-11-19", "claim": "Keep titles short, no character cap printed"},
+    {"ref": 17, "class": "policy", "pub_date": "2026-11-19", "claim": "Shorts have no minimum cadence"},
+    {"ref": 18, "class": "policy", "pub_date": "2026-11-19", "claim": "Sustainable schedule and filming in batches"},
+    {"ref": 19, "class": "quantitative", "pub_date": "2026-05", "claim": "Facebook Reels a few times a week then up to 2-3 a day"}
+  ]
+}
