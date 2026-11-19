@@ -1,16 +1,31 @@
 // Draws the two Narron thumbnails for one lesson: wide and vertical.
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
-import { buildChar } from '../../../working_space/RicksClipsSkill/RicksClips_Skill_V1.1/templates/vector2d_characters/code/castkit.mjs';
-import { drawCharacter } from '../../../working_space/RicksClipsSkill/RicksClips_Skill_V1.1/templates/vector2d_characters/code/char2d.mjs';
-import { NARRONS } from '../../../working_space/animation/narron/narron.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const projectRoot = path.resolve(here, '../../..');
+
+function projectRootFrom(start) {
+  let dir = start;
+  while (true) {
+    if (existsSync(path.join(dir, 'working_space', 'animation', 'narron', 'narron.mjs'))) return dir;
+    const parent = path.dirname(dir);
+    if (parent === dir) {
+      console.error(`Cannot find the Narron project from ${start}`);
+      process.exit(1);
+    }
+    dir = parent;
+  }
+}
+
+const projectRoot = projectRootFrom(here);
 const require = createRequire(path.join(projectRoot, 'working_space/animation/common/package.json'));
 const { Resvg } = require('@resvg/resvg-js');
+const base = pathToFileURL(`${projectRoot}${path.sep}`);
+const { buildChar } = await import(new URL('working_space/RicksClipsSkill/RicksClips_Skill_V1.1/templates/vector2d_characters/code/castkit.mjs', base));
+const { drawCharacter } = await import(new URL('working_space/RicksClipsSkill/RicksClips_Skill_V1.1/templates/vector2d_characters/code/char2d.mjs', base));
+const { NARRONS } = await import(new URL('working_space/animation/narron/narron.mjs', base));
 
 const PAPER = '#e9e4da';
 const INK = '#2a1a1f';
@@ -84,7 +99,7 @@ function figure(scale, x, y) {
   return `<g clip-path="url(#bust)" transform="translate(${x - cropLeft * scale},${y - cropTop * scale}) scale(${scale})">${drawn.body}</g>`;
 }
 
-const outDir = path.join(projectRoot, 'working_space/chanel_management/youtube/images', lessonId);
+const outDir = path.join(projectRoot, 'working_space/chanel_management/youtube', lessonId);
 mkdirSync(outDir, { recursive: true });
 
 const wideW = 3840;

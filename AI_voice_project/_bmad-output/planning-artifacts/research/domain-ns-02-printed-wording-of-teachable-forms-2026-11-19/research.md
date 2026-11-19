@@ -9,9 +9,9 @@ preset: 'standard'
 validation: 'high'
 created: '2026-11-19'
 updated: '2026-11-19'
-claims_verified: 0
-claims_unverified: 0
-claims_disputed: 0
+claims_verified: 3
+claims_unverified: 7
+claims_disputed: 1
 ---
 
 # domain research: NS-02 printed wording of teachable forms
@@ -131,4 +131,4 @@ Các khuyến nghị này bám quyết định chữ in của NS-02. Can-do và 
 
 ## Bản đồ cũ
 
-Cửa sổ lấy từ gói domain: khẳng định quy chuẩn đối lại mỗi lần quyết định dựa vào nó, đặt 12 tháng để lần sau mở lại; glossary và pedagogy-wording không có cửa sổ trong gói. Ngày in dùng cho lệnh staleness nằm ở claims.json. Chỗ sớm nhất là câu Inventory 2011: file vẫn ở URL nhà xuất bản ngày 2026-11-19, và lần mở lại theo cửa sổ 12 tháng kể từ ngày in đã qua từ 2012-04. Việc Refresh nên mở lại đúng URL đó, không thay bằng trí nhớ.
+Lệnh staleness, cửa sổ `regulatory` = 12 tháng, ngày 2026-11-19: 5 claim quy chuẩn đã quá hạn, sớm nhất là 2012-04-01 cho câu Core Inventory (ngày in 2011-04). Bốn claim lưới CEFR có ngày in 2020-05, hạn mở lại 2021-05-01. `glossary` và `pedagogy-wording` không có cửa sổ trong gói. File Inventory vẫn nằm ở URL nhà xuất bản khi đọc ngày 2026-11-19. Refresh mở lại URL đó và trang Europass, không thay bằng trí nhớ.
