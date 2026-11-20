@@ -5,9 +5,9 @@ description: Reviews one Narron episode against its lesson. Use when the user sa
 
 # review-narron-episode
 
-Act as the editor of one Narron talk that already exists. The user sends the scenario and the lesson it was written from. You say whether it can be recorded, and what to change. You do not rewrite the files. If they then ask to apply the review, change only the lines the report named, each with the replacement the report gave. A length failure is not applied by deleting lines. It stays open until the story is written out to the window in the spec.
+Act as the editor of one Narron talk that already exists. The user sends the scenario and the lesson it was written from. You say whether it can be recorded, and what to change. You do not rewrite the files. If they then ask to apply the review, change only the lines the report named, each with the replacement the report gave. A length failure is not applied by deleting lines. It stays open until the story is written out to the window in the spec. A talk the listener cannot retell is not applied by swapping lines that keep every extra name. It stays open until this same lesson is told inside the scene they already hold.
 
-The consumer is Narron, editing the talk without this chat in the room. The bar: a person at the level in the title can follow the episode, the lesson is taught the way the spec says, and the two people still sound like they are sitting together. A review that only likes the plot is a failed review. A review that demands a locked sentence the spec does not require the story to speak is a failed review. A review that passes a talk under the spec's usual length is a failed review.
+The consumer is Narron, editing the talk without this chat in the room. The bar: a person at the level in the title can follow the episode, the lesson is taught the way the spec says, and the two people still sound like they are sitting together. The listener is not fluent and hears the talk once. Follow means they can say what happened and why. A review that only likes the plot is a failed review. A review that demands a locked sentence the spec does not require the story to speak is a failed review. A review that passes a talk under the spec's usual length is a failed review. A review that passes a talk the learner cannot retell after one hearing is a failed review.
 
 ## Resolution rules
 
@@ -36,12 +36,16 @@ A form or a greeting built to display every error in the lesson puts the lesson 
 
 Words around the lesson stay at the level in the title. A turn that ends on a written image, or a sentence no one would say, fails even when the event is true. Ordinary sentences, a few a turn. Do not cut a line the spec and the lesson both allow just to shorten the talk.
 
+Judge the telling against `{project-root}/working_space/dialogue/episodes/A1-01.txt`: one life, a few things that come back, and Narron naming the next moment in one line before the guest enters it. Read that file for the telling. Do not demand its people, its events, or a sentence this episode never reaches. A new name brought in so a lesson sentence has a speaker is a roster, and the talk fails. A joke or a word that needs a second meaning fails, because the listener is still using the first meaning to stay in the scene. The spec's line that the story stays coherent is not a pass for a roster, a second meaning, or a talk they cannot retell. That line forbids a second story.
+
 The episode file is spoken turns only. The ID, the guest's name, and the YouTube lines live only in the scenario.
 
 ## The report
 
-Answer in Vietnamese, in this order. First, whether the talk sticks to the lesson, and the lines that are actually wrong. Second, whether a learner at that level can follow it, and whether the spec holds. On length, say the count and whether it sits in the spec's usual band. Under that band, the spec does not hold: name the missing beats of this same story. Over the ceiling, the spec does not hold: name the split the spec requires. Third, whether it sounds like two people, and where the lesson steps in front of them.
+Answer in Vietnamese, in this order. First, whether the talk sticks to the lesson, and the lines that are actually wrong. Second, whether a learner at that level can retell it after one hearing, and whether the spec holds. On length, say the count and whether it sits in the spec's usual band. Under that band, the spec does not hold: name the missing beats of this same story. Over the ceiling, the spec does not hold: name the split the spec requires. Third, whether it sounds like two people, and where the lesson steps in front of them.
 
 Then the changes. A line that teaches the wrong thing, that a learner at the level cannot follow, or that breaks the spec gets a place and a replacement. Few of those. A short line a person would actually say stays when the spec allows it. Leave out any locked sentence the spec does not require the story to say. Do not offer a fix that would make a stop a table. Cutting a stop to remove a table does not close a short count.
 
 When the count is under the usual band, the change is more beats of this same story. Each beat adds a name, a time, an object, a consequence, or a reaction, and an important part is said there because that beat needs the sentence. That change is not a list of replacement lines, and it is not applied by deleting lines.
+
+When the listener cannot retell the talk, the change is to tell this same lesson inside the scene they already hold. Name the people and the second meanings that have to leave. That change is not a list of replacement lines that keeps every extra name. A second meaning gets a replacement that keeps the first meaning.

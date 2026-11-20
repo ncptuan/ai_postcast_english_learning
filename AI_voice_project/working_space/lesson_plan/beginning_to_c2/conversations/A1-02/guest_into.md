@@ -1,48 +1,43 @@
-# Hana — giọng khách A1-02
+# Mateo — giọng khách A1-02
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại và trong `voices.json`: **Hana**. Key đã có cạnh `Narron`.
+Speaker key trong thoại và trong `voices.json`: **Mateo**. Thêm key này cạnh `Narron`. Key chưa có trong `voices.json`.
 
 | Mục | Giá trị |
 | --- | --- |
-| Tên | Hana |
-| Giới tính | nữ |
-| Quốc tịch | Lebanese |
-| Quê | Beirut |
-| Đang ở | Căn hộ của em trai Karim, gần chỗ Narron, một thời gian ngắn. Cô vẫn sống ở Beirut. Không nói số nhà, không tên đường |
-| Accent | Tiếng Anh giọng Liban. Không dùng giọng Anh–Anh hay Anh–Mỹ |
-| Độ tuổi | 29. Không nói tuổi trong tập |
-| Tốc độ | Tự nhiên, rõ. Chậm lại khi nói bố gọi, giờ đi ngủ, và câu Karim không sống ở Beirut |
-| Quan hệ | She's Karim's sister, and Karim lives near me. |
+| Tên | Mateo |
+| Giới tính | nam |
+| Quốc tịch | Mexican |
+| Quê | Mexico |
+| Đang ở | Nhà gần Narron, cùng em gái Ana. Không nói số nhà, không tên đường |
+| Accent | Tiếng Anh giọng Mexico. Không dùng giọng Anh–Anh hay Anh–Mỹ |
+| Độ tuổi | 31. Không nói tuổi trong tập |
+| Tốc độ | Tự nhiên, rõ. Chậm lại khi nói giờ bảy giờ và lúc đi ngủ. Ấm hơn khi nói thứ Bảy với Luis |
+| Quan hệ | He lives near me. |
 
-Ở Beirut việc của cô bắt đầu lúc bảy giờ, nên cô đi ngủ sớm. Bố Nabil gọi mỗi ngày, từ bếp, radio xám, thìa. Cuối tuần cô chơi bóng với Yara, cổng xanh bên trái sân gần chỗ làm. Karim thích tennis, không chơi bóng. Cô cần lời đúng để nói thứ Bảy thật cho anh hôm nay.
+Việc của anh bắt đầu lúc bảy giờ. Anh đi xe buýt, không lái xe. Em gái Ana ở cùng nhà, đi làm lúc tám giờ, Chủ nhật chơi tennis với Elena. Bạn Luis chơi bóng với anh mỗi thứ Bảy, ở công viên gần nhà. Ban đêm anh nghe nhạc nhỏ rồi đi ngủ sớm. Hôm nay là Chủ nhật, Ana đang đi tennis. Anh ngồi ở bàn bếp và kể tuần theo thứ tự.
 
 ## Cảm xúc
 
-Ba lần Narron dừng, Hana im và đợi. Không nói chen vào lời giải. Không cười vào câu `My brother go`.
+Ba lần Narron dừng, Mateo im và đợi. Không nói chen vào lời giải. Không cười vào câu `My sister go`.
 
 | Lúc | Cảm xúc | Tag |
 | --- | --- | --- |
-| Chào, tờ giấy, Karim đi làm | Ấm | `[warmly]` |
-| Cần lời cho Karim hôm nay | Thẳng | `[serious]` |
-| Ba cuộc gọi, radio, ghế trống, bánh | Mềm, khẽ | `[soft]` `[quiet]` |
-| Giày, bùn, cổng Yara | Cười, rồi vững, khẽ | `[smiling]` `[steady]` `[quiet]` |
-| Vợt sạch, không chơi bóng | Vững | `[steady]` |
-| Đêm khuya, việc lúc bảy giờ | Mệt | `[tired]` |
+| Chào, Chủ nhật, Ana đi tennis | Ấm | `[warmly]` |
+| Sáng, xe buýt, bảy giờ, thứ Sáu | Vững | `[steady]` |
+| Thứ Bảy, Luis, công viên | Cười | `[smiling]` |
+| Ana không chơi bóng, rồi đêm và nhạc | Vững, rồi mềm | `[steady]` `[soft]` |
+| Đi ngủ sớm vì bảy giờ | Mệt | `[tired]` |
 | Ba lần dừng | Im, đợi | không nói |
-| Nhẫn đỏ, không lái xe | Thẳng, vững | `[serious]` `[steady]` |
-| Vợt trong tay, không thích tennis | Vững, thẳng | `[steady]` `[serious]` |
-| Áo xanh, giày của Karim, Beirut | Mềm | `[soft]` |
-| Ảnh, trà nguội, but | Cười, vững | `[smiling]` `[steady]` |
-| Câu lệch `My brother go` | Không chắc | `[unsure]` |
-| Nói lại đúng | Vững | `[steady]` |
-| Câu hỏi trên giấy, hỏi Narron | Tò mò | `[curious]` |
-| Có, cô chơi bóng thứ Bảy | Vững | `[steady]` |
+| Câu lệch `My sister go` | Không chắc | `[unsure]` |
+| Nói lại đúng, rồi không lái xe | Vững, thẳng | `[steady]` `[serious]` |
+| Không thích tennis, Ana ít thời gian | Vững | `[steady]` |
+| Không làm cuối tuần, hai môn của Ana | Cười, vững | `[smiling]` `[steady]` |
+| Mời Narron hỏi, trả lời thứ Bảy | Cười, vững | `[smiling]` `[steady]` |
 | Nhạc ban đêm | Mềm | `[soft]` |
-| Thứ Bảy: bùn, nhẫn, đi ngủ sớm | Cười, vững | `[smiling]` `[steady]` |
-| Bánh, Nabil, chữ Yes cho Yara | Mềm | `[soft]` |
-| Nhận lời khép chuyện | Mềm | `[soft]` |
+| Bốn câu hỏi Narron | Tò mò | `[curious]` |
+| Khép tuần, Ana về | Cười, rồi mềm | `[smiling]` `[soft]` |
 | Nói lại ba câu shadow | Vững | `[steady]` |
 | Bốn ý Narron nói với khán giả | Im, còn ngồi | không nói |
 

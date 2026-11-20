@@ -7,31 +7,31 @@ Narron: [gentle] Tell me the room first. Then we find the words.
 Narron: [gentle] Her face is on the screen.
 Rafael: [soft] Inês. My mother. She is in Porto. A yellow clock is on her wall. A white cup is in her hand. I see her mouth. The sound is off.
 Narron: [soft] You leave the sound off.
-Rafael: [quiet] The window is loud. I want the right words before she hears me. Her face is here from eight twenty. One text sits under her face. Sofia. I leave the text. My mother comes first.
+Rafael: [quiet] The window is loud. I want the right words before she hears me. It is eight twenty. Her face is here. One text sits under her face. Sofia. I leave the text. My mother comes first.
 Narron: [gentle] Two coats on the window chair.
-Rafael: [steady] Your coat is wet from the same rain. My gray coat is under it. Water from my coat runs to my shoe. I move my shoe. The book stays on this table, by the children's door.
+Rafael: [steady] This wet coat is yours, Narron. My gray coat is under your coat. Water from my gray coat runs to my shoe. I move my shoe.
 Narron: [gentle] A towel.
 Rafael: [steady] A white towel is under the coat. The towel is wet. My hand is cold. I keep the book on the dry side of the table.
-Narron: [gentle] Your pocket.
-Rafael: [steady] A yellow bus ticket is in the coat pocket. It is wet. I put it on the towel. Seven forty is still on it. It is the bus home. The coat is still wet. The mat by the door is wet again. I touch the mat. It is cold. It's raining again.
-Narron: [quiet] The glass.
-Rafael: [steady] Water is on the glass. It is loud. She hears that and she thinks the children are up. I don't see them at the door. It's raining hard. Rain, you know, water coming down from the sky.
+Narron: [gentle] The pocket of your gray coat.
+Rafael: [steady] A yellow bus ticket is in my gray coat. It is wet. I put it on the towel. The ticket says seven forty. That is my bus home. The mat by the door is wet again. It's raining again.
+Narron: [quiet] Listen to the window.
+Rafael: [steady] Water is on the window. It is loud. She hears that and she thinks the children are up. I don't see them at the door. It's raining hard. Rain, you know, water coming down from the sky.
 Narron: [quiet] You keep the book away from the coat.
 Rafael: [quiet] I keep it away. The page stays dry. The water stays by the window chair. She sees the coat when the phone moves. I leave the phone here, face up, sound off. The noise is the window. I want her to know that before she talks.
 Narron: [soft] The door.
-Rafael: [soft] The door is open a little. A blue lamp is on. I see the lamp. I don't see their faces. Lina's red shoe is outside the door. One shoe. The other shoe is in the room. I leave this shoe here. A sound from this shoe wakes her.
+Rafael: [soft] The door is open a little. A blue lamp is on. I see the lamp. I don't see their faces. Lina's red shoe is outside the door. One shoe. The other shoe is in the room. I leave this shoe here. If the door hits this shoe, Lina wakes.
 Narron: [soft] A glass by the lamp.
 Rafael: [soft] A clear glass, with a little water. Lina's. It is by the lamp. The door hits the shoe. She wakes. Then my mother hears her. I don't open the door. The glass stays. Her water stays.
 Narron: [soft] A book on their chair.
-Rafael: [soft] A thin book. A red dog is on the cover. Eight is their time. The dog book is on their chair from eight. Theo's gray blanket is half out of the bed. I don't go back in for the blanket.
+Rafael: [soft] A thin book. A red dog is on the book. They go to bed at eight. The dog book is on their chair. Theo's gray blanket is out of the bed. I don't go in for the blanket.
 Narron: [soft] You stay at the door.
 Rafael: [quiet] My hand is on the door. The lamp stays on. The shoe stays. The dog book stays. The loud thing is still the window. No sound comes from the bed. The children are sleeping. Sleep, you know, rest with the eyes closed.
 Narron: [quiet] You close the door a little more.
 Rafael: [quiet] A little more. Not all the way. From this chair I hear the shoe. I hear a small sound from the lamp. I come back to the table. The phone is still bright. Her mouth is still moving. She still hears only the rain.
 Narron: [gentle] The book is open.
-Rafael: [steady] The book is open on page four. A green cup is on the page. The tea is cold. I move the cup. I don't drink. A loud cup wakes Lina. The pencil is in my hand. A small box is on the page. I fill one box. Then the phone gets bright. I stop.
-Narron: [gentle] Two boxes.
-Rafael: [steady] Two boxes stay empty. The cup stays off the page. My name is on the first page. The exam is at nine in the morning. I am with this book at this table.
+Rafael: [steady] The book is open on page four. A green cup is on the page. The tea is cold. I move the cup. I don't drink. If the cup is loud, Lina wakes. The pencil is in my hand. I write one answer. I don't write the other two. Then the phone gets bright. I stop.
+Narron: [gentle] The other two answers.
+Rafael: [steady] Two answers stay empty. The cup stays off the page. My name is on the first page. The exam is at nine in the morning. I am with this book at this table.
 Narron: [serious] The line for the book.
 Rafael: [serious] I'm studying for tomorrow's exam. Study, you know, learn a subject. The exam is in the morning. I am with the book. My voice stays down. The lamp is on in their room.
 Narron: [quiet] The pencil.
@@ -41,9 +41,9 @@ Narron: [steady] I'm studying for tomorrow's exam. This is a line for this momen
 Narron: [steady] You use am, is, or are, and a word with -ing. I am becomes I'm. Study keeps the y. Studying.
 Narron: [clear] We don't say "I studying for tomorrow's exam."
 Narron: [gentle] Okay, we were at the dark TV.
-Rafael: [steady] The TV is dark. A gray remote is on the book. The small red light is off. Theo's cup is in the sink. It is clean. No water is in it. The cup is there from ten past eight.
-Narron: [gentle] She hears the cup.
-Rafael: [serious] She hears the cup. Her mouth moves. She thinks the TV is on. The remote stays on the book. The screen stays black. A bright screen wakes Theo. I'm not doing that.
+Rafael: [steady] The TV is dark. A gray remote is on the book. The small red light is off. Theo's cup is in the sink. It is clean. No water is in it. I put the cup there at ten past eight, before this call.
+Narron: [gentle] She hears the sink.
+Rafael: [serious] She hears the sink. Her mouth moves. She thinks the TV is on. The remote stays on the book. The screen stays black. A bright screen wakes Theo. I'm not doing that.
 Narron: [quiet] The remote stays on the book.
 Rafael: [steady] It stays. I don't pick it up. The cup stays in the sink. I don't turn the phone to the TV. The screen stays black. The noise is the sink, then the window. Not the TV. Not the children.
 Narron: [gentle] Your bag is by the door.
@@ -55,9 +55,9 @@ Rafael: [tired] I look at her. The yellow clock is behind her. A red chair is th
 Narron: [soft] The photo.
 Rafael: [soft] Lina in a red hat. Theo on her arm. She holds their faces and she walks. She talks to the photo. She doesn't talk to this room. Her mouth moves again.
 Narron: [soft] She keeps talking.
-Rafael: [tired] She keeps talking. I turn the sound on for one moment. She asks, and she doesn't wait. I turn it off. The rain hits the glass. She still talks. She doesn't hear the room. She doesn't see the book. The photo stays up.
+Rafael: [tired] She keeps talking. I turn the sound on for one moment. She asks, and she doesn't wait. I turn it off. The rain hits the window. She still talks. She doesn't hear the room. She doesn't see the book. The photo stays up.
 Narron: [serious] The line is for her.
-Rafael: [serious] The line is for her. Not for you. You're not listening. Her clock moves. Her cup moves. She sees the wet coat. I wait. The sound stays off until the words are right.
+Rafael: [serious] This line is for my mother. You're not listening, Mum. Her clock moves. Her cup moves. She sees the wet coat. I wait. The sound stays off until the words are right.
 Narron: [warmly] Hey, Listener.
 Narron: [steady] You're not listening. Not makes this line a no. His mother is not listening.
 Narron: [steady] Two good lines. You're not listening. You aren't listening. For I, the short line is I'm not.
@@ -68,9 +68,9 @@ Narron: [gentle] Are you listening? The word is listening.
 Rafael: [steady] Are you listening?
 Narron: [steady] I'm listening. I hear you. I hear the rain.
 Narron: [gentle] You look at the two doors.
-Rafael: [curious] The bedroom door is there. This table is here. I sit here, not in the bedroom. In the bedroom the shoe is far. What am I doing here?
+Rafael: [curious] The bedroom door is there. This table is here. I sit here, not in the bedroom. What am I doing here?
 Narron: [gentle] The book is on this table. Lina's door is there. You hear that door from this chair.
-Rafael: [quiet] In the bedroom I don't hear the shoe. From this chair I hear it. The blue lamp is still on. I see the lamp from here. A small sound. The dog book doesn't fall. I stay in this chair.
+Rafael: [quiet] From this chair I hear the shoe. The blue lamp is still on. I see the lamp from here. A small sound. The dog book doesn't fall. I stay in this chair.
 Narron: [warmly] Ask me, and wait.
 Rafael: [curious] What are you doing?
 Narron: [steady] I'm listening to you. My coat is on the window chair. The book is yours.
@@ -79,23 +79,23 @@ Narron: [steady] What are you doing? This question puts are first, then you, the
 Narron: [steady] Are, am, or is comes before the person. Doing is the -ing word.
 Narron: [clear] We don't say "Do you listening?"
 Narron: [gentle] Okay, we were at the call, at her screen.
-Rafael: [steady] A white clock by the sink says eight forty. I turn the sound on. Inês. The children are sleeping. The blue lamp is on. Lina's shoe is by the door. The shoe is quiet. Theo's blanket stays half out. I don't go in.
+Rafael: [steady] Now the white clock by the sink says eight forty. I turn the sound on. Inês. The children are sleeping. The blue lamp is on. Lina's shoe is by the door. The shoe is quiet. Theo's blanket stays half out. I don't go in.
 Narron: [soft] You turn the phone to the window.
-Rafael: [steady] I turn it. She sees the glass. The mat is wet. The yellow ticket is on the towel. It's raining. The noise is the rain. It is not the children. It is not the TV. Her eyes go to the glass.
+Rafael: [steady] I turn it. She sees the window. The mat is wet. The yellow ticket is on the towel. It's raining. The noise is the rain. It is not the children. It is not the TV. Her eyes go to the window.
 Narron: [gentle] The book.
-Rafael: [soft] I hold the book up. Page four. One box is full. Two boxes are empty. The pencil is on the page. The green cup is off the page. I'm studying, Mum.
+Rafael: [soft] I hold the book up. Page four. One answer is there. Two answers are empty. The pencil is on the page. The green cup is off the page. I'm studying, Mum.
 Narron: [soft] She sees the page.
 Rafael: [soft] She sees the page. Her mouth stops. She nods, one small nod. She puts the photo face down. The white cup stays still. She sits in the red chair. The yellow clock stays behind her. She hears the rain. I keep my voice down. The lamp stays on.
 Narron: [soft] You show her the door.
 Rafael: [soft] I turn the phone to the door. She sees the blue lamp. She sees the red shoe. She doesn't ask again. The shoe doesn't move. I turn the phone back to the book.
-Narron: [gentle] The second box.
-Rafael: [steady] I fill the second box. She watches the pencil. She doesn't talk. The third box stays empty. My voice stays down. The blue lamp stays on. She stays in the red chair, and the photo stays down.
+Narron: [gentle] The second answer.
+Rafael: [steady] I write the second answer. She watches the pencil. She doesn't talk. The third answer stays empty. My voice stays down. The blue lamp stays on. She stays in the red chair, and the photo stays down.
 Narron: [gentle] The blue scarf.
-Rafael: [steady] The blue scarf is on the hook. Sofia's keys are not on the hook. She is at work. She's working now. Her text stays under the call. I leave it. The children stay quiet. The house stays quiet for her. I don't call.
+Rafael: [steady] The blue scarf is on the hook. Sofia's keys are not on the hook. She's working now. I don't call.
 Narron: [gentle] Water on your hand.
-Rafael: [tired] Water from my coat is on my hand. I move my gray coat to the hook, next to her scarf. The book stays dry. The white towel stays on the window chair. The yellow ticket stays on the towel. Your coat stays on the window chair. I sit down. The pencil goes back to page four.
+Rafael: [tired] Water from my gray coat is on my hand. I move my gray coat to the hook, next to her scarf. Your coat stays on the window chair, Narron. I sit down.
 Narron: [soft] The door.
-Rafael: [soft] The door stays a little open. The red shoe stays. The dog book stays on their chair. Lina's glass stays by the lamp. I don't pick the shoe up. In the morning the shoe is the first thing she sees. Tonight I stay with one empty box. The exam is at nine. I stay with this page.
+Rafael: [soft] The door stays a little open. The red shoe stays. The dog book stays on their chair. Lina's glass stays by the lamp. I don't pick the shoe up. In the morning Lina sees this shoe first. Tonight one answer stays empty. The exam is at nine. I stay with this page.
 Narron: [warmly] You have the words for her tonight, Rafael. I'm glad.
 Rafael: [soft] Thank you. The words are ready. She sees the book. The children stay quiet. The sound stays on. The yellow clock stays behind her.
 Narron: [warmly] Rafael, Listener, we are going to say these lines together. Say them with me if you want.

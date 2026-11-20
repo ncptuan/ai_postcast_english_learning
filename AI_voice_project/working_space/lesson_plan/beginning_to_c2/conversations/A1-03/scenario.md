@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-03.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bếp nhà Rafael, gần nhà Narron. Không số nhà, không tên đường |
 | Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay, gắn căn bếp. Rồi một câu chào kênh. Rồi Rafael là ai, quan hệ một câu, chủ đề. Rafael: Hi. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 2015 từ. Nói rõ, khoảng 12,6 phút, trong khoảng 12–15 phút.
+Lời thoại 1944 từ. Nói rõ, khoảng 12,2 phút, trong khoảng 12–15 phút.
 
 `[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn của câu có; chỗ hay lẫn của câu không; chỗ hay lẫn của câu hỏi. Lời kết không dùng `[clear]`.
 
