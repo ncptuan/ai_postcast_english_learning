@@ -55,6 +55,14 @@ def main() -> int:
         "thumbnail": str(episode / "wide.png"),
         "thumbnail_short": str(episode / "short.png"),
         "upload": str(episode / "upload.md"),
+        "tiktok": str(
+            Path(args.project_root)
+            / "working_space"
+            / "chanel_management"
+            / "tiktok"
+            / args.lesson_id
+            / "caption.md"
+        ),
     }
     sys.stdout.write(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     if not guest.is_file():

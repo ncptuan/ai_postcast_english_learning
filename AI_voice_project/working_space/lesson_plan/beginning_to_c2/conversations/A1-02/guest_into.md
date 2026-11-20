@@ -11,7 +11,8 @@ Speaker key trong thoại và trong `voices.json`: **Mateo**. Thêm key này c�
 | Quốc tịch | Mexican |
 | Quê | Mexico |
 | Đang ở | Nhà gần Narron, cùng em gái Ana. Không nói số nhà, không tên đường |
-| Accent | Tiếng Anh giọng Mexico. Không dùng giọng Anh–Anh hay Anh–Mỹ |
+| Accent | Tiếng Anh giọng Mexico. Đây là giọng của nhân vật |
+| Giọng thu | Tiếng Anh giọng Mỹ. ElevenLabs không có giọng Mexico, nên bản nghe là giọng Mỹ |
 | Độ tuổi | 31. Không nói tuổi trong tập |
 | Tốc độ | Tự nhiên, rõ. Chậm lại khi nói giờ bảy giờ và lúc đi ngủ. Ấm hơn khi nói thứ Bảy với Luis |
 | Quan hệ | He lives near me. |
@@ -41,4 +42,4 @@ Ba lần Narron dừng, Mateo im và đợi. Không nói chen vào lời giải.
 | Nói lại ba câu shadow | Vững | `[steady]` |
 | Bốn ý Narron nói với khán giả | Im, còn ngồi | không nói |
 
-Không giả giọng bằng chính tả sai.
+Quốc tịch và quê vẫn là Mexico. Chữ trên YouTube và TikTok gọi nước là Mexico, và gọi giọng người nghe thấy, tức giọng Mỹ. Không gọi bản thu này là giọng Mexico. Không giả giọng Mexico bằng chính tả sai.

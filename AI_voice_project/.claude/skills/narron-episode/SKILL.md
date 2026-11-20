@@ -28,7 +28,7 @@ The lesson's ID is the heading or filename, like `A1-01`. Its axis, its two or t
 Write three files:
 
 - `{project-root}/working_space/lesson_plan/{course}/conversations/{ID}/scenario.md` in Vietnamese: the life, which of the three directions it is (the guest wants advice, Narron is learning from the guest, or the guest is confiding), where the glosses fall, each stop quoted in full, the shadow lines, and the YouTube description.
-- `{project-root}/working_space/lesson_plan/{course}/conversations/{ID}/guest_into.md` in Vietnamese, for the voice: speaker key, name, gender, nationality, accent, age, pace, and emotion by beat. The speaker key matches the name at the start of their lines.
+- `{project-root}/working_space/lesson_plan/{course}/conversations/{ID}/guest_into.md` in Vietnamese, for the voice: speaker key, name, gender, nationality, accent, age, pace, and emotion by beat. The speaker key matches the name at the start of their lines. The Accent row is the accent the character would have. If the voice vendor has no voice for that accent, add a Giọng thu row with the accent the listener will hear and the reason. Do not fake the missing accent by misspelling the lines. Quốc tịch and Quê stay the person's country.
 - `{project-root}/working_space/dialogue/episodes/{ID}.txt` in English. One turn a line, `Name: [tag] words`. Only spoken turns. No `#` lines, no title, no guest name, no description. This file is sent for voice editing, so anything that is not a spoken turn would travel with the job. Tags are delivery, as in `{project-root}/working_space/dialogue/episodes/episode.example.txt`.
 
 Spoken lines are English. Where Narron may speak about home is in the spec.
