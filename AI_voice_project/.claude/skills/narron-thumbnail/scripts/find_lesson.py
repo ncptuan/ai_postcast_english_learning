@@ -46,23 +46,19 @@ def main() -> int:
     conv = lesson.parent / "conversations" / args.lesson_id
     scenario = conv / "scenario.md"
     guest = conv / "guest_into.md"
-    sys.stdout.write(
-        json.dumps(
-            {
-                "id": args.lesson_id,
-                "course": lesson.parent.name,
-                "lesson": str(lesson),
-                "scenario": str(scenario) if scenario.is_file() else None,
-                "guest": str(guest) if guest.is_file() else None,
-                "thumbnail": str(episode / "wide.png"),
-                "thumbnail_short": str(episode / "short.png"),
-                "upload": str(episode / "upload.md"),
-            },
-            ensure_ascii=False,
-            indent=2,
-        )
-        + "\n"
-    )
+    payload = {
+        "id": args.lesson_id,
+        "course": lesson.parent.name,
+        "lesson": str(lesson),
+        "scenario": str(scenario) if scenario.is_file() else None,
+        "guest": str(guest) if guest.is_file() else None,
+        "thumbnail": str(episode / "wide.png"),
+        "thumbnail_short": str(episode / "short.png"),
+        "upload": str(episode / "upload.md"),
+    }
+    sys.stdout.write(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+    if not guest.is_file():
+        return 1
     return 0
 
 
