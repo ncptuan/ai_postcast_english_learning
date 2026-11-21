@@ -1,6 +1,6 @@
 ---
 name: narron-thumbnail
-description: Prepares a lesson's YouTube thumbnails, upload sheet, and TikTok caption. Use when the user says 'làm thumbnail', 'tạo thumbnail', or gives a lesson ID such as 'A1-01' and wants the pictures or the TikTok caption.
+description: Prepares a lesson's YouTube thumbnails, upload sheet, TikTok caption, and Facebook post. Use when the user says 'làm thumbnail', 'tạo thumbnail', or gives a lesson ID such as 'A1-01' and wants the pictures, the TikTok caption, or the Facebook post.
 ---
 
 # narron-thumbnail
@@ -51,10 +51,18 @@ The first line is the title's first part, the same words. The next sentence says
 
 The opened TikTok page does not give a number of posts per day. For You usually does not show two videos in a row from the same person, and a new upload may not enter For You yet. This vertical video goes on a different day from the long YouTube video.
 
+## The Facebook post
+
+Write `{project-root}/working_space/chanel_management/facebook/{ID}/post.md`. Narron pastes the block into Tạo bài viết, with the lesson closed. The learner scrolling the page has not opened the video. Facebook has one text box. The episode's YouTube URL in that box is what builds the preview card from the wide thumbnail. Do not paste the YouTube description, the channel URL list from `social_link.md`, or a translation block.
+
+The first line is the title's first part, the same words. The next sentence says the country and the accent the listener hears, then one concrete thing from the Chuyện section. The hashtag line follows the YouTube rule. The YouTube URL is its own line, copied from `{project-root}/working_space/chanel_management/youtube/{ID}/link.md`. A missing link file means the video is not up yet: leave that line out, and say so after the block. A URL you made up, a timestamp you added, or `[link]` is a failure. After the block, one Vietnamese sentence names the lesson, the country, and the accent the post points at.
+
+This post shares the long YouTube video. It is not a Reel, and it is not the vertical video.
+
 ## Find the lesson, then draw
 
-Run `scripts/find_lesson.py` with the ID and `--project-root {project-root}`. It prints the lesson file, the scenario, the guest file, and the output paths, including the TikTok caption. One lesson file. If it reports more than one, or none, or the guest file is missing, stop and say what it found.
+Run `scripts/find_lesson.py` with the ID and `--project-root {project-root}`. It prints the lesson file, the scenario, the guest file, and the output paths, including the TikTok caption and the Facebook post. One lesson file. If it reports more than one, or none, or the guest file is missing, stop and say what it found.
 
-Read the lesson, the scenario, and the guest file. Write the two lines, `upload.md`, and the TikTok caption. Then run `scripts/render_thumbnail.mjs` with `--id`, `--story`, and `--learn`.
+Read the lesson, the scenario, and the guest file. Write the two lines, `upload.md`, the TikTok caption, and the Facebook post. Then run `scripts/render_thumbnail.mjs` with `--id`, `--story`, and `--learn`.
 
-Open both PNGs and read `upload.md` and the TikTok caption the way Narron will, with the lesson closed. The feet are in the frame, both lines are complete, the learn line matches the Trục, and the story line covers the Chuyện section. The title pastes into Title, opens with the words a learner types, and names the accent the listener hears. The description pastes into Description, opens with those same words, and names the country and that accent. The country comes from Quốc tịch and Quê. The accent comes from Giọng thu when that row exists, and from Accent when it does not. The Vietnamese title and description are on the sheet for the translation fields. The TikTok caption's first line is the title's first part. If a foot or a word is cut, the title still needs the lesson beside it, the accent or the country is missing, the heard accent is named as the wished one, or the first sentence does not repeat the title's first part, change it and write the files again. Do not leave the cut version as the result.
+Open both PNGs and read `upload.md`, the TikTok caption, and the Facebook post the way Narron will, with the lesson closed. The feet are in the frame, both lines are complete, the learn line matches the Trục, and the story line covers the Chuyện section. The title pastes into Title, opens with the words a learner types, and names the accent the listener hears. The description pastes into Description, opens with those same words, and names the country and that accent. The country comes from Quốc tịch and Quê. The accent comes from Giọng thu when that row exists, and from Accent when it does not. The Vietnamese title and description are on the sheet for the translation fields. The TikTok caption's first line and the Facebook post's first line are the title's first part. The Facebook URL, when `link.md` exists, is that file's URL and nothing else. If a foot or a word is cut, the title still needs the lesson beside it, the accent or the country is missing, the heard accent is named as the wished one, the first sentence does not repeat the title's first part, or the post invents a video URL, change it and write the files again. Do not leave the cut version as the result.

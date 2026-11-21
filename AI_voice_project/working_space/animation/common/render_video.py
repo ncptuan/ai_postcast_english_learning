@@ -5,8 +5,9 @@ The room, the subtitle bar, and the mouth flap are the same for every lesson.
 landscape (default): 1920x1080, both people in one frame. YouTube.
                      lesson.json x is still on a 1280-wide layout; it is scaled up.
 portrait:            1080x1920, hard cut to whoever is speaking. TikTok, Reels, Shorts.
-                     Subtitle text and timing stay on the same cues. The shot
-                     changes when the cue's speaker changes.
+                     Subtitle text and timing stay on the same cues. The bar
+                     ends above the channel name and the description, and grows
+                     upward. The shot changes when the cue's speaker changes.
 
 Usage:
   python3 render_video.py <lesson-folder> [landscape|portrait|both|portrait-stills|portrait-sample]
@@ -37,14 +38,17 @@ FONT_CANDIDATES = [
     "/Library/Fonts/Arial Bold.ttf",
 ]
 
-# 9:16. Subtitle sits above the platform buttons; the speaker fills the frame.
+# 9:16. The channel name and the description cover the bottom of the phone
+# on TikTok, Reels, and Shorts. The burned subtitle ends at P_SUB_BOTTOM and
+# grows upward, so a short line stays by the feet and off the mouth.
+# 1480 clears that band on a posted 1080x1920 frame. The speaker stays put.
 PW, PH = 1080, 1920
 P_FLOOR = 1340
 P_CHAR_H = 1120
 P_FEET = P_FLOOR + 16
 P_MARGIN_L = 64
 P_MARGIN_R = 108
-P_BOTTOM = 220
+P_SUB_BOTTOM = 1480
 P_PAD_X = 28
 
 
@@ -224,10 +228,10 @@ def paint_portrait(sprites, shots, name, active, flap, n, lines, colors, cue):
     img.paste(sprite, (shot["x"] - sprite.width // 2, P_FEET - sprite.height + int(bob)), sprite)
     if cue:
         block_h = 20 + 36 + len(lines) * 54
-        top = PH - P_BOTTOM - block_h
+        top = P_SUB_BOTTOM - block_h
         draw_subtitle(
             img, lines, cue["speaker"], colors[cue["speaker"]],
-            (P_MARGIN_L, top, PW - P_MARGIN_R, PH - P_BOTTOM),
+            (P_MARGIN_L, top, PW - P_MARGIN_R, P_SUB_BOTTOM),
             (P_MARGIN_L + P_PAD_X, top + 16),
             P_FONT_NAME, P_FONT, 54, 40,
         )

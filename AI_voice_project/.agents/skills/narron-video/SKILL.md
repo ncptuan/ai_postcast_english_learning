@@ -48,9 +48,9 @@ node {project-root}/working_space/animation/common/render_episode.mjs {project-r
 One run writes both files. Same audio, same cues, 24 fps, H.264, AAC. Leave those formats.
 
 - `{ID}.mp4` is 1920×1080. Both people stay in the frame, Narron on the left. Cast `x` stays on the 1280-wide layout; the renderer scales it. YouTube.
-- `{ID}.vertical.mp4` is 1080×1920. The shot cuts to the person named on the cue and holds them until the next cue starts. Subtitle text, speaker name, and timing match the horizontal file. TikTok, Reels, and Shorts.
+- `{ID}.vertical.mp4` is 1080×1920. The shot cuts to the person named on the cue and holds them until the next cue starts. Subtitle text, speaker name, and timing match the horizontal file. The burned subtitle ends above the channel name and the description, because those cover the bottom of the phone, and the bar grows upward from there. A short line stays by the feet and off the mouth. The horizontal subtitle stays at the bottom of its frame. TikTok, Reels, and Shorts.
 
-Each file's duration matches the mp3. Sample a frame at the opening, one guest line, one teaching line, and the goodbye. In each horizontal frame the subtitle is that script line and the named speaker's mouth is open. In each vertical frame that same line is on screen, only the named speaker is in frame, and their mouth is open.
+Each file's duration matches the mp3. Sample a frame at the opening, one guest line, one teaching line, and the goodbye. In each horizontal frame the subtitle is that script line and the named speaker's mouth is open. In each vertical frame that same line is on screen above the channel name and the description, only the named speaker is in frame, and their mouth is open.
 
 When the user asks for a short review before the full files, cut the same 10 to 20 second window from both. The window contains both speakers and ends on a line boundary. The default is both full episodes.
 

@@ -63,6 +63,14 @@ def main() -> int:
             / args.lesson_id
             / "caption.md"
         ),
+        "facebook": str(
+            Path(args.project_root)
+            / "working_space"
+            / "chanel_management"
+            / "facebook"
+            / args.lesson_id
+            / "post.md"
+        ),
     }
     sys.stdout.write(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     if not guest.is_file():

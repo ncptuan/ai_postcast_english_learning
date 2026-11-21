@@ -79,7 +79,7 @@ Dán đoạn này. Đếm sẵn: 337 ký tự.
 ```text
 Narron English Podcast is for listening to everyday spoken English.
 
-Each episode is a short conversation. The words stay in English, so you can follow along whether or not you speak Vietnamese.
+Each episode is a short conversation. The words stay in English
 
 Start with the channel trailer, then play the episodes in order. You can listen more than once.
 
