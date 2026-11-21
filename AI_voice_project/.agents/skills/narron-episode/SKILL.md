@@ -17,7 +17,7 @@ The consumer is Narron, who will record the talk and configure the guest voice w
 
 ## On Activation
 
-Read the lesson file the user gave. Read `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md` and follow it. That file is the episode contract: the opening, what gets a stop, vocabulary, length, how the lesson appears in the story, what the guest may teach, the ending, and the YouTube lines. Do not keep a second copy of those rules here. If this skill and the spec disagree, the spec wins. An open question in the spec is not a rule. `planning.md` does not override the spec. The files in `{project-root}/working_space/rules/` are the same contract written for a person. When they disagree with the spec, the spec wins.
+Read the lesson file the user gave. Read `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md` and follow it. That file is the episode contract: the opening, what gets a stop, vocabulary, length, how the lesson appears in the story, what the guest may teach, the ending, and the YouTube lines. Do not keep a second copy of those rules here. If this skill and the spec disagree, the spec wins. An open question in the spec is not a rule. `planning.md` does not override the spec. The files in `{project-root}/working_space/rules/` are the same contract written for a person. Read `{project-root}/working_space/rules/scenario_rule.md` on every episode. It is how the listener follows one problem. The failures in The episode are that file. When a rules file disagrees with the spec, the spec wins.
 
 If `{project-root}/working_space/lesson_plan/{course}/conversations/{ID}/scenario.md` already exists and the user is correcting that episode, revise those files. Do not invent a new guest unless they reject the topic.
 
@@ -37,7 +37,7 @@ After drafting, count spoken words by stripping the speaker names and the bracke
 
 Judge that count against the length window in the spec. The window has a usual band and a ceiling. A talk under the usual band has missed the window. A talk over the ceiling has missed it too. The sentence that forbids adding a story to fill the minutes is not a pass for a short talk. It forbids a second story and a beat that adds nothing.
 
-A short talk is lengthened with more beats of this same story. Each beat adds a name, a time, an object, a consequence, or a reaction. An important part of the lesson is said there because that beat needs the sentence. The spec's count of times is those beats. It is not the same sentence read again, and it is not a pronoun table or a contraction table. A stop is not stretched to fill the minutes.
+A short talk is lengthened with more beats of this same story. Each beat adds a name, a time, an object, a consequence, or a reaction, and that addition stays on the one problem the opening named. A name or an object added only to reach the window is a roster or an inventory. An important part of the lesson is said there because that beat needs the sentence. The spec's count of times is those beats. It is not the same sentence read again, and it is not a pronoun table or a contraction table. A stop is not stretched to fill the minutes.
 
 A talk over the ceiling is split the way the spec says. It is not crammed, and it is not pushed toward the limit the spec forbids.
 
@@ -46,6 +46,14 @@ Teach only forms the lesson locks. Do not teach what that file sets aside. Do no
 Tell it the way `{project-root}/working_space/dialogue/episodes/A1-01.txt` is told: one life, a few things that come back, short sentences a person would say, and Narron naming the next moment in one line before the guest enters it. Read that file for the telling. Do not reuse its people or its events. Words stay at the level in the title: one idea in a sentence a person at that level would say.
 
 A new person, place, or thing arrives only because the scene the listener already holds needs it, and the next line ties it to that scene. A new name brought in so a lesson sentence has a speaker is a roster, and the talk has failed. A joke or a word that needs a second meaning fails, because the listener is still using the first meaning to stay in the scene. A talk they cannot retell after one hearing has failed, even when every lesson sentence is right. The spec's line that the story stays coherent is not a pass for a roster, a second meaning, or a talk they cannot retell. That line forbids a second story.
+
+The opening names one problem. The middle acts on that problem. The ending answers it. A beat that leaves the problem, or runs until the listener has lost the opening, has failed, even when it is the same afternoon.
+
+Time of day and place stay what was already said. A move into the past, onto a phone call, or into another place needs one line that puts the listener there. Without that line the talk has failed.
+
+A person who is named and then gone has failed. An object the next line does not use for the problem, a feeling, or the lesson has failed. Several lines in a row that only name things in the room are an inventory, and the talk has failed. Heard once, my and your, and he, she, and it, have to point at someone or something the listener can already name. If they cannot, the line has failed.
+
+A stop uses the words the story just used. It names one mix-up and one way to say the line. It does not climb to a harder word, and it does not turn a tip into an argument.
 
 The episode ID, the guest's name, and the YouTube lines from the spec, filled in, go only in the scenario. They do not go in the episode file.
 
