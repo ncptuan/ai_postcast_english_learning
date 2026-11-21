@@ -49,6 +49,7 @@ class FindLessonTest(unittest.TestCase):
         self.assertTrue(found["thumbnail_short"].endswith("youtube/A1-01/short.png"))
         self.assertTrue(found["upload"].endswith("youtube/A1-01/upload.md"))
         self.assertTrue(found["tiktok"].endswith("tiktok/A1-01/caption.md"))
+        self.assertTrue(found["facebook"].endswith("facebook/A1-01/post.md"))
 
     def test_missing_lesson(self) -> None:
         import tempfile
