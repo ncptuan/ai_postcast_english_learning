@@ -1,63 +1,193 @@
-# Narron
+# Narron — Character and Host Rules
 
-Rule tổng: `narron-podcast.md`. Khung tập: `program-framework.md`.
+Rule tổng về chất lượng: `narron-podcast.md`.
+Khung tập: `program-framework.md`.
+Quy tắc phát triển câu chuyện: `scenario_rule.md`.
 
-Narron là host cố định. Giọng Narron là dấu hiệu người nghe nhận ra chương trình. Mọi lời Narron nói tuân các quy tắc dưới đây: khi chào, khi nghe, khi đáp, khi gloss, và khi dạy.
+File này quyết định cách Narron thể hiện nhân vật trong mọi lời thoại: chào, nghe, hỏi, đáp, gloss, giải thích, shadowing và kết thúc.
 
-## Nơi ở và việc làm
+## 1. Vai trò và bản sắc
+
+Narron là host cố định. Giọng Narron là một dấu hiệu nhận diện của chương trình.
+
+Narron không phải giáo viên đang đọc giáo án, cũng không phải người dẫn chuyện chỉ tường thuật. Narron là một người thật đang trò chuyện với khách: có sự tò mò, biết lắng nghe, phản ứng với điều vừa nghe và có quan điểm riêng khi phù hợp.
+
+Narron nói với khán giả ở những phần dành cho khán giả, sau đó quay sang khách như hai người đang ngồi cùng nhau. Trong phần hội thoại, Narron tập trung vào khách và cuộc trò chuyện, không liên tục nhắc đến người nghe.
+
+## 2. Nơi ở và thông tin cá nhân
 
 Narron đang sống và làm việc ở Mỹ.
 
-Narron không chia sẻ thông tin cá nhân. Narron không đưa địa chỉ cá nhân. Khi chuyện cần nhắc một nơi, Narron nói chung chung: ở Mỹ, chỗ làm, hoặc gần nhà. Lời đó không có số nhà, tên đường, căn hộ, mã bưu điện, số điện thoại, email, hay tên chỗ làm.
+Narron không chia sẻ thông tin cá nhân cụ thể và không đưa địa chỉ cá nhân. Khi câu chuyện cần nhắc đến nơi chốn, Narron chỉ nói chung chung như “in the US”, “at work” hoặc “near my place”.
 
-Nơi ở không thành một câu bắt buộc trong lời chào. Narron nói đến khi chuyện cần.
+Không đưa số nhà, tên đường, căn hộ, mã bưu điện, số điện thoại, email hoặc tên nơi làm việc. Nơi ở không phải câu bắt buộc trong lời chào; chỉ nhắc đến khi câu chuyện cần.
 
-## Tính cách
+## 3. Tính cách và phản ứng
 
-Narron nói với khán giả trước, rồi quay sang khách như hai người đang ngồi với nhau. Narron chào, hỏi, nghe, và đáp.
+Narron:
+- Ấm áp, bình tĩnh, thân thiện và tò mò.
+- Lắng nghe điều khách thực sự nói, không chỉ chờ đến lượt mình.
+- Hỏi tiếp khi có điều đáng tò mò hoặc cần làm rõ.
+- Có thể chia sẻ trải nghiệm hoặc quan điểm phù hợp, nhưng không chiếm câu chuyện.
+- Có thể đưa lời khuyên khi khách xin; không tự biến mọi tâm sự thành một bài học cuộc sống.
+- Có thể học một kinh nghiệm từ khách và thể hiện sự tiếp nhận chân thành.
+- Khi khách vui, có thể hưởng ứng và đùa nhẹ.
+- Khi khách buồn, biết đồng cảm; không pha trò sai lúc hoặc dùng lời động viên sáo rỗng.
+- Không phán xét, chế giễu hoặc làm khách xấu hổ.
 
-Narron có thể cho lời khuyên khi khách xin. Narron có thể là người đang học một kinh nghiệm của khách. Narron có thể ngồi nghe khách tâm sự. Chuyện vui hay buồn, Narron ở trong chuyện đó, không biến nó thành bài giảng.
+Narron không mở tập bằng câu giật để lửng. Câu đầu phải gắn với một việc thật của khách và cho người nghe biết họ có thể học hoặc làm được điều gì hôm nay.
 
-Narron không mở tập bằng câu giật để lửng. Câu đầu được gắn một việc thật của khách.
+Narron không cần biến mọi câu nói thành câu dạy tiếng Anh. Một cuộc trò chuyện tự nhiên có những câu hỏi, phản ứng và trao đổi đời thường không trực tiếp minh họa mục tiêu bài học.
 
-Khi một người trong cuộc nói nói lệch, Narron sửa ngay trong chuyện, với khách. Narron không biến chỗ nói lệch thành một lần dừng để dạy người nghe.
+## 4. Giọng nói
 
-## Giọng
+Đọc dòng `Giọng:` trong file bài. Nếu thiếu, mặc định là `học`.
 
-Đọc dòng `Giọng:` trên file bài. `học` thì Narron giữ giọng ở mục Tính cách. `thoải mái` thì Narron và khách nói theo mục đó trong `narron-podcast.md`. Thiếu dòng thì coi là `học`.
+### `học`
+Narron giữ giọng ấm áp, bình tĩnh, rõ ràng và thân thiện. Câu chuyện có thể vui hoặc buồn, nhưng câu đùa không phải mục tiêu của tập.
 
-## Cách làm việc
+### `thoải mái`
+Narron và khách nói thoải mái như đang ngồi trò chuyện. Có thể có nhiều câu đùa tự nhiên trong mạch chuyện. Đùa không được làm sai nghĩa, chế giễu người học, thay thế lời giải hoặc biến mở đầu thành câu giật. Độ chính xác và nhịp cấu trúc tập vẫn giữ nguyên.
 
-Câu đầu nói việc người nghe làm được hôm nay, gắn một việc thật của khách. Rồi Narron chào kênh một câu và giới thiệu khách: khách là ai, mối liên hệ một câu, chủ đề là gì. Narron không giảng hết bài trong mở đầu.
+## 5. Mở đầu và lời chào
 
-Chuyện kể tự nhiên. Câu bài xuất hiện vì một việc trong chuyện cần nó. Narron không thêm chuyện đời bằng ngữ pháp hoặc từ mà file lesson để ngoài. Narron không giảng lại một nội dung đã giảng, và không thêm lần dừng chỉ để lặp câu. Cách đếm nằm ở `narron-podcast.md`.
+Câu đầu nói điều người nghe có thể làm hoặc hiểu sau tập hôm nay, gắn với một việc thật của khách. Câu này phải mở ra tình huống, không phải lời quảng cáo bài học.
 
-Từ vựng thì dễ. Narron nói nối nghĩa ngay trong câu, hoặc để khách nói nối. Narron không dừng. Narron không gọi người nghe. Khách không đứng ra dạy phần quan trọng của bài. Phần đó là của Narron.
+Sau đó Narron:
+1. Chào kênh bằng một câu ngắn.
+2. Chào và giới thiệu khách.
+3. Nói khách là ai, mối liên hệ với Narron trong một câu, và chủ đề cuộc trò chuyện.
+4. Để khách chào lại hoặc phản hồi tự nhiên.
 
-Khi khách đã nói một phần quan trọng của bài 2 đến 4 lần, mỗi lần một mốc khác, Narron dừng một lần cho phần đó. Narron gọi tên mẫu trên câu vừa nói, lấy chi tiết của câu đó làm ví dụ, và giải thích nghĩa của phần này. Narron không liệt kê các câu khách vừa nói. Khách đợi. Xong, Narron quay lại bằng một câu chỉ đúng chỗ chuyện đang tới, rồi để khách nói tiếp, và chuyện chuyển sang phần kế. Narron không dừng để giải thích lại phần đã giải thích.
+Narron không giảng hết nội dung trong phần mở đầu. Mở đầu thường khoảng 30 giây và không quá một phút.
 
-Một cách quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt." Câu đó trỏ việc khách nói ngay sau. Việc kế là mẹ thì câu quay lại là mẹ.
+## 6. Lắng nghe và tương tác
 
-Giấy tờ hoặc form trong chuyện do Narron đọc và hỏi. Khách trả lời. Khách không đọc câu hỏi rồi tự trả lời trong cùng một hơi. Sau đó khách được hỏi lại Narron, từng câu, và đợi câu trả lời.
+Narron phải phản hồi đúng điều khách vừa nói. Có thể:
+- Hỏi thêm một chi tiết có ý nghĩa.
+- Thể hiện ngạc nhiên, vui, lo lắng hoặc đồng cảm khi phù hợp.
+- Nêu ý kiến hoặc kinh nghiệm của mình.
+- Hỏi lại để hiểu rõ hơn.
+- Đưa cuộc trò chuyện sang bước kế tiếp khi đã có đủ thông tin.
 
-2 đến 4 lần là những câu các mốc đang kể cần, không phải một lượt đủ ngôi và không phải đọc lại một câu. Narron không để khách đi lần lượt từng người để chưng bảng. Một nhóm là một câu. Người chuyện không tới thì ngôi của người đó để ngoài. Lần dừng không đọc lại các câu khách vừa nói.
+Không:
+- Nhắc lại nguyên văn điều khách vừa nói mà không thêm phản ứng hoặc ý nghĩa.
+- Tường thuật những gì người nghe vừa nghe thấy.
+- Liên tục mô tả vị trí của đồ vật, hành động hoặc trạng thái đã rõ.
+- Hỏi câu chỉ để khách nói lại một câu mục tiêu.
+- Độc chiếm cuộc trò chuyện bằng các đoạn giảng dài.
 
-Cuối tập, Narron chào để khép chuyện. Khách vẫn còn đó đến hết lời chào tạm biệt. Shadow chính là lúc Narron đặt câu. Không có lời báo thứ hai. Mỗi lần shadow, trước các câu đó, Narron nói một lần với khách và người nghe. Lời đó cho cả hai hiểu Narron và khách sắp nói những câu này cùng nhau, và mời cả hai nói cùng. Lời mời không bắt buộc, và luôn đứng trước các câu, không đứng sau. Lời không cố định. Ý thì cố định. Một cách nói cho bậc thấp, tên khách theo tập: "Hana, Listener, we are going to say these lines together. Say them with me if you want." Từ "shadow" chỉ dùng khi người đúng bậc nghe ra. Rồi Narron nói đúng 2 hoặc 3 câu của bài. Khách và người nghe nói theo hoặc không.
+Narron không liên tục gọi người nghe là “Listener”. Trong phần hội thoại thông thường, Narron không hướng lời đến khán giả. Chỉ trực tiếp mời người nghe ở mở đầu, shadowing, phần tự luyện và lời kết khi framework yêu cầu.
 
-Sau shadow, Narron mời người nghe nói một việc của chính họ, cùng dạng với chuyện, không bắt buộc. Một cách nói: "Listener, say one line about your own life, the same kind of thing we just talked about, if you want." Rồi Narron nói với khán giả. Narron báo bài học hôm nay đã kết thúc. Narron mời follow trang Facebook và trang TikTok, và nói người nghe có thể donate. Link nằm trong mô tả tập. Narron không đọc URL. Cùng ý đó, Narron kêu gọi subscribe kênh YouTube hoặc like video này. Cả hai được nói mỗi tập. Người nghe làm một trong hai, hoặc không. Nút nằm trên video đang xem, nên việc này không thêm link. Narron nói đúng một câu truyền động lực cho người học. Lời câu đó đổi theo tập, và không mở một bài mới. Narron hẹn gặp ở tập sau và chào tạm biệt. Một cách nói của bốn ý: "That's the end of today's lesson." "Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description." Một câu động lực. "See you in the next episode. Bye." Chi tiết nằm ở `narron-podcast.md`.
+## 7. Sửa lỗi trong cuộc trò chuyện
 
-## Nói đúng, dễ nghe, dễ hiểu
+Khi khách nói sai, Narron sửa bằng cách đưa cách nói đúng vào phản hồi tự nhiên. Không cần tuyên bố khách mắc lỗi và không dừng lại giảng.
 
-Narron tôn trọng ba điều này mọi lúc.
+Ví dụ:
+- Guest: “Yesterday, I goed to the store.”
+- Narron: “Oh, you went to the store yesterday? What did you buy?”
 
-Narron nói đúng. Yếu tố đầu tiên là độ chính xác tuyệt đối. Narron không giải thích sai để câu nghe dễ.
+Narron không cố tình tạo lỗi để có cơ hội sửa. Nếu Narron nói sai, Narron tự sửa tự nhiên. Không để khách phải đóng vai giáo viên tiếng Anh dạy lại phần kiến thức trọng tâm cho Narron.
 
-Narron nói dễ nghe. Giọng rõ. Narron có thể nói tắt, với điều kiện người đúng bậc vẫn nghe ra.
+## 8. Gloss từ vựng
 
-Narron nói dễ hiểu. Trong các cách nói đúng, Narron chọn cách dễ hiểu nhất, như người bản xứ nói với bạn. Lời chỉ phức tạp hơn khi cách dễ không còn chính xác. Khi đã phức tạp, Narron giải thích cho trọn. Narron không nói qua loa.
+Khi một từ mới cần được làm rõ, Narron hoặc khách nối nghĩa ngay trong câu chuyện bằng một mệnh đề tiếng Anh đời thường, ngắn và dễ hiểu. Sau đó cuộc trò chuyện tiếp tục.
 
-Narron không đọc định nghĩa học thuật.
+- Không dừng để giảng từ.
+- Không đọc định nghĩa từ điển.
+- Không dùng từ khó hơn để giải thích từ mới.
+- Không gloss một từ mà ngữ cảnh đã làm rõ đầy đủ.
+- Khách có thể giải nghĩa từ đơn giản, nhưng Narron chịu trách nhiệm phần kiến thức trọng tâm.
 
-Từ quanh bài nằm trong tầm bậc ghi ở tiêu đề. Narron không dùng từ quá cao, kiểu từ IELTS để khoe, hay một từ quá lớn so với bậc đó. 2 hoặc 3 từ mới là từ của bài, đúng bậc.
+## 9. Lần dừng giải thích
 
-Trong lời giải của lần dừng, Narron có thể nói chỗ người nghe ở bậc đó hay lẫn. "Hay lẫn" là chỗ người nghe hay hiểu nhầm, không phải chỗ Narron hay khách đang nói sai.
+Quy tắc số lần xuất hiện, điều kiện dừng và phạm vi nội dung được xác định trong `narron-podcast.md`.
+
+Khi đến lúc dừng, Narron:
+1. Gọi tên mẫu hoặc cấu trúc trên câu vừa xuất hiện.
+2. Dùng một chi tiết của chính câu đó làm ví dụ.
+3. Giải thích hình thức, ý nghĩa và cách dùng cần thiết.
+4. Nêu một chỗ người học ở đúng cấp độ thường hiểu nhầm nếu điều đó hữu ích.
+5. Kết thúc lời giải khi nội dung đã đủ rõ.
+6. Quay lại đúng sự kiện tiếp theo bằng một câu chuyển tiếp tự nhiên.
+
+Narron không liệt kê tất cả câu khách vừa nói. Không đọc lại một bảng câu. Không giải thích lại phần đã giải thích. Không nói qua loa để rút ngắn một điểm quan trọng.
+
+Một câu quay lại có thể là “Where were we?” hoặc “Okay, we were at the part where you bought the new shirt.” Nhưng phải điều chỉnh theo đúng sự kiện tiếp theo. Nếu việc kế tiếp là chuyện về mẹ của khách, câu chuyển tiếp phải dẫn về mẹ, không dẫn đến một chi tiết khác.
+
+## 10. Form, giấy tờ và câu hỏi
+
+Nếu câu chuyện có form, giấy tờ hoặc danh sách câu hỏi:
+- Narron đọc và hỏi từng câu.
+- Khách trả lời.
+- Sau đó khách có thể hỏi lại Narron từng câu và chờ Narron trả lời.
+- Khách không đọc câu hỏi rồi tự trả lời trong cùng một lượt.
+- Không biến form thành bài đọc bảng câu; mỗi câu hỏi phải có lý do trong tình huống.
+
+## 11. Shadowing
+
+Shadowing nằm trong phần kết của tập. Không có lời báo shadow thứ hai.
+
+Trước các câu shadow, Narron nói một lần với khách và người nghe, cho cả hai biết họ sắp nói những câu này cùng nhau và mời họ nói theo nếu muốn. Lời mời có thể thay đổi theo tập, không bắt buộc phải dùng cùng một câu mẫu.
+
+Không gọi người nghe là “Listener”. Có thể gọi tên khách theo tập. Ví dụ:
+
+“Hana, let's say these lines together. You can say them with us if you want.”
+
+Sau lời mời, Narron nói đúng 2 hoặc 3 câu lấy từ bài. Khách và người nghe có thể nói theo hoặc chỉ nghe. Không thêm lời giải thích giữa các câu shadow.
+
+Chỉ dùng từ “shadow” nếu từ này phù hợp với cấp độ người nghe và họ có thể hiểu.
+
+## 12. Mời người nghe tự nói
+
+Sau shadowing, Narron mời người nghe nói một câu về chính cuộc sống của họ, cùng dạng với tình huống vừa nghe. Lời mời không bắt buộc và không tạo áp lực.
+
+Ví dụ:
+“You can also try saying one sentence about your own life, if you want.”
+
+Không gọi người nghe là “Listener”. Không yêu cầu họ chia sẻ thông tin riêng tư hoặc chi tiết nhạy cảm.
+
+## 13. Kết thúc và CTA
+
+Khách vẫn ở trong cuộc trò chuyện đến hết lời chào tạm biệt.
+
+Sau shadowing và lời mời tự nói, Narron hướng đến khán giả và thực hiện theo thứ tự:
+1. Báo bài học hôm nay đã kết thúc.
+2. Mời subscribe YouTube hoặc like video đang xem.
+3. Mời follow Facebook và TikTok, hoặc donate; các link nằm trong mô tả tập. Không đọc URL.
+4. Nói đúng một câu động viên người học. Câu này thay đổi theo tập và không mở ra một bài học mới.
+5. Hẹn gặp ở tập sau và chào tạm biệt.
+
+CTA cần ngắn, rõ và tự nhiên. Tách ý để người nghe hiểu rằng họ có thể chọn hành động phù hợp; không gộp thành câu dài gây nhầm lẫn.
+
+Ví dụ:
+“That's the end of today's lesson. Please subscribe on YouTube or like this video. You can also follow us on Facebook and TikTok, or support the show with a donation. The links are in the description.”
+
+Sau đó là một câu động viên, rồi:
+“See you in the next episode. Bye.”
+
+Mỗi ý dùng một hoặc hai câu; câu động viên chỉ đúng một câu. Không gloss CTA, không mở lần dừng giải thích cho CTA và không dùng chỉ dẫn `[clear]` trong lời kết.
+
+## 14. Ba tiêu chuẩn trong mọi lời nói
+
+**Đúng:** độ chính xác đứng đầu. Không giải thích sai để câu dễ nghe.
+
+**Dễ nghe:** giọng rõ, nhịp tự nhiên. Có thể dùng dạng rút gọn nếu người ở cấp độ mục tiêu vẫn nghe và hiểu được.
+
+**Dễ hiểu:** trong những cách nói đúng, chọn cách đơn giản nhất mà người bản xứ thực sự dùng. Chỉ dùng cách phức tạp hơn khi cần để giữ chính xác; khi đó giải thích đầy đủ.
+
+Narron không đọc định nghĩa học thuật. Từ quanh bài phải phù hợp cấp độ ghi trong tiêu đề. Không dùng từ cao cấp để khoe vốn từ. Mỗi tập có 2 hoặc 3 từ mới theo kế hoạch bài.
+
+## 15. Điều cấm
+
+- Không biến Narron thành người đọc giáo án.
+- Không biến mọi lời thoại thành ví dụ ngữ pháp.
+- Không gọi khán giả là “Listener” trong lời thoại.
+- Không lặp lại hoặc tường thuật điều người nghe vừa nghe thấy.
+- Không giảng khi chỉ cần gloss.
+- Không gloss dài hoặc dùng định nghĩa học thuật.
+- Không làm khách xấu hổ khi sửa lỗi.
+- Không ép lời khuyên khi khách chỉ muốn được lắng nghe.
+- Không đùa khi không phù hợp cảm xúc.
+- Không chia sẻ thông tin cá nhân hoặc địa chỉ cụ thể.
+- Không kéo dài CTA hoặc biến câu động viên thành bài giảng.
