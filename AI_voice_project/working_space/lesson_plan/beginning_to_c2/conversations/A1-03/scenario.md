@@ -15,13 +15,13 @@ Lời thu: `working_space/dialogue/episodes/A1-03.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn gần nhà Narron, buổi tối. Một cuốn sách, trang cuối. Không địa chỉ, không tên chỗ làm |
 | Mở | Câu đầu, `[clear]`, là việc người nghe làm được hôm nay, gắn cuốn sách đang mở trên bàn. Rồi một câu chào kênh. Rồi Yara là ai, quan hệ một câu, chủ đề. Yara: Hi. Good evening. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1942 từ. Nói rõ, khoảng 12,1 phút, trong khoảng 12–15 phút.
+Lời thoại 1360 từ. Nói rõ, khoảng 8,5 phút. Khoảng thường của hợp đồng tập vẫn là 12–15 phút. Bản này ngắn hơn vì đã cắt phần lặp.
 
 `[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn của khẳng định; chỗ hay lẫn của phủ định; chỗ hay lẫn của câu hỏi. Lời kết không dùng `[clear]`.
 
 ## Chuyện
 
-Một vấn đề: Yara phải đọc xong trang cuối của cuốn tiếng Ý trước khi đi bộ về. Ngày mai là kỳ thi. Nhà cô để tối, vì trẻ đang ngủ. Nếu bật đèn, các con thức. Bàn này đã có đèn, nên cô đọc ở đây. Ở nhà thì không.
+Một vấn đề: Yara phải đọc xong trang cuối của cuốn tiếng Ý trước khi đi bộ về. Ngày mai là kỳ thi. Nhà cô để tối, vì trẻ đang ngủ. Mẹ cô ở nhà với các con. Nếu bật đèn, các con thức. Bàn này đã có đèn, nên cô đọc ở đây. Ở nhà thì không.
 
 Cô để một dấu mực cạnh dòng đầu, để khỏi mất chỗ. Túi để cạnh ghế. Cô không xách túi khi trang chưa xong.
 
@@ -43,9 +43,11 @@ Trang hết. Bút vào sách, sách vào túi. Cô tìm chìa khóa bằng tay, 
 
 Yara nói nối, không gọi người nghe.
 
-- Trang cuối, Yara: `I'm studying Italian right now. Study, you know, I sit with this book and I learn it.`
-- Cửa sổ, Yara: `It's raining. Rain, you know, water comes down outside.`
-- Mười giờ, Yara: `The children are sleeping. Sleep, you know, they are in bed and their eyes are closed.`
+Cảnh đã cho thấy nghĩa, nên Yara không nói câu `you know`.
+
+- Trang cuối, Yara: `I'm studying Italian right now.`
+- Cửa sổ, Yara: `It's raining.`
+- Mười giờ, Yara: `The children are sleeping.`
 
 Italian không phải từ của tập. Narron chỉ nói một câu trong nhịp, không dừng: `Studying. The y in study stays.`
 
@@ -63,7 +65,7 @@ Yara im. Narron không liệt kê các câu cô vừa nói. Một câu `[clear]`
 
 Câu `[clear]`: `We don't say The children sleeping.`
 
-Quay lại: `Okay, we were at the phone, at ten.` Việc kế là mười giờ, trẻ vẫn ngủ, rồi John gọi.
+Quay lại: `Okay. The phone, at ten.` Việc kế là điện thoại, rồi John gọi.
 
 Không đọc bảng ngôi. Không nói «thấy now thì dùng tiếp diễn».
 
@@ -80,7 +82,7 @@ Yara nói lại đúng. Chuyện không dừng. Việc của anh ở Pháp, và 
 1. Ảnh trên điện thoại, tay cô che máy. `I'm not doing that.`
 2. John vẫn nói về con đường. `John, you aren't listening.`
 
-`Hey, Listener. You aren't listening. That line says no. You're not listening. That says no too. Both lines are a no. For the word I, we say I'm not. I'm not doing that. We don't say I amn't doing that.`
+`Hey, Listener. You aren't listening. That is a no to John, right now. You're not listening. That says no too. I'm not doing that. She is saying no to the photos. For I, we say I'm not. We don't say I amn't doing that.`
 
 Câu `[clear]`: `We don't say I amn't doing that.`
 

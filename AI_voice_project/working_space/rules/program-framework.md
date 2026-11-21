@@ -1,72 +1,122 @@
-# Khung chương trình
+# Khung chương trình Narron Podcast
 
-Rule tổng: `narron-podcast.md`. Cách Narron nói và làm việc: `narron.md`.
+Rule tổng về chất lượng: `narron-podcast.md`.
+Cách Narron nói và tương tác: `narron.md`.
+Cách phát triển câu chuyện: `scenario_rule.md`.
 
-Mỗi tập đi cùng một nhịp. Chủ đề, khách, accent, bậc và hàng trong bảng Tập thì đổi.
+File này chỉ quy định trình tự và cấu trúc của một tập. Các quy tắc chi tiết về tiếng Anh, số lần xuất hiện, gloss, giải thích và tính cách nhân vật nằm trong những file được dẫn chiếu ở trên.
 
-## Một tập
+## 1. Một tập
 
-Narron nói chuyện với một khách, bằng tiếng Anh. Narron đang sống và làm việc ở Mỹ. Địa chỉ và thông tin cá nhân không được nói cụ thể. Cách nói nơi chốn nằm ở `narron.md`. Tiêu đề ghi bậc. Tập B1 dạy kiến thức và từ B1. Tập C1 dạy kiến thức và từ C1. Sổ bài chạy từ A1 đến C2.
+- Narron nói chuyện với một khách bằng tiếng Anh.
+- Mỗi tập đứng độc lập; người nghe không cần xem tập trước.
+- Tiêu đề ghi cấp độ từ A1 đến C2.
+- Chủ đề, khách, quốc tịch, accent và giọng tập thay đổi theo hàng Tập trong `planning.md`.
+- Tập thường dài 12–15 phút; trần 22 phút khi còn diễn biến thực sự cần thiết.
+- Người nghe không tham gia trực tiếp giữa lúc phát; họ có thể phản hồi bằng comment sau đó.
 
-Tập xem một mình được. Người nghe không cần tập trước.
+## 2. Trước khi viết
 
-Người nghe đến vì muốn học tiếng Anh. Câu chuyện kể tự nhiên. Câu bài xuất hiện vì một việc trong chuyện cần nó. Mở đầu không gài câu giật để lửng.
-
-Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp dưới đây.
-
-Giọng lấy từ dòng `Giọng:` của file bài. Cách nói nằm ở `narron-podcast.md`.
-
-## Trước khi viết
-
-1. Chọn khoá trong `working_space/courses/`, rồi chọn một hàng trong bảng Tập của `planning.md` khoá đó.
-2. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ của hàng đó.
-3. Chọn một chuyện mạch lạc và hợp lý, để bài và các từ đó có lý do thật để được nói. Chuyện có thể đã qua, đang diễn ra, hoặc sắp tới. Chủ đề do Narron đưa, hoặc do AI nghĩ ra. Cách kể không bị khóa bởi tỷ lệ câu bài.
-4. Chọn một hướng:
+1. Chọn khóa trong `working_space/courses/`.
+2. Chọn một hàng trong bảng Tập của `planning.md`.
+3. Ghi đúng cấp độ và dòng `Giọng:` nếu có.
+4. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ.
+5. Mở file lesson của tập, xác định nội dung trọng tâm, các dạng được khóa và nội dung phải để ngoài.
+6. Phát triển một câu chuyện có lý do đời thực để những nội dung và từ mới xuất hiện.
+7. Chọn hướng chuyện:
    - Khách xin lời khuyên của Narron.
-   - Narron học một kinh nghiệm trong đời khách.
-   - Khách tâm sự.
-5. Chuyện được vui. Chuyện cũng được buồn.
+   - Narron muốn học một kinh nghiệm hoặc kiến thức từ khách.
+   - Khách tâm sự và Narron lắng nghe.
 
-## Nhịp
+Chuyện có thể vui hoặc buồn. Không chọn hướng chỉ vì nó dễ chèn cấu trúc.
 
-**Mở.** Khoảng 30 giây, nhiều nhất 1 phút. Trần 1 phút là đủ. Không nới mở đầu. Câu đầu là việc người nghe làm được hôm nay, gắn một việc thật của khách. Rồi một câu chào kênh. Narron nói khách là ai, mối liên hệ một câu, và chủ đề. Khách chào lại. Không mở bằng câu giật để lửng. Ví dụ chào kênh, đứng sau câu đầu: "Welcome back to Narron podcast. This is a podcast for learning English."
+## 3. Trình tự một tập
 
-**Nói.** Hai người nói như đang ngồi với nhau. Narron và khách nói đúng. Nếu một người nói lệch, họ sửa ngay trong chuyện. Chỗ đó không thành lần dừng để dạy. 2 đến 4 lần là câu các mốc đang kể cần, không phải một lượt đủ ngôi và không phải đọc lại một câu. "You're not French." rồi "He's not French." rồi "She's not French." là bảng. Một nhóm người là một câu. Ngôi chuyện không tới thì để ngoài. Form do Narron đọc và hỏi, khách trả lời, rồi khách được hỏi lại từng câu. Khách không tự hỏi rồi tự trả lời trong một hơi. Câu quay lại trỏ việc khách nói ngay sau. Mỗi mốc thêm một tên, giờ, đồ vật, hậu quả, hoặc một câu phản ứng. Chi tiết nằm ở `narron-podcast.md`.
+### A. Mở đầu
 
-**Từ vựng.** Từ thì dễ. Narron hoặc khách nói nối nghĩa ngay trong nhịp, rồi chuyện kể tiếp. Không gọi người nghe. Không dừng. Khách không đứng ra dạy phần quan trọng của bài.
+- Câu đầu nói điều người nghe có thể làm hoặc hiểu hôm nay, gắn với một việc thật của khách.
+- Narron chào kênh bằng một câu ngắn.
+- Narron giới thiệu khách: khách là ai, mối liên hệ với Narron trong một câu, chủ đề là gì.
+- Khách chào lại hoặc phản hồi tự nhiên.
+- Không dùng câu giật để lửng.
+- Không giảng toàn bộ bài trong mở đầu.
+- Thời lượng khoảng 30 giây, tối đa một phút.
 
-**Lần dừng.** Một nội dung là một phần quan trọng của bài hôm đó. Khi khách đã nói nội dung đó 2 đến 4 lần, mỗi lần một mốc khác, Narron dừng một lần, gọi tên mẫu trên câu vừa nói, giải thích nội dung đó, để khách đợi, rồi chuyện sang mốc kế. Narron không liệt kê các câu khách vừa nói. Narron không giảng lại nội dung đã giảng. Chi tiết nằm ở `narron.md`. Một cách quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt."
+Ví dụ lời chào kênh sau câu đầu:
+“Welcome back to Narron podcast. This is a podcast for learning English.”
 
-Ví dụ, không phải danh sách việc được dừng: một thì có thể thành ba nội dung, khẳng định, phủ định, rồi câu hỏi. Nghĩa và lúc dùng nằm ở lần khẳng định. Số lần dừng bằng số phần quan trọng của tập. Không thêm lần dừng ngoài nhịp này chỉ để lặp câu.
+### B. Cuộc trò chuyện
 
-**Cuối.** Thứ tự: chào khép chuyện, shadow, một câu về việc của người nghe, rồi lời kết với khán giả. Narron chào để khép chuyện. Khách còn đó đến hết lời chào tạm biệt. Shadow chính là lúc Narron đặt câu. Không có lời báo thứ hai. Trước các câu, Narron nói một lần với khách và người nghe rằng hai người sắp nói những câu này cùng nhau, và mời cả hai nói cùng. Lời mời không bắt buộc. Rồi Narron nói đúng các câu đó. Khách và người nghe nói theo hoặc không. Sau shadow, Narron mời người nghe nói một việc của chính họ, cùng dạng với chuyện, không bắt buộc. Rồi Narron báo bài học đã hết, kêu gọi subscribe YouTube hoặc like video, mời follow Facebook và TikTok hoặc donate, không đọc URL vì link nằm trong mô tả tập, nói đúng một câu động lực, hẹn tập sau và chào tạm biệt. Chi tiết nằm ở `narron-podcast.md`.
+- Narron và khách trò chuyện tự nhiên theo tình huống đã chọn.
+- Câu chuyện có diễn biến, không đứng yên trong cùng một trạng thái.
+- Nội dung mục tiêu xuất hiện vì các mốc chuyện cần đến nó.
+- Không xếp bảng câu hoặc lần lượt đủ ngôi.
+- Narron và khách sửa lỗi tự nhiên ngay trong chuyện.
+- Form hoặc giấy tờ được xử lý theo quy tắc trong `narron.md`.
+- Câu hỏi và phản ứng phải làm cuộc trò chuyện tiến triển.
 
-## Bài và độ dài
+### C. Gloss từ vựng
 
-Mọi phần quan trọng của bài xuất hiện trong chuyện, 2 đến 4 lần, mỗi lần một mốc khác. Không có sàn tỷ lệ câu. Chuyện không kể chuyện thứ hai và không đưa mục file lesson ghi là để ngoài. Không thêm lần dừng ngoài nhịp một nội dung một lần, và không dừng để giảng lại một nội dung.
+- Từ mới được giải nghĩa ngay trong nhịp hội thoại bằng tiếng Anh đời thường.
+- Không dừng câu chuyện để dạy từ.
+- Không gọi người nghe tham gia ở phần này.
+- Chi tiết nằm trong `narron-podcast.md` và `narron.md`.
 
-Tập thường nằm trong 12–15 phút. Trần 22 phút khi chuyện còn việc mới. Phần còn lại vẫn mạch lạc. Không thêm chuyện cho đủ phút. Bài không dạy hết trong 22 phút thì tách tập. Không kéo tới 30 phút.
+### D. Lần dừng giải thích
 
-Lời giải được nói cho trọn, và không nói qua loa. Số lần dừng bằng số nội dung của tập, mỗi nội dung một lần.
+- Mỗi nội dung quan trọng của bài chỉ có một lần dừng.
+- Chỉ dừng sau khi khách đã dùng nội dung đó 2–4 lần ở các mốc khác nhau, nếu câu chuyện tự nhiên cần đủ số lần.
+- Narron gọi tên mẫu, lấy câu vừa nói làm ví dụ, giải thích chính xác, rồi quay lại sự kiện kế tiếp.
+- Không liệt kê câu, không đọc bảng, không giảng lại nội dung đã giảng.
+- Số lần dừng bằng số nội dung quan trọng được chọn cho tập.
+- Không tạo thêm lần dừng để lặp câu.
 
-Lời giải không bị cắt thành câu sai, và không bị nói qua loa.
+### E. Khép chuyện
 
-## Cảm xúc cần có
+Narron nói một câu tự nhiên để khép lại câu chuyện. Khách vẫn ở đó và tiếp tục hiện diện đến hết lời chào tạm biệt cuối tập.
 
-Đầu tập, người nghe biết mình làm được gì hôm nay, trong một việc thật của khách.
+### F. Shadowing
 
-Lúc Narron gọi và giải thích, họ thấy được khai sáng. Chỗ cao là lời giải trúng chỗ họ hay lẫn.
+- Trước các câu, Narron nói một lần với khách và người nghe rằng họ sắp nói các câu này cùng nhau, và mời họ nói theo nếu muốn.
+- Không có lời báo shadow thứ hai.
+- Narron nói đúng 2 hoặc 3 câu lấy từ bài.
+- Khách và người nghe có thể nói theo hoặc chỉ nghe.
+- Không thêm lời giải thích giữa các câu.
 
-Cuối tập, họ muốn nói một câu về việc của mình, rồi nói theo, và yên tâm là mình đúng. Sau đó họ biết bài đã hết, được mời subscribe hoặc like, theo dõi hoặc ủng hộ, nghe một câu động lực, và được chào tạm biệt.
+### G. Mời người nghe tự nói
 
-## Ngoài tập
+Narron mời người nghe nói một câu về cuộc sống của họ, cùng dạng với chuyện vừa nghe. Lời mời không bắt buộc và không yêu cầu chia sẻ thông tin riêng tư.
 
-Tập là podcast và video đã thu. Người nghe không hỏi giữa chừng. Họ hỏi bằng comment.
+### H. Lời kết với khán giả
+
+Theo đúng thứ tự:
+1. Báo bài học hôm nay đã kết thúc.
+2. Mời subscribe YouTube hoặc like video.
+3. Mời follow Facebook và TikTok, hoặc donate; link nằm trong mô tả, không đọc URL.
+4. Nói đúng một câu động viên, thay đổi theo tập và không mở bài mới.
+5. Hẹn gặp ở tập sau và chào tạm biệt.
+
+Mỗi ý dùng một hoặc hai câu, trừ câu động viên chỉ một câu. CTA phải rõ, ngắn và tự nhiên.
+
+## 4. Kiểm tra trước khi hoàn thành
+
+- [ ] Đã chọn đúng hàng Tập, cấp độ, giọng, từ mới và file lesson.
+- [ ] Mở đầu đúng trình tự và không quá một phút.
+- [ ] Chỉ có một câu chuyện chính.
+- [ ] Các phần xuất hiện đúng thứ tự.
+- [ ] Nội dung được dừng đúng số lần và đúng điều kiện.
+- [ ] Shadowing có đúng 2 hoặc 3 câu.
+- [ ] Có lời mời người nghe tự nói, không ép buộc.
+- [ ] CTA, câu động viên và lời chào tạm biệt đủ ý, đúng thứ tự.
+- [ ] Khách còn hiện diện đến hết lời chào cuối.
+- [ ] Đã kiểm tra chất lượng theo `narron-podcast.md`.
+
+## 5. Mô tả chương trình
 
 Mô tả kênh:
 
 Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
 
-Mô tả một tập:
+Mô tả một tập, điền vào chỗ trống:
 
 [B1] Narron and [guest] talk about [topic]. This episode teaches [lesson] and the words [word], [word], and [word]. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].

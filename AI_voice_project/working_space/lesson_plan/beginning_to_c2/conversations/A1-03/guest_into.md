@@ -17,7 +17,7 @@ Speaker key trong thoại và trong `voices.json`: **Yara**. Thêm key này cạ
 | Tốc độ | Tự nhiên, rõ. Chậm lại khi nói study, sleep, rain, và khi đọc một dòng chậm. Khẽ hơn khi nói nhà tối và trẻ đang ngủ |
 | Quan hệ | She lives near me. |
 
-Ngày mai cô có kỳ thi tiếng Ý. Tối nay cô phải đọc xong trang cuối ở bàn này. Trẻ ở nhà, đang ngủ, nên nhà để tối. Anh John đang làm việc ở Pháp, gọi điện và muốn cô xem ảnh. Mưa lúc nhỏ, lúc ngừng, rồi lớn. Cô vẫn đọc xong trang, rồi đi bộ về, không bật đèn.
+Ngày mai cô có kỳ thi tiếng Ý. Tối nay cô phải đọc xong trang cuối ở bàn này. Trẻ ở nhà, đang ngủ, nên nhà để tối. Mẹ cô ở nhà với các con. Anh John đang làm việc ở Pháp, gọi điện và muốn cô xem ảnh. Mưa lúc nhỏ, lúc ngừng, rồi lớn. Cô vẫn đọc xong trang, rồi đi bộ về, không bật đèn.
 
 ## Cảm xúc
 

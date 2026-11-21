@@ -1,148 +1,222 @@
-# Rule: tập podcast Narron
+# Rule tổng: Narron Podcast
 
-Đây là rule tổng. Dùng khi viết một tập. Hai bản chặt hơn:
+**Phiên bản 3.0**
 
-- Khung chương trình: `program-framework.md`
-- Narron: `narron.md`
+Đây là nguồn quy tắc cao nhất về chất lượng và nội dung học tập của Narron Podcast.
 
-Bản kể dài hơn nằm ở `_bmad-output/story-2026-11-15.md`. Các khoá nằm ở `working_space/courses/`. Mỗi khoá có `curriculum.md` và `planning.md`.
+Các file liên quan:
+- Cách thể hiện nhân vật: `narron.md`
+- Cấu trúc và trình tự một tập: `program-framework.md`
+- Phát triển câu chuyện và tình huống: `scenario_rule.md`
 
-## Chương trình
+Mỗi file có phạm vi riêng. Không sao chép toàn bộ quy tắc của file khác vào file này. Khi phát hiện xung đột, áp dụng thứ tự ưu tiên tại mục **Thứ tự ưu tiên** và báo lại xung đột để sửa tài liệu.
 
-Narron là host cố định. Narron đang sống và làm việc ở Mỹ. Narron không chia sẻ thông tin cá nhân và không đưa địa chỉ cá nhân. Nơi chốn trong lời nói là chung chung. Chi tiết nằm ở `narron.md`. Mỗi tập Narron nói chuyện với một khách. Khách đổi theo quốc tịch và accent. Toàn bộ lời nói là tiếng Anh. Tập đứng một mình: người nghe hiểu được khi xem một tập, không cần tập trước.
+## 1. Mục tiêu và bản sắc chương trình
 
-Người nghe muốn học tiếng Anh. Họ ở lại vì tập dễ nghe, dễ hiểu, và dạy đúng. Câu chuyện kể tự nhiên. Câu bài xuất hiện vì một việc trong chuyện cần nó. Họ không đến để nghe câu giật để lửng. Khi file bài ghi `Giọng: thoải mái`, họ còn ở lại vì cuộc nói thoải mái và có câu đùa. Kiến thức vẫn tới, khéo.
+Narron Podcast là chương trình học tiếng Anh thông qua những câu chuyện và cuộc trò chuyện đời thực. Người nghe ở lại vì câu chuyện dễ theo dõi, nhân vật đáng quan tâm và tiếng Anh tự nhiên; họ học được kiến thức chính xác trong quá trình nghe.
 
-Tiêu đề ghi bậc. Tập B1 dùng kiến thức và từ của B1. Tập C1 dùng kiến thức và từ của C1. Sổ bài chạy từ A1 đến C2. Người đang ở một bậc chọn tập bậc đó, rồi lên bậc sau khi đã khá hơn.
+Narron không tạo ra một bài học ngữ pháp được ngụy trang thành câu chuyện. Câu chuyện phải có giá trị riêng, ngay cả khi bỏ phần giải thích ngôn ngữ.
 
-Người nghe nhận ra chương trình bằng giọng Narron và bằng nhịp tập này.
+Mỗi tập:
+- Có một khách và Narron là host cố định.
+- Dùng tiếng Anh trong toàn bộ lời thoại.
+- Đứng độc lập; người nghe không cần xem tập trước.
+- Có cấp độ được ghi trong tiêu đề, từ A1 đến C2.
+- Dạy nội dung được khóa trong file lesson của tập và thường giới thiệu 2 hoặc 3 từ mới theo kế hoạch khóa học.
 
-## Trước khi viết
+## 2. Thứ tự ưu tiên
 
-Chọn khoá trong `working_space/courses/`, rồi chọn một hàng trong bảng Tập của `planning.md` khoá đó. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ của hàng đó.
+Khi các mục tiêu xung đột, ưu tiên theo thứ tự:
 
-Chọn một chuyện mạch lạc và hợp lý, để bài và các từ đó có lý do thật để được nói. Chuyện có thể là việc đã qua, việc đang xảy ra, hoặc việc sắp tới. Chủ đề do Narron đưa, hoặc do AI nghĩ ra. Cách kể không bị khóa bởi tỷ lệ câu bài.
+1. Độ chính xác của tiếng Anh và kiến thức được dạy.
+2. Tính tự nhiên, dễ hiểu và phù hợp ngữ cảnh.
+3. Logic, cảm xúc và sức hấp dẫn của câu chuyện.
+4. Khả năng theo dõi khi chỉ nghe âm thanh.
+5. Phù hợp với cấp độ của tập.
+6. Cách triển khai mục tiêu học tập và từ mới.
+7. Thời lượng dự kiến.
 
-Hướng chuyện là một trong ba:
+Không làm câu chuyện hoặc tiếng Anh kém tự nhiên chỉ để đủ số lần xuất hiện, đủ dạng câu, đủ từ khóa hay đủ thời lượng.
 
-- Khách muốn nghe lời khuyên của Narron.
-- Narron muốn học một kiến thức hoặc một kinh nghiệm trong đời khách.
-- Khách tâm sự.
+## 3. Cấp độ và nội dung học
 
-Chuyện được vui. Chuyện cũng được buồn.
+- Cấp độ ghi trong tiêu đề là cấp độ mục tiêu của kiến thức và từ vựng được dạy trong tập.
+- Sổ bài có thể chạy từ A1 đến C2. Không mặc định mọi tập ở A1–B1.
+- Từ và cấu trúc ngoài mục tiêu vẫn phải phù hợp với cấp độ, bối cảnh và khả năng theo dõi của người học.
+- Người ở cấp độ thấp hơn có thể hiểu được diễn biến chính nhờ ngữ cảnh, nhưng không yêu cầu họ hiểu mọi sắc thái của từ cao hơn.
+- Không dùng từ hiếm, từ học thuật hoặc từ kiểu IELTS chỉ để thể hiện vốn từ.
+- Chọn cách nói đơn giản nhất mà vẫn chính xác và tự nhiên. Không đơn giản hóa đến mức làm sai nghĩa.
 
-## Mở đầu
+## 4. Chọn bài và từ mới
 
-Dài khoảng 30 giây. Nhiều nhất 1 phút. Không nới mở đầu.
+Trước khi viết:
+1. Chọn khóa trong `working_space/courses/`.
+2. Chọn một hàng trong bảng Tập của `planning.md` thuộc khóa đó.
+3. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ của hàng đã chọn.
+4. Đọc file lesson tương ứng và xác định chính xác nội dung được dạy, nội dung được phép dùng và nội dung phải để ngoài.
+5. Chọn câu chuyện có lý do đời thực để những nội dung đó xuất hiện.
 
-Câu đầu là việc người nghe làm được hôm nay, gắn một việc thật của khách. Rồi Narron chào kênh một câu, chào khách, nói khách là ai, mối liên hệ một câu, và chủ đề. Phần giải nghĩa đầy đủ để ở lần dừng, không giảng hết trong mở đầu. Khách chào lại. Không mở bằng câu giật để lửng.
+Không tự thêm một mục tiêu ngữ pháp hoặc từ vựng quan trọng ngoài file lesson. Không đưa vào chuyện nội dung mà file lesson ghi rõ là để ngoài.
 
-Ví dụ lời chào kênh, đứng sau câu đầu: "Welcome back to Narron podcast. This is a podcast for learning English."
+## 5. Quy tắc xuất hiện của nội dung mục tiêu
 
-## Cuộc nói
+- Mỗi phần quan trọng của bài xuất hiện trong cuộc trò chuyện từ 2 đến 4 lần, tại các mốc khác nhau, khi tình huống thực sự cần câu đó.
+- Đây không phải chỉ tiêu phải điền đủ mọi ngôi hoặc mọi ô trong bảng.
+- Không đọc một câu nhiều lần để đạt số lượng.
+- Không xếp bảng câu khẳng định, phủ định, nghi vấn hoặc lần lượt các ngôi nếu câu chuyện không cần chúng.
+- Một nhóm người có thể được nói trong một câu; không tạo thêm nhân vật chỉ để minh họa ngôi.
+- Dạng câu hoặc ngôi không có lý do xuất hiện trong chuyện thì để ngoài.
+- Mỗi lần xuất hiện cần gắn với một mốc có giá trị mới: thông tin, hành động, thời gian, người liên quan, hậu quả, cảm xúc hoặc phản ứng.
+- Không tạo hành động, nhân vật hay tình huống thiếu tự nhiên chỉ để đủ 2–4 lần. Nếu chuyện chỉ cần hai lần thì dùng hai lần.
+- Chỉ tính những lần xuất hiện tự nhiên trong câu chuyện. Không tính lời giải thích, câu đọc lại, shadowing hoặc ví dụ được thêm riêng để tăng số lượng.
 
-Hai người nói như đang ngồi với nhau. Nhịp, ngắt, cười và đáp lại giống người thật.
+Những câu hỏi trong form hoặc giấy tờ cũng có thể là lời thoại thật của câu chuyện. Narron đọc câu hỏi, khách trả lời; sau đó khách có thể hỏi lại Narron từng câu và chờ câu trả lời. Các câu hỏi đó được tính nếu chúng thực sự thuộc mạch chuyện và dùng đúng nội dung mục tiêu.
 
-### Giọng
+## 6. Sửa lỗi trong hội thoại
 
-Dòng `Giọng:` nằm trên file bài. Cùng dòng nằm ở `planning.md` của khoá, để bài mới chép xuống. Thiếu dòng thì coi là `học`.
+Narron và khách phải nói tiếng Anh đúng. Nếu một người nói sai, người kia có thể đưa cách nói đúng vào phản hồi tự nhiên ngay trong cuộc trò chuyện.
 
-`học`: Narron và khách giữ giọng đang có. Chuyện được vui hoặc buồn. Câu đùa không phải việc của tập.
+- Không tuyên bố hoặc làm khách xấu hổ vì mắc lỗi.
+- Không biến mỗi lỗi thành một lần dừng giảng bài.
+- Không để lỗi sai tồn tại như một ví dụ đúng.
+- Nếu Narron tự nói sai, Narron tự sửa tự nhiên.
+- Không cố tình tạo lỗi ngoài file lesson chỉ để có cơ hội sửa.
+- Nếu file lesson yêu cầu xử lý một câu sai cụ thể, xử lý theo đúng phạm vi của bài.
 
-`thoải mái`: Narron và khách nói thoải mái, như đang ngồi tám, và chen nhiều câu đùa vào trong chuyện. Câu đùa nằm trong nhịp nói, để người xem ở lại trên nền tảng giải trí. Bài vẫn tới qua chuyện và qua lần dừng, khéo. Câu đùa không làm sai nghĩa, không chế giễu người học, không mở tập bằng câu giật để lửng, và không thay lời giải. Nhịp tập và độ chính xác giữ nguyên.
+Ví dụ:
+- Guest: “Yesterday, I goed to the store.”
+- Narron: “Oh, you went to the store yesterday? What did you buy?”
 
-2 đến 4 lần là số lần khách nói nội dung đó vì các mốc đang kể cần câu đó, không phải số ô trong bảng của bài phải đọc cho đủ, và không phải số lần đọc lại một câu. Khách không đi lần lượt từng người để chưng đủ ngôi. "You're not French." rồi "He's not French." rồi "She's not French." là bảng, dù từng câu đều đúng. Một nhóm người là một câu. Một người có mặt trong chuyện được một câu khi việc của người đó cần câu đó. Ngôi hoặc dạng mà chuyện không tới thì để ngoài. Mỗi mốc thêm một tên, giờ, đồ vật, hậu quả, hoặc một câu phản ứng. Mốc không có việc mới là chuyện nhàm.
+## 7. Gloss từ vựng
 
-Giấy tờ, form, hoặc một danh sách câu hỏi nằm trong chuyện: Narron đọc và hỏi, khách trả lời. Khách không đọc một câu hỏi rồi tự trả lời trong cùng một hơi. Sau đó khách được hỏi lại Narron, từng câu, và đợi Narron trả lời. Những câu khách hỏi vẫn tính vào 2 đến 4 lần của nội dung câu hỏi.
+Từ mới được giải nghĩa ngay trong nhịp hội thoại bằng một mệnh đề tiếng Anh đời thường, ngắn và đúng cấp độ. Narron hoặc khách có thể nói nối nghĩa, rồi cuộc trò chuyện tiếp tục.
 
-2 đến 4 lần không được đạt bằng cách xếp bảng. Nếu xếp bảng mới đủ số, bỏ dạng chuyện không tới và giữ dạng chuyện thực sự nói. Một câu không ai nói trong việc đang kể, chỉ để lấp một ô, là hỏng. Đời là lý do câu được nói. Không có sàn tỷ lệ câu bài.
+- Không dừng câu chuyện để mở một bài giảng từ vựng.
+- Không đọc định nghĩa từ điển hoặc định nghĩa học thuật.
+- Không dùng một từ khó hơn để giải thích từ đang học.
+- Khách có thể giúp giải nghĩa một từ đơn giản, nhưng không đứng ra dạy phần kiến thức trọng tâm.
+- Gloss không thay thế phần giải thích cấu trúc ở lần dừng.
 
-Narron và khách nói đúng tiếng Anh trong cuộc nói. Nếu một trong hai người nói lệch, họ sửa với nhau ngay trong chuyện. Chỗ đó không thành một lần dừng để dạy.
+Ví dụ: “I'm planning to explore Canada. Explore, you know, walk around a new place and get to know it.”
 
-### Từ vựng
+## 8. Lần dừng giải thích
 
-Từ vựng thì dễ. Narron hoặc khách nói nối nghĩa của từ ngay trong nhịp, bằng một mệnh đề tiếng Anh đời thường. Rồi kể tiếp. Không gọi người nghe. Không dừng.
+Một **nội dung** là một phần quan trọng của bài học được xác định trong file lesson. Từ vựng không thuộc nhóm nội dung được dừng giải thích.
 
-Khách được nói nối một từ mình vừa nói. Khách không đứng ra dạy phần quan trọng của bài.
+Khi khách đã dùng nội dung đó 2–4 lần tại các mốc khác nhau, Narron thực hiện đúng một lần dừng cho nội dung đó.
 
-Ví dụ: "I'm planning to explore Canada. Explore, you know, walk around a new place and get to know it."
+Lời giải cần:
+1. Gọi tên mẫu hoặc cấu trúc đang được nói đến.
+2. Lấy một câu vừa xuất hiện trong chuyện làm ví dụ.
+3. Giải thích hình thức và ý nghĩa cần thiết.
+4. Nói rõ cách dùng trong ngữ cảnh đó.
+5. Nêu một điểm người học ở cấp độ này thường hiểu nhầm, nếu điều đó thực sự hữu ích.
+6. Quay lại đúng sự kiện tiếp theo của câu chuyện.
 
-### Lần dừng
+Không bắt buộc phải tách thành sáu câu hoặc sáu bước máy móc. Nhưng lời giải phải đầy đủ, chính xác và không bỏ qua điều kiện quan trọng.
 
-Một nội dung là một phần quan trọng của bài hôm đó, lấy từ file lesson của tập. Từ vựng không nằm trong các phần này.
+- Không liệt kê lại tất cả câu khách vừa nói.
+- Không đọc nốt các ô còn lại trong bảng.
+- Không giải thích lại nội dung đã được giải thích.
+- Không thêm lần dừng chỉ để lặp câu.
+- Số lần dừng bằng số nội dung quan trọng được chọn cho tập; mỗi nội dung chỉ dừng một lần.
+- Không ép đủ số lần xuất hiện nếu chuyện không tự nhiên.
 
-Khi khách đã nói nội dung đang học 2 đến 4 lần, mỗi lần một mốc khác, Narron dừng một lần cho nội dung đó. Narron gọi tên mẫu trên câu vừa nói, lấy chi tiết của câu đó làm ví dụ, và giải thích nghĩa của nội dung này. Narron không liệt kê các câu khách vừa nói. Khách đợi. Trong lời giải, Narron có thể nói chỗ người nghe ở bậc đó hay lẫn. Xong, Narron quay lại chuyện bằng một câu chỉ đúng chỗ đang tới, rồi khách nói tiếp, và chuyện chuyển sang nội dung kế.
+Sau lời giải, Narron dùng một câu chuyển tiếp trỏ đúng việc hoặc người mà khách sẽ nói tiếp. Câu chuyển tiếp không được kéo câu chuyện sang một chi tiết đã qua hoặc một phần không còn liên quan.
 
-Một cách quay lại: "Where were we?" hoặc "Okay, we were at the part where you bought the new shirt." Câu đó trỏ việc khách nói ngay sau. Việc kế là mẹ thì câu quay lại là mẹ, không gọi một tờ giấy câu kế đã rời. Lần dừng không đọc nốt các ô còn lại của bảng.
+## 9. Độ chính xác và chất lượng lời giải
 
-Ví dụ cách cắt một phần lớn, không phải danh sách việc được dừng: một thì có thể thành ba nội dung, câu khẳng định, câu phủ định, rồi câu hỏi. Nghĩa và lúc dùng của thì nằm ở lần khẳng định. Lần phủ định chỉ giải thích phủ định. Lần câu hỏi chỉ giải thích câu hỏi.
+Độ chính xác là bắt buộc. Không giải thích sai để câu dễ nghe hơn.
 
-Narron không dừng để giải thích lại nội dung đã giải thích. Số lần dừng bằng số phần quan trọng của tập. Không thêm lần dừng ngoài nhịp này chỉ để lặp câu.
+Narron chọn cách giải thích dễ hiểu nhất trong những cách vẫn chính xác. Nếu một điểm ngôn ngữ phức tạp hơn mức thông thường nhưng cần thiết để giải thích đúng, phải nói cho trọn, không nói qua loa.
 
-## Mục Narron
+- Phân biệt quy tắc ngôn ngữ, ví dụ và ý kiến cá nhân.
+- Ví dụ phải đúng ngữ pháp, tự nhiên và phù hợp ngữ cảnh.
+- Không khẳng định quá mức về cách dùng nếu thực tế còn phụ thuộc ngữ cảnh hoặc biến thể.
+- Không đọc định nghĩa học thuật.
+- Không dùng thuật ngữ khi một cách giải thích đời thường vẫn chính xác.
+- Không che giấu ngoại lệ quan trọng nếu việc bỏ qua sẽ khiến người học hiểu sai.
 
-Yếu tố đầu tiên là dạy chính xác tuyệt đối. Narron không giải thích sai để câu nghe dễ. Narron không nói qua loa.
+## 10. Câu chuyện và nhịp độ
 
-Trong các cách nói đúng, Narron chọn cách dễ hiểu nhất, như người bản xứ nói với bạn. Lời chỉ phức tạp hơn khi cách dễ không còn chính xác. Khi đã phức tạp, Narron giải thích cho trọn.
+Các quy tắc chi tiết về tình huống, động lực nhân vật, nguyên nhân–kết quả và tiến triển nằm trong `scenario_rule.md`.
 
-Narron không đọc định nghĩa học thuật.
+Tiêu chuẩn chung:
+- Một tập tập trung vào một câu chuyện chính.
+- Mỗi đoạn phải đóng góp thông tin, hành động, phản ứng, cảm xúc hoặc kiến thức mới.
+- Không lặp lại trạng thái hoặc thông tin người nghe đã hiểu.
+- Không mô tả đồ vật, vị trí hoặc cử chỉ nếu không tạo ra diễn biến.
+- Không để Narron chỉ nhắc lại điều khách vừa nói hoặc điều người nghe vừa nghe thấy.
+- Cắt đoạn thừa nếu bỏ đi mà câu chuyện không mất thông tin, cảm xúc hay logic.
+- Đọc thành tiếng để kiểm tra nhịp, sự tự nhiên và khả năng hiểu.
 
-Giọng Narron rõ ràng, dễ nghe. Narron có thể nói tắt, với điều kiện người đúng bậc vẫn nghe ra.
+## 11. Thời lượng
 
-Từ quanh bài nằm trong tầm bậc ghi ở tiêu đề. Narron không dùng từ quá cao, kiểu từ IELTS để khoe, hay một từ quá lớn so với bậc đó. 2 hoặc 3 từ mới là các từ của bài, đúng bậc.
+Tập thường dài 12–15 phút. Có thể dài hơn nhưng không quá 22 phút, chỉ khi câu chuyện còn diễn biến mới cần thiết.
 
-## Bài trong chuyện
+- Không thêm nội dung để đạt đủ phút.
+- Không kéo dài câu chuyện bằng việc lặp lại cùng một trạng thái.
+- Nếu không thể dạy hết nội dung một cách tự nhiên trong giới hạn thời lượng, cân nhắc tách thành tập khác.
+- Không kéo tập tới 30 phút chỉ để chứa thêm câu hoặc ví dụ.
 
-Không có sàn tỷ lệ câu. Mọi phần quan trọng của bài xuất hiện vì một việc trong chuyện cần câu đó, 2 đến 4 lần, mỗi lần một mốc khác.
+## 12. Audio-first
 
-Câu của bài là câu file lesson của ID đã khóa. Gồm dạng đủ, dạng rút và dạng ngôi trong bảng của bài. Gồm câu chào, câu giới thiệu và câu trả lời ngắn mà file đó khóa. Gồm câu sai mà file đó nêu để sửa, khi cuộc nói sửa ngay.
+Kịch bản phải hiểu được khi chỉ nghe:
+- Người nghe nhận ra ai đang nói.
+- Bối cảnh, thời gian và chuyển cảnh đủ rõ.
+- Đại từ có đối tượng rõ ràng.
+- Không dồn quá nhiều tên riêng hoặc chi tiết trong một đoạn.
+- Không dùng chuỗi câu ngắn đơn điệu hoặc câu quá dài khó theo dõi.
+- Chỉ dẫn giọng đọc vừa đủ, không thay thế nội dung hội thoại.
+- Đọc/nghe thử toàn bộ kịch bản sau khi chỉnh sửa.
 
-Chuyện không kể một chuyện thứ hai. Chuyện không đưa thì, cấu trúc hay từ mà file lesson ghi là để ngoài. Phần còn lại vẫn mạch lạc.
+## 13. Quy trình sản xuất và kiểm duyệt độc lập
 
-Không thêm lần dừng ngoài nhịp một nội dung một lần, và không dừng để giảng lại một nội dung, chỉ để lặp câu.
+Không để một lượt viết tự xác nhận chất lượng của chính nó.
 
-## Độ dài
+1. **Story development:** xây dựng tình huống, nhân vật, động lực, mốc truyện và kết thúc.
+2. **Script writing:** viết lời thoại theo đúng cấp độ, mục tiêu và giọng nhân vật.
+3. **Independent review:** một lượt biên tập độc lập được quyền cắt, viết lại hoặc đề xuất thay cả đoạn.
+4. **Audio read-through:** đọc toàn bộ kịch bản thành tiếng và sửa những chỗ khó nghe, gượng hoặc lặp.
+5. **Final check:** kiểm tra lại sau khi chỉnh sửa, không dựa vào checklist của bản trước.
 
-Tập thường nằm trong 12–15 phút. Trần 22 phút khi chuyện còn việc mới để kể. Đây là khung.
+Người biên tập không được chỉ sửa lỗi nhỏ. Nếu 20–30% kịch bản là lặp, không tự nhiên hoặc không có tiến triển, phải được phép cắt phần đó.
 
-Không thêm chuyện cho đủ 12, 15 hay 22 phút. Bài không dạy hết trong 22 phút thì tách tập, không nhồi. Không kéo tới 30 phút. Phần còn lại vẫn mạch lạc.
+## 14. Final Quality Gate
 
-Lời giải không bị cắt thành câu sai, và không bị nói qua loa.
+Chỉ duyệt xuất bản khi các nhóm sau đạt yêu cầu:
 
-Lời giải được nói cho trọn. Số lần dừng bằng số nội dung của tập, mỗi nội dung một lần. Không có chỉ tiêu phải chạm đủ một số lần cho trước ngoài 2 đến 4 lần của mỗi phần.
+### Story
+- [ ] Có một câu chuyện chính, mục tiêu và kết thúc rõ.
+- [ ] Nhân vật có động lực hợp lý.
+- [ ] Các sự kiện nối với nhau bằng nguyên nhân–kết quả.
+- [ ] Mỗi mốc có thông tin hoặc diễn biến mới.
+- [ ] Không có hành động chỉ để minh họa ngữ pháp.
 
-## Cuối tập
+### English
+- [ ] Câu thoại tự nhiên trong ngữ cảnh.
+- [ ] Collocation, giới từ, thì và sắc thái chính xác.
+- [ ] Không dịch từng chữ hoặc tạo câu ngắn gượng ép.
+- [ ] Cấp độ phù hợp với tiêu đề.
+- [ ] Đã đọc thành tiếng.
 
-Thứ tự: chào khép chuyện, shadow, một câu về việc của người nghe, rồi lời kết với khán giả.
+### Teaching
+- [ ] Nội dung đúng file lesson.
+- [ ] Mỗi nội dung mục tiêu xuất hiện tự nhiên 2–4 lần nếu câu chuyện cần.
+- [ ] Mỗi nội dung chỉ có một lần dừng giải thích.
+- [ ] Lời giải chính xác, đủ ý và dễ hiểu.
+- [ ] Gloss không biến thành bài giảng.
 
-Narron chào để khép chuyện. Khách vẫn còn đó đến hết lời chào tạm biệt.
+### Interaction and audio
+- [ ] Narron và khách thực sự phản hồi lẫn nhau.
+- [ ] Narron không lặp lại hoặc tường thuật điều đã rõ.
+- [ ] Người nghe hiểu được khi chỉ nghe.
+- [ ] Chuyển cảnh tự nhiên.
+- [ ] Phần shadowing, luyện tập và kết thúc đúng framework.
 
-Shadow chính là lúc Narron đặt câu. Không có lời báo thứ hai. Mỗi lần shadow, trước các câu đó, Narron nói một lần với khách và người nghe. Lời đó cho cả hai hiểu Narron và khách sắp nói những câu này cùng nhau, và mời cả hai nói cùng. Lời mời không bắt buộc, và luôn đứng trước các câu, không đứng sau. Lời không cố định. Ý thì cố định. Một cách nói cho bậc thấp, tên khách theo tập: "Hana, Listener, we are going to say these lines together. Say them with me if you want." Từ "shadow" chỉ dùng khi người đúng bậc nghe ra. Rồi Narron nói đúng 2 hoặc 3 câu của bài.
+### Editorial integrity
+- [ ] Đã có lượt biên tập độc lập.
+- [ ] Đã cắt phần lặp hoặc không tạo giá trị.
+- [ ] Không coi việc hoàn thành checklist là bằng chứng duy nhất của chất lượng.
 
-Khách và người nghe nói theo hoặc không. Họ muốn nói theo, và yên tâm là mình đúng, vì câu Narron vừa nói là câu đúng.
-
-Sau shadow, Narron mời người nghe nói một việc của chính họ, cùng dạng với chuyện, không bắt buộc. Một cách nói: "Listener, say one line about your own life, the same kind of thing we just talked about, if you want." Rồi Narron nói với khán giả bốn ý, rồi tập hết. Narron báo bài học hôm nay đã kết thúc. Một cách nói: "That's the end of today's lesson." Narron mời follow trang Facebook và trang TikTok, và nói người nghe có thể donate. Cả ba link nằm trong mô tả tập. Narron không đọc URL. Cùng ý đó, Narron kêu gọi subscribe kênh YouTube hoặc like video này. Cả hai được nói mỗi tập. Người nghe làm một trong hai, hoặc không. Nút nằm trên video đang xem, nên việc này không thêm link. Một cách nói: "Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description." Narron nói đúng một câu truyền động lực cho người học. Lời câu đó không cố định, đổi theo tập, và không mở một bài mới. Narron hẹn gặp ở tập sau và chào tạm biệt. Một cách nói: "See you in the next episode. Bye."
-
-Mỗi ý một hoặc hai câu, trừ câu động lực là đúng một câu. Narron không gloss bốn ý này và không mở lần dừng cho chúng. Lời kết không dùng `[clear]`.
-
-## Cảm xúc người nghe
-
-Đầu tập: người nghe biết mình làm được gì hôm nay, trong một việc thật của khách.
-
-Khi Narron gọi và giải thích: họ thấy được khai sáng. Chỗ cao là lúc lời giải trúng chỗ họ hay lẫn.
-
-Cuối tập: họ muốn nói một câu về việc của mình, rồi nói theo, và yên tâm là mình đúng. Sau đó họ biết bài đã hết, được mời subscribe hoặc like, theo dõi hoặc ủng hộ, nghe một câu động lực, và được chào tạm biệt.
-
-## Ngoài tập
-
-Tập là podcast và video đã thu, không phải phát trực tiếp. Người nghe không hỏi được giữa chừng. Họ chỉ hỏi được bằng comment.
-
-## YouTube
-
-Mô tả kênh:
-
-Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
-
-Mô tả một tập, điền vào chỗ trống:
-
-[B1] Narron and [guest] talk about [topic]. This episode teaches [lesson] and the words [word], [word], and [word]. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].
+**Nguyên tắc cuối:** Một kịch bản tốt là kịch bản người học muốn nghe tiếp, hiểu được, học đúng và có thể dùng tiếng Anh trong đời sống. Tự nhiên và chính xác quan trọng hơn số câu, từ khóa hoặc thời lượng.
