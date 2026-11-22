@@ -10,14 +10,14 @@ Speaker key trong thoại và trong `voices.json`: **Yara**. Thêm key này cạ
 | Giới tính | nữ |
 | Quốc tịch | Lebanese |
 | Quê | Lebanon |
-| Đang ở | Nhà gần Narron. Tối nay ngồi ở bàn với một cuốn sách. Không nói số nhà, không tên đường |
+| Đang ở | Nhà Narron, bàn cạnh cửa sổ, buổi tối. Nhà cô ở gần. Không nói số nhà, không tên đường |
 | Accent | Tiếng Anh giọng Li-băng. Đây là giọng của nhân vật |
 | Giọng thu | Tiếng Anh giọng Mỹ. ElevenLabs không có giọng Li-băng, nên bản nghe là giọng Mỹ |
 | Độ tuổi | 34. Không nói tuổi trong tập |
 | Tốc độ | Tự nhiên, rõ. Chậm lại khi nói study, sleep, rain, và khi đọc một dòng chậm. Khẽ hơn khi nói nhà tối và trẻ đang ngủ |
 | Quan hệ | She lives near me. |
 
-Ngày mai cô có kỳ thi tiếng Ý. Tối nay cô phải đọc xong trang cuối ở bàn này. Trẻ ở nhà, đang ngủ, nên nhà để tối. Mẹ cô ở nhà với các con. Anh John đang làm việc ở Pháp, gọi điện và muốn cô xem ảnh. Mưa lúc nhỏ, lúc ngừng, rồi lớn. Cô vẫn đọc xong trang, rồi đi bộ về, không bật đèn.
+Ngày mai cô có kỳ thi tiếng Ý. Tối nay cô phải đọc xong trang cuối ở bàn cạnh cửa sổ, trong nhà Narron. Trẻ ở nhà, đang ngủ, nên nhà để tối. Mẹ cô ở nhà với các con. Anh John đang làm việc ở Pháp, gọi điện và muốn cô xem ảnh. Mưa lúc nhỏ, lúc ngừng, rồi lớn. Cô vẫn đọc xong trang, rồi đi bộ về, không bật đèn.
 
 ## Cảm xúc
 
@@ -37,8 +37,8 @@ Ba lần Narron dừng, Yara im và đợi. Không nói chen vào lời giải. 
 | Mưa ngừng, muốn về, ở lại vì trang | Khẽ | `[quiet]` |
 | Mưa lại, mưa lớn | Thẳng | `[serious]` |
 | Đọc từ dấu mực, giọng khẽ | Vững | `[steady]` |
-| Giữa trang, `What am I doing here?` | Mệt | `[tired]` |
-| Đọc tiếp, một từ không rõ | Vững | `[steady]` |
+| Giữa trang, mệt, từ chưa rõ | Mệt, rồi vững | `[tired]` `[steady]` |
+| Dòng trên có cùng từ | Vững | `[steady]` |
 | Câu lệch `Are you listen?` | Không chắc | `[unsure]` |
 | Từ vừa rõ, các dòng cuối | Vững | `[steady]` |
 | Dòng của John về kỳ thi, không gõ trả lời | Vững, rồi thẳng | `[steady]` `[serious]` |

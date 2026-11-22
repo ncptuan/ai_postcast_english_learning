@@ -12,20 +12,20 @@ Lời thu: `working_space/dialogue/episodes/A1-03.txt` — chỉ câu nói. ID, 
 | Trục | hiện tại tiếp diễn, cho việc đang xảy ra |
 | Ba từ | study, sleep, rain |
 | Hướng | Yara tâm sự |
-| Chỗ ngồi | Bàn gần nhà Narron, buổi tối. Một cuốn sách, trang cuối. Không địa chỉ, không tên chỗ làm |
+| Chỗ ngồi | Bàn cạnh cửa sổ, trong nhà Narron, buổi tối. Một cuốn sách, trang cuối. Không số nhà, không tên đường |
 | Mở | Câu đầu, `[clear]`, là việc người nghe làm được hôm nay, gắn cuốn sách đang mở trên bàn. Rồi một câu chào kênh. Rồi Yara là ai, quan hệ một câu, chủ đề. Yara: Hi. Good evening. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1166 từ. Nói rõ, khoảng 7,3 phút. Khoảng thường của hợp đồng tập vẫn là 12–15 phút. Bản này ngắn hơn vì đã cắt phần lặp và phần tường thuật thao tác.
+Lời thoại 1152 từ. Nói rõ, khoảng 7,2 phút. Khoảng thường của hợp đồng tập vẫn là 12–15 phút. Bản này ngắn hơn vì đã cắt phần lặp và phần tường thuật thao tác.
 
 `[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn của khẳng định; chỗ hay lẫn của phủ định; chỗ hay lẫn của câu hỏi. Lời kết không dùng `[clear]`.
 
 ## Chuyện
 
-Một vấn đề: Yara phải đọc xong trang cuối của cuốn tiếng Ý trước khi đi bộ về. Ngày mai là kỳ thi. Nhà cô để tối, vì trẻ đang ngủ. Mẹ cô ở nhà với các con. Nếu bật đèn, các con thức. Bàn này đã có đèn, nên cô đọc ở đây. Ở nhà thì không.
+Một vấn đề: Yara phải đọc xong trang cuối của cuốn tiếng Ý trước khi đi bộ về. Ngày mai là kỳ thi. Nhà cô để tối, vì trẻ đang ngủ. Mẹ cô ở nhà với các con. Nếu bật đèn, các con thức. Bàn cạnh cửa sổ trong nhà Narron đã có đèn, nên cô đọc ở đây. Nhà cô thì không.
 
 Một dấu mực đã ở cạnh dòng đầu, để khỏi mất chỗ. Túi để cạnh ghế. Cô không xách túi khi trang chưa xong, vì xách túi là về quá sớm, và nhà không có đèn cho trang này.
 
-Trước bàn này, Narron có một câu đưa người nghe tới cửa. Nhà tối, trẻ nằm trên giường, mẹ ở với các con. Cô sợ đèn đánh thức các con, nên đèn tắt, cô không nói, sách vẫn đóng đến bàn này.
+Trước khi cô tới nhà Narron, Narron có một câu đưa người nghe tới cửa nhà cô. Nhà cô tối, trẻ nằm trên giường, mẹ ở với các con. Cô sợ đèn đánh thức các con, nên đèn tắt, cô không nói, sách vẫn đóng đến bàn này.
 
 Mưa bắt đầu, chưa lớn. Cô hỏi dòng đầu đâu, rồi thấy dấu mực còn đó, và sợ mất trang. Mười giờ. Trẻ đang ngủ. Cô nói khẽ.
 
@@ -33,7 +33,7 @@ Rồi John gọi. John là anh cô, đang làm việc ở Pháp. Cô nói thiế
 
 Quá mười giờ thì mưa ngừng. Một lúc cô muốn về. Mẹ ở nhà, trẻ yên. Trang chưa xong, nên cô ở lại. Cô tự nói quyết định đó. Cô không hỏi Narron vì sao mình ở bàn này.
 
-Rồi mưa quay lại, mưa lớn. Cô nói `It's raining again`, rồi `It's raining hard`. Narron chỉ dòng đầu. Rồi cô đọc từ dấu mực. Giữa trang cô hỏi mình đang làm gì ở đây. Một từ không rõ. Cô không đoán. Mưa to, cô nói lệch một câu hỏi. Narron sửa trong chuyện. Cô muốn Narron nghe một dòng, để khỏi mất dòng.
+Rồi mưa quay lại, mưa lớn. Cô nói `It's raining again`, rồi `It's raining hard`. Narron chỉ dòng đầu. Rồi cô đọc từ dấu mực. Giữa trang cô mệt. Mẹ ở nhà, trong tối. Cô không nhắc lại kỳ thi. Một từ không rõ. Cô không đoán. Narron chỉ dòng phía trên. Dòng đó có cùng từ, rồi cô mới có từ đó. Mưa to, cô nói lệch một câu hỏi. Narron sửa trong chuyện. Cô muốn Narron nghe một dòng, để khỏi mất dòng.
 
 Điện thoại sáng. Một dòng của John hỏi cô có đang học chăm cho kỳ thi không. Việc của anh là ở Pháp. Dòng này là về kỳ thi của cô. Cô không trả lời. Tối nay cô xong trang này. Mai anh hỏi cũng được.
 
@@ -96,15 +96,16 @@ Narron: `Are you listening?`
 
 Yara nói lại đúng. Từ vừa rõ vẫn là từ đó, vì mưa to và cô sợ mất nó. Chuyện không dừng ở câu sửa.
 
-## Ba lần Yara nói phần câu hỏi, rồi một lần dừng
+## Hai lần Yara nói phần câu hỏi, rồi một lần dừng
 
 Cô hỏi, hoặc đọc câu hỏi của John, từng câu. Không tự trả lời trong cùng một hơi. Không có câu trả lời ngắn.
 
 Không có `Why are we waiting?` Yara ra bàn để học trang cuối. Cô biết vì sao mình ở đó. Cô không hỏi Narron câu đó.
 
-1. Giữa trang, bút dừng. `What am I doing here?` Narron: `Tomorrow is the exam. This page is why you are here.` Rồi cô nói, lượt sau: `I'm studying for tomorrow's exam.`
-2. Mưa to, cô sợ mất từ vừa rõ. `Are you listening?` Narron: `I hear you. You have the word.`
-3. Điện thoại sáng, dòng của John, về kỳ thi chứ không phải việc của anh. `Are you working hard for the exam?` Cô không gõ trả lời. Trang đã mở không in câu trả lời cho câu này.
+Không có `What am I doing here?` Giữa trang cô mệt, và cô biết mình đang học. Cô không hỏi Narron mình đang làm gì ở đây. Không nói lại `I'm studying for tomorrow's exam.` Kỳ thi ngày mai đã có từ đầu chuyện.
+
+1. Mưa to, cô sợ mất từ vừa rõ. `Are you listening?` Narron: `I hear you. You have the word.`
+2. Điện thoại sáng, dòng của John, về kỳ thi chứ không phải việc của anh. `Are you working hard for the exam?` Cô không gõ trả lời. Trang đã mở không in câu trả lời cho câu này.
 
 `Hey, Listener. Are you working hard for the exam? The word are comes first. Then you. Then working. We don't say Do you working?`
 
@@ -148,4 +149,4 @@ ID: A1-03. Khách: Yara.
 
 Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
 
-[A1] Narron and Yara talk about the last page of her book, and the walk home in the rain. This episode teaches the present continuous for what is happening now, with yes lines, no lines, and questions, and the words study, sleep, and rain. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].
+[A1] Narron and Yara talk about the last page of her book, at the table by the window in his house, and the walk home in the rain. This episode teaches the present continuous for what is happening now, with yes lines, no lines, and questions, and the words study, sleep, and rain. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].
