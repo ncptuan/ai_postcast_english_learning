@@ -34,6 +34,7 @@ Chủ đề có thể do Narron đưa ra hoặc do AI phát triển từ hàng T
 Mỗi nhân vật phải có lý do rõ ràng để nói hoặc hành động.
 
 - Không để nhân vật làm việc vô lý chỉ để tạo câu ngữ pháp.
+- Không để một người hỏi điều chính mình biết rõ hơn người kia. Khách không hỏi Narron vì sao khách đang làm việc khách tự đến để làm.
 - Không để khách tự nhiên biết điều họ chưa được kể.
 - Phản ứng phải phù hợp với tính cách, mối quan hệ và hoàn cảnh.
 - Không thêm nhân vật nếu một nhân vật hiện có có thể đảm nhiệm vai trò đó.
@@ -76,6 +77,7 @@ Quy tắc chính xác về số lần xuất hiện và lần dừng giải thí
 ## 6. Bối cảnh và chi tiết
 
 - Giữ nhất quán thời gian, địa điểm, thời tiết, quan hệ và các sự kiện.
+- Hoàn cảnh phải cụ thể trong lời thoại, ngay từ đầu. Người nghe chỉ nghe một lần phải chỉ được chỗ đang ngồi, lúc nào, và ai đang ở đó. Hai bức tranh đều hợp với những gì tai nghe được thì chỗ đó còn mơ hồ, và là hỏng. "This table" mà thư viện, quán, hoặc nhà Narron đều hợp là hỏng. Lần đầu gọi chỗ đó, nói loại chỗ và của ai: nhà Narron, bàn cạnh cửa sổ. Nói một lần. Sau đó không kể lại cảnh. Không thêm số nhà, tên đường, căn hộ, mã bưu điện, hay tên chỗ làm. Quy tắc chuyển cảnh và quy tắc không mô tả cảnh vật không bắt được chỗ mơ hồ này, nên phải kiểm riêng. Tập cũ có chỗ mơ hồ không thành mẫu.
 - Chuyển cảnh hoặc chuyển thời gian phải có dấu hiệu đủ rõ khi nghe.
 - Đồ vật chỉ xuất hiện khi có vai trò trong hành động hoặc cảm xúc.
 - Không liên tục nhắc lại vị trí, trạng thái hoặc sự tồn tại của cùng một đồ vật.
@@ -96,6 +98,8 @@ Tránh:
 - Một cuộc gọi, tin nhắn hoặc sự xuất hiện của người khác không tạo ra thay đổi nào.
 - Một đoạn giải thích ngữ pháp bị dùng làm thay thế cho diễn biến.
 - Một câu hỏi chỉ được đặt ra để khách nhắc lại cấu trúc mục tiêu.
+- Một người hỏi điều chính mình đã biết. Khách hỏi Narron vì sao mình còn ở đây, dù khách là người ra đó để làm việc đó. Hoặc một người nói lý do, rồi hỏi lại đúng lý do đó trong cùng một lượt hoặc ở lượt kế. Người kia đáp bằng cách nhắc lại điều vừa nói, hoặc giải thích lại mục đích của người hỏi. Cặp "Why are we waiting?" rồi "The page is not done." là hỏng khi người hỏi là người ra đó để học. Câu mục tiêu mà chỉ nói được theo cách đó thì để ngoài, và nói rõ vì sao. Quy tắc "không làm việc vô lý chỉ để tạo câu ngữ pháp" và quy tắc form không bắt được lỗi này, nên phải kiểm riêng. Tập cũ có cặp đó không thành mẫu.
+- Việc người nghe đã biết được nói lại chỉ để đặt một câu bài. Kỳ thi ngày mai đã có từ đầu thì "I'm studying for tomorrow's exam" ở giữa trang là hỏng. Câu bài nói lúc việc đó còn mới. Lần sau chỉ nói phần mới. Một trạng thái đảo thành trạng thái ngược trong cùng một lượt: "One word is not clear. Now the word is clear." là hỏng. Phải có một bước ở giữa, thành một lượt riêng. Quy tắc "không lặp trạng thái" và "không kể lại một sự kiện nhiều lần" không bắt được hai lỗi này, nên phải kiểm riêng. Tập cũ có cặp đó không thành mẫu.
 
 Cho phép có hài hước, khoảng lặng, cảm xúc và trao đổi đời thường nếu chúng phù hợp với nhân vật và làm cuộc trò chuyện sống động hơn.
 
@@ -114,13 +118,15 @@ Kết thúc cần tạo cảm giác câu chuyện đã đi đến một điểm 
 - [ ] Có một câu chuyện chính và một lý do rõ ràng để kể.
 - [ ] Nhân vật có mục tiêu, động lực và vai trò hợp lý.
 - [ ] Bối cảnh và các quan hệ nhất quán.
+- [ ] Hoàn cảnh cụ thể khi chỉ nghe. Chỗ, lúc, và ai ở đó không để người nghe đoán giữa hai bức tranh. Không có số nhà, tên đường, tên chỗ làm.
 - [ ] Có mở, phát triển, điểm chuyển và kết.
 - [ ] Mỗi mốc làm tình huống tiến triển.
 - [ ] Nội dung mục tiêu xuất hiện vì câu chuyện cần, không phải vì bảng yêu cầu.
 - [ ] Không có chi tiết hoặc nhân vật chỉ để minh họa ngữ pháp.
 - [ ] Không có chuỗi nhân vật tự kể thao tác của mình.
 - [ ] Không có chỉ dẫn cách nói trong câu thoại. Khẽ, chậm, "in a soft voice" nằm ở tag.
-- [ ] Không có đoạn lặp có thể cắt.
+- [ ] Không có câu hỏi về điều người hỏi đã biết rõ hơn người kia. Không nói lý do rồi hỏi lại đúng lý do đó.
+- [ ] Không có đoạn lặp có thể cắt. Không nói lại việc người nghe đã biết chỉ để đặt một câu bài. Không đảo một trạng thái trong cùng một lượt.
 - [ ] Câu chuyện có thể hiểu khi chỉ nghe.
 - [ ] Kết thúc giải quyết hoặc làm rõ vấn đề chính.
 

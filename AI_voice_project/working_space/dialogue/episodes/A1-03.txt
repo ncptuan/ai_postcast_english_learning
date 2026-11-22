@@ -1,7 +1,7 @@
 Narron: [clear] Today you can say what you are doing right now, the way Yara says it with this book on the table.
 Narron: [warmly] Welcome back to Narron podcast. This is a podcast for learning English.
-Narron: [warmly] This is Yara. She lives near me. Tonight, Yara is studying at this table. Tomorrow she has an exam, and this hour is for the last page.
-Yara: [warmly] Hi. Good evening. The children are sleeping at home. A light would wake them, so I came here.
+Narron: [warmly] This is Yara. She lives near me. Tonight she is at my house. She is studying at this table by the window. Tomorrow she has an exam, and this hour is for the last page.
+Yara: [warmly] Hi. Good evening. The children are sleeping at home. A light would wake them, so I came to your house.
 Narron: [gentle] Is someone looking after the children?
 Yara: [steady] My mother is at home with them. If they wake, she is there. I still need this page tonight. Tomorrow the exam asks for it.
 Narron: [gentle] How much of the book is left?
@@ -10,8 +10,8 @@ Narron: [gentle] Studying. The y in study stays.
 Yara: [steady] This mark is for the first line. If I lose the line, the mark is still there. Tonight this page stays here. Tomorrow, at the exam, I have it.
 Narron: [gentle] Why is the bag by the chair?
 Yara: [steady] If I pick it up, I go home too soon. At home this page has no light. So the bag stays there.
-Narron: [gentle] Before this table. What happens at your door?
-Yara: [soft] The house is dark. The children are in bed, and my mother is with them. I am afraid a light will wake them. So the light stays off, and I don't speak. The book stays closed until this table.
+Narron: [gentle] Before you came to my house. What happens at your door?
+Yara: [soft] Home is dark. The children are in bed, and my mother is with them. I am afraid a light will wake them. So the light stays off, and I don't speak. The book stays closed until this table.
 Narron: [gentle] And now the window. Listen.
 Yara: [quiet] It's raining. Where is the first line? Here. The mark is still here. I am afraid.
 Narron: [quiet] What frightened you?
@@ -49,10 +49,11 @@ Yara: [steady] I'm reading from the mark. The first line is done.
 Narron: [gentle] What is on the page?
 Yara: [steady] Italian words. Some I know from class. This line is not clear yet. It stays until it is clear. The pen stays at the start of the next line, so I don't lose it.
 Narron: [gentle] How much do you have left to study?
-Yara: [tired] The last part is still here. I am tired. The exam is tomorrow, and my mother is home in the dark. What am I doing here?
-Narron: [steady] Tomorrow is the exam. This page is why you are here.
-Yara: [steady] I'm studying for tomorrow's exam. The exam is Italian. One word is not clear. I don't guess it. Now the word is clear.
-Narron: [gentle] You found it. The rain is still loud.
+Yara: [tired] The last part is still here. I am tired. My mother is home in the dark.
+Yara: [steady] This word is not clear. I don't guess it.
+Narron: [gentle] The line above it.
+Yara: [steady] That line has the word. I have it.
+Narron: [gentle] The rain is still loud.
 Yara: [unsure] Are you listen?
 Narron: [steady] Are you listening?
 Yara: [steady] Are you listening? I have this word now. The rain is loud, and I don't want to lose it.

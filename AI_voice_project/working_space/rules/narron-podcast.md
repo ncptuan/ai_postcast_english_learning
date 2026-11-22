@@ -145,10 +145,12 @@ Tiêu chuẩn chung:
 - Một tập tập trung vào một câu chuyện chính.
 - Mỗi đoạn phải đóng góp thông tin, hành động, phản ứng, cảm xúc hoặc kiến thức mới.
 - Không lặp lại trạng thái hoặc thông tin người nghe đã hiểu.
+- Không nói lại việc người nghe đã biết chỉ để đặt một câu bài. Không đảo một trạng thái thành trạng thái ngược trong cùng một lượt. Quy tắc không lặp trạng thái không thay cho lỗi này.
 - Không mô tả đồ vật, vị trí hoặc cử chỉ nếu không tạo ra diễn biến.
 - Không để nhân vật đọc thao tác của chính mình. Lời nói là quyết định, lý do, cảm giác hoặc kết quả. Chuỗi "I look. I find. I read. I stand." là hỏng. Tập cũ có chuỗi đó không thành mẫu.
 - Không để chỉ dẫn cách nói lọt vào câu thoại. "in a soft voice", "slowly", "quietly" nằm ở tag. Câu thoại là điều người đó nói với người kia. Ngữ pháp đúng không làm cụm đó thành lời nói. Quy tắc chuỗi thao tác không thay cho lỗi này.
 - Không để Narron chỉ nhắc lại điều khách vừa nói hoặc điều người nghe vừa nghe thấy.
+- Không để một người hỏi điều chính mình biết rõ hơn người kia. Nói lý do rồi hỏi lại đúng lý do đó là hỏng. Người kia không giải thích lại mục đích của người hỏi. Quy tắc chuỗi thao tác không thay cho lỗi này.
 - Cắt đoạn thừa nếu bỏ đi mà câu chuyện không mất thông tin, cảm xúc hay logic.
 - Đọc thành tiếng để kiểm tra nhịp, sự tự nhiên và khả năng hiểu.
 
@@ -166,6 +168,7 @@ Tập thường dài 12–15 phút. Có thể dài hơn nhưng không quá 22 ph
 Kịch bản phải hiểu được khi chỉ nghe:
 - Người nghe nhận ra ai đang nói.
 - Bối cảnh, thời gian và chuyển cảnh đủ rõ.
+- Hoàn cảnh cụ thể ngay từ đầu: chỗ đang ngồi, lúc nào, ai ở đó. Hai bức tranh đều hợp với những gì tai nghe được thì chỗ đó còn mơ hồ, và là hỏng. "This table" không kèm loại chỗ và của ai là hỏng. Nói một lần. Không thêm số nhà, tên đường, hay tên chỗ làm. Chi tiết và ví dụ nằm ở `scenario_rule.md`.
 - Đại từ có đối tượng rõ ràng.
 - Không dồn quá nhiều tên riêng hoặc chi tiết trong một đoạn.
 - Không dùng chuỗi câu ngắn đơn điệu hoặc câu quá dài khó theo dõi.
@@ -213,14 +216,16 @@ Chỉ duyệt xuất bản khi các nhóm sau đạt yêu cầu:
 
 ### Interaction and audio
 - [ ] Narron và khách thực sự phản hồi lẫn nhau.
+- [ ] Không có câu hỏi về điều người hỏi đã biết rõ hơn người kia.
 - [ ] Narron không lặp lại hoặc tường thuật điều đã rõ.
 - [ ] Người nghe hiểu được khi chỉ nghe.
+- [ ] Hoàn cảnh cụ thể khi chỉ nghe. Chỗ, lúc, và ai ở đó không để người nghe suy diễn.
 - [ ] Chuyển cảnh tự nhiên.
 - [ ] Phần shadowing, luyện tập và kết thúc đúng framework.
 
 ### Editorial integrity
 - [ ] Đã có lượt biên tập độc lập.
-- [ ] Đã cắt phần lặp hoặc không tạo giá trị.
+- [ ] Đã cắt phần lặp hoặc không tạo giá trị. Không nói lại việc đã biết chỉ để đặt câu bài. Không đảo trạng thái trong cùng một lượt.
 - [ ] Không coi việc hoàn thành checklist là bằng chứng duy nhất của chất lượng.
 
 **Nguyên tắc cuối:** Một kịch bản tốt là kịch bản người học muốn nghe tiếp, hiểu được, học đúng và có thể dùng tiếng Anh trong đời sống. Tự nhiên và chính xác quan trọng hơn số câu, từ khóa hoặc thời lượng.

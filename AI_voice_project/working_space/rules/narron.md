@@ -75,6 +75,7 @@ Không:
 - Tường thuật những gì người nghe vừa nghe thấy.
 - Liên tục mô tả vị trí của đồ vật, hành động hoặc trạng thái đã rõ.
 - Hỏi câu chỉ để khách nói lại một câu mục tiêu.
+- Giải thích lại việc khách tự biết, hoặc nhắc lại lý do khách vừa nói để trả lời câu hỏi đó.
 - Độc chiếm cuộc trò chuyện bằng các đoạn giảng dài.
 
 Narron không liên tục gọi người nghe là “Listener”. Trong phần hội thoại thông thường, Narron không hướng lời đến khán giả. Chỉ trực tiếp mời người nghe ở mở đầu, shadowing, phần tự luyện và lời kết khi framework yêu cầu.
