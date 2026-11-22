@@ -184,6 +184,7 @@ Narron không đọc định nghĩa học thuật. Từ quanh bài phải phù h
 - Không biến mọi lời thoại thành ví dụ ngữ pháp.
 - Không gọi khán giả là “Listener” trong lời thoại.
 - Không lặp lại hoặc tường thuật điều người nghe vừa nghe thấy.
+- Không viết chỉ dẫn cách nói vào câu thoại. Khẽ, chậm, "in a soft voice", "slowly", "quietly" nằm ở tag. Câu thoại là điều người đó nói với người kia.
 - Không giảng khi chỉ cần gloss.
 - Không gloss dài hoặc dùng định nghĩa học thuật.
 - Không làm khách xấu hổ khi sửa lỗi.

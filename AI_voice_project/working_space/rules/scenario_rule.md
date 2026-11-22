@@ -90,6 +90,8 @@ Khi lập dàn ý, ghi rõ mỗi đoạn hội thoại làm được việc gì.
 Tránh:
 - Hai nhân vật lần lượt đọc những câu mô tả không phản hồi nhau.
 - Narron lặp lại điều khách vừa nói mà không thêm ý nghĩa.
+- Khách hoặc Narron đọc thành lời từng thao tác của chính mình: nhìn, tìm, thấy, đọc, đặt, đứng, ngồi, đi, mở, đóng. Người đang ngồi nói thì nói quyết định, lý do, cảm giác, hoặc kết quả. Việc người kia đã thấy, hoặc người nghe đã biết từ câu trước, thì không báo cáo. Một chuỗi "I look. I find. I read. I stand." là hỏng, kể cả khi từng câu đúng ngữ pháp và đúng bậc. Tập cũ có chuỗi đó không thành mẫu.
+- Chỉ dẫn cách nói nằm trong câu thoại. Khẽ, chậm, cười, thì thầm, "in a soft voice", "slowly", "quietly" thuộc tag, như `[quiet]`. Phần sau tag là điều người đó nói với người kia. Lý do nói với người kia thì được, như giữ giọng nhỏ vì trẻ đang ngủ. Mô tả cách thu thì không. Một cụm như vậy là hỏng, kể cả khi ngữ pháp đúng. Quy tắc chuỗi thao tác không bắt được lỗi này, nên phải kiểm riêng. Tập cũ có cụm đó không thành mẫu.
 - Khách kể lại một sự kiện nhiều lần theo cách khác nhau.
 - Một cuộc gọi, tin nhắn hoặc sự xuất hiện của người khác không tạo ra thay đổi nào.
 - Một đoạn giải thích ngữ pháp bị dùng làm thay thế cho diễn biến.
@@ -116,6 +118,8 @@ Kết thúc cần tạo cảm giác câu chuyện đã đi đến một điểm 
 - [ ] Mỗi mốc làm tình huống tiến triển.
 - [ ] Nội dung mục tiêu xuất hiện vì câu chuyện cần, không phải vì bảng yêu cầu.
 - [ ] Không có chi tiết hoặc nhân vật chỉ để minh họa ngữ pháp.
+- [ ] Không có chuỗi nhân vật tự kể thao tác của mình.
+- [ ] Không có chỉ dẫn cách nói trong câu thoại. Khẽ, chậm, "in a soft voice" nằm ở tag.
 - [ ] Không có đoạn lặp có thể cắt.
 - [ ] Câu chuyện có thể hiểu khi chỉ nghe.
 - [ ] Kết thúc giải quyết hoặc làm rõ vấn đề chính.
