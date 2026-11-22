@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-03.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn gần nhà Narron, buổi tối. Một cuốn sách, trang cuối. Không địa chỉ, không tên chỗ làm |
 | Mở | Câu đầu, `[clear]`, là việc người nghe làm được hôm nay, gắn cuốn sách đang mở trên bàn. Rồi một câu chào kênh. Rồi Yara là ai, quan hệ một câu, chủ đề. Yara: Hi. Good evening. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1360 từ. Nói rõ, khoảng 8,5 phút. Khoảng thường của hợp đồng tập vẫn là 12–15 phút. Bản này ngắn hơn vì đã cắt phần lặp.
+Lời thoại 1234 từ. Nói rõ, khoảng 7,7 phút. Khoảng thường của hợp đồng tập vẫn là 12–15 phút. Bản này ngắn hơn vì đã cắt phần lặp và phần tường thuật thao tác.
 
 `[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn của khẳng định; chỗ hay lẫn của phủ định; chỗ hay lẫn của câu hỏi. Lời kết không dùng `[clear]`.
 
@@ -23,21 +23,21 @@ Lời thoại 1360 từ. Nói rõ, khoảng 8,5 phút. Khoảng thường của 
 
 Một vấn đề: Yara phải đọc xong trang cuối của cuốn tiếng Ý trước khi đi bộ về. Ngày mai là kỳ thi. Nhà cô để tối, vì trẻ đang ngủ. Mẹ cô ở nhà với các con. Nếu bật đèn, các con thức. Bàn này đã có đèn, nên cô đọc ở đây. Ở nhà thì không.
 
-Cô để một dấu mực cạnh dòng đầu, để khỏi mất chỗ. Túi để cạnh ghế. Cô không xách túi khi trang chưa xong.
+Một dấu mực đã ở cạnh dòng đầu, để khỏi mất chỗ. Túi để cạnh ghế. Cô không xách túi khi trang chưa xong, vì xách túi là về quá sớm, và nhà không có đèn cho trang này.
 
-Trước bàn này, cô đứng ở cửa nhà. Narron có một câu đưa người nghe tới cửa. Nhà tối, trẻ nằm trên giường, cô không nói, đóng cửa nhẹ, đi bộ tới bàn với sách đóng.
+Trước bàn này, Narron có một câu đưa người nghe tới cửa. Nhà tối, trẻ nằm trên giường, mẹ ở với các con. Cô sợ đèn đánh thức các con, nên đèn tắt, cô không nói, sách vẫn đóng đến bàn này.
 
-Mưa bắt đầu, chưa lớn. Cô nhìn cửa sổ, mất dòng, tìm lại dấu mực. Mười giờ cô nhìn điện thoại. Trẻ đang ngủ. Cô nói khẽ.
+Mưa bắt đầu, chưa lớn. Cô hỏi dòng đầu đâu, rồi thấy dấu mực còn đó, và sợ mất trang. Mười giờ. Trẻ đang ngủ. Cô nói khẽ.
 
-Rồi John gọi. John là anh cô, đang làm việc ở Pháp. Cô nói thiếu is. Narron sửa trong chuyện. Chỗ sửa không thành lần dừng. John muốn cô xem ảnh đường phố. Cô không xem. Anh vẫn nói. Cô gọi tên anh hai lần. Cô chào anh hai lần, úp điện thoại, tìm lại dấu mực, đọc dòng đầu, bắt đầu dòng kế thì mưa ngừng.
+Rồi John gọi. John là anh cô, đang làm việc ở Pháp. Cô nói thiếu is. Narron sửa trong chuyện. Chỗ sửa không thành lần dừng. John muốn cô xem ảnh đường phố. Cô không xem. Anh vẫn nói. Cô gọi tên anh. Cô chào anh hai lần. Cuộc gọi hết. Dòng đầu vẫn còn. Cô đang học, John ở Pháp, trang vẫn mở. Mưa vẫn trên cửa sổ. Cô ở với trang, không với cửa sổ.
 
-Cô nhìn giờ, quá mười giờ. Trẻ vẫn ngủ. Cô đứng, xách túi, một bước tới cửa, thấy trang còn mở. Cô nhớ nhà đang tối, không đọc được trang đó ở nhà, nên ngồi lại.
+Quá mười giờ thì mưa ngừng. Một lúc cô muốn về. Mẹ ở nhà, trẻ yên. Rồi trang chưa xong, nhà không có đèn, nên cô ở lại.
 
-Mưa lại. Rồi mưa lớn. Cô hỏi vì sao hai người còn đợi. Cô đặt hai tay lên sách, quay lại dòng đầu, đọc xuống trang. Giữa trang cô hỏi mình đang làm gì ở đây. Một từ không rõ. Cô đọc lại. Mưa to, cô nói lệch một câu hỏi. Narron sửa trong chuyện. Cô đọc một dòng chậm để khỏi mất dòng.
+Mưa lại. Rồi mưa lớn. Cô không ra ngoài trong mưa này. Cô hỏi vì sao hai người còn đợi. Cô đọc từ dấu mực, giọng khẽ. Giữa trang cô hỏi mình đang làm gì ở đây. Một từ không rõ. Cô không đoán. Mưa to, cô nói lệch một câu hỏi. Narron sửa trong chuyện. Cô muốn Narron nghe một dòng, để khỏi mất dòng.
 
-Điện thoại sáng. Một dòng của John hỏi cô có đang học chăm cho kỳ thi không. Việc của anh là ở Pháp. Dòng này là về kỳ thi của cô. Cô không trả lời. Cô úp điện thoại, đọc nốt các dòng cuối.
+Điện thoại sáng. Một dòng của John hỏi cô có đang học chăm cho kỳ thi không. Việc của anh là ở Pháp. Dòng này là về kỳ thi của cô. Cô không trả lời. Tối nay cô xong trang này. Mai anh hỏi cũng được.
 
-Trang hết. Bút vào sách, sách vào túi. Cô tìm chìa khóa bằng tay, không bật đèn điện thoại. Cô ngồi thêm một phút. Mai cô đọc đúng trang này ở kỳ thi. Tối nay sách ở trong túi. Cô vẫn đi bộ về, mở cửa chậm, không bật đèn. Ảnh của John không phải tối nay.
+Trang hết. Sách đóng, trong túi. Chìa khóa ở trong túi. Cô không muốn đèn điện thoại. Mai cô có đúng trang này ở kỳ thi. Rồi về. Mẹ ở đó, trẻ vẫn ngủ, cửa khẽ, vẫn không đèn. Ảnh của John không phải tối nay.
 
 ## Gloss, trong nhịp, không dừng
 
@@ -56,7 +56,7 @@ Italian không phải từ của tập. Narron chỉ nói một câu trong nhị
 Ba mốc khác nhau, trước lần dừng:
 
 1. Trang cuối, bút trên dòng đầu. `I'm studying Italian right now.`
-2. Cửa sổ, cô mất dòng rồi tìm dấu mực. `It's raining.`
+2. Cửa sổ, cô mất dòng rồi thấy dấu mực còn đó. `It's raining.`
 3. Điện thoại chỉ mười giờ, nhà vẫn tối. `The children are sleeping.`
 
 Yara im. Narron không liệt kê các câu cô vừa nói. Một câu `[clear]`.
@@ -86,7 +86,7 @@ Yara nói lại đúng. Chuyện không dừng. Việc của anh ở Pháp, và 
 
 Câu `[clear]`: `We don't say I amn't doing that.`
 
-Quay lại: `Okay, we were on the phone with John, and the page is still open.` Việc kế là cô chào John và úp điện thoại, trang vẫn mở.
+Quay lại: `Okay, we were on the phone with John, and the page is still open.` Việc kế là cô chào John, cuộc gọi hết, trang vẫn mở.
 
 ## Một câu lệch nữa, sửa trong chuyện, không thành lần dừng
 
@@ -94,7 +94,7 @@ Yara: `Are you listen?`
 
 Narron: `Are you listening?`
 
-Yara nói lại đúng, rồi đọc một dòng chậm. Chuyện không dừng ở câu sửa.
+Yara nói lại đúng. Từ vừa rõ vẫn là từ đó, vì mưa to và cô sợ mất nó. Chuyện không dừng ở câu sửa.
 
 ## Bốn lần Yara nói phần câu hỏi, rồi một lần dừng
 
@@ -102,14 +102,14 @@ Cô hỏi, hoặc đọc câu hỏi của John, từng câu. Không tự trả l
 
 1. Mưa lớn, trang chưa xong. `Why are we waiting?` Narron: `The rain is hard, and the page is not done. We wait at this table.`
 2. Giữa trang, bút dừng. `What am I doing here?` Narron: `Tomorrow is the exam. This page is why you are here.` Rồi cô nói, lượt sau: `I'm studying for tomorrow's exam.`
-3. Mưa to, cô muốn Narron nghe một dòng. `Are you listening?` Narron: `I hear you. Say it once more.`
+3. Mưa to, cô sợ mất từ vừa rõ. `Are you listening?` Narron: `I hear you. You have the word.`
 4. Điện thoại sáng, dòng của John, về kỳ thi chứ không phải việc của anh. `Are you working hard for the exam?` Cô không gõ trả lời. Trang đã mở không in câu trả lời cho câu này.
 
 `Hey, Listener. Are you working hard for the exam? The word are comes first. Then you. Then working. We don't say Do you working?`
 
 Câu `[clear]`: `We don't say Do you working?`
 
-Quay lại: `Okay, we were at the last lines, with the pen moving.` Việc kế là cô đọc dòng cuối và gấp sách.
+Quay lại: `Okay, we were at the last lines.` Việc kế là dòng cuối xong và sách đóng.
 
 Không hỏi `What are you doing?` Câu đó không tới. Không dạy câu hỏi phủ định.
 

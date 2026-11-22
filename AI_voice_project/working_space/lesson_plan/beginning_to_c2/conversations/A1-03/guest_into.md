@@ -28,21 +28,21 @@ Ba lần Narron dừng, Yara im và đợi. Không nói chen vào lời giải. 
 | Chào, sách đang mở | Ấm | `[warmly]` |
 | Trang cuối, dấu mực, túi | Vững | `[steady]` |
 | Cửa nhà, đèn, đi bộ tới bàn | Mềm | `[soft]` |
-| Mưa bắt đầu, tìm lại dấu mực | Khẽ | `[quiet]` |
+| Mưa bắt đầu, mất dòng rồi thấy dấu | Khẽ | `[quiet]` |
 | Mười giờ, trẻ đang ngủ | Mềm | `[soft]` |
 | Ba lần dừng | Im, đợi | không nói |
 | John gọi, câu lệch `John working` | Vững | `[steady]` |
 | Không xem ảnh, John không nghe | Thẳng | `[serious]` |
-| Chào John, úp máy, tìm dấu mực | Vững | `[steady]` |
-| Mưa ngừng, một bước tới cửa, rồi ngồi | Khẽ | `[quiet]` |
+| Chào John, cuộc gọi hết | Vững | `[steady]` |
+| Mưa ngừng, muốn về rồi ở lại | Khẽ | `[quiet]` |
 | Mưa lại, mưa lớn, vì sao còn đợi | Khẽ, rồi thẳng | `[quiet]` `[serious]` |
-| Hai tay lên sách, đọc lại từ dòng đầu | Vững | `[steady]` |
+| Đọc từ dấu mực, giọng khẽ | Vững | `[steady]` |
 | Giữa trang, `What am I doing here?` | Mệt | `[tired]` |
 | Đọc tiếp, một từ không rõ | Vững | `[steady]` |
 | Câu lệch `Are you listen?` | Không chắc | `[unsure]` |
-| Đọc một dòng chậm, gần cuối trang | Vững | `[steady]` |
+| Từ vừa rõ, các dòng cuối | Vững | `[steady]` |
 | Dòng của John về kỳ thi, không gõ trả lời | Vững, rồi thẳng | `[steady]` `[serious]` |
-| Gấp sách, chìa khóa, một phút trên ghế | Mềm | `[soft]` |
+| Sách đã vào túi, chìa khóa, về nhà | Mềm | `[soft]` |
 | Nhận lời, trang đã xong | Nhẹ | `[relieved]` |
 | Nói lại ba câu shadow | Vững | `[steady]` |
 | Bốn ý Narron nói với khán giả | Im, còn ngồi | không nói |

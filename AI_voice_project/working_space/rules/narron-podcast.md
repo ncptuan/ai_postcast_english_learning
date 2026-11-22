@@ -146,6 +146,8 @@ Tiêu chuẩn chung:
 - Mỗi đoạn phải đóng góp thông tin, hành động, phản ứng, cảm xúc hoặc kiến thức mới.
 - Không lặp lại trạng thái hoặc thông tin người nghe đã hiểu.
 - Không mô tả đồ vật, vị trí hoặc cử chỉ nếu không tạo ra diễn biến.
+- Không để nhân vật đọc thao tác của chính mình. Lời nói là quyết định, lý do, cảm giác hoặc kết quả. Chuỗi "I look. I find. I read. I stand." là hỏng. Tập cũ có chuỗi đó không thành mẫu.
+- Không để chỉ dẫn cách nói lọt vào câu thoại. "in a soft voice", "slowly", "quietly" nằm ở tag. Câu thoại là điều người đó nói với người kia. Ngữ pháp đúng không làm cụm đó thành lời nói. Quy tắc chuỗi thao tác không thay cho lỗi này.
 - Không để Narron chỉ nhắc lại điều khách vừa nói hoặc điều người nghe vừa nghe thấy.
 - Cắt đoạn thừa nếu bỏ đi mà câu chuyện không mất thông tin, cảm xúc hay logic.
 - Đọc thành tiếng để kiểm tra nhịp, sự tự nhiên và khả năng hiểu.
@@ -167,7 +169,7 @@ Kịch bản phải hiểu được khi chỉ nghe:
 - Đại từ có đối tượng rõ ràng.
 - Không dồn quá nhiều tên riêng hoặc chi tiết trong một đoạn.
 - Không dùng chuỗi câu ngắn đơn điệu hoặc câu quá dài khó theo dõi.
-- Chỉ dẫn giọng đọc vừa đủ, không thay thế nội dung hội thoại.
+- Chỉ dẫn giọng đọc nằm trong tag, không nằm trong câu thoại. "in a soft voice" trong lời nói là hỏng. Tag `[quiet]` đã là nói khẽ.
 - Đọc/nghe thử toàn bộ kịch bản sau khi chỉnh sửa.
 
 ## 13. Quy trình sản xuất và kiểm duyệt độc lập
@@ -192,6 +194,8 @@ Chỉ duyệt xuất bản khi các nhóm sau đạt yêu cầu:
 - [ ] Các sự kiện nối với nhau bằng nguyên nhân–kết quả.
 - [ ] Mỗi mốc có thông tin hoặc diễn biến mới.
 - [ ] Không có hành động chỉ để minh họa ngữ pháp.
+- [ ] Không có chuỗi nhân vật tự kể thao tác của mình.
+- [ ] Không có chỉ dẫn cách nói trong câu thoại. Khẽ, chậm, "in a soft voice" nằm ở tag.
 
 ### English
 - [ ] Câu thoại tự nhiên trong ngữ cảnh.
