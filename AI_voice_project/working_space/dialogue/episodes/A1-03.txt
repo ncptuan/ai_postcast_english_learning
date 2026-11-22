@@ -42,10 +42,9 @@ Yara: [steady] The first line is still there. I'm studying, and John is in Franc
 Narron: [quiet] And the rain is still there.
 Yara: [quiet] The rain is on the window. I stay with the page. The mark is under the pen.
 Narron: [gentle] Are you sure you have enough time?
-Yara: [quiet] It's past ten. The rain stops. For a moment I want to go home. My mother is there, and the children are quiet. Then this page. It is not done. At home I have no light, so I stay.
-Narron: [gentle] That was hard. And the rain?
-Yara: [serious] It comes back. It's raining again. Then it's raining hard. I'm not going out in this. The page is why we are still here. Why are we waiting?
-Narron: [steady] The rain is hard, and the page is not done. We wait at this table.
+Yara: [quiet] It's past ten. The rain stops. For a moment I want to go home. My mother is there, and the children are quiet. This page is not done. I stay.
+Yara: [serious] It comes back. It's raining again. Then it's raining hard.
+Narron: [gentle] The first line.
 Yara: [steady] I'm reading from the mark. The first line is done.
 Narron: [gentle] What is on the page?
 Yara: [steady] Italian words. Some I know from class. This line is not clear yet. It stays until it is clear. The pen stays at the start of the next line, so I don't lose it.

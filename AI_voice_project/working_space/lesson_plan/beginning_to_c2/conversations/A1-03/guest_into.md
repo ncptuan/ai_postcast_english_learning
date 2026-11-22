@@ -34,8 +34,8 @@ Ba lần Narron dừng, Yara im và đợi. Không nói chen vào lời giải. 
 | John gọi, câu lệch `John working` | Vững | `[steady]` |
 | Không xem ảnh, John không nghe | Thẳng | `[serious]` |
 | Chào John, cuộc gọi hết | Vững | `[steady]` |
-| Mưa ngừng, muốn về rồi ở lại | Khẽ | `[quiet]` |
-| Mưa lại, mưa lớn, vì sao còn đợi | Khẽ, rồi thẳng | `[quiet]` `[serious]` |
+| Mưa ngừng, muốn về, ở lại vì trang | Khẽ | `[quiet]` |
+| Mưa lại, mưa lớn | Thẳng | `[serious]` |
 | Đọc từ dấu mực, giọng khẽ | Vững | `[steady]` |
 | Giữa trang, `What am I doing here?` | Mệt | `[tired]` |
 | Đọc tiếp, một từ không rõ | Vững | `[steady]` |
