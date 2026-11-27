@@ -1,0 +1,1 @@
+Channel link: https://www.youtube.com/@walk.and.talk.podcast
