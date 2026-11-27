@@ -9,19 +9,19 @@ Lời thu: `working_space/dialogue/episodes/NS-02.txt` — chỉ câu nói. ID, 
 | ID | NS-02 |
 | Tập | Nhại cùng lúc |
 | Bậc | A2 |
-| Trục | Shadowing: nói theo người nói trên một đoạn ngắn, bắt chước nhịp, cách phát âm, và ngữ điệu. Lệch nhịp là sai thời điểm. Nói cùng lúc mà lệch nhịp thì chưa phải shadowing |
+| Trục | Shadowing: nói đúng lúc audio đang nói, bắt chước tone và accent (ericb100). Lệch nhịp là sai thời điểm — có thể nói cùng lúc mà vẫn lệch nhịp. Nghe hai giọng bị lẫn là dấu hiệu sai nhịp. Liều: bắt đầu bằng audio ngắn, năm đến mười phút luyện cẩn thận (lubrizy/Lila) |
 | Từ mới | Không khóa. Hàng không có ô chủ đề từ |
 | Hướng | Priya xin lời khuyên. Tối nay cô nói lời cảm ơn Diya bằng giọng của mình, sau khi luyện theo cách Meera nói câu đó |
-| Chỗ ngồi | Gần nhà Narron, chiều nay. Điện thoại, khăn trà, tấm thẻ, ổ bánh dẹp trên bàn. Con voi đất bọc trong khăn trà. Không số nhà, không tên đường, không tên chỗ làm |
-| Mở | Câu đầu là việc người nghe làm được hôm nay: shadow một đoạn ngắn, nói theo người nói, bắt chước nhịp, phát âm, và ngữ điệu, gắn với lời cảm ơn Priya luyện cho Diya. Rồi chào kênh. This is Priya. Chiều nay cô ở đây. Sáng nay cô ở nhà. Lời cảm ơn nằm trên điện thoại của Priya. Tối nay cô nói với Diya. Đám cưới thứ Bảy. Sáng nay bản ghi và giọng Priya bị lẫn. Priya: Hi. Khoảng nửa phút |
+| Chỗ ngồi | Bàn nhà Narron, chiều nay. Điện thoại, khăn trà, tấm thẻ, ổ bánh dẹp trên bàn. Con voi đất bọc trong khăn trà. Không số nhà, không tên đường, không tên chỗ làm |
+| Mở | Câu đầu là việc người nghe làm được hôm nay: shadow một đoạn ngắn, nói theo người nói cùng lúc, bắt chước tone, nhịp, phát âm, và ngữ điệu, gắn với lời cảm ơn Priya luyện cho Diya. Rồi chào kênh. Narron giới thiệu Priya và bối cảnh: đám cưới thứ Bảy, lời cảm ơn, con voi trên bàn. Priya: Hi. Khoảng nửa phút |
 
-Lời thoại 1212 từ. Ở khoảng 160 từ một phút, khoảng 7,6 phút. Ngắn hơn bản 1647 từ vì đã cắt các lần luyện lặp. Không thêm chuyện cho đủ 12 phút.
+Lời thoại 1920 từ. Ở khoảng 160 từ một phút, đúng 12,0 phút. Nằm trong cửa sổ 12–15 phút.
 
-Giọng bài: thoải mái. Câu đùa nằm trong chuyện: voi bọc trong khăn trà như bánh mì, voi không tên, trứng nguội, micro cho voi, ghế ở hội trường xô, ổ bánh trên đầu voi, Diya hỏi ổ bánh có phải tên không, ổ bánh dẹp trên bàn. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
+Giọng bài: thoải mái. Câu đùa nằm trong chuyện: voi bọc trong khăn trà như bánh mì, voi không tên, trứng nguội, Arun ăn trứng nguội vẫn ăn, micro cho voi, ghế ở hội trường xô, Diya hỏi ổ bánh có phải tên không, ổ bánh dẹp trên bàn, người lạ trên đường hỏi Priya đang nói với ai. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
 
 Không gọi người nghe là Listener. Một lần dừng, cho shadowing. Năm đến mười phút là gợi ý của Lila, nói một lần trong chuyện, không thành lần dừng thứ hai. Không thêm chuyện cho đủ phút.
 
-Bài không khóa từ. Trong lần dừng, nhịp là phách của câu, phát âm là âm của chữ, ngữ điệu là cách giọng đi. Không câu `you know`.
+Bài không khóa từ. Trong lần dừng: nhịp là phách của câu, phát âm là âm của chữ, ngữ điệu là cách giọng đi, tone và accent là màu sắc giọng nói và cách phát âm của người đó. Không câu `you know`.
 
 Không dạy nói trễ một giây. Không dạy nhắc lại sau khi người nói đã dừng. Không biến «hát theo» thành bài học hát. Không nói shadowing sửa ngữ pháp, giới từ, hay fluency. Nhịp, phát âm, và tốc độ là lý do của Lila, không phải điểm đã đo. Owen không có mặt. File lesson vẫn còn lời của Owen; thoại này không đưa lời đó vào, để khỏi thêm một người chỉ để giảng.
 
@@ -31,27 +31,29 @@ Tuổi 36 chỉ ở `guest_into.md`, không nói trong thoại. `5–10` nói th
 
 Mục này là đời Priya. Thứ tự nói nằm ở file thoại.
 
-Priya người Ấn. Chiều nay cô ngồi với Narron, gần nhà. Meera cưới thứ Bảy. Diya đến lúc sáu giờ. Bảy giờ Priya cảm ơn Diya trong phòng trước nhà Meera, bằng giọng của chính Priya. Diya nặn con voi đất. Voi chưa có tên. Lời cảm ơn là một câu về con voi. Giọng Meera ấm và hơi nhanh. Priya luyện cách Meera nói câu đó, để lời cảm ơn ấm, không như đọc thẻ. Diya phải nghe ra Priya, không tưởng Priya là Meera.
+Priya người Ấn. Sống gần Narron, chiều nay ngồi ở bàn nhà Narron. Meera cưới thứ Bảy. Diya đến lúc sáu giờ, trước bữa tối. Bảy giờ Priya cảm ơn Diya trong phòng trước nhà Meera, bằng giọng của chính Priya. Diya nặn con voi đất cho Meera. Voi chưa có tên. Lời cảm ơn là một câu về con voi. Meera viết câu đó tuần trước, trong ghi chú điện thoại. Priya tìm thấy ở đó. Giọng Meera ấm và hơi nhanh. Priya luyện cách Meera nói câu đó để lời cảm ơn ấm, không như đọc thẻ. Diya phải nghe ra Priya, không tưởng Priya là Meera.
 
-Narron chốt trước khi kể: chiều nay Priya đang ngồi đây. Sáng nay cô ở nhà. Các mốc sau đều ở nhà, cho đến câu «That was at home. You are here now, this afternoon.»
+Narron giới thiệu trước khi kể: sáng nay Priya ở nhà, chiều nay Priya đến đây. Các mốc sáng và trưa đều ở nhà. «That was at home. You are here now, this afternoon.»
 
-Sáng nay, tám giờ, bếp ở nhà, cạnh trứng. Priya mở bản ghi dài Meera thích: hội trường, ghế, và bánh. Cô nói đè lên cả bản. Arun không tách được hai giọng. Trứng nguội. Voi rơi vào đĩa. Cô tưởng cố theo kịp giọng là đã shadowing. Narron sửa trong chuyện: lệch nhịp là sai thời điểm. Nói cùng lúc mà vẫn có thể lệch nhịp. Cô nhận. Rồi cô bảo Arun sẽ lấy câu cảm ơn ngắn, nói theo Meera, và theo nhịp. Anh mở clip. Cô nói theo đến hết câu rồi dừng. Anh nghe một câu, không phải hai giọng tranh nhau. Anh đi làm.
+**Sáng nay, tám giờ, bếp ở nhà, cạnh trứng.** Priya mở bản ghi dài Meera thích: hội trường, ghế, và bánh. Nói đè lên cả bản. Arun không tách được hai giọng. Trứng nguội. Voi rơi vào đĩa. Priya chơi lại — nghe hai giọng: của mình và của Meera, lúc sớm lúc muộn, không khớp nhịp. Mười phút như vậy. Priya tưởng cố theo kịp giọng là đã shadowing. Narron sửa trong chuyện: lệch nhịp là sai thời điểm. Nói cùng lúc mà vẫn có thể lệch nhịp. Priya nhận — nói cùng lúc nhưng sai thời điểm, không theo nhịp. Rồi Priya bảo Arun đặt đĩa xuống và nghe: lấy clip cảm ơn ngắn, nói theo Meera, theo nhịp. Câu hết thì dừng. Arun nghe một câu, không phải hai giọng. Arun dừng ở cửa: «Now I know which voice is yours.» Rồi anh đi làm. Trứng nguội vẫn ăn. Arun nhận xét: đừng dùng bản dài — cô không cần nghe Meera, cô cần nghe giống Meera, một câu là đủ. Priya nhận: anh thường đúng, chỉ là nói vào bữa sáng.
 
-Trưa, vẫn ở nhà. Meera gọi từ hội trường, phát câu ngắn, hỏi có hát không. Priya nói không hát. Cô nói theo bản ghi, theo nhịp, phát âm, và ngữ điệu. Meera nhận ra đó là cách mình nói. Meera cười, ghế ở hội trường xô, voi không cần micro. Meera gửi clip ngắn.
+Khi theo đúng nhịp clip ngắn: giọng Meera mở ra rõ hơn — nghe được chỗ giọng lên ấm. Giọng Priya bắt đầu theo, không y hệt, nhưng cùng hình dạng.
 
-Sau bữa trưa, vẫn ở nhà. Arun đặt ổ bánh lên voi, gửi ảnh cho Diya. Diya gọi, hỏi ổ bánh có phải tên không. Không phải. Cô đến lúc sáu giờ. Bảy giờ Priya cảm ơn. Đoạn này không kể lại một lần luyện nữa.
+**Trưa, vẫn ở nhà.** Meera gọi từ hội trường đang kê ghế. Phát câu ngắn, hỏi có hát không. Priya nói không hát — nói theo bản ghi, theo nhịp, phát âm, và ngữ điệu. Meera bảo thử đi. Priya nói theo Meera trên điện thoại. Meera im. Rồi nói: «That is the way I say it. Warm, and a little fast.» Meera cười, ghế ở hội trường xô, voi không cần micro. Priya hỏi Meera nghe gì được trong hội trường ồn. Meera: «I always hear my own voice.» Rồi Meera nói: «Your voice was finding the right moment. That is what I hear when it is right.» Meera gửi clip ngắn — chỉ câu cảm ơn, dưới một phút. Dặn dùng clip này tối nay, không dùng bản dài. Dặn giữ nhịp đã tìm được sáng nay.
 
-Priya đi bộ tới đây chiều nay, mang clip ngắn và tấm thẻ, không mang bản dài. Ổ bánh dẹp trên bàn này. Voi vẫn bọc trong khăn trà.
+**Sau bữa trưa, vẫn ở nhà.** Arun đặt ổ bánh lên voi, gửi ảnh cho Diya. Diya gọi, cười lâu, hỏi ổ bánh có phải tên không. Không phải. Voi chưa có tên — Diya bảo đặt tên trước đám cưới, Priya bảo hỏi voi, Diya nói voi là đất sét, Priya nói thì chờ. Diya cười và cúp. Diya đến lúc sáu giờ. Bảy giờ Priya cảm ơn.
 
-Lần dừng ở tấm thẻ. Narron gọi tên shadowing trên việc Priya sắp làm: nói theo bản ghi của Meera, theo nhịp, phát âm, và ngữ điệu. Không phải hát. Giọng vẫn là giọng Priya. Sáng nay lệch thời điểm nên hai giọng bị lẫn. Rồi điện thoại reo.
+**Chiều nay, nhà Narron.** Priya đi bộ tới đây, mang clip ngắn và tấm thẻ. Trên đường, luyện thêm một lần dưới hơi — theo cách Meera nói. Người đi sau hỏi Priya đang nói với ai. Priya nói không. Người đó đi nhanh hơn. Ổ bánh dẹp trên bàn. Voi vẫn bọc trong khăn trà.
 
-Lila. Cô đã thử shadowing. Lý do của cô là quen nhịp, phát âm, và tốc độ. Bắt đầu bằng clip ngắn, không phải cuộc nói dài. Cô nghĩ năm đến mười phút luyện cẩn thận có thể giúp. Narron nói đó là gợi ý riêng của Lila, không phải quy tắc cố định. Việc quan trọng là bắt đầu bằng clip ngắn và luyện cẩn thận. Clip trên bàn là lời cảm ơn Diya, dưới một phút.
+**Lần dừng ở tấm thẻ.** Priya mô tả cách shadow clip ngắn: nhấn play, bắt đầu chữ đầu tiên đúng lúc Meera bắt đầu, theo nhịp đến chữ cuối, khi câu hết thì dừng. Narron hỏi tối nay trước câu thật cô sẽ làm gì — Priya nói: clip trước để tìm nhịp, rồi câu thật bằng giọng mình. Narron giải thích shadowing: nói theo bản ghi cùng lúc, theo nhịp, phát âm, ngữ điệu, bắt chước tone và accent — gần như hát theo bài hát, nhưng không phải hát. Luyện cách người đó nói, bằng giọng của mình. Có thể nói cùng lúc mà vẫn lệch nhịp. Khi nhịp đúng thì nghe một giọng, không phải hai. Đó là điều Arun nghe sáng nay — và Meera nghe trên điện thoại trưa nay. Priya nói: đó cũng là điều Priya muốn Diya nghe tối nay.
 
-Tối nay, bảy giờ, phòng trước nhà Meera. Diya đến lúc sáu giờ và ngồi cạnh cửa sổ. Voi cạnh ghế. Priya nói theo clip ngắn, theo nhịp, rồi nói lời cảm ơn bằng giọng của mình. Diya nghe tên mình, và nghe ra Priya. Đám cưới là thứ Bảy. Tối nay là câu thật.
+**Điện thoại reo — Lila.** Priya kể Lila nghe bản dài và trứng nguội. Lila đã thử shadowing: giúp quen nhịp, phát âm, và tốc độ. Lila thử bản dài trước cũng không bắt được nhịp. Khuyên bắt đầu bằng clip ngắn, không phải cuộc nói dài. Nghĩ năm đến mười phút luyện cẩn thận có thể giúp. Lila vẫn làm bây giờ khi cần nhớ cách một người nói: clip ngắn, năm phút, nhịp trở lại. Những lần đầu Lila cũng bị trễ nửa giây — đó là vấn đề nhịp. Mất vài lần mới bắt được. Narron nói: đó là kinh nghiệm của Lila, không phải quy tắc cố định. Điều quan trọng: bắt đầu bằng clip ngắn và luyện cẩn thận. Clip trên điện thoại Priya là câu cảm ơn Diya, dưới một phút.
+
+**Tối nay, bảy giờ, phòng trước nhà Meera.** Diya đến lúc sáu giờ và ngồi cạnh cửa sổ. Voi cạnh ghế. Phòng sẽ yên trước khi mọi người đến. Priya nói theo clip ngắn, theo nhịp, rồi nói lời cảm ơn bằng giọng của mình. Diya nghe tên mình, nghe ra Priya. Đám cưới là thứ Bảy. Tối nay là câu thật.
 
 ## Khép
 
-Narron chào để khép chuyện: `I'm glad, Priya.` Rồi Narron đặt các câu. Không gọi Listener. Narron nói một lần: `Priya, let's say these lines together. You can say them with us if you want.`
+Narron chào để khép chuyện: `I'm glad, Priya.` Rồi Narron đặt các câu. Narron nói một lần: `Priya, let's say these lines together. You can say them with us if you want.`
 
 Rồi Narron nói ba câu:
 
@@ -73,7 +75,7 @@ Priya còn ngồi đến hết lời chào tạm biệt. Cô không nói các ý
 
 `You can also follow us on Facebook and TikTok, or support the show with a donation. The links are in the description.`
 
-`One short clip, spoken along with the speaker, can be enough for today.`
+`One short clip, spoken along at the same time, can be enough for today.`
 
 `See you in the next episode. Bye.`
 
@@ -85,4 +87,4 @@ ID: NS-02. Khách: Priya.
 
 Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
 
-[A2] Narron and Priya talk about Meera's thank-you and the two voices in the kitchen. This episode teaches shadowing: speaking along with a short clip, and copying the rhythm, the pronunciation, and the intonation. This row locks no new words. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].
+[A2] Narron and Priya talk about Meera's thank-you and the two voices in the kitchen. This episode teaches shadowing: speaking along with a short clip at the same time, and copying the tone, the rhythm, the pronunciation, and the intonation. This row locks no new words. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].

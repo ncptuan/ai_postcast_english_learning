@@ -2,7 +2,7 @@
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại và trong `voices.json`: **Priya**. Key chưa có trong `working_space/dialogue/voices.json`. Thêm `Priya` cạnh `Narron`.
+Speaker key trong thoại và trong `voices.json`: **Priya**. Key đã có trong `working_space/dialogue/voices.json`.
 
 | Mục | Giá trị |
 | --- | --- |
@@ -10,13 +10,13 @@ Speaker key trong thoại và trong `voices.json`: **Priya**. Key chưa có tron
 | Giới tính | nữ |
 | Quốc tịch | Indian |
 | Quê | India |
-| Đang ở | Gần nhà Narron, chiều nay. Điện thoại, khăn trà, tấm thẻ, ổ bánh dẹp trên bàn. Con voi đất bọc trong khăn trà. Không nói số nhà, không tên đường |
+| Đang ở | Nhà Narron, chiều nay. Điện thoại, khăn trà, tấm thẻ, ổ bánh dẹp trên bàn. Con voi đất bọc trong khăn trà. Không nói số nhà, không tên đường |
 | Accent | Tiếng Anh giọng Ấn. Không dùng giọng Anh–Anh hay Anh–Mỹ |
 | Độ tuổi | 36. Tuổi không nói trong thoại |
 | Tốc độ | Thoải mái, tự nhiên. Chậm lại ở câu shadowing, câu lệch nhịp, và câu năm đến mười phút của Lila |
-| Quan hệ | She is here this afternoon, near home. |
+| Quan hệ | She lives near Narron and is here this afternoon, at the table in my place. |
 
-Meera cưới thứ Bảy. Diya đến lúc sáu giờ. Bảy giờ Priya cảm ơn Diya về con voi đất, bằng giọng của chính Priya. Sáng nay cô nói đè lên bản ghi dài, Arun không tách được hai giọng. Cô luyện shadowing để nói câu đó ấm, theo nhịp, phát âm, và ngữ điệu của Meera. Diya không được tưởng Priya là Meera.
+Meera cưới thứ Bảy. Diya đến lúc sáu giờ, trước bữa tối. Bảy giờ Priya cảm ơn Diya về con voi đất, bằng giọng của chính Priya. Sáng nay cô nói đè lên bản ghi dài, Arun không tách được hai giọng. Cô luyện shadowing để nói câu đó ấm, theo nhịp, phát âm, và ngữ điệu của Meera. Diya không được tưởng Priya là Meera.
 
 Một lần Narron dừng, Priya im và đợi. Không nói chen vào lời giải. Sau shadow, Narron nói với khán giả, cô im và còn ngồi.
 
@@ -25,25 +25,43 @@ Một lần Narron dừng, Priya im và đợi. Không nói chen vào lời gi�
 | Lúc | Cảm xúc | Tag |
 | --- | --- | --- |
 | Chào | Ấm | `[warmly]` |
-| Voi bọc trong khăn trà, Arun hỏi có phải bánh mì | Bật cười | `[amused]` |
+| Voi bọc trong khăn trà, Arun nói đang làm bánh | Bật cười | `[amused]` |
 | Diya sáu giờ, bảy giờ cảm ơn, không muốn đọc như thẻ | Mềm | `[soft]` |
-| Giọng mình, Diya không được tưởng là Meera | Vững | `[steady]` |
+| Giọng Meera ấm và hơi nhanh — đó là điều muốn | Mềm | `[soft]` |
+| Diya chưa nghe câu này, Meera viết tuần trước | Mềm | `[soft]` |
+| Diya phải nghe ra mình, không tưởng là Meera, cảm ơn từ Priya | Vững | `[steady]` |
 | Bếp tám giờ, bản dài, Arun không tách giọng, trứng nguội | Tiếc | `[sorry]` |
 | Voi rơi vào đĩa, Arun kể voi muốn trứng | Bật cười | `[amused]` |
+| Phát lại: hai giọng lúc sớm lúc muộn, không khớp nhau | Tiếc | `[sorry]` |
+| Mười phút, càng thử càng tệ, trứng nguội | Tiếc | `[sorry]` |
 | Tưởng cố theo kịp giọng là đã shadowing | Không chắc | `[unsure]` |
-| Nhận: sai thời điểm, chưa theo nhịp | Vững | `[steady]` |
-| Cửa bếp, câu cho Arun, nói theo và theo nhịp | Vững | `[steady]` |
-| Arun nghe một câu, câu hết thì cô dừng, voi ăn sau | Bật cười | `[amused]` |
-| Trưa, Meera hỏi có hát không, theo nhịp, phát âm, ngữ điệu | Vững | `[steady]` |
-| Meera nhận ra cách mình nói, không cần micro | Bật cười | `[amused]` |
-| Sau bữa trưa, ổ bánh, Diya gọi, sáu giờ và bảy giờ | Bật cười | `[amused]` |
-| Đi bộ tới đây chiều nay, mang clip ngắn, không mang bản dài | Bật cười | `[amused]` |
+| Nhận: sai thời điểm, nói cùng lúc nhưng không theo nhịp | Vững | `[steady]` |
+| Clip ngắn cho Arun, nói theo, theo nhịp, câu hết thì dừng | Vững | `[steady]` |
+| Arun nghe một câu, không phải hai giọng | Bật cười | `[amused]` |
+| Arun dừng ở cửa: «Now I know which voice is yours» | Bật cười | `[amused]` |
+| Arun nhận xét: đừng dùng bản dài, chỉ cần một câu | Tiếc rồi nhận | `[sorry]` |
+| Arun thường đúng, chỉ là nói vào bữa sáng | Bật cười | `[amused]` |
+| Khi nhịp đúng: nghe rõ giọng Meera, giọng mình bắt đầu theo cùng hình dạng | Vững | `[steady]` |
+| Trưa, Meera hỏi có hát không, không hát, theo nhịp, phát âm, ngữ điệu | Vững | `[steady]` |
+| Meera nhận ra cách mình nói, cười, ghế xô, voi không cần micro | Bật cười | `[amused]` |
+| Meera luôn nghe giọng mình; giọng Priya đang tìm đúng lúc | Bật cười | `[amused]` |
+| Meera gửi clip ngắn, dặn dùng tối nay, không dùng bản dài | Bật cười | `[amused]` |
+| Meera dặn giữ nhịp đã tìm được sáng nay | Mềm | `[soft]` |
+| Chỉ câu này tối nay, không phải hội trường và ghế và bánh | Mềm | `[soft]` |
+| Sau bữa trưa, ổ bánh, Diya gọi, cười, hỏi ổ bánh có phải tên | Bật cười | `[amused]` |
+| Không phải tên, Diya bảo đặt tên, Priya bảo hỏi voi, voi là đất sét, thì chờ | Bật cười | `[amused]` |
+| Đi bộ tới đây, luyện thêm dưới hơi trên đường, người lạ hỏi đang nói với ai | Bật cười | `[amused]` |
 | Tấm thẻ, muốn shadow clip trước khi nói với Diya | Vững | `[steady]` |
+| Mô tả cách shadow: nhấn play, bắt đầu cùng lúc, theo nhịp đến hết câu | Vững | `[steady]` |
+| Clip trước để tìm nhịp, rồi câu thật bằng giọng mình | Vững | `[steady]` |
 | Lần dừng | Im, đợi | không nói |
-| Kể Lila về bản dài và trứng nguội | Tiếc | `[sorry]` |
-| Lila, clip ngắn, năm đến mười phút | Vững | `[steady]` |
-| Clip trên bàn, dưới một phút | Vững | `[steady]` |
-| Tối nay bảy giờ, nói theo rồi nói bằng giọng mình | Vui | `[pleased]` |
+| Meera và Arun đều nghe một giọng — đó là điều muốn Diya nghe | Vững | `[steady]` |
+| Kể Lila nghe bản dài và trứng nguội | Tiếc | `[sorry]` |
+| Lila: quen nhịp, phát âm, tốc độ; thử bản dài trước cũng không bắt được nhịp | Vững | `[steady]` |
+| Lila vẫn làm bây giờ, clip ngắn năm phút nhịp trở lại | Vững | `[steady]` |
+| Lila cũng bị trễ nửa giây mấy lần đầu | Vững | `[steady]` |
+| Clip trên điện thoại, chỉ câu cảm ơn Diya, dưới một phút | Vững | `[steady]` |
+| Tối nay, phòng yên trước bữa tối, nói theo clip, rồi câu thật bằng giọng mình | Vui | `[pleased]` |
 | Một lời mời shadow, rồi Narron đặt câu | Im, còn ngồi | không nói |
 | Nhận lời, nói lại các câu | Vững | `[steady]` |
 | Sau shadow, Narron chào khán giả | Im, còn ngồi | không nói |
