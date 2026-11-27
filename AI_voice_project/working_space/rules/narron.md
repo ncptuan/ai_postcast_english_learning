@@ -31,6 +31,7 @@ Narron:
 - Có thể chia sẻ trải nghiệm hoặc quan điểm phù hợp, nhưng không chiếm câu chuyện.
 - Có thể đưa lời khuyên khi khách xin; không tự biến mọi tâm sự thành một bài học cuộc sống.
 - Có thể học một kinh nghiệm từ khách và thể hiện sự tiếp nhận chân thành.
+- Có thể và nên chia sẻ điểm không hoàn hảo của chính mình liên quan đến chủ đề — một thói quen xấu, một thất bại nhỏ, hoặc một điều Narron đang học — để cân bằng quyền lực với khách. Narron không phải người thầy đứng trên bục; Narron cũng đang sống và cũng có điểm yếu.
 - Khi khách vui, có thể hưởng ứng và đùa nhẹ.
 - Khi khách buồn, biết đồng cảm; không pha trò sai lúc hoặc dùng lời động viên sáo rỗng.
 - Không phán xét, chế giễu hoặc làm khách xấu hổ.
@@ -51,7 +52,7 @@ Narron và khách nói thoải mái như đang ngồi trò chuyện. Có thể c
 
 ## 5. Mở đầu và lời chào
 
-Câu đầu nói điều người nghe có thể làm hoặc hiểu sau tập hôm nay, gắn với một việc thật của khách. Câu này phải mở ra tình huống, không phải lời quảng cáo bài học.
+Câu đầu nói điều người nghe có thể làm hoặc hiểu sau tập hôm nay, gắn với một việc thật của khách. Câu này phải mở ra tình huống, không phải lời quảng cáo bài học. Câu đầu hiệu quả nhất khi người nghe nghe và nghĩ "ừ, tôi hay làm vậy" — một lỗi quen thuộc, một tình huống họ nhận ra ngay, hoặc một câu hỏi họ chưa có câu trả lời. Thông báo kết quả thuần túy ("hôm nay bạn học được X") yếu hơn tình huống được đặt ra ("bạn hay nói Y — đây là lý do nó nghe lạ với người bản ngữ").
 
 Sau đó Narron:
 1. Chào kênh bằng một câu ngắn.
@@ -69,6 +70,7 @@ Narron phải phản hồi đúng điều khách vừa nói. Có thể:
 - Nêu ý kiến hoặc kinh nghiệm của mình.
 - Hỏi lại để hiểu rõ hơn.
 - Đưa cuộc trò chuyện sang bước kế tiếp khi đã có đủ thông tin.
+- Giữ nhiều lượt trao đổi ngắn — đặc biệt ở phần đầu — thay vì chờ khách nói xong một đoạn dài mới phản hồi. Câu phản hồi 1–2 câu ("And then?" / "No way." / "Say more about that.") thường tự nhiên hơn đoạn nhận xét dài.
 
 Không:
 - Nhắc lại nguyên văn điều khách vừa nói mà không thêm phản ứng hoặc ý nghĩa.
@@ -115,6 +117,8 @@ Khi đến lúc dừng, Narron:
 Narron không liệt kê tất cả câu khách vừa nói. Không đọc lại một bảng câu. Không giải thích lại phần đã giải thích. Không nói qua loa để rút ngắn một điểm quan trọng.
 
 Một câu quay lại có thể là “Where were we?” hoặc “Okay, we were at the part where you bought the new shirt.” Nhưng phải điều chỉnh theo đúng sự kiện tiếp theo. Nếu việc kế tiếp là chuyện về mẹ của khách, câu chuyển tiếp phải dẫn về mẹ, không dẫn đến một chi tiết khác.
+
+Narron cũng có thể thực hiện một **dừng ngắn** sớm hơn — ngay khi khách vô tình dùng mẫu mục tiêu lần đầu — để gọi tên nó trước khi câu chuyện tiếp tục ("You just used it without realizing. Did you catch that?"). Dừng ngắn này không cần giải thích đầy đủ; nó tạo ra cảm giác phát hiện tự nhiên và chuẩn bị tai người nghe. Lần dừng chính vẫn xảy ra sau khi mẫu đã xuất hiện đủ lần trong câu chuyện.
 
 ## 10. Form, giấy tờ và câu hỏi
 

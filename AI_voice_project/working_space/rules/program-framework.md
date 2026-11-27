@@ -34,7 +34,7 @@ Chuyện có thể vui hoặc buồn. Không chọn hướng chỉ vì nó dễ 
 
 ### A. Mở đầu
 
-- Câu đầu nói điều người nghe có thể làm hoặc hiểu hôm nay, gắn với một việc thật của khách.
+- Câu đầu nói điều người nghe có thể làm hoặc hiểu hôm nay, gắn với một việc thật của khách. Câu đầu hiệu quả nhất khi đặt người nghe vào tình huống họ tự nhận ra — một lỗi quen thuộc, một câu hỏi chưa trả lời được, hoặc cảm giác quen thuộc. Thông báo kết quả thuần túy yếu hơn tình huống được đặt ra.
 - Narron chào kênh bằng một câu ngắn.
 - Narron giới thiệu khách: khách là ai, mối liên hệ với Narron trong một câu, chủ đề là gì.
 - Khách chào lại hoặc phản hồi tự nhiên.
@@ -75,6 +75,10 @@ Ví dụ lời chào kênh sau câu đầu:
 
 Narron nói một câu tự nhiên để khép lại câu chuyện. Khách vẫn ở đó và tiếp tục hiện diện đến hết lời chào tạm biệt cuối tập.
 
+### E2. Quick recap (tùy chọn)
+
+Nếu tập dạy từ 2 nội dung quan trọng trở lên, Narron có thể thực hiện một quick recap ngắn — liệt kê lại những điểm đã học bằng đúng những câu ví dụ từ tập, không giải thích lại, không mở bài mới. Quick recap đứng giữa khép chuyện và shadow. Không bắt buộc; chỉ dùng khi câu chuyện kết thúc tự nhiên và cần một cây cầu ngắn trước shadow.
+
 ### F. Shadowing
 
 - Trước các câu, Narron nói một lần với khách và người nghe rằng họ sắp nói các câu này cùng nhau, và mời họ nói theo nếu muốn.
@@ -101,8 +105,9 @@ Mỗi ý dùng một hoặc hai câu, trừ câu động viên chỉ một câu.
 ## 4. Kiểm tra trước khi hoàn thành
 
 - [ ] Đã chọn đúng hàng Tập, cấp độ, giọng, từ mới và file lesson.
-- [ ] Mở đầu đúng trình tự và không quá một phút.
+- [ ] Mở đầu đúng trình tự và không quá một phút. Câu đầu đặt người nghe vào tình huống họ nhận ra, không chỉ thông báo kết quả.
 - [ ] Chỉ có một câu chuyện chính.
+- [ ] Khách có ít nhất một điểm yếu hoặc tính cách riêng thể hiện qua lời thoại.
 - [ ] Các phần xuất hiện đúng thứ tự.
 - [ ] Nội dung được dừng đúng số lần và đúng điều kiện.
 - [ ] Shadowing có đúng 2 hoặc 3 câu.

@@ -24,6 +24,10 @@ Trước khi viết, xác định:
 
 Chọn một câu chuyện chính cho mỗi tập. Có thể là việc đã qua, đang diễn ra hoặc sắp tới.
 
+Trước khi viết lời thoại, xác định ít nhất 2 điều về khách:
+1. **Điểm yếu hoặc thói quen không hoàn hảo** khách thoải mái thừa nhận — không phải điều xấu, chỉ là human flaw nhỏ. Điều này làm khách trở nên con người và dễ gần hơn.
+2. **Một quan điểm hoặc cách nhìn** có thể khác với Narron về chủ đề hôm nay. Khách đóng góp vào câu chuyện bằng quan điểm và tính cách, không chỉ trả lời câu hỏi.
+
 Chủ đề có thể do Narron đưa ra hoặc do AI phát triển từ hàng Tập đã chọn. Hướng quan hệ giữa Narron và khách phải phù hợp với một trong ba dạng:
 1. Khách xin lời khuyên của Narron.
 2. Narron muốn học một kinh nghiệm hoặc kiến thức từ khách.
@@ -84,6 +88,7 @@ Quy tắc chính xác về số lần xuất hiện và lần dừng giải thí
 - Không mô tả chi tiết cảnh vật chỉ để kéo dài thời lượng.
 - Hạn chế tên riêng và thông tin nền không cần thiết.
 - Không để người nghe phải ghi nhớ quá nhiều chi tiết mới cùng lúc.
+- Ưu tiên chi tiết vừa có vai trò trong mạch chuyện vừa đủ cụ thể để người nghe hình dung được ngay. Chi tiết "đáng nhớ" không cần kỳ lạ — chỉ cần đủ cụ thể để khác với chi tiết chung chung. "Yara để sách trên bàn" là chi tiết đúng. "Yara không dám mở sách ở nhà vì sợ ánh đèn thức trẻ — phải sang nhà Narron mới dám lật trang đầu" là chi tiết cụ thể, có vai trò, và đáng nhớ hơn nhiều.
 
 ## 7. Hội thoại phải phục vụ câu chuyện
 
@@ -129,5 +134,7 @@ Kết thúc cần tạo cảm giác câu chuyện đã đi đến một điểm 
 - [ ] Không có đoạn lặp có thể cắt. Không nói lại việc người nghe đã biết chỉ để đặt một câu bài. Không đảo một trạng thái trong cùng một lượt.
 - [ ] Câu chuyện có thể hiểu khi chỉ nghe.
 - [ ] Kết thúc giải quyết hoặc làm rõ vấn đề chính.
+- [ ] Khách có ít nhất một điểm yếu hoặc tính cách riêng để nhận ra, không phải chỉ là người trả lời câu hỏi.
+- [ ] Có ít nhất một chi tiết trong câu chuyện đủ cụ thể để người nghe hình dung ngay.
 
 **Nguyên tắc cuối:** Hãy tạo một câu chuyện đời thực đáng nghe trước. Sau đó mới kiểm tra xem bài học có thể xuất hiện tự nhiên trong câu chuyện đó hay không. Không bẻ cong câu chuyện để phục vụ một bảng câu.

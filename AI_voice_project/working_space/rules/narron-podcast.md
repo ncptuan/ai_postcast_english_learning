@@ -222,6 +222,9 @@ Chỉ duyệt xuất bản khi các nhóm sau đạt yêu cầu:
 - [ ] Hoàn cảnh cụ thể khi chỉ nghe. Chỗ, lúc, và ai ở đó không để người nghe suy diễn.
 - [ ] Chuyển cảnh tự nhiên.
 - [ ] Phần shadowing, luyện tập và kết thúc đúng framework.
+- [ ] Câu đầu đặt người nghe vào tình huống họ nhận ra (lỗi quen thuộc / câu hỏi chưa trả lời được), không chỉ thông báo kết quả.
+- [ ] Khách có ít nhất một điểm yếu hoặc tính cách riêng thể hiện qua lời thoại — không chỉ trả lời câu hỏi.
+- [ ] Narron chia sẻ ít nhất một điểm không hoàn hảo của mình trong tập.
 
 ### Editorial integrity
 - [ ] Đã có lượt biên tập độc lập.
