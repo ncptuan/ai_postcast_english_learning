@@ -35,8 +35,8 @@ Các hàng hội thoại ngắn, bài nói đã chuẩn bị, hội thoại chư
 | A1-01 | Gặp một người | to be, câu hỏi và phủ định | Câu hỏi, đại từ, chào, giới thiệu, thông tin cá nhân | Quốc tịch và đất nước | Nghe câu về bản thân, điền form | Reviewed | [A1-01](../../lesson_plan/beginning_to_c2/A1-01.md) |
 | A1-02 | Một ngày của tôi | Hiện tại đơn | Trạng từ tần suất, and, but, because | Sở thích | Câu rất ngắn về người | Reviewed | [A1-02](../../lesson_plan/beginning_to_c2/A1-02.md) |
 | A1-03 | Ngay lúc này | Hiện tại tiếp diễn | Động từ cơ bản đã biết | Động từ cơ bản |  | Reviewed | [A1-03](../../lesson_plan/beginning_to_c2/A1-03.md) |
-| A1-04 | Nhà và gia đình | there is / there are | Sở hữu, tính từ thông dụng | Gia đình | | Chưa | |
-| A1-05 | Trong thị trấn | Giới từ nơi chốn | Mệnh lệnh, chỉ đường | Đồ trong thị trấn và cửa hàng | Biển báo, poster | Chưa | |
+| A1-04 | Nhà và gia đình | there is / there are | Sở hữu, tính từ thông dụng | Gia đình |  | Reviewed | [A1-04](../../lesson_plan/beginning_to_c2/A1-04.md) |
+| A1-05 | Trong thị trấn | Giới từ nơi chốn | Mệnh lệnh, chỉ đường | Đồ trong thị trấn và cửa hàng | Biển báo, poster | Reviewed | [A1-05](../../lesson_plan/beginning_to_c2/A1-05.md) |
 | A1-06 | Đi mua | I'd like | how much / how many, giờ, số, giá | Đồ ăn và thức uống | | Chưa | |
 | A1-07 | Làm được | can / can't / could / couldn't | | Động từ cơ bản, lát khác | | Chưa | |
 | A1-08 | Hồi đó tôi ở đâu | Quá khứ của to be | | Ngày lễ | | Chưa | |
