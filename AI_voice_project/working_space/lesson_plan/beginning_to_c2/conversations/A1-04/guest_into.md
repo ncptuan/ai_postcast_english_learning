@@ -19,7 +19,7 @@ Speaker key trong thoại và trong `voices.json`: **Mira**. Thêm key này cạ
 
 Bố tới cửa nhà lúc sáu giờ. Thư nói ông mệt và cần một giường. Mira hay để việc khó đến khi giờ đã gần: thư nằm cả buổi chiều, và cô không ra hành lang dù sáng nay Nabil đã nói giường ở đó. Chị Lina ở cùng nhà, hai hộp của chị ở phòng sau đến Chủ nhật. Chị Rana đi cùng bố, và nghĩ ghế đỏ là đủ cho một đêm. Mira không nghĩ vậy. Anh Nabil để giường ở hành lang cho bố, và ngủ trên sàn phòng Mira một đêm.
 
-Narron lúc đầu nghĩ ghế cũng được cho một đêm, vì hay muốn giờ khó thành dễ. Ảnh bố trên sàn làm Narron đổi. Mira xin Narron ở lại để đưa giường vào.
+Narron lúc đầu nghĩ ghế cũng được cho một đêm, vì hay muốn giờ khó thành dễ, và vẫn thấy ghế theo cách đó. Ảnh bố trên sàn, trong phút đầu, với chỉ một ghế, làm Narron đổi. Mira xin Narron ở lại để đưa giường vào.
 
 ## Cảm xúc
 

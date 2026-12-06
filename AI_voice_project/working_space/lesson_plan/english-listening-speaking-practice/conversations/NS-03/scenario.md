@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/NS-03.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn bếp nhà Narron, tối nay. Điện thoại của Callum trên bàn. Biscuit ở nhà anh, cạnh cửa sau. Không số nhà, không tên đường, không tên chỗ làm |
 | Mở | Câu đầu là việc người nghe làm được hôm nay: đợi đến khi giọng kia dừng, rồi nói câu đó bằng chỉ giọng mình, vì nếu nói trong lúc câu của Helen còn chạy thì Chủ nhật Biscuit nghe hai câu. Rồi chào kênh. Narron giới thiệu Callum, bàn bếp, điện thoại, công viên Chủ nhật, câu của Helen. Callum chào Hi. Khoảng 55 giây, dưới một phút |
 
-Lời thoại 1947 từ. Ở khoảng 160 từ một phút, đúng 12,2 phút. Nằm trong cửa sổ 12–15 phút.
+Lời thoại 1962 từ. Ở khoảng 160 từ một phút, đúng 12,3 phút. Nằm trong cửa sổ 12–15 phút.
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: chân chó lịch sự giữa bát nước, Helen bảo chó biết chia, điện thoại nổi tiếng, áo ướt là bạn dở, Narron mất một chữ còn Callum được điện thoại ướt, điện thoại đang ghi chú, good boy phải đợi. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
 
@@ -33,7 +33,7 @@ Mục này là đời Callum. Thứ tự nói nằm ở file thoại.
 
 Callum người Úc. Sống gần Narron. Tối nay ngồi ở bàn bếp nhà Narron. Điện thoại trên bàn. Chó Biscuit ở nhà anh. Helen để một câu trên điện thoại: Biscuit, sit, and stay by the bowl. Cô để một khoảng lặng ngắn trước sit. Callum ghét khoảng lặng. Anh luôn nói vào đó. Chủ nhật sáng, công viên gần nhà anh, Helen ngồi ghế dài và không nói câu đó. Bát xanh mang theo. Điện thoại ở trong túi. Biscuit cần một giọng.
 
-**Chủ nhật trước, công viên đó.** Helen nói câu từ ghế. Bát trên cỏ. Biscuit ngồi. Callum thêm «come on, Biscuit» đúng vào khoảng lặng. Chó giữ giọng Helen, không lấy chữ thêm. Trên xe về, chó ở ghế sau, không ngồi nữa. Câu nói lại một mình trong xe không kéo chó về cái bát.
+**Chủ nhật trước, công viên đó.** Helen nói câu từ ghế. Bát trên cỏ. Biscuit ngồi. Callum thêm «come on, Biscuit» đúng vào khoảng lặng. Chó giữ giọng Helen, không lấy chữ thêm. Trên xe về, chó ở ghế sau, nhìn ra cửa sổ. Callum nói lại câu, không thêm chữ. Chó không ngồi. Câu đó không kéo chó về cái bát.
 
 **Sáng nay, tám giờ, nhà Callum, bát xanh cạnh cửa sau.** Video với Helen. Callum bắt đầu một giây sau khi cô bắt đầu, lúc giọng cô còn chạy. Cô đã tới stay, anh còn ở sit. Biscuit nghe hai câu, đứng lên, đặt chân vào bát. Nước vào điện thoại. Helen cười một lần rồi hết cười. Cô bảo nghe hai giọng, chó không chọn được, trưa cô gọi. Cuộc gọi tắt. Chó rời bát, đứng cạnh cửa sau.
 
@@ -72,9 +72,17 @@ Sau lần đuổi zero point five giây, anh nói mình đang nhắc sau cô, ch
 
 ## Một lần dừng
 
-Callum im. Narron gọi tên mẫu trên câu vừa nói, lấy chi tiết câu đó, nói chỗ hay lẫn, rồi quay lại đúng Chủ nhật. Không liệt kê các câu anh vừa nói. Không giảng lại.
+Narron gọi tên mẫu trên câu vừa nói. Callum hỏi một giây có phải nhắc sau không, vì anh bắt đầu sau Helen. Narron giữ chỗ hay lẫn: cô còn đang nói, anh ở sit, cô ở stay, và một giây không thành lệnh cấm mọi khoảng chờ. Callum nói zero point five cũng vậy, giọng cô còn trong phòng. Narron nói đó là đuổi audio, không phải chỉ còn giọng mình, và không gộp hai lần thử thành một số giây. Rồi Narron nói đúng một câu `[clear]`. Callum không giảng quy tắc. Không liệt kê các câu anh vừa nói. Không giảng lại.
 
-`That line you just said is the one for today. You repeat after the speaker stops. You try to mimic what was said. Then it is only your voice. Her clip had stopped. Biscuit heard you, and he stayed by the bowl. Helen heard you, not the phone. A delay of one second is a different thing. You start one second later, while her audio is still going. You may already be on a different word. This morning you were on sit, and she was on stay. You said that made no sense. That is what you found, with this dog and this line. It is not a rule that every short wait is wrong. About zero point five seconds behind is different too. That is you chasing the audio while it is still playing. Her voice is still in the room. Only your voice is not that chase. Only your voice starts after she stops. We don't call a one-second delay the same thing as repeating after the speaker stops. One second, and zero point five seconds, are two tries from this morning. We don't make them one rule for how long to wait. We don't pick a number of seconds. She stops. You speak. You try to mimic what she said. The room has your voice.`
+`That line you just said is the one for today. You repeat after the speaker stops. You try to mimic what was said. Then it is only your voice. Her clip had stopped. Biscuit heard you, and he stayed by the bowl. Helen heard you, not the phone.`
+
+`But the one second. Is that not repeating after? I started after her.`
+
+`She was still going. You were on sit. She was on stay. A delay of one second is a different thing. You start one second later, while her audio is still going. You may already be on a different word. You said that made no sense. That is what you found, with this dog and this line. It is not a rule that every short wait is wrong.`
+
+`Zero point five was the same. Her voice was still in the room.`
+
+`About zero point five seconds behind is different too. That is you chasing the audio while it is still playing. Only your voice is not that chase. Only your voice starts after she stops. One second, and zero point five seconds, are two tries from this morning. We don't make them one rule for how long to wait. We don't pick a number of seconds. She stops. You speak. You try to mimic what she said. Then only your voice is in the room.`
 
 `[clear]` đúng câu: `We don't call a one-second delay the same thing as repeating after the speaker stops.`
 
