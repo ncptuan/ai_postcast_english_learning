@@ -29,8 +29,8 @@ Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải
 | Aino đang ở khách sạn, xe sắp tới | Vững | `[steady]` |
 | Lần trước, phố khác, khăn đỏ, các con | Buồn | `[sad]` |
 | Các con hỏi, bố im | Buồn | `[sad]` |
-| Nghe lại tin nhắn, tay không vững | Vững | `[steady]` |
-| `Stop!` Phía trên tin nhắn sai | Thẳng | `[serious]` |
+| Nhờ nói lại dòng khách sạn, tay không vững | Vững | `[steady]` |
+| `Stop!` Dòng khách sạn trên giấy sai | Thẳng | `[serious]` |
 | Khách sạn bên trái, xe ngắn | Vững | `[steady]` |
 | Bố trong bếp, nhà ở Helsinki | Mềm | `[soft]` |
 | Ba lần dừng | Im, đợi | không nói |

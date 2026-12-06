@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-05.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn trong cửa hàng của Linnea, buổi chiều. Không số nhà, không tên cửa hàng. High Street chỉ là câu trên giấy, câu đã khóa `Our shop is on the High Street`. Không dùng tên đường đó để chỉ chỗ hai người đang ngồi |
 | Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay, gắn tờ giấy cho mẹ. Rồi một câu chào kênh. Rồi Linnea là ai, quan hệ một câu, chủ đề. Linnea: Hi. Good afternoon. Dưới một phút. Không giảng trong mở đầu |
 
-Lời thoại 1960 từ. Nói rõ, khoảng 12,2 phút, trong khoảng 12–15 phút.
+Lời thoại 1921 từ. Nói rõ, khoảng 12,0 phút, trong khoảng 12–15 phút.
 
 `[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn của in; chỗ hay lẫn của on; chỗ hay lẫn của at. Lời kết không dùng `[clear]`.
 
@@ -27,7 +27,7 @@ Một vấn đề: mẹ Linnea, Aino, đang ở khách sạn. Xe buýt sắp t�
 
 Lần trước là một chuyến. Mặt khách sạn trên giấy sai. Aino ở một phố khác rất lâu. Cô khóc. Khăn đỏ không giúp được, vì Linnea không thấy cô từ bàn này. Các con tan học về, thấy mặt Linnea, hỏi mẹ đâu. Linnea nói không biết. Bố gọi từ Helsinki, nghe câu đó, rồi im. Linnea không muốn câu đó, và không muốn sự im đó, trong chiều nay.
 
-Tin nhắn trên điện thoại nói `The hotel is in the left`. Linnea nói `Stop!` Narron sửa thành `The hotel is on the left`. Chỗ sửa không thành lần dừng. Giấy chưa đổi. Cô biết câu đúng trong miệng. Xe ngắn. Aino lên xe ở khách sạn, xuống khi khách sạn vẫn còn bên trái. Đó là chỗ xuống đúng. Rồi mới đi bộ.
+Narron gọi dòng khách sạn trên giấy. Linnea nhờ anh nói lại dòng đó trước khi tay cô viết. Cô viết chữ nhỏ quá nhanh, thích âm, không nhìn. Xe sắp tới, tay không vững, và chữ nhanh ra khi tay như vậy. Narron đọc giấy: `The hotel is in the left`. Linnea nói `Stop!` Narron sửa thành `The hotel is on the left`. Chỗ sửa không thành lần dừng. Giấy chưa đổi. Cô biết câu đúng trong miệng. Xe ngắn. Aino lên xe ở khách sạn, xuống khi khách sạn vẫn còn bên trái. Đó là chỗ xuống đúng. Rồi mới đi bộ.
 
 Bố ở Helsinki, trong bếp, sách mở mà không đọc, cầm điện thoại. `They live in Helsinki` là nhà của bố và của Aino. Hôm nay Aino ở khách sạn, bố không đi cùng. Linnea không gọi cho bố khi giấy còn sai.
 
@@ -85,7 +85,7 @@ Không đọc bảng in với sông, hồ, núi, xe hơi. Không dạy near.
 
 `The hotel is on the left` là câu chỉ đường, nói trước lần dừng này, không bị kể lại trong lời giải. `She's on the bus now` nói sau lần dừng, trên điện thoại, không mở lần dừng thứ hai cho on.
 
-`Hey, Listener. We look at this one line. We go back to Linnea. Our shop is on the High Street. On means the shop is on that street. The line for Aino is on, for the street. We don't say Our shop is at the High Street.`
+`Hey, Listener. This line. We go back. Our shop is on the High Street. On means the shop is on that street. The line for Aino is on, for the street. We don't say Our shop is at the High Street.`
 
 Câu `[clear]`: `We don't say Our shop is at the High Street.`
 
@@ -115,15 +115,15 @@ Không dạy at class, in class. Không dạy at với nhà.
 
 ## Sửa trong chuyện, không thành lần dừng
 
-1. Tin nhắn: `The hotel is in the left.` Narron: `The hotel is on the left.` Linnea nói lại đúng. Giấy đổi ở mốc sau, khi chữ cũ ra khỏi nét viết.
+1. Dòng khách sạn trên giấy: `The hotel is in the left.` Narron: `The hotel is on the left.` Linnea nói lại đúng. Giấy đổi ở mốc sau, khi chữ cũ ra khỏi nét viết.
 2. Cô viết nhanh: `Do no talk to the driver.` Narron: `Don't talk to the driver.` Linnea nói lại đúng.
 3. Điện thoại, cô sợ: `She is by the bus now.` Narron: `She's on the bus now.` Linnea nói lại đúng.
 
 `Go straight on` không được nói. Giấy dùng `It's straight ahead`. Không dạy `go straight ahead`, không dạy `go straight on`. `Take a right` không nói. Câu của tập là `turn right`.
 
-`Go away!` không nói. Không có người cần đuổi. Thêm một người để có câu đó là thêm vai. `Sit down, please` không nói. Hai người đã ngồi. Câu mời Aino là `Come and sit at the table`. `Don't spend too much money` không nói. `too much` không mở. `Please put the book on the shelf` không nói. Sách ở trên bàn viết cho tay Aino sau khi đi. Chuyển sách lên kệ là việc khác, rời giấy. `Do not use the lift in the event of fire` không nói. lift và fire không phải từ của tập, câu biển đó không có trong cửa hàng. Dạng nói của tập là `Don't`.
+`Go away!` không nói. Không có người cần đuổi. Thêm một người để có câu đó là thêm vai. `Sit down, please` không nói. Hai người đã ngồi. Câu mời Aino là `Come and sit at the table`. `Don't spend too much money` không nói. `too much` không mở. `Please put the book on the shelf` không nói. Sách ở trên bàn viết cho tay Aino sau khi đi. Chuyển sách lên kệ là việc khác, rời giấy. `Do not use the lift in the event of fire` không nói. lift và fire không phải từ của tập, câu biển đó không có trong cửa hàng. Dạng nói của tập là `Don't`. `Play it again, please` không nói. Câu đó nghe như một file âm thanh. Dòng khách sạn nằm trên giấy, nên Linnea nói `Say it again`.
 
-`Play it again, please`, `Stop!`, `Don't be late`, `Don't talk to the driver`, `Please come to dinner tomorrow` là các câu giấy và cuộc gọi cần. Không có lần dừng riêng cho mệnh lệnh.
+`Stop!`, `Don't be late`, `Don't talk to the driver`, `Please come to dinner tomorrow` là các câu giấy và cuộc gọi cần. Không có lần dừng riêng cho mệnh lệnh.
 
 `The hotel is on the left`, `Go to the end of the street and turn right`, `Where is the supermarket? It's straight ahead` là ba dòng giấy. Không thêm `turn left`, không thêm `on the right`. Không dùng first, then, next để chỉ đường. Trên điện thoại, các dòng được nói lại vì Aino cần nghe, mỗi lần có một phản ứng mới: cô thấy cửa, ba dòng vừa tay, cô không hỏi ai, sợ nhỏ hơn. Không phải lần dừng.
 

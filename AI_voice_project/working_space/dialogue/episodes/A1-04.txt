@@ -14,7 +14,7 @@ Narron: [gentle] What's on the chair?
 Mira: [unsure] It's a letter on the chair.
 Narron: [steady] There's a letter on the chair.
 Mira: [steady] There's a letter on the chair. I want him to see the letter first. The letter is the hello. The room comes after.
-Narron: [gentle] And the people in this house.
+Narron: [gentle] Who else is in this house with you?
 Mira: [steady] I have two sisters and one brother. Sister, you know, a girl with the same father. Brother, you know, a boy with the same father.
 Narron: [gentle] Who shares the house?
 Mira: [steady] Lina. She is my sister. That's our house. Lina and I. Our house is beautiful. I want this room right for my father.
