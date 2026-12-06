@@ -16,7 +16,7 @@ Speaker key trong thoại và trong `voices.json`: **Priya**. Key đã có trong
 | Tốc độ | Thoải mái, tự nhiên. Chậm lại ở câu shadowing, câu lệch nhịp, và câu năm đến mười phút của Lila |
 | Quan hệ | She lives near Narron and is here this afternoon, at the table in my place. |
 
-Meera cưới thứ Bảy. Diya đến lúc sáu giờ, trước bữa tối. Bảy giờ Priya cảm ơn Diya về con voi đất, bằng giọng của chính Priya. Sáng nay cô nói đè lên bản ghi dài, Arun không tách được hai giọng. Cô luyện shadowing để nói câu đó ấm, theo nhịp, phát âm, và ngữ điệu của Meera. Diya không được tưởng Priya là Meera.
+Meera cưới thứ Bảy và tối nay vẫn ở hội trường, chưa rời ghế được. Diya đến lúc sáu giờ. Meera viết câu cảm ơn, gửi cho Priya, và nhờ Priya nói lúc bảy giờ. Lời là của Meera. Giọng là của Priya. Sáng nay cô nói đè lên bản ghi dài, Arun không tách được hai giọng. Cô luyện shadowing để nói câu đó ấm, theo nhịp, phát âm, và ngữ điệu của Meera. Diya nghe một người trong phòng, không phải Meera trên điện thoại.
 
 Một lần Narron dừng, Priya im và đợi. Không nói chen vào lời giải. Sau shadow, Narron nói với khán giả, cô im và còn ngồi.
 
@@ -26,10 +26,10 @@ Một lần Narron dừng, Priya im và đợi. Không nói chen vào lời gi�
 | --- | --- | --- |
 | Chào | Ấm | `[warmly]` |
 | Voi bọc trong khăn trà, Arun nói đang làm bánh | Bật cười | `[amused]` |
-| Diya sáu giờ, bảy giờ cảm ơn, không muốn đọc như thẻ | Mềm | `[soft]` |
+| Meera nhờ nói lúc bảy giờ, Meera không rời hội trường được, không muốn đọc như thẻ | Bật cười | `[amused]` |
 | Giọng Meera ấm và hơi nhanh — đó là điều muốn | Mềm | `[soft]` |
-| Diya chưa nghe câu này, Meera viết tuần trước | Mềm | `[soft]` |
-| Diya phải nghe ra mình, không tưởng là Meera, cảm ơn từ Priya | Vững | `[steady]` |
+| Diya chưa nghe câu này. Meera viết tuần trước, gửi cho Priya, và nhờ nói | Mềm | `[soft]` |
+| Lời của Meera, giọng của Priya. Diya nghe người trong phòng, không phải Meera trên điện thoại | Vững | `[steady]` |
 | Bếp tám giờ, bản dài, Arun không tách giọng, trứng nguội | Tiếc | `[sorry]` |
 | Voi rơi vào đĩa, Arun kể voi muốn trứng | Bật cười | `[amused]` |
 | Phát lại: hai giọng lúc sớm lúc muộn, không khớp nhau | Tiếc | `[sorry]` |
@@ -51,7 +51,7 @@ Một lần Narron dừng, Priya im và đợi. Không nói chen vào lời gi�
 | Sau bữa trưa, ổ bánh, Diya gọi, cười, hỏi ổ bánh có phải tên | Bật cười | `[amused]` |
 | Không phải tên, Diya bảo đặt tên, Priya bảo hỏi voi, voi là đất sét, thì chờ | Bật cười | `[amused]` |
 | Đi bộ tới đây, luyện thêm dưới hơi trên đường, người lạ hỏi đang nói với ai | Bật cười | `[amused]` |
-| Tấm thẻ, muốn shadow clip trước khi nói với Diya | Vững | `[steady]` |
+| Tấm thẻ. Phòng yên một phút trước bữa tối, Diya ở cạnh cửa sổ, rồi shadow clip | Vững | `[steady]` |
 | Mô tả cách shadow: nhấn play, bắt đầu cùng lúc, theo nhịp đến hết câu | Vững | `[steady]` |
 | Clip trước để tìm nhịp, rồi câu thật bằng giọng mình | Vững | `[steady]` |
 | Lần dừng | Im, đợi | không nói |
@@ -64,7 +64,7 @@ Một lần Narron dừng, Priya im và đợi. Không nói chen vào lời gi�
 | Lila vẫn làm bây giờ, clip ngắn năm phút nhịp trở lại | Vững | `[steady]` |
 | Lila cũng bị trễ nửa giây mấy lần đầu | Vững | `[steady]` |
 | Clip trên điện thoại, chỉ câu cảm ơn Diya, dưới một phút | Vững | `[steady]` |
-| Tối nay, phòng yên trước bữa tối, nói theo clip, rồi câu thật bằng giọng mình | Vui | `[pleased]` |
+| Tối nay bảy giờ nói câu của Meera. Meera vẫn ở hội trường. Clip một lần nữa, rồi giọng mình. Diya nghe tên, nghe Meera đã nhờ, nghe Priya | Vui | `[pleased]` |
 | Một lời mời shadow, rồi Narron đặt câu | Im, còn ngồi | không nói |
 | Nhận lời, nói lại các câu | Vững | `[steady]` |
 | Sau shadow, Narron chào khán giả | Im, còn ngồi | không nói |

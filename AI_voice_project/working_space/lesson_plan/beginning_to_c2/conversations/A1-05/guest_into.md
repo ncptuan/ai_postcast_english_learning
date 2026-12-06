@@ -1,0 +1,60 @@
+# Linnea — giọng khách A1-05
+
+File này để chọn giọng. Không phải bài dạy.
+
+Speaker key trong thoại và trong `voices.json`: **Linnea**. Thêm key này cạnh `Narron`. Key chưa có trong `voices.json`.
+
+| Mục | Giá trị |
+| --- | --- |
+| Tên | Linnea |
+| Giới tính | nữ |
+| Quốc tịch | Finnish |
+| Quê | Helsinki, Finland |
+| Đang ở | Bàn trong cửa hàng của cô, gần nhà Narron, buổi chiều. Mẹ Aino đang ở khách sạn, rồi lên xe buýt. Không nói số nhà, không nói tên cửa hàng |
+| Accent | Tiếng Anh giọng Phần Lan. Đây là giọng của nhân vật |
+| Giọng thu | Tiếng Anh giọng Mỹ. ElevenLabs không có giọng Phần Lan, nên bản nghe là giọng Mỹ |
+| Độ tuổi | 36. Không nói tuổi trong tập |
+| Tốc độ | Tự nhiên, rõ. Chậm lại khi nói shop, street, hotel, và khi đọc các dòng cho Aino trên điện thoại |
+| Quan hệ | She lives near me. |
+
+Chiều nay cô ngồi với Narron ở bàn trong cửa hàng. Mẹ Aino phải đi từ khách sạn tới cửa hàng. Giấy còn chữ nhỏ sai. Cô viết các chữ nhỏ quá nhanh, thích âm của chữ, và không nhìn lại. Cô muốn một người trên phố chỉ giúp, và muốn một danh sách dài. Aino không hỏi người lạ, và chỉ giữ được ba dòng. Bố ở Helsinki, trong bếp, chờ điện thoại. Các con đang ở trường. Khăn của Aino màu đỏ.
+
+## Cảm xúc
+
+Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải. Không cười vào câu `in the left`, `Do no`, hay `by the bus`.
+
+| Lúc | Cảm xúc | Tag |
+| --- | --- | --- |
+| Chào, mời Narron nghe giấy | Ấm | `[warmly]` |
+| Aino đang ở khách sạn, xe sắp tới | Vững | `[steady]` |
+| Lần trước, phố khác, khăn đỏ, các con | Buồn | `[sad]` |
+| Các con hỏi, bố im | Buồn | `[sad]` |
+| Nghe lại tin nhắn, tay không vững | Vững | `[steady]` |
+| `Stop!` Phía trên tin nhắn sai | Thẳng | `[serious]` |
+| Khách sạn bên trái, xe ngắn | Vững | `[steady]` |
+| Bố trong bếp, nhà ở Helsinki | Mềm | `[soft]` |
+| Ba lần dừng | Im, đợi | không nói |
+| Các con đang ở trường | Vững | `[steady]` |
+| Sách, bút, chữ cũ còn trên giấy | Thẳng | `[serious]` |
+| Chữ cũ hết, tay đỡ hơn | Nhẹ | `[relieved]` |
+| Cửa hàng trên phố, âm `at` dễ | Vững | `[steady]` |
+| Aino không hỏi, giấy phải là on | Thẳng | `[serious]` |
+| Cuối phố, muốn danh sách dài, rồi ba dòng | Vững | `[steady]` |
+| Không muốn Narron đi đón | Thẳng | `[serious]` |
+| Nghe các dòng là sự giúp | Mềm | `[soft]` |
+| Siêu thị, thẳng phía trước | Vững | `[steady]` |
+| Tài xế, câu `Do no` | Thẳng | `[serious]` |
+| `Don't talk to the driver` | Thẳng | `[serious]` |
+| Mời Aino ngồi bàn | Mềm | `[soft]` |
+| Aino gọi, cô nói `by the bus` | Không chắc | `[unsure]` |
+| Aino đang trên xe, có ghế | Nhẹ | `[relieved]` |
+| Đừng muộn, dòng khách sạn, dòng rẽ | Vững | `[steady]` |
+| Suýt gọi bố | Khẽ | `[quiet]` |
+| Mời ăn tối ngày mai | Mềm | `[soft]` |
+| Một tiếng yes | Nhẹ | `[relieved]` |
+| Aino không nói với tài xế | Vững | `[steady]` |
+| Nhận lời, khăn, các con, bố | Mềm | `[soft]` |
+| Nói lại ba câu shadow | Vững | `[steady]` |
+| Bốn ý Narron nói với khán giả | Im, còn ngồi | không nói |
+
+Quốc tịch và quê vẫn là Finland. Chữ trên YouTube và TikTok gọi nước là Finland, và gọi giọng người nghe thấy, tức giọng Mỹ. Không gọi bản thu này là giọng Phần Lan. Không giả giọng Phần Lan bằng chính tả sai.
