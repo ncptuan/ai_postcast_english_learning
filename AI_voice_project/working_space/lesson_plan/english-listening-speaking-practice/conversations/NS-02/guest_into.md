@@ -56,8 +56,11 @@ Một lần Narron dừng, Priya im và đợi. Không nói chen vào lời gi�
 | Clip trước để tìm nhịp, rồi câu thật bằng giọng mình | Vững | `[steady]` |
 | Lần dừng | Im, đợi | không nói |
 | Meera và Arun đều nghe một giọng — đó là điều muốn Diya nghe | Vững | `[steady]` |
+| Lila gọi hỏi thứ Bảy, rồi Priya kể sáng nay | Vững | `[steady]` |
 | Kể Lila nghe bản dài và trứng nguội | Tiếc | `[sorry]` |
 | Lila: quen nhịp, phát âm, tốc độ; thử bản dài trước cũng không bắt được nhịp | Vững | `[steady]` |
+| Tấm thẻ chỉ một câu, không có trứng | Bật cười | `[amused]` |
+| Lila nghĩ năm đến mười phút luyện cẩn thận có thể giúp | Vững | `[steady]` |
 | Lila vẫn làm bây giờ, clip ngắn năm phút nhịp trở lại | Vững | `[steady]` |
 | Lila cũng bị trễ nửa giây mấy lần đầu | Vững | `[steady]` |
 | Clip trên điện thoại, chỉ câu cảm ơn Diya, dưới một phút | Vững | `[steady]` |
