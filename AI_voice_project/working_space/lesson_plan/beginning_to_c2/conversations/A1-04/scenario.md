@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-04.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Phòng sau nhà Mira, buổi chiều. Cửa nhà là cửa bố tới lúc sáu giờ. Không số nhà, không tên đường |
 | Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay, gắn cửa nhà và bố của Mira. Rồi một câu chào kênh. Rồi Mira là ai, quan hệ một câu, chủ đề. Mira: Hi. Good afternoon. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1932 từ. Nói rõ, khoảng 12,1 phút. Trong khoảng thường 12–15 phút.
+Lời thoại 1934 từ. Nói rõ, khoảng 12,1 phút. Trong khoảng thường 12–15 phút.
 
 `[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn của câu có; chỗ hay lẫn của câu không; chỗ hay lẫn của câu hỏi. Lời kết không dùng `[clear]`.
 
@@ -39,7 +39,7 @@ Bố viết thư. Thư nói sáu giờ, và nói ông mệt, ông cần một gi
 
 Thư nằm trên ghế. Narron hỏi ghế có gì. Cô nói lệch `It's a letter on the chair.` Narron sửa trong chuyện. Chỗ sửa không thành lần dừng. Cô muốn ông thấy thư trước. Thư là lời chào. Phòng đến sau.
 
-Cô có hai chị và một anh. Lina ở nhà này với cô. Đó là nhà của hai người. Nhà đẹp. Hai hộp là của Lina: một hộp ảnh bố, một hộp tách. Ảnh là bố ngồi bàn, có tách. Cô không muốn hộp ảnh là thứ ông thấy trước. Lina muốn hộp ở phòng này đến Chủ nhật. Đêm nay là trước Chủ nhật. Hộp ổn cho Chủ nhật. Không ổn cho phút đầu.
+Narron hỏi còn ai ở nhà này với cô. Cô có hai chị và một anh. Narron hỏi ai ở chung nhà. Lina ở nhà này với cô. Đó là nhà của hai người. Nhà đẹp. Hai hộp là của Lina: một hộp ảnh bố, một hộp tách. Ảnh là bố ngồi bàn, có tách. Cô không muốn hộp ảnh là thứ ông thấy trước. Lina muốn hộp ở phòng này đến Chủ nhật. Đêm nay là trước Chủ nhật. Hộp ổn cho Chủ nhật. Không ổn cho phút đầu.
 
 Narron hỏi anh ở đâu hôm nay. Nabil là anh. Chiều nay anh ra ngoài. Những đêm khác phòng sau là phòng của Nabil. Narron hỏi hôm nay phòng này cho ai. Hôm nay phòng là cho bố. Nabil vui với điều đó.
 
@@ -93,7 +93,7 @@ Mira: `It's a letter on the chair.`
 
 Narron: `There's a letter on the chair.`
 
-Mira nói lại đúng. Chuyện không dừng. Việc sau câu sửa là thư là lời chào, rồi người trong nhà.
+Mira nói lại đúng. Chuyện không dừng. Việc sau câu sửa là thư là lời chào, rồi Narron hỏi còn ai ở nhà này với cô.
 
 ## Hai lần Mira nói phần câu không, rồi một lần dừng
 

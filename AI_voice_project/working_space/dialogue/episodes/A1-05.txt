@@ -8,22 +8,22 @@ Narron: [gentle] Last time.
 Linnea: [sad] Last time, the hotel side is wrong. She is on a different street for a long time. She cries. She has a red scarf, and I know that scarf, and it does not help. I can't see her from this table. The children come back from school, and they see my face.
 Narron: [soft] What do the children ask?
 Linnea: [sad] They ask where she is. I say I don't know. That is the worst line. My father calls from Helsinki. He hears that line. He goes quiet. I can hear his kitchen, and it is quiet too. I have no calm word for him. I don't want that line in this shop today, and I don't want to give him that quiet again.
-Narron: [gentle] The message on the phone.
-Linnea: [steady] Play it again, please. I want the hotel line one more time. I write small words too fast. I like the sound. I don't look. The bus is soon, and my hands are not steady. The fast words come when my hands are like that. So you hear the line before my hand writes it again.
+Narron: [gentle] The hotel line.
+Linnea: [steady] Say it again. I write small words too fast. I like the sound. I don't look. The bus is soon, and my hands are not steady. The fast words come when my hands are like that. So you hear the line before my hand writes it.
 Narron: [steady] I hear it. The hotel is in the left.
 Linnea: [serious] Stop! That side is wrong. That is the side from last time. She cries for a long time. I know the right words. They are not on the paper yet.
 Narron: [steady] The hotel is on the left.
 Linnea: [steady] The hotel is on the left. She gets on at the hotel. The ride is short. She gets off while the hotel is still on the left. That is the right stop. The walk starts there. The red scarf can help me when she comes in. It can't help her if the stop is wrong.
 Narron: [gentle] Your father.
 Linnea: [soft] In Helsinki, he is in the kitchen. He waits with the phone. A book is open there. He doesn't read it. He waits. He stays in that kitchen. He doesn't come with her. He doesn't like the phone. He holds it. He wants to hear that she is safe with me, not lost.
-Narron: [gentle] Their home.
+Narron: [gentle] Helsinki. Their home is there.
 Linnea: [soft] They live in Helsinki. Aino and my father. He is not with her today. If I call him now, he hears the fear, and the paper is still wrong. I call him when she sits with me. Not before.
 Narron: [warmly] Hey, Listener. We look at this one line. We go back to Linnea.
 Narron: [steady] They live in Helsinki. In means they are in that city. Helsinki is the city. Aino's home is there. Today she is at the hotel. Home stays Helsinki.
 Narron: [clear] We don't say They live on Helsinki.
 Narron: [gentle] Okay, the children.
 Linnea: [steady] The children are at school. School ends late. They can't meet her bus. Her bus is before the end of school. They stay at school. That is the safe place today. The paper does this walk, not the children. I don't send them out to look for the scarf.
-Narron: [gentle] The pen.
+Narron: [gentle] Linnea. The pen.
 Linnea: [serious] The wrong side is still in my writing. The books are on the desk. One is like the book in his kitchen. They are for her hands, after the walk, something to hold that is not this paper. The pen is with the books. I want the old word off. Aino trusts a clean line. A messy line makes her ask a person, and she doesn't like to ask.
 Narron: [gentle] Read it to me.
 Linnea: [relieved] The old word is off. The paper says the hotel is on the left. I can breathe. One clean line. She can trust this one.
@@ -35,7 +35,7 @@ Narron: [gentle] And if a person points.
 Linnea: [steady] A person can point. I say that when I write fast. The small word is not the whole walk. A kind person sees her and points. The word at is an easy sound for me. I want to write that easy sound.
 Narron: [soft] One time, I say the shop is at the street. My friend waits in the wrong place. He is kind. The word still puts him there. I still feel bad. I don't want that word for Aino.
 Linnea: [serious] Aino doesn't ask. She walks. A person is no help if the street is already wrong. The paper says on the High Street. I want that line clean. I don't write the easy word.
-Narron: [warmly] Hey, Listener. We look at this one line. We go back to Linnea.
+Narron: [warmly] Hey, Listener. This line. We go back.
 Narron: [steady] Our shop is on the High Street. On means the shop is on that street. The line for Aino is on, for the street.
 Narron: [clear] We don't say Our shop is at the High Street.
 Narron: [gentle] Okay, the end of the street.
