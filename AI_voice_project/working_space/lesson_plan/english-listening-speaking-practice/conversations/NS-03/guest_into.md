@@ -18,7 +18,7 @@ Speaker key trong thoại và trong `voices.json`: **Callum**. Key chưa có tro
 
 Biscuit nghe hai giọng thì rời cái bát. Helen để câu «Biscuit, sit, and stay by the bowl» trên điện thoại, có một khoảng lặng ngắn trước sit. Callum ghét khoảng lặng và hay nói vào đó. Sáng nay anh bắt đầu trễ một giây, rồi đuổi khoảng zero point five giây trong lúc clip còn chạy. Trưa Helen bảo đợi đến khi cô dừng, rồi nói lại, chỉ giọng anh. Chủ nhật ở công viên gần nhà anh, điện thoại ở trong túi, Helen không nói câu đó.
 
-Một lần Narron dừng, Callum im và đợi. Không nói chen vào lời giải. Sau shadow, Narron nói với khán giả, anh im và còn ngồi.
+Một lần Narron dừng. Callum hỏi một giây có phải nhắc sau không, rồi nói zero point five cũng vậy vì giọng Helen còn trong phòng. Anh không giảng quy tắc. Sau shadow, Narron nói với khán giả, anh im và còn ngồi.
 
 Không giả giọng bằng chính tả sai. Không cười vào câu `It made no sense`. Câu đó nói vững. Câu `I told myself I was repeating after her` nói không chắc, rồi sửa ngay.
 
@@ -30,8 +30,8 @@ Không giả giọng bằng chính tả sai. Không cười vào câu `It made n
 | Sáng nay chó nghe hai giọng và rời bát, Chủ nhật Helen sẽ thấy | Tiếc | `[sorry]` |
 | Câu của Helen, khoảng lặng trước sit, anh luôn nói vào đó | Mềm | `[soft]` |
 | Chủ nhật trước, thêm «come on, Biscuit», chó không lấy chữ thêm | Tiếc | `[sorry]` |
-| Trên xe về, bảo chó vô lễ, rồi nhận chó đã xong | Tiếc | `[sorry]` |
-| Nói lại câu trong xe, chó không ngồi, muốn chó đứng trước bát | Vững | `[steady]` |
+| Trên xe về, không biết vì sao mình còn nói | Tiếc | `[sorry]` |
+| Nói lại câu trong xe, chó nhìn ra cửa sổ, không ngồi, muốn chó đứng trước bát | Vững | `[steady]` |
 | Tám giờ, video, trễ một giây, muốn ở cùng giọng cô | Tiếc | `[sorry]` |
 | Cô ở stay, anh ở sit, chân trong bát, điện thoại ướt | Tiếc | `[sorry]` |
 | Helen bảo chó biết chia, chân lịch sự, anh chưa cười | Bật cười | `[amused]` |
@@ -56,7 +56,8 @@ Không giả giọng bằng chính tả sai. Không cười vào câu `It made n
 | Chiều, cô im, chó đang ở bát | Vững | `[steady]` |
 | Đợi cô dừng, mimic, chỉ giọng anh, không good boy | Vững | `[steady]` |
 | Helen bảo đó là anh, Chủ nhật điện thoại trong túi | Vui | `[pleased]` |
-| Lần dừng | Im, đợi | không nói |
+| Lần dừng, một giây có phải nhắc sau không | Không chắc | `[unsure]` |
+| Lần dừng, zero point five cũng vậy, giọng cô còn trong phòng | Vững | `[steady]` |
 | Chủ nhật, bát mang theo, điện thoại trong túi, vẫn ghét khoảng lặng nhưng giữ | Vui | `[pleased]` |
 | Một lời mời, rồi Narron đặt câu | Im, còn ngồi | không nói |
 | Nhận lời, nói lại ba câu | Vững | `[steady]` |

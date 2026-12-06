@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-04.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Phòng sau nhà Mira, buổi chiều. Cửa nhà là cửa bố tới lúc sáu giờ. Không số nhà, không tên đường |
 | Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay, gắn cửa nhà và bố của Mira. Rồi một câu chào kênh. Rồi Mira là ai, quan hệ một câu, chủ đề. Mira: Hi. Good afternoon. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1956 từ. Nói rõ, khoảng 12,2 phút, trong khoảng 12–15 phút.
+Lời thoại 1932 từ. Nói rõ, khoảng 12,1 phút. Trong khoảng thường 12–15 phút.
 
 `[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn của câu có; chỗ hay lẫn của câu không; chỗ hay lẫn của câu hỏi. Lời kết không dùng `[clear]`.
 
@@ -28,7 +28,7 @@ Lời thoại 1956 từ. Nói rõ, khoảng 12,2 phút, trong khoảng 12–15 p
 - s' của số nhiều, kiểu `the students' room`: không có nhóm đó trong chuyện.
 - Giới từ trong câu đã nói không thành bài.
 - Câu trả lời ngắn `Yes, there is` còn mở ở dấu câu. Narron đáp `Yes.` rồi câu đủ `There is a bed in the hall.` Không dạy bảng câu trả lời ngắn.
-- `Are there` dùng cho hộp, vì British Council in câu số nhiều. Không gắn Cambridge vào dạng đó.
+- `Are there` còn mở, mới một nhà in. Cả hai câu hỏi là `Is there`: giường, rồi một hộp. Không dạy `Are there` như quy tắc đã khóa.
 - was/were không dạy. `we were` chỉ là câu quay lại của chương trình.
 
 ## Chuyện
@@ -37,23 +37,23 @@ Một vấn đề: trước sáu giờ, Mira phải nói được phòng sau có
 
 Bố viết thư. Thư nói sáu giờ, và nói ông mệt, ông cần một giường đêm nay. Mira để thư cả buổi chiều. Thói đó là của cô: việc khó thì cô để đến khi giờ đã gần. Phút đầu ở cửa chỉ có một lần. Cô muốn một câu đúng trước khi ông tới.
 
-Thư nằm trên ghế. Cô nói lệch `It's a letter on the chair.` Narron sửa trong chuyện. Chỗ sửa không thành lần dừng. Cô muốn ông thấy thư trước. Thư là lời chào. Phòng đến sau.
+Thư nằm trên ghế. Narron hỏi ghế có gì. Cô nói lệch `It's a letter on the chair.` Narron sửa trong chuyện. Chỗ sửa không thành lần dừng. Cô muốn ông thấy thư trước. Thư là lời chào. Phòng đến sau.
 
 Cô có hai chị và một anh. Lina ở nhà này với cô. Đó là nhà của hai người. Nhà đẹp. Hai hộp là của Lina: một hộp ảnh bố, một hộp tách. Ảnh là bố ngồi bàn, có tách. Cô không muốn hộp ảnh là thứ ông thấy trước. Lina muốn hộp ở phòng này đến Chủ nhật. Đêm nay là trước Chủ nhật. Hộp ổn cho Chủ nhật. Không ổn cho phút đầu.
 
-Nabil là anh. Chiều nay anh ra ngoài. Những đêm khác phòng sau là phòng của Nabil. Hôm nay phòng là cho bố. Nabil vui với điều đó.
+Narron hỏi anh ở đâu hôm nay. Nabil là anh. Chiều nay anh ra ngoài. Những đêm khác phòng sau là phòng của Nabil. Narron hỏi hôm nay phòng này cho ai. Hôm nay phòng là cho bố. Nabil vui với điều đó.
 
 Rana là chị kia. Hôm nay Rana ở với bố, không ở nhà này. Ghế đỏ là ghế của Rana. Rana vui nếu bố dùng ghế đó. Rana nói ông có thể ngủ trên ghế một đêm. Mira không muốn đêm là cái ghế.
 
-Sau lần dừng câu có, ghế không phải giường. Phòng này không có giường. Mira không vui với chỉ một ghế. Narron nghĩ một đêm trên ghế cũng được. Narron nhận mình hay đi nhanh qua việc khó, vì muốn giờ khó thành dễ. Mira biết bố. Bố mệt. Bố sẽ tìm giường, không chỉ nhìn cô. Narron vẫn đứng về phía ghế, đến khi nghe ảnh.
+Sau lần dừng câu có, ghế không phải giường. Phòng này không có giường. Mira không vui với chỉ một ghế. Narron nghĩ một đêm trên ghế cũng được. Narron nhận mình hay đi nhanh tới việc dễ, vì muốn giờ khó thành dễ, và vẫn thấy ghế theo cách đó. Mira biết bố. Bố mệt. Bố sẽ tìm giường, không chỉ nhìn cô. Narron vẫn đứng về phía ghế, đến khi nghe ảnh.
 
-Ảnh không có trong phòng. Ảnh nằm trong hộp của Lina, hộp ở sàn. Mira không muốn bố thấy ảnh đó trên sàn trong phút đầu. Narron đổi: ảnh trên sàn là việc thật. Bố cần giường. Ghế không phải đêm.
+Ảnh không có trong phòng. Ảnh nằm trong hộp của Lina, hộp ở sàn. Mira không muốn bố thấy ảnh đó trên sàn trong phút đầu. Narron đổi vì ảnh đó: ảnh của bố nằm trên sàn, ông có thể thấy ảnh trong phút đầu. Chỉ một ghế thì phút đầu quá khó. Bố cần giường. Ghế không phải đêm.
 
-Sáng nay, trong phòng này, Nabil nói giường ở hành lang, để phòng này đón bố. Mira để hành lang. Cô ở với thư. Sáu giờ đã gần, cô vẫn không biết hành lang. Hành lang ở cạnh cửa này. Narron đi vào qua đó. Cô hỏi giường, rồi hỏi hộp. Narron trả lời: có một giường, giường của Nabil. Không có hộp. Đường vào trống.
+Sáng nay, trong phòng này, Nabil nói giường ở hành lang, để phòng này đón bố. Mira để hành lang. Cô ở với thư. Sáu giờ đã gần, cô vẫn không biết hành lang. Hành lang ở cạnh cửa này. Narron đi vào qua đó. Cô hỏi giường, rồi hỏi một hộp. Narron trả lời: có một giường, giường của Nabil. Không có hộp.
 
 Giường không cần Lina gật. Giường là của Nabil. Narron ở lại đến khi giường vào phòng. Mira không muốn gặp sáu giờ một mình. Giường vào trước. Hộp ảnh là lời hỏi sau. Thư ở lại trên ghế, không chui xuống dưới hộp.
 
-Lina về trước sáu giờ. Phòng Lina là phòng kế, phòng của chị. Mira sẽ nói: giường là của Nabil, cho bố. Hộp ảnh có thể sang phòng chị. Hộp tách ở lại. Chủ nhật vẫn là ngày của chị. Nếu Lina nói không, hộp ảnh ở lại, Mira không giấu, giường vẫn vào. Nếu bố tới cửa trước, giường đã ở trong phòng, Mira nói với Lina sau. Không đợi hộp mà mất giường.
+Lina về trước sáu giờ. Phòng Lina là phòng kế, phòng của chị. Mira sẽ nói: giường là của Nabil, cho bố. Hộp ảnh có thể sang phòng chị. Hộp tách ở lại. Chủ nhật vẫn là ngày của chị. Nếu Lina nói không, hộp ảnh ở lại, cô nói ảnh là của Lina, giường vẫn vào. Nếu bố tới cửa trước, giường đã ở trong phòng, Mira nói với Lina sau. Không đợi hộp mà mất giường.
 
 Một tách trắng, đúng tách trong ảnh, ra khỏi hộp, đặt cạnh thư trên ghế đỏ. Sáng bố ngồi ghế đó uống trà. Ghế là để ngồi. Giường là cho đêm. Rana thấy ghế còn đó.
 
@@ -79,7 +79,7 @@ Ba mốc khác nhau, trước lần dừng:
 
 Mira im. Narron không liệt kê các câu cô vừa nói. Một câu `[clear]`.
 
-`Hey, Listener. There's a red chair. We say there's when one new thing is here. The chair. There is a red chair. That is the same line. When we talk, we say there's. Two boxes need there are. There are two boxes. We don't say there's two boxes. There are comes first. We don't start with They are two boxes. A red chair. Red comes before chair. One word. Rana is happy. Happy comes after is. Rana's means one person, Rana. That's our house says whose house. I have two sisters and one brother is for the people. There's is one new thing in a place. We don't say there's a sister. We don't say It's a red chair in the room.`
+`Hey, Listener. There's a red chair. We say there's when one new thing is here. The chair. There is a red chair. That is the same line. When we talk, we say there's. Two boxes need there are. We don't say there's two boxes. There are comes first. We don't start with They are two boxes. Red comes before chair. One word. Rana is happy. Happy comes after is. Rana's means one person, Rana. There's is one new thing in a place. Our house says who it is for. Two sisters and one brother are the people. We don't say there's a sister. We don't say It's a red chair in the room.`
 
 Câu `[clear]`: `We don't say It's a red chair in the room.`
 
@@ -113,17 +113,17 @@ Cô hỏi từng câu. Không tự trả lời trong cùng một hơi. Narron bi
 Không có `Why are we in this room?` Mira mời Narron tới để xem phòng. Cô biết vì sao mình ở đó.
 
 1. `Is there a bed in the hall?` Narron: `Yes. There is a bed in the hall. It is Nabil's bed.`
-2. `Are there any boxes in the hall?` Narron: `No. There aren't any boxes in the hall.`
+2. `Is there a box in the hall?` Narron: `No. There isn't a box in the hall.`
 
-`Hey, Listener. Are there any boxes in the hall? Are comes first. Then there. Boxes are more than one. Is there a bed in the hall? Is comes first. Then there. One bed. We need the word there. It has to be in the line. We don't say Are boxes in the hall?`
+`Hey, Listener. Is there a box in the hall? Is comes first. Then there. One box. We need the word there. It has to be in the line. We don't say Is a box in the hall?`
 
-Câu `[clear]`: `We don't say Are boxes in the hall?`
+Câu `[clear]`: `We don't say Is a box in the hall?`
 
 Quay lại: `Okay, we were at the bed in the hall.` Việc kế là có giường cho bố, và phòng này lúc này thì chưa có giường.
 
 ## Khép
 
-Narron chào để khép chuyện: `You can say what is in this room, Mira, and whose it is. There is a bed for your father. I'm glad.`
+Narron chào để khép chuyện: `You can say what is in this room, Mira, and who it is for. There is a bed for your father. I'm glad.`
 
 Mira còn đó đến hết lời chào tạm biệt. Cô nhận lời, rồi im trong bốn ý sau.
 
