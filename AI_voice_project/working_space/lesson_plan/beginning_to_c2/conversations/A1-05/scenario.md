@@ -27,13 +27,13 @@ Một vấn đề: mẹ Linnea, Aino, đang ở khách sạn. Xe buýt sắp t�
 
 Lần trước là một chuyến. Mặt khách sạn trên giấy sai. Aino ở một phố khác rất lâu. Cô khóc. Khăn đỏ không giúp được, vì Linnea không thấy cô từ bàn này. Các con tan học về, thấy mặt Linnea, hỏi mẹ đâu. Linnea nói không biết. Bố gọi từ Helsinki, nghe câu đó, rồi im. Linnea không muốn câu đó, và không muốn sự im đó, trong chiều nay.
 
-Narron gọi dòng khách sạn trên giấy. Linnea nhờ anh nói lại dòng đó trước khi tay cô viết. Cô viết chữ nhỏ quá nhanh, thích âm, không nhìn. Xe sắp tới, tay không vững, và chữ nhanh ra khi tay như vậy. Narron đọc giấy: `The hotel is in the left`. Linnea nói `Stop!` Narron sửa thành `The hotel is on the left`. Chỗ sửa không thành lần dừng. Giấy chưa đổi. Cô biết câu đúng trong miệng. Xe ngắn. Aino lên xe ở khách sạn, xuống khi khách sạn vẫn còn bên trái. Đó là chỗ xuống đúng. Rồi mới đi bộ.
+Narron nghe chuyện bố im, rồi xin nghe dòng khách sạn trước khi tay cô viết. Cô viết chữ nhỏ quá nhanh, thích âm của chữ đó, nên không nhìn tờ giấy. Xe sắp tới, tay không vững, và cô viết nhanh khi tay như vậy. Narron đọc giấy: `The hotel is in the left`. Linnea nói `Stop!` Narron sửa thành `The hotel is on the left`. Chỗ sửa không thành lần dừng. Giấy chưa đổi. Cô biết câu đúng trong miệng. Xe ngắn. Aino lên xe ở khách sạn, xuống khi khách sạn vẫn còn bên trái. Đó là chỗ xuống đúng. Rồi mới đi bộ.
 
 Bố ở Helsinki, trong bếp, sách mở mà không đọc, cầm điện thoại. `They live in Helsinki` là nhà của bố và của Aino. Hôm nay Aino ở khách sạn, bố không đi cùng. Linnea không gọi cho bố khi giấy còn sai.
 
 Các con đang ở trường, tan muộn, không ra đón xe. Giấy làm việc này, không phải các con. Cô không cho các con đi tìm khăn.
 
-Chữ sai còn trong nét viết. Sách ở trên bàn viết, một cuốn giống sách trong bếp của bố, để Aino cầm sau khi đi, không phải cầm giấy. Bút ở đó. Cô muốn chữ cũ ra khỏi giấy. Narron bảo đọc. Chữ cũ hết. Giấy nói khách sạn bên trái. Tay đỡ hơn một chút. Âm thanh viết nhanh vẫn còn. Dòng phố mạnh hơn âm đó.
+Chữ sai còn trong nét viết. Sách ở trên bàn viết, một cuốn giống sách trong bếp của bố, để Aino cầm sau khi đi, không phải cầm giấy. Bút ở đó. Cô muốn chữ cũ ra khỏi giấy. Narron bảo đọc. Chữ cũ hết. Giấy nói khách sạn bên trái. Tay đỡ hơn một chút. Cô vẫn viết nhanh. Cô muốn dòng phố sạch, không viết nhanh.
 
 Cô suýt viết `at` cho phố, vì âm đó dễ. Narron kể một lần mình nói `at the street`, bạn chờ nhầm chỗ. Aino không hỏi người lạ. Cô đi. Giấy phải là `on the High Street`.
 
@@ -41,11 +41,11 @@ Cô muốn thêm một ngã. Danh sách dài làm cô thấy an toàn. Aino ch�
 
 Siêu thị: Aino sẽ nói `Where is the supermarket?` Giấy đã có câu trả lời, nên Aino không phải hỏi. `It's straight ahead`. Cửa hàng ở đó, không phải một quãng đi khác.
 
-Lần trước, trên xe, Aino nói chuyện với tài xế, không xuống, chỗ khách sạn qua mất. Linnea vừa giận vừa tiếc. Giận không giúp. Cô viết nhanh và viết `Do no talk to the driver`. Narron sửa thành `Don't talk to the driver`. Chỗ sửa không thành lần dừng.
+Lần trước, trên xe, Aino nói chuyện với tài xế, không xuống, chỗ khách sạn qua mất. Linnea vừa giận vừa tiếc. Giận không giúp. Dòng mới không cấm hỏi tài xế. Aino xem giấy trước. Nếu vẫn không chắc, cô vẫn hỏi tài xế. `Don't talk to the driver` không nói, vì hỏi tài xế khi không chắc là bước an toàn hơn.
 
 Khi Aino tới bàn này: sách vẫn trên bàn viết, trà để sau giấy, khăn đỏ cho Linnea biết là cô. `Come and sit at the table`.
 
-Điện thoại. Linnea sợ, nói `She is by the bus now`. Narron sửa `She's on the bus now`. Chỗ sửa không thành lần dừng. Aino có ghế, giấy trong tay. `Don't be late`: cửa xe chỉ một lúc ngắn. Linnea nói dòng khách sạn. Aino thấy cửa, nói lại bên trái. Sợ còn đó, phía thì đúng. Dòng rẽ: Aino nói lại, không thêm phố. Ba dòng vừa tay cô. Dòng siêu thị: Aino đọc, không hỏi ai. Chưa thấy cửa hàng. Rồi dòng phố. Sợ nhỏ hơn. Linnea suýt gọi bố khi nghe dòng phố. Cô không gọi. Aino còn trên xe, chưa ở bàn này. `Please come to dinner tomorrow`. Aino nói yes. Yes là cho ngày mai. Hôm nay giấy làm việc của nó. Aino không nói với tài xế.
+Điện thoại. Linnea sợ, nói `She is by the bus now`. Narron sửa `She's on the bus now`. Chỗ sửa không thành lần dừng. Aino có ghế, giấy trong tay. `Don't be late`: cửa xe chỉ một lúc ngắn. Linnea nói dòng khách sạn. Aino thấy cửa, nói lại bên trái. Sợ còn đó, phía thì đúng. Dòng rẽ: Aino nói lại, không thêm phố. Ba dòng vừa tay cô. Dòng siêu thị: Aino đọc, không hỏi ai. Chưa thấy cửa hàng. Rồi dòng phố. Sợ nhỏ hơn. Linnea suýt gọi bố khi nghe dòng phố. Cô không gọi. Aino còn trên xe, chưa ở bàn này. `Please come to dinner tomorrow`. Aino nói yes. Yes là cho ngày mai. Hôm nay giấy làm việc của nó. Aino xem giấy trước. Cô thấy phía khách sạn, nên không cần hỏi tài xế.
 
 Khăn đỏ khi Aino bước vào. Trà đợi. Các con tan học thấy khăn, không thấy câu không biết. Linnea gọi bố khi Aino ngồi với cô.
 
@@ -70,7 +70,7 @@ Hai mốc khác nhau, trước lần dừng:
 
 Linnea im. Narron không liệt kê các câu cô vừa nói. Một câu `[clear]`.
 
-`Hey, Listener. We look at this one line. We go back to Linnea. They live in Helsinki. In means they are in that city. Helsinki is the city. Aino's home is there. Today she is at the hotel. Home stays Helsinki. We don't say They live on Helsinki.`
+`Hey, Listener. We look at this one line. We go back to Linnea. They live in Helsinki. We use in with the name of a city. Aino's home is there, even when she stays at a hotel today. We don't say They live on Helsinki.`
 
 Câu `[clear]`: `We don't say They live on Helsinki.`
 
@@ -116,14 +116,13 @@ Không dạy at class, in class. Không dạy at với nhà.
 ## Sửa trong chuyện, không thành lần dừng
 
 1. Dòng khách sạn trên giấy: `The hotel is in the left.` Narron: `The hotel is on the left.` Linnea nói lại đúng. Giấy đổi ở mốc sau, khi chữ cũ ra khỏi nét viết.
-2. Cô viết nhanh: `Do no talk to the driver.` Narron: `Don't talk to the driver.` Linnea nói lại đúng.
-3. Điện thoại, cô sợ: `She is by the bus now.` Narron: `She's on the bus now.` Linnea nói lại đúng.
+2. Điện thoại, cô sợ: `She is by the bus now.` Narron: `She's on the bus now.` Linnea nói lại đúng.
 
 `Go straight on` không được nói. Giấy dùng `It's straight ahead`. Không dạy `go straight ahead`, không dạy `go straight on`. `Take a right` không nói. Câu của tập là `turn right`.
 
-`Go away!` không nói. Không có người cần đuổi. Thêm một người để có câu đó là thêm vai. `Sit down, please` không nói. Hai người đã ngồi. Câu mời Aino là `Come and sit at the table`. `Don't spend too much money` không nói. `too much` không mở. `Please put the book on the shelf` không nói. Sách ở trên bàn viết cho tay Aino sau khi đi. Chuyển sách lên kệ là việc khác, rời giấy. `Do not use the lift in the event of fire` không nói. lift và fire không phải từ của tập, câu biển đó không có trong cửa hàng. Dạng nói của tập là `Don't`. `Play it again, please` không nói. Câu đó nghe như một file âm thanh. Dòng khách sạn nằm trên giấy, nên Linnea nói `Say it again`.
+`Go away!` không nói. Không có người cần đuổi. Thêm một người để có câu đó là thêm vai. `Sit down, please` không nói. Hai người đã ngồi. Câu mời Aino là `Come and sit at the table`. `Don't spend too much money` không nói. `too much` không mở. `Please put the book on the shelf` không nói. Sách ở trên bàn viết cho tay Aino sau khi đi. Chuyển sách lên kệ là việc khác, rời giấy. `Do not use the lift in the event of fire` không nói. lift và fire không phải từ của tập, câu biển đó không có trong cửa hàng. Dạng nói của tập là `Don't`. `Play it again, please` không nói. Câu đó nghe như một file âm thanh. Dòng khách sạn nằm trên giấy, nên Narron xin nghe dòng đó trước khi cô viết.
 
-`Stop!`, `Don't be late`, `Don't talk to the driver`, `Please come to dinner tomorrow` là các câu giấy và cuộc gọi cần. Không có lần dừng riêng cho mệnh lệnh.
+`Stop!`, `Don't be late`, `Please come to dinner tomorrow` là các câu giấy và cuộc gọi cần. `Don't talk to the driver` để ngoài: hỏi tài xế khi không chắc chỗ xuống vẫn là bước an toàn. Không có lần dừng riêng cho mệnh lệnh.
 
 `The hotel is on the left`, `Go to the end of the street and turn right`, `Where is the supermarket? It's straight ahead` là ba dòng giấy. Không thêm `turn left`, không thêm `on the right`. Không dùng first, then, next để chỉ đường. Trên điện thoại, các dòng được nói lại vì Aino cần nghe, mỗi lần có một phản ứng mới: cô thấy cửa, ba dòng vừa tay, cô không hỏi ai, sợ nhỏ hơn. Không phải lần dừng.
 

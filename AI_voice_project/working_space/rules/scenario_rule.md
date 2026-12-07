@@ -105,6 +105,9 @@ Tránh:
 - Một câu hỏi chỉ được đặt ra để khách nhắc lại cấu trúc mục tiêu.
 - Một người hỏi điều chính mình đã biết. Khách hỏi Narron vì sao mình còn ở đây, dù khách là người ra đó để làm việc đó. Hoặc một người nói lý do, rồi hỏi lại đúng lý do đó trong cùng một lượt hoặc ở lượt kế. Người kia đáp bằng cách nhắc lại điều vừa nói, hoặc giải thích lại mục đích của người hỏi. Cặp "Why are we waiting?" rồi "The page is not done." là hỏng khi người hỏi là người ra đó để học. Câu mục tiêu mà chỉ nói được theo cách đó thì để ngoài, và nói rõ vì sao. Quy tắc "không làm việc vô lý chỉ để tạo câu ngữ pháp" và quy tắc form không bắt được lỗi này, nên phải kiểm riêng. Tập cũ có cặp đó không thành mẫu.
 - Việc người nghe đã biết được nói lại chỉ để đặt một câu bài. Kỳ thi ngày mai đã có từ đầu thì "I'm studying for tomorrow's exam" ở giữa trang là hỏng. Câu bài nói lúc việc đó còn mới. Lần sau chỉ nói phần mới. Một trạng thái đảo thành trạng thái ngược trong cùng một lượt: "One word is not clear. Now the word is clear." là hỏng. Phải có một bước ở giữa, thành một lượt riêng. Quy tắc "không lặp trạng thái" và "không kể lại một sự kiện nhiều lần" không bắt được hai lỗi này, nên phải kiểm riêng. Tập cũ có cặp đó không thành mẫu.
+- Một câu ngắn vẫn hỏng khi nghe một lần không chỉ được nó nói về cái gì. "I like the sound. I don't look." là hỏng. "I write the small words too fast. I like how they sound, so I don't look at the paper." là đạt. Gọi tên thứ đó trong chính câu. Quy tắc đại từ không bắt được lỗi này.
+- Lời Narron trong chuyện là lời nói với người đang ngồi: đáp điều vừa nghe, hoặc hỏi điều cần biết tiếp. "Where is Aino now?" đạt. "The hotel line." và "Your father." hỏng, vì chỉ nhắc khách đọc tiếp. Một câu là đủ khi người nghe nghe ra mục đích. Nhãn không phải câu quay lại sau lần dừng.
+- Lời dặn làm gì là hỏng khi một người tỉnh táo trong tình huống đó không nói vậy. "Don't talk to the driver." là hỏng khi cô không chắc chỗ xuống. "Look at the paper first. If you are not sure, ask the driver." là đạt. Không cấm bước đời thường an toàn hơn để tạo tương phản cho câu bài. Quy tắc mạch lạc không bắt được lỗi này.
 
 Cho phép có hài hước, khoảng lặng, cảm xúc và trao đổi đời thường nếu chúng phù hợp với nhân vật và làm cuộc trò chuyện sống động hơn.
 
@@ -132,6 +135,7 @@ Kết thúc cần tạo cảm giác câu chuyện đã đi đến một điểm 
 - [ ] Không có chỉ dẫn cách nói trong câu thoại. Khẽ, chậm, "in a soft voice" nằm ở tag.
 - [ ] Không có câu hỏi về điều người hỏi đã biết rõ hơn người kia. Không nói lý do rồi hỏi lại đúng lý do đó.
 - [ ] Không có đoạn lặp có thể cắt. Không nói lại việc người nghe đã biết chỉ để đặt một câu bài. Không đảo một trạng thái trong cùng một lượt.
+- [ ] Nghe một lần chỉ được mỗi câu nói về cái gì. Lời Narron đáp hoặc hỏi, không phải nhãn nhắc kịch bản. Lời dặn là điều một người tỉnh táo nói, và không cấm bước an toàn hơn.
 - [ ] Câu chuyện có thể hiểu khi chỉ nghe.
 - [ ] Kết thúc giải quyết hoặc làm rõ vấn đề chính.
 - [ ] Khách có ít nhất một điểm yếu hoặc tính cách riêng để nhận ra, không phải chỉ là người trả lời câu hỏi.

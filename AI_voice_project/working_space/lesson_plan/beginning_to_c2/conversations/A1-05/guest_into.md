@@ -17,11 +17,11 @@ Speaker key trong thoại và trong `voices.json`: **Linnea**. Thêm key này c�
 | Tốc độ | Tự nhiên, rõ. Chậm lại khi nói shop, street, hotel, và khi đọc các dòng cho Aino trên điện thoại |
 | Quan hệ | She lives near me. |
 
-Chiều nay cô ngồi với Narron ở bàn trong cửa hàng. Mẹ Aino phải đi từ khách sạn tới cửa hàng. Giấy còn chữ nhỏ sai. Cô viết các chữ nhỏ quá nhanh, thích âm của chữ, và không nhìn lại. Cô muốn một người trên phố chỉ giúp, và muốn một danh sách dài. Aino không hỏi người lạ, và chỉ giữ được ba dòng. Bố ở Helsinki, trong bếp, chờ điện thoại. Các con đang ở trường. Khăn của Aino màu đỏ.
+Chiều nay cô ngồi với Narron ở bàn trong cửa hàng. Mẹ Aino phải đi từ khách sạn tới cửa hàng. Giấy còn chữ nhỏ sai. Cô viết các chữ nhỏ quá nhanh vì thích âm của chữ đó, nên không nhìn tờ giấy. Cô muốn một người trên phố chỉ giúp, và muốn một danh sách dài. Aino không hỏi người lạ, và chỉ giữ được ba dòng. Bố ở Helsinki, trong bếp, chờ điện thoại. Các con đang ở trường. Khăn của Aino màu đỏ.
 
 ## Cảm xúc
 
-Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải. Không cười vào câu `in the left`, `Do no`, hay `by the bus`.
+Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải. Không cười vào câu `in the left` hay `by the bus`.
 
 | Lúc | Cảm xúc | Tag |
 | --- | --- | --- |
@@ -43,8 +43,8 @@ Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải
 | Không muốn Narron đi đón | Thẳng | `[serious]` |
 | Nghe các dòng là sự giúp | Mềm | `[soft]` |
 | Siêu thị, thẳng phía trước | Vững | `[steady]` |
-| Tài xế, câu `Do no` | Thẳng | `[serious]` |
-| `Don't talk to the driver` | Thẳng | `[serious]` |
+| Tài xế, lần trước cô không xuống | Thẳng | `[serious]` |
+| Xem giấy trước, nếu không chắc thì hỏi | Thẳng | `[serious]` |
 | Mời Aino ngồi bàn | Mềm | `[soft]` |
 | Aino gọi, cô nói `by the bus` | Không chắc | `[unsure]` |
 | Aino đang trên xe, có ghế | Nhẹ | `[relieved]` |
@@ -52,7 +52,7 @@ Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải
 | Suýt gọi bố | Khẽ | `[quiet]` |
 | Mời ăn tối ngày mai | Mềm | `[soft]` |
 | Một tiếng yes | Nhẹ | `[relieved]` |
-| Aino không nói với tài xế | Vững | `[steady]` |
+| Aino xem giấy trước, không cần hỏi tài xế | Vững | `[steady]` |
 | Nhận lời, khăn, các con, bố | Mềm | `[soft]` |
 | Nói lại ba câu shadow | Vững | `[steady]` |
 | Bốn ý Narron nói với khán giả | Im, còn ngồi | không nói |

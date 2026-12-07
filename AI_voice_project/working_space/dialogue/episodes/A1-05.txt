@@ -8,18 +8,18 @@ Narron: [gentle] Last time.
 Linnea: [sad] Last time, the hotel side is wrong. She is on a different street for a long time. She cries. She has a red scarf, and I know that scarf, and it does not help. I can't see her from this table. The children come back from school, and they see my face.
 Narron: [soft] What do the children ask?
 Linnea: [sad] They ask where she is. I say I don't know. That is the worst line. My father calls from Helsinki. He hears that line. He goes quiet. I can hear his kitchen, and it is quiet too. I have no calm word for him. I don't want that line in this shop today, and I don't want to give him that quiet again.
-Narron: [gentle] The hotel line.
-Linnea: [steady] Say it again. I write small words too fast. I like the sound. I don't look. The bus is soon, and my hands are not steady. The fast words come when my hands are like that. So you hear the line before my hand writes it.
+Narron: [gentle] That quiet is hard. Let me hear the hotel line.
+Linnea: [steady] I write the small words too fast. I like how they sound, so I don't look at the paper. The bus is soon, and my hands are not steady. I write fast when my hands are like that. So you hear the line before my hand writes it.
 Narron: [steady] I hear it. The hotel is in the left.
-Linnea: [serious] Stop! That side is wrong. That is the side from last time. She cries for a long time. I know the right words. They are not on the paper yet.
+Linnea: [serious] No, not in. It's on. The hotel is on the left. I know the right words. I just haven't written them on the paper yet.
 Narron: [steady] The hotel is on the left.
 Linnea: [steady] The hotel is on the left. She gets on at the hotel. The ride is short. She gets off while the hotel is still on the left. That is the right stop. The walk starts there. The red scarf can help me when she comes in. It can't help her if the stop is wrong.
-Narron: [gentle] Your father.
+Narron: [gentle] And your father. Is he still in that kitchen?
 Linnea: [soft] In Helsinki, he is in the kitchen. He waits with the phone. A book is open there. He doesn't read it. He waits. He stays in that kitchen. He doesn't come with her. He doesn't like the phone. He holds it. He wants to hear that she is safe with me, not lost.
 Narron: [gentle] Helsinki. Their home is there.
 Linnea: [soft] They live in Helsinki. Aino and my father. He is not with her today. If I call him now, he hears the fear, and the paper is still wrong. I call him when she sits with me. Not before.
 Narron: [warmly] Hey, Listener. We look at this one line. We go back to Linnea.
-Narron: [steady] They live in Helsinki. In means they are in that city. Helsinki is the city. Aino's home is there. Today she is at the hotel. Home stays Helsinki.
+Narron: [steady] They live in Helsinki. We use in with the name of a city. Aino's home is there, even when she stays at a hotel today.
 Narron: [clear] We don't say They live on Helsinki.
 Narron: [gentle] Okay, the children.
 Linnea: [steady] The children are at school. School ends late. They can't meet her bus. Her bus is before the end of school. They stay at school. That is the safe place today. The paper does this walk, not the children. I don't send them out to look for the scarf.
@@ -28,7 +28,7 @@ Linnea: [serious] The wrong side is still in my writing. The books are on the de
 Narron: [gentle] Read it to me.
 Linnea: [relieved] The old word is off. The paper says the hotel is on the left. I can breathe. One clean line. She can trust this one.
 Narron: [gentle] Your hands.
-Linnea: [relieved] A little better. The fast sound is still there. I can write the street line with this pen. I want the clean line. I don't want the fast sound.
+Linnea: [relieved] A little better. I still write too fast. I can write the street line with this pen. I want that line clean, not fast.
 Narron: [gentle] The shop, for the paper.
 Linnea: [steady] Our shop is on the High Street. A street, you know, a road in a town. That line has to be clean too. If the street is wrong, she looks for a different street. The red scarf does not help her on a wrong street.
 Narron: [gentle] And if a person points.
@@ -50,10 +50,10 @@ Narron: [gentle] The supermarket.
 Linnea: [steady] Aino says, where is the supermarket?
 Narron: [steady] She can say that to a person there.
 Linnea: [steady] The paper has the answer, so she doesn't have to ask. It's straight ahead. The supermarket is there, and the shop is there. The shop is not a different walk.
-Narron: [gentle] The driver.
-Linnea: [serious] Last time, on the bus, she talks to the driver. She stays on the bus. She doesn't get off. The hotel stop is gone. That day I am angry, and I am sorry. The anger doesn't help her. I write the line. Don't talk to the driver.
-Narron: [steady] I hear it.
-Linnea: [serious] Don't talk to the driver. She looks at the paper, not at him. The line is the help. I don't want that long time again. The clean paper is kinder than my anger.
+Narron: [gentle] What about the driver, last time?
+Linnea: [serious] Last time, on the bus, she talks to the driver. She stays on the bus. She doesn't get off. The hotel stop is gone. That day I am angry, and I am sorry. The anger doesn't help her. I want a better line. Look at the paper first.
+Narron: [steady] And if she is not sure?
+Linnea: [serious] Then she can ask the driver. The paper comes first. The question is there if the paper is not enough. I don't want that long time again. The clean paper is kinder than my anger.
 Narron: [gentle] When she gets here.
 Linnea: [soft] The books stay on the desk for her hands. The tea is for after the paper. When she comes in, the red scarf tells me she is here. Come and sit at the table.
 Narron: [warmly] Hey, Listener. We look at this one line. We go back to Linnea.
@@ -77,8 +77,8 @@ Narron: [soft] And tomorrow.
 Linnea: [soft] Please come to dinner tomorrow. Today is the walk. Tomorrow there is no bus. She can sit with the books. My father can hear a calm call, not a fear call. She says yes. One small yes.
 Narron: [soft] A yes.
 Linnea: [soft] A yes is enough for tomorrow. The walk is still today. Tomorrow she can sit here, with the books and the tea. Today the paper does the work.
-Narron: [gentle] The driver, on the bus with her.
-Linnea: [steady] She doesn't talk to him. She tells me that. The paper stays up. She watches the hotel side. I say nothing angry. The line is enough.
+Narron: [gentle] Does she need the driver?
+Linnea: [steady] She looks at the paper first. She tells me that. She can see the hotel side, so she doesn't need to ask him. The paper stays up. I say nothing angry. The line is enough.
 Narron: [warmly] She can find the shop, Linnea. The paper is right. You can say where she is, and where the shop is. I'm glad.
 Linnea: [soft] Thank you. The clean line is in her hand. When she comes in, I see the red scarf, and I meet her. The tea can wait. The children come after school. They can see her scarf, not my bad line. I call my father when she sits with me.
 Narron: [warmly] Linnea, Listener, we are going to say these lines together. Say them with me if you want.
