@@ -2,138 +2,132 @@
 
 Lời thu: `working_space/dialogue/episodes/A1-04.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
 
+Khách mới. Không dùng Mira, phòng sau, thư của bố, hay giường trước sáu giờ.
+
 ## Hàng
 
 | | |
 | --- | --- |
 | ID | A1-04 |
-| Tập | Có gì trong phòng |
+| Tập | Túi ở cửa bếp |
 | Bậc | A1 |
-| Trục | there is / there are. Trong lời giải của câu có: sở hữu, và tính từ một từ |
+| Trục | there is / there are. Trong lời giải của câu có: sở hữu một người, và tính từ một từ |
 | Ba từ | sister, brother, father |
-| Hướng | Mira xin lời khuyên |
-| Chỗ ngồi | Phòng sau nhà Mira, buổi chiều. Cửa nhà là cửa bố tới lúc sáu giờ. Không số nhà, không tên đường |
-| Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay, gắn cửa nhà và bố của Mira. Rồi một câu chào kênh. Rồi Mira là ai, quan hệ một câu, chủ đề. Mira: Hi. Good afternoon. Khoảng nửa phút. Không giảng trong mở đầu |
+| Hướng | Saskia xin lời khuyên |
+| Chỗ ngồi | Bàn trong bếp của Saskia, buổi chiều. Cửa là cửa bếp này. Bố tới lúc năm giờ. Không số nhà, không tên đường |
+| Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay, gắn túi bố sắp cầm. Rồi một câu chào kênh. Rồi Saskia là ai, quan hệ một câu, chủ đề. Saskia: Hi. Good afternoon. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1934 từ. Nói rõ, khoảng 12,1 phút. Trong khoảng thường 12–15 phút.
+Lời thoại 1920 từ. Nói rõ, 12 phút. Trong khoảng thường 12–15 phút.
 
 `[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn của câu có; chỗ hay lẫn của câu không; chỗ hay lẫn của câu hỏi. Lời kết không dùng `[clear]`.
 
 Để ngoài, và vì sao:
 
-- `My father is 45 years old` không nói. Dạng đọc của 45 còn mở.
+- `My father is 45 years old` không nói. Dạng đọc của 45 còn mở. Tập chỉ lấy từ father.
 - mother, family, Do you have, doesn't have, have got, How old, very, so sánh: file bài để ngoài.
-- there're, và there's đi với số nhiều, không dạy. Lần dừng câu có chỉ nói không nói `there's two boxes`.
-- mine, yours, his, its: chuyện không tới. Giường nói `Nabil's bed`. Không bịa câu his.
+- there're, và there's đi với số nhiều, không dạy. Lần dừng câu có không nói `there's two bags`.
+- mine, yours, his, its, our, their: chuyện không tới. Không bịa câu his. Túi nói `Lotte's bag`, `Bram's bag`. Thư nói `my letter`.
 - s' của số nhiều, kiểu `the students' room`: không có nhóm đó trong chuyện.
-- Giới từ trong câu đã nói không thành bài.
-- Câu trả lời ngắn `Yes, there is` còn mở ở dấu câu. Narron đáp `Yes.` rồi câu đủ `There is a bed in the hall.` Không dạy bảng câu trả lời ngắn.
-- `Are there` còn mở, mới một nhà in. Cả hai câu hỏi là `Is there`: giường, rồi một hộp. Không dạy `Are there` như quy tắc đã khóa.
-- was/were không dạy. `we were` chỉ là câu quay lại của chương trình.
+- your chỉ khi Narron nói với Saskia. Không đọc bảng ngôi.
+- Giới từ trong câu đã nói không thành bài. can không thành bài. `you can say` chỉ là câu khung mở và câu khép.
+- Câu trả lời ngắn `Yes, there is` còn mở ở dấu câu. Narron đáp `Yes.` rồi câu đủ `There is a blue bag at the door.` Không dạy bảng câu trả lời ngắn.
+- `Are there` còn mở, mới một nhà in. Cả hai câu hỏi là `Is there`: túi xanh, rồi mảnh giấy trên túi đỏ. Không dạy `Are there`.
+- was/were không dạy. Quá khứ trong chuyện là lần trước. `we were` chỉ là câu quay lại của chương trình.
 
 ## Chuyện
 
-Một vấn đề: trước sáu giờ, Mira phải nói được phòng sau có gì, và của ai, khi bố tới cửa nhà.
+Một vấn đề: trước năm giờ, cửa bếp chỉ còn túi đỏ của Lotte, vì bố cầm đúng thứ trong tay.
 
-Bố viết thư. Thư nói sáu giờ, và nói ông mệt, ông cần một giường đêm nay. Mira để thư cả buổi chiều. Thói đó là của cô: việc khó thì cô để đến khi giờ đã gần. Phút đầu ở cửa chỉ có một lần. Cô muốn một câu đúng trước khi ông tới.
+Lần trước túi xanh đứng trước, túi đỏ đứng sau. Tay Saskia lấy túi trước. Bố không hỏi, mang túi xanh ra công viên. Trong túi xanh không có giày. Giày có lỗ nằm trong túi đỏ, vẫn ở cửa. Lotte gọi về bếp, xin đúng chiếc đó. Saskia nói túi xanh hai lần. Lotte không chạy. Lotte khóc. Cả đôi ở lại cửa. Saskia không đóng giày vào túi lần nữa.
 
-Thư nằm trên ghế. Narron hỏi ghế có gì. Cô nói lệch `It's a letter on the chair.` Narron sửa trong chuyện. Chỗ sửa không thành lần dừng. Cô muốn ông thấy thư trước. Thư là lời chào. Phòng đến sau.
+Bố về, im. Thư trong túi xanh là thư Saskia bỏ cho bố, có tên ông. Ông không đọc. Túi đỏ vẫn ở cửa. Cô không đưa túi đỏ vào tay ông.
 
-Narron hỏi còn ai ở nhà này với cô. Cô có hai chị và một anh. Narron hỏi ai ở chung nhà. Lina ở nhà này với cô. Đó là nhà của hai người. Nhà đẹp. Hai hộp là của Lina: một hộp ảnh bố, một hộp tách. Ảnh là bố ngồi bàn, có tách. Cô không muốn hộp ảnh là thứ ông thấy trước. Lina muốn hộp ở phòng này đến Chủ nhật. Đêm nay là trước Chủ nhật. Hộp ổn cho Chủ nhật. Không ổn cho phút đầu.
+Đêm đó Fleur tới bếp, thấy túi đỏ, không mang vào. Túi ở cửa cả đêm. Lotte về, chân không giày. Saskia không đưa túi đó vào tay Lotte. Lotte đi ngủ. Giày ở lại cửa. Không có câu nào không chỉ được chữ của nó.
 
-Narron hỏi anh ở đâu hôm nay. Nabil là anh. Chiều nay anh ra ngoài. Những đêm khác phòng sau là phòng của Nabil. Narron hỏi hôm nay phòng này cho ai. Hôm nay phòng là cho bố. Nabil vui với điều đó.
+Saskia có hai chị và một anh. Fleur đang ở với bố, tới lúc năm giờ, tay không lấy túi đầu. Thư mới trên ghế là của Saskia, cho Fleur, không cho bố. Dòng đó: túi của Lotte là túi đỏ. Nếu Saskia im, Fleur đọc đúng thư trên ghế. Thư trong túi xanh là thư bố không đọc. Mảnh giấy là ý của Narron. Ba việc đó không dùng chung một chữ reads.
 
-Rana là chị kia. Hôm nay Rana ở với bố, không ở nhà này. Ghế đỏ là ghế của Rana. Rana vui nếu bố dùng ghế đó. Rana nói ông có thể ngủ trên ghế một đêm. Mira không muốn đêm là cái ghế.
+Bram là anh. Sáng nay anh tới bàn, giày của anh vẫn ở chân, cười, nói túi xanh cứ để ở cửa, một cái túi chỉ là một cái túi. Saskia không cười, và không kể tiếng khóc cho anh. Cô nói có hai túi ở cửa. Bram không nói câu đếm đó. Một túi xanh là của Bram. Một túi đỏ là của Lotte. Trong tay bố, túi xanh làm Lotte khóc.
 
-Sau lần dừng câu có, ghế không phải giường. Phòng này không có giường. Mira không vui với chỉ một ghế. Narron nghĩ một đêm trên ghế cũng được. Narron nhận mình hay đi nhanh tới việc dễ, vì muốn giờ khó thành dễ, và vẫn thấy ghế theo cách đó. Mira biết bố. Bố mệt. Bố sẽ tìm giường, không chỉ nhìn cô. Narron vẫn đứng về phía ghế, đến khi nghe ảnh.
+Cả buổi chiều cô ở ghế, tay trên bàn. Cô không thấy cửa chiều nay. Narron muốn một mảnh giấy nhỏ trên túi đỏ. Saskia biết bố. Bố lấy túi, không lấy giấy. Giấy không đổi túi trong tay bố. Túi không cần giấy.
 
-Ảnh không có trong phòng. Ảnh nằm trong hộp của Lina, hộp ở sàn. Mira không muốn bố thấy ảnh đó trên sàn trong phút đầu. Narron đổi vì ảnh đó: ảnh của bố nằm trên sàn, ông có thể thấy ảnh trong phút đầu. Chỉ một ghế thì phút đầu quá khó. Bố cần giường. Ghế không phải đêm.
+Narron vừa đi qua cửa đó. Túi xanh còn. Túi đỏ còn, là túi của Lotte. Không có giấy trên túi đỏ. Cô nhờ anh nhấc túi xanh của Bram lên ghế, vì tới cửa là tay cô cầm túi đầu. Anh nhấc. Túi đỏ ở lại cửa. Một túi, túi đỏ. Cô ở lại ghế. Cô không cầm túi. Thư cũ ở trong túi xanh. Thư trên ghế vẫn là thư cho Fleur.
 
-Sáng nay, trong phòng này, Nabil nói giường ở hành lang, để phòng này đón bố. Mira để hành lang. Cô ở với thư. Sáu giờ đã gần, cô vẫn không biết hành lang. Hành lang ở cạnh cửa này. Narron đi vào qua đó. Cô hỏi giường, rồi hỏi một hộp. Narron trả lời: có một giường, giường của Nabil. Không có hộp.
+Nếu Bram về trước năm giờ, túi xanh ở ghế đến khi bố đi. Bữa tối cô nói với anh: túi trên ghế là của anh, túi xanh ở cửa làm Lotte khóc, không phải chiếc giày có lỗ. Anh được cười. Hôm nay cô cười cùng. Ngày nào bố không tới, túi xanh về lại cửa. Không phải hôm nay.
 
-Giường không cần Lina gật. Giường là của Nabil. Narron ở lại đến khi giường vào phòng. Mira không muốn gặp sáu giờ một mình. Giường vào trước. Hộp ảnh là lời hỏi sau. Thư ở lại trên ghế, không chui xuống dưới hộp.
-
-Lina về trước sáu giờ. Phòng Lina là phòng kế, phòng của chị. Mira sẽ nói: giường là của Nabil, cho bố. Hộp ảnh có thể sang phòng chị. Hộp tách ở lại. Chủ nhật vẫn là ngày của chị. Nếu Lina nói không, hộp ảnh ở lại, cô nói ảnh là của Lina, giường vẫn vào. Nếu bố tới cửa trước, giường đã ở trong phòng, Mira nói với Lina sau. Không đợi hộp mà mất giường.
-
-Một tách trắng, đúng tách trong ảnh, ra khỏi hộp, đặt cạnh thư trên ghế đỏ. Sáng bố ngồi ghế đó uống trà. Ghế là để ngồi. Giường là cho đêm. Rana thấy ghế còn đó.
-
-Nabil về lúc cơm tối. Anh ngủ trên sàn phòng Mira, phòng cô ngủ, không phải phòng sau. Anh đã nói sáng nay, và anh vui với một đêm. Mira sẽ cảm ơn anh: giường ở hành lang cho bố cả buổi chiều, cô đã để đó. Sau đêm nay phòng sau lại là phòng của Nabil. Cô muốn chính cô nói điều đó với anh lúc cơm tối.
-
-Sáu giờ Rana tới cùng bố. Mira không cãi ở cửa. Cô cảm ơn ghế, và chỉ giường.
+Năm giờ Saskia vẫn ngồi ghế. Fleur đứng ở cửa với bố. Saskia nói một dòng từ ghế: túi của Lotte là túi đỏ. Fleur đặt túi đó vào tay bố. Tay Saskia ở trên bàn. Lotte đang ở công viên, đợi. Chiếc giày có lỗ nằm trong túi đỏ. Lotte chạy, gọi về bếp và cười. Saskia muốn Narron ở lại bàn đến năm giờ.
 
 ## Gloss, trong nhịp, không dừng
 
-Mira nói nối, không gọi người nghe.
+Saskia nói trong chuyện, không giải nghĩa kiểu sổ tay.
 
-- Thư, Mira: `Father, you know, my dad.`
-- Lúc kể người trong nhà, Mira: `Sister, you know, a girl with the same father.`
-- Cùng lượt đó: `Brother, you know, a boy with the same father.`
+- Lần trước, ở cửa: `my dad's hand`. Từ `father` nói sau đó, khi thư và cửa là của bố.
+- Khi túi tới Lotte: `My sister Lotte.`
+- Khi kể Bram: `Bram is my brother.`
 
-## Ba lần Mira nói phần câu có, rồi một lần dừng
+## Hai lần Saskia nói phần câu có, rồi một lần dừng
 
-Ba mốc khác nhau, trước lần dừng:
+Hai mốc khác nhau, trước lần dừng. Túi đỏ người nghe đã có từ lúc Lotte khóc thì không thành mốc mới.
 
-1. Thư trên ghế, sau câu sửa. `There's a letter on the chair.`
-2. Hai hộp của Lina. `There are two boxes.`
-3. Ghế của Rana. `There's a red chair.`
+1. Thư mới trên ghế, sau câu sửa. `There's a letter on this chair.`
+2. Hai túi từ sáng nay, lúc Bram tới bàn. `There are two bags at the door.`
 
-Mira im. Narron không liệt kê các câu cô vừa nói. Một câu `[clear]`.
+Saskia im. Narron không liệt kê các câu cô vừa nói. Một câu `[clear]`.
 
-`Hey, Listener. There's a red chair. We say there's when one new thing is here. The chair. There is a red chair. That is the same line. When we talk, we say there's. Two boxes need there are. We don't say there's two boxes. There are comes first. We don't start with They are two boxes. Red comes before chair. One word. Rana is happy. Happy comes after is. Rana's means one person, Rana. There's is one new thing in a place. Our house says who it is for. Two sisters and one brother are the people. We don't say there's a sister. We don't say It's a red chair in the room.`
+`There are two bags at the door. Two bags. We say there are. There's a letter on this chair. We say there's when one new thing is here. There is a letter on this chair. That is the same line. When we talk, we say there's. Red comes before bag. Lotte's means one person, Lotte. My comes before letter.`
 
-Câu `[clear]`: `We don't say It's a red chair in the room.`
+Câu `[clear]`: `We don't say It's a red bag for Lotte.`
 
-Quay lại: `Okay, we were at the red chair, and your father needs a bed.` Việc kế là ghế không phải giường.
+Quay lại: `Okay, we were at the two bags at the door.` Việc kế là cô vẫn ở ghế, và đã gần năm giờ.
 
-Không đọc bảng ngôi. Không dạy there're. Không dạy there's đi với số nhiều.
+Không đọc tên Lotte, Fleur, Bram trong lần dừng. Không dạy there're. Không dạy there's đi với số nhiều. Không thu there's vào cửa hoặc ghế.
 
 ## Một câu lệch, sửa trong chuyện, không thành lần dừng
 
-Mira: `It's a letter on the chair.`
+Saskia: `It's a letter on this chair.`
 
-Narron: `There's a letter on the chair.`
+Narron: `There's a letter on this chair. Who is it for?`
 
-Mira nói lại đúng. Chuyện không dừng. Việc sau câu sửa là thư là lời chào, rồi Narron hỏi còn ai ở nhà này với cô.
+Saskia nói lại đúng, rồi nói thư mới là của cô, cho Fleur, không cho bố. Chuyện không dừng. Việc sau câu sửa là Fleur đọc đúng thư này nếu Saskia im.
 
-## Hai lần Mira nói phần câu không, rồi một lần dừng
+## Hai lần Saskia nói phần câu không, rồi một lần dừng
 
-1. Ghế không phải giường. `There isn't a bed in this room.`
-2. Ảnh không có trong phòng, ảnh nằm trong hộp trên sàn. `There aren't any photos in this room.`
+1. Lúc người nghe mới biết túi xanh không có giày. `There aren't any shoes in the blue bag.` Không nói lại câu này khi Bram tới.
+2. Không dán giấy lên túi. `There isn't a note on the red bag.`
 
-`Hey, Listener. There aren't any photos in this room. Aren't any means no photos. Photos are more than one. There isn't a bed in this room. That means no bed. A bed is one thing. There are no photos in this room. There's no bed in this room. No says the same no, and it is a strong no. We don't say There aren't some photos.`
+`There aren't any shoes in the blue bag. Aren't any means no shoes. Shoes are more than one. There isn't a note on the red bag. That means no note. A note is one thing. There are no shoes in the blue bag. There's no note on the red bag. No says the same no, and it is a strong no.`
 
-Câu `[clear]`: `We don't say There aren't some photos.`
+Câu `[clear]`: `We don't say There aren't some shoes.`
 
-Quay lại: `Okay. Your brother, and the hall.` Việc kế là sáng nay Nabil nói giường ở hành lang.
+Quay lại: `Okay. You are still at this table.` Việc kế là cửa, cô chưa thấy chiều nay.
 
-## Hai lần Mira nói phần câu hỏi, rồi một lần dừng
+## Hai lần Saskia nói phần câu hỏi, rồi một lần dừng
 
-Cô hỏi từng câu. Không tự trả lời trong cùng một hơi. Narron biết hành lang vì vừa đi qua đó. Cô không biết, vì cô đã để hành lang cả buổi.
+Cô hỏi từng câu. Không tự trả lời trong cùng một hơi. Narron biết cửa vì vừa đi qua. Cô không biết, vì cô ở ghế cả buổi.
 
-Không có `Why are we in this room?` Mira mời Narron tới để xem phòng. Cô biết vì sao mình ở đó.
+Không có câu hỏi về việc cô tự biết rõ hơn Narron. Cô mời Narron tới vì tay cô ở cửa. Cô biết vì sao mình ở bàn.
 
-1. `Is there a bed in the hall?` Narron: `Yes. There is a bed in the hall. It is Nabil's bed.`
-2. `Is there a box in the hall?` Narron: `No. There isn't a box in the hall.`
+1. `Is there a blue bag at the door?` Narron: `Yes. There is a blue bag at the door. There is a red bag at the door too. It is Lotte's bag.`
+2. `Is there a note on the red bag?` Narron: `No. There isn't a note on the red bag.`
 
-`Hey, Listener. Is there a box in the hall? Is comes first. Then there. One box. We need the word there. It has to be in the line. We don't say Is a box in the hall?`
+`Is there a note on the red bag? Is comes first. Then there. One note. The word there has to be in the line.`
 
-Câu `[clear]`: `We don't say Is a box in the hall?`
+Câu `[clear]`: `We don't say Is a note on the red bag?`
 
-Quay lại: `Okay, we were at the bed in the hall.` Việc kế là có giường cho bố, và phòng này lúc này thì chưa có giường.
+Quay lại: `Okay, we were at the door. The blue bag is still there.` Việc kế là túi xanh không ở cửa.
 
 ## Khép
 
-Narron chào để khép chuyện: `You can say what is in this room, Mira, and who it is for. There is a bed for your father. I'm glad.`
+Narron chào để khép chuyện: `I stay until five. You can say what is at the door, Saskia. Lotte's bag is the red one. I'm glad.`
 
-Mira còn đó đến hết lời chào tạm biệt. Cô nhận lời, rồi im trong bốn ý sau.
+Saskia còn đó đến hết lời chào tạm biệt. Cô nhận lời, rồi im trong bốn ý sau.
 
 Shadow là lúc Narron đặt câu. Một lần, không báo lần hai:
 
-`Mira, Listener, we are going to say these lines together. Say them with me if you want.`
+`Saskia, Listener, we are going to say these lines together. Say them with me if you want.`
 
-Rồi Narron nói: `There's a red chair. There isn't a bed in this room. Is there a bed in the hall?`
+Rồi Narron nói: `There's a red bag. There isn't a note on the red bag. Is there a note on the red bag?`
 
-Mira nói lại ba câu đó. Người nghe nói theo hoặc không.
+Saskia nói lại ba câu đó. Người nghe nói theo hoặc không.
 
 `Listener, say one line about your own life, the same kind of thing we just talked about, if you want.`
 
@@ -143,7 +137,7 @@ Rồi bốn ý, không gloss, không dừng, không `[clear]`:
 
 `Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.`
 
-`One clear line about a room you know is a good start today.`
+`One clear line about what is at a door is a good start today.`
 
 `See you in the next episode. Bye.`
 
@@ -151,8 +145,8 @@ Rồi bốn ý, không gloss, không dừng, không `[clear]`:
 
 Chỉ ở file này.
 
-ID: A1-04. Khách: Mira.
+ID: A1-04. Khách: Saskia.
 
 Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
 
-[A1] Narron and Mira talk about the back room of her house, a letter from her father, and a bed before six. This episode teaches there is and there are, and the words sister, brother, and father. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].
+[A1] Narron and Saskia talk about two bags at her kitchen door, before her father takes one to the park. This episode teaches there is and there are, and the words sister, brother, and father. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].
