@@ -14,55 +14,57 @@ Speaker key trong thoại và trong `voices.json`: **Saskia**. Thêm key này c�
 | Accent | Tiếng Anh giọng Hà Lan. Đây là giọng của nhân vật |
 | Giọng thu | Tiếng Anh giọng Mỹ. ElevenLabs không có giọng Hà Lan, nên bản nghe là giọng Mỹ |
 | Độ tuổi | 33. Không nói tuổi trong tập |
-| Tốc độ | Tự nhiên, rõ. Chậm lại khi nói sister, brother, father, và khi nói there's, there are, there isn't, there aren't. Ấm hơn khi nói giày có lỗ và khi cười cùng Bram |
+| Tốc độ | Tự nhiên, rõ. Chậm lại khi nói sister, brother, father, và khi nói there's, there are, there isn't, there aren't. Ấm hơn khi nói giày có lỗ và khi kể Bram cười sáng nay |
 | Quan hệ | She lives near me. |
 
-Năm giờ bố tới cửa bếp và cầm một túi ra công viên cho chị Lotte. Lần trước túi xanh đứng trước, túi đỏ đứng sau. Tay Saskia lấy túi trước. Trong túi xanh không có giày. Giày có lỗ của Lotte nằm trong túi đỏ từ lần trước. Đêm đó Lotte về không giày, túi đỏ vẫn ở cửa, và Saskia không tới cửa đó. Cô không bỏ giày vào túi sáng nay. Lotte gọi về bếp, khóc. Bố không đọc thư trong túi xanh, và im trên đường về. Saskia hay lấy túi đầu tiên khi đứng ở cửa, nên cả buổi chiều cô ngồi ở ghế, tay trên bàn, và không thấy cửa.
+Năm giờ bố tới cửa bếp lấy túi ra công viên cho em Lotte. Lần trước Saskia đưa ông túi đứng trước, túi xanh, không có giày. Giày có lỗ nằm trong túi đỏ, ở lại cửa. Lotte khóc, không chạy. Bố mang túi xanh về, không mở thư trong túi. Đêm đó Fleur không biết túi đỏ là của Lotte, nên để nguyên. Saskia không ra cửa.
 
-Chị Fleur đang ở với bố, tay không vơ túi. Thư mới trên ghế là cho Fleur, viết chiều nay, không mang ra cửa. Dòng trong thư: túi của Lotte là túi đỏ. Nếu Saskia im, Fleur đọc đúng thư đó. Anh Bram để túi xanh ở cửa, giày của anh vẫn ở chân, và cho rằng một cái túi chỉ là một cái túi. Saskia không cười, và không kể tiếng khóc cho anh.
+Chiều nay cô ở bàn. Thư cho Fleur nằm cạnh cốc, tên Fleur ở ngoài. Fleur đã nhận lời đưa túi, nhưng hỏi nếu bố tới trước thì sao. Bram để túi xanh ở cửa, giày anh đang đi. Saskia nhờ Narron đặt túi đó lên ghế trống sau lưng cô, ghế Bram ngồi sáng nay, đến khi bố đi. Từ cửa không thấy ghế. Cô ở ghế của mình. Bố đợi ở cửa. Fleur vào bàn trước, rồi quay ra đưa túi đỏ. Lotte đang ở công viên, chưa chạy. Cú điện và bữa tối với Bram đều là việc sắp tới.
 
-Narron lúc đầu muốn dán một mảnh giấy lên túi đỏ. Saskia không nhận giấy đó. Giấy không đổi túi trong tay bố. Cô nhờ Narron nhấc túi xanh của Bram lên ghế, vì anh vừa đi qua cửa và tay cô không được tới cửa. Anh nhấc. Cô ở lại ghế. Thư cũ ở trong túi xanh. Thư trên ghế vẫn cho Fleur. Năm giờ cô ngồi ghế, Fleur đứng ở cửa với bố. Narron ở lại đến năm giờ.
+Narron lúc đầu muốn dán giấy lên túi đỏ. Saskia không nhận. Cô không ra cửa. Thư đã ở cạnh cốc.
 
 ## Cảm xúc
 
-Ba lần Narron dừng, Saskia im và đợi. Không nói chen vào lời giải. Không cười khi nói thư trên ghế.
+Ba lần Narron dừng, Saskia im và đợi. Không nói chen vào lời giải.
 
 | Lúc | Cảm xúc | Tag |
 | --- | --- | --- |
-| Chào, xin ở lại | Ấm | `[warmly]` |
+| Chào, nói lần đưa nhầm | Ấm | `[warmly]` |
 | Lần trước, túi xanh vào tay bố | Khẽ | `[quiet]` |
-| Lotte ở công viên, túi xanh không có giày | Buồn | `[sad]` |
-| Giày có lỗ, Lotte gọi về bếp | Buồn | `[sad]` |
-| Nói túi xanh hai lần, Lotte khóc | Buồn | `[sad]` |
-| Cả đôi giày ở cửa, sợ tay mình | Buồn | `[sad]` |
-| Túi xanh đứng trước, túi đỏ đứng sau | Buồn | `[sad]` |
-| Bố im, thư trong túi xanh không được đọc | Khẽ | `[quiet]` |
-| Fleur là chị kia, đêm Fleur tới bếp | Vững | `[steady]` |
-| Đêm Lotte về, không tới cửa, không đưa túi | Buồn | `[sad]` |
-| Fleur đang ở với bố, tay Saskia lấy túi trước | Vững | `[steady]` |
-| Thư cô viết, trên ghế, tên Lotte viết to | Không chắc | `[unsure]` |
-| Thư cho Fleur, không cho bố | Vững | `[steady]` |
-| Viết thư chiều nay, vẫn nghe tiếng khóc, không mang ra cửa | Khẽ | `[quiet]` |
-| Nếu im, Fleur đọc đúng thư trên ghế | Vững | `[steady]` |
-| Túi xanh là của Bram, anh ấy tới bàn sáng nay | Vững | `[steady]` |
-| Bram cười, cô không kể tiếng khóc | Thẳng | `[serious]` |
+| Lotte ở công viên, không có giày | Buồn | `[sad]` |
+| Giày có lỗ | Buồn | `[sad]` |
+| Lotte mở túi, gọi về, khóc | Buồn | `[sad]` |
+| Cô ở bếp, không ra lấy túi đỏ | Buồn | `[sad]` |
+| Cần cả đôi, sợ chộp nhầm | Buồn | `[sad]` |
+| Xanh trước, đỏ sau, chỉ lần trước | Buồn | `[sad]` |
+| Bố im, thư không được mở, túi xanh được mang về | Khẽ | `[quiet]` |
+| Fleur là chị kia, đêm Fleur tới | Vững | `[steady]` |
+| Fleur không biết túi nào | Vững | `[steady]` |
+| Đêm Lotte về, không chào | Buồn | `[sad]` |
+| Fleur đang ở với bố, cô không ra cửa chỉ túi | Vững | `[steady]` |
+| Fleur cũng sợ chọn nhầm, hỏi nếu bố tới trước | Vững | `[steady]` |
+| Chưa có câu trả lời | Vững | `[steady]` |
+| Thư cạnh cốc, tên Fleur | Không chắc | `[unsure]` |
+| Thư cho Fleur, dòng trong thư | Vững | `[steady]` |
+| Viết chiều nay, nói một lần ở bàn | Khẽ | `[quiet]` |
+| Nếu im, thư vẫn cạnh cốc, Fleur vào bàn trước | Vững | `[steady]` |
+| Túi xanh là của Bram | Vững | `[steady]` |
+| Bram cười, cô không kể, không ra cửa | Thẳng | `[serious]` |
 | Ba lần dừng | Im, đợi | không nói |
-| Ở ghế cả buổi, chưa thấy cửa | Khẽ | `[quiet]` |
+| Không ra cửa nữa, chưa kiểm túi | Khẽ | `[quiet]` |
 | Không có giấy trên túi đỏ | Thẳng | `[serious]` |
-| Bố lấy túi, không lấy giấy | Thẳng | `[serious]` |
 | Hỏi túi xanh, hỏi giấy | Không chắc | `[unsure]` |
-| Túi xanh không ở cửa, tay không đụng | Thẳng | `[serious]` |
-| Cảm ơn, Narron nhấc túi xanh, cô ở ghế | Nhẹ | `[relieved]` |
-| Thư cũ ở trong túi xanh, thư ghế cho Fleur | Vững | `[steady]` |
-| Không cầm túi, năm giờ chỉ còn túi Lotte | Nhẹ | `[relieved]` |
+| Nhờ dời túi Bram, trả lời câu của Fleur | Thẳng | `[serious]` |
+| Ghế Bram, cô đợi | Vững | `[steady]` |
+| Cảm ơn, cô ở ghế, không cần thấy cửa | Nhẹ | `[relieved]` |
 | Nếu Bram về sớm | Thẳng | `[serious]` |
-| Dòng cho Fleur, bố chỉ thấy túi đỏ | Vững | `[steady]` |
-| Nói dòng đó một lần | Vững | `[steady]` |
-| Nếu im, nếu bố tới trước | Vững | `[steady]` |
-| Bữa tối, túi trên ghế là của Bram, cười cùng | Mềm | `[soft]` |
-| Lotte đợi ở công viên, chạy và cười | Mềm | `[soft]` |
-| Năm giờ ngồi ghế, Fleur ở cửa với bố, xin Narron ở lại | Vững | `[steady]` |
-| Nhận lời | Nhẹ | `[relieved]` |
+| Năm giờ: bố đợi cửa, Fleur vào bàn rồi quay ra | Vững | `[steady]` |
+| Bữa tối sẽ nói với Bram | Mềm | `[soft]` |
+| Lotte đang đợi, công viên gần, mong cú điện | Mềm | `[soft]` |
+| Muốn bố về sau cú điện, không im | Vững | `[steady]` |
+| Năm giờ ngồi ghế, xin Narron ở lại | Vững | `[steady]` |
+| Cảm ơn đã ở lại | Nhẹ | `[relieved]` |
+| Câu nói với bố nếu ông tới trước | Vững | `[steady]` |
 | Nói lại ba câu shadow | Vững | `[steady]` |
 | Bốn ý Narron nói với khán giả | Im, còn ngồi | không nói |
 
