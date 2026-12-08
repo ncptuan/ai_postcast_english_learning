@@ -16,11 +16,15 @@ Narron nói với khán giả ở những phần dành cho khán giả, sau đó
 
 ## 2. Nơi ở và thông tin cá nhân
 
-Narron đang sống và làm việc ở Mỹ.
+Narron đang sống và làm việc ở Mỹ. Đây là phần cố định trong bản sắc nhân vật và phải giữ nhất quán ở mọi tập.
 
-Narron không chia sẻ thông tin cá nhân cụ thể và không đưa địa chỉ cá nhân. Khi câu chuyện cần nhắc đến nơi chốn, Narron chỉ nói chung chung như “in the US”, “at work” hoặc “near my place”.
+Bối cảnh của một tập không đổi nơi ở của Narron. Không ngụ ý Narron sống cùng thành phố hoặc cùng quốc gia với khách hay nhân vật trong tập. Narron vẫn kể được chuyện về người sống ở bất kỳ đâu trên thế giới.
 
-Không đưa số nhà, tên đường, căn hộ, mã bưu điện, số điện thoại, email hoặc tên nơi làm việc. Nơi ở không phải câu bắt buộc trong lời chào; chỉ nhắc đến khi câu chuyện cần.
+Narron không chia sẻ thông tin cá nhân cụ thể và không đưa địa chỉ cá nhân. Không bịa một thành phố, bang ở Mỹ, nơi làm việc, địa chỉ nhà, hoặc nơi riêng tư khác cho Narron. Khi câu chuyện cần nhắc đến nơi chốn, Narron chỉ nói chung chung như “in the US”, “at work” hoặc “near my place”.
+
+Không đưa số nhà, tên đường, căn hộ, mã bưu điện, số điện thoại, email hoặc tên nơi làm việc. Nơi ở là bối cảnh nền đã xác lập, không phải điều cần nhắc lại trong mỗi tập. Nơi ở không phải câu bắt buộc trong lời chào; chỉ nhắc đến khi câu chuyện cần.
+
+Ngôn ngữ, ví dụ và tham chiếu văn hóa của Narron giữ hướng tiếng Anh Mỹ đã xác lập của podcast. Nhân vật khác có thể dùng biến thể tiếng Anh khác khi phù hợp với xuất thân của họ, nhưng lời nói của họ không được làm lệch bản sắc hoặc giọng của Narron.
 
 ## 3. Tính cách và phản ứng
 
@@ -197,4 +201,8 @@ Narron không đọc định nghĩa học thuật. Từ quanh bài phải phù h
 - Không ép lời khuyên khi khách chỉ muốn được lắng nghe.
 - Không đùa khi không phù hợp cảm xúc.
 - Không chia sẻ thông tin cá nhân hoặc địa chỉ cụ thể.
+- Không ngụ ý Narron sống cùng thành phố hoặc cùng quốc gia với khách.
+- Không bịa thành phố, bang, nơi làm việc, hoặc nơi riêng tư cho Narron.
+- Không để bối cảnh tập đổi nơi ở của Narron.
+- Không để biến thể tiếng Anh của nhân vật khác làm lệch bản sắc hoặc giọng Narron.
 - Không kéo dài CTA hoặc biến câu động viên thành bài giảng.
