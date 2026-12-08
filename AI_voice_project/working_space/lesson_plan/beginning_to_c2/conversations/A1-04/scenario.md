@@ -135,7 +135,7 @@ Shadow một lần, sau câu đó, đúng câu cô vừa nói với Fleur:
 
 Narron, rồi Saskia: `There's one bag just inside the door. It's Lotte's.`
 
-`A friend is coming over. What's by your front door? Tell them one thing.`
+`A friend is coming over. What's by your kitchen door? Tell them one thing.`
 
 Rồi bốn ý, không gloss, không dừng, không `[clear]`:
 
