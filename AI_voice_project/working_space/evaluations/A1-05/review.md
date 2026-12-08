@@ -1,188 +1,94 @@
-# Review A1-05 — Góc nghe lần đầu
+# A1-05 — Review từ góc nghe lần đầu
 
-Kịch bản nghe: `AI_voice_project/working_space/dialogue/episodes/A1-05.txt`.
+Ở bàn trong cửa hàng của mình, Linnea phải sửa những từ chỉ chỗ còn sai trên tờ chỉ đường cho mẹ, Aino, để bà biết xuống xe ở đâu và đi bộ tới cửa hàng. Aino bắt đầu ở chỗ đợi xe; đến cuối cuộc gọi, điều cuối cùng ta biết là bà đã thấy khách sạn từ trên xe, chưa phải đã xuống xe hay tới cửa hàng.
 
----
+1. **Ai phải làm?** Linnea sửa tờ giấy; Narron nghe và soát cùng cô. Aino là người dùng nó để đi, không phải người được giao sửa nó lúc mở cảnh.
+2. **Ai nhờ?** Chính Linnea mời Narron: “I asked you here because last time I didn't read the paper out loud. … Today I want you to hear every line before Aino walks.” (d. 4). “I want you to hear every line” là lời nhờ thật, không chỉ là lời mời luyện nói.
+3. **Lý do còn đứng vững không?** Có với việc soát giấy: Linnea biết đáp án (d. 14), nhưng viết vội và muốn người thứ hai nghe lỗi; cửa hàng là đích cô biết, còn Aino đang chờ xe ở nơi khác. Không đứng vững khi việc đó biến thành bắt Aino tự đi để *nói các câu* (d. 46, 48). Giấy là để mẹ đến nơi; cảnh không cho thấy Aino nhờ luyện nói hay tại sao phải từ chối một người có thể ra đón chỉ vì bà sẽ không đọc lại bài.
 
-## Hành động trung tâm
+Kịch bản nghe: `working_space/dialogue/episodes/A1-05.txt`. Số dòng bên dưới theo bản hiện tại.
 
-Lượt đầu tiên nói có gì sai, dòng 3:
+## Việc gì sai, và nó còn là cùng một việc không?
 
-> Narron: "Her mother, Aino, needs this paper before the bus. The small words on it are still wrong."
+- **D. 3 — Narron, lần đầu:** “We are at the table in her shop. … Her mother, Aino, needs this paper before the bus. The small words on it are still wrong.”
+- **D. 4, 6, 8 — Linnea:** “The wrong word stays, and I don't hear it.” / “If a small word is wrong, she gets off at the wrong place, and she does not find this shop.” / “Last time, the hotel directions were wrong. She was on a different street for a long time.”
+- **D. 12–16 — Linnea:** “I write the small words too fast. … So you hear the line before my hand writes it.” **Narron:** “I hear the old line. The hotel is in the left.” **Linnea:** “No, not in. It's on. The hotel is on the left. I know the right words. I just haven't written them on the paper yet.” **Narron:** “The hotel is on the left.” **Linnea:** “The hotel is on the left. That is how she knows her stop. … It can't help her if the stop is wrong.”
+- **D. 18, 22 — Linnea:** “If the paper says at the hotel, she stays on the bus and looks for a door. The bus does not stop there.” / “If I call him now, he hears the fear, and the paper is still wrong.”
+- **D. 28–31 — Narron:** “The old word is still in your writing.” **Linnea:** “I want to cross out the old word. Aino trusts a clean line. A messy line makes her ask a person, and she doesn't like to ask.” / “I've crossed out the old word. The paper says the hotel is on the left.”
+- **D. 33–37 — Linnea:** “I can write the street line with this pen. I want that line clean, not fast.” **Narron:** “What does the paper say about the shop?” **Linnea:** “That line has to be clean too. If the street is wrong, she looks for a different street.” / “When I write fast, my hand wants at for the street too. … I want the right word.”
+- **D. 47, 52, 54, 82 — Narron:** “I don't want a wrong word for her.” **Linnea:** “She stayed on the bus. She didn't get off. The bus had passed the hotel stop. … I want a better line. Look at the paper first.” / “The question is there if the paper is not enough. I don't want that long time again.” **Narron:** “She can find the shop, Linnea. The paper is right.”
 
-Bức tranh chỉ được một cái: **tờ giấy Linnea viết cho Aino, những từ nhỏ trên đó còn sai, phải xong trước khi xe buýt đến.** Hai người đang ngồi ở bàn trong cửa hàng của Linnea.
+Khách sạn bên trái và tên phố là hai dòng trên cùng tờ chỉ đường. Chỗ đổi mục tiêu xảy ra khi Narron đề nghị giúp bằng cách đi đón:
 
-Các lượt sau nói lại cùng tờ giấy đó:
+> Narron (d. 45): “I can meet her at the bus stop.”
+>
+> Linnea (d. 46, 48): “If you meet her there, she doesn't say the lines.” / “If you walk it for her, she doesn't say the lines. I want her to say them.”
 
-> Linnea: "The wrong word stays, and I don't hear it." (dòng 4)
-> Linnea: "If a small word is wrong, she gets off at the wrong place, and she does not find this shop." (dòng 6)
-> Linnea: "Last time, the hotel directions were wrong." (dòng 8)
-> Narron: "I hear the old paper. The hotel is in the left."
-> Linnea: "No, not in. It's on. The hotel is on the left. I know the right words. I just haven't written them on the paper yet." (dòng 13–14)
-> Narron: "The old word is still in your writing." (dòng 26)
-> Linnea: "I want the old word off." (dòng 27)
-> Linnea: "The old word is off. The paper says the hotel is on the left." (dòng 29)
-> Linnea: "When I write fast, my hand wants at for the street too. ... The paper says on the High Street." (dòng 35, 37)
+**Gãy động cơ.** Linnea có thể muốn mẹ tự đi; lời thoại cần cho thấy đó là điều Aino muốn, hoặc rằng có người đón dự phòng. Thay lời từ chối ở d. 46, 48 bằng: **Linnea:** “Mum wants to try it on her own. Can you check the directions with me? If she calls and she's lost, we'll go meet her.” **Narron** (đáp ở d. 47): “All right. Read me the first line.” Mẹ tới nơi vẫn là mục tiêu, kể cả nếu bà cần giúp.
 
-"At" cho tên đường là từ nhỏ thứ hai trên cùng tờ giấy, cùng một việc: nghe cho đúng trước khi tay viết. Không có bức tranh thứ hai.
+## Lộ trình — gãy ở điểm xuống xe và chỗ rẽ
 
----
+Trước khi đi, Linnea và Narron ở bàn trong cửa hàng (d. 3); Aino đợi xe ở điểm lên, chưa tới khách sạn (d. 5–6). Helsinki là nhà của Aino và bố Linnea, nơi bố đang đợi trong bếp (d. 10, 19–24, 74–75), không phải một chặng được chỉ trên tờ giấy. Trường là nơi bọn trẻ ở lại tới tan học (d. 26–27, 83), không phải chỗ đón Aino.
 
-## Ba câu hỏi
+Các lượt giao việc cho từng chỗ, theo thứ tự nghe:
 
-**Ai phải làm?** Linnea. Tờ giấy là của cô, tay viết là của cô, mẹ cô đang đi theo tờ đó.
+- **D. 5–8 — Narron:** “Where is Aino now?” **Linnea:** “Aino is waiting for the bus. … She gets on at the bus stop. She is not at the hotel now. … When she sees the hotel on her left, she gets off at the bus stop. Then she walks to this shop.” / “She was on a different street for a long time.” Phố khác thuộc lần lạc trước.
+- **D. 13–18 — Narron:** “The hotel is in the left.” **Linnea, Narron, rồi Linnea:** “The hotel is on the left.” **Linnea:** “That is how she knows her stop.” **Narron:** “Does the line say where she gets off?” **Linnea:** “That line shows her the door. She gets off at the bus stop. The door tells her which stop. … The bus does not stop there.” Khách sạn/cửa là mốc nhìn; điểm xuống xe là chỗ khác. **D. 31 — Linnea** xác nhận trên giấy: “The paper says the hotel is on the left.”
+- **D. 34–40 — Narron:** “What does the paper say about the shop?” **Linnea:** “Our shop is on the High Street. … If the street is wrong, she looks for a different street.” / “At is for a particular point, like the bus stop. On is for the street.” **Narron:** “Our shop is on the High Street. … Aino gets on at the bus stop.” / “For this street line, the word is on.”
+- **D. 41–48 — Narron:** “Okay, the end of the street.” **Linnea:** “Go to the end of the street and turn right. The supermarket is that way. The other way, she doesn't see it.” / “The hotel, the end of the street, and the supermarket. That is the paper.” **Narron:** “I can meet her at the bus stop.” **Linnea:** “I stay here. She walks. I meet her when I see the scarf.” **Narron:** “I stay with you. I don't go to the bus stop.” **Linnea:** “If you walk it for her, she doesn't say the lines.” Điểm đón trong lời đề nghị là điểm **xuống**; không ai ở cửa hàng thực hiện chuyến đi đó.
+- **D. 49–56 — Narron:** “What if she can't find the supermarket?” **Linnea:** “She can ask a person there. Where is the supermarket? … It's straight ahead. The supermarket is there, and the shop is there. The shop is not a different walk.” / “The bus had passed the hotel stop.” (lần trước) **Narron:** “When she gets here.” **Linnea:** “When she comes in, the red scarf tells me she is here. … Come and sit at the table.” Bàn nằm sau cửa vào, là chỗ ngồi, không phải mốc ngoài đường. **D. 58–59 — Narron** nhắc lại: “Come and sit at the table.” / “We don't say Come and sit on the table.”
+- **D. 61–69 — Linnea:** “She's on the bus now.” / “She has a seat. The paper is in her hand.” **Narron:** “Can she see the hotel?” **Linnea:** “Look out now, Aino. The hotel is coming up on your left. You can see the door for a short time. If you look too late, the bus goes past the stop.” / “Get off at the bus stop when you see it. … She can see the door.” **Narron:** “What does she call the stop?” **Linnea:** “The bus stop. Not the hotel door.” Xe vẫn là vị trí hiện tại; lệnh xuống xe chưa phải một lần xuống được kể lại.
+- **D. 71–75 — Linnea:** “Go to the end of the street and turn right. She says it after me. She doesn't add a street.” **Narron:** “Does she ask a person?” **Linnea:** “She doesn't ask a person. It's straight ahead. She can't see the shop yet. The shop comes after that line. Our shop is on the High Street.” / “She is on the bus. She is not at this table yet.” Câu hỏi d. 72 thuộc chặng đi bộ, trong khi Aino đang đọc trước chặng đó. “Can’t see the shop yet” và “comes after that line” cũng làm người nghe tưởng cô đang thử nhìn tìm ngay lúc này.
+- **D. 77, 79–83 — Linnea:** “Today is the walk. Tomorrow there is no bus.” / “The walk is still today.” **Narron:** “Does she need the driver?” **Linnea:** “She can see the hotel on the left, so she doesn't need to ask him.” **Narron:** “She can find the shop, Linnea.” **Linnea:** “When she comes in, I see the red scarf, and I meet her. … I call my father when she sits with me.” Hẹn ngày mai không phải chặng mới; cảnh hôm nay vẫn chưa kể điểm dừng thật. D. 85–88 chỉ nhắc lại các câu về Helsinki, High Street và cái bàn để luyện; không đưa Aino tới đó. D. 92 nhắc “your door” như câu tổng kết, không phải thông báo đã tới cửa.
 
-**Ai nhờ, hay điều gì khiến việc đó là của họ?** Linnea mời Narron. Dòng 4: lần trước cô không đọc to, từ sai ở lại vì cô không nghe thấy. Dòng 12: cô viết nhanh, cô muốn Narron nghe từng dòng trước khi tay viết xuống giấy. Aino cần tờ giấy trước khi xe đến.
+**Hai chỗ phải đoán.** Thấy cửa khách sạn là nhìn thấy mốc, nhưng điểm dừng nằm trước, ngay cạnh hay sau cửa? “When you see it” còn có thể chỉ cửa, khách sạn hoặc điểm dừng. Phân biệt tên hai vật chưa đủ để chọn chỗ xuống. Tiếp đó, tên phố duy nhất là High Street. Nếu “the street” là High Street thì lệnh rẽ phải nghe như rẽ ra khỏi con phố được cho là có cửa hàng. Nếu là phố khác, cảnh chưa chỉ phố nào. “There” không cho biết cửa hàng là siêu thị, nằm bên cạnh hay phải đi thêm. Có thể vẽ một bản đồ hợp lý từ các câu ấy, nhưng người nghe phải tự vẽ phần quan trọng nhất.
 
-**Lý do đó có còn vững khi nhìn lại ai sở hữu cái gì, ai đã có thể làm rồi, và nó xảy ra ở đâu không?** Vững. Linnea biết từ đúng — cô nói vậy ở dòng 14 — nên Narron không có mặt để biết hộ cô. Narron có mặt vì cô không nghe thấy chữ của mình. Aino đang đứng ở điểm xe buýt, không sửa được tờ giấy. Người cha ở Helsinki. Bọn trẻ ở trường. Việc xảy ra tại bàn trong cửa hàng, trước khi xe đến.
+**Các lượt thay tối thiểu để thành một đường:** giữ điểm lên xe ban đầu; chọn điểm xuống kế tiếp ngay sau khách sạn, trên phố có khách sạn; rẽ vào High Street; cửa hàng cạnh siêu thị; vào cửa hàng rồi ngồi ở bàn.
 
----
+- **D. 6/18 — Linnea:** “When you see the hotel on your left, get off at the next stop. It's just past the hotel.” **D. 65–69, ngay khi thấy mốc — Linnea:** “That's the hotel door on your left. Get off at the next stop, just past the hotel.” Nếu chưa chắc đúng điểm, giữ tài xế làm người hỏi ngay ở đây: **Narron:** “Does she need to ask the driver?” **Linnea:** “No, she can see the stop just past the hotel.” Sau đó mới đọc trước đoạn đi bộ.
+- **D. 42/44 — Linnea:** “When you get off, walk the same way the bus was going. At the end of that street, turn right onto the High Street. The supermarket is straight ahead. Our shop is right next to it.” Ba chỉ dẫn là **xuống**, **rẽ**, **tìm cửa hàng**; không cần thêm một lượt đếm rồi lại kể thành ba danh từ.
+- **D. 49–50 — Narron:** “What if she can't find the supermarket after she turns?” **Linnea:** “She can ask someone where it is. Our shop is right next to it.” **D. 70–73, khi Aino còn trên xe — Narron:** “What does she do after she gets off?” **Linnea:** “She turns right onto the High Street at the end of that street. Our shop is right next to the supermarket.” Để câu này nhắc lại đúng quan hệ đã nêu, không hỏi bà đã hỏi người đi đường chưa.
+- **D. 82–83:** Nếu muốn kết bằng việc chỉ đường đã giúp mẹ tới nơi, cắt sang sau chặng đi bộ. **Narron:** “Is that her at the door?” **Linnea:** “Yes, that's her red scarf. Come and sit at the table, Mum. I'll call Dad.” Nếu giữ kết trên xe, chỉ chốt việc đã xảy ra: **Narron:** “She's found her stop.” Đừng gọi đó là bằng chứng bà đã tìm được cửa hàng.
 
-## Lộ trình
+## Đồng hồ và tờ giấy
 
-Trước khi ai di chuyển, dòng 6 đặt Aino ở điểm xe buýt, chưa ở khách sạn. Xe sắp đến. Linnea và Narron đang ở bàn trong cửa hàng.
+Thứ tự lớn có thể xảy ra: lần trước xe đã qua điểm dừng khi Aino nói chuyện với tài xế (d. 52); hôm nay Aino đợi rồi lên xe (d. 6, 61), thấy khách sạn sau khi được nhắc nhìn (d. 65–67); bọn trẻ tan học sau giờ xe đến (d. 27); cuộc gọi cho bố được để sau lúc gặp mẹ (d. 75, 83). D. 71 đọc lại câu rẽ, không kể Aino đã rẽ. Trình tự này không làm rõ bản đồ.
 
-Các lượt giao việc cho từng chỗ:
+**Gãy nối cảnh:** “Her mother, Aino, needs this paper before the bus” (d. 3) → “I've crossed out the old word” (d. 31, tại cửa hàng) → “The paper is in her hand” (d. 63, trên xe). Không có lượt trao giấy, gửi bản sửa, hay nói họ có hai bản. Người nghe không biết bà đang theo bản nào; ở cao trào bà còn lặp theo Linnea (d. 67, 69, 71, 73), nên câu “The line is enough” (d. 81) chưa cho biết bà tự đọc được điều gì. Giữ tờ giấy thật bằng một cầu nối ngắn: **Narron (d. 3):** “Aino took the first copy and a pen. Linnea has a copy here.” **Linnea (d. 4):** “Can you check mine with me? I've asked Mum to call when she's on the bus.” **Linnea (ngay sau d. 63, trước khi thấy khách sạn):** “Cross out ‘in’ and write ‘on’, Mum.” Tới lúc khách sạn xuất hiện, cho Aino đọc dòng đã sửa rồi nhìn sang trái; đừng chỉ cho bà lặp lại lời Linnea.
 
-> Linnea: "She gets on at the bus stop. She is not at the hotel now. ... The hotel is how she knows her stop. When the hotel is on the left, she gets off at the hotel. Then she walks to this shop." (dòng 6)
-> Linnea: "The hotel is on the left. That is how she knows her stop. The walk starts there." (dòng 16)
-> Linnea: "Our shop is on the High Street. ... If the street is wrong, she looks for a different street." (dòng 33)
-> Linnea: "Go to the end of the street and turn right. The supermarket is that way. The other way, she doesn't see it." (dòng 42)
-> Linnea: "The hotel, the end of the street, and the supermarket. That is the paper." (dòng 44)
-> Linnea: "The supermarket is there, and the shop is there. The shop is not a different walk." (dòng 50)
-> Linnea: "The shop comes after that line. Our shop is on the High Street." (dòng 72)
+## Lời thoại — sửa sau khi chốt việc và đường
 
-Điểm lên xe là điểm dừng đầu tiên. Khách sạn là cái Aino nhìn từ trên xe, là chỗ cô xuống, và là chỗ bước đi bộ bắt đầu. Ba việc đó đứng cùng nhau: hết chặng xe, bắt đầu bước đi. Dòng 45–48 giữ khách sạn đúng vai đó — Narron xin ra đón, Linnea từ chối, Aino tự đi, hai người gặp nhau khi khăn đỏ vào cửa hàng.
+- **D. 1–3:** Narron nói “the way Linnea has to say it on the paper for her mother” và “Welcome back to Narron podcast”; câu đầu lẫn nói với viết, câu sau thiếu *the* nếu *Narron* là tên podcast. “A shop, you know, a place where people buy things” chen đúng lúc giới thiệu rắc rối; định nghĩa *hotel* (d. 6) và *street* (d. 35) cũng ngắt giữa hai vế chỉ đường. **Narron:** “Welcome back to the Narron podcast. Today Linnea's writing directions for her mum. Let's see how she tells her where to get off.” Để tên các chỗ nằm trong câu chỉ đường ở trên.
+- **D. 4, 11–13:** “The wrong word stays, and I don't hear it” nghe như đang kể tiếp lần trước bằng hiện tại; “That quiet is hard”, “I like how they sound, so I don't look at the paper”, “before my hand writes it” và “I hear the old line” nói vòng quanh việc hai người sắp làm. **Linnea:** “Last time I didn't read it out loud, so I missed a word. When I'm nervous, I write too fast.” **Narron:** “Let's read what's on the paper now. You wrote, ‘The hotel is in the left.’” Giữ nguyên lỗi *in the left* trong vai trích chữ cũ.
+- **D. 8, 10, 19–22:** “She has a red scarf, and I know that scarf, and it did not help” chưa cho biết khăn đáng ra giúp ai; “That is the worst line. … I could hear his kitchen … I don't want to give him that quiet again” nói về lời thoại thay vì chuyện xảy ra. “Is he still in that kitchen?” nối thẳng căn bếp *lần trước* sang hiện tại; “A book is open there. He doesn't read it. He holds the phone” kể như Linnea nhìn thấy bố lúc này. “Helsinki. Their home is there” lặp điều Linnea sắp nói; “he hears the fear” gọi tên cảm xúc thay điều cô muốn báo. **Linnea:** “I know her red scarf, but I couldn't see her from here.” / “I said, ‘I don't know.’ Dad went quiet.” **Narron:** “Is your dad waiting for news?” **Linnea:** “Yes. They live in Helsinki. I want to call him when Mum gets here.” Cuốn sách ở d. 29 và 56 không cần nối lại nếu không làm gì trong cảnh gặp.
+- **D. 26–30, 33:** “Okay, the children” đổi đề tài bằng nhãn; “The paper does this walk, not the children” cho tờ giấy làm việc của người. “The old word is still in your writing” dẫn tới “The books are on the desk” thay vì động tác sửa; “I want that line clean, not fast” đối lập hai thứ khác nhau. **Narron:** “Could the children meet her?” **Linnea:** “No, they'll still be at school.” **Narron:** “Can you change that word and read it back?” **Linnea:** “Yes. I'll cross it out so Mum can read the line at a glance.” / “I'll take my time with the street name.”
+- **D. 36–38, 42–44:** “And if a person points” và “A person can point” không nói ai đang cần chỉ; “my hand wants at”, “My hand wants a long list” và “Three lines. She can hold three lines” biến lỗi và trí nhớ thành lời kể về bàn tay. **Narron:** “What will you write for the shop?” **Linnea:** “I nearly wrote ‘at’. It's ‘on the High Street’.” Khi nói về độ dài: **Narron:** “Will she have time to read all that on the bus?” **Linnea:** “I'll keep it to three lines so she can find the next one quickly.”
+- **D. 50–54:** “She can ask a person there. Where is the supermarket?” chèn câu mẫu trần vào lời trả lời; dùng câu hỏi đáp dự phòng ở phần lộ trình. “I don't want that long time again. The clean paper is kinder than my anger” không chỉ ra điều Aino nên làm. **Linnea:** “Last time, by the time she asked the driver, the bus had already passed her stop. If she's not sure this time, she can ask him before the bus gets there.” *Had passed* của bản hiện tại không sai.
+- **D. 55–60, 65, 68–73:** “When she gets here” rồi “Come and sit at the table” là chuyển sang câu mẫu, chưa phải lời mời người đang có mặt; để lời mời tới lúc Aino vào hoặc để Narron hỏi **“What will you say when she comes in?”** “Okay, the phone” đọc nhãn cảnh; cho Linnea mở luôn: **“That's Mum calling.”** “Look out now, Aino” dễ nghe thành báo nguy; **Linnea:** “Look out the window now, Mum.” “What does she call the stop?”, “She repeats the bus stop after me” và “The turn is still in her hand” kiểm tra đọc lại, không kiểm tra bà đã nhận đúng mốc. **Narron:** “Can she see where to get off?” / “What's the next line?” Thay “She doesn't add a street. … They fit in her hand” và “The fear is smaller. I can hear it get smaller” bằng việc nghe được: **Linnea:** “She's found the next line. ‘High Street,’ she says. She sounds calmer now.”
+- **D. 76–82, 92:** “And tomorrow”, “A yes”, “Today the paper does the work” cắt ngang lúc cần biết bà có xuống đúng trạm không; “The paper stays up. I say nothing angry. The line is enough” không trả lời thêm sau khi đã thấy mốc. Dời câu hỏi tài xế lên ngay trước điểm dừng như trên. Nếu giữ lời hẹn, để **Linnea** nói sau khi mẹ tới: “Shall we have dinner tomorrow, Mum?” “One small word in the right place can bring someone to your door” là câu châm ngôn hiểu được; vấn đề là sau lời mời đăng ký và khi chưa nghe Aino tới, nó gợi một kết quả tập chưa cho thấy. Nếu đã thêm cảnh gặp, **Narron:** “Aino found the right stop and made it to Linnea's shop.” Đặt trước lời mời đăng ký.
 
-**Chỗ gãy là con phố.**
+## Ý nghĩa, bài học và nhịp
 
-Tờ giấy nói cửa hàng nằm trên High Street. Cùng tờ giấy bảo đi đến cuối "the street" rồi rẽ phải, siêu thị ở phía đó, phía kia không thấy. Dòng 50 nói siêu thị và cửa hàng là một chỗ, không phải một quãng đi khác. High Street là tên đường duy nhất được gọi. Thính giả nghe "the street" là High Street.
+**Có ý nghĩa:** Linnea không muốn lại phải nói với cả nhà rằng mình không biết mẹ ở đâu. Nếu rút đoạn hồi tưởng, giữ đúng lời cô đã nói, “I don't know” (d. 10), và điều kiện “I call him when she sits with me. Not before.” (d. 22). Hai chỗ ấy đặt giá cho việc Aino đến được bàn. Nếu chỉ giữ một lần dùng khăn đỏ, để nó giúp Linnea nhận ra mẹ **ở cửa**, như d. 46, 56, 83 dự định; các lần nhấn rằng khăn không giúp tìm đường không cần lặp.
 
-Một con phố không làm được cả hai việc. Cửa hàng không thể vừa nằm trên phố đó, vừa chỉ hiện ra sau khi đã rẽ khỏi phố đó. Dòng 72 nói thêm cửa hàng "comes after" dòng siêu thị, trong khi dòng 50 nói cửa hàng không phải một quãng đi khác. Cửa hàng vừa là điểm cuối, vừa là một bước sau điểm cuối.
+**Điều tai mang về:** Trong cảnh này, *in Helsinki* nói thành phố họ sống; *on the High Street* nói phố có cửa hàng; *at the bus stop* nói chỗ lên/xuống xe; *at the table* nói chỗ ngồi. *On the left* nói phía nhìn thấy khách sạn. Đó là các cách dùng thật. D. 24 không nói *in* chỉ dành cho thành phố; d. 39–40 giới hạn lời giải thích *on* vào câu về phố, nên hai đoạn không tự loại *in the kitchen* hay *on the left*. D. 37 “On is for the street” thì đứng riêng nghe như luật rộng hơn; **Linnea:** “For our shop, it's ‘on the High Street’.” D. 58–59: nếu giữ đối chiếu, **Narron:** “Aino will sit at the table, in a chair, not on top of it.” *On the table* là tư thế khác, không phải câu tiếng Anh luôn sai.
 
-Cuộc gọi không gãy theo giờ. Dòng 62 cô đang trên xe. Dòng 65 chưa thấy khách sạn. Dòng 68 thấy cửa. Dòng 74 vẫn trên xe, chưa tới bàn. Dòng 83 thấy khách sạn bên trái nên không cần hỏi tài xế. Các dòng đi bộ trong cuộc gọi là cô đọc tờ giấy, chưa bước. Lộ trình gãy ở tấm bản đồ, không gãy ở chỗ cuộc gọi chưa cho cô xuống xe.
+**Chưa đọng hết:** Lần trước có một hành động thật — Aino ở lại trên xe và lỡ trạm — nhưng chưa nghe bà đã đọc chữ nào và hiểu nó thành chỉ dẫn gì. Không nên quy việc xe chạy quá trạm cho *in* hay *at* khi lời kể không cho thấy mối liên hệ. D. 18 suy từ “at the hotel” ra “she stays on the bus and looks for a door”; cách nói đó có thể chỉ khu vực khách sạn, không bắt người ta tìm cửa. D. 35–37 cũng đổi từ *giới từ sai* sang *tên phố sai*: cùng tên High Street nhưng viết *at* không tự đưa Aino sang phố khác. Để **Linnea** nói đúng điều mẹ còn cần: “Mum can see the hotel, but that doesn't tell her where the bus stops. I'll write ‘Get off at the next stop’.” Rồi cho nghe bà dùng câu ấy để nhận đúng trạm, thay vì chỉ nhắc lại *the bus stop*.
 
-Một đường, cùng giọng:
+**Nhịp:** D. 23, 38, 57 (“Hey, Listener. … We go back”) và d. 84–89 ngắt mạch để học viên nhắc theo. Thay một lần ngắt bằng câu hỏi có việc phải làm: **Narron:** “Aino can see the hotel. What would you tell her to do next?” Chừa nhịp cho người nghe trả lời. Câu ở bàn có thể được nghe lần đầu như lời mời thật khi Aino đến. Như vậy phần dạy bám vào quyết định của người đang đi, không đòi thêm một quy tắc ngoài cảnh.
 
-> Linnea: [steady] She gets on at the bus stop. She is not at the hotel. When the hotel is on the left, she gets off. The walk starts there, on the street by the hotel. That street is not the High Street. She goes to the end of it and turns right. The turn puts her on the High Street. The shop is straight ahead. The supermarket is the shop.
-> Linnea: [steady] Three lines. The hotel, so she gets off. The street by the hotel, so she turns onto the High Street. The shop, straight ahead, on the High Street. That is the paper.
+## So với review trước
 
-Dòng 33, 42, 44, 50 và 72 viết lại theo ba dòng đó. Trong cuộc gọi cô vẫn trên xe, vẫn đọc, chưa bước.
+- Đã hết đoạn giai thoại “One time, I say…”; d. 52 dùng “had passed” đúng để nói xe đã qua trạm. “I want to cross out” và “I've crossed out” thay được “I want the old word off / The old word is off”; “Look out now” đã có mốc thời gian cụ thể hơn “Don't be late”, dù còn dễ nghe nhầm là lời báo nguy.
+- Bản này không còn trực tiếp bảo xuống **ở khách sạn**. Nó tách “the bus stop” khỏi “the hotel door”, nhưng đưa ra một vấn đề cụ thể hơn: người nghe nhận ra hai vật mà không biết vị trí của vật này so với vật kia. D. 42, 50, 73 vẫn bỏ ngỏ phố xuất phát và cửa hàng nằm đâu so với siêu thị.
+- “For this street line” đã làm hẹp lời giải thích ở d. 40. Vẫn còn câu hỏi mẫu đứng riêng ở d. 50, sách chen vào lượt sửa chữ ở d. 29, “The turn is still in her hand”, và câu về tài xế bị đặt sau lời hẹn ngày mai. Việc tờ giấy đã sửa tại cửa hàng rồi xuất hiện trong tay Aino là một lỗ nối riêng của bản đang nghe; review trước không kiểm tra đường đi của tờ giấy.
 
----
+## Điểm và thứ tự sửa
 
-## Lời thoại
+- Ý nghĩa: **7/10** — Có lý do để lo cho Aino; cái kết chưa cho nghe nỗi lo được giải quyết.
+- Logic: **3/10** — Biết đích nhưng chưa chọn được trạm và chỗ rẽ; thiếu cả cầu nối của tờ giấy và lý do đặt việc đọc câu trên việc đón mẹ.
+- Lời thoại tự nhiên: **5/10** — Hai người có chuyện thật để nói, nhưng thường đọc nhãn cảnh, giải thích ẩn dụ hoặc kiểm tra lời mẫu ngay lúc cần hành động.
+- Bài học đọng lại: **6/10** — Nhắc được các cụm vị trí; chưa nghe đủ chữ nào làm Aino quyết định xuống ở đâu.
+- Nhịp: **5/10** — Cuộc gọi có sức kéo, rồi đứng lại để đọc ba dòng và nói chuyện ngày mai trước khi xử lý xong điểm xuống.
 
-**Gãy thì — thính giả nghe một việc đã xảy ra mà động từ đang ở thì hiện tại:**
-
-> Narron: "One time, I say the shop is at the street. My friend hears at, so he waits at one door. ... He still waits at the wrong door." (dòng 36)
-
-Việc đó là một lần đã qua. "I still feel bad" được giữ ở thì hiện tại.
-
-> Narron: [soft] One time, I said the shop is at the street. My friend heard at, so he waited at one door. The shop is on the street, not at one door. He is kind. He still waited at the wrong door. I still feel bad. I don't want that word for Aino.
-
-> Linnea: "Last time, on the bus, she talked to the driver. She stayed on the bus. She didn't get off. The bus has passed the hotel stop." (dòng 52)
-
-"Last time" đi với "has passed". Xe hôm đó đã qua điểm dừng rồi.
-
-> Linnea: [serious] Last time, on the bus, she talked to the driver. She stayed on the bus. She didn't get off. The bus passed the hotel stop.
-
-**Câu mẫu đứng thay cho câu trả lời:**
-
-> Linnea: "She can ask a person there. Where is the supermarket?" (dòng 50)
-
-Narron đã hỏi cô sẽ làm gì nếu không thấy siêu thị. Câu hỏi mẫu trần làm Linnea đọc bài, không phải nói với Narron.
-
-> Linnea: [steady] She can ask a person there where the shop is. The paper says straight ahead, so she doesn't have to. The supermarket is the shop.
-
-**Dòng 27 — trả lời lệch câu vừa nghe:**
-
-Narron vừa nói từ cũ còn trên giấy. Linnea nói về sách trước, rồi mới tới "I want the old word off." Sách có một việc: sau quãng đi, Aino đặt tờ giấy xuống và cầm một cuốn, cùng loại với cuốn trong bếp người cha. Việc đó để sau câu nói về từ cũ.
-
-> Linnea: [serious] Yes. I want the old word off first. Aino trusts a clean line. The books stay on the desk. After the walk, she can put this paper down and hold one — the same kind he has in his kitchen.
-
-**Hai câu thính giả không đặt được vào ai, vào lúc này:**
-
-> Linnea: "Don't be late, Aino." (dòng 65)
-
-Aino đã trên xe. "Late" không có mốc. Câu sau mới nói cửa khách sạn chỉ hiện một lúc.
-
-> Linnea: [steady] Look now, Aino. The bus is moving. You can see the hotel door for a short time only. If you look too late, the bus goes past it.
-
-> Narron: "The turn is still in her hand." (dòng 69)
-
-"The turn" không phải vật trong tay. Tay cô đang cầm tờ giấy.
-
-> Narron: [soft] The next line is still on the paper.
-
-**Dòng 82 — câu kiểm tra xen vào sau bữa tối ngày mai.** Người ngồi cạnh trong lúc mẹ còn trên xe có thể hỏi tài xế một lần, ngay lúc dòng 68, khi cô vừa thấy cửa. Để câu đó sau "Please come to dinner tomorrow" thì nhịp cuộc gọi bị kéo ra rồi bị kéo vào như một mục trong danh sách.
-
-> Narron: [gentle] And the driver?
-> Linnea: [steady] She looks at the paper first. She can see the hotel on the left, so she doesn't need to ask him.
-
-**Dòng cuối, thính giả không đặt được vào ai:**
-
-> Narron: "One small word in the right place can bring someone to your door." (dòng 90)
-
-"Someone" và "your door" không phải Aino và cửa hàng. Câu đứng sau lời mời subscribe. Thính giả không biết cánh cửa là của ai, và Aino chưa tới.
-
-> Narron: [steady] One small word in the right place can bring Aino to Linnea's door.
-
-**Những dòng đã có chỗ, giữ:**
-
-> Linnea: "She has a red scarf, and I know that scarf, and it did not help. I can't see her from this table. The children came back from school, and they saw my face." (dòng 8)
-> Linnea: "I said I don't know. That is the worst line. ... I could hear his kitchen, and it was quiet too." (dòng 10)
-> Linnea: "I call him when she sits with me. Not before." (dòng 20)
-> Linnea: "If you walk it for her, she doesn't say the lines. I want her to say them." (dòng 48)
-> Linnea: "I hear her breathe. She can see the door. She repeats the words after me. The fear is still in her voice, and the side is right." (dòng 68)
-
-Khăn đỏ có một việc: Linnea nhận ra Aino khi cô bước vào. Khăn không dẫn đường. Bếp Helsinki là lý do cô không gọi cha khi tờ giấy còn sai. Hai dòng đó nên ở lại.
-
----
-
-## Bài học
-
-Ba câu thính giả nhắc lại được sau một lần nghe:
-
-- They live in Helsinki.
-- Our shop is on the High Street.
-- Come and sit at the table.
-
-Luật tai họ mang về: *In với tên thành phố. On với tên đường. At với một điểm — chỗ dừng, hoặc cái bàn.*
-
-Luật đó va vào câu mà câu chuyện dùng như câu đúng. Câu cứu Aino trên xe là "The hotel is on the left." Đoạn dạy về *on* nói "On means the shop is on that street." Câu được giải thích là tên đường. Câu khiến cô xuống xe là phía bên trái. Dòng 18 đã nói "he is in the kitchen" như một câu đúng. Đoạn dạy sau đó bảo *in* đi với tên thành phố. Thính giả nghe *in* là của Helsinki thì "in the kitchen" thành câu phạm luật.
-
-Ba câu cuối tập đọc được. Cách dùng mà tập chứng minh — từ sai làm cô xuống nhầm chỗ — không nằm trong luật họ nhắc lại. Bài học chưa đáp xuống hết.
-
----
-
-## Điều có nghĩa không?
-
-Có. Lần trước Aino lạc sang phố khác và khóc. Bọn trẻ nhìn thấy mặt Linnea. Người cha im trong bếp Helsinki, và cô không gọi cho đến khi Aino ngồi cùng cô. Khăn đỏ nhìn được từ bàn, và không giúp được mẹ trên phố. Một từ nhỏ có lý do để sửa. Trọng lượng nằm ở bếp và ở câu "Not before." Câu cuối về "your door" không mang được trọng lượng đó, vì thính giả không biết cửa của ai.
-
----
-
-## Điểm
-
-| Hạng mục | Điểm |
-|---|---|
-| Ý nghĩa | 8 |
-| Logic | 4 |
-| Lời thoại tự nhiên | 6 |
-| Bài học đọng lại | 5 |
-| Nhịp | 6 |
-| **Tổng** | **4** |
-
-**Tổng là 4, theo lối gãy.** Hành động là một bức tranh, lý do mời Narron đứng vững, bếp và khăn đỏ có trọng lượng. Logic ở 4 vì con phố vừa là chỗ cửa hàng nằm trên, vừa là chỗ phải rẽ khỏi để tới cửa hàng. Tổng nằm ở lỗi đó.
-
-**Điều sẽ đẩy tổng lên 6:** một đường đi — phố cạnh khách sạn là phố cô đi đến cuối rồi rẽ, High Street là phố cô rẽ vào, siêu thị và cửa hàng là một điểm cuối trên High Street. Trong cuộc gọi cô vẫn trên xe. Khi đường đó là một đường, các câu thì sai và câu cuối chưa đặt được người vẫn giữ tổng quanh 6. Muốn lên nữa, luật *on* và *in* mà tai mang về phải là cách dùng câu chuyện đã chứng minh, gồm "on the left," và "in the kitchen" không thành câu phạm luật.
-
----
-
-## Sửa trước tiên
-
-1. **Lộ trình — gãy câu chuyện.** Dòng 6, 33, 42, 44, 50, 72: phố cạnh khách sạn và High Street là hai phố. Cô xuống ở khách sạn, đi hết phố đó, rẽ vào High Street, cửa hàng và siêu thị là một chỗ thẳng phía trước. Cuộc gọi giữ cô trên xe.
-2. **Bài học.** Câu cô đọc trên xe là "The hotel is on the left." Luật *on* đang giải thích tên đường. Luật *in* đang biến "in the kitchen" thành câu sai.
-3. **Lời thoại — làm câu cứng, chưa gãy câu chuyện.** Dòng 36 và 52 đưa về thì quá khứ. Dòng 50 bỏ câu mẫu "Where is the supermarket?" Dòng 27 nói từ cũ trước, sách để sau. Dòng 65 đổi "Don't be late." Dòng 69 đổi "The turn is still in her hand." Dòng 90 gọi tên Aino và cửa Linnea.
-
-Giữ bếp Helsinki, khăn đỏ, và "I call him when she sits with me. Not before."
+**Tổng: 4/10.** Đây là điểm cho một câu chuyện chỉ đường mà nghe một lần vẫn không đi theo được. Sửa trước (1) quan hệ cửa khách sạn–trạm và đường rẽ vào High Street, (2) ai cầm bản nào và vì sao Aino tự đi, rồi (3) để Aino dùng chỉ dẫn ở đúng thời điểm và cho nghe kết quả. Nếu ba việc đó rõ, tổng có thể lên khoảng **6–7/10** dù chưa gọt hết các câu cứng.
