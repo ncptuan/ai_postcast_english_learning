@@ -1,133 +1,178 @@
 # A1-04 — nghe một lần
 
-Ngày: 07/12/2026. Chỉ nghe `working_space/dialogue/episodes/A1-04.txt`. Lượt này không mở bài học, scenario, hay spec.
+Chỉ nghe file nói. Không mở spec, scenario, guest sheet, hay rules.
 
-Việc người nghe chỉ được, ngay câu đầu của Saskia: ở cửa bếp, lần nào cô cũng cầm cái túi phía trước. Năm giờ nay cô muốn tay nằm trên bàn, không nằm trên túi. Bố tới cửa và cầm túi đó đi. Lần trước túi phía trước là túi xanh, trong không có giày. Giày Lotte cần, chiếc có lỗ, nằm trong túi đỏ phía sau. Lotte khóc. Bố không đọc thư. Ý đó có thật: một đứa em đang đợi đúng chiếc giày của mình, và người chị biết tay mình sẽ cầm nhầm.
+---
 
-Việc thì không còn một bức tranh. Câu mở bảo Saskia phải nói cái gì đang ở cửa. Câu của cô bảo cô phải giữ tay trên bàn. Giữa tập, túi xanh phải rời cửa. Cuối tập cô vừa đứng ở cửa với Fleur vừa để tay trên bàn. Không có người nào bước tới cửa và nhấc túi xanh lên ghế. Tay trên bàn chính là lý do đêm trước đôi giày nằm nguyên ở cửa.
+## Việc của tập
 
-## Ba câu trả lời, trên bức tranh đầu
+Lúc năm giờ, bố đến cửa bếp và lấy cái túi đứng trước. Lần trước cái đứng trước là túi xanh — không có giày Lotte cần. Hôm nay Saskia ngồi trong ghế, Fleur nghe một câu, cửa chỉ còn một túi đỏ. Bố lấy đúng túi. Lotte chạy.
 
-Bức tranh đầu là dòng 4. Tay Saskia, cái túi phía trước, cửa bếp, lúc năm giờ.
+Đó là bức tranh rõ từ đầu tập: ai (Saskia, tay cô), đồ gì (túi đứng trước), ở đâu (cửa bếp lúc năm giờ).
 
-Ai phải làm? Thoại giao cho Saskia hai việc khác nhau. Narron bảo cô phải nói cái gì đang ở cửa, trước khi bố cầm túi. Cô bảo cô phải ngồi yên, tay trên bàn. Người phải đưa đôi giày tới công viên thì chưa có. Bố chỉ cầm túi nào đứng trước. Fleur chưa có mặt. Lotte đang ở công viên.
+---
 
-Ai nhờ, hoặc vì sao việc đó là của họ? Lotte đã gọi vào bếp và xin chiếc giày có lỗ, nói hai lần. Việc đó thuộc về người hôm trước đã đưa túi xanh và đã nói «the blue bag». Người đó là Saskia. Không ai nhờ cô giữ tay trên bàn. Không ai nhờ Fleur bỏ túi đỏ vào tay bố. Cô muốn Fleur biết. Muốn chưa phải là được giao.
+## Câu đầu nói việc hỏng
 
-Lý do còn đứng không, khi đếm đồ của ai, ai làm được, và ở đâu? Không đứng. Túi xanh là của Bram. Giày là của Lotte, nằm trong túi đỏ. Bố cầm túi và không đọc. Saskia làm được việc cầm túi, cô làm mọi lần, nên cô không dám lại gần cửa. Narron vừa bước qua đúng cửa đó, nhìn thấy hai túi, và không được nhờ nhấc túi xanh. Fleur tối qua nhìn thấy túi đỏ và để nguyên cả đêm. Tay để trên bàn không đổi cái túi trong tay bố. Câu nói cũng không đổi: chính cô nói điều đó khi từ chối tờ giấy dán trên túi.
-
-## Chỗ gãy chuyện
-
-Những câu sau không cùng một bức tranh với dòng 4. Đây là lỗi làm gãy chuyện. Sửa chỗ này trước.
-
-Narron mở bằng một việc là nói:
-
-> Today you can say what is at a door, the way Saskia has to say it before her father takes a bag.
-
-Saskia nói một việc là tay:
+Thói quen, dòng 4:
 
 > At that door I take the first bag. I do that every time. At five I want my hands on this table, not on a bag.
 
-Lần trước, việc sai là cái túi cô đưa và câu cô nói:
+Bức tranh đầu — cụ thể, có thể chỉ được:
 
-> Last time, at this door, I put a blue bag in my father's hand. He did not ask. He took that bag to the park.
-> I said, the blue bag. I said it two times. She cried harder. Then I stopped. I still do not want that line. Lotte did not run. She cried.
-> They stayed at this door. I did not take them to the park. I was afraid of my hands.
-> The front bag was the one in my father's hand. The red bag stayed at this door.
-> I did not put the red bag in my father's hand.
-> I did not put that bag in her hand. She went to her bed. The shoes stayed at the door.
+> Last time, at this door, I put a blue bag in my dad's hand. He did not ask. He took that bag to the park.
 
-Hôm nay cô vẫn nhận mình là người cầm túi đầu, rồi giao việc cho Fleur bằng một câu Fleur chưa nghe:
+Các câu sau nuôi bức tranh đó:
 
-> Fleur does not take the first bag. I take the first bag. I want her to know the red bag before my father's hand takes a bag.
+> Lotte needed her shoes. There aren't any shoes in the blue bag.
 
-Bram để nguyên túi xanh ở cửa. Cô nói rõ vì sao túi đó nguy hiểm:
+> The shoe with the hole was in the red bag, at this door.
 
-> In my father's hand, the blue bag makes Lotte cry.
+> Both shoes were in the red bag. One has the hole. She needs both shoes to run. They stayed at this door. I did not take them to the park. I was afraid of my hands.
 
-Rồi cô khóa mình ở bàn, vì tới cửa là tay cô sẽ cầm túi:
+> The blue bag was in front. The red bag was behind it. The front bag was the one in my father's hand. The red bag stayed at this door.
 
-> If I go to the door, I take the first bag. It is close to five. I still have not seen that door. I know that about me.
+> He came back quiet.
 
-Cô từ chối tờ giấy dán, và câu này đúng với bố cô:
+Đến đây bức tranh vẫn một: hai túi ở cửa, bố đến, tay cô lấy cái đứng trước, cái đó là túi xanh, giày ở lại. "Sợ tay" gắn vào cảnh đó: hai túi, bố đến, tay cô lấy nhầm.
 
-> A note does not change the bag in my father's hand.
+---
 
-Narron nhìn cửa, xác nhận cả hai túi vẫn ở đó. Ngay sau đó hai người nói hai hướng:
+## Chỗ gãy — và tại sao nó gãy
 
-> Then the blue bag does not stay at the door. My father still takes the first bag. I do not put my hands on it.
-> The blue bag is still at the door. A note on the red bag does not move the blue bag. The blue bag stays at the door. I hear you.
-> Thank you. I stay at the table. The blue bag comes to this chair.
-> The blue bag is on this chair. Your father's name is in that bag. Fleur's line is on this chair. The red bag is at the door. One bag.
-> Good. I did not take a bag. At five the door has Lotte's bag. That is the bag for my father's hand.
+Đêm hôm đó:
 
-«Does not stay» và «stays» là hai bức tranh. «I hear you» đi với bức tranh thứ hai. Túi xanh rồi «comes» lên ghế, rồi «is» trên ghế, mà không có bàn tay nào rời bàn. «I did not take a bag» đúng với việc cô không cầm. Nó bỏ trống người đã cầm.
+> That night Fleur came to this kitchen. She saw the red bag still at this door. She did not bring it in. It stayed at the door all night.
 
-Cuối tập, người đưa túi lại đổi, và chỗ ngồi của cô cũng đổi:
+> Later that night Lotte came to this kitchen. She had no shoes on her feet. The red bag was still at this door. I did not put that bag in her hand. She went to her bed. The shoes stayed at the door.
 
-> Fleur puts the red bag in my father's hand. I do not touch a bag.
-> At the door with Fleur. I do not choose a bag. One bag is at the door. It is red. It is Lotte's. My hands stay on this table.
+Người nghe nghe câu đó và hỏi ngay: tại sao? Bố đã đi. Chỉ còn một túi ở cửa — túi đỏ, không có túi nào đứng trước nữa. Lotte đứng trong bếp, không giày. Saskia ngồi ở bàn, cách cửa vài bước. "Sợ tay" sinh ra từ cảnh hai túi và bố lấy cái đứng trước — đêm không có cảnh đó. Vậy cô không đưa túi cho Lotte vì lý do gì?
 
-Cả buổi cô chưa nhìn thấy cửa, vì tới cửa là cô cầm túi đầu. Năm giờ cô lại đứng ở cửa, và tay vẫn trên bàn. Chọn để cửa chỉ còn một túi đỏ là một lần chọn. «I do not choose» bỏ mất lần chọn đó.
+Tập không nói.
 
-Kế hoạch rõ hơn — thư trên ghế, một túi ở cửa, Fleur nghe một câu — xuất hiện sau khi bức tranh đầu đã vỡ. Kế hoạch đó không cứu việc. Câu «Lotte's bag is the red one» là câu luyện. Nó chưa phải lời nhờ người đang ở trong bếp.
+Và vì không nói, đêm trở thành một thất bại thứ hai, với một lý do khác. Bức tranh đầu là: tay cô lấy nhầm cái túi trước lúc năm giờ. Bức tranh đêm là: đôi giày bị bỏ ở cửa khi người cần chúng đứng ngay trong nhà. Hai bức tranh đó không phải một. Hành động trong tập chỉ giải bức tranh thứ nhất.
 
-Thứ tự trong ngày thì đứng được, và thứ tự đó không vá việc. Sáng Bram tới rồi đi. Lần trước là hôm khác: công viên, bố về im, đêm Fleur rồi Lotte, túi nằm ở cửa cả đêm. Chiều nay hai người ngồi bàn, gần năm giờ. Năm giờ bố và Fleur tới. Tối Bram về ăn cơm. Lotte chiều nay ở công viên. Đồng hồ không phải chỗ gãy.
+---
 
-Cách nói lại, cùng giọng hai người. Lời nhờ phải có ngay khi Narron vừa nhìn thấy hai túi, trước khi túi tự nhảy lên ghế:
+## Ba câu trả lời
 
-> Saskia: [serious] Then the blue bag does not stay at the door. My father still takes the first bag. I do not put my hands on it. You came in that door. Please put Bram's blue bag on this chair. It is his. He takes it after my father is gone. Not before. Lotte asked for the shoe with the hole. That shoe is in the red bag. I know my hands at that door.
-> Narron: [steady] I hear you. The blue bag does not stay at the door. I am putting it on this chair now. The red bag stays at the door. One bag at the door, and it is red.
-> Saskia: [relieved] Thank you. You took the blue bag. I did not. I stay in this chair.
+**Ai phải làm?** Saskia. Tay cô lấy nhầm túi. Cô nợ việc đó. Hôm nay cô trả: không tới cửa, nói một câu từ ghế, nhờ Narron dời túi xanh của Bram lên ghế.
 
-Cuối tập đi cùng một chỗ ngồi:
+**Ai nhờ?** Lotte. Cô gọi điện từ công viên, xin chiếc giày có lỗ, hai lần. Việc là của Lotte.
 
-> Narron: [gentle] Where are you at five?
-> Saskia: [steady] In this chair. Fleur is at the door with my father. I say one line from here. Lotte's bag is the red one. She puts that bag in his hand. My hands stay on this table. Please stay at this table until five.
+**Lý do có qua được không, khi đếm đồ của ai, ai làm được, ở đâu?** Lý do "sợ tay ở cửa" sống khi bố đến và có hai túi. Nó không phủ được đêm. Túi đỏ là của Lotte. Đêm đó Lotte đứng trong bếp. Fleur thấy túi. Saskia ở bàn. Không ai đưa túi. Tập không cho ta lý do nào đứng vững ở cảnh đó.
 
-Giữ đêm khóc, chiếc giày có lỗ, bố không đọc, Bram cười, và thư dành cho Fleur. Thư đó là lúc cô im. Nó đứng được sau khi túi xanh đã có người nhấc.
+Vì câu thứ ba gãy ở đêm, logic ở lại đó. Đồng hồ có thẳng cũng không cứu.
 
-## Chỗ chỉ làm câu cứng
+---
 
-Bốn chỗ sau không gãy chuyện. Sửa sau lời nhờ.
+## Con đường từ 4 lên 7 — một câu duy nhất
 
-Ba câu giải nghĩa người thân là câu sổ tay. Dòng 6: «Father, you know, my dad.» Dòng 8: «Sister, you know, a girl with the same father.» Dòng 32: «Brother, you know, a boy with the same father.» Người ngồi trong bếp của mình nói: «my dad», «My sister Lotte», «Bram is my brother.»
+Đây là chỗ quan trọng nhất. Lý do bức tranh đêm gãy là **"sợ tay" không phủ được việc đứng lên từ bàn và bước ra cửa khi chỉ còn một túi.** Nhưng tập đã có một dòng, ở chiều hôm nay, nói điều lớn hơn:
 
-Dòng 36, Narron nói với người nghe: «Two bags need there are.» Câu đó không phải tiếng Anh. Nói lại: «Two bags. We say there are. There's a letter on this chair. We say there's when one new thing is here.»
+> I still have not seen that door. I know that about me. *(dòng 40)*
 
-Dòng 63, «One bag.» đứng sau một danh sách ba thứ. Nói lại: «One bag at the door. The red one.»
+Cô không nhìn cái cửa đó. Không nhìn — không phải không dám nhìn hai túi. Nghĩa là sự tránh né đã vượt quá lý do ban đầu: đó không còn là "nếu bố đến và tôi đứng ở cửa thì tay tôi lấy cái đứng trước." Đó là: cô tránh cái cửa đó, kỳ.
 
-Dòng 79, Narron chốt «There is a red bag for Lotte.» Trong chuyện, câu Saskia nói là «Lotte's bag is the red one.» Ở đoạn bài, câu bị cấm là «It's a red bag for Lotte.» Ba câu sát nhau quá. Chốt bằng câu cô sắp nói: «Lotte's bag is the red one.»
+Nếu sự tránh né đó có mặt từ đêm hôm đó — rõ ràng trong một câu — thì đêm làm được việc của nó: cho thấy nỗi sợ đã lan rộng hơn lúc năm giờ. Và hành động hôm nay trở nên đúng nghĩa hơn: cô không "sửa túi" — cô vẫn không tới cửa, cô nhờ người khác làm thay.
 
-## Thoại đã là hai người
+**Thêm vào đêm, một câu:**
 
-Giữ những câu này khi sửa việc nhấc túi.
+Trước "I did not put that bag in her hand", thêm:
 
-«She says the hole is good. She wants that one. A new shoe is not her shoe.» «I said it two times. She cried harder. Then I stopped. I still do not want that line.» «I still hear that quiet at this table.» «A bag is only a bag, he said. Then he was gone. I did not laugh.» «A note on a bag is for my father, and he does not read it.» «I know my father at that door.» «The blue bag at the door made Lotte cry, not the shoe with the hole.» «I want that call, not the cry.»
+> I did not go to that door.
 
-Bram đã mang giày của mình. Túi xanh là túi của anh, và anh cười vì anh tưởng một cái túi chỉ là một cái túi. Lần từ chối tờ giấy dán là lúc Saskia hiểu bố hơn Narron. Đừng cắt để vá việc nhấc túi. Đừng giữ dòng 59 như một câu đang nghe: «The blue bag stays at the door. I hear you.» Câu đó là bức tranh khác.
+Chỉ vậy thôi. Câu đó nói: đêm hôm đó, Saskia không tới cái cửa đó. Không phải vì hai túi. Không phải vì bố. Mà vì cô không tới. Người nghe ghép được với "I still have not seen that door" ở chiều nay. Bức tranh đêm không còn trơ.
 
-Đoạn Narron hỏi cửa, dòng 50 đến 53, là lúc bài và chuyện trùng nhau. Cô chưa thấy cửa. Anh vừa đi qua cửa. Có túi xanh, có túi đỏ, không có giấy dán. Giữ nguyên đoạn đó, rồi mới tới lời nhờ anh nhấc túi xanh.
+**Toàn đoạn sau khi sửa:**
 
-## Nghe một lần có nói lại được bài không
+> Saskia: [sad] Later that night Lotte came to this kitchen. She had no shoes on her feet. The red bag was still at this door. I did not go to that door. I did not put that bag in her hand. She went to her bed. The shoes stayed at the door.
 
-Nói lại được ba câu ở cuối: «There's a red bag.» «There isn't a note on the red bag.» «Is there a note on the red bag?» Túi, giày, tờ giấy dán đều là đồ trong bếp, nên câu có chỗ để bám. «There aren't any shoes» và «There isn't a note» cũng vào tai, vì một bên là nhiều chiếc giày, một bên là một tờ giấy.
+---
 
-Người nghe dễ mang về nhầm câu. Câu bị cấm, câu cô nói với Fleur, và câu Narron chốt gần như một câu. Ba câu luyện cuối vẫn nhắc được. Câu của chuyện thì chưa chốt thành một câu.
+## Câu thay cho chỗ cứng (giải sau đêm)
 
-Bài vào tai. Việc năm giờ thì chưa có người làm.
+Saskia trả lời Narron hỏi Fleur biết túi đỏ từ đâu:
+
+> It's a letter on this chair.
+
+Người ta trả lời câu hỏi, không đọc ngữ pháp. Câu thay:
+
+> Saskia: [unsure] I wrote her a letter. It is on this chair. Lotte's name is big on it.
+> Narron: [steady] On this chair. Who is it for?
+> Saskia: [steady] Fleur. Not my father. The line is, Lotte's bag is the red one.
+
+Câu đếm anh chị em rồi hỏi "Who is the one brother?" — Bram phải vào vì túi xanh là của Bram, không vì đếm anh chị em:
+
+> Saskia: [steady] Fleur did. She is my other sister.
+> Narron: [gentle] Whose bag is the blue one at the door today?
+> Saskia: [steady] Bram's. He is my brother. This morning he came to this table.
+
+Narron đề nghị giấy dán trên túi:
+
+> I want a small note on the red bag. Fleur sees the red bag before she is at the door.
+
+Túi ở cửa. Fleur thấy khi đến cửa, không phải trước khi đến. Câu đề nghị hỏng. Thay:
+
+> Narron: [steady] It is close to five. A note on the red bag. Fleur sees it when she comes to the door.
+
+---
+
+## Ý
+
+Có. Người nghe nhớ chiếc giày có lỗ Lotte cho là tốt, tiếng khóc trên điện thoại, bố về im, và câu cô sẽ nói với Bram lúc cơm: túi xanh làm Lotte khóc, không phải cái lỗ. Cô muốn cú điện cười, không muốn tiếng khóc. Đủ để tập có nghĩa.
+
+Nếu đêm còn là thất bại thứ hai chưa được giải thích, kết không trả lời đêm, và nghĩa tách đôi. Nếu đêm chỉ là: cô không tới cửa đó, kỳ — thì kết trả lời đủ.
+
+---
+
+## Việc có xảy ra được không
+
+Kế hoạch năm giờ xảy ra được. Narron đặt túi xanh lên ghế, cửa chỉ còn một túi đỏ, Fleur nghe một câu, bố lấy túi đỏ, Lotte chạy.
+
+Đêm không xảy ra được với lý do "sợ tay ở cửa" như tập đang nói. Chỉ cần thêm một câu: "I did not go to that door." Câu đó không phải lý do mới — nó là lý do sâu hơn đã có trong tập, chỉ chưa được nói ở đêm.
+
+---
+
+## Đồng hồ
+
+Thẳng. Và đồng hồ không cứu được đêm — đêm là câu hỏi về lý do, không về thứ tự.
+
+Lần trước: năm giờ, túi xanh ra công viên, Lotte gọi, khóc, bố về im, đêm Fleur tới, khuya hơn Lotte về. Hôm nay: sáng Bram tới rồi đi, chiều Narron ngồi bàn, gần năm giờ, Lotte đang chờ ở công viên.
+
+---
+
+## Nghe một lần có nói lại được không
+
+Có. Ba câu cuối rõ: "There's a red bag." "There isn't a note on the red bag." "Is there a note on the red bag?" Câu của việc: "Lotte's bag is the red one." Bài vào tai qua đồ vật cụ thể trong câu chuyện, không phải qua bảng ngữ pháp.
+
+---
+
+## Đừng cắt
+
+- "I was afraid of my hands." Giữ — nó là hạt nhân. Chỉ cần câu "I did not go to that door" ở đêm để nối nó với lý do sâu hơn.
+- "A new shoe is not her shoe." Và "The blue bag at the door made Lotte cry, not the shoe with the hole." Đó là ý tập.
+- "He did not ask." Bố lấy mà không hỏi — đó là lý do cửa cần chỉ có một túi, và tờ giấy dán cho bố không dùng được.
+- "I still have not seen that door. I know that about me." — Đây là câu chốt cho cả đêm lẫn chiều nay. Đừng cắt.
+- "Please stay" đầu tập và "Please stay at this table until five" cuối tập — cô cần người ở lại đến năm giờ.
+- Bram cười "a bag is only a bag," cô không cười, không kể tiếng khóc. Đến cơm mới kể và lần này cô cười. Việc cô không nói kịp là người thật.
+- "I want that call, not the cry." Giữ.
+
+---
 
 ## Điểm
 
 | | |
-| --- | --- |
-| Ý nghĩa | 7 |
-| Logic | 3 |
-| Thoại tự nhiên | 5 |
-| Bài vào tai | 6 |
-| Nhịp | 5 |
+|---|---|
 | Tổng | 4 |
+| Ý | 6 |
+| Logic | 4 |
+| Lời nói | 6 |
+| Bài vào tai | 7 |
+| Nhịp | 6 |
 
-Tổng là 4 vì bức tranh đầu không sống tới năm giờ. Đôi giày có lỗ, bố không đọc, và ba câu luyện đã đủ cho một tập có chuyện. Chúng không kéo tổng lên khi không ai nhấc túi xanh, và Saskia vừa ở bàn vừa ở cửa.
+Tổng 4 vì đêm gãy và tập không giải thích được. Điểm này đúng với kịch bản đang có.
 
-Muốn tổng lên khoảng 7: một lời nhờ, nói ra ngay sau khi Narron nhìn thấy hai túi. Anh nhấc túi xanh của Bram lên ghế. Cô ở lại ghế. Năm giờ Fleur đứng ở cửa, cô nói một câu từ bàn. Xóa «The blue bag stays at the door. I hear you.», «The blue bag comes to this chair.», và «At the door with Fleur» đi cùng «My hands stay on this table.»
+**Muốn tổng lên 7: thêm một câu duy nhất vào đêm.** Trước "I did not put that bag in her hand", thêm "I did not go to that door." Câu đó không phải lý do mới — nó là thứ đã có ở dòng 40 ("I still have not seen that door"), chỉ cần đưa về đêm để bức tranh đêm không còn trơ. Sau đó sửa ba câu cứng ở trên để lời nói sạch hơn. Logic lên 7, tổng theo.
+
+Các câu cứng (thư trên ghế, đếm anh chị em, giấy dán) không đổi tổng khi đêm còn gãy. Sửa chúng sau khi câu đêm đã vào.

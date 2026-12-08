@@ -10,7 +10,7 @@ Narron: [soft] What do the children ask?
 Linnea: [sad] They ask where she is. I say I don't know. That is the worst line. My father calls from Helsinki. He hears that line. He goes quiet. I can hear his kitchen, and it is quiet too. I have no calm word for him. I don't want that line in this shop today, and I don't want to give him that quiet again.
 Narron: [gentle] That quiet is hard. Let me hear the hotel line.
 Linnea: [steady] I write the small words too fast. I like how they sound, so I don't look at the paper. The bus is soon, and my hands are not steady. I write fast when my hands are like that. So you hear the line before my hand writes it.
-Narron: [steady] I hear it. The hotel is in the left.
+Narron: [steady] I hear the old paper. The hotel is in the left.
 Linnea: [serious] No, not in. It's on. The hotel is on the left. I know the right words. I just haven't written them on the paper yet.
 Narron: [steady] The hotel is on the left.
 Linnea: [steady] The hotel is on the left. She gets on at the hotel. The ride is short. She gets off while the hotel is still on the left. That is the right stop. The walk starts there. The red scarf can help me when she comes in. It can't help her if the stop is wrong.
@@ -34,14 +34,14 @@ Linnea: [steady] Our shop is on the High Street. A street, you know, a road in a
 Narron: [gentle] And if a person points.
 Linnea: [steady] A person can point. I say that when I write fast. The small word is not the whole walk. A kind person sees her and points. The word at is an easy sound for me. I want to write that easy sound.
 Narron: [soft] One time, I say the shop is at the street. My friend waits in the wrong place. He is kind. The word still puts him there. I still feel bad. I don't want that word for Aino.
-Linnea: [serious] Aino doesn't ask. She walks. A person is no help if the street is already wrong. The paper says on the High Street. I want that line clean. I don't write the easy word.
+Linnea: [serious] You say that, and I think about Aino. She doesn't ask. She walks. The easy word is not kind to her. I want the right word. The paper says on the High Street.
 Narron: [warmly] Hey, Listener. This line. We go back.
 Narron: [steady] Our shop is on the High Street. On means the shop is on that street. The line for Aino is on, for the street.
 Narron: [clear] We don't say Our shop is at the High Street.
 Narron: [gentle] Okay, the end of the street.
 Linnea: [steady] Go to the end of the street and turn right. The supermarket is that way. The other way, she doesn't see it. I want one more turn on the paper. My hand wants a long list. A long list feels safe to me.
 Narron: [gentle] What can she hold on the bus?
-Linnea: [steady] Three lines. She can hold three lines. She can't hold a long list. The extra turn comes off. If I add more, she loses the hotel line, and it is last time again. The hotel, the end of the street, and the supermarket. That is the paper.
+Linnea: [steady] Three lines. She can hold three lines. If I add more, the list is long. She can't hold a long list. She loses the first line. The extra turn comes off. The hotel, the end of the street, and the supermarket. That is the paper.
 Narron: [gentle] I can go to the hotel for her.
 Linnea: [serious] If you go, she doesn't say the lines. Last time I hope a person on the street can help her. No one does. Today the paper has to be enough. I stay here. She walks. I meet her when I see the scarf.
 Narron: [soft] I stay with you. I don't run to the hotel. My bad word, that one time, is why I want to hear the lines. I don't want a wrong word for her.
@@ -55,7 +55,7 @@ Linnea: [serious] Last time, on the bus, she talks to the driver. She stays on t
 Narron: [steady] And if she is not sure?
 Linnea: [serious] Then she can ask the driver. The paper comes first. The question is there if the paper is not enough. I don't want that long time again. The clean paper is kinder than my anger.
 Narron: [gentle] When she gets here.
-Linnea: [soft] The books stay on the desk for her hands. The tea is for after the paper. When she comes in, the red scarf tells me she is here. Come and sit at the table.
+Linnea: [soft] The books stay on the desk for her hands. The tea is for after the paper. The paper brings her to this table. When she comes in, the red scarf tells me she is here. Come and sit at the table.
 Narron: [warmly] Hey, Listener. We look at this one line. We go back to Linnea.
 Narron: [steady] Come and sit at the table. At means the place where she sits, with a chair.
 Narron: [clear] We don't say Come and sit on the table.

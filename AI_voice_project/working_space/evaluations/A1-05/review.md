@@ -1,127 +1,141 @@
-# Review thính giả — A1-05
+# Review: A1-05 — Người nghe lần đầu
 
-## Hành động trung tâm
-
-Linnea phải sửa tờ hướng dẫn đường cho mẹ — Aino — trước khi xe buýt tới, để lần này bà không lạc đường như lần trước.
+> *Đây là ấn tượng của người chưa đọc spec, bài học, hay guest sheet. Tôi chỉ nghe kịch bản một lần.*
 
 ---
 
-## Ba câu hỏi nền
+## Tóm tắt diễn biến
+
+Linnea mời Narron đến ngồi trong tiệm để nghe từng dòng trên tờ chỉ đường trước khi mẹ cô — Aino — lên xe buýt. Lần trước Aino lạc vì tờ giấy sai giới từ. Narron nghe ba dòng, bắt lỗi, Linnea sửa và viết lại. Aino gọi điện từ xe buýt, đọc từng dòng theo Linnea, và tìm đúng tiệm.
+
+---
+
+## Hành động trung tâm
+
+**Người — vật — địa điểm:** Linnea — tờ giấy chỉ đường — tiệm của cô trên High Street.
+
+---
+
+## Câu đầu tiên nói điều gì sai — và những câu sau
+
+Câu đầu tiên nói ra vấn đề:
+
+> *"I ask you here because last time I don't read the paper out loud. The wrong word stays, and I don't hear it."*
+> (Linnea, lượt 2)
+
+Các lượt sau cũng nói về cùng vấn đề:
+
+> *"Last time, the hotel side is wrong. She is on a different street for a long time."*
+> (Linnea, lượt 6)
+
+> *"The hotel is in the left."*
+> (Narron đọc dòng sai, lượt 13)
+
+> *"The wrong side is still in my writing."*
+> (Linnea, lượt 28 — ngay trước khi xóa và viết lại)
+
+Cả bốn điểm này là một bức tranh duy nhất: tờ giấy có giới từ sai vì Linnea viết nhanh tay. Không có lượt nào vẽ lại vấn đề khác. Hành động trung tâm không thay đổi từ đầu đến cuối.
+
+---
+
+## Ba câu hỏi về hành động
 
 **Ai phải làm?**
-Linnea. Cô viết tờ hướng dẫn, cô mắc lỗi chữ hướng lần trước, và Aino không thể tự sửa vì tờ giấy không ở tay bà. Narron được mời đến để nghe từng dòng trước khi tay Linnea viết lại — tai người nghe thay cho mắt người viết.
+Linnea. Cô viết tờ giấy, cô là người duy nhất có thể sửa nó.
 
-**Ai yêu cầu, hoặc điều gì khiến việc này thuộc về họ?**
-Linnea tự yêu cầu Narron đến: *"I ask you here because last time I don't read the paper out loud."* Việc này là của cô vì cô là người viết tờ giấy, cô là người đứng đợi ở cửa hàng, và lần trước chính cô là người không nghe ra lỗi trước khi tờ giấy ra khỏi tay mình.
+**Ai yêu cầu, hoặc điều gì khiến đây là việc của cô?**
+Chính Linnea mời Narron đến để nghe — không ai ép. Aino là mẹ cô, đang trên đường đến. Tờ giấy là cách duy nhất giúp mẹ vì Aino không hỏi người lạ: *"Aino doesn't ask. She walks."*
 
-**Lý do đó có đứng vững không?**
-Có. Tờ giấy là của Linnea. Aino đang ở khách sạn, sắp lên xe buýt, không thể tự sửa. Narron ở ngay bàn, có thể nghe và đọc lại từng dòng. Lý do, người thực hiện, và địa điểm đều khớp nhau.
+**Lý do đó có còn đứng vững không?**
+Có. Narron không thể thay thế: *"If you go, she doesn't say the lines. Last time I hope a person on the street can help her. No one does."* Chỉ Linnea mới sửa được tờ giấy, và chỉ tờ giấy mới dẫn được Aino đến tiệm. Lý do giữ nguyên từ đầu đến khi Aino gọi điện từ xe buýt.
 
 ---
 
 ## Câu chuyện có nghĩa không?
 
-Có, và khá sâu. Một từ nhỏ sai — *left* thay vì *on the left* — đã để bà mẹ lạc ngoài đường lâu đến mức trẻ con tan học thấy mặt con gái, người cha ở Helsinki nghe câu *I don't know* rồi im lặng, cả căn bếp ông im lặng theo. Cái chiếc khăn đỏ xuất hiện từ sớm, trở lại nhiều lần, và cuối cùng là thứ Linnea sẽ nhìn thấy khi mẹ bước vào cửa. Tờ giấy không phải là giấy — nó là lời hứa rằng lần này sẽ không có câu *I don't know* nào nữa.
-
-Bài học ngữ pháp (giới từ chỉ vị trí: *in*, *on*, *at*) được đặt vào đúng chỗ: sai một giới từ trong tờ hướng dẫn đường là lý do câu chuyện xảy ra. Thính giả không cần được thuyết phục rằng giới từ quan trọng — họ vừa nghe Aino khóc vì nó.
+Có, và rõ ràng. Chữ nhỏ sai một lần đã khiến người mẹ lạc đường, trẻ con thấy mặt Linnea hoảng loạn, người cha ở Helsinki nghe câu *"I don't know"* và im lặng. Những giới từ nhỏ trong tiếng Anh không phải chuyện ngữ pháp — chúng là khoảng cách giữa người thân và cửa tiệm. Đây là ý nghĩa người nghe có thể nói lại mà không cần giải thích thêm.
 
 ---
 
-## Các sự kiện có xảy ra theo thứ tự đó được không?
+## Các sự việc có thể xảy ra theo thứ tự đó không?
 
-**Thứ tự đồng hồ:** Narron và Linnea ngồi ở bàn trong cửa hàng → Linnea giải thích lý do mời Narron → họ ôn lại lần trước → Linnea sửa tờ giấy → Aino gọi điện từ trên xe buýt → Narron và Linnea đọc từng dòng qua điện thoại → Aino xác nhận và sắp đến → kết thúc.
-
-Thứ tự này hợp lý. Không có cảnh nào xảy ra trước khi điều kiện cho nó được thiết lập.
+Nhìn chung có. Narron đến trước khi Aino lên xe → họ sửa từng dòng → Aino gọi từ xe buýt → Linnea hướng dẫn theo ba dòng trên giấy → Aino đến. Không có mâu thuẫn trật tự thời gian.
 
 ---
 
-## Tiếng nói của hai người
+## Kiểm tra trật tự thời gian (riêng)
 
-Linnea nghe ra rất rõ: lo lắng, quyết tâm, nhớ từng chi tiết của lần trước, không muốn nói dài khi tay đang không ổn định. Narron nhẹ nhàng, hỏi ngắn, biết lùi ra để Linnea nói.
+Một điểm mờ cần chú ý: Lượt 12 (Linnea): *"So you hear the line before my hand writes it"* — câu này ngụ ý chưa viết dòng sửa. Nhưng lượt 13 Narron đọc dòng sai *"The hotel is in the left"* như thể đang đọc từ tờ giấy cũ. Lượt 14 Linnea nói: *"I know the right words. I just haven't written them on the paper yet."*
 
-Những lượt tốt — cần giữ nguyên:
-
-> *"I can hear his kitchen, and it is quiet too."*
-> *"The clean paper is kinder than my anger."*
-> *"Hearing them is the help."*
-
-Những lượt bị gãy hoặc gây mơ hồ:
+Logic thực ra nhất quán: tờ giấy cũ còn chữ sai, Linnea chưa sửa xong, Narron đọc từ tờ giấy cũ. Nhưng người nghe một lần không được định hướng: Narron đọc từ đâu — tờ giấy cũ hay Linnea vừa nói? Điểm mờ này không phá câu chuyện nhưng cần một nửa dòng để định vị lại.
 
 ---
 
-**Lỗi cần sửa trước (ảnh hưởng đến logic):**
+## Thoại nghe tự nhiên không?
 
-**1. "The message on the phone" / "Play it again, please."**
-
-Narron nói:
-> *"The message on the phone."*
-
-Linnea đáp:
-> *"Play it again, please. I want the hotel line one more time."*
-
-Từ đầu, thính giả được cho biết Linnea có một *tờ giấy* (*paper*). Cả tập xoay quanh tờ giấy đó. Đến đây, bỗng có "tin nhắn trên điện thoại" và "phát lại." Thính giả không biết: đây là file ghi âm, tin nhắn văn bản, hay cái gì? Narron không phải thiết bị, không thể "phát lại." Nếu đây là Narron đọc lại một dòng từ bản nháp Linnea đang giữ, thì "read it again" hoặc "say the hotel line again" tự nhiên hơn nhiều. Nếu đây thực sự là một tin nhắn âm thanh trên điện thoại, cần một dòng thiết lập từ trước.
-
-Cách nói thay thế, giữ nguyên giọng Linnea:
-> Linnea: *"Say the hotel line again. I write small words too fast. I like the sound. I don't look."*
+Phần lớn rất tự nhiên, đặc biệt giọng Linnea nhất quán và ấm. Ba điểm cần chú ý:
 
 ---
 
-**Lỗi làm cứng lời thoại (không phá câu chuyện nhưng nên sửa):**
+**1. Lượt 44 (Linnea) — logic không rõ:**
 
-**2. Ba lần lặp cùng công thức teaching segment**
+> *"If I add more, she loses the hotel line, and it is last time again."*
 
-Ba đoạn dạy đều mở bằng:
-> *"Hey, Listener. We look at this one line. We go back to Linnea."*
+Người nghe một lần không hiểu tại sao thêm dòng lại làm mất dòng khách sạn. Ý Linnea là Aino không nhớ nổi danh sách dài — nhưng câu này không nói ra. Dòng thay thế, cùng giọng:
 
-Lần đầu: thính giả nghe và hiểu hợp đồng. Lần thứ ba: thính giả đã biết công thức, và câu mở không còn tạo cảm giác chuyển cảnh nữa — nó trở thành nhịp máy móc. Có thể giữ nguyên lần đầu và lần cuối, còn lần giữa rút ngắn hoặc thay bằng:
-> *"Hey, Listener. This line. We go back."*
+> *"If I add more, the list is long. She can't hold a long list. She loses the first line."*
 
----
-
-**3. Narron: "The pen." — sau đoạn cảm xúc cao**
-
-Vừa xong đoạn Linnea kể về những quyển sách trên bàn, về bố chờ ở bếp Helsinki, về sự im lặng — thì Narron ngắt:
-> *"The pen."*
-
-Hai chữ này cắt quá gọn sau một đoạn rất nặng. Thính giả còn đang ở Helsinki. Một lượt ngắn hơn vẫn được, nhưng cần dẫn:
-> *"Linnea. The pen."* hoặc *"The old word, on the paper."*
+Đây là lỗi làm rời ý, không phải lỗi phá câu chuyện.
 
 ---
 
-**4. Narron: "Their home." — chuyển sang đoạn dạy**
+**2. Lượt 45–47 — pivot "từ dễ at" quá tinh:**
 
-Trước đó Linnea vừa nói về việc gọi điện cho bố khi nào. Narron đáp:
-> *"Their home."*
+Lượt 45 (Linnea): *"The word at is an easy sound for me. I want to write that easy sound."*
+Narron kể chuyện bạn bị lạc vì "at" (lượt 46).
+Lượt 47 (Linnea): *"I don't write the easy word."*
 
-Thính giả không rõ Narron đang hỏi gì. Đây là dẫn vào đoạn dạy *in Helsinki*, nhưng không có cầu nối. Có thể:
-> *"Helsinki. Their home is there."* — để thính giả hiểu Narron đang chú ý đến điều Linnea vừa nói.
+Người nghe nghe một lần dễ bỏ qua sự thay đổi ở lượt 47. Linnea đổi ý nhưng không có dấu hiệu rõ. Dòng thay thế:
 
----
-
-## Bài học có đến được tai thính giả không?
-
-Sau một lần nghe, thính giả có thể nói lại:
-- *in* dùng cho thành phố: *They live in Helsinki.*
-- *on* dùng cho đường phố: *Our shop is on the High Street.*
-- *at* dùng cho chỗ ngồi/điểm cụ thể: *Come and sit at the table.*
-
-Mỗi cái đều có câu sai đi kèm (*We don't say...*) và đều gắn vào một chi tiết của câu chuyện. Ba bài học trong một tập là nhiều, nhưng không bài nào bị bỏ trống. Khả năng thính giả nhớ cả ba sau một lần nghe: trung bình — họ sẽ nhớ *on the left* nhất vì nó xuất hiện nhiều lần trong tình huống căng thẳng, và *in Helsinki* vì người cha ở đó. *at the table* yếu hơn — bối cảnh ít sức nặng hơn hai cái kia.
+> *"You say that, and I think about Aino. She doesn't ask. The easy word is not kind to her. I want the right word."*
 
 ---
 
-## Điểm
+**3. Lượt 60–61 — bài học "at the table" hơi đứng ngoài:**
+
+Ba bài học giới từ: *in Helsinki*, *on the High Street*, *at the table*. Hai cái đầu trực tiếp trên tờ giấy chỉ đường. Cái thứ ba — chỗ Aino sẽ ngồi sau khi đến — không có trên giấy. Không có gì sai, nhưng người nghe đang theo dõi hành trình Aino trên xe buýt; bài học về cái bàn xuất hiện hơi tách rời. Cần một sợi dây nối mỏng hơn từ hành động chính.
+
+---
+
+## Những gì đang hoạt động tốt — không cắt
+
+- **Chiếc khăn đỏ** — motif xuyên suốt, không giải thích thừa, nói đúng nỗi lo của Linnea mà không cần thêm chú thích
+- **Người cha trong bếp Helsinki, quyển sách mở không đọc** — những hình ảnh này nặng hơn bất kỳ câu kể trực tiếp nào; đừng cắt
+- **Đoạn điện thoại (lượt 63–83)** — căng thẳng xây dần theo đúng ba dòng trên giấy; đây là đoạn mạnh nhất của tập, nhịp rất tốt
+- **Câu kết:** *"One right small word can bring a person to your door."* — chốt bài học và ý nghĩa cùng lúc, giữ nguyên
+- **Giọng Linnea** nhất quán từ đầu đến cuối — steady, sad, relieved đúng lúc
+
+---
+
+## Bài học có đến tai người nghe không?
+
+Ba quy tắc giới từ được dạy rõ: *in* + tên thành phố, *on* + tên đường phố, *at* + chỗ ngồi cụ thể. Người nghe một lần có thể nói lại ba ví dụ cụ thể. Tuy nhiên ba quy tắc trong một tập là nhiều — người nghe có thể nhớ một hoặc hai, không nhớ cả ba. Đây không phải lỗi viết mà là giới hạn mật độ bài.
+
+---
+
+## Điểm số
 
 | Tiêu chí | Điểm |
 |---|---|
-| Ý nghĩa câu chuyện | 9 |
-| Logic & nhất quán | 7 |
-| Thoại tự nhiên | 7 |
-| Bài học đến được tai | 8 |
-| Nhịp | 7 |
-| **Tổng thể** | **7** |
+| Ý nghĩa | 8 / 10 |
+| Logic | 7 / 10 |
+| Thoại tự nhiên | 7 / 10 |
+| Bài học có đến không | 7 / 10 |
+| Nhịp | 7.5 / 10 |
+| **Tổng thể** | **7 / 10** |
 
-**Tổng thể là 7, không phải trung bình cộng.**
+Tổng thể là **7**, không phải trung bình. Câu chuyện có trọng lượng thật — những chữ nhỏ sai đã làm mẹ lạc, con thấy mặt mẹ hoảng loạn, cha im lặng trong bếp Helsinki. Bài học gắn với nỗi sợ thật. Giọng Linnea nhất quán. Đoạn điện thoại là đoạn hay nhất tập.
 
-Lý do: câu chuyện có cảm xúc thật, nhân vật rõ, bài học có lý do để tồn tại. Điểm bị giữ lại bởi một lỗi logic cụ thể — tờ giấy và tin nhắn điện thoại là hai vật thể không được hòa giải — và bởi vài lượt chuyển cảnh cứng. Không có gì trong ba lỗi này đòi hỏi viết lại câu chuyện.
+**Điều sẽ đẩy điểm lên 8:** Sửa lượt 44 (rõ lý do tại sao thêm dòng làm mất dòng khách sạn) và lượt 45–47 (đánh dấu rõ hơn khi Linnea đổi ý về từ "at"). Hai chỗ đó là những lần người nghe phải đoán thay vì nghe thấy.
 
-**Điều sẽ đẩy điểm lên:** Sửa "play it again" / "the message on the phone" (lỗi logic), làm mềm lượt chuyển "The pen." sau đoạn cảm xúc cao, và biến thể một trong ba công thức teaching segment. Giữ nguyên chiếc khăn đỏ, bếp im lặng ở Helsinki, và câu *"The clean paper is kinder than my anger."*
+**Điều giữ điểm không xuống thêm:** Trật tự sự việc không mâu thuẫn. Hành động trung tâm là một bức tranh duy nhất từ đầu đến cuối. Người nghe có thể nói lại bài học sau một lần nghe.

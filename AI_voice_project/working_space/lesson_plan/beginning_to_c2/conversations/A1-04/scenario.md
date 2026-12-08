@@ -42,13 +42,13 @@ Lần trước túi xanh đứng trước, túi đỏ đứng sau. Tay Saskia l�
 
 Bố về, im. Thư trong túi xanh là thư Saskia bỏ cho bố, có tên ông. Ông không đọc. Túi đỏ vẫn ở cửa. Cô không đưa túi đỏ vào tay ông.
 
-Đêm đó Fleur tới bếp, thấy túi đỏ, không mang vào. Túi ở cửa cả đêm. Lotte về, chân không giày. Saskia không đưa túi đó vào tay Lotte. Lotte đi ngủ. Giày ở lại cửa. Không có câu nào không chỉ được chữ của nó.
+Đêm đó Fleur tới bếp, thấy túi đỏ, không mang vào. Túi ở cửa cả đêm. Lotte về, chân không giày. Saskia không tới cửa đó. Cô không đưa túi đó vào tay Lotte. Lotte đi ngủ. Giày ở lại cửa. Không có câu nào không chỉ được chữ của nó.
 
-Saskia có hai chị và một anh. Fleur đang ở với bố, tới lúc năm giờ, tay không lấy túi đầu. Thư mới trên ghế là của Saskia, cho Fleur, không cho bố. Dòng đó: túi của Lotte là túi đỏ. Nếu Saskia im, Fleur đọc đúng thư trên ghế. Thư trong túi xanh là thư bố không đọc. Mảnh giấy là ý của Narron. Ba việc đó không dùng chung một chữ reads.
+Fleur là chị kia. Cô không đếm hai chị một anh. Fleur đang ở với bố, tới lúc năm giờ, tay không lấy túi đầu. Thư mới trên ghế là của Saskia, viết chiều nay, cho Fleur, không cho bố. Lúc viết cô vẫn nghe tiếng khóc lần trước. Cô không mang thư đó ra cửa. Thư ở lại bếp. Dòng đó: túi của Lotte là túi đỏ. Nếu Saskia im, Fleur đọc đúng thư trên ghế. Thư trong túi xanh là thư bố không đọc. Mảnh giấy là ý của Narron. Ba việc đó không dùng chung một chữ reads.
 
-Bram là anh. Sáng nay anh tới bàn, giày của anh vẫn ở chân, cười, nói túi xanh cứ để ở cửa, một cái túi chỉ là một cái túi. Saskia không cười, và không kể tiếng khóc cho anh. Cô nói có hai túi ở cửa. Bram không nói câu đếm đó. Một túi xanh là của Bram. Một túi đỏ là của Lotte. Trong tay bố, túi xanh làm Lotte khóc.
+Bram là anh. Narron hỏi túi xanh ở cửa hôm nay là của ai, vì túi đó mới đưa Bram vào. Sáng nay anh tới bàn, giày của anh vẫn ở chân, cười, nói túi xanh cứ để ở cửa, một cái túi chỉ là một cái túi. Saskia không cười, và không kể tiếng khóc cho anh. Cô nói có hai túi ở cửa. Bram không nói câu đếm đó. Một túi xanh là của Bram. Một túi đỏ là của Lotte. Trong tay bố, túi xanh làm Lotte khóc.
 
-Cả buổi chiều cô ở ghế, tay trên bàn. Cô không thấy cửa chiều nay. Narron muốn một mảnh giấy nhỏ trên túi đỏ. Saskia biết bố. Bố lấy túi, không lấy giấy. Giấy không đổi túi trong tay bố. Túi không cần giấy.
+Cả buổi chiều cô ở ghế, tay trên bàn. Cô không thấy cửa chiều nay. Narron nói một mảnh giấy trên túi đỏ. Fleur thấy giấy đó khi tới cửa, không phải trước khi tới. Saskia biết bố. Bố lấy túi, không lấy giấy. Giấy không đổi túi trong tay bố. Túi không cần giấy.
 
 Narron vừa đi qua cửa đó. Túi xanh còn. Túi đỏ còn, là túi của Lotte. Không có giấy trên túi đỏ. Cô nhờ anh nhấc túi xanh của Bram lên ghế, vì tới cửa là tay cô cầm túi đầu. Anh nhấc. Túi đỏ ở lại cửa. Một túi, túi đỏ. Cô ở lại ghế. Cô không cầm túi. Thư cũ ở trong túi xanh. Thư trên ghế vẫn là thư cho Fleur.
 
@@ -62,14 +62,15 @@ Saskia nói trong chuyện, không giải nghĩa kiểu sổ tay.
 
 - Lần trước, ở cửa: `my dad's hand`. Từ `father` nói sau đó, khi thư và cửa là của bố.
 - Khi túi tới Lotte: `My sister Lotte.`
-- Khi kể Bram: `Bram is my brother.`
+- Khi Fleur nghe tiếng im: `She is my other sister.`
+- Khi túi xanh hôm nay là của Bram: `He is my brother.`
 
 ## Hai lần Saskia nói phần câu có, rồi một lần dừng
 
 Hai mốc khác nhau, trước lần dừng. Túi đỏ người nghe đã có từ lúc Lotte khóc thì không thành mốc mới.
 
-1. Thư mới trên ghế, sau câu sửa. `There's a letter on this chair.`
-2. Hai túi từ sáng nay, lúc Bram tới bàn. `There are two bags at the door.`
+1. Thư mới trên ghế, khi cô nói Fleur biết túi đỏ từ thư đó. `There's a letter on this chair.` Một lần. Không sửa lại, không đọc lại.
+2. Hai túi từ sáng nay, lúc cô nói túi xanh là của Bram. `There are two bags at the door.`
 
 Saskia im. Narron không liệt kê các câu cô vừa nói. Một câu `[clear]`.
 
@@ -81,13 +82,17 @@ Quay lại: `Okay, we were at the two bags at the door.` Việc kế là cô v�
 
 Không đọc tên Lotte, Fleur, Bram trong lần dừng. Không dạy there're. Không dạy there's đi với số nhiều. Không thu there's vào cửa hoặc ghế.
 
-## Một câu lệch, sửa trong chuyện, không thành lần dừng
+## Thư trên ghế, không phải câu lệch
 
-Saskia: `It's a letter on this chair.`
+Narron hỏi Fleur biết túi đỏ bằng cách nào. Saskia trả lời, không đọc mẫu.
 
-Narron: `There's a letter on this chair. Who is it for?`
+Saskia: `I wrote her a letter. There's a letter on this chair. Lotte's name is big on it.`
 
-Saskia nói lại đúng, rồi nói thư mới là của cô, cho Fleur, không cho bố. Chuyện không dừng. Việc sau câu sửa là Fleur đọc đúng thư này nếu Saskia im.
+Narron: `On this chair. Who is it for?`
+
+Saskia: `Fleur. Not my father. The line is, Lotte's bag is the red one.`
+
+Không có câu `It's a letter on this chair.` Chuyện không dừng. Việc sau đó là lúc cô viết thư, chiều nay, và không mang thư ra cửa. Rồi Fleur đọc đúng thư này nếu Saskia im.
 
 ## Hai lần Saskia nói phần câu không, rồi một lần dừng
 
