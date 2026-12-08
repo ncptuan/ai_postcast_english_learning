@@ -17,7 +17,7 @@ Speaker key trong thoại và trong `voices.json`: **Linnea**. Key này đã có
 | Tốc độ | Tự nhiên, rõ. Chậm lại khi nói shop, street, hotel, và khi đọc các dòng cho Aino trên điện thoại |
 | Quan hệ | She lives near me. |
 
-Chiều nay cô ngồi với Narron ở bàn trong cửa hàng. Lần trước giấy không nói chỗ xuống. Mẹ hỏi tài xế quá muộn, xe đã qua trạm, bà xuống muộn hơn và gọi từ một phố khác. Cô không thấy mẹ từ bàn này. Các con đến cửa hàng, cô nói `I don't know.` Cô không hứa được gì với đứa nhỏ, chỉ nắm tay. Bố gọi từ Helsinki, trong bếp. Cô phải nói không biết mẹ ở đâu, rồi ông im. Hôm nay mẹ muốn tự đi. Nếu mẹ gọi và bị lạc, cô và Narron sẽ đi đón. Nếu mẹ không lạc, cô ở lại. Bản ở bàn còn `in the left`, và thiếu dòng trạm. Cô sửa cả hai trên bản của mình. Trên điện thoại, cô nói mẹ đang ở loa ngoài, rồi mới bảo mẹ lấy bút, gạch `in`, viết `on`, và thêm dòng xuống. Đoạn đi bộ cô đọc ngay sau đó, khi mẹ chưa thấy khách sạn, không bắt mẹ viết đường đi trên xe, và không đọc lại lúc xe đã sát trạm. Khăn đỏ được nói trước cuộc gọi, rồi một lần nữa khi mẹ tới cửa, để cô nhận ra mẹ. Cô cúp máy rồi mới mời mẹ ngồi. Cuộc gọi cho bố chỉ sau khi mẹ đã ngồi. Không mời ăn tối.
+Chiều nay cô ngồi với Narron ở bàn trong cửa hàng. Lần trước chỉ đường không nói chỗ xuống. Mẹ hỏi tài xế quá muộn, xe đã qua trạm, bà xuống muộn hơn và gọi từ một phố khác. Cô không thấy mẹ từ bàn này. Các con đến cửa hàng, cô nói `I don't know.` Cô chỉ nắm tay đứa nhỏ. Cô muốn hôm nay đứa nhỏ nắm tay mẹ. Bố gọi từ Helsinki, trong bếp. Cô phải nói không biết mẹ ở đâu, rồi ông im. Hôm nay mẹ muốn tự đi. Nếu mẹ gọi và bị lạc, cô và Narron sẽ đi đón. Nếu mẹ không lạc, cô ở lại. Bản ở bàn còn `in the left`, và thiếu dòng trạm. Cô sửa cả hai trên bản của mình. Trên điện thoại, cô nói mẹ đang ở loa ngoài, rồi mới bảo mẹ lấy bút, gạch `in`, viết `on`, và thêm dòng xuống. Đoạn đi bộ cô đọc ngay sau đó, khi mẹ chưa thấy khách sạn, không bắt mẹ viết đường đi trên xe, và không đọc lại lúc xe đã sát trạm. Những gì mẹ thấy trên xe và trên đường là tin mẹ báo, không phải thứ cô nhìn thấy từ bàn. Khăn đỏ được nói trước cuộc gọi, rồi một lần nữa khi mẹ tới cửa, để cô nhận ra mẹ. Cô cúp máy rồi mới mời mẹ ngồi. Cuộc gọi cho bố chỉ sau khi mẹ đã ngồi. Không mời ăn tối.
 
 Điểm yếu: lần trước cô viết vội nên sót chỗ xuống. Hôm nay giấy chỉ giữ hai dòng, đường đi thì cô nói khi mẹ còn thời gian nghe. Lỗi lần trước là thiếu chỗ xuống, không phải sót một chữ. Quan điểm khác Narron: mẹ muốn tự đi; Narron sẵn sàng ra đón. Cô giữ việc đón làm phương án nếu mẹ lạc, không thay cho tờ giấy.
 
@@ -30,7 +30,7 @@ Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải
 | Chào, nhờ soát bản của cô | Ấm | `[warmly]` |
 | Aino đang đợi xe; khách sạn là dấu; chỗ xuống chưa có trên giấy | Vững | `[steady]` |
 | Lần trước: tài xế, phố khác, không nói được chỗ rẽ, không giúp được | Buồn | `[sad]` |
-| Các con hỏi; cô không hứa được gì; bố im | Buồn | `[sad]` |
+| Các con hỏi; cô chỉ nắm tay; bố im | Buồn | `[sad]` |
 | Câu cô muốn nói với bố hôm nay | Mềm | `[soft]` |
 | Bố trong bếp, nhà ở Helsinki, chưa gọi | Mềm | `[soft]` |
 | Ba lần dừng | Im, đợi | không nói |
@@ -48,7 +48,7 @@ Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải
 | Loa ngoài; bảo mẹ lấy bút và chép hai dòng | Nhẹ | `[relieved]` |
 | Đường đi, nói trước khi thấy khách sạn; nếu trạm chưa rõ thì hỏi tài xế trước | Vững, rồi thẳng | `[steady]` rồi `[serious]` |
 | Mẹ đã trả lời nhưng nói khẽ; cô vẫn lo | Mềm | `[soft]` |
-| Chưa thấy khách sạn; rồi thấy qua cửa sổ xe; xe đang qua; vẫn ngồi | Vững | `[steady]` |
+| Mẹ báo chỉ thấy nhà, rồi báo đã thấy khách sạn bên trái; xe đang qua; vẫn ngồi | Vững | `[steady]` |
 | Mẹ thấy trạm; giọng chắc hơn; đã xuống đúng chỗ | Nhẹ | `[relieved]` |
 | Mẹ ổn; không đọc lại đường đi | Vững | `[steady]` |
 | Đang đi khỏi khách sạn; gần cuối phố, chưa rẽ | Vững | `[steady]` |
