@@ -1,11 +1,11 @@
 Narron: [clear] Today Linnea needs to tell her mum where to get off the bus and how to find her shop.
 Narron: [warmly] Welcome back to the Narron podcast. This is a podcast for learning English.
-Narron: [warmly] This is Linnea. She lives near me. We are at the table in her shop. A shop, you know, a place where people buy things. Aino has the first copy and a pen. Linnea has a copy here.
+Narron: [warmly] This is Linnea. She lives near me. We are at the table in her shop. Aino has the first copy and a pen. Linnea has a copy here.
 Linnea: [warmly] Hi. Good afternoon. Can you check my copy with me? I rushed it last time and left out where to get off. I've asked Mum to call me from the bus.
 Narron: [gentle] Where is Aino now?
 Linnea: [steady] She's at the bus stop. Her bus isn't here yet.
 Narron: [gentle] How will she know where to get off?
-Linnea: [steady] She knows what the hotel looks like. A hotel, you know, a place where you pay and you sleep. When she sees the hotel on her left, she gets off at the next stop, just after the hotel. The bus does not stop at the door.
+Linnea: [steady] She knows what the hotel looks like. When she sees the hotel on her left, she gets off at the next stop, just after the hotel. The bus does not stop at the door.
 Narron: [gentle] Is that stop on her paper?
 Linnea: [steady] Not yet. Mum knows the hotel. What I need to tell her is where to get off.
 Narron: [gentle] What happened last time?
@@ -39,8 +39,6 @@ Narron: [steady] Does your mum's copy say "in the left" too?
 Linnea: [serious] Yes. Mum has the same word on her paper. I'll change it to "on the left" and add where to get off.
 Narron: [steady] What will you add for the stop?
 Linnea: [serious] Mum can see the hotel, but she still needs to know where to get off. The next stop is just after the hotel, not at the door.
-Narron: [gentle] Where is the pen?
-Linnea: [serious] There's a pen on the desk.
 Narron: [gentle] Read it back to me.
 Linnea: [relieved] The hotel is on the left. Get off at the next stop, just after the hotel. Mum's got the first copy. I'll tell her what to change and where to get off.
 Narron: [gentle] When do you tell her?
@@ -48,7 +46,7 @@ Linnea: [serious] As soon as she calls. I'll give her both changes before she se
 Narron: [gentle] How long until she sees the hotel?
 Linnea: [serious] About ten minutes after she gets on. She'll call me from her seat, and both lines can be on her paper before it comes up.
 Narron: [gentle] What will you write for the shop?
-Linnea: [steady] I'll put the street name here. A street, you know, a road in a town. Our shop is on the High Street.
+Linnea: [steady] I'll put the street name here. Our shop is on the High Street.
 Narron: [steady] Our shop is on the High Street. "On the High Street" tells us which street the shop is on.
 Narron: [clear] We don't say Our shop is at the High Street.
 Narron: [gentle] Which way does she walk from the stop?
@@ -57,8 +55,8 @@ Narron: [gentle] What if she can't find the supermarket after she turns?
 Linnea: [steady] She can ask someone there, "Where is the supermarket?" She doesn't have to ask if she can see it. My copy says it's straight ahead. If she finds the supermarket, she'll see our shop next door.
 Narron: [gentle] And the walk? Will she write that on the bus too?
 Linnea: [serious] No. The bus is a bad place for a long list. Her paper gets the hotel and the stop. I'll read her the walk when she's ready to get off. She only has to listen.
-Narron: [gentle] Will she have time to read all that on the bus?
-Linnea: [steady] Yes, if I keep it short. It's hard to write on a moving bus.
+Narron: [gentle] Will she have time to hear the walk before she gets off?
+Linnea: [steady] Yes, if I keep it short. She only has to listen.
 Narron: [soft] What if she is not sure of the stop?
 Linnea: [serious] She looks at the paper first. If she is not sure, she can ask the driver before the bus gets there. Not after, like last time. I don't want her stuck on the wrong street again.
 Narron: [soft] Is the copy ready?
@@ -99,7 +97,7 @@ Narron: [gentle] Where is she standing?
 Linnea: [relieved] On the pavement at that stop. The hotel is just behind her. She got off in the right place.
 Narron: [gentle] She's quiet.
 Linnea: [steady] I don't think she's lost. If she's not sure where she is, I'll ask her what she can see.
-Narron: [gentle] What does she say?
+Narron: [gentle] Where is she now?
 Linnea: [steady] She is walking away from the hotel now, the way the bus went. She saw the hotel and knew to get off at the next stop.
 Narron: [gentle] Tell me when she reaches the end, before she turns.
 Linnea: [steady] She's still walking the way the bus went. She can see the end now. She has not turned yet.

@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-05.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn trong cửa hàng của Linnea, buổi chiều. Không số nhà, không tên cửa hàng. High Street chỉ là câu trên giấy, câu đã khóa `Our shop is on the High Street`. Không dùng tên đường đó để chỉ chỗ hai người đang ngồi |
 | Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay, gắn việc Linnea phải nói cho mẹ biết chỗ xuống. Rồi một câu chào kênh. Rồi Linnea là ai, quan hệ một câu, chủ đề, và hai bản giấy. Linnea: Hi. Good afternoon. Dưới một phút. Không giảng trong mở đầu |
 
-Lời thoại 1925 từ. Nói rõ, khoảng 12 phút, trong khoảng 12–15 phút.
+Lời thoại 1882 từ. Nói rõ, khoảng 12 phút, sát dưới khoảng 12–15 phút.
 
 `[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn của in; chỗ hay lẫn của on; chỗ hay lẫn của at. Lời kết không dùng `[clear]`.
 
@@ -33,25 +33,23 @@ Các con vẫn ở trường khi xe mẹ tới. Tan học lúc bốn giờ, xe m
 
 Narron hỏi có muốn ông ra đón ở trạm không, không phải ông đã đi. Sáng nay Aino nói `Let me walk on my own. Don't send anyone to meet me at the stop.` Lần trước không ai trên phố giúp. Nếu bà gọi và bị lạc, hai người sẽ đi đón. Không đi chỉ vì giấy còn sai, và không đi trước lúc bà lạc. Narron ở lại. Rồi ông bảo cô đọc dòng đầu.
 
-Dòng cũ trên cả hai bản: `The hotel is in the left.` Giấy của mẹ cũng còn chữ đó, và mẹ đang cầm giấy. Cô sửa thành `on the left`, và thêm chỗ xuống. Thấy khách sạn vẫn chưa cho biết trạm. Trạm kế tiếp nằm ngay sau khách sạn, không phải tại cửa. Bút nằm trên bàn viết. Không có sách. Cô đọc lại: bản của cô có cả hai dòng. Bản của mẹ vẫn là bản cũ. Ngay khi mẹ gọi, cô nói cả hai thay đổi, trước khi mẹ thấy khách sạn.
+Dòng cũ trên cả hai bản: `The hotel is in the left.` Giấy của mẹ cũng còn chữ đó, và mẹ đang cầm giấy. Cô sửa thành `on the left`, và thêm chỗ xuống. Thấy khách sạn vẫn chưa cho biết trạm. Trạm kế tiếp nằm ngay sau khách sạn, không phải tại cửa. Không có sách. Không có lượt hỏi bút trên bàn: Aino đã cầm bút từ đầu, và bà dùng bút đó khi chép trên xe. Cô đọc lại: bản của cô có cả hai dòng. Bản của mẹ vẫn là bản cũ. Ngay khi mẹ gọi, cô nói cả hai thay đổi, trước khi mẹ thấy khách sạn.
 
-Phố: chú giải street đứng trước câu phố, và lượt kết bằng `Our shop is on the High Street.` Cô không đọc ra một lỗi `at` rồi tự chữa trong cùng một lúc.
+Phố: lượt đó là `I'll put the street name here. Our shop is on the High Street.` Không có chú giải `you know` trước tên phố. Cô không đọc ra một lỗi `at` rồi tự chữa trong cùng một lúc.
 
-Đi bộ, sau khi phố đã được gọi tên, vẫn một giọng kể cho Narron: từ trạm, bà ở trên phố xe vừa chạy, đi cùng hướng xe, cuối phố đó mới rẽ phải vào High Street. Siêu thị thẳng phía trước. Cửa hàng ngay cạnh. Nếu sau khi rẽ mà không thấy siêu thị, bà có thể hỏi `Where is the supermarket?` Bản của Linnea nói `It's straight ahead.` Thấy siêu thị thì thấy cửa hàng bên cạnh. Cô không thêm một ngã rẽ không có trên đường. Trên xe, mẹ chỉ viết khách sạn và chỗ xuống. Đoạn đi bộ cô sẽ đọc khi mẹ sẵn sàng xuống, mẹ chỉ cần nghe. Giấy giữ ngắn vì xe đang chạy khó viết. Nếu không chắc trạm, xem giấy trước, rồi hỏi tài xế trước khi xe tới, không hỏi sau như lần trước. Khi giấy đã đủ, cô đợi cuộc gọi, không viết thêm. Bản cô sẽ đọc để trên bàn, không đọc theo trí nhớ.
+Đi bộ, sau khi phố đã được gọi tên, vẫn một giọng kể cho Narron: từ trạm, bà ở trên phố xe vừa chạy, đi cùng hướng xe, cuối phố đó mới rẽ phải vào High Street. Siêu thị thẳng phía trước. Cửa hàng ngay cạnh. Nếu sau khi rẽ mà không thấy siêu thị, bà có thể hỏi `Where is the supermarket?` Bản của Linnea nói `It's straight ahead.` Thấy siêu thị thì thấy cửa hàng bên cạnh. Cô không thêm một ngã rẽ không có trên đường. Trên xe, mẹ chỉ viết khách sạn và chỗ xuống. Đoạn đi bộ cô sẽ đọc khi mẹ sẵn sàng xuống, mẹ chỉ cần nghe. Xe là chỗ xấu cho một danh sách dài, nên giấy chỉ giữ hai dòng đó. Narron hỏi bà có kịp nghe đoạn đi bộ trước khi xuống không. Cô nói có, nếu giữ ngắn, vì mẹ chỉ cần nghe. Nếu không chắc trạm, xem giấy trước, rồi hỏi tài xế trước khi xe tới, không hỏi sau như lần trước. Khi giấy đã đủ, cô đợi cuộc gọi, không viết thêm. Bản cô sẽ đọc để trên bàn, không đọc theo trí nhớ.
 
 Aino gọi, đã ở trên xe, đã có ghế, giấy trong tay. Linnea gọi `Mum` trước khi bảo bà gạch `in`, viết `on`, và thêm `Get off at the next stop, just after the hotel`. Cả hai dòng nằm trên giấy của mẹ trước khi khách sạn hiện. Cô vẫn lo vì mẹ nói rất khẽ. Cửa sổ còn là nhà, chưa phải khách sạn. Cô bảo mẹ nhìn ra cửa sổ, khách sạn sắp tới bên trái. Lượt sau, mẹ đã thấy khách sạn bên trái qua cửa sổ xe. Người nghe được hỏi sẽ bảo bà làm gì. Linnea nói `Get off at the next stop`. Xe không dừng tại cửa. Xe đang qua khách sạn, bà vẫn ngồi. Bà thấy trạm ngay sau khách sạn. Không cần hỏi tài xế. Giọng bà chắc hơn.
 
-Rồi dòng đi bộ, vẫn trước khi xác nhận bà đã xuống. Cô nói rõ đây là lúc trước khi xuống, không phải lúc bà đang tìm phố. Ở trên phố xe đang chạy, đi cùng hướng, cuối phố đó mới rẽ phải vào High Street. Siêu thị thẳng phía trước, cửa hàng ngay cạnh. Bà biết hướng. Bà xuống xe. Linnea chưa gọi bố, vì mẹ chưa ở đây với cô. Bà đứng trên vỉa hè ở trạm đó, khách sạn vừa ở phía sau: bà đã xuống đúng chỗ. Khoảng im không phải là lạc. Bà đi khỏi khách sạn, cùng chiều xe. Khách sạn cho biết chỗ, dòng trạm mới khiến bà xuống. Bà thấy cuối phố, chưa rẽ. Narron hỏi bà đã rẽ phải chưa. Rồi bà đang ở trên High Street, thấy siêu thị thẳng phía trước, thấy cửa hàng ngay cạnh, không hỏi ai. Từ bàn này Linnea thấy được cửa hàng. Lần trước mẹ không tới cửa đó.
+Rồi dòng đi bộ, vẫn trước khi xác nhận bà đã xuống. Cô nói rõ đây là lúc trước khi xuống, không phải lúc bà đang tìm phố. Ở trên phố xe đang chạy, đi cùng hướng, cuối phố đó mới rẽ phải vào High Street. Siêu thị thẳng phía trước, cửa hàng ngay cạnh. Bà biết hướng. Bà xuống xe. Linnea chưa gọi bố, vì mẹ chưa ở đây với cô. Bà đứng trên vỉa hè ở trạm đó, khách sạn vừa ở phía sau: bà đã xuống đúng chỗ. Khoảng im không phải là lạc. Narron hỏi bà đang ở đâu. Bà đi khỏi khách sạn, cùng chiều xe. Khách sạn cho biết chỗ, dòng trạm mới khiến bà xuống. Bà thấy cuối phố, chưa rẽ. Narron hỏi bà đã rẽ phải chưa. Rồi bà đang ở trên High Street, thấy siêu thị thẳng phía trước, thấy cửa hàng ngay cạnh, không hỏi ai. Từ bàn này Linnea thấy được cửa hàng. Lần trước mẹ không tới cửa đó.
 
 Narron hỏi có phải mẹ ở cửa không. Khăn đỏ để Linnea nhận ra mẹ, một lần, ở cửa. Cô cúp máy rồi mời: `Come and sit at the table, Mum.` Cô gọi bố sau khi mẹ đã ngồi: `Dad, Mum's here with me. She's safe.` Ông trả lời, không im. Cô nói với ông chỗ xuống, và nói mẹ đang ngồi trong phòng này. Đó là cuộc gọi cô muốn. Sau khi cuộc gọi đó xong, cô mới nói với mẹ `Please come to dinner tomorrow.` Aino nói yes. Đứa nhỏ hơn sẽ nắm tay mẹ. Cô không nói `I don't know` hôm nay.
 
 ## Gloss, trong nhịp, không dừng
 
-Không gọi người nghe. Không dừng. Không chèn giữa hai vế của một câu chỉ đường.
+Ba từ shop, hotel, street không có mệnh đề `you know`. Câu đó từng ngồi trong lượt giao bản giấy, trong lượt chỗ xuống, và trước tên High Street, đúng lúc tai cần giữ chỗ. Ba lượt đó kết bằng việc: `Linnea has a copy here.` `When she sees the hotel on her left, she gets off at the next stop, just after the hotel.` `I'll put the street name here. Our shop is on the High Street.`
 
-- Mở, Narron, ngay sau `her shop`, trước hai bản giấy, để lượt kết ở `Linnea has a copy here`: `A shop, you know, a place where people buy things.`
-- Linnea, ngay sau `what the hotel looks like`, trước câu xuống xe, để lượt kết ở `The bus does not stop at the door`: `A hotel, you know, a place where you pay and you sleep.`
-- Linnea, ngay sau `street name`, trước câu phố, để lượt kết ở `Our shop is on the High Street`: `A street, you know, a road in a town.`
+Không gọi người nghe. Không dừng. Không chèn giữa hai vế của một câu chỉ đường.
 
 Supermarket không phải từ thứ tư. Không giảng đồ ăn. Câu của giấy là `Where is the supermarket? It's straight ahead.`
 
@@ -78,10 +76,12 @@ Quay lại bằng câu hỏi, không bằng nhãn: `Could the children meet her?
 
 Không đọc bảng in với sông, hồ, núi, xe hơi. Không dạy near.
 
-## Hai lần Linnea nói on cho mặt bàn và cho phố, rồi một lần dừng
+## Hai lần Linnea nói on cho mặt giấy và cho phố, rồi một lần dừng
 
-1. Bút để sửa bản ở bàn. `There's a pen on the desk.`
+1. Chữ trên giấy của mẹ. `Mum has the same word on her paper.`
 2. Dòng phố. `Our shop is on the High Street.` Không có câu `For our shop, it's on the High Street.` Cô không nói `I nearly wrote "at".`
+
+`There's a pen on the desk` không nói. Aino đã cầm bút từ đầu và dùng nó trên xe. Không có bút thứ hai trên bàn.
 
 `The hotel is on the left` là câu chỉ đường, nói trước lần dừng này, trong lúc sửa `in the left`. Lần dừng không kể lại câu đó, và không biến `on the left` thành luật của dòng phố. `She's on the bus now` nói sau lần dừng, trên điện thoại, không mở lần dừng thứ hai cho on. `on a different street` là phố của lần lạc, không phải câu bài.
 
@@ -123,7 +123,7 @@ Không dạy at class, in class. Không dạy at với nhà.
 
 `Go straight on` không được nói. Giấy dùng `It's straight ahead`. Không dạy `go straight ahead`, không dạy `go straight on`. `Take a right` không nói. Câu của tập là `turn right`. Không có `turn left`, không có `on the right`. Không dùng first, then, next để xếp các chặng.
 
-`Go away!` không nói. `Sit down, please` không nói. Hai người đã ngồi. Câu mời Aino là `Come and sit at the table`. `Don't spend too much money` không nói. `Please put the book on the shelf` không nói. Không có sách trên bàn. Bút nằm trên bàn viết. `Do not use the lift in the event of fire` không nói. `Play it again, please` không nói. `Stop!` không nói. `Don't be late` không nói. `Don't talk to the driver` không nói: nếu không chắc trạm, hỏi tài xế trước khi xe tới chỗ đó vẫn là bước an toàn hơn. Không có lần dừng riêng cho mệnh lệnh.
+`Go away!` không nói. `Sit down, please` không nói. Hai người đã ngồi. Câu mời Aino là `Come and sit at the table`. `Don't spend too much money` không nói. `Please put the book on the shelf` không nói. Không có sách trên bàn. Không có bút trên bàn. Bút Aino cầm từ đầu, dùng khi chép trên xe. `Do not use the lift in the event of fire` không nói. `Play it again, please` không nói. `Stop!` không nói. `Don't be late` không nói. `Don't talk to the driver` không nói: nếu không chắc trạm, hỏi tài xế trước khi xe tới chỗ đó vẫn là bước an toàn hơn. Không có lần dừng riêng cho mệnh lệnh.
 
 Trên điện thoại, các dòng được nói lại vì Aino cần nghe hoặc cần viết, mỗi lần có một việc mới: bà tự đọc dòng đã sửa, thấy cửa, thấy trạm sau khách sạn, nói tên phố, xuống xe, thấy siêu thị, tới cửa. Không phải lần dừng.
 
