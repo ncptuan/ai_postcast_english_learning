@@ -17,15 +17,15 @@ Speaker key trong thoại và trong `voices.json`: **Saskia**. Thêm key này c�
 | Tốc độ | Tự nhiên, rõ. Chậm lại khi nói sister, brother, father, và khi nói there's, there are, there isn't, there aren't. Ấm hơn khi nói giày có lỗ và khi kể Bram cười sáng nay |
 | Quan hệ | She lives near me. |
 
-Năm giờ bố tới cửa bếp lấy túi ra công viên cho em Lotte. Lần trước Saskia đưa ông túi đứng trước, túi xanh, không có giày. Giày có lỗ nằm trong túi đỏ, ở lại cửa. Lotte khóc, không chạy. Bố mang túi xanh về, không mở thư trong túi. Đêm đó Fleur không biết túi đỏ là của Lotte, nên để nguyên. Saskia không ra cửa.
+Năm giờ Fleur đưa túi đỏ của Lotte cho bố, ngoài cửa bếp, rồi bố đi bộ ra công viên. Lần trước Saskia đưa túi xanh. Giày có lỗ nằm trong túi đỏ, ngay trong cửa. Lotte khóc, không chạy. Bố mang túi xanh về, không đọc thư trong túi. Tối Fleur không biết túi đỏ là của ai. Đêm Lotte đi ngang túi, không được nói. Saskia không ra cửa.
 
-Chiều nay cô ở bàn. Thư cho Fleur nằm cạnh cốc, tên Fleur ở ngoài. Fleur đã nhận lời đưa túi, nhưng hỏi nếu bố tới trước thì sao. Bram để túi xanh ở cửa, giày anh đang đi. Saskia nhờ Narron đặt túi đó lên ghế trống sau lưng cô, ghế Bram ngồi sáng nay, đến khi bố đi. Từ cửa không thấy ghế. Cô ở ghế của mình. Bố đợi ở cửa. Fleur vào bàn trước, rồi quay ra đưa túi đỏ. Lotte đang ở công viên, chưa chạy. Cú điện và bữa tối với Bram đều là việc sắp tới.
+Chiều nay cô ở bàn. Thư cho Fleur nằm cạnh cốc. Fleur đã nhận vào bàn trước, rồi mới đụng túi, và đã hỏi nếu bố tới trước. Bram để túi xanh ngay trong cửa, phía trước túi đỏ, giày anh đang đi. Saskia nhờ Narron đặt túi đó lên ghế trống sau lưng cô đến khi bố đi, rồi trả về cửa và báo Bram. Bố dừng ngoài cửa. Fleur vào bàn, nghe hoặc đọc thư, nhặt túi đỏ trên đường ra. Lotte đang ở công viên, chưa chạy. Cú điện sau khi cô bé chạy, và lời kể với bố khi ông về, đều là việc sắp tới. Không có lời nói với bố lúc ông đang ở cửa.
 
-Narron lúc đầu muốn dán giấy lên túi đỏ. Saskia không nhận. Cô không ra cửa. Thư đã ở cạnh cốc.
+Narron hỏi có dán giấy lên túi đỏ không. Saskia không dán. Cô không ra cửa. Thư đã ở cạnh cốc.
 
 ## Cảm xúc
 
-Ba lần Narron dừng, Saskia im và đợi. Không nói chen vào lời giải.
+Một lần Narron dừng, ở câu *there's* và *there is*. Saskia im và đợi. Không nói chen vào lời giải.
 
 | Lúc | Cảm xúc | Tag |
 | --- | --- | --- |
@@ -50,22 +50,21 @@ Ba lần Narron dừng, Saskia im và đợi. Không nói chen vào lời giải
 | Nếu im, thư vẫn cạnh cốc, Fleur vào bàn trước | Vững | `[steady]` |
 | Túi xanh là của Bram | Vững | `[steady]` |
 | Bram cười, cô không kể, không ra cửa | Thẳng | `[serious]` |
-| Ba lần dừng | Im, đợi | không nói |
-| Không ra cửa nữa, chưa kiểm túi | Khẽ | `[quiet]` |
-| Không có giấy trên túi đỏ | Thẳng | `[serious]` |
-| Hỏi túi xanh, hỏi giấy | Không chắc | `[unsure]` |
-| Nhờ dời túi Bram, trả lời câu của Fleur | Thẳng | `[serious]` |
-| Ghế Bram, cô đợi | Vững | `[steady]` |
-| Cảm ơn, cô ở ghế, không cần thấy cửa | Nhẹ | `[relieved]` |
-| Nếu Bram về sớm | Thẳng | `[serious]` |
-| Năm giờ: bố đợi cửa, Fleur vào bàn rồi quay ra | Vững | `[steady]` |
-| Bữa tối sẽ nói với Bram | Mềm | `[soft]` |
+| Một lần dừng, there's và there is | Im, đợi | không nói |
+| Tay trên bàn, không tin tay mình ở cửa | Khẽ | `[quiet]` |
+| Không dán giấy, thư ở cạnh cốc | Thẳng | `[serious]` |
+| Hỏi túi xanh, vì Narron vừa qua cửa | Không chắc | `[unsure]` |
+| Nhờ dời túi Bram đến khi bố đi | Thẳng | `[serious]` |
+| Ghế Bram, lấy túi xanh, để túi đỏ | Vững | `[steady]` |
+| Cảm ơn, giày vẫn trong túi đỏ | Nhẹ | `[relieved]` |
+| Không tự đưa túi, Fleur đã nhận | Vững | `[steady]` |
+| Đường của Fleur: vào bàn, ra cửa, bố ở ngoài | Vững | `[steady]` |
 | Lotte đang đợi, công viên gần, mong cú điện | Mềm | `[soft]` |
-| Muốn bố về sau cú điện, không im | Vững | `[steady]` |
+| Mong bố về và nói đã thấy Lotte chạy | Vững | `[steady]` |
 | Năm giờ ngồi ghế, xin Narron ở lại | Vững | `[steady]` |
 | Cảm ơn đã ở lại | Nhẹ | `[relieved]` |
-| Câu nói với bố nếu ông tới trước | Vững | `[steady]` |
-| Nói lại ba câu shadow | Vững | `[steady]` |
+| Nếu bố tới trước, Fleur vẫn đưa túi ra | Vững | `[steady]` |
+| Nói lại một câu cho Fleur | Vững | `[steady]` |
 | Bốn ý Narron nói với khán giả | Im, còn ngồi | không nói |
 
 Quốc tịch và quê vẫn là Hà Lan. Chữ trên YouTube và TikTok gọi nước là the Netherlands, và gọi giọng người nghe thấy, tức giọng Mỹ. Không gọi bản thu này là giọng Hà Lan. Không giả giọng Hà Lan bằng chính tả sai.
