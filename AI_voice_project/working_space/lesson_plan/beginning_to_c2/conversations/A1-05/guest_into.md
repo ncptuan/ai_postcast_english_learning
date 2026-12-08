@@ -10,28 +10,28 @@ Speaker key trong thoại và trong `voices.json`: **Linnea**. Thêm key này c�
 | Giới tính | nữ |
 | Quốc tịch | Finnish |
 | Quê | Helsinki, Finland |
-| Đang ở | Bàn trong cửa hàng của cô, gần nhà Narron, buổi chiều. Mẹ Aino đang ở khách sạn, rồi lên xe buýt. Không nói số nhà, không nói tên cửa hàng |
+| Đang ở | Bàn trong cửa hàng của cô, gần nhà Narron, buổi chiều. Mẹ Aino đang đợi ở điểm xe buýt. Khách sạn là dấu chỗ xuống, không phải chỗ lên xe. Không nói số nhà, không nói tên cửa hàng |
 | Accent | Tiếng Anh giọng Phần Lan. Đây là giọng của nhân vật |
 | Giọng thu | Tiếng Anh giọng Mỹ. ElevenLabs không có giọng Phần Lan, nên bản nghe là giọng Mỹ |
 | Độ tuổi | 36. Không nói tuổi trong tập |
 | Tốc độ | Tự nhiên, rõ. Chậm lại khi nói shop, street, hotel, và khi đọc các dòng cho Aino trên điện thoại |
 | Quan hệ | She lives near me. |
 
-Chiều nay cô ngồi với Narron ở bàn trong cửa hàng. Mẹ Aino phải đi từ khách sạn tới cửa hàng. Giấy còn chữ nhỏ sai. Cô viết các chữ nhỏ quá nhanh vì thích âm của chữ đó, nên không nhìn tờ giấy. Cô muốn một người trên phố chỉ giúp, và muốn một danh sách dài. Aino không hỏi người lạ, và chỉ giữ được ba dòng. Bố ở Helsinki, trong bếp, chờ điện thoại. Các con đang ở trường. Khăn của Aino màu đỏ.
+Chiều nay cô ngồi với Narron ở bàn trong cửa hàng. Mẹ Aino lên xe ở điểm dừng, xuống khi thấy khách sạn bên trái, rồi đi bộ tới cửa hàng. Giấy còn chữ nhỏ sai. Cô viết các chữ nhỏ quá nhanh vì thích âm của chữ đó, nên không nhìn tờ giấy. Chỗ xuống dùng at, nên tay cô muốn viết at cho cả phố. Cô muốn một người trên phố chỉ giúp, và muốn một danh sách dài. Aino không hỏi người lạ, và chỉ giữ được ba dòng. Bố ở Helsinki, trong bếp, chờ điện thoại. Các con đang ở trường. Khăn của Aino màu đỏ. Sách trên bàn viết để Aino cầm sau khi đặt giấy xuống.
 
 ## Cảm xúc
 
-Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải. Không cười vào câu `in the left` hay `by the bus`.
+Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải. Không cười vào câu `in the left`.
 
 | Lúc | Cảm xúc | Tag |
 | --- | --- | --- |
 | Chào, mời Narron nghe giấy | Ấm | `[warmly]` |
-| Aino đang ở khách sạn, xe sắp tới | Vững | `[steady]` |
+| Aino đang đợi xe, khách sạn là chỗ xuống | Vững | `[steady]` |
 | Lần trước, phố khác, khăn đỏ, các con | Buồn | `[sad]` |
 | Các con hỏi, bố im | Buồn | `[sad]` |
 | Nhờ nói lại dòng khách sạn, tay không vững | Vững | `[steady]` |
-| `Stop!` Dòng khách sạn trên giấy sai | Thẳng | `[serious]` |
-| Khách sạn bên trái, xe ngắn | Vững | `[steady]` |
+| Dòng khách sạn trên giấy sai, không phải in | Thẳng | `[serious]` |
+| Khách sạn bên trái là cách biết chỗ xuống | Vững | `[steady]` |
 | Bố trong bếp, nhà ở Helsinki | Mềm | `[soft]` |
 | Ba lần dừng | Im, đợi | không nói |
 | Các con đang ở trường | Vững | `[steady]` |
@@ -46,9 +46,9 @@ Ba lần Narron dừng, Linnea im và đợi. Không nói chen vào lời giải
 | Tài xế, lần trước cô không xuống | Thẳng | `[serious]` |
 | Xem giấy trước, nếu không chắc thì hỏi | Thẳng | `[serious]` |
 | Mời Aino ngồi bàn | Mềm | `[soft]` |
-| Aino gọi, cô nói `by the bus` | Không chắc | `[unsure]` |
+| Aino gọi, cô đang trên xe | Không chắc | `[unsure]` |
 | Aino đang trên xe, có ghế | Nhẹ | `[relieved]` |
-| Đừng muộn, dòng khách sạn, dòng rẽ | Vững | `[steady]` |
+| Đừng nhìn muộn, cửa khách sạn chỉ hiện một lúc | Vững | `[steady]` |
 | Suýt gọi bố | Khẽ | `[quiet]` |
 | Mời ăn tối ngày mai | Mềm | `[soft]` |
 | Một tiếng yes | Nhẹ | `[relieved]` |
