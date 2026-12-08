@@ -17,19 +17,21 @@ Saskia: [sad] The blue bag was in front. The red bag was behind it. The front ba
 Narron: [quiet] Did your father speak on the way back?
 Saskia: [quiet] He came back quiet. He did not ask about the shoe. A letter was in the blue bag. I put that letter there for my father. My father's name was on that letter. He did not read it. The red bag was still at this door. I did not put the red bag in my father's hand. He was quiet from the park to this door. I still hear that quiet at this table.
 Narron: [gentle] Did anyone else hear that quiet?
-Saskia: [steady] Fleur did. Fleur is my sister too. I have two sisters and one brother. Lotte is one sister. That night Fleur came to this kitchen. She saw the red bag still at this door. She did not bring it in. It stayed at the door all night. She said my father did not speak.
+Saskia: [steady] Fleur did. She is my other sister. That night Fleur came to this kitchen. She saw the red bag still at this door. She did not bring it in. It stayed at the door all night. She said my father did not speak.
 Narron: [gentle] Where was Lotte that night?
-Saskia: [sad] Later that night Lotte came to this kitchen. She had no shoes on her feet. The red bag was still at this door. I did not put that bag in her hand. She went to her bed. The shoes stayed at the door.
+Saskia: [sad] Later that night Lotte came to this kitchen. She had no shoes on her feet. The red bag was still at this door. I did not go to that door. I did not put that bag in her hand. She went to her bed. The shoes stayed at the door.
 Narron: [gentle] Is Fleur with your father today?
 Saskia: [steady] Fleur is with my father now. She comes here with my father at five. Fleur does not take the first bag. I take the first bag. I want her to know the red bag before my father's hand takes a bag.
 Narron: [gentle] How does Fleur know the red bag?
-Saskia: [unsure] It's a letter on this chair.
-Narron: [steady] There's a letter on this chair. Who is it for?
-Saskia: [steady] There's a letter on this chair. This is my letter. It is a new letter. It is for Fleur. It is not for my father. Lotte's name is big on it. The line on it is, Lotte's bag is the red one.
+Saskia: [unsure] I wrote her a letter. There's a letter on this chair. Lotte's name is big on it.
+Narron: [steady] On this chair. Who is it for?
+Saskia: [steady] Fleur. Not my father. The line is, Lotte's bag is the red one.
+Narron: [gentle] When did you write it?
+Saskia: [quiet] This afternoon. I could still hear Lotte's cry from last time. I wrote the line for Fleur. I did not take this letter to the door. This one stays here, in this kitchen.
 Narron: [gentle] If you go quiet at five, what does Fleur have?
 Saskia: [steady] Fleur reads this letter. That line is in it. I want her to hear the line from me first. If I go quiet, she has this letter.
-Narron: [gentle] Who is the one brother?
-Saskia: [steady] Bram is my brother. This morning Bram came to this table. There are two bags at the door. One is Bram's. That one is blue. One is Lotte's. That one is red.
+Narron: [gentle] Whose bag is the blue one at the door today?
+Saskia: [steady] Bram's. He is my brother. This morning he came to this table. There are two bags at the door.
 Narron: [gentle] What did Bram say?
 Saskia: [serious] Bram's shoes were on Bram's feet. He said the blue bag stays at the door. He laughed. A bag is only a bag, he said. Then he was gone. I did not laugh. I did not tell him about the cry. In my father's hand, the blue bag makes Lotte cry.
 Narron: [warmly] Hey, Listener.
@@ -38,7 +40,7 @@ Narron: [steady] Red comes before bag. Lotte's means one person, Lotte. My comes
 Narron: [clear] We don't say It's a red bag for Lotte.
 Narron: [gentle] Okay, we were at the two bags at the door.
 Saskia: [quiet] I stayed in this chair all afternoon. After Bram left, my hands stayed on this table. If I go to the door, I take the first bag. It is close to five. I still have not seen that door. I know that about me.
-Narron: [steady] It is close to five. I want a small note on the red bag. Fleur sees the red bag before she is at the door.
+Narron: [steady] It is close to five. A note on the red bag. Fleur sees it when she comes to the door.
 Saskia: [serious] There isn't a note on the red bag. I did not put one on it. A note on a bag is for my father, and he does not read it. Last time my father's name was on the letter in the blue bag. He did not read that letter. Lotte still cried. This letter on this chair is for Fleur. She reads this letter. The bags stay with no note.
 Narron: [gentle] Your father takes the bag, and he does not take a note.
 Saskia: [serious] He takes the bag. He does not take a note. I know my father at that door. A note does not change the bag in my father's hand.
