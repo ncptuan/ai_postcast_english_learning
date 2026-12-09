@@ -46,7 +46,7 @@ Không giả giọng bằng chính tả sai. Không cười vào câu `It made n
 | Nhận mình chưa đợi clip hết | Vững | `[steady]` |
 | Trước cuộc gọi trưa, suýt gọi chó, để điện thoại lên kệ | Tiếc | `[sorry]` |
 | Đợi cạnh kệ, áo ướt, đến khi cô gọi | Bật cười | `[amused]` |
-| Trưa, Helen ở lại ghế công viên, không phải video, kể một giây và zero point five | Vững | `[steady]` |
+| Trưa, sau cuộc gọi sáng Helen đi bộ ra ghế công viên, trời nắng nên cô ở lại, không phải video, kể một giây và zero point five | Vững | `[steady]` |
 | Cô bảo để clip hết, mimic, chỉ giọng anh | Vững | `[steady]` |
 | Anh nhận: đợi clip hết, chỉ giọng anh, Chủ nhật cô không nói hộ | Vững | `[steady]` |
 | Good boy thoát ra, chó ở cửa; Helen tách lỗi này khỏi hai giọng buổi sáng | Tiếc | `[sorry]` |
