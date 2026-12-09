@@ -40,13 +40,13 @@ Không giả giọng bằng chính tả sai. Không cười vào câu `It made n
 | Helen cười, anh không | Bật cười | `[amused]` |
 | Muốn thử lại ngay; cô bảo không phải bây giờ; chó ra sàn khô ở cửa | Tiếc | `[sorry]` |
 | Gọi mỗi tên, chó đi theo về bát, rồi đuổi khoảng zero point five giây | Tiếc | `[sorry]` |
-| Chân lần nữa, áo ướt, điện thoại còn mùi bát | Tiếc | `[sorry]` |
-| Để điện thoại trong túi trên đường sang, vì không có bát | Bật cười | `[amused]` |
+| Chân lần nữa, lau điện thoại lên áo, điện thoại còn mùi bát | Tiếc | `[sorry]` |
+| Điện thoại trong túi suốt đường sang; thay áo trước khi sang, áo trong túi | Bật cười | `[amused]` |
 | Tưởng gần hơn vẫn là nhắc sau cô | Không chắc | `[unsure]` |
 | Nhận mình chưa đợi clip hết | Vững | `[steady]` |
 | Trước cuộc gọi trưa, suýt gọi chó, để điện thoại lên kệ | Tiếc | `[sorry]` |
 | Đợi cạnh kệ, áo ướt, đến khi cô gọi | Bật cười | `[amused]` |
-| Trưa, không phải video, kể một giây và zero point five | Vững | `[steady]` |
+| Trưa, Helen ở lại ghế công viên, không phải video, kể một giây và zero point five | Vững | `[steady]` |
 | Cô bảo để clip hết, mimic, chỉ giọng anh | Vững | `[steady]` |
 | Anh nhận: đợi clip hết, chỉ giọng anh, Chủ nhật cô không nói hộ | Vững | `[steady]` |
 | Good boy thoát ra, chó ở cửa; Helen tách lỗi này khỏi hai giọng buổi sáng | Tiếc | `[sorry]` |
