@@ -6,11 +6,11 @@ Narron: [gentle] You asked me to come before five.
 Saskia: [steady] Yes. I'm a bit nervous after last time. I'd rather tell Fleur which bag to take.
 Narron: [gentle] What happened when Dad got to the park?
 Saskia: [steady] My sister Lotte called. She opened the blue bag on the grass. No shoes in it. Her shoes were in the red bag, just inside the kitchen door. One shoe has a little hole, and she likes it that way. She asked for that shoe. She cried, and she didn't run. The other kids were ready to run without her.
-Narron: [gentle] Has she called you after a good run?
-Saskia: [steady] Yes. She called me laughing after a run, before the day Dad took the wrong bag. She was out of breath. She said the little hole was fine. I could hear the other kids laughing behind her.
+Narron: [gentle] What does Lotte sound like when she gets to run?
+Saskia: [steady] She called me laughing after a run, before the day Dad took the wrong bag. She was out of breath. She said the little hole was fine. I could hear the other kids laughing behind her.
 Narron: [gentle] Where is that hole?
 Saskia: [steady] Near the toe. She feels it when she runs, and she likes it. The other shoe has no hole. She still needs both shoes. Both were in the red bag.
-Narron: [steady] Where were you for that call?
+Narron: [steady] Where were you when Lotte called after that run?
 Saskia: [steady] At this table. Only the red bag was by the door that day. Dad took it. She ran, and she called from the park.
 Narron: [gentle] When Lotte called about the blue bag, what did you try to tell her?
 Saskia: [quiet] Lotte asked me twice where her shoes were. I wanted to say, "There's a red bag just inside the kitchen door, and your shoes are in it." I could hear the other kids behind her, but I couldn't get the words out.
@@ -38,22 +38,21 @@ Saskia: [steady] I asked Fleur to give Dad the bag. She said yes, then she asked
 Narron: [gentle] Did you answer on the phone?
 Saskia: [steady] No. I went quiet. Fleur said, "I don't want to pick up the wrong bag. I'll come straight to the kitchen table. You can tell me there."
 Narron: [gentle] How will Fleur know which bag?
-Saskia: [unsure] There's a letter for Fleur on the table, by my cup. I wrote it here after the call, in case I go quiet again. Her name is on the outside. The line inside says Lotte's bag is the red one. If I go quiet, Fleur can read it before she picks up the bag.
-Narron: [clear] There's a letter on the table, right by your cup. "There's a letter" means the same as "There is a letter."
+Saskia: [unsure] There's a letter for Fleur on the table, by my cup. I wrote it here after the call. Her name's on the outside. Inside, it says, "Lotte's bag is the red one." If I go quiet again, Fleur can read it before she picks up the bag.
 Narron: [gentle] Not in the bag this time.
 Saskia: [steady] No. Last time the note stayed in the red bag, and Dad took the blue one. This letter stays by my cup till Fleur gets to the table.
-Narron: [gentle] Could you call her now and say red?
-Saskia: [steady] They're already walking over. I'd rather tell Fleur at the table. If I go quiet again, she can read the letter by my cup.
+Narron: [gentle] Could you call Fleur now and tell her to take the red bag?
+Saskia: [steady] They're already walking over. I'd rather tell Fleur at the table.
 Narron: [steady] Whose bag is the blue one at the door today?
 Saskia: [steady] It's Bram's. He's my brother. He came to this table after breakfast.
 Narron: [steady] Where was Lotte's bag when she left?
-Saskia: [steady] She put the red bag just inside the door before she went to the park. She told Dad, "My bag is by the door. Five o'clock." She didn't say red. Only the red bag was by the door then. The blue one wasn't there yet. Dad heard "my bag."
+Saskia: [steady] She put the red bag just inside the door before she went to the park. I heard her tell Dad, "My shoes are in my bag by the door. Five o'clock." She didn't say red. The blue bag wasn't there yet.
 Narron: [gentle] What did Bram say when he came in?
 Saskia: [serious] He said, "Leave my bag by the door, okay? You can move it if it's in the way. I'll come back after dinner."
 Narron: [steady] Where did he leave it?
 Saskia: [serious] Just inside the door, in front of Lotte's bag. He put it there, and then he left. I watched from this chair.
-Narron: [gentle] Did you tell Bram about last time?
-Saskia: [serious] No. I wanted to tell him I'd given Dad the blue bag, and Lotte missed her run. He had already left.
+Narron: [gentle] Did you tell Bram why you were worried about his bag being in front?
+Saskia: [serious] No. By the time I thought to tell him what happened last time, he'd already left.
 Narron: [steady] Did you check the bags after he left?
 Saskia: [serious] Once. Blue in front, red behind. Just like last time. I sat back down without moving either bag. Bram wanted the blue bag by the door, so I left both bags there.
 Narron: [steady] It's nearly five.
@@ -65,15 +64,15 @@ Narron: [steady] Yes. There are two bags just inside the kitchen door. The blue 
 Saskia: [serious] Bram said I could move his bag if it was in the way. Could you put the blue bag on the empty chair behind me? You can't see that chair from the door. I'll put the bag back when Dad leaves.
 Narron: [steady] I'll take the blue bag from the door to the empty chair behind you. The red one stays by the door.
 Narron: [steady] The blue bag is on the empty chair now. There's one bag inside the door.
-Saskia: [relieved] Thanks. I can see the red bag from this chair. The shoes are still in it. I can tell Fleur to take that bag.
+Saskia: [relieved] Thanks. I can see the red bag from this chair. Lotte said her shoes were in that bag. I can tell Fleur to take it.
 Narron: [gentle] There's only one bag by the door now. You could hand it to your father.
 Saskia: [steady] I could. Last time I gave Dad the blue bag because it was in front. This time I want Fleur to know the bag by the door is Lotte's. Fleur said she'd give it to Dad. Will you stay with me while I tell her?
 Narron: [warmly] I'm back by the table. I'll stay with you.
 Saskia: [steady] When Fleur gets to the table, I'll tell her which bag. If I go quiet, show her the letter by my cup and let her read it first. Either way, Fleur picks up the red bag just inside the door and gives it to Dad outside.
 Narron: [steady] Has Lotte's run started yet?
-Saskia: [soft] Not yet. She called this afternoon from the grass. She said, "We're on the grass. We stretch first, and I have my socks on. Please don't be late." The grass is wet. She won't run in socks.
+Saskia: [soft] Not yet. She called this afternoon from the grass. She said, "We're on the grass. We're going to stretch first. I'm still in my socks. Please don't be late." The grass is wet. She won't run in socks.
 Narron: [steady] Is the park far from this door?
-Saskia: [steady] It's a five-minute walk from this door. They start at five fifteen. If Dad leaves at five, Lotte can put both shoes on while the others stretch.
+Saskia: [steady] It's a five-minute walk from this door. The run starts at five fifteen. If Dad leaves at five, Lotte can put both shoes on while the others stretch.
 Saskia: [soft] I hope Lotte calls me after the run. I want to hear her laugh about that little hole again.
 Narron: [steady] It's five.
 Saskia: [steady] I hear steps outside. I'm staying in this chair.
@@ -86,12 +85,13 @@ Narron: [steady] Dad's got the red bag now. He's leaving for the park.
 Saskia: [steady] Lotte still has time to put both shoes on. I'll wait here and hope she calls after the run.
 Narron: [gentle] And Bram's bag?
 Saskia: [steady] I'll put Bram's bag back by the door now. When he comes back after dinner, I'll tell him here at the table why I asked you to move it.
-Narron: [warmly] Your friend's at your kitchen table and wants their bag. It's the only bag just inside the door. What would you say to help them find it?
+Narron: [steady] You told Fleur which bag was Lotte's, and she gave it to Dad.
+Narron: [clear] There's a letter on the table, right by your cup. "There's a letter" means the same as "There is a letter."
+Narron: [warmly] Fleur's at your kitchen table. She asks, "Which bag should I give Dad?" There's only one bag just inside the door, and it's Lotte's. What would you tell Fleur?
 Narron: [warmly] Now say Saskia's lines with us if you want.
 Narron: [steady] There's one bag just inside the door.
 Narron: [steady] It's Lotte's.
 Saskia: [steady] There's one bag just inside the door. It's Lotte's.
 Narron: [steady] That's the end of today's lesson.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.
-Narron: [steady] You told Fleur which bag was Lotte's, and she gave it to Dad.
 Narron: [warmly] See you in the next episode. Bye.
