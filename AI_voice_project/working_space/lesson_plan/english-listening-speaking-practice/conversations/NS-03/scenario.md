@@ -11,19 +11,19 @@ Lời thu: `working_space/dialogue/episodes/NS-03.txt` — chỉ câu nói. ID, 
 | Bậc | A2 |
 | Trục | Nhắc lại sau khi người nói dừng: sau khi clip hết, nói lại câu vừa nghe, bắt chước cách câu đó được nói, lúc đó chỉ còn giọng mình |
 | Từ mới | Không khóa. Hàng không có ô chủ đề từ |
-| Hướng | Callum tâm sự. Sáng nay chó bỏ cái bát. Anh kể vì việc đó còn nặng, không phải đến để xin một bài học |
-| Chỗ ngồi | Bàn bếp nhà Narron, tối nay. Điện thoại của Callum trên bàn. Biscuit ở nhà anh, cạnh cửa sau. Không số nhà, không tên đường, không tên chỗ làm |
-| Mở | Câu đầu là việc người nghe làm được hôm nay: đợi đến khi giọng kia dừng, rồi nói câu đó bằng chỉ giọng mình, vì nếu nói trong lúc câu của Helen còn chạy thì Chủ nhật Biscuit nghe hai câu. Rồi chào kênh. Narron giới thiệu Callum, bàn bếp, điện thoại, công viên Chủ nhật, câu của Helen. Callum chào Hi. Khoảng 55 giây, dưới một phút |
+| Hướng | Callum tâm sự. Sáng nay ở nhà anh nói đè clip của Helen và Biscuit đặt chân vào bát. Anh kể vì việc đó còn nặng, không phải đến để xin một bài học |
+| Chỗ ngồi | Bàn bếp nhà Narron, tối nay. Điện thoại của Callum trên bàn. Biscuit ở nhà anh, cạnh bát, lúc anh đóng cửa. Không số nhà, không tên đường, không tên chỗ làm |
+| Mở | Câu đầu là việc người nghe làm được hôm nay: để một khoảng lặng ngắn trong câu, rồi nói nốt bằng chỉ giọng mình. Việc gắn vào chuyện: sáng nay ở nhà Callum nói đè clip của Helen và Biscuit đặt chân vào bát. Chủ nhật ở công viên anh tự nói cùng câu đó, không có clip để nói đè, nhưng vẫn phải để một khoảng lặng ngắn giữa Biscuit và sit. Rồi chào kênh. Narron giới thiệu Callum, bàn bếp, điện thoại của Callum trên bàn, clip của Helen trên máy đó, câu trên clip. Callum chào Hi, rồi nói Chủ nhật anh dắt chó và mang bát ra công viên, Helen ngồi ghế sát cỏ xem, và anh muốn xem Biscuit có ngồi và ở lại vì anh như với Helen không. Khoảng dưới một phút |
 
-Lời thoại 1921 từ. Ở khoảng 160 từ một phút, đúng 12,0 phút. Nằm trong cửa sổ 12–15 phút.
+Lời thoại 1943 từ. Ở khoảng 160 từ một phút, khoảng 12,1 phút. Nằm trong cửa sổ 12–15 phút.
 
-Giọng bài: thoải mái. Câu đùa nằm trong chuyện: chân chó lịch sự giữa bát nước, Helen bảo chó biết chia, điện thoại nổi tiếng, áo ướt là bạn dở, Narron mất một chữ còn Callum được điện thoại ướt, điện thoại đang ghi chú, good boy phải đợi. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
+Giọng bài: thoải mái. Câu đùa nằm trong chuyện: Helen cười còn Callum không, điện thoại trên bàn còn mùi bát, chó ổn còn điện thoại thì không, Narron mất một chữ còn Callum được điện thoại ướt. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
 
-Không gọi người nghe là Listener. Một lần dừng, cho việc nhắc sau khi người nói dừng. `[clear]` hai lần: câu mở, và đúng một câu ở lần dừng chỉ chỗ hay lẫn. Bài có một phần quan trọng, nên một lần dừng. Không thêm `[clear]` cho đủ số. Một giây và khoảng 0,5 giây là chất liệu trong lời giải, không thành lần dừng thứ hai, không thành quy tắc độ trễ. Không thêm chuyện cho đủ phút.
+Không gọi người nghe là Listener. Một lần dừng, cho việc nhắc sau khi người nói dừng. `[clear]` hai lần: câu mở, và đúng một câu ở lần dừng chỉ chỗ hay lẫn. Bài có một phần quan trọng, nên một lần dừng. Không thêm `[clear]` cho đủ số. Một giây và khoảng zero point five giây là chất liệu trong lời giải, không thành lần dừng thứ hai, không thành quy tắc độ trễ. Không nói half. Không thêm chuyện cho đủ phút.
 
-Bài không khóa từ. Không gloss từ mới. Lần Helen nói mimic, cùng câu có «say it the way I said it». Không câu `you know`. Trong thoại, 0,5 giây nói thành zero point five. Đó là chữ «about 0.5 seconds behind» của trang. Trang không in half. Tập không nói half.
+Bài không khóa từ. Không gloss từ mới. Lần Helen nói mimic, cùng câu có «say the line the way I did». Không câu `you know`. Trong thoại, 0,5 giây nói thành zero point five. Đó là chữ «about 0.5 seconds behind» của trang. Trang không in half. Tập không nói half.
 
-Không dạy nói cùng lúc, nhịp, hát theo, liều năm đến mười phút. Không chọn nhìn script hay không nhìn. Không dạy số lần, tốc độ 0,75 hay 1,25, 0,5x. Không lấy «about a second behind» của trang hướng dẫn làm quy tắc. Không gọi tên listen and repeat. Không lấy một phần tư giây, Chorusing, hay Shadowing Mode. Không dạy nhờ người kia nói chậm lại. Không biến can-do thành kết quả. Không gọi độ trễ một giây là cấm mọi khoảng chờ. Không gộp một giây và 0,5 giây thành một khoảng. Không gọi 0,5 giây là nhắc sau khi người nói dừng. Only your voice không phải lúc đuổi theo audio đang chạy.
+Không dạy nói cùng lúc, nhịp, hát theo, liều năm đến mười phút. Không chọn nhìn script hay không nhìn. Không dạy số lần, tốc độ 0,75 hay 1,25, 0,5x. Không lấy «about a second behind» của trang hướng dẫn làm quy tắc. Không gọi tên listen and repeat. Không lấy một phần tư giây, Chorusing, hay Shadowing Mode. Không dạy nhờ người kia nói chậm lại. Không biến can-do thành kết quả. Không gọi độ trễ một giây là cấm mọi khoảng chờ. Không gộp một giây và zero point five giây thành một khoảng. Không gọi zero point five giây là nhắc sau khi người nói dừng. Only your voice không phải lúc đuổi theo audio đang chạy. Khoảng lặng trước sit là phần của câu lệnh, không phải khoảng chờ trước khi nhắc.
 
 Tuổi 34 chỉ ở `guest_into.md`, không nói trong thoại.
 
@@ -31,82 +31,98 @@ Tuổi 34 chỉ ở `guest_into.md`, không nói trong thoại.
 
 Mục này là đời Callum. Thứ tự nói nằm ở file thoại.
 
-Callum người Úc. Sống gần Narron. Tối nay ngồi ở bàn bếp nhà Narron. Điện thoại trên bàn. Chó Biscuit ở nhà anh. Helen để một câu trên điện thoại: Biscuit, sit, and stay by the bowl. Cô để một khoảng lặng ngắn trước sit. Callum ghét khoảng lặng. Anh luôn nói vào đó. Chủ nhật sáng, công viên gần nhà anh, Helen ngồi ghế dài và không nói câu đó. Bát xanh mang theo. Điện thoại ở trong túi. Biscuit cần một giọng.
+Callum người Úc. Sống gần Narron. Tối nay ngồi ở bàn bếp nhà Narron. Điện thoại trên bàn là của Callum, còn mùi nước trong bát. Trên máy có một clip của Helen. Điện thoại ở trong túi suốt đường sang. Anh lấy ra khi ngồi xuống. Chó Biscuit ở nhà anh, không đi cùng. Lúc anh đóng cửa, chó còn ở cạnh bát. Clip nói: Biscuit, sit, and stay by the bowl. Cô nói tên, rồi một khoảng lặng ngắn trước sit. Callum hay nhảy vào đúng chỗ đó. Chủ nhật tới anh dắt Biscuit đi bộ ra công viên gần nhà, bát xanh để trong túi đến khi ra cỏ. Helen ngồi ghế sát cỏ và không nói câu đó. Anh muốn xem Biscuit có ngồi và ở lại vì anh, như nó làm với Helen. Biscuit cần một giọng: giọng Callum. Không có clip để nói đè, nhưng anh vẫn phải để khoảng lặng giữa tên và sit.
 
-**Chủ nhật trước, công viên đó.** Helen nói câu từ ghế. Bát trên cỏ. Biscuit ngồi. Callum thêm «come on, Biscuit» đúng vào khoảng lặng. Chó giữ giọng Helen, không lấy chữ thêm. Trên xe về, chó ở ghế sau, nhìn ra cửa sổ. Callum nói lại câu, không thêm chữ. Chó không ngồi. Câu đó không kéo chó về cái bát.
+**Chủ nhật trước, công viên đó.** Ghế sát cỏ. Bát trên cỏ, trước ghế. Helen nói câu từ ghế. Trong khoảng lặng Callum thêm «come on, Biscuit». Chó ngồi khi Helen nói sit, và ngồi lại đó. Helen nhìn Callum, không nhìn chó: chó ngồi vì sit, không cần lời thêm. Trên xe về, chó ở ghế sau. Callum bảo chó vô lễ, rồi nhận chính mình là người đã chen lời. Narron đặt người nghe lại công viên: chó đã nghe Helen, Callum không cần nhảy vào. Callum vẫn thử câu của Helen trên xe, muốn xem chó có nghe mình không. Chó chỉ nhìn ra cửa sổ. Không có bát để chó ở lại bên cạnh. Đó không phải một phép thử ra hồn. Khi dùng câu đó, bát để trên cỏ ở công viên, hoặc trong nhà cách cửa sau vài bước.
 
-**Sáng nay, tám giờ, nhà Callum, bát xanh cạnh cửa sau.** Video với Helen. Callum bắt đầu một giây sau khi cô bắt đầu, lúc giọng cô còn chạy. Cô đã tới stay, anh còn ở sit. Biscuit nghe hai câu, đứng lên, đặt chân vào bát. Nước vào điện thoại. Helen cười một lần rồi hết cười. Cô bảo nghe hai giọng, chó không chọn được, trưa cô gọi. Cuộc gọi tắt. Chó rời bát, đứng cạnh cửa sau.
+**Sáng nay, tám giờ, nhà Callum.** Gọi video. Helen im, chỉ nhìn. Bát xanh cách cửa sau vài bước, vào phía trong phòng. Callum phát clip. Anh định bắt đầu cùng cô, nhưng vào sau một giây. Clip đã tới stay, anh còn ở sit. Biscuit nghe clip và anh, đứng lên, đặt chân vào bát. Nước bắn vào điện thoại. Anh để máy sát bát để chó nghe clip. Helen cười một lần. Anh không cười. Anh hỏi Helen có được thử lại không. Cùng clip, cùng bát. Helen bảo nghe hai giọng, không phải bây giờ, trưa cô gọi. Cúp máy. Chó rời bát, đi thẳng ra cửa sau. Sàn ở cửa còn khô.
 
-Anh nói độ trễ một giây không có lý: cô đã sang một chữ khác. Đó là việc anh gặp sáng nay, với con chó này và câu này. Không thành lệnh cấm mọi khoảng chờ.
+Độ trễ một giây không giúp: anh còn ở sit khi clip tới stay. Sau khi cúp máy, chó đi thẳng ra cửa sau. Đó là việc anh gặp sáng nay, với con chó này và câu này. Không thành lệnh cấm mọi khoảng chờ. Bỏ bát xảy ra sau khi cúp máy, không phải ngay lúc hai giọng lệch chữ.
 
-**Vẫn sáng, vẫn nhà anh.** Anh gọi chó lại bát, đuổi theo audio khoảng zero point five giây trong lúc clip còn chạy. Chân vào nước lần nữa. Chó về cửa. Áo anh ướt, nằm trong túi. Điện thoại trên bàn Narron vẫn còn mùi nước. Anh tưởng gần hơn là cùng một việc, chỉ đỡ hơn. Narron sửa trong chuyện, không thành lần dừng: clip còn chạy. Anh nhận: không phải đợi đến khi cô dừng, mà là đuổi.
+**Sau cuộc gọi đó, vẫn nhà anh, trước giờ trưa.** Anh còn đứng cạnh bát. Anh tưởng có thể đứng quá xa để Biscuit nghe, nên ra chỗ sàn khô cạnh cửa sau và chỉ gọi tên. Chó nhìn anh. Anh quay lại bát, chó đi theo. Tới bát anh mới bật clip, vào khoảng zero point five giây sau khi clip bắt đầu, vẫn nói đè. Chân vào bát lần nữa. Chó uống rồi về cửa. Anh lau điện thoại lên áo. Áo nằm trong túi. Điện thoại trên bàn Narron vẫn còn mùi bát.
 
-**Trước giờ trưa, vẫn nhà anh.** Chó không nhìn bát. Anh không thử lần thứ ba. Điện thoại để trên kệ, xa nước. Anh đợi cuộc gọi, áo vẫn ướt.
+Anh tưởng gần hơn vẫn là nhắc sau cô, chỉ đỡ hơn. Narron sửa trong chuyện, không thành lần dừng: clip còn chạy. Anh nhận: chưa đợi clip hết. Chuyện sang lúc anh đợi cuộc gọi trưa. Một lần sửa không khép chuyện.
 
-**Trưa, Helen gọi từ ghế dài ở công viên gần nhà anh.** Anh kể một giây và zero point five giây. Cô không chọn số nào là khoảng đúng. Cô bảo để clip hết. Sau khi cô dừng, anh nói câu đó, bắt chước cách cô nói, chỉ giọng anh. Chủ nhật cô không nói. Nếu cô nói, chó lại nghe hai giọng.
+**Trước giờ cô gọi, vẫn nhà anh.** Chó không nhìn bát. Anh suýt gọi lại, rồi thôi. Điện thoại để trên kệ. Anh đợi cạnh kệ, áo vẫn ướt, đến khi cô gọi.
 
-Anh thử ngay trên cuộc gọi. Clip đã dừng, nhưng good boy thoát ra trước sit. Chó không lại bát. Helen bảo good boy không có trong câu của cô.
+**Trưa, Helen gọi từ ghế dài ở công viên gần nhà anh.** Anh nhấc điện thoại từ kệ. Lần này không phải gọi video, nên anh kể Biscuit đã ra cửa sau sau khi cúp máy. Cô hỏi anh đã thử lại chưa. Anh kể lần vào sau một giây khi clip bắt đầu, rồi lần vào sau khoảng zero point five giây. Cô bảo để clip hết, rồi nói câu theo cách cô nói. Try to mimic it. Chỉ giọng anh. Anh nhận: anh sẽ đợi clip hết, rồi bắt chước cách cô nói câu đó, chỉ giọng anh. Chủ nhật anh ra lệnh. Cô ngồi ghế xem, không nói hộ.
 
-**Sau bữa trưa, vẫn nhà anh.** Nước sáng còn trên sàn. Anh đợi đến khi cô dừng, không nói good boy. Rồi anh nói câu, bắt chước cách cô nói, chỉ giọng anh. Chó từ cửa lại bát. Chân khô. Anh vẫn muốn nói đè lúc clip còn chạy, vì anh thấy thế giống người thật hơn một bài kiểm tra. Narron kể mình ở chỗ làm cũng nói trước khi người kia hết câu, rồi mất chữ cuối. Anh nói chó đã ngồi, nhưng anh không biết mình tin khoảng lặng hay chỉ giữ nó đủ lâu. Sau lần ngồi đó anh ở lại với chó và không phát clip nữa. Helen chưa nghe lần ngồi này. Cuộc gọi trưa là good boy, không phải lần này. Miệng anh vẫn muốn khoảng lặng biến mất. Nếu anh lấp khoảng lặng, chó rời bát và chân tìm nước. Lần kế để Helen nghe.
+Anh thử ngay trên cuộc gọi. Clip đã hết, nhưng good boy thoát ra trước sit. Chó ở lại cửa, không lại bát. Helen nói lần này chỉ có giọng anh. Clip đã hết. Anh đặt good boy vào khoảng lặng. Thử lại sau ăn trưa. Giữ khoảng lặng trước sit. Nỗi sợ của Callum là khoảng lặng: Chủ nhật trước anh chen khi Helen đang nói câu, và lúc trưa anh không giữ được khoảng lặng trong chính câu của mình.
 
-**Chiều, Helen gọi lại từ ghế đó, trước khi rời công viên.** Anh đợi đến khi cô dừng, bắt chước cả khoảng lặng, chỉ giọng anh, không good boy. Chó ở lại bát. Helen bảo đó là anh, cô nghe ra cách cô nói, và nghe ra anh. Chủ nhật cô ở ghế đó, không nói câu. Điện thoại để trong túi.
+**Sau bữa trưa, vẫn nhà anh.** Chó còn ở cửa sau. Anh phát clip, để hết. Anh nói Biscuit. Anh muốn lấp khoảng lặng bằng good boy, nhưng im. Rồi anh nói sit và nói nốt câu, chỉ giọng anh. Anh nghe móng trên sàn cạnh cửa. Anh không nói tên lần nữa. Chó từ cửa lại bát và ngồi. Lần này nó không đứng lên, không có chân trong nước. Ở công viên anh sẽ không có clip để nhắc cách Helen nói. Một lần ngồi chưa đủ để anh tin mình giữ được khoảng lặng khi cô nhìn.
+
+Narron kể mình ở chỗ làm cũng nói trước khi người kia hết câu, rồi mất chữ cuối. Callum đáp: Narron mất một chữ, anh được điện thoại ướt. Narron không lặp câu đùa. Narron hỏi một lần làm đúng đã khiến anh thấy sẵn sàng cho Chủ nhật chưa. Chưa. Mới đúng một lần.
+
+Sau lần ngồi đó anh ở lại với chó và không phát clip nữa. Trưa Helen chỉ nghe lần có good boy. Anh muốn cô nghe lần anh giữ được khoảng lặng.
+
+**Chiều, Helen gọi lại, vẫn từ ghế đó.** Lần này là gọi video. Callum xoay điện thoại để cô thấy Biscuit đang đứng cạnh bát. Cô bảo thử một lần, phía cô im. Chó đứng vì từ sau trưa nó ở đó, chuông điện thoại kêu thì nó đứng lên, không quay ra cửa. Anh đợi clip hết. Phía Helen im. Anh nói Biscuit, ngừng, rồi nói sit. Khoảng lặng đó nằm trong câu. Nó không phải lúc chờ clip. Anh bắt chước cách Helen nói, chỉ giọng anh, không good boy. Chó ngồi và ở lại bát. Helen nghe ra khoảng lặng trước sit, và trên video thấy chó ngồi vì anh. Chủ nhật cô ở ghế đó, không nói câu. Điện thoại để trong túi. Không cần điện thoại.
 
 ## Gloss
 
-Không có từ mới. Mimic được nói nghĩa một lần, trong câu của Helen: say it the way I said it. Không dừng.
+Không có từ mới. Mimic được nói nghĩa một lần, trong câu của Helen: say the line the way I did, rồi try to mimic it. Không dừng.
 
 ## Bốn lần Callum nói việc đã khóa
 
 Mỗi lần một mốc khác. Không đọc lại một câu cho đủ số.
 
-1. Trưa, anh nhận lời. Mới: Chủ nhật Helen không nói, câu đó là của anh.
-2. Sau bữa trưa, chó từ cửa về bát, chân khô.
-3. Chiều, Helen nghe ra anh. Mới: điện thoại Chủ nhật ở trong túi, cô không nói câu đó.
-4. Sau lần dừng, sáng Chủ nhật trên cỏ. Mới: bát mang theo vì câu nói stay by the bowl, good boy hoặc điện thoại ló ra thì chân lại tìm nước. Anh vẫn ghét khoảng lặng, và anh giữ khoảng lặng.
+1. Trưa, anh nhận lời. Mới: Chủ nhật anh ra lệnh, Helen chỉ xem, cô không nói hộ.
+2. Sau bữa trưa, chó từ cửa về bát và ngồi. Mới: anh không nói tên lần nữa; không có chân trong nước.
+3. Chiều, Helen nghe ra khoảng lặng và thấy cái ngồi trên video. Mới: điện thoại Chủ nhật ở trong túi, cô không nói câu đó.
+4. Sau lần dừng, kế hoạch Chủ nhật. Mới: đi bộ từ nhà, bát giữ trong túi đến khi tới cỏ; nếu chó nhìn Helen, anh vẫn giữ khoảng lặng. Rồi tại bàn bếp anh nói trọn câu, giữ khoảng lặng trước sit, không good boy; công viên vẫn là chỗ anh chưa tin.
 
-Lần dừng đứng sau lần ba, trên câu vừa nói. Lần bốn là phần chuyện sau câu quay lại.
+Lần dừng đứng sau lần ba. Narron hỏi nếu tập với clip lần nữa thì Callum sẽ làm gì. Lần bốn là phần chuyện sau câu quay lại.
 
 ## Một câu lệch, sửa trong chuyện, không thành lần dừng
 
-Sau lần đuổi zero point five giây, anh nói mình đang nhắc sau cô, chỉ gần hơn. Narron nói clip còn đang chạy. Anh nói lại: không phải đợi đến khi cô dừng, mà là đuổi. Chuyện sang lúc anh đợi cuộc gọi trưa. Một lần sửa không khép chuyện.
+Sau lần đuổi zero point five giây, anh nói mình đang nhắc sau cô, chỉ gần hơn. Narron nói clip còn đang chạy. Anh nói lại: chưa đợi clip hết. Chuyện sang lúc anh đợi cuộc gọi trưa. Một lần sửa không khép chuyện.
 
 ## Một lần dừng
 
-Narron gọi tên mẫu trên câu vừa nói, lấy cái bát lúc clip đã dừng làm ví dụ. Callum hỏi một giây có phải nhắc sau không, vì anh bắt đầu sau Helen. Narron nói cô còn đang nói, anh ở sit, cô ở stay, và anh đã nói việc đó không có lý. Callum nói lại: không có lý. Đúng một câu `[clear]` chỉ chỗ hay lẫn: độ trễ một giây không phải nhắc sau khi người nói dừng. Callum nói zero point five cũng vậy, giọng cô còn trong phòng. Narron nói đó cũng là đuổi, đó là việc anh gặp với con chó này và câu này, và không thành lệnh cấm mọi khoảng chờ. Callum nói không chọn số, cô dừng. Callum không giảng quy tắc. Không liệt kê các câu anh vừa nói. Không giảng lại. Không có hai lượt Narron liền nhau.
+Narron hỏi nếu tập với clip lần nữa thì Callum sẽ làm gì. Callum nói anh sẽ để clip hết, rồi bắt chước cách Helen nói câu đó, kể cả khoảng lặng, chỉ giọng anh. Narron gọi tên mẫu trên câu đó. Callum hỏi lần một giây có phải bắt đầu sau cô không. Đúng một câu `[clear]` chỉ chỗ hay lẫn: anh bắt đầu sau khi clip bắt đầu, không phải sau khi clip dừng, nên anh còn ở sit trong lúc clip đã ở stay. Callum nói zero point five giây cũng vậy, vì anh còn nghe clip. Narron nói vấn đề không phải khoảng zero point five giây, mà là clip còn đang chạy. Callum nói anh nghe lúc clip hết, anh không đếm. Callum không giảng quy tắc. Không liệt kê các câu anh vừa nói. Không có hai lượt Narron liền nhau trong lần dừng.
 
-`That line you just said is the one for today. You repeat after the speaker stops. You try to mimic what was said. Then it is only your voice. Her clip had stopped. Biscuit stayed by the bowl.`
+`If you practised with the clip again, what would you do?`
 
-`But the one second. Is that not repeating after? I started after her.`
+`I'd let the clip finish. Then I'd try to mimic the way Helen said it, pause and all. Just my voice.`
 
-`She was still going. You were on sit. She was on stay. You said that made no sense.`
+`Right. Repeat after the speaker stops. Try to mimic the way the line was said.`
 
-`It made no sense.`
+`But that first try. I did start after her, didn't I?`
 
-`[clear]` đúng câu: `We don't call a one-second delay the same thing as repeating after the speaker stops.`
+`[clear]` đúng câu: `You started after the clip started, not after it stopped, so you were on sit while the clip was on stay.`
 
-`Zero point five was the same. Her voice was still in the room.`
+`Same at zero point five seconds. I could still hear the clip.`
 
-`About zero point five was the same chase. Her voice was still there. That is what you found, with this dog and this line. It is not a rule that every short wait is wrong.`
+`The problem wasn't the zero point five seconds. It was that the clip was still going.`
 
-`No number. She stops.`
+`Right. I listen for the end of the clip. I don't count.`
 
-Quay lại: `Sunday morning. On the grass at the park near your place.` Callum nói tiếp.
+Quay lại: `So what's the plan for Sunday at the park?` Callum nói kế hoạch. Chủ nhật chưa xảy ra. Anh chưa biết chó có ngồi không.
 
 ## Khép
 
-Narron chào để khép chuyện: `I'm glad, Callum.` Rồi Narron đặt các câu. Narron nói một lần: `Callum, let's say these lines together. You can say them with us if you want.`
+Narron hỏi anh có lái xe không. Anh đi bộ từ nhà. Anh giữ bát trong túi đến khi tới cỏ. Narron hỏi nếu chó nhìn Helen. Cô không nói câu. Anh vẫn giữ khoảng lặng, kể cả khi chó nhìn cô.
 
-Rồi Narron nói ba câu:
+Rồi ngay tại bàn, Narron bảo nói câu như Chủ nhật, giữ khoảng lặng trước sit. Callum nói «Biscuit ... sit, and stay by the bowl». Narron: `That's it. No good boy.` Anh nói bếp này không có chó và Helen không ngồi xem ở đây. Chủ nhật cả hai sẽ ở đó. Đó là lúc anh sợ mình sẽ lấp khoảng lặng.
+
+Narron đáp: `That's fair. The kitchen was the easy part.` Rồi Narron đặt các câu. Một lần, trước các câu, Narron mời nói sau khi anh dừng, không mời nói cùng lúc clip còn chạy:
+
+`Callum, I'll say these lines. You can say each one after I stop, if you want.`
+
+Callum: `When you've finished. Just my voice.`
+
+Rồi Narron nói một câu, Callum nói lại câu đó sau khi Narron dừng. Ba câu:
 
 `Repeat after the speaker stops.`
 
-`Try to mimic what was said.`
+`Try to mimic the way the line was said.`
 
 `Then it is only your voice.`
 
-Callum nhận lời và nói lại. Người nghe nói theo hoặc không.
+Sau mẫu đó, Narron dành lượt cho người nghe. Câu mẫu nằm trong lời mời, để người nghe biết mình nói câu nào:
 
-Sau shadow, Narron mời người nghe một câu về việc của chính họ: `You can also try saying one sentence about your own life, if you want.`
+`Your turn. Let me finish, then say it the way I do. Biscuit ... sit, and stay by the bowl.`
+
+Người nghe nói theo hoặc không. Khi thu, chừa đủ một lượt sau câu đó — dài bằng lúc nói trọn «Biscuit ... sit, and stay by the bowl» — rồi mới sang lời kết. Nhịp không ghi trong file thoại. Không mời thêm một câu về việc của người nghe.
 
 Callum còn ngồi đến hết lời chào tạm biệt. Anh không nói các ý sau. Narron không gloss, không dừng, không dùng `[clear]`.
 
@@ -116,7 +132,7 @@ Callum còn ngồi đến hết lời chào tạm biệt. Anh không nói các �
 
 `You can also follow us on Facebook and TikTok, or support the show with a donation. The links are in the description.`
 
-`One line, after the voice has stopped, can be enough for a dog and for a person.`
+`On Sunday, it'll be Callum's voice. We'll see what Biscuit does.`
 
 `See you in the next episode. Bye.`
 
@@ -128,4 +144,4 @@ ID: NS-03. Khách: Callum.
 
 Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
 
-[A2] Narron and Callum talk about Biscuit, the blue bowl, and Helen's line on the phone. This episode teaches repeating after the speaker stops, trying to mimic what was said, with only your voice. One second and about 0.5 seconds are two tries, not a rule for how long to wait. This row locks no new words. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].
+[A2] Narron and Callum talk about Biscuit, the blue bowl, and Helen's line on the phone. This episode teaches repeating after the speaker stops, trying to mimic the way the line was said, with only your voice. One second and about 0.5 seconds are two tries, not a rule for how long to wait. This row locks no new words. Say the last sentences with us after the speaker stops. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].
