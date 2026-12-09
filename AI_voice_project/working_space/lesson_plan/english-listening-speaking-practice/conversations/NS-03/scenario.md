@@ -13,9 +13,9 @@ Lời thu: `working_space/dialogue/episodes/NS-03.txt` — chỉ câu nói. ID, 
 | Từ mới | Không khóa. Hàng không có ô chủ đề từ |
 | Hướng | Callum tâm sự. Sáng nay ở nhà anh nói đè clip của Helen và Biscuit đặt chân vào bát. Anh kể vì việc đó còn nặng, không phải đến để xin một bài học |
 | Chỗ ngồi | Bàn bếp nhà Narron, tối nay. Điện thoại của Callum trên bàn. Biscuit ở nhà anh, cạnh bát, lúc anh đóng cửa. Không số nhà, không tên đường, không tên chỗ làm |
-| Mở | Câu đầu là việc người nghe làm được hôm nay: để một khoảng lặng ngắn trong câu, rồi nói nốt bằng chỉ giọng mình. Việc gắn vào chuyện: sáng nay ở nhà Callum nói đè clip của Helen và Biscuit đặt chân vào bát. Chủ nhật ở công viên anh tự nói cùng câu đó, không có clip để nói đè, nhưng vẫn phải để một khoảng lặng ngắn giữa Biscuit và sit. Rồi chào kênh. Narron giới thiệu Callum, bàn bếp, điện thoại của Callum trên bàn, clip của Helen trên máy đó, câu trên clip. Callum chào Hi, rồi nói Chủ nhật anh dắt chó và mang bát ra công viên, Helen ngồi ghế sát cỏ xem, và anh muốn xem Biscuit có ngồi và ở lại vì anh như với Helen không. Khoảng dưới một phút |
+| Mở | Câu đầu là việc người nghe làm được hôm nay: nghe một câu, đợi người nói hết, rồi bắt chước câu đó bằng giọng mình. Việc gắn vào chuyện: sáng nay ở nhà Callum nói đè clip của Helen và Biscuit đặt chân vào bát. Chủ nhật ở công viên anh tự nói cùng câu đó, không có clip để nói đè, nhưng vẫn phải để một khoảng lặng ngắn giữa Biscuit và sit. Rồi chào kênh. Narron giới thiệu Callum, bàn bếp, điện thoại của Callum trên bàn, clip của Helen trên máy đó, câu trên clip. Callum chào Hi, rồi nói Chủ nhật anh dắt chó và mang bát ra công viên, Helen ngồi ghế sát cỏ xem, và anh muốn xem Biscuit có ngồi và ở lại vì anh như với Helen không. Khoảng dưới một phút |
 
-Lời thoại 1932 từ. Ở khoảng 160 từ một phút, khoảng 12,1 phút. Nằm trong cửa sổ 12–15 phút.
+Lời thoại 1948 từ. Ở khoảng 160 từ một phút, khoảng 12,2 phút. Nằm trong cửa sổ 12–15 phút.
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: Helen cười còn Callum không, điện thoại trên bàn còn mùi bát, chó ổn còn điện thoại thì không, Narron mất một chữ còn Callum được điện thoại ướt. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
 
@@ -45,7 +45,7 @@ Anh tưởng gần hơn vẫn là nhắc sau cô, chỉ đỡ hơn. Narron sửa
 
 **Trước giờ cô gọi, vẫn nhà anh.** Chó không nhìn bát. Anh suýt gọi lại, rồi thôi. Điện thoại để trên kệ. Anh đợi cạnh kệ, áo vẫn ướt, đến khi cô gọi.
 
-**Trưa, Helen gọi từ ghế dài ở công viên gần nhà anh.** Cô ở lại ghế đó. Anh nhấc điện thoại từ kệ. Lần này không phải gọi video, nên anh kể Biscuit đã ra cửa sau sau khi cúp máy. Cô hỏi anh đã thử lại chưa. Anh kể lần vào sau một giây khi clip bắt đầu, rồi lần vào sau khoảng zero point five giây. Cô bảo để clip hết, rồi nói câu theo cách cô nói. Try to mimic it. Chỉ giọng anh. Anh nhận: anh sẽ đợi clip hết, rồi bắt chước cách cô nói câu đó, chỉ giọng anh. Chủ nhật anh ra lệnh. Cô ngồi ghế xem, không nói hộ.
+**Trưa, Helen gọi từ ghế dài ở công viên gần nhà anh.** Sau cuộc gọi sáng cô đi bộ tới đó. Trời nắng nên cô ở lại ghế đó. Anh nhấc điện thoại từ kệ. Lần này không phải gọi video, nên anh kể Biscuit đã ra cửa sau sau khi cúp máy. Cô hỏi anh đã thử lại chưa. Anh kể lần vào sau một giây khi clip bắt đầu, rồi lần vào sau khoảng zero point five giây. Cô bảo để clip hết, rồi nói câu theo cách cô nói. Try to mimic it. Chỉ giọng anh. Anh nhận: anh sẽ đợi clip hết, rồi bắt chước cách cô nói câu đó, chỉ giọng anh. Chủ nhật anh ra lệnh. Cô ngồi ghế xem, không nói hộ.
 
 Anh thử ngay trên cuộc gọi. Clip đã hết, nhưng good boy thoát ra trước sit. Chó ở lại cửa, không lại bát. Helen nói lần này chỉ có giọng anh. Clip đã hết. Anh đặt good boy vào khoảng lặng. Thử lại sau ăn trưa. Giữ khoảng lặng trước sit. Nỗi sợ của Callum là khoảng lặng: Chủ nhật trước anh chen khi Helen đang nói câu, và lúc trưa anh không giữ được khoảng lặng trong chính câu của mình.
 
