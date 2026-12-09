@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/NS-03.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn bếp nhà Narron, tối nay. Điện thoại của Callum trên bàn. Biscuit ở nhà anh, cạnh cửa sau. Không số nhà, không tên đường, không tên chỗ làm |
 | Mở | Câu đầu là việc người nghe làm được hôm nay: đợi đến khi giọng kia dừng, rồi nói câu đó bằng chỉ giọng mình, vì nếu nói trong lúc câu của Helen còn chạy thì Chủ nhật Biscuit nghe hai câu. Rồi chào kênh. Narron giới thiệu Callum, bàn bếp, điện thoại, công viên Chủ nhật, câu của Helen. Callum chào Hi. Khoảng 55 giây, dưới một phút |
 
-Lời thoại 1945 từ. Ở khoảng 160 từ một phút, đúng 12,2 phút. Nằm trong cửa sổ 12–15 phút.
+Lời thoại 1921 từ. Ở khoảng 160 từ một phút, đúng 12,0 phút. Nằm trong cửa sổ 12–15 phút.
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: chân chó lịch sự giữa bát nước, Helen bảo chó biết chia, điện thoại nổi tiếng, áo ướt là bạn dở, Narron mất một chữ còn Callum được điện thoại ướt, điện thoại đang ghi chú, good boy phải đợi. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
 
@@ -72,19 +72,21 @@ Sau lần đuổi zero point five giây, anh nói mình đang nhắc sau cô, ch
 
 ## Một lần dừng
 
-Narron gọi tên mẫu trên câu vừa nói. Callum hỏi một giây có phải nhắc sau không, vì anh bắt đầu sau Helen. Narron giữ chỗ hay lẫn trong một lượt ngắn: cô còn đang nói, anh ở sit, cô ở stay, một giây là việc khác, và một giây không thành lệnh cấm mọi khoảng chờ. Callum nói zero point five cũng vậy, giọng cô còn trong phòng. Narron nói đó cũng là đuổi, rồi cô dừng thì anh nói. Đúng một câu `[clear]` chỉ chỗ hay lẫn: độ trễ một giây không phải nhắc sau khi người nói dừng. Callum nói không chọn số, cô dừng. Callum không giảng quy tắc. Không liệt kê các câu anh vừa nói. Không giảng lại.
+Narron gọi tên mẫu trên câu vừa nói, lấy cái bát lúc clip đã dừng làm ví dụ. Callum hỏi một giây có phải nhắc sau không, vì anh bắt đầu sau Helen. Narron nói cô còn đang nói, anh ở sit, cô ở stay, và anh đã nói việc đó không có lý. Callum nói lại: không có lý. Đúng một câu `[clear]` chỉ chỗ hay lẫn: độ trễ một giây không phải nhắc sau khi người nói dừng. Callum nói zero point five cũng vậy, giọng cô còn trong phòng. Narron nói đó cũng là đuổi, đó là việc anh gặp với con chó này và câu này, và không thành lệnh cấm mọi khoảng chờ. Callum nói không chọn số, cô dừng. Callum không giảng quy tắc. Không liệt kê các câu anh vừa nói. Không giảng lại. Không có hai lượt Narron liền nhau.
 
-`That line you just said is the one for today. You repeat after the speaker stops. You try to mimic what was said. Then it is only your voice. Her clip had stopped. Biscuit heard you, and he stayed by the bowl. Helen heard you, not the phone.`
+`That line you just said is the one for today. You repeat after the speaker stops. You try to mimic what was said. Then it is only your voice. Her clip had stopped. Biscuit stayed by the bowl.`
 
 `But the one second. Is that not repeating after? I started after her.`
 
-`She was still going. You were on sit. She was on stay. A delay of one second is a different thing. You said that made no sense. That is what you found, with this dog and this line. It is not a rule that every short wait is wrong.`
+`She was still going. You were on sit. She was on stay. You said that made no sense.`
+
+`It made no sense.`
+
+`[clear]` đúng câu: `We don't call a one-second delay the same thing as repeating after the speaker stops.`
 
 `Zero point five was the same. Her voice was still in the room.`
 
-`About zero point five was the same chase. Her voice was still there. She stops. You speak. That is the whole thing.`
-
-`[clear]` đúng câu: `We don't call a one-second delay the same thing as repeating after the speaker stops.`
+`About zero point five was the same chase. Her voice was still there. That is what you found, with this dog and this line. It is not a rule that every short wait is wrong.`
 
 `No number. She stops.`
 

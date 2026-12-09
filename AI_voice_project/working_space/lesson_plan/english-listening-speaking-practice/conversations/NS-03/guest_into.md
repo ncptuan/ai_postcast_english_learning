@@ -18,7 +18,7 @@ Speaker key trong thoại và trong `voices.json`: **Callum**. Key chưa có tro
 
 Biscuit nghe hai giọng thì rời cái bát. Helen để câu «Biscuit, sit, and stay by the bowl» trên điện thoại, có một khoảng lặng ngắn trước sit. Callum ghét khoảng lặng và hay nói vào đó. Sáng nay anh bắt đầu trễ một giây, rồi đuổi khoảng zero point five giây trong lúc clip còn chạy. Trưa Helen bảo đợi đến khi cô dừng, rồi nói lại, chỉ giọng anh. Chủ nhật ở công viên gần nhà anh, điện thoại ở trong túi, Helen không nói câu đó.
 
-Một lần Narron dừng. Callum hỏi một giây có phải nhắc sau không, rồi nói zero point five cũng vậy vì giọng Helen còn trong phòng. Sau câu `[clear]`, anh nói không chọn số, cô dừng. Anh không giảng quy tắc. Sau shadow, Narron nói với khán giả, anh im và còn ngồi.
+Một lần Narron dừng. Callum hỏi một giây có phải nhắc sau không. Narron nhắc cô còn đang nói, anh ở sit, cô ở stay. Callum nói lại là không có lý. Sau câu `[clear]`, anh nói zero point five cũng vậy vì giọng Helen còn trong phòng, rồi nói không chọn số, cô dừng. Anh không giảng quy tắc. Sau shadow, Narron nói với khán giả, anh im và còn ngồi.
 
 Không giả giọng bằng chính tả sai. Không cười vào câu `It made no sense`. Câu đó nói vững. Câu `I told myself I was repeating after her` nói không chắc, rồi sửa ngay.
 
@@ -59,6 +59,7 @@ Không giả giọng bằng chính tả sai. Không cười vào câu `It made n
 | Đợi cô dừng, mimic, chỉ giọng anh, không good boy | Vững | `[steady]` |
 | Helen bảo đó là anh, Chủ nhật điện thoại trong túi | Vui | `[pleased]` |
 | Lần dừng, một giây có phải nhắc sau không | Không chắc | `[unsure]` |
+| Lần dừng, nói lại là không có lý | Vững | `[steady]` |
 | Lần dừng, zero point five cũng vậy, giọng cô còn trong phòng | Vững | `[steady]` |
 | Không chọn số, cô dừng thì anh nói | Vững | `[steady]` |
 | Chủ nhật, bát mang theo, điện thoại trong túi, vẫn ghét khoảng lặng nhưng giữ | Vui | `[pleased]` |
