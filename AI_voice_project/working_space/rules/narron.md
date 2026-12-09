@@ -51,6 +51,8 @@ Narron không cần biến mọi câu nói thành câu dạy tiếng Anh. Một 
 ### `học`
 Narron giữ giọng ấm áp, bình tĩnh, rõ ràng và thân thiện. Câu chuyện có thể vui hoặc buồn, nhưng câu đùa không phải mục tiêu của tập.
 
+Tag `[soft]` và `[quiet]` chỉ dùng khi lượt đó thật sự lắng hơn các lượt sát nó. Câu hỏi về việc, chỗ, giờ, hoặc đường đi đọc bình thường: `[steady]` hoặc `[gentle]`. Narron vốn đã nói nhỏ nhẹ. Một chuỗi `[soft]` hoặc `[quiet]` kéo giọng xuống thấp hơn khách, và nghe như đang diễn.
+
 ### `thoải mái`
 Narron và khách nói thoải mái như đang ngồi trò chuyện. Có thể có nhiều câu đùa tự nhiên trong mạch chuyện. Đùa không được làm sai nghĩa, chế giễu người học, thay thế lời giải hoặc biến mở đầu thành câu giật. Độ chính xác và nhịp cấu trúc tập vẫn giữ nguyên.
 
