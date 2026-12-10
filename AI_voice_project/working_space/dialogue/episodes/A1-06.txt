@@ -30,7 +30,7 @@ Narron: [gentle] Here you go. I already paid for the coffee. Let's sort out the 
 Narron: [gentle] Is one apple enough if you get some bread too?
 Noor: [steady] Yes. I'd like an apple with the bread.
 Narron: [gentle] The dark bread is by your hand. The white bread is further down the counter.
-Noor: [serious] The dark bread by my hand. Samir eats this kind too. I'd like that one, please.
+Noor: [serious] Samir eats this kind too. I'd like that one, please.
 Narron: [steady] We can both see the dark bread, so that one works here. I'd like is short for I would like. You can ask for some bread, too.
 Narron: [clear] We don't say I like a cup of coffee when we want one now.
 Narron: [gentle] Let's check the price of the dark bread.
