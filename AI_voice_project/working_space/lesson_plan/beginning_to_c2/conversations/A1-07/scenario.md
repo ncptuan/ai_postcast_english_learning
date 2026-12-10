@@ -11,139 +11,143 @@ Lời thu: `working_space/dialogue/episodes/A1-07.txt` — chỉ câu nói. ID, 
 | Bậc | A1 |
 | Trục | can / can't / could / couldn't |
 | Ba từ | swim, speak, play |
-| Hướng | Dalia tâm sự. Cô nhờ Narron ngồi cùng trước khi nói với Karim. Cô không xin cách nói. Hai người khác nhau về lúc nói |
-| Chỗ ngồi | Ghế ở mép hồ bơi công cộng, gần nhà Narron, chiều thứ Bảy. Karim đang ở trong nước. Không số nhà, không tên hồ, không tên đường |
-| Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay: nói với ai đó điều mình không làm được, như Dalia cần nói với anh. Anh đang ở trong hồ. Cô đang ở trên ghế. Rồi một câu chào kênh. Rồi Dalia là ai, quan hệ một câu, ghế, hồ, chiều thứ Bảy, Karim. Dalia: Hi. Good afternoon. Khoảng nửa phút. Không giảng trong mở đầu |
+| Hướng | Dalia tâm sự. Cô nhờ Narron ngồi cùng trước khi nói với Karim. Cô không xin cách nói. Hai người khác nhau về lúc nói: cô muốn đợi mẹ, Narron muốn câu nói tới trước khi cô nắm tay Karim |
+| Chỗ ngồi | Ghế ở mép hồ bơi công cộng, gần nhà Narron, chiều thứ Bảy. Karim đang ở đầu xa của hồ. Quầy ở cạnh cửa, đối diện ghế. Không số nhà, không tên hồ, không tên đường |
+| Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay: nói với ai đó điều mình không làm được, như Dalia cần nói với anh. Anh đang ở trong hồ. Cô đang ở trên ghế. Rồi một câu chào kênh. Rồi Dalia là ai, quan hệ một câu, ghế, hồ, chiều thứ Bảy, Karim. Dalia: Hi. Thanks for sitting with me. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1994 từ. Nói rõ, khoảng 12,5 phút, trong khoảng 12–15 phút.
+Lời thoại 1929 từ. Nói rõ, khoảng 12 phút, trong khoảng 12–15 phút.
 
-`[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn `can to` trên câu speak vừa nói; chỗ hay lẫn `can` cho ngày cũ; chỗ hay lẫn trả lời `Could I` bằng `you could`. Lời kết không dùng `[clear]`. Narron có một lần `[soft]`, lúc nhận nụ cười của chính mình.
+`[clear]` đúng 4 lần, mỗi lần một câu: câu mở; chỗ hay lẫn `can to` trên câu speak vừa nói; chỗ hay lẫn `can` cho ngày Huda còn nói được nhiều thứ tiếng; chỗ hay lẫn `Could I` của câu xin với ngày cũ. Lời kết không dùng `[clear]`. Narron có một lần `[soft]`, lúc nhận nụ cười của chính mình.
 
-Ba lần dừng là ba phần của trục: khả năng bây giờ (`can` / `can't`), khả năng ngày đã qua (`could` / `couldn't`), và câu xin hoặc câu đề nghị (`Can I` / `Could I`, rồi `Can I help?`). Sửa trong chuyện không có. Không gài câu sai để có chỗ sửa.
+Ba lần dừng là ba phần của trục: khả năng bây giờ (`can` / `can't`), khả năng ngày đã qua (`could` / `couldn't`), và câu xin hoặc câu đề nghị (`Can I` / `Could I`, rồi `Can I help?`). Sửa trong chuyện không có. Không gài câu sai để có chỗ sửa. Lần dừng chỉ gọi câu của cảnh vừa xảy ra, không dồn quy tắc viết `cannot` hay `don't` trước can.
 
 ## Chuyện
 
-Một việc: Dalia chưa nói với Karim rằng cô không bơi được. Chiều nay anh đang ở trong hồ, gần nhà Narron. Cô ngồi trên ghế ở mép hồ. Vài phút trước anh ngoái lại, chỉ nước cạnh anh. Cô không gọi anh lại. Tay cô ở trên ghế. Nếu cô im, cô cười, và anh tưởng cô sẽ xuống. Cô không muốn nụ cười đó hôm nay.
+Một việc: Dalia chưa nói với Karim rằng cô không bơi được. Chiều nay anh đang ở đầu xa của hồ, gần nhà Narron. Cô ngồi trên ghế ở mép hồ. Cô ghé cửa Narron trên đường tới. Vài phút trước Karim ở đầu xa, ngoái lại, chỉ nước cạnh anh. Cô ở trên ghế. Nếu cô im, cô cười thay cho câu không, và anh tưởng cô sẽ xuống. Cô sợ nói thì anh lên bờ, vì thứ Bảy là buổi chiều anh ở trong nước. Cô không nói chắc anh sẽ lên.
 
-Narron muốn cô nói từ ghế này, trước khi bàn tay anh đưa ra. Anh vẫn ở trong nước. Dalia muốn đợi. Cô sợ nói bây giờ thì anh lên, và khoảng thời gian trong nước của anh hết. Quan điểm đó giữ đến khi bàn tay thật sự đưa ra. Cô không nói vì Narron bảo. Cô nói vì nếu anh kéo, quân cờ đen trong túi cũng xuống nước.
+Huda, mẹ cô, đang ở nhà. Mẹ chơi cờ được. Tuần trước mẹ đưa quân đen và nói, Bring it next time. I'll bring the board, and we'll play here. Ván ở trên ghế này, trong lúc Karim bơi. Quân cờ là lời hẹn, không phải lý do cô phải nói.
 
-Huda, mẹ cô, đang ở nhà mẹ. Mẹ chơi cờ được. Quân đen của bàn cờ nằm trong túi Dalia từ tuần trước. Mẹ để đó để cô quay lại một cái ghế, không quay lại nước. Không có quân này, ván không bắt đầu. Sáng nay mẹ gọi bằng tiếng Pháp, một thứ tiếng dùng ở nhà. Mẹ có bàn cờ, mẹ hỏi quân đen. Dalia nhận. Cô chưa nói với mẹ về bàn tay của Karim. Mẹ tưởng đoạn đi bộ là việc khó, không phải bàn tay.
+Quầy ở cạnh cửa, đối diện ghế. Cửa ở ngay sau người phụ nữ ở quầy. Người đó vẫy hai lần: lần một chỉ Dalia, lần hai chỉ cửa. Dalia không biết bà muốn gì, và cô không nói tiếng Spanish. Có thể bà muốn một cái tên. Karim nói được Spanish, French và Italian. Mỗi thứ Bảy anh nói với bà. Dalia không làm việc đó. Kế hoạch: khi anh bơi xong, anh hỏi giúp. Cô không muốn anh lên sớm chỉ để làm việc ấy.
 
-Người ở bàn hồ dùng tiếng Spanish. Dalia không dùng tiếng đó. Karim nói được Spanish, French và Italian. Hôm nay cô cần Spanish cho bàn hồ. French là để nói với Huda. Italian hôm nay không cần. Kế hoạch lúc đó: khi Karim vào mép hồ, anh nói với người ở bàn, bằng Spanish, rằng Dalia ở trên ghế. Anh không phải đứng ngoài nước để làm việc đó. Người ở bàn đã nhìn ghế hai lần. Dalia vẫn muốn đợi. Nếu cô ra bàn bây giờ, cô không có Spanish, chỉ có nụ cười.
+Sáng nay mẹ gọi bằng tiếng Pháp, thứ tiếng dùng ở nhà. Mẹ có bàn cờ, hỏi quân đen còn ở với Dalia không. Dalia nhận. Mẹ không biết Karim cứ mời cô xuống nước.
 
-Thứ Bảy tuần trước, cùng ghế này. Karim ra đầu xa. Từ ghế, anh nhỏ. Anh gọi tên cô hai lần. Tay cô ở trên ghế. Câu cô sẽ nói khi anh lại gần: `Karim, I couldn't see you.` Anh quay lại thì cô cười, không nói. Anh không sao. Cô thấy khó ở trong người. Anh vẫn tưởng cô sẽ xuống. Người ở bàn hôm đó cũng nhìn. Cô cười với người đó, không nói, rồi người đó về cuối ngày. Hôm nay là một người khác. Cô không muốn đưa nụ cười cũ cho người mới.
+Thứ Bảy tuần trước, cùng ghế. Karim ở xa đến mức cô không thấy mặt anh. Anh gọi tên cô hai lần. Khi anh quay lại, cô cười, không nói. Anh vẫn tưởng cô sẽ xuống. Trên đường về anh nói, Come in with me next Saturday. Cô lại cười, không nói. Vì vậy hôm nay anh chỉ nước. Việc hôm nay vẫn là nói cô không bơi được. Câu về thứ Bảy tuần trước không phải câu cô hẹn sẽ mở miệng.
 
-Narron biết nụ cười đó. Ông đã dùng nó ở hồ này, với một người bạn, không nêu tên. Bạn không sao. Thứ Bảy sau ông lại cười. Ông vẫn chưa nói với bạn. Ông không muốn Dalia có thứ Bảy thứ hai. Dalia vẫn muốn đợi.
+Cô cười vì không muốn anh lo, dù cô sợ. Narron biết nụ cười đó. Một người bạn, không nêu tên, từng muốn ông xuống nước ở hồ này. Ông ở trên mép, không nói. Thứ Bảy sau ông lại cười. Ông vẫn chưa nói. Ông ước đã nói từ lần đầu. Ông bảo Dalia nói trước khi cô nắm tay Karim. Dalia vẫn muốn đợi mẹ, vì không muốn anh lên vì cô.
 
-Ngày cô còn nhỏ, cùng hồ này. Cô chìm. Cô kêu `Help! I can't breathe.` Không có hơi. Một người làm ở hồ kéo cô lên. Ông không hiểu cô. Huda lúc đó nói được nhiều thứ tiếng, nói với ông, ông hiểu. Mẹ giữ tay cô đến khi cô yên. Trên đường về mẹ nói hai người không xuống lại. Dalia nhận. Cô chưa xuống lại. Vì vậy hôm nay mẹ không bảo cô xuống. Mẹ mang bàn cờ để ghế này có một ván.
+Ngày cô còn nhỏ, cùng hồ. Mẹ ở một ghế như ghế này, thấy cô chìm, chạy ra mép. Cô ngoi lên và kêu `Help! I can't breathe!` Một người làm ở hồ kéo cô lên. Ông không hiểu cô. Mẹ nói được nhiều thứ tiếng, kể lại chuyện, ông hiểu mẹ. Mẹ giữ tay cô đến khi cô dịu. Trên đường về mẹ nói cô không phải xuống nước nữa. Mẹ không bao giờ bảo cô xuống lại. Cô chưa xuống lại. Karim không có mặt ngày đó. Anh học bơi ở hồ này sau. Anh vẫn tưởng cô sẽ xuống, và không biết cô đã sợ.
 
-Điện thoại của Dalia ở nhà, trên bàn bếp. Điện thoại của Narron cũng ở nhà. Ông hay để quên. Cô hỏi `Can I use your phone?` Ông không có. Cô ra bàn hồ. Câu với người ở bàn, người không quen: `Could I use your phone?` Người đó không trả lời. Dalia không có Spanish. Rồi người đó đưa máy. Huda nghe máy. Dalia nói về bàn tay. Mẹ đang đi từ nhà mẹ, vài phút, bàn cờ đi cùng. Bàn tay của Karim có thể tới trước.
+Vì vậy hôm nay mẹ không bảo cô xuống. Mẹ mang bàn cờ để ghế có một ván. Dalia muốn mẹ tới trước khi Karim với tay. Điện thoại của cô ở nhà, trên bàn bếp. Cô hỏi máy của Narron trước khi biết ông cũng để máy ở nhà. Ông không có. Cô ra quầy. Narron ở lại ghế, không hỏi tiếp khi cô đã đứng ở quầy. Với người ở quầy, người không quen: `Could I use your phone?` Bà không trả lời. Dalia không có tiếng Spanish. Cô chỉ vào điện thoại. Bà đưa máy. Karim gọi tên cô từ dưới nước trong lúc cô còn ở quầy. Cô không chạy ra mép, vì anh sẽ tưởng cô xuống. Cô nói với mẹ rằng Karim cứ mời cô xuống. Mẹ bảo ở trên ghế, mẹ đang mang bàn cờ tới. Cô trả máy khi nói xong, rồi về ghế. Mẹ đi từ nhà mẹ, vài phút. Karim có thể tới trước.
 
-Ở bàn hồ cô nghe Karim gọi tên từ dưới nước. Cô đợi mẹ trả lời rồi mới về ghế. Khi mẹ tới, mẹ nói được nhiều thứ tiếng, nên người ở bàn sẽ hiểu mẹ. Karim không phải lên để làm việc đó. Dây trong nước, gần ghế, anh chưa bám. Nếu anh bám dây, mặt anh gần, đầu xa để trống. Câu nói vẫn phải tới trước. Nếu anh kéo cô xuống, quân cờ cũng xuống. Đồng hồ trên tay anh là của Huda. Nước đã làm nó dừng một lần. Nếu anh lại gần, cô muốn đồng hồ ở trên ghế trước khi anh bơi tiếp.
+Nếu anh với tay trước khi mẹ tới, câu đầu là cô không bơi được. Nếu cô mở bằng thứ Bảy tuần trước, anh vẫn tưởng cô sẽ xuống. Mẹ nói được tiếng Spanish, nên Karim có thể ở lại trong nước. Narron nhìn Karim. Dalia nhìn cửa.
 
-Anh tới mép. Bàn tay đưa ra. Dalia bảo Narron im, đừng nói hộ. Cô nói với Karim: `I can't swim.` Cô ở ghế. Anh ở trong nước. Khoảng thời gian này vẫn là của anh. Rồi câu thứ Bảy tuần trước, nói với chính anh: `Last Saturday I couldn't see you.` Nụ cười hôm đó không thật. Anh không lên. Anh không chỉ nước. Anh gọi tên cô một lần, bám dây gần ghế. Mặt anh gần. Cô nói `I can see you.` Đồng hồ vẫn trên tay. Cô hỏi `Can I help?` và giữ đồng hồ trên ghế. Anh nói yes. Đồng hồ ở cạnh tay cô. Anh trở lại dây.
+Dây ở trong nước, sát bên trái ghế. Lúc này Karim còn ở đầu xa. Khi anh ở dây, mặt anh gần và chân không chạm đáy; anh vẫn bơi. Câu nói vẫn phải tới trước. Cô không bắt buộc nắm tay anh. Cô sợ nếu nắm, anh kéo, cô chìm, và cô không lên lại được ghế này. Đồng hồ trên tay anh là Huda tặng sinh nhật. Anh đã đeo nó trong hồ này, nước làm nó dừng. Cô không muốn nước dính vào nó nữa.
 
-Người mới ở bàn không nhận nụ cười cũ. Huda sẽ dùng Spanish với người đó. Huda tới cửa hồ, bàn cờ kẹp tay, đứng với người ở bàn. Người đó cười và ở lại với mẹ. Karim ở dây. Phút anh tới mép, Dalia dùng để nói với anh, không dùng để nhờ anh nói với bàn hồ. Mẹ làm việc đó. Quân đen lên bàn. Anh giơ một tay từ dây: chào, không phải kéo. Cô ở lại, chơi với mẹ. Thứ Bảy sau cô muốn một ván trên ghế này, và thời gian của anh trong nước.
+Karim quay ở đầu xa, chỉ nước thêm lần nữa. Lần trước cô cười vào cái chỉ đó. Lần này cô không cười, không gọi lại. Anh chưa sang. Cô không hét qua hồ. Cô sẽ nói khi tay anh ở trước ghế, và cô sẽ không nắm.
+
+Anh tới mép, ngay trước mặt cô, với tay. Cô không nắm. Cô bảo Narron im, đừng nói hộ. Cô nói với Karim: `I can't swim. I'm staying here. You don't have to get out.` Rồi mới xin lỗi thứ Bảy tuần trước: từ ghế cô không thấy mặt anh, cô nghe anh gọi, cô cười vì sợ, cô đã không nói. Anh không lên. Anh nói, Stay on the bench. I'm fine in the water. Anh gọi tên cô một lần, bơi đến dây bên trái ghế. Mặt anh gần. Cô nói `I can see your face now. Stay by the rope.` Đồng hồ vẫn trên tay, nước dính vào. Cô hỏi `Can I help?` và giữ nó khô. Anh đồng ý, bơi lại mép, đưa đồng hồ, rồi về dây. Nước không còn trên mặt đồng hồ.
+
+Người ở quầy không nhận nụ cười im. Dalia đã xin điện thoại. Mẹ vào đúng cửa đó, đứng ở quầy cạnh cửa, bàn cờ kẹp tay. Giọng mẹ không tới ghế. Mẹ nói tiếng Spanish, người ở quầy gật. Karim ở dây. Dalia đã nói với anh trong lúc mẹ đang trên đường. Mẹ rời quầy, bàn cờ vẫn kẹp tay, đi tới ghế. Người ở quầy muốn biết Dalia đang đợi ai. Mẹ nói, She's waiting for me. Quân đen lên bàn. Mẹ đi quân trắng trước, Dalia đáp bằng quân đen. Đồng hồ ở cạnh tay cô. Anh giơ một tay từ dây: chào, không phải kéo. Thứ Bảy sau cô muốn lại chơi cờ trên ghế này trong lúc Karim bơi.
 
 ## Gloss, trong nhịp, không dừng
 
-Ba từ nói nối trong câu, rồi chuyện đi tiếp. Không gọi người nghe. Không dừng.
+Ba từ không được chèn bằng `you know`. Nghĩa nằm ở việc người nghe thấy ngay sau đó.
 
-- swim, khi cô nói việc chưa nói với Karim: `I can't swim. Swim, you know, move through the water.`
-- play, khi nói Huda và bàn cờ: `She can play chess. Play, you know, do a game with someone. Chess is a quiet game on a board.` Chess không gắn bậc. Một câu để người nghe biết đó là trò trên bàn.
-- speak, khi nói ba thứ tiếng của Karim: `Speak, you know, use a language.` Rồi tên ba thứ tiếng. Spanish là việc của bàn hồ hôm nay. French là tiếng với Huda, gọi sáng nay. Italian không cần hôm nay, nói một lần để câu đã khóa không mở một việc khác.
+- swim, khi cô nói việc chưa nói với Karim: `I can't swim. If I get in, I go under.` Karim đối lại: `He can swim like a fish. He stays up, and he goes all the way to the far end.` `like a fish` không thành bài so sánh. Câu kế nói việc tai cần: anh nổi, và anh ra đầu xa.
+- play, khi nói Huda và bàn cờ: `She can play chess`, rồi lời mẹ, Bring it next time, mẹ sẽ mang bàn, hai người chơi trên ghế này. Chess không gắn bậc. Bàn và quân đen cho người nghe biết đó là trò trên bàn.
+- speak, khi nói ba thứ tiếng của Karim, trong việc của quầy: `I don't speak Spanish` rồi `Karim can speak Spanish, French and Italian.` Spanish là việc của quầy. French là tiếng mẹ gọi sáng nay. Italian nằm trong câu đã khóa, không mở một việc khác.
 
-`like a fish` không thành bài so sánh. Câu kế nói việc tai cần: anh đi trong nước nhanh, và anh nổi. `several` không thành lượng từ. Việc tai cần là người ở hồ hiểu Huda.
+`several` không thành lượng từ. Việc tai cần là người ở hồ hiểu Huda.
 
 ## Bốn lần Dalia nói can hoặc can't cho việc bây giờ, rồi một lần dừng
 
+Bốn mốc, trước lần dừng. Mốc cờ là một mốc, hai câu cùng một việc:
+
 1. Việc cô chưa nói. `I can't swim.` Nếu xuống, cô chìm.
-2. Karim trong hồ. `He can swim like a fish.` Anh ra đầu xa, rồi ngoái tìm cô.
-3. Huda và ghế. `She can play chess.` Quân đen ở trong túi.
-4. Bàn hồ. `He can speak Spanish, French and Italian.`
+2. Karim trong hồ. `He can swim like a fish.` Anh nổi, ra đầu xa, rồi ngoái tìm cô.
+3. Huda và ghế. `She can play chess.` Rồi `We can play while Karim swims.` Quân đen là lời hẹn tuần trước.
+4. Quầy. `He can speak Spanish, French and Italian.`
 
-Dalia im. Narron không liệt kê các câu trước. Một câu `[clear]`.
+Dalia im. Narron không liệt kê cả bốn câu. Một câu `[clear]`.
 
-`He can speak Spanish, French and Italian. Can comes first. Speak stays as it is. No to. No s on speak. Can't is the no. In talk we say can't. On paper, cannot is one word. We don't write can not as two words. Don't does not go before can.`
+`He can speak Spanish. Not, He can to speak Spanish. And Dalia says, I can't swim.`
 
 Câu `[clear]`: `We don't say He can to speak Spanish.`
 
-Không bịa `I don't can swim`. Không nói `She can to play chess` hay `She can plays chess` trong lần dừng này, vì câu vừa nói là câu speak. Không dạy `Yes, I can` hay `No, I can't`.
+Không bịa `I don't can swim`. Không nói `She can to play chess` hay `She can plays chess`. Không dạy `cannot` một chữ, không dạy `can not`, không dạy `don't` trước can trong lần dừng này. Không dạy `Yes, I can` hay `No, I can't`.
 
-Quay lại bằng câu hỏi: `Will he tell the woman at the desk when he comes to the side?` Việc kế là kế hoạch Spanish, rồi hai lần người ở bàn đã nhìn ghế.
+Quay lại: `Can Karim ask her when he's done swimming?` Việc kế là anh hỏi khi bơi xong, không lên sớm.
 
-`I can see you` nói sau, khi mặt Karim đã gần, không mở lần dừng thứ hai cho can. `Huda can speak several languages` cũng nói sau lần dừng này, khi mẹ sắp tới và người ở bàn vẫn ở đó.
+`I can see your face now` và `I can see the board under her arm` nói sau, khi mặt Karim đã gần và khi mẹ vào cửa. Không mở lần dừng thứ hai cho can. `Help! I can't breathe` là câu đã kêu ngày cô chìm, không mở lần dừng riêng.
 
 ## Hai lần Dalia nói could hoặc couldn't, rồi một lần dừng
 
-1. Câu cô sẽ nói khi anh lại gần. `Karim, I couldn't see you.` Đây là thứ Bảy tuần trước, đầu xa. Chưa phải lúc cô nói với mặt anh.
+1. Thứ Bảy tuần trước, nói với Narron. `He was so far away I couldn't see his face.` Cô thấy anh chỉ nước, không thấy mặt. Câu này không phải việc cô hẹn sẽ nói khi anh tới. Cuối mốc, việc hôm nay vẫn là `I can't swim.`
 2. Ngày cô còn nhỏ. `Huda could speak several languages.` Người làm ở hồ không hiểu cô. Mẹ nói thì ông hiểu.
 
-`Help! I can't breathe` là câu cô đã kêu ngày đó, thì của lời kêu, không phải could. Không mở lần dừng riêng. Không nói lại thành `I could breathe`.
+`Help! I can't breathe` là câu cô đã kêu ngày đó, thì của lời kêu, không phải could. Không nói lại thành `I could breathe`.
+
+Câu với chính Karim, `Last Saturday I couldn't see your face from here`, nói sau lần dừng, sau khi cô đã nói `I can't swim` với anh. Đối tượng của see vẫn là mặt anh: hôm trước không thấy mặt, ở dây thì thấy mặt. Không dùng `I couldn't see you` sau một câu đã cho thấy cô thấy anh.
 
 Dalia im. Một câu `[clear]`.
 
-`Huda could speak several languages. That could is the old day, when Dalia was small, and the man did not understand her. For a skill this afternoon, we say can, not could. For a no on that old day, we say couldn't. In talk we say couldn't. On paper, the long form is could not.`
+`When Dalia was little, Huda could speak several languages. Dalia couldn't swim. When Dalia talks to Karim today, she says, I can't swim.`
 
 Câu `[clear]`: `We don't say Huda can speak several languages for that old day.`
 
-Lần dừng không nói could không bao giờ dùng chiều nay. `Could I` của câu xin là việc khác, để lần dừng sau. Không dùng Fabio, `could not move`, hay `She could` đứng một mình.
+Không nói `Huda can speak several languages` cho chiều nay. Việc của quầy hôm nay là `Mum speaks Spanish.` Cùng một người, nếu vừa could vừa can cho nhiều thứ tiếng, người nghe mất ngày. Lần dừng không nói could không bao giờ dùng chiều nay. `Could I` của câu xin là việc khác. Không dùng Fabio, `could not move`, hay `She could` đứng một mình. Không dạy `could not` dạng viết trong lần dừng này.
 
-Quay lại: `After he understood her, what did Huda do?` Việc kế là mẹ giữ tay, rồi câu trên đường về: hai người không xuống lại.
-
-Sau lần dừng, câu `Huda can speak several languages` là chiều nay, việc của bàn hồ, không nằm cùng lượt với câu could.
+Quay lại: `What did your mum do after she spoke to him?` Việc kế là mẹ giữ tay, rồi câu trên đường về.
 
 ## Ba lần xin hoặc đề nghị, rồi một lần dừng
 
-1. Với Narron, người quen, vì máy của cô ở bàn bếp. `Can I use your phone?` Ông không mang máy. Ông không đáp `Yes, you could`.
-2. Với người ở bàn, người không quen. `Could I use your phone?` Người đó chưa trả lời. Rồi người đó đưa máy. Huda nghe.
-3. Với Karim, khi đồng hồ còn trên tay anh. `Can I help?` Cô giữ đồng hồ trên ghế. Không thêm you.
+1. Với Narron, người quen, trước khi biết máy của ông cũng ở nhà. `Can I use your phone?` Ông không mang máy. Ông không đáp `Yes, you could`.
+2. Với người ở quầy, người không quen. `Could I use your phone?` Bà chưa trả lời. Dalia chỉ máy. Bà đưa. Đó là bằng chứng bà hiểu tay, không phải bằng chứng bà hiểu chữ could.
+3. Với Karim, khi đồng hồ còn trên tay và nước dính vào. `Can I help?` Cô giữ đồng hồ khô. Không thêm you, và không dạy rằng you là sai. `Can I help you?` vẫn là câu A2, để ngoài.
 
 Dalia im. Một câu `[clear]`.
 
-`Can I help? That is an offer. It stops at help. We don't add you. Could I use your phone? That could is a softer ask, for the woman at the desk, and it is for now. It is not the old day. Can I use your phone? is fine with a friend. If the answer is yes, we don't answer with you could.`
+`Dalia saw the watch getting wet, so she asked Karim, Can I help? At the desk, Could I use your phone? was a polite way to ask for the phone right then. It wasn't about the past. If you say yes to that request, Yes, of course works.`
 
-Câu `[clear]`: `We don't say Yes, you could.`
+Câu `[clear]`: `That could is for right now. It is not the old day.`
 
-Không dạy `Yes, you can` hay `No, you can't`. Ô đó còn mở. Không nói `Can I help you`.
+Không dạy `Yes, you can` hay `No, you can't`. Không nói `We don't say Yes, you could` tách khỏi câu xin. Không nói `Can I help you`.
 
-Quay lại: `What does he do with the watch?` Việc kế là anh nói yes, đồng hồ lên ghế, anh trở lại dây.
+Quay lại: `What does he do with the watch?` Việc kế là anh nói yes, bơi lại mép, đưa đồng hồ, rồi về dây.
 
 ## Để ngoài, và vì sao
 
-- `I can swim` trần không nói. Trang người lớn đã mở không in câu đó. `He can swim like a fish` giữ đủ. Không ghép thành `I can swim like a fish`.
-- `Can you swim?`, `Can she play chess?`, `Can he speak Spanish?` không hỏi. Câu hỏi khả năng với ba động từ này chưa khóa.
-- `Yes, I can`, `No, I can't`, `Yes, I could`, `No, he couldn't` không nói. Anh chỉ nói yes về đồng hồ.
-- dance, `They can't dance very well`, `They couldn't dance very well`: dance không phải từ của tập. Không có điệu nhảy trong chuyện này.
-- `I can sing one song in Polish`: không có bài hát trong chuyện.
-- `When I was young, I could easily touch my toes`, `He couldn't lift that`, và câu Fabio: không có việc đó. Đồng hồ không phải câu lift.
-- `Can I help you?` là câu Offers ở A2. Câu của tập dừng ở help.
+- `I can swim` trần không nói. `He can swim like a fish` giữ đủ, với câu anh nổi và ra đầu xa. Không ghép thành `I can swim like a fish`.
+- `She can speak several languages` không nói cho chiều nay. Câu could của ngày cũ giữ. Quầy hôm nay là `Mum speaks Spanish.`
+- `Can you swim?`, `Can she play chess?`, `Can he speak Spanish?` không hỏi. `Can Karim ask her` và `Can your mum talk` là hỏi việc đang chờ, không phải câu hỏi khả năng với ba động từ của tập.
+- `Yes, I can`, `No, I can't`, `Yes, I could`, `No, he couldn't` không nói. Anh nói yes về đồng hồ, và `Stay on the bench. I'm fine in the water.`
+- dance, `They can't dance very well`, `They couldn't dance very well`: không có điệu nhảy.
+- `I can sing one song in Polish`: không có bài hát.
+- `When I was young, I could easily touch my toes`, `He couldn't lift that`, và câu Fabio: không có việc đó.
+- `Can I help you?` không nói. Lần dừng không cấm chữ you. Câu của tập dừng ở help.
 - could để gợi ý, `was able to`, `go swimming`, `I love swimming`, chơi nhạc, `Can I speak to`, tính từ French, `very`, `your` như bài sở hữu, và dòng retunr: file bài để ngoài hoặc chuyện không tới.
-- Hai modal không ghép. `can not` hai chữ chỉ bị gọi tên trong lần dừng, như chỗ viết sai. Không viết `don't` trước can trong lời khách.
+- Hai modal không ghép. Không có `can not` hai chữ trong lời khách, và lần dừng không mở bài chính tả.
+- `I'd like` chỉ một câu cuối, Dalia hẹn thứ Bảy sau. Không mở lần dừng, không dạy I'd like.
 
 ## Khép
 
-Narron chào để khép chuyện: `You said it, Dalia. He knows, and he is still in the water. I'm glad.` Dalia còn đáp lời cảm ơn, và nói thứ Bảy sau: một ván trên ghế, và thời gian của Karim trong nước.
+Narron chào để khép chuyện: `You said it, Dalia. He knows, and he is still in the water. I'm glad.` Dalia cảm ơn, và hẹn thứ Bảy sau: chơi cờ trên ghế này trong lúc Karim bơi.
 
-Dalia còn đó đến hết lời chào tạm biệt. Cô nói lại năm câu shadow, rồi im trong bốn ý sau.
-
-Shadow là lúc Narron đặt câu. Một lần, không báo lần hai:
+Dalia còn đó đến hết lời chào tạm biệt. Phần nhắc lại không đọc năm câu trần hai lần. Narron mời một lần, rồi hỏi ba câu còn người, ngày, và việc. Dalia đáp. Người nghe nói theo hoặc không.
 
 `Dalia, Listener, we are going to say these lines together. Say them with me if you want.`
 
-Rồi Narron nói:
+`What did you tell Karim when he asked you to get in?`
 
 `I can't swim.`
 
-`He can speak Spanish, French and Italian.`
+`How did your mum help that day, when you were little?`
 
-`She can play chess.`
+`My mum could speak several languages. She told the man what happened.`
 
-`She could speak several languages.`
+`What would you say if you needed to borrow a phone at the desk?`
 
 `Could I use your phone?`
-
-Dalia nói lại năm câu đó. Người nghe nói theo hoặc không.
 
 `Listener, say one line about your own life, what you can do or what you can't, if you want.`
 
