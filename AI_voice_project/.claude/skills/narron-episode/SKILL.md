@@ -57,4 +57,4 @@ A stop uses the words the story just used. It names one mix-up and one way to sa
 
 The episode ID, the guest's name, and the YouTube lines from the spec, filled in, go only in the scenario. They do not go in the episode file.
 
-Before finishing, tell Narron the speaker key to add beside `Narron` in `{project-root}/working_space/dialogue/voices.json`.
+Before finishing, if the guest's speaker key is absent from `{project-root}/working_space/dialogue/voices.json`, add it with the value `""`. Leave every other key as it is. Do not invent an id. An empty value stops `render_dialogue.py` until Narron pastes a real one.
