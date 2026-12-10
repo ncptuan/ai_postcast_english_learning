@@ -17,9 +17,9 @@ Khách mới. Không dùng quán cà phê của Emilia, bếp của Mateo, bàn 
 | Chỗ ngồi | Quầy trong cửa hàng thức ăn của anh cô, buổi sáng. Đồng hồ phía sau cô. Bảng giá trên tường phía Narron. Ấm cà phê trên quầy. Bánh đen cạnh tay cô, bánh trắng xa hơn trên cùng quầy. Túi táo dưới quầy. Túi của Noor ở nhà, cùng một đô-la cạnh túi. Không số nhà, không tên đường, không tên cửa hàng |
 | Mở | Câu đầu, `[clear]`: tuần trước Noor muốn bánh đen, cô chỉ và được bánh trắng; hôm nay cô sẽ xin Samir bánh cô muốn. Rồi một câu chào kênh. Rồi Noor là ai, quan hệ một câu, quầy của anh cô. Cô muốn anh giữ bánh đen cho chuyến tàu. Noor chào và nhờ giúp nói với Samir để anh để riêng bánh đen. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1474 từ. Nói rõ, khoảng 9,2 phút. Ngắn hơn khoảng thường 12–15 vì đã bỏ giai thoại của Narron, các câu định nghĩa chen giữa chuyện đói, và phần đọc lại ba câu hai lượt. Không thêm chuyện thứ hai cho đủ phút.
+Lời thoại 1456 từ. Nói rõ, khoảng 9,1 phút. Ngắn hơn khoảng thường 12–15 vì đã bỏ giai thoại của Narron, các câu định nghĩa chen giữa chuyện đói, và phần đọc lại ba câu hai lượt. Không thêm chuyện thứ hai cho đủ phút.
 
-`[clear]` đúng 3 lần, mỗi lần một câu: câu mở; chỗ hay lẫn I like với I'd like; chỗ hay lẫn How many does this cost. Lần I'd like to không còn câu cấm riêng: Narron chỉ nghe `to go` trong `I'd like to go home now`, rồi chuyển sang tiền. Lời kết không dùng `[clear]`. Narron không có `[soft]`.
+`[clear]` đúng 3 lần, mỗi lần một câu: câu mở; chỗ hay lẫn I like với I'd like; chỗ hay lẫn How many does this cost. Lần I'd like to không có câu nhắc lại: sau `I'd like to go home now`, Narron chuyển ngay sang tiền. Không nhắc lại giờ đến sau khi cô đã nói còn tới ba giờ. Lời kết không dùng `[clear]`. Narron không có `[soft]`.
 
 ## Chuyện
 
@@ -29,19 +29,19 @@ Tuần trước cô mua một quả táo và bánh. Cô muốn bánh đen, nhưn
 
 Sáng nay, a quarter to seven, Samir đang đóng hộp cho người lấy sau buổi sáng. Từ phía sau anh không thấy quầy. Nếu cô đến muộn, bánh đen có thể đã nằm trong hộp. Cô cần nói loại bánh. Cô không muốn đói trên tàu nữa.
 
-Cà phê uống tại quầy, trong lúc sắp xếp bánh. Tách đã trả tiền. Trên tàu không có đồ ăn. Táo và bánh là bữa trưa của cô. Cô nói lệch `I like a cup of coffee`. Narron: `You want a cup now? Say, I'd like a cup of coffee.` Cô nói lại câu đúng. Narron đưa tách: `Here you go. The coffee's paid for. Let's sort out the bread while you drink it.` Một quả táo với bánh là đủ. Bánh đen ở cạnh tay cô, bánh trắng ở xa hơn trên quầy. Samir cũng ăn loại bánh đen đó. `I'd like that one, please.` Câu `that one` chỉ dùng khi cả hai đang nhìn thấy bánh.
+Cà phê uống tại quầy, trong lúc sắp xếp bánh. Narron hỏi cô muốn gì trước. Trên tàu không có đồ ăn. Táo và bánh là bữa trưa của cô. Cô nói lệch `I like a cup of coffee`. Narron: `You want a cup now? Say, I'd like a cup of coffee.` Cô nói lại câu đúng. Narron đưa tách: `Here you go. I already paid for the coffee. Let's sort out the bread while you drink it.` Một quả táo với bánh là đủ. Bánh đen ở cạnh tay cô, bánh trắng ở xa hơn trên quầy. Samir cũng ăn loại bánh đen đó. `I'd like that one, please.` Câu `that one` chỉ dùng khi cả hai đang nhìn thấy bánh.
 
-Cô có ba đô-la. Cà phê không tính vào món này. Táo một đô-la. Bánh đen ba đô-la. Bánh trắng hai đô-la. Bánh trắng cộng táo vừa đúng ba đô-la cô đang có. Cô không lấy bánh trắng: tuần trước cô nhận bánh đó và không ăn. Bánh đen cộng táo là bốn đô-la. Cô thiếu một đô-la. Narron cho mượn một đô-la, giữ ba đô-la của cô trong túi áo, không để trên quầy, và trả Samir tiền bánh đen cùng táo trong lúc cô đi. Cô có một đô-la nữa ở nhà, cạnh túi. Cô hỏi có thể trả Narron khi quay lại lấy đồ không. Narron đồng ý và vẫn ở quầy.
+Cô có ba đô-la. Khi cô hỏi giá, Narron chỉ đọc táo một đô-la, không nhắc lại cà phê. Bánh đen ba đô-la. Bánh trắng hai đô-la. Bánh trắng cộng táo vừa đúng ba đô-la cô đang có. Cô không lấy bánh trắng: tuần trước cô nhận bánh đó và không ăn. Bánh đen cộng táo là bốn đô-la. Cô thiếu một đô-la, và hỏi Narron có một đô-la cho cô mượn không. Narron cho mượn một đô-la, giữ ba đô-la của cô trong túi áo, không để trên quầy, và trả Samir tiền bánh đen cùng táo trong lúc cô đi. Cô có một đô-la nữa ở nhà, cạnh túi. Cô hỏi có thể trả Narron khi quay lại lấy đồ không. Narron đồng ý và vẫn ở quầy.
 
-Túi táo dưới quầy là túi khác với túi của cô ở nhà. Cô không thấy trong túi táo, nên hỏi Narron có thấy không. Narron thấy. Samir cần hai quả, một quả mỗi hộp. Cô hỏi có bao nhiêu quả. Narron đáp ngay: ba quả, một quả cho cô. Rồi mới đối `How much?` với `How many?`. Cô nói `I'd like one apple for the train`, hai quả kia để cho hộp, và cô vẫn muốn bánh đen.
+Túi táo dưới quầy là túi khác với túi của cô ở nhà. Cô không thấy trong túi táo, nên hỏi Narron có thấy không. Narron thấy. Samir cần hai quả, một quả mỗi hộp. Cô hỏi có bao nhiêu quả. Narron đáp ngay: ba quả, một quả cho cô. Rồi mới đối giá bánh với việc đếm táo. Cô nói `I'd like one apple for the train`, hai quả kia để cho hộp, và cô vẫn muốn bánh đen.
 
 Cô muốn về, nhưng chờ một lát vì muốn hỏi mặt đối mặt. Lần trước cô về mà không nói. Lần này cô muốn tự nói. Nếu hồi hộp khi anh bước ra, cô nói bánh đen trước, rồi mới chỉ nếu anh đang ở quầy. Nếu cô đi mà anh chưa biết, bánh đen có thể vào hộp thứ hai.
 
-Samir gọi từ phía sau: anh vẫn cần táo, đang đóng nốt hộp thứ hai. Bánh đen vẫn ở trên quầy. Cô không lấy. Narron hỏi có muốn hỏi hộ không. Cô muốn tự hỏi.
+Samir gọi lớn từ phía sau, không phải gọi điện: anh vẫn cần táo, đang đóng nốt hộp thứ hai. Bánh đen vẫn ở trên quầy. Cô không lấy. Narron hỏi có muốn hỏi hộ không. Cô muốn tự hỏi.
 
-Nửa tiếng từ lúc đến. Tách hết. Đồng hồ là seven fifteen. Tàu chưa tới ba giờ. Samir đang đóng nốt hộp thứ hai. Nếu cô chờ, bánh đen có thể vào hộp đó. Tờ giấy trên quầy thì anh không thấy. Cô cần hỏi ngay, rồi đi bộ về. Narron hỏi cô có số của Samir không. Cô gọi từ quầy và kể lại cho Narron những gì Samir nói.
+Nửa tiếng từ lúc đến. Tách hết. Đồng hồ là seven fifteen. Tàu chưa tới ba giờ. Samir đang đóng nốt hộp thứ hai. Nếu cô chờ, bánh đen có thể vào hộp đó. Nếu cô để một tờ giấy ở quầy, anh không thấy kịp. Cô cần hỏi ngay, rồi đi bộ về. Narron hỏi cô có số của Samir không. Cô gọi từ quầy và kể lại cho Narron những gì Samir nói.
 
-Trên điện thoại cô gọi tên bánh đen và một quả táo. Cô không nói `that one`, vì anh không thấy tay. Anh hỏi có phải loại bánh anh vẫn ăn. Cô trả lời anh: đúng loại đó. Cô nói với anh: tuần trước cô cũng muốn bánh đen, cô nhận bánh trắng, bánh khô nên cô không ăn. Rồi cô báo Narron: anh không biết cô muốn bánh đen. Anh giữ một quả từ túi dưới quầy cho cô; hai quả kia cho hộp. Anh giữ bánh đen và một quả táo phía sau quầy đến khi cô quay lại.
+Trên điện thoại cô gọi tên bánh đen và một quả táo. Cô không nói `that one`, vì anh không thấy tay. Anh hỏi có phải loại bánh anh vẫn ăn. Cô nói điều đó với Narron, rồi mới trả lời vào điện thoại: đúng loại đó. Narron hỏi Samir có biết tuần trước cô muốn bánh đen không. Cô nói với anh: tuần trước cô cũng muốn bánh đen, cô nhận bánh trắng, bánh khô nên cô không ăn. Rồi cô nói lại với Narron: anh không biết cô muốn bánh đen, và anh nói sẽ giữ cho cô. Anh giữ một quả từ túi dưới quầy cho cô; hai quả kia cho hộp. Anh giữ bánh đen và một quả táo phía sau quầy đến khi cô quay lại.
 
 Cô về bây giờ. Về lấy túi và đô-la cạnh túi, rồi quay lại quầy lấy đồ, rồi ra ga. Nhà là một quãng đi bộ ngắn. Khi cô bước ra, Narron mang bốn đô-la vào phía sau trả Samir. Khi cô quay lại, cô trả Narron một đô-la trước, rồi bánh và táo mới vào túi của cô.
 
@@ -71,20 +71,19 @@ Trên điện thoại, sau lần dừng này, cô nói `I'd like the dark bread 
 
 Ở túi táo, sau lần dừng how many, cô nói `I'd like one apple for the train.` Đó là lời nhờ một quả, không phải mốc thứ tư trước lần dừng.
 
-## Bốn câu hỏi đếm và giá, rồi một lần dừng
+## Ba câu hỏi đếm và giá, rồi một lần dừng
 
-Bốn mốc, trước lần dừng. Câu hỏi là của Noor:
+Ba mốc, trước lần dừng. Câu hỏi là của Noor. Cô không hỏi Narron đang mang bao nhiêu tiền: cô đã biết mình thiếu một đô-la, nên chỉ hỏi mượn một đô-la.
 
 1. Bánh đen, cái cạnh tay cô. `How much does this cost?` Ba đô-la.
 2. Bánh trắng, cái cô vừa gọi tên. `How much does it cost?` Hai đô-la.
-3. Phần cô không có. `How much money do you have with you?`
-4. Túi táo cô không thấy trong. `How many apples are in the bag under the counter?`
+3. Túi táo cô không thấy trong. `How many apples are in the bag under the counter?`
 
 Narron đáp số táo ngay sau câu hỏi, rồi lần dừng mới đến.
 
 `How many apples are in the bag under the counter?` Narron: `Three. There's one for you.`
 
-`For the price, we asked How much? For the apples, Noor asked How many?`
+`For the price of the bread, we asked How much? To count the apples in the bag, Noor asked How many?`
 
 Câu `[clear]`: `We don't say How many does this cost?`
 
@@ -106,11 +105,9 @@ Giờ được nói vì chuyện cần, không thành lần dừng:
 
 `seven fifteen` là mốc nửa tiếng sau `a quarter to seven`. Lần dừng không dạy cách đọc mốc đó. `now` là lúc cô sẵn sàng đi, không phải một loại giờ.
 
-Một lượt, đúng lúc cô nói muốn về: `Noor wants to go home now. Listen for to go: I'd like to go home now.`
+Không nhắc lại `I'd like to go home now` ngay sau khi cô nói câu đó. Không có câu cấm `I'd like going home`. Narron đáp ngay bằng tiền còn phải giao trước khi cô đi: `Before you go, let's sort out the money here.`
 
-Không có câu cấm `I'd like going home`, và không chen giờ tàu vào giữa. Quay lại ngay bằng tiền còn phải giao trước khi cô đi: `Before you go, let's sort out the money here.`
-
-Sau khi cô nói còn tới ba giờ, Narron nhắc mốc đã có: `We got here at a quarter to seven. The train leaves at three o'clock.` Không cộng o'clock vào a quarter to seven. Không đọc 9.45. Không dùng nine forty-five để giải thích `now`.
+Không nhắc lại giờ đến sau câu `I still have until three.` Giờ vẫn nghe được lúc đến và lúc seven fifteen. Không cộng o'clock vào a quarter to seven. Không đọc 9.45. Không dùng nine forty-five để giải thích `now`.
 
 ## Sửa trong chuyện, không thành lần dừng
 
@@ -121,6 +118,7 @@ Cô nói `I like a cup of coffee.` Narron đáp `You want a cup now? Say, I'd li
 ## Để ngoài, và vì sao
 
 - `How many sisters do you have?` Không có chị em trong việc chọn đồ.
+- `How much money do you have?` Cô đã biết mình thiếu một đô-la. Cô hỏi mượn một đô-la, không hỏi Narron đang mang bao nhiêu. How much trong tập là giá bánh đen và bánh trắng.
 - Giá phòng, giá vé tàu, và các số 7, 50, 45, 500. Tập không đọc các số đó. Một, hai, ba, bốn đô-la là phép tính của quầy này: một và ba là chữ số đã in, hai và bốn là phần chênh để biết cô thiếu bao nhiêu và ai trả.
 - Would you like, tea, cheese, a coffee như một bài, a bread, two breads, have got, ngày, am, pm. Bánh nói là bánh đen và bánh trắng.
 - Giai thoại Narron từng chỉ nhầm bánh. Chuyện của cô đã đủ. Không thêm chuyện thứ hai.
@@ -138,9 +136,7 @@ Noor còn đó đến hết lời chào tạm biệt. Phần nói lại là mộ
 
 Noor: `I'd like the dark bread, please.`
 
-`Listener, you're at a shop. Ask for one thing you want.`
-
-`Tell the person which bread you want.`
+`Your turn. You're at the counter. Ask for the bread you want.`
 
 Rồi lời kết và lời kêu gọi, không gloss, không dừng, không `[clear]`:
 

@@ -25,7 +25,7 @@ Thứ Bảy tuần trước, cùng ghế, anh ở xa đến mức cô không th�
 
 Điện thoại của cô ở bàn bếp. Cô hỏi máy Narron trước, ông cũng để máy ở nhà, rồi cô hỏi máy ở quầy. Bà không đáp tiếng Anh. Cô chỉ máy, bà đưa. Mẹ bảo ở trên ghế và đang mang bàn cờ tới. Karim gọi tên cô lúc cô còn ở quầy. Cô không chạy ra mép. Khi anh với tay ở mép trước ghế, cô bảo Narron im và đừng nói hộ. Câu đầu với anh là cô không bơi được, cô ở ghế, anh không phải lên. Câu không thấy mặt anh hôm trước nói sau. Anh không lên. Anh bảo cô ở ghế, anh ổn trong nước, rồi bơi đến dây. Cô thấy mặt anh. Cô giữ đồng hồ cho khô. Mẹ nói Spanish với người ở quầy, rồi đi từ quầy ra ghế. Quân đen lên bàn. Anh giơ tay chào, không kéo.
 
-Điểm yếu: nụ cười khi cô không muốn người kia lo. Cô đã dùng với Karim. Lần chỉ từ đầu xa hôm nay cô không cười. Quan điểm khác Narron: cô muốn đợi mẹ, để anh không lên vì cô. Narron muốn câu nói tới trước khi cô nắm tay, vì nụ cười của ông đã sang một thứ Bảy nữa. Cô vẫn đợi cho đến khi tay anh ở trước ghế. Cô nói lúc đó, và không nắm. Cô không nhờ Narron nói hộ.
+Điểm yếu: nụ cười khi cô không muốn người kia lo. Cô đã dùng với Karim. Lần chỉ từ đầu xa hôm nay cô không cười. Quan điểm khác Narron: cô muốn đợi mẹ, để anh không lên vì cô. Narron muốn cô nói khi Karim tới gần và ở lại trên ghế, vì nụ cười của ông đã sang một thứ Bảy nữa. Cô vẫn đợi cho đến khi tay anh ở trước ghế. Cô nói lúc đó, và không nắm. Cô không nhờ Narron nói hộ.
 
 ## Cảm xúc
 

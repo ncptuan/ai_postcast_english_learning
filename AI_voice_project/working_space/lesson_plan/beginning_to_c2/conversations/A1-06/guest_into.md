@@ -17,7 +17,7 @@ Speaker key trong thoại và trong `voices.json`: **Noor**. Key này chưa có.
 | Tốc độ | Tự nhiên, rõ. Chậm lại khi nói coffee, apple, bread, và khi nói câu cho Samir trên điện thoại |
 | Quan hệ | She lives near me. |
 
-Sáng nay cô đứng với Narron ở quầy của anh. Tàu lúc three o'clock. Túi ở nhà, cùng một đô-la cô thấy cạnh cửa. Tuần trước cô muốn bánh đen, chỉ tay, và người ở quầy đưa bánh trắng vì tay cô ở cạnh bánh đó. Người đó không phải Samir. Bánh hôm đó khô trên tàu. Cô ăn táo và vẫn đói. Cô mang bánh trắng về. Samir nhìn và im. Cô không nói, về nhà. Anh vẫn tưởng cô muốn bánh trắng.
+Sáng nay cô đứng với Narron ở quầy của anh. Tàu lúc three o'clock. Túi ở nhà, cùng một đô-la cô thấy cạnh cửa. Tuần trước cô muốn bánh đen, chỉ tay, và người ở quầy đưa bánh trắng vì tay cô ở cạnh bánh đó. Người đó không phải Samir. Bánh hôm đó khô trên tàu. Cô ăn táo và vẫn đói. Cô mang bánh trắng về. Samir nhìn và im. Cô không nói, về nhà. Anh không biết cô muốn bánh đen.
 
 Hôm nay anh không thấy quầy. Cô cần nói bánh đen để anh giữ bánh và một quả táo, trước khi bánh vào hộp. Cô muốn hỏi mặt đối mặt, nên chờ một lát. Nửa tiếng sau, hộp thứ hai vẫn chưa xong. Cô gọi từ quầy, gọi tên bánh đen, không nói that one. Anh nhận. Cô để ba đô-la cho Narron, về lấy túi, quay lại trả nốt một đô-la rồi mới lấy đồ.
 
@@ -34,7 +34,7 @@ Ba lần Narron dừng, Noor im và đợi. Không nói chen vào lời giải. 
 | Muốn bánh đen, chỉ phải bánh trắng; người đưa bánh không phải Samir | Buồn | `[sad]` |
 | Ăn táo, bánh trắng hôm đó khô, vẫn đói khi xuống tàu | Buồn | `[sad]` |
 | Mang bánh về, Samir nhìn và im | Buồn | `[sad]` |
-| Thấy ngớ ngẩn, không nói, anh vẫn tưởng cô muốn bánh trắng | Thẳng | `[serious]` |
+| Thấy ngớ ngẩn, không nói, anh không biết cô muốn bánh đen | Thẳng | `[serious]` |
 | Cần nói loại bánh; không muốn đói trên tàu | Thẳng | `[serious]` |
 | Cà phê tại quầy; táo và bánh là bữa trên tàu | Vững | `[steady]` |
 | `I like a cup of coffee` | Không chắc | `[unsure]` |
@@ -52,9 +52,9 @@ Ba lần Narron dừng, Noor im và đợi. Không nói chen vào lời giải. 
 | Nghe hộp; tay chạm bánh, không lấy | Thẳng | `[serious]` |
 | Chưa gọi; lời phải là của cô | Thẳng | `[serious]` |
 | Hỏi giờ lúc tách đã hết | Vững | `[steady]` |
-| Seven fifteen; giấy thì anh không thấy; cô gọi | Thẳng | `[serious]` |
+| Seven fifteen; nếu để giấy thì anh không thấy kịp; cô gọi | Thẳng | `[serious]` |
 | Câu trên điện thoại | Thẳng | `[serious]` |
-| Kể lại Samir nhận bánh đen, không biết chuyện tuần trước; táo và chỗ để đồ | Vững | `[steady]` |
+| Kể Narron anh đang hỏi loại bánh, rồi trả lời Samir; sau đó kể anh không biết tuần trước và anh nhận giữ; táo và chỗ để đồ | Vững | `[steady]` |
 | Anh giữ bánh và táo | Nhẹ | `[relieved]` |
 | `I'd like to go home now` | Nhẹ | `[relieved]` |
 | Đưa ba đô-la; đường về nhà rồi quay lại | Nhẹ | `[relieved]` |
