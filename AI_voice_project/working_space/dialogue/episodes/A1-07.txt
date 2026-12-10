@@ -13,7 +13,7 @@ Dalia: [serious] Yes. I smile instead of saying no. He thinks I'm coming in.
 Narron: [steady] Tell him from here. Tell him he doesn't have to get out.
 Dalia: [serious] I'm scared he'll get out anyway. He came here to swim. Saturday is his afternoon in the water.
 Narron: [gentle] Is Huda coming?
-Dalia: [steady] My mum? Yes, she's at home now. She can play chess. Last week she gave me this black piece and said, Bring it next time. I'll bring the board, and we'll play here.
+Dalia: [steady] My mum? Yes, she's still at home, but she can play chess with me when she gets here. Last week she gave me this black piece and said, 'Bring it next time. I'll bring the board, and we'll play here.'
 Narron: [gentle] On this bench?
 Dalia: [steady] Yes. We can play while Karim swims. The game stays here. He doesn't have to stop for it.
 Narron: [gentle] The desk is by the door, across from this bench. The door is right behind the woman.
@@ -34,15 +34,14 @@ Narron: [gentle] Why did you smile at Karim?
 Dalia: [sad] I didn't want him to worry. I smiled even though I was scared.
 Narron: [soft] I know that smile. A friend asked me to get in at this pool. I smiled and stayed on the side. I said nothing and went home. He asked me again the next Saturday. I smiled again. I still haven't told him why I stayed out.
 Dalia: [serious] So you want me to tell him I can't swim, even while he's having fun?
-Narron: [steady] Say it before you take his hand. I wish I'd said it the first time.
+Narron: [steady] Tell him when he gets close. You can stay on the bench. I wish I'd said it the first time.
 Dalia: [serious] I'd rather wait for Mum. I don't want him to get out for me.
 Narron: [gentle] Did something happen here that made you scared to get in?
 Dalia: [quiet] When I was small, at this same pool, Mum was on a bench like this one. She saw me go under. She ran to the side. When I came up, I shouted, Help! I can't breathe! A man who worked here pulled me out. I tried to tell him what happened, but he didn't understand me.
 Narron: [gentle] He didn't understand you. Did your mum speak to him?
 Dalia: [sad] Yes. Huda could speak several languages. She told him what happened. He understood her.
 Narron: [warmly] Hey, Listener.
-Narron: [steady] When Dalia was little, Huda could speak several languages. Dalia couldn't swim. When Dalia talks to Karim today, she says, I can't swim.
-Narron: [clear] That's what her mum could do when Dalia was little.
+Narron: [clear] When Dalia was little, her mum could speak several languages. Dalia couldn't swim then, and she still can't swim. You heard her say it: 'I can't swim.'
 Narron: [gentle] What did your mum do after she spoke to him?
 Dalia: [sad] She held my hand till I calmed down. On the way home she said I didn't have to go in the water again. She's never asked me to. I haven't been back in.
 Narron: [gentle] Does Karim know about that day?
@@ -70,7 +69,7 @@ Dalia: [serious] I know. I'm scared he'll pull me in if I do. If I go under, I c
 Narron: [gentle] There's a watch on his arm. The light hits it when he turns.
 Dalia: [steady] Huda gave him that watch for his birthday. It stopped the last time it got wet. It's working again, and I don't want it to stop.
 Narron: [gentle] He's turning at the far end.
-Dalia: [steady] He looks back. He points at the water next to him again. Last Saturday I smiled when he pointed. This time I don't smile or say anything.
+Dalia: [steady] He looks back. He points at the water next to him again. Last Saturday I smiled instead of saying no. This time I don't smile or say anything.
 Narron: [gentle] He's not coming over yet.
 Dalia: [steady] He's still at the far end. I won't shout across the pool. When he's right in front of this bench, I'll tell him. I won't take his hand.
 Narron: [gentle] Here he comes. He's swimming this way.
@@ -78,12 +77,12 @@ Dalia: [steady] He's at the edge, right in front of me. He's reaching for my han
 Narron: [gentle] Do you want me quiet while you say it?
 Dalia: [serious] Yes. Stay with me. Don't say it for me.
 Dalia: [serious] Karim, I can't swim. I'm staying here. You don't have to get out.
-Dalia: [sad] Last Saturday I couldn't see your face from here. I heard you call my name. I smiled, but I was scared. I'm sorry I didn't tell you.
+Dalia: [sad] Last Saturday I couldn't see your face from here, but I heard you call my name. When you came back, I smiled, but I was scared. I'm sorry I didn't tell you.
 Narron: [gentle] Is he getting out?
 Dalia: [relieved] No. He puts his hand down. He says, Stay on the bench. I'm fine in the water. He says my name once. I was scared he'd get out. He didn't. He swims to the rope, just to the left of this bench.
 Narron: [gentle] His face is close now.
 Dalia: [steady] Karim, I can see your face now. Stay by the rope.
-Dalia: [steady] He's still wearing the watch. The water's on it. Karim, can I help? I can keep your watch dry for you.
+Dalia: [steady] He's still wearing the watch, and it's wet. Karim, can I help? I can dry your watch and keep it here for you.
 Narron: [gentle] What does he do with the watch?
 Dalia: [relieved] He says yes. He swims back to the edge and gives me the watch. I wipe the water off. Now he's back at the rope.
 Narron: [gentle] This time you told Karim what you needed.
@@ -104,7 +103,7 @@ Narron: [warmly] What about your black piece?
 Dalia: [soft] I've put it on the board. I'm going to play with Mum.
 Narron: [gentle] Who moves first?
 Dalia: [smiling] Mum. She's playing white. This black piece is mine. She makes the first move. Then I move. Karim's still holding on to the rope.
-Dalia: [soft] His watch is by my hand. He lifts one hand from the rope. It is a hello, not a pull.
+Dalia: [soft] His watch is by my hand. He lifts one hand from the rope. He's just waving. He's not reaching for my hand.
 Narron: [warmly] You said it, Dalia. He knows, and he is still in the water. I'm glad.
 Dalia: [warmly] Thank you for staying. Next Saturday, I'd like to play chess here again while Karim swims.
 Narron: [warmly] Dalia, Listener, we are going to say these lines together. Say them with me if you want.

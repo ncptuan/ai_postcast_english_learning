@@ -21,12 +21,12 @@ Narron: [gentle] Did you tell him why you brought the bread back?
 Noor: [serious] No. I wanted to, but I felt silly. He's my brother, and I still couldn't say it. I went home without saying anything. I never told him I wanted the dark bread.
 Narron: [steady] That must have been hard, bringing it back and not saying anything.
 Noor: [serious] I can point, but Samir can't see the counter from the back. I need to tell him which bread I want. I don't want to be hungry on that train again.
-Narron: [gentle] What do you need at this counter first?
+Narron: [gentle] What do you want first?
 Noor: [steady] Coffee first. I'll drink it here while we wait. There's no food on the train. The apple and the bread are my lunch.
 Noor: [unsure] I like a cup of coffee.
 Narron: [steady] You want a cup now? Say, I'd like a cup of coffee.
 Noor: [steady] I'd like a cup of coffee.
-Narron: [gentle] Here you go. The coffee's paid for. Let's sort out the bread while you drink it.
+Narron: [gentle] Here you go. I already paid for the coffee. Let's sort out the bread while you drink it.
 Narron: [gentle] Is one apple enough if you get some bread too?
 Noor: [steady] Yes. I'd like an apple with the bread.
 Narron: [gentle] The dark bread is by your hand. The white bread is further down the counter.
@@ -36,14 +36,14 @@ Narron: [clear] We don't say I like a cup of coffee when we want one now.
 Narron: [gentle] Let's check the price of the dark bread.
 Narron: [steady] The price list is on the wall behind me. I can turn and read it from here.
 Noor: [serious] I have three dollars here. Can you read me the prices?
-Narron: [steady] Yes. The coffee's already paid for. An apple is one dollar.
+Narron: [steady] Sure. An apple is one dollar.
 Noor: [steady] The dark bread. How much does this cost?
 Narron: [steady] Three dollars.
 Noor: [steady] The white bread. How much does it cost?
 Narron: [steady] Two dollars.
 Noor: [serious] The white bread is two dollars, and the apple is one. Together that's three. I have three dollars, so I could pay for those today.
 Narron: [gentle] You could. Do you want the white bread?
-Noor: [serious] No. Last week I got the white bread, and I didn't eat it. I want the dark one. The dark bread is three dollars, and the apple is one. Together that's four. I'm one dollar short. How much money do you have with you?
+Noor: [serious] No. Last week I got the white bread, and I didn't eat it. I want the dark one. The dark bread is three dollars, and the apple is one. Together that's four. I'm one dollar short. Do you have a dollar you could lend me?
 Narron: [steady] I can lend you a dollar. Leave your three with me. I'll keep them in my pocket, not on the counter, and I'll pay Samir for the dark bread and the apple while you're out.
 Noor: [serious] I've got another dollar at home, by my bag. Can I pay you back when I pick up the food?
 Narron: [gentle] Of course. I'll still be here.
@@ -51,7 +51,7 @@ Noor: [steady] Can you see into the bag of apples under the counter? I can't fro
 Narron: [gentle] I can see into it from here. Samir needs two apples for his boxes. One apple in each box.
 Noor: [steady] How many apples are in the bag under the counter?
 Narron: [gentle] Three. There's one for you.
-Narron: [steady] For the price, we asked How much? For the apples, Noor asked How many?
+Narron: [steady] For the price of the bread, we asked How much? To count the apples in the bag, Noor asked How many?
 Narron: [clear] We don't say How many does this cost?
 Noor: [serious] I'd like one apple for the train. Leave the other two for the boxes. I still want the dark bread too.
 Narron: [gentle] Samir's still working. Do you want to phone him now?
@@ -63,7 +63,7 @@ Noor: [serious] I'll say, I'd like the dark bread, please. Then I can point too,
 Narron: [steady] That's clear. Do you still want to wait?
 Noor: [steady] A few more minutes. I need him to set the bread aside before I leave. If I go and he doesn't know, that bread can go in the second box.
 Narron: [gentle] All right. We'll wait.
-Noor: [steady] Samir just called from the back. He said, I still need the apples. I'm finishing the second box now.
+Noor: [steady] Samir just called out from the back. He said, I still need the apples. I'm finishing the second box now.
 Narron: [gentle] The dark bread is still on the counter, by your hand.
 Noor: [serious] I know. I'm not taking it. I'll ask Samir first.
 Narron: [gentle] Want me to ask him for you?
@@ -71,33 +71,31 @@ Noor: [serious] No, thanks. I want to ask him myself.
 Narron: [steady] Your cup's empty. It's been half an hour since we got here, and Samir's still in the back.
 Noor: [steady] Can you tell me the time, please?
 Narron: [steady] It's seven fifteen.
-Noor: [serious] Seven fifteen. The train isn't till three. Samir's finishing the second box. If I wait, he might put the dark bread in it. He won't see a note on this counter. I need to ask him now, then walk home.
+Noor: [serious] Seven fifteen. The train isn't till three. Samir's finishing the second box. If I wait, he might put the dark bread in it. If I leave a note here, he won't see it in time. I need to ask him now, then walk home.
 Narron: [gentle] Do you have Samir's number?
 Noor: [serious] Yes. I'll call him now. I'll tell you what he says.
 Noor: [serious] Hi, Samir. It's Noor. I'm at the counter. I'd like the dark bread and one apple, please. Can you keep them for me? I'll be back before my train.
 Narron: [gentle] What does he say?
-Noor: [steady] He's asking if I mean the kind he eats. Yes, Samir, that's the one.
-Narron: [gentle] Does he know about last week?
+Noor: [steady] He's asking if I mean the kind he eats.
+Noor: [steady] Yes, Samir, that's the one.
+Narron: [gentle] Does Samir know you wanted the dark bread last week?
 Noor: [serious] Samir, I wanted the dark bread last week too. I got the white bread. It was dry, so I didn't eat it.
-Noor: [steady] He didn't know I wanted the dark bread.
+Noor: [steady] He didn't know I wanted the dark bread. He says he'll keep it for me.
 Narron: [gentle] And the apple?
 Noor: [steady] He'll keep one apple from the bag under the counter for me. The other two are for his boxes.
 Narron: [gentle] Where will he put your food?
 Noor: [steady] He'll keep the dark bread and one apple behind the counter till I come back.
 Noor: [relieved] I'd like to go home now. I'll get my bag, and the dollar with it, then come back here for the food before I go to the station.
-Narron: [steady] Noor wants to go home now. Listen for to go: I'd like to go home now.
 Narron: [gentle] Before you go, let's sort out the money here.
 Narron: [gentle] Shall I take the three dollars now?
 Noor: [relieved] Here you go. I'll bring you the other dollar when I come back, before I take the bread and apple.
 Narron: [gentle] I'll take these three, and my dollar, to Samir in the back when you step out. Four dollars, for the dark bread and the apple. I'll be at this counter when you come back.
 Noor: [relieved] Home is a short walk, and so is the way back. I'll pay you that dollar first. Then the dark bread and the apple go in my bag, and I go to the station. I still have until three.
-Narron: [steady] We got here at a quarter to seven. The train leaves at three o'clock.
 Narron: [warmly] I'm glad. Now he knows which bread to keep.
 Noor: [soft] Thank you. Yes. I told him what I wanted. I didn't need to point.
 Narron: [warmly] Quick one, Noor. You call Samir and he can't see the bread. What do you say?
 Noor: [steady] I'd like the dark bread, please.
-Narron: [warmly] Listener, you're at a shop. Ask for one thing you want.
-Narron: [steady] Tell the person which bread you want.
+Narron: [warmly] Your turn. You're at the counter. Ask for the bread you want.
 Narron: [steady] That's the end of today's lesson.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.
 Narron: [warmly] See you in the next episode. Bye.
