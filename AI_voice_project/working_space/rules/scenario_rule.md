@@ -28,6 +28,10 @@ Trước khi viết lời thoại, xác định ít nhất 2 điều về khách
 1. **Điểm yếu hoặc thói quen không hoàn hảo** khách thoải mái thừa nhận — không phải điều xấu, chỉ là human flaw nhỏ. Điều này làm khách trở nên con người và dễ gần hơn.
 2. **Một quan điểm hoặc cách nhìn** có thể khác với Narron về chủ đề hôm nay. Khách đóng góp vào câu chuyện bằng quan điểm và tính cách, không chỉ trả lời câu hỏi.
 
+Trước khi lập dàn ý, trả lời thêm hai câu này — không bắt buộc, nhưng tập mạnh thường có cả hai:
+1. **Lần trước điều này đã thất bại cụ thể như thế nào?** Chọn một thất bại quá khứ có hậu quả cảm xúc còn ở lại hôm nay. Thất bại đó không phải vì khách không biết câu mục tiêu — mà vì hoàn cảnh không cho phép nói ra: tay chỉ sai chỗ, giấy ghi sai, cười thay vì nói thẳng. Hậu quả của lần đó còn nằm ở một người khác trong chuyện — người cha ngồi chờ điện thoại, người anh không hiểu, đứa em giữ tay mình. Hôm nay, khi câu mục tiêu được nói đúng và đúng lúc, hậu quả đó được giải quyết.
+2. **Kết thúc sẽ được nhìn thấy ở đâu?** Hình dung một dấu hiệu cụ thể và có thể quan sát được rằng bài học đã có kết quả — một chiếc khăn đỏ ở cửa, một bàn tay bỏ xuống, một giọng nói từ phía sau tiệm xác nhận. Không phải "bài đã được nói", mà "bài đã làm được một việc thật".
+
 Chủ đề có thể do Narron đưa ra hoặc do AI phát triển từ hàng Tập đã chọn. Hướng quan hệ giữa Narron và khách phải phù hợp với một trong ba dạng:
 1. Khách xin lời khuyên của Narron.
 2. Narron muốn học một kinh nghiệm hoặc kiến thức từ khách.
@@ -41,6 +45,7 @@ Mỗi nhân vật phải có lý do rõ ràng để nói hoặc hành động.
 - Không để một người hỏi điều chính mình biết rõ hơn người kia. Khách không hỏi Narron vì sao khách đang làm việc khách tự đến để làm.
 - Không để khách tự nhiên biết điều họ chưa được kể.
 - Phản ứng phải phù hợp với tính cách, mối quan hệ và hoàn cảnh.
+- Trong tập khách là người phải thực hiện một việc, nên có ít nhất một lúc Narron đề nghị làm thay. Khách từ chối và nói lý do bằng tính cách của mình — không phải một quy tắc, mà một điều khách muốn tự mình chứng minh. Lý do từ chối thường tiết lộ điều khách thực sự cần từ tập này.
 - Không thêm nhân vật nếu một nhân vật hiện có có thể đảm nhiệm vai trò đó.
 - Nếu có trẻ em, người phụ thuộc hoặc người cần giám sát, phải bảo đảm tình huống chăm sóc và an toàn hợp lý.
 - Giữ nhất quán tên, tuổi khi cần, quan hệ, đại từ, sở hữu và thông tin đã biết.
@@ -61,6 +66,7 @@ Mỗi mốc cần thêm ít nhất một giá trị mới:
 - Một người hoặc mối quan hệ có ý nghĩa.
 - Thời gian, địa điểm hoặc vật dụng làm thay đổi tình huống.
 - Hậu quả, cảm xúc hoặc phản ứng mới.
+- **Vật neo:** 1–2 đồ vật có mặt rõ từ đầu (của ai, ở đâu) và quay lại ở ít nhất ba mốc khác nhau với vai trò thay đổi. Lần đầu: đặt ra vấn đề. Lần giữa: trở thành công cụ hành động. Lần cuối: ghi lại kết quả. Vật neo không chỉ "có vai trò" — nó là thước đo tiến độ câu chuyện có thể nghe ra.
 
 Nếu một đoạn không thêm giá trị và có thể bỏ mà không làm mất logic, thông tin hoặc cảm xúc, hãy cắt.
 
@@ -119,6 +125,7 @@ Kết thúc cần tạo cảm giác câu chuyện đã đi đến một điểm 
 - Không đưa một vấn đề mới lớn vào những câu cuối.
 - Không kết thúc đột ngột chỉ vì đã đủ câu mục tiêu.
 - Không kéo dài bằng việc thu dọn, đi lại hoặc mô tả đồ vật nếu không có ý nghĩa.
+- Nên có một dấu hiệu cụ thể và được chứng kiến (bằng mắt, tai hoặc tay) rằng câu mục tiêu đã làm được việc thật trong đời của khách. Dấu hiệu này đóng lại vòng lặp với lần trước: người lần trước không tới được thì giờ tới, người lần trước không biết thì giờ xác nhận, người lần trước phải đoán thì giờ được nghe thẳng. Nếu có người vắng mặt tạo áp lực cho khách trong suốt tập, một câu ở kết nói số phận của họ.
 - Sau khi câu chuyện được khép lại, chuyển sang shadowing và phần kết theo `program-framework.md`.
 
 ## 9. Kiểm tra dàn ý trước khi viết lời thoại
@@ -140,5 +147,8 @@ Kết thúc cần tạo cảm giác câu chuyện đã đi đến một điểm 
 - [ ] Kết thúc giải quyết hoặc làm rõ vấn đề chính.
 - [ ] Khách có ít nhất một điểm yếu hoặc tính cách riêng để nhận ra, không phải chỉ là người trả lời câu hỏi.
 - [ ] Có ít nhất một chi tiết trong câu chuyện đủ cụ thể để người nghe hình dung ngay.
+- [ ] Đã trả lời: lần trước điều này thất bại như thế nào, và hôm nay kết thúc sẽ được nhìn thấy ở đâu — hoặc có lý do rõ ràng tại sao tập này vẫn mạnh mà không cần hai điều đó.
+- [ ] Có ít nhất một lúc Narron đề nghị làm thay và khách từ chối bằng tính cách của mình.
+- [ ] Kết thúc có dấu hiệu cụ thể và được chứng kiến rằng câu mục tiêu đã làm được việc thật.
 
 **Nguyên tắc cuối:** Hãy tạo một câu chuyện đời thực đáng nghe trước. Sau đó mới kiểm tra xem bài học có thể xuất hiện tự nhiên trong câu chuyện đó hay không. Không bẻ cong câu chuyện để phục vụ một bảng câu.
