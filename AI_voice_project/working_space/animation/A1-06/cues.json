@@ -1,0 +1,608 @@
+[
+ {
+  "speaker": "Narron",
+  "text": "Last week Noor wanted dark bread, but she pointed and got white bread. Today she'll ask Samir for the bread she wants.",
+  "start": 0.0,
+  "end": 9.9
+ },
+ {
+  "speaker": "Narron",
+  "text": "Welcome back to Narron podcast. This is a podcast for learning English.",
+  "start": 10.68,
+  "end": 15.64
+ },
+ {
+  "speaker": "Narron",
+  "text": "This is Noor. She lives near me. We're at the counter in her brother's food shop. She wants her brother to keep some dark bread for her train trip.",
+  "start": 16.42,
+  "end": 25.22
+ },
+ {
+  "speaker": "Noor",
+  "text": "Hi. Good morning. Thanks for coming. Can you help me ask Samir to put some dark bread aside?",
+  "start": 25.26,
+  "end": 32.06
+ },
+ {
+  "speaker": "Narron",
+  "text": "Where is Samir?",
+  "start": 32.64,
+  "end": 33.62
+ },
+ {
+  "speaker": "Noor",
+  "text": "Samir's my brother. He's in the back with the morning boxes. He can't see the counter from there.",
+  "start": 34.08,
+  "end": 39.74
+ },
+ {
+  "speaker": "Noor",
+  "text": "The clock is behind me. What's the time?",
+  "start": 40.4,
+  "end": 42.78
+ },
+ {
+  "speaker": "Narron",
+  "text": "A quarter to seven.",
+  "start": 43.42,
+  "end": 44.44
+ },
+ {
+  "speaker": "Noor",
+  "text": "The train leaves at three o'clock. My bag's at home. I need it to carry the food to the station. I'll get it after Samir says he can keep the food for me.",
+  "start": 45.0,
+  "end": 54.36
+ },
+ {
+  "speaker": "Narron",
+  "text": "Why so early, then?",
+  "start": 54.94,
+  "end": 56.1
+ },
+ {
+  "speaker": "Noor",
+  "text": "He's packing those boxes now. People pick them up later this morning. If I come back later, the dark bread may already be in a box.",
+  "start": 56.46,
+  "end": 64.36
+ },
+ {
+  "speaker": "Narron",
+  "text": "What happened last week?",
+  "start": 65.0,
+  "end": 66.42
+ },
+ {
+  "speaker": "Noor",
+  "text": "I bought an apple and some bread. I wanted the dark bread, but I just pointed. My hand was by the white bread, so the man gave me that.",
+  "start": 66.82,
+  "end": 76.62
+ },
+ {
+  "speaker": "Narron",
+  "text": "Was that Samir?",
+  "start": 77.16,
+  "end": 78.12
+ },
+ {
+  "speaker": "Noor",
+  "text": "No. Samir was in the back that day too. The man at the counter saw my hand.",
+  "start": 78.52,
+  "end": 84.06
+ },
+ {
+  "speaker": "Narron",
+  "text": "What happened on the train?",
+  "start": 84.36,
+  "end": 85.84
+ },
+ {
+  "speaker": "Noor",
+  "text": "I ate the apple. The white bread was dry, so I didn't eat it. I was still hungry when I got off.",
+  "start": 86.42,
+  "end": 93.38
+ },
+ {
+  "speaker": "Narron",
+  "text": "What did you do with that bread?",
+  "start": 93.86,
+  "end": 95.3
+ },
+ {
+  "speaker": "Noor",
+  "text": "I brought it back here. Samir looked at it and didn't say anything.",
+  "start": 95.82,
+  "end": 100.3
+ },
+ {
+  "speaker": "Narron",
+  "text": "Did you tell him why you brought the bread back?",
+  "start": 101.1,
+  "end": 103.3
+ },
+ {
+  "speaker": "Noor",
+  "text": "No. I wanted to, but I felt silly. He's my brother, and I still couldn't say it. I went home without saying anything. I never told him I wanted the dark bread.",
+  "start": 103.74,
+  "end": 116.38
+ },
+ {
+  "speaker": "Narron",
+  "text": "That must have been hard, bringing it back and not saying anything.",
+  "start": 116.82,
+  "end": 121.04
+ },
+ {
+  "speaker": "Noor",
+  "text": "I can point, but Samir can't see the counter from the back. I need to tell him which bread I want. I don't want to be hungry on that train again.",
+  "start": 121.6,
+  "end": 130.54
+ },
+ {
+  "speaker": "Narron",
+  "text": "What do you want first?",
+  "start": 131.18,
+  "end": 132.2
+ },
+ {
+  "speaker": "Noor",
+  "text": "Coffee first. I'll drink it here while we wait. There's no food on the train. The apple and the bread are my lunch.",
+  "start": 132.72,
+  "end": 139.66
+ },
+ {
+  "speaker": "Noor",
+  "text": "I like a cup of coffee.",
+  "start": 140.22,
+  "end": 142.0
+ },
+ {
+  "speaker": "Narron",
+  "text": "You want a cup now? Say, I'd like a cup of coffee.",
+  "start": 142.68,
+  "end": 146.36
+ },
+ {
+  "speaker": "Noor",
+  "text": "I'd like a cup of coffee.",
+  "start": 146.8,
+  "end": 148.08
+ },
+ {
+  "speaker": "Narron",
+  "text": "Here you go. I already paid for the coffee. Let's sort out the bread while you drink it.",
+  "start": 148.54,
+  "end": 153.76
+ },
+ {
+  "speaker": "Narron",
+  "text": "Is one apple enough if you get some bread too?",
+  "start": 154.32,
+  "end": 156.92
+ },
+ {
+  "speaker": "Noor",
+  "text": "Yes. I'd like an apple with the bread.",
+  "start": 157.24,
+  "end": 159.46
+ },
+ {
+  "speaker": "Narron",
+  "text": "The dark bread is by your hand. The white bread is further down the counter.",
+  "start": 159.92,
+  "end": 164.18
+ },
+ {
+  "speaker": "Noor",
+  "text": "Samir eats this kind too. I'd like that one, please.",
+  "start": 164.7,
+  "end": 167.96
+ },
+ {
+  "speaker": "Narron",
+  "text": "We can both see the dark bread, so that one works here. I'd like is short for I would like. You can ask for some bread, too.",
+  "start": 168.0,
+  "end": 177.02
+ },
+ {
+  "speaker": "Narron",
+  "text": "We don't say I like a cup of coffee when we want one now.",
+  "start": 177.82,
+  "end": 181.76
+ },
+ {
+  "speaker": "Narron",
+  "text": "Let's check the price of the dark bread.",
+  "start": 182.3,
+  "end": 184.08
+ },
+ {
+  "speaker": "Narron",
+  "text": "The price list is on the wall behind me. I can turn and read it from here.",
+  "start": 184.74,
+  "end": 188.86
+ },
+ {
+  "speaker": "Noor",
+  "text": "I have three dollars here. Can you read me the prices?",
+  "start": 189.24,
+  "end": 192.04
+ },
+ {
+  "speaker": "Narron",
+  "text": "Sure. An apple is one dollar.",
+  "start": 192.74,
+  "end": 195.04
+ },
+ {
+  "speaker": "Noor",
+  "text": "The dark bread. How much does this cost?",
+  "start": 195.08,
+  "end": 197.88
+ },
+ {
+  "speaker": "Narron",
+  "text": "Three dollars.",
+  "start": 198.38,
+  "end": 199.0
+ },
+ {
+  "speaker": "Noor",
+  "text": "The white bread. How much does it cost?",
+  "start": 199.56,
+  "end": 201.8
+ },
+ {
+  "speaker": "Narron",
+  "text": "Two dollars.",
+  "start": 202.28,
+  "end": 202.96
+ },
+ {
+  "speaker": "Noor",
+  "text": "The white bread is two dollars, and the apple is one. Together that's three. I have three dollars, so I could pay for those today.",
+  "start": 203.56,
+  "end": 211.76
+ },
+ {
+  "speaker": "Narron",
+  "text": "You could. Do you want the white bread?",
+  "start": 212.28,
+  "end": 214.32
+ },
+ {
+  "speaker": "Noor",
+  "text": "No. Last week I got the white bread, and I didn't eat it. I want the dark one. The dark bread is three dollars, and the apple is one. Together that's four. I'm one dollar short. Do you have a dollar you could lend me?",
+  "start": 214.82,
+  "end": 230.04
+ },
+ {
+  "speaker": "Narron",
+  "text": "I can lend you a dollar. Leave your three with me. I'll keep them in my pocket, not on the counter, and I'll pay Samir for the dark bread and the apple while you're out.",
+  "start": 230.54,
+  "end": 240.98
+ },
+ {
+  "speaker": "Noor",
+  "text": "I've got another dollar at home, by my bag. Can I pay you back when I pick up the food?",
+  "start": 241.54,
+  "end": 246.48
+ },
+ {
+  "speaker": "Narron",
+  "text": "Of course. I'll still be here.",
+  "start": 246.88,
+  "end": 248.88
+ },
+ {
+  "speaker": "Noor",
+  "text": "Can you see into the bag of apples under the counter? I can't from here.",
+  "start": 248.92,
+  "end": 253.62
+ },
+ {
+  "speaker": "Narron",
+  "text": "I can see into it from here. Samir needs two apples for his boxes. One apple in each box.",
+  "start": 254.18,
+  "end": 260.66
+ },
+ {
+  "speaker": "Noor",
+  "text": "How many apples are in the bag under the counter?",
+  "start": 261.22,
+  "end": 263.48
+ },
+ {
+  "speaker": "Narron",
+  "text": "Three. There's one for you.",
+  "start": 264.04,
+  "end": 265.9
+ },
+ {
+  "speaker": "Narron",
+  "text": "For the price of the bread, we asked How much? To count the apples in the bag, Noor asked How many?",
+  "start": 266.56,
+  "end": 273.58
+ },
+ {
+  "speaker": "Narron",
+  "text": "We don't say How many does this cost?",
+  "start": 274.9,
+  "end": 277.72
+ },
+ {
+  "speaker": "Noor",
+  "text": "I'd like one apple for the train. Leave the other two for the boxes. I still want the dark bread too.",
+  "start": 278.28,
+  "end": 284.46
+ },
+ {
+  "speaker": "Narron",
+  "text": "Samir's still working. Do you want to phone him now?",
+  "start": 285.14,
+  "end": 287.96
+ },
+ {
+  "speaker": "Noor",
+  "text": "I'd like to go home, but I'll wait a little. I'd rather ask him face-to-face this time.",
+  "start": 288.34,
+  "end": 293.78
+ },
+ {
+  "speaker": "Narron",
+  "text": "He may not come out soon. The boxes aren't done.",
+  "start": 294.24,
+  "end": 297.04
+ },
+ {
+  "speaker": "Noor",
+  "text": "I know. Last time I left without telling him. I want to tell him myself this time.",
+  "start": 297.54,
+  "end": 303.22
+ },
+ {
+  "speaker": "Narron",
+  "text": "If you get nervous when he comes out, what'll you say first?",
+  "start": 303.62,
+  "end": 306.96
+ },
+ {
+  "speaker": "Noor",
+  "text": "I'll say, I'd like the dark bread, please. Then I can point too, if he's here.",
+  "start": 307.52,
+  "end": 312.78
+ },
+ {
+  "speaker": "Narron",
+  "text": "That's clear. Do you still want to wait?",
+  "start": 313.28,
+  "end": 315.42
+ },
+ {
+  "speaker": "Noor",
+  "text": "A few more minutes. I need him to set the bread aside before I leave. If I go and he doesn't know, that bread can go in the second box.",
+  "start": 315.86,
+  "end": 324.16
+ },
+ {
+  "speaker": "Narron",
+  "text": "All right. We'll wait.",
+  "start": 324.82,
+  "end": 326.12
+ },
+ {
+  "speaker": "Noor",
+  "text": "Samir just called out from the back. He said, I still need the apples. I'm finishing the second box now.",
+  "start": 326.6,
+  "end": 333.16
+ },
+ {
+  "speaker": "Narron",
+  "text": "The dark bread is still on the counter, by your hand.",
+  "start": 333.58,
+  "end": 337.26
+ },
+ {
+  "speaker": "Noor",
+  "text": "I know. I'm not taking it. I'll ask Samir first.",
+  "start": 337.66,
+  "end": 341.52
+ },
+ {
+  "speaker": "Narron",
+  "text": "Want me to ask him for you?",
+  "start": 341.98,
+  "end": 343.46
+ },
+ {
+  "speaker": "Noor",
+  "text": "No, thanks. I want to ask him myself.",
+  "start": 343.78,
+  "end": 346.4
+ },
+ {
+  "speaker": "Narron",
+  "text": "Your cup's empty. It's been half an hour since we got here, and Samir's still in the back.",
+  "start": 347.22,
+  "end": 352.94
+ },
+ {
+  "speaker": "Noor",
+  "text": "Can you tell me the time, please?",
+  "start": 353.38,
+  "end": 354.94
+ },
+ {
+  "speaker": "Narron",
+  "text": "It's seven fifteen.",
+  "start": 355.66,
+  "end": 356.66
+ },
+ {
+  "speaker": "Noor",
+  "text": "Seven fifteen. The train isn't till three. Samir's finishing the second box. If I wait, he might put the dark bread in it. If I leave a note here, he won't see it in time. I need to ask him now, then walk home.",
+  "start": 357.12,
+  "end": 372.22
+ },
+ {
+  "speaker": "Narron",
+  "text": "Do you have Samir's number?",
+  "start": 372.72,
+  "end": 374.08
+ },
+ {
+  "speaker": "Noor",
+  "text": "Yes. I'll call him now. I'll tell you what he says.",
+  "start": 374.5,
+  "end": 377.46
+ },
+ {
+  "speaker": "Noor",
+  "text": "Hi, Samir. It's Noor. I'm at the counter. I'd like the dark bread and one apple, please. Can you keep them for me? I'll be back before my train.",
+  "start": 378.22,
+  "end": 387.5
+ },
+ {
+  "speaker": "Narron",
+  "text": "What does he say?",
+  "start": 388.06,
+  "end": 388.9
+ },
+ {
+  "speaker": "Noor",
+  "text": "He's asking if I mean the kind he eats.",
+  "start": 389.24,
+  "end": 391.54
+ },
+ {
+  "speaker": "Noor",
+  "text": "Yes, Samir, that's the one.",
+  "start": 392.14,
+  "end": 394.02
+ },
+ {
+  "speaker": "Narron",
+  "text": "Does Samir know you wanted the dark bread last week?",
+  "start": 394.44,
+  "end": 397.3
+ },
+ {
+  "speaker": "Noor",
+  "text": "Samir, I wanted the dark bread last week too. I got the white bread. It was dry, so I didn't eat it.",
+  "start": 397.8,
+  "end": 404.72
+ },
+ {
+  "speaker": "Noor",
+  "text": "He didn't know I wanted the dark bread. He says he'll keep it for me.",
+  "start": 405.32,
+  "end": 408.84
+ },
+ {
+  "speaker": "Narron",
+  "text": "And the apple?",
+  "start": 409.32,
+  "end": 409.84
+ },
+ {
+  "speaker": "Noor",
+  "text": "He'll keep one apple from the bag under the counter for me. The other two are for his boxes.",
+  "start": 410.38,
+  "end": 415.16
+ },
+ {
+  "speaker": "Narron",
+  "text": "Where will he put your food?",
+  "start": 416.12,
+  "end": 417.36
+ },
+ {
+  "speaker": "Noor",
+  "text": "He'll keep the dark bread and one apple behind the counter till I come back.",
+  "start": 417.8,
+  "end": 421.8
+ },
+ {
+  "speaker": "Noor",
+  "text": "I'd like to go home now. I'll get my bag, and the dollar with it, then come back here for the food before I go to the station.",
+  "start": 422.52,
+  "end": 429.06
+ },
+ {
+  "speaker": "Narron",
+  "text": "Before you go, let's sort out the money here.",
+  "start": 429.66,
+  "end": 432.28
+ },
+ {
+  "speaker": "Narron",
+  "text": "Shall I take the three dollars now?",
+  "start": 432.74,
+  "end": 434.34
+ },
+ {
+  "speaker": "Noor",
+  "text": "Here you go. I'll bring you the other dollar when I come back, before I take the bread and apple.",
+  "start": 434.72,
+  "end": 439.74
+ },
+ {
+  "speaker": "Narron",
+  "text": "I'll take these three, and my dollar, to Samir in the back when you step out. Four dollars, for the dark bread and the apple. I'll be at this counter when you come back.",
+  "start": 440.24,
+  "end": 450.76
+ },
+ {
+  "speaker": "Noor",
+  "text": "Home is a short walk, and so is the way back. I'll pay you that dollar first. Then the dark bread and the apple go in my bag, and I go to the station. I still have until three.",
+  "start": 451.2,
+  "end": 462.02
+ },
+ {
+  "speaker": "Narron",
+  "text": "I'm glad. Now he knows which bread to keep.",
+  "start": 462.48,
+  "end": 465.54
+ },
+ {
+  "speaker": "Noor",
+  "text": "Thank you. Yes. I told him what I wanted. I didn't need to point.",
+  "start": 465.96,
+  "end": 470.88
+ },
+ {
+  "speaker": "Narron",
+  "text": "Quick one, Noor. You call Samir and he can't see the bread. What do you say?",
+  "start": 471.44,
+  "end": 476.24
+ },
+ {
+  "speaker": "Noor",
+  "text": "I'd like the dark bread, please.",
+  "start": 476.28,
+  "end": 478.64
+ },
+ {
+  "speaker": "Narron",
+  "text": "Your turn. You're at the counter. Ask for the bread you want.",
+  "start": 479.0,
+  "end": 482.8
+ },
+ {
+  "speaker": "Narron",
+  "text": "That's the end of today's lesson.",
+  "start": 483.56,
+  "end": 485.22
+ },
+ {
+  "speaker": "Narron",
+  "text": "Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.",
+  "start": 485.66,
+  "end": 493.14
+ },
+ {
+  "speaker": "Narron",
+  "text": "See you in the next episode. Bye.",
+  "start": 493.92,
+  "end": 495.78
+ }
+]
