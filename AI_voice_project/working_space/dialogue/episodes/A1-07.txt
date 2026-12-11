@@ -7,7 +7,7 @@ Dalia: [steady] Yes. I stopped at your door on the way. A few minutes ago Karim 
 Narron: [gentle] Say it here first. I'm with you.
 Dalia: [steady] I can't swim. If I get in, I go under.
 Narron: [gentle] So this bench is your place today.
-Dalia: [steady] Yes. He can swim like a fish. He stays up, and he goes all the way to the far end. Then he looks back for me. The far end is a long way from this bench.
+Dalia: [steady] Yes. He can swim like a fish. His head stays above the water, and he goes all the way to the far end. Then he looks back for me. The far end is a long way from this bench.
 Narron: [gentle] When he comes back to this side, does he reach for your hand?
 Dalia: [serious] Yes. I smile instead of saying no. He thinks I'm coming in.
 Narron: [steady] Tell him from here. Tell him he doesn't have to get out.
@@ -20,7 +20,6 @@ Narron: [gentle] The desk is by the door, across from this bench. The door is ri
 Dalia: [steady] Yes. That desk faces us. The door is behind her.
 Narron: [gentle] The woman at the desk waved you over, didn't she?
 Dalia: [steady] Twice. The first time she pointed at me. The second time she pointed at the door. I don't know what she wants, and I don't speak Spanish. Maybe she wants a name. Karim can speak Spanish, French and Italian.
-Narron: [warmly] Hey, Listener.
 Narron: [clear] Listen to how Dalia says it: He can speak Spanish. Just can speak.
 Narron: [gentle] Can Karim ask her when he's done swimming?
 Dalia: [steady] Yes. He talks to her every Saturday. I never do. I don't want him to get out early just to do that.
@@ -40,7 +39,6 @@ Narron: [gentle] Did something happen here that made you scared to get in?
 Dalia: [quiet] When I was small, at this same pool, Mum was on a bench like this one. She saw me go under. She ran to the side. When I came up, I shouted, Help! I can't breathe! A man who worked here pulled me out. I tried to tell him what happened, but he didn't understand me.
 Narron: [gentle] He didn't understand you. Did your mum speak to him?
 Dalia: [sad] Yes. Huda could speak several languages. She told him what happened. He understood her.
-Narron: [warmly] Hey, Listener.
 Narron: [clear] When Dalia was little, her mum could speak several languages. Dalia couldn't swim then, and she still can't swim. You heard her say it: 'I can't swim.'
 Narron: [gentle] What did your mum do after she spoke to him?
 Dalia: [sad] She held my hand till I calmed down. On the way home she said I didn't have to go in the water again. She's never asked me to. I haven't been back in.
@@ -61,17 +59,15 @@ Dalia: [serious] That I can't swim. If I start with last Saturday, he still thin
 Narron: [gentle] Can your mum talk to the woman at the desk?
 Dalia: [steady] Yes. Mum speaks Spanish. Karim can stay in the water.
 Narron: [gentle] I'll watch Karim. You watch the door.
-Dalia: [steady] The desk is right by that door. I'll tell you when she comes in.
-Narron: [gentle] The rope's in the water, just to the left of this bench. He's still at the far end.
+Dalia: [steady] I'll tell you when she comes in.
+Narron: [gentle] The rope's in the water, just to the left of this bench. It goes all the way to the far end. He's still at the far end.
 Dalia: [serious] When he's holding on to the rope, I can see his face. His feet don't touch the bottom. But first I need to tell him I can't swim.
 Narron: [gentle] You don't have to take his hand.
 Dalia: [serious] I know. I'm scared he'll pull me in if I do. If I go under, I can't get back to this bench.
 Narron: [gentle] There's a watch on his arm. The light hits it when he turns.
-Dalia: [steady] Huda gave him that watch for his birthday. It stopped the last time it got wet. It's working again, and I don't want it to stop.
+Dalia: [steady] Huda gave him that watch for his birthday. It stopped the last time it got wet. When he comes close, I can take it from this bench. Then I help him, and I stay here.
 Narron: [gentle] He's turning at the far end.
-Dalia: [steady] He looks back. He points at the water next to him again. Last Saturday I smiled instead of saying no. This time I don't smile or say anything.
-Narron: [gentle] He's not coming over yet.
-Dalia: [steady] He's still at the far end. I won't shout across the pool. When he's right in front of this bench, I'll tell him. I won't take his hand.
+Dalia: [steady] He looks back. He points at the water next to him again. Last Saturday I smiled instead of saying no. This time I don't smile. I won't shout across the pool. When he's right in front of this bench, I'll tell him.
 Narron: [gentle] Here he comes. He's swimming this way.
 Dalia: [steady] He's at the edge, right in front of me. He's reaching for my hand. I'm not taking it.
 Narron: [gentle] Do you want me quiet while you say it?
@@ -87,15 +83,10 @@ Narron: [gentle] What does he do with the watch?
 Dalia: [relieved] He says yes. He swims back to the edge and gives me the watch. I wipe the water off. Now he's back at the rope.
 Narron: [gentle] This time you told Karim what you needed.
 Dalia: [steady] And he stayed in the water.
-Narron: [warmly] Hey, Listener.
 Narron: [steady] Dalia asked Karim, Can I help? and he gave her the watch. At the desk she asked, Could I use your phone? If you want to say yes, you can say, Yes, of course.
-Narron: [clear] That was a polite request for the phone right then, not a story about the past.
+Narron: [clear] Here, could makes the request more polite. Dalia wants to use the phone now. Her mum's line, could speak, was when Dalia was little.
 Narron: [gentle] Where is Huda?
-Dalia: [smiling] Mum just came in through that door. She's at the desk by the door. I can see the board under her arm. The woman is talking to her.
-Narron: [gentle] Can you hear what they're saying?
-Dalia: [smiling] Not from here. I can see them talking. The woman's nodding.
-Narron: [gentle] So Karim stays at the rope.
-Dalia: [smiling] Yes. I told Karim while Mum was on her way.
+Dalia: [smiling] Mum just came in through that door. She's at the desk by the door. I can see the board under her arm. The woman is talking to her. The woman is nodding. I can't hear them from here.
 Narron: [gentle] Has she left the desk?
 Dalia: [smiling] Yes. The board is still under her arm. She's walking to this bench.
 Dalia: [smiling] Mum's here. She says the woman wanted to know who I was waiting for. Mum told her, She's waiting for me.
@@ -106,14 +97,14 @@ Dalia: [smiling] Mum. She's playing white. This black piece is mine. She makes t
 Dalia: [soft] His watch is by my hand. He lifts one hand from the rope. He's just waving. He's not reaching for my hand.
 Narron: [warmly] You said it, Dalia. He knows, and he is still in the water. I'm glad.
 Dalia: [warmly] Thank you for staying. Next Saturday, I'd like to play chess here again while Karim swims.
-Narron: [warmly] Dalia, Listener, we are going to say these lines together. Say them with me if you want.
+Narron: [warmly] Dalia, let's say these lines together. You can say them with us if you want.
 Narron: [steady] What did you tell Karim when he asked you to get in?
 Dalia: [steady] I can't swim.
 Narron: [steady] How did your mum help that day, when you were little?
 Dalia: [steady] My mum could speak several languages. She told the man what happened.
 Narron: [steady] What would you say if you needed to borrow a phone at the desk?
 Dalia: [steady] Could I use your phone?
-Narron: [warmly] Listener, say one line about your own life, what you can do or what you can't, if you want.
+Narron: [warmly] You can say one line about your own life, what you can do or what you can't, if you want.
 Narron: [steady] That's the end of today's lesson.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.
 Narron: [steady] One true line about what you can't do is a good start today.
