@@ -35,9 +35,9 @@ Hàng «Đoạn ngắn mình nghe theo được» lấy từ một bài note.com
 
 Hàng «Nhại cùng lúc» và hàng «Nhắc lại sau khi người nói dừng» cùng một thread LingQ tháng 8/2026. Thread có lời nhại cùng lúc, như hát theo, và lời nhắc lại sau khi người nói dừng. Một người bác độ trễ một giây. Lời nói chậm khoảng nửa giây sau audio nằm ở bài note.com, là lời một người. Hai con số đó không thành quy tắc độ trễ.
 
-Hàng «Lặp một khúc ngắn» gồm lời note.com: một đoạn nghe ít nhất mười lần, đoạn ngắn lặp nhiều ngày, và năm lần một đoạn 2–3 phút là cách người viết thấy hơn một lần 30 phút. Gồm lời một bình luận Reddit tháng 9–10/2026: cắt podcast thành đoạn khoảng 30 giây, khoảng 5–10 phút một đoạn, lặp đến khi phát âm của đoạn đó ổn với họ. Các con số là lời từng người. Blog tháng 3/2023 kể khúc 30 giây đến 1,5 phút, nằm ngoài cửa sổ 18 tháng, độ tin thấp, không dùng làm lời khuyên hiện nay.
+Hàng «Lặp một khúc ngắn» gồm lời note.com: một đoạn nghe ít nhất mười lần, đoạn ngắn lặp nhiều ngày, và năm lần một đoạn 2–3 phút là cách người viết thấy hơn một lần 30 phút. Gồm lời một bình luận Reddit tháng 9–10/2026: cắt một tập podcast thành 30s segments, 5-10 minutes per segments a day, lặp đến khi pronunciation was perfect. Các con số là lời từng người. Blog tháng 3/2023 kể khúc 30 giây đến 1,5 phút, nằm ngoài cửa sổ 18 tháng, độ tin thấp, không dùng làm lời khuyên hiện nay.
 
-Hàng «Liều ngắn» đi trong các tập nhại. Thread LingQ có lời 5–10 phút với audio ngắn cũng đủ, là lời một người. Một người mới thử gọi video 10–15 phút là phiền nếu không dừng từng câu. Bình luận bài đó không tải được.
+Hàng «Liều ngắn» đi trong các tập nhại. Thread LingQ có lời 5–10 phút với audio ngắn cũng đủ, là lời một người. Một người mới thử gọi việc dừng từng câu trong video 10–15 phút là a bit of a hassle. Câu đó là câu hỏi của người viết, không phải quy tắc. Bình luận bài đó không tải được.
 
 Hàng «Lời chia ý» đi trong các tập nhại. Cùng thread LingQ có người chấm cao rồi làm ít đi, người bỏ vì căng, người không làm cho nó chạy, người chỉ nhận audio ngắn. Bình luận Reddit có lời gọi việc này là kiệt sức, và lời thấy có ích mà không gọi đó là cách hiệu quả nhất. Các trả lời đã đọc không báo một bài kiểm tra ngữ pháp.
 
@@ -107,6 +107,6 @@ Số là số của bản research. Ngày xuất bản, ngày xem và độ tin 
 | [16] | Thử thách bảy ngày, toàn văn | Studies in Self-Access Learning Journal |
 | [17] | 12 buổi, fluency trên bài nói 45 giây, tóm tắt lệch bảng số | KAKENHI, University of Aizu |
 | [18] | Abstract dài hơn của review shadowing. Không phải trang tạp chí | OpenAlex |
-| [19] | Bình luận tháng 9–10/2026: kiệt sức, thấy có ích, đoạn podcast khoảng 30 giây | PullPush |
+| [19] | Bình luận tháng 9–10/2026: kiệt sức, thấy có ích, 30s segments | PullPush |
 
 [3], [6], [7], [14] và [20] nằm ở mục Chưa thành hàng hoặc ở ghi chú. Chúng không đỡ một hàng Trục.

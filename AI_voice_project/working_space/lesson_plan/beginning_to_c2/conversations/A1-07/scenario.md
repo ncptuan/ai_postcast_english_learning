@@ -15,9 +15,9 @@ Lời thu: `working_space/dialogue/episodes/A1-07.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Ghế ở mép hồ bơi công cộng, gần nhà Narron, chiều thứ Bảy. Karim đang ở đầu xa của hồ. Quầy ở cạnh cửa, đối diện ghế. Không số nhà, không tên hồ, không tên đường |
 | Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay: nói với ai đó điều mình không làm được, như Dalia cần nói với anh. Anh đang ở trong hồ. Cô đang ở trên ghế. Rồi một câu chào kênh. Rồi Dalia là ai, quan hệ một câu, ghế, hồ, chiều thứ Bảy, Karim. Dalia: Hi. Thanks for sitting with me. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1900 từ. Nói rõ, khoảng 12 phút.
+Lời thoại 1891 từ. Nói rõ, khoảng 12 phút.
 
-`[clear]` đúng 4 lần: câu mở; một lượt nghe `can speak` trên câu vừa nói, không đọc lại dạng sai; một câu chốt could của mẹ ngày Dalia còn nhỏ, và `I can't swim` là câu người nghe vừa nghe cô nói; một câu chốt lời xin điện thoại là xin ngay lúc đó, không phải chuyện ngày cũ. Câu chốt thứ tư đứng sau khi Karim đã đưa đồng hồ. Lời kết không dùng `[clear]`. Narron có một lần `[soft]`, lúc nhận nụ cười của chính mình.
+`[clear]` đúng 4 lần: câu mở; một lượt nghe `can speak` trên câu vừa nói, không đọc lại dạng sai; một câu chốt could của mẹ ngày Dalia còn nhỏ, và `I can't swim` là câu người nghe vừa nghe cô nói; một câu chốt could của câu xin điện thoại là xin lịch sự hơn, Dalia muốn dùng máy ngay bây giờ, không phải could speak của ngày cô còn nhỏ. Câu chốt thứ tư đứng sau khi Karim đã đưa đồng hồ. Lời kết không dùng `[clear]`. Narron có một lần `[soft]`, lúc nhận nụ cười của chính mình.
 
 Ba lần dừng là ba phần của trục: khả năng bây giờ (`can` / `can't`), khả năng ngày đã qua (`could` / `couldn't`), và câu xin hoặc câu đề nghị (`Can I` / `Could I`, rồi `Can I help?`). Sửa trong chuyện không có. Không gài câu sai để có chỗ sửa. Lần dừng chỉ gọi câu của cảnh vừa xảy ra, không dồn quy tắc viết `cannot` hay `don't` trước can.
 
@@ -41,19 +41,19 @@ Narron hỏi có phải vì vậy cô muốn mẹ có mặt trước khi nói v�
 
 Nếu anh với tay trước khi mẹ tới, câu đầu là cô không bơi được. Nếu cô mở bằng thứ Bảy tuần trước, anh vẫn tưởng cô sẽ xuống. Mẹ nói được tiếng Spanish, nên Karim có thể ở lại trong nước. Narron nhìn Karim. Dalia nhìn cửa.
 
-Dây ở trong nước, sát bên trái ghế. Lúc này Karim còn ở đầu xa. Khi anh bám dây, cô thấy mặt anh, và chân anh không chạm đáy. Câu nói vẫn phải tới trước. Cô không bắt buộc nắm tay anh. Cô sợ nếu nắm, anh kéo, cô chìm, và cô không lên lại được ghế này. Đồng hồ trên tay anh là Huda tặng sinh nhật. Lần cuối bị ướt thì nó dừng. Nó đang chạy lại, và cô không muốn nó dừng.
+Dây ở trong nước, sát bên trái ghế, và chạy suốt tới đầu xa. Lúc này Karim còn ở đầu xa. Khi anh bám dây, cô thấy mặt anh, và chân anh không chạm đáy. Câu nói vẫn phải tới trước. Cô không bắt buộc nắm tay anh. Cô sợ nếu nắm, anh kéo, cô chìm, và cô không lên lại được ghế này. Đồng hồ trên tay anh là Huda tặng sinh nhật. Lần cuối bị ướt thì nó dừng. Khi anh tới gần, cô lấy được nó từ ghế này. Cô giúp anh, và cô ở lại ghế.
 
-Karim quay ở đầu xa, ngoái lại, chỉ nước thêm lần nữa. Thứ Bảy trước cô cười thay vì nói không. Lần này cô không cười, không nói gì. Narron thấy anh chưa sang. Cô nói anh còn ở đầu xa, không hét qua hồ. Cô sẽ nói khi anh ngay trước ghế, và cô sẽ không nắm tay. Narron báo anh đang bơi về phía này. Anh không ghé dây trên đường tới nói.
+Karim quay ở đầu xa, ngoái lại, chỉ nước thêm lần nữa. Thứ Bảy trước cô cười thay vì nói không. Lần này cô không cười. Cô không hét qua hồ. Cô sẽ nói khi anh ngay trước ghế. Narron báo anh đang bơi về phía này. Anh không ghé dây trên đường tới nói.
 
 Anh tới mép, ngay trước mặt cô, với tay. Cô không nắm. Cô bảo Narron im, đừng nói hộ. Cô nói với Karim: `I can't swim. I'm staying here. You don't have to get out.` Rồi mới xin lỗi thứ Bảy tuần trước: từ ghế cô không thấy mặt anh, nhưng cô nghe anh gọi. Khi anh bơi về, cô cười vì sợ, cô đã không nói. Anh không lên. Anh nói, Stay on the bench. I'm fine in the water. Anh gọi tên cô một lần, bơi đến dây bên trái ghế. Mặt anh gần. Cô nói `I can see your face now. Stay by the rope.` Đồng hồ vẫn trên tay, và nó ướt. Cô hỏi `Karim, can I help? I can dry your watch and keep it here for you.` Narron hỏi anh làm gì với đồng hồ. Anh đồng ý, bơi lại mép, đưa đồng hồ. Cô lau nước đi. Anh về dây. Narron nói lần này cô đã nói với Karim điều cô cần. Cô đáp anh ở lại trong nước.
 
-Mẹ vào đúng cửa đó, đứng ở quầy cạnh cửa, bàn cờ kẹp tay. Narron hỏi từ ghế có nghe họ nói không. Dalia không nghe. Cô thấy họ nói, người phụ nữ gật. Cô không gọi tên thứ tiếng từ chỗ không nghe được. Karim ở dây. Dalia đã nói với anh trong lúc mẹ đang trên đường. Mẹ rời quầy, bàn cờ vẫn kẹp tay, đi tới ghế. Tới ghế, Dalia nói trước: người ở quầy muốn biết cô đang đợi ai, mẹ bảo, She's waiting for me. Narron hỏi quân đen. Cô đã đặt quân lên bàn, sẽ chơi với mẹ. Mẹ đi quân trắng. Cô đi quân đen. Karim vẫn bám dây. Đồng hồ ở cạnh tay cô. Anh giơ một tay từ dây. Anh chỉ vẫy, không với tay cô. Thứ Bảy sau cô muốn lại chơi cờ trên ghế này trong lúc Karim bơi.
+Mẹ vào đúng cửa đó, đứng ở quầy cạnh cửa, bàn cờ kẹp tay. Dalia thấy người phụ nữ nói với mẹ và gật. Từ ghế cô không nghe họ, và cô không gọi tên thứ tiếng. Mẹ rời quầy, bàn cờ vẫn kẹp tay, đi tới ghế. Tới ghế, Dalia nói trước: người ở quầy muốn biết cô đang đợi ai, mẹ bảo, She's waiting for me. Narron hỏi quân đen. Cô đã đặt quân lên bàn, sẽ chơi với mẹ. Mẹ đi quân trắng. Cô đi quân đen. Karim vẫn bám dây. Đồng hồ ở cạnh tay cô. Anh giơ một tay từ dây. Anh chỉ vẫy, không với tay cô. Thứ Bảy sau cô muốn lại chơi cờ trên ghế này trong lúc Karim bơi.
 
 ## Gloss, trong nhịp, không dừng
 
 Ba từ không được chèn bằng `you know`. Nghĩa nằm ở việc người nghe thấy ngay sau đó.
 
-- swim, khi cô nói việc chưa nói với Karim: `I can't swim. If I get in, I go under.` Karim đối lại: `He can swim like a fish. He stays up, and he goes all the way to the far end.` `like a fish` không thành bài so sánh. Câu kế nói việc tai cần: anh nổi, và anh ra đầu xa.
+- swim, khi cô nói việc chưa nói với Karim: `I can't swim. If I get in, I go under.` Karim đối lại: `He can swim like a fish. His head stays above the water, and he goes all the way to the far end.` `like a fish` không thành bài so sánh. Câu kế nói việc tai cần: đầu anh ở trên mặt nước, và anh ra đầu xa.
 - play, khi nói Huda và bàn cờ: `she can play chess with me when she gets here`, rồi lời mẹ, Bring it next time, mẹ sẽ mang bàn, hai người chơi trên ghế này. Chess không gắn bậc. Bàn và quân đen cho người nghe biết đó là trò trên bàn.
 - speak, khi nói ba thứ tiếng của Karim, trong việc của quầy: `I don't speak Spanish` rồi `Karim can speak Spanish, French and Italian.` Spanish là việc của quầy. French là tiếng mẹ gọi sáng nay. Italian nằm trong câu đã khóa, không mở một việc khác.
 
@@ -109,7 +109,7 @@ Câu hỏi `What does he do with the watch?` và lượt Karim đồng ý, giao 
 
 `Dalia asked Karim, Can I help? and he gave her the watch. At the desk she asked, Could I use your phone? If you want to say yes, you can say, Yes, of course.`
 
-Câu `[clear]`: `That was a polite request for the phone right then, not a story about the past.`
+Câu `[clear]`: `Here, could makes the request more polite. Dalia wants to use the phone now. Her mum's line, could speak, was when Dalia was little.`
 
 Không dạy `Yes, you can` hay `No, you can't`. Không nói `We don't say Yes, you could` tách khỏi câu xin. Không nói `Can I help you`. Không lặp một câu `[clear]` thứ hai cho cùng việc đó.
 
@@ -135,7 +135,7 @@ Narron chào để khép chuyện: `You said it, Dalia. He knows, and he is stil
 
 Dalia còn đó đến hết lời chào tạm biệt. Phần nhắc lại không đọc năm câu trần hai lần. Narron mời một lần, rồi hỏi ba câu còn người, ngày, và việc. Dalia đáp. Người nghe nói theo hoặc không.
 
-`Dalia, Listener, we are going to say these lines together. Say them with me if you want.`
+`Dalia, let's say these lines together. You can say them with us if you want.`
 
 `What did you tell Karim when he asked you to get in?`
 
@@ -149,7 +149,7 @@ Dalia còn đó đến hết lời chào tạm biệt. Phần nhắc lại khôn
 
 `Could I use your phone?`
 
-`Listener, say one line about your own life, what you can do or what you can't, if you want.`
+`You can say one line about your own life, what you can do or what you can't, if you want.`
 
 Rồi bốn ý, không gloss, không dừng, không `[clear]`:
 
