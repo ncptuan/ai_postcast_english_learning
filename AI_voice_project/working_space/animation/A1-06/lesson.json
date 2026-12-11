@@ -1,0 +1,26 @@
+{
+  "audio": "../../dialogue/out/A1-06.mp3",
+  "script": "../../dialogue/episodes/A1-06.txt",
+  "out": "A1-06.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "module": "../narron/narron.mjs",
+      "export": "NARRONS",
+      "view": "34",
+      "dir": 1,
+      "x": 390,
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Noor",
+      "module": "./noor.mjs",
+      "export": "NOOR",
+      "finish": "finishNoor",
+      "view": "34",
+      "dir": -1,
+      "x": 890,
+      "color": [186, 214, 168]
+    }
+  ]
+}

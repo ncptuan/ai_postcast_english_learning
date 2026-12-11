@@ -1,0 +1,16 @@
+{
+  "claims": [
+    {"claim": "A1 item 68 three exponents, roman", "class": "printed-form", "pub_date": "2026-12"},
+    {"claim": "Table 1 has no was/were exponents", "class": "level-label", "pub_date": "2026-12"},
+    {"claim": "Companion has no three exponents", "class": "level-label", "pub_date": "2026-12"},
+    {"claim": "Morocco sentence and full Monday sentence", "class": "printed-form", "pub_date": "2026-12"},
+    {"claim": "LearnEnglish were on holiday", "class": "printed-form", "pub_date": "2026-12"},
+    {"claim": "LearnEnglish He/She/It grid", "class": "printed-form", "pub_date": "2026-12"},
+    {"claim": "Cambridge Be has no short answers", "class": "printed-form", "pub_date": "2026-12"},
+    {"claim": "holiday A1 and public holiday B1", "class": "level-label", "pub_date": "2026-12"},
+    {"claim": "birthday A1 and longer nearer sentence", "class": "level-label", "pub_date": "2026-12"},
+    {"claim": "Christmas has no CEFR label", "class": "level-label", "pub_date": "2026-12"},
+    {"claim": "C1 transcript It was very good", "class": "printed-form", "pub_date": "2026-12"},
+    {"claim": "2015 italics not rechecked", "class": "printed-form", "pub_date": "2015-01"}
+  ]
+}
