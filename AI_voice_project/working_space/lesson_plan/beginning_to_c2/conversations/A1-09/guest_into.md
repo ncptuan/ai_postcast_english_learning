@@ -21,7 +21,7 @@ Buổi tối cô ngồi với Narron ở bàn bếp ông. Basia là chị cô. L
 
 Điểm yếu: cô nói được chuyện khó, rồi vẫn để trống một câu đã hứa. Năm ngoái chị cười và đưa sách lại cho Lena. Hôm qua cô báo chân và bữa tối, vé ở trong túi, tên phim không được nói. Quan điểm khác Narron: ông xin ra mở cửa. Cô từ chối. Cô tự nói với Basia, rồi đưa chị vào với Lena.
 
-Mọi chữ *read* quá khứ của Ewa đọc /red/: *Lena read the name*, *I read that book to her last year*, và *read the name of the film* khi kể Basia đọc vé. Chữ *reads* trong *She reads it* là hiện tại. Không giả giọng Ba Lan bằng chính tả sai.
+Mọi chữ *read* quá khứ của Ewa đọc /red/: *Lena read the name*, *I read that book to her last year*, và *read Heidi* khi kể Basia đọc vé. Chữ *reads* trong *She reads it* là hiện tại. Không giả giọng Ba Lan bằng chính tả sai.
 
 ## Cảm xúc
 
