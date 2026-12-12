@@ -1,6 +1,9 @@
 """Paint a lesson video from cues.json and the sprites render_episode.mjs just wrote.
 
 The room, the subtitle bar, and the mouth flap are the same for every lesson.
+lesson.json cuts replace the two-shot for the spoken lines they name: a shared
+counter or table block, and only the people in that cut. A mouth opens only
+when the cue's speaker is in the shot.
 
 landscape (default): 1920x1080, both people in one frame. YouTube.
                      lesson.json x is still on a 1280-wide layout; it is scaled up.
@@ -8,6 +11,7 @@ portrait:            1080x1920, hard cut to whoever is speaking. TikTok, Reels, 
                      Subtitle text and timing stay on the same cues. The bar
                      ends above the channel name and the description, and grows
                      upward. The shot changes when the cue's speaker changes.
+                     A cut shows the same people as the landscape cut.
 
 Usage:
   python3 render_video.py <lesson-folder> [landscape|portrait|both|portrait-stills|portrait-sample]
@@ -50,6 +54,8 @@ P_MARGIN_L = 64
 P_MARGIN_R = 108
 P_SUB_BOTTOM = 1480
 P_PAD_X = 28
+COUNTER = (168, 146, 122)
+COUNTER_TOP = (214, 196, 174)
 
 
 def px(n):
@@ -142,6 +148,136 @@ def probe_duration(audio):
     return float(probe.stdout.strip())
 
 
+def norm_text(text):
+    return " ".join((text or "").split())
+
+
+def spoken_lines(script_text):
+    """Spoken lines of an episode txt: 1-based file line, speaker, words after the tag."""
+    rows = []
+    for i, raw in enumerate(script_text.splitlines(), start=1):
+        line = raw.strip()
+        if ":" not in line:
+            continue
+        speaker, rest = line.split(":", 1)
+        rest = rest.strip()
+        if rest.startswith("[") and "]" in rest:
+            rest = rest.split("]", 1)[1].strip()
+        if speaker and rest:
+            rows.append({"line": i, "speaker": speaker.strip(), "text": rest})
+    return rows
+
+
+def cuts_for_cues(spoken, cues, cuts):
+    """The cut that covers each cue, matched to script lines in order. None keeps the two-shot."""
+    out = []
+    j = 0
+    warned = False
+    for cue in cues:
+        text = norm_text(cue.get("text", ""))
+        if j < len(spoken) and norm_text(spoken[j]["text"]) != text and not warned:
+            print(f"cue text does not follow the script, searching ahead: {text[:60]}", file=sys.stderr)
+            warned = True
+        while j < len(spoken) and norm_text(spoken[j]["text"]) != text:
+            j += 1
+        line_no = None
+        if j < len(spoken):
+            line_no = spoken[j]["line"]
+            j += 1
+        elif not warned:
+            print(f"cue not in script: {text[:60]}", file=sys.stderr)
+            warned = True
+        hit = None
+        if line_no is not None:
+            for cut in cuts or []:
+                if int(cut["start"]) <= line_no <= int(cut["end"]):
+                    hit = cut
+                    break
+        out.append(hit)
+    return out
+
+
+def resolve_show(cast, cut):
+    by_name = {person["name"]: person for person in cast}
+    missing = [name for name in cut.get("show", []) if name not in by_name]
+    if missing:
+        print(f"cut show missing from cast: {missing}", file=sys.stderr)
+    return [by_name[name] for name in cut.get("show", []) if name in by_name]
+
+
+def cut_plan(cast, cut, space):
+    """Draw ops for one cut. Landscape coords are on the 1280-wide layout. Portrait coords are pixels.
+
+    A counter draws the person who belongs there, then the block, then whoever came to them.
+    A table draws the block, then the people beside it. None means keep the two-shot.
+    """
+    if not cut:
+        return None
+    people = resolve_show(cast, cut)
+    if not people:
+        return None
+    portrait = space == "portrait"
+    if cut.get("mark") == "table":
+        block = (48, 1080, 360, 1350) if portrait else (36, 430, 280, 508)
+        feet = P_FEET if portrait else 512
+        xs = [520, 780, 960] if portrait else [400, 620, 840]
+        ops = [("block", block)]
+        for person, x in zip(people, xs):
+            ops.append(("person", person["name"], x, feet))
+        return ops
+    behind = [person for person in people if person.get("cutaway")]
+    front = [person for person in people if not person.get("cutaway")]
+    if not behind:
+        behind, front = people[:1], people[1:]
+    block = (280, 1000, 860, 1350) if portrait else (420, 368, 900, 508)
+    feet = P_FEET if portrait else 512
+    behind_x = [560, 760, 400] if portrait else [660, 820, 500]
+    front_x = [300, 860] if portrait else [300, 1020]
+    ops = [("person", person["name"], x, feet) for person, x in zip(behind, behind_x)]
+    ops.append(("block", block))
+    ops.extend(("person", person["name"], x, feet) for person, x in zip(front, front_x))
+    return ops
+
+
+def load_cut_map(lesson_dir, lesson, cues):
+    spoken = []
+    rel = lesson.get("script")
+    if rel:
+        path = (lesson_dir / rel).resolve()
+        if path.exists():
+            spoken = spoken_lines(path.read_text())
+        else:
+            print(f"script missing, cuts skipped: {path}", file=sys.stderr)
+    return cuts_for_cues(spoken, cues, lesson.get("cuts") or [])
+
+
+def paint_block(draw, box):
+    x0, y0, x1, y1 = box
+    draw.rectangle(box, fill=COUNTER)
+    top_h = max(6, (y1 - y0) // 8)
+    draw.rectangle((x0, y0, x1, y0 + top_h), fill=COUNTER_TOP)
+
+
+def paste_person(img, sprites, name, x, feet, active, flap, n, phase, bob_on, bob_off):
+    sprite = sprites[(name, "talk" if active and flap else "rest")]
+    bob = math.sin(n / 10 + phase) * (bob_on if active else bob_off)
+    img.paste(sprite, (int(x - sprite.width // 2), int(feet - sprite.height + bob)), sprite)
+
+
+def paint_cut(img, sprites, ops, scale, talking, speaker, flap, n, bob_on, bob_off):
+    draw = ImageDraw.Draw(img)
+    for i, op in enumerate(ops):
+        if op[0] == "block":
+            paint_block(draw, tuple(scale(v) for v in op[1]))
+        else:
+            _, name, x, feet = op
+            paste_person(
+                img, sprites, name, scale(x), scale(feet),
+                bool(talking and speaker == name), flap, n, 0 if i == 0 else 1.3,
+                bob_on, bob_off,
+            )
+
+
 def load_lesson(lesson_dir):
     lesson = json.loads((lesson_dir / "lesson.json").read_text())
     cues = json.loads((lesson_dir / "cues.json").read_text())
@@ -156,9 +292,10 @@ def render_landscape(lesson_dir, lesson, cues, audio, colors):
     frames = math.ceil(duration * FPS)
     measure = ImageDraw.Draw(Image.new("RGB", (8, 8)))
     wrapped = [wrap(measure, cue["text"], px(1040), FONT) for cue in cues]
-    places = [(person["name"], px(person["x"])) for person in lesson["cast"]]
+    places = [(person["name"], px(person["x"])) for person in lesson["cast"] if not person.get("cutaway")]
     sprites = load_sprites(lesson_dir, lesson["cast"], px(470))
     feet = px(512)
+    cut_of = load_cut_map(lesson_dir, lesson, cues)
 
     base = Image.new("RGB", (W, H), WALL)
     draw = ImageDraw.Draw(base)
@@ -174,11 +311,16 @@ def render_landscape(lesson_dir, lesson, cues, audio, colors):
             talking = bool(current and current["start"] <= t <= current["end"])
             flap = (n % 4) != 3
             img = base.copy()
-            for name, x in places:
-                active = talking and current["speaker"] == name
-                sprite = sprites[(name, "talk" if active and flap else "rest")]
-                bob = math.sin(n / 10 + (0 if name == places[0][0] else 1.3)) * (px(5) if active else px(2))
-                img.paste(sprite, (x - sprite.width // 2, feet - sprite.height + int(bob)), sprite)
+            cut = cut_of[cue_i] if current else None
+            ops = cut_plan(lesson["cast"], cut, "landscape") if cut else None
+            if ops:
+                paint_cut(
+                    img, sprites, ops, px, talking, current["speaker"], flap, n, px(5), px(2),
+                )
+            else:
+                for name, x in places:
+                    active = talking and current["speaker"] == name
+                    paste_person(img, sprites, name, x, feet, active, flap, n, 0 if name == places[0][0] else 1.3, px(5), px(2))
             if current:
                 lines = wrapped[cue_i]
                 block_h = px(36) + len(lines) * px(42)
@@ -197,6 +339,15 @@ def render_landscape(lesson_dir, lesson, cues, audio, colors):
     if code != 0:
         sys.exit(code)
     print(out)
+
+
+def plain_portrait_room():
+    room = Image.new("RGB", (PW, PH), WALL)
+    draw = ImageDraw.Draw(room)
+    draw.rectangle((0, P_FLOOR, PW, PH), fill=FLOOR)
+    draw.rectangle((0, P_FLOOR - 10, PW, P_FLOOR + 10), fill=BASEBOARD)
+    draw.polygon([(0, 0), (300, 0), (0, P_FLOOR)], fill=WEDGE)
+    return room
 
 
 def portrait_shots(lesson_dir, cast):
@@ -254,12 +405,29 @@ def render_portrait(lesson_dir, lesson, cues, audio, colors, t0=None, t1=None, s
     text_w = PW - P_MARGIN_L - P_MARGIN_R - 2 * P_PAD_X
     wrapped = [wrap(measure, cue["text"], text_w, P_FONT) for cue in cues]
     sprites, shots = portrait_shots(lesson_dir, lesson["cast"])
+    cut_of = load_cut_map(lesson_dir, lesson, cues)
+    cut_room = plain_portrait_room()
 
     def frame(n):
         t = n / FPS
         name, current, cue_i = speaker_on_screen(cues, lesson["cast"], t)
         talking = bool(current and current["start"] <= t <= current["end"] and current["speaker"] == name)
         lines = wrapped[cue_i] if current else []
+        cut = cut_of[cue_i] if current else None
+        ops = cut_plan(lesson["cast"], cut, "portrait") if cut else None
+        if ops:
+            img = cut_room.copy()
+            paint_cut(img, sprites, ops, lambda v: v, talking, current["speaker"], (n % 4) != 3, n, 6, 2)
+            if current:
+                block_h = 20 + 36 + len(lines) * 54
+                top = P_SUB_BOTTOM - block_h
+                draw_subtitle(
+                    img, lines, current["speaker"], colors[current["speaker"]],
+                    (P_MARGIN_L, top, PW - P_MARGIN_R, P_SUB_BOTTOM),
+                    (P_MARGIN_L + P_PAD_X, top + 16),
+                    P_FONT_NAME, P_FONT, 54, 40,
+                )
+            return img
         return paint_portrait(
             sprites, shots, name, talking, (n % 4) != 3, n, lines, colors, current
         )

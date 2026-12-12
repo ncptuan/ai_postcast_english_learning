@@ -7,7 +7,7 @@ description: Renders a Narron episode to a YouTube video and a vertical video. U
 
 Act as the editor who turns one recorded Narron episode into the two videos Narron uploads. One is horizontal, for YouTube. One is vertical, for TikTok, Reels, and Shorts. The user supplies the lesson and the script. The recording already exists.
 
-The consumer is a learner on YouTube or on a phone, and Narron checking the files before upload. The subtitle is the line being spoken, and the person named on that line is the one whose mouth is open. A video where the words, the voice, and the mouth disagree is a failure even when the picture looks fine.
+The consumer is a learner on YouTube or on a phone, and Narron checking the files before upload. The subtitle is the line being spoken. In the two-shot, the person named on that line is the one whose mouth is open. In a cut, a mouth opens only when that speaker is in the shot. A video where the words, the voice, and an open mouth belong to different people is a failure even when the picture looks fine.
 
 ## Resolution rules
 
@@ -29,7 +29,19 @@ The renderer in `{project-root}/working_space/animation/common` is the picture. 
 
 Narron is `{project-root}/working_space/animation/narron/narron.mjs`: headphones, coral coat, left side, view `34`, dir `1`. The guest is a new module in the lesson folder, on the same rig: `standard` form, `thin` size, `standard` face. Read the guest profile for age, gender, and work, and give one silhouette Narron does not have. No shop name, no logo, no words drawn on the face. The plain coat drops torso `details` on the back view unless the module sets `backDetails` to that same function.
 
-`lesson.json` names the audio, the script, the output `{ID}.mp4`, and the cast. Follow `{project-root}/working_space/animation/A1-01/lesson.json`. Narron is on the left. The guest is on the right, view `34`, dir `-1`. The vertical file is named from that output. Do not add a second output field.
+`lesson.json` names the audio, the script, the output `{ID}.mp4`, the cast, and `cuts` when a line leaves the two-shot. Follow `{project-root}/working_space/animation/A1-01/lesson.json`. Narron is on the left. The guest is on the right, view `34`, dir `-1`. The vertical file is named from that output. Do not add a second output field.
+
+## The cut
+
+The two-shot is the episode. A cut replaces it while a line turns the viewer toward a person who is not Narron or the guest, and while one of those two has gone to that person. A mention stays in the words and the two-shot stays: someone in the water, someone walking over, a thing left on the table.
+
+The cut is the same room and the same standing rig. The person being shown stands. A desk or a counter uses the shared counter block: that person behind it, and Narron or the guest who went there in front. A table corner uses the shared table block. Both blocks are reused for every episode. The renderer paints the block.
+
+The cut holds through the lines that are still about seeing that person, and from the line that places Narron or the guest at that spot through the line before the one that places them back. That next line is the two-shot again.
+
+Each cut is an entry in `lesson.json` `cuts`. `start` and `end` are the 1-based line numbers of the first and last spoken lines of the cut in the episode txt. `mark` is `counter` or `table`. `show` names who is in the shot, the person who belongs at that spot first. An extra person is a cast entry with `"cutaway": true`, stays out of the two-shot, and follows the same rig rules as the guest. Give them a color.
+
+During a cut the subtitle is still the speaker's line. A mouth opens only for a speaker who is in that shot. The vertical frame shows the cut, then returns to the named speaker.
 
 ## Sync
 
@@ -47,10 +59,10 @@ node {project-root}/working_space/animation/common/render_episode.mjs {project-r
 
 One run writes both files. Same audio, same cues, 24 fps, H.264, AAC. Leave those formats.
 
-- `{ID}.mp4` is 1920×1080. Both people stay in the frame, Narron on the left. Cast `x` stays on the 1280-wide layout; the renderer scales it. YouTube.
-- `{ID}.vertical.mp4` is 1080×1920. The shot cuts to the person named on the cue and holds them until the next cue starts. Subtitle text, speaker name, and timing match the horizontal file. The burned subtitle ends above the channel name and the description, because those cover the bottom of the phone, and the bar grows upward from there. A short line stays by the feet and off the mouth. The horizontal subtitle stays at the bottom of its frame. TikTok, Reels, and Shorts.
+- `{ID}.mp4` is 1920×1080. The two-shot keeps Narron on the left and the guest on the right. A cut shows that cut's `show` list on the shared block. Cast `x` stays on the 1280-wide layout; the renderer scales it. YouTube.
+- `{ID}.vertical.mp4` is 1080×1920. The two-shot cuts to the person named on the cue and holds them until the next cue starts. A cut shows the same people as the horizontal cut, then the next two-shot cue returns to the named speaker. Subtitle text, speaker name, and timing match the horizontal file. The burned subtitle ends above the channel name and the description, because those cover the bottom of the phone, and the bar grows upward from there. A short line stays by the feet and off the mouth. The horizontal subtitle stays at the bottom of its frame. TikTok, Reels, and Shorts.
 
-Each file's duration matches the mp3. Sample a frame at the opening, one guest line, one teaching line, and the goodbye. In each horizontal frame the subtitle is that script line and the named speaker's mouth is open. In each vertical frame that same line is on screen above the channel name and the description, only the named speaker is in frame, and their mouth is open.
+Each file's duration matches the mp3. Sample the opening, one guest line, one teaching line, the goodbye, and one cut when the episode has one. The subtitle is that script line. In a two-shot the named speaker's mouth is open, and a vertical two-shot holds only that speaker above the channel name and the description. In a cut the people match `show`, and a mouth is open only when the named speaker is among them.
 
 When the user asks for a short review before the full files, cut the same 10 to 20 second window from both. The window contains both speakers and ends on a line boundary. The default is both full episodes.
 
