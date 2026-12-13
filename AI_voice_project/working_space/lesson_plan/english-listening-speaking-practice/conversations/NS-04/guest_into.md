@@ -17,11 +17,11 @@ Speaker key trong thoại và trong `voices.json`: **Marta**. Key mới, giá tr
 | Tốc độ | Thoải mái, tự nhiên. Chậm lại ở câu mười lần, câu năm lần, câu hai hoặc ba phút, câu nửa tiếng liền, câu ba ngày liền, câu thirty-second segments, câu mười hoặc mười lăm phút, và câu a bit of a hassle |
 | Quan hệ | She lives near Narron and is here this evening, at the table in Narron's kitchen. |
 
-Câu của cô cho Adam: Your hat is dry. Stay home. I'll bring the red hat to your kitchen table. Mũ đỏ đã khô từ sáng thứ Ba, nằm trong túi. Adam đi ra ghế đá sáng thứ Tư và sáng thứ Năm, không có mũ. Tối nay cô muốn Narron nghe câu trước khi cô gọi, vì cô chưa chắc mình nói được. Khi câu thấy dễ, cô rời câu đó. Cô từ chối để Narron nói hộ, vì cô đã giặt mũ và chính cô mang sang. Túi ở lại ghế nhà Narron tối nay, cô tự nói sau cuộc gọi. Sáng mai cô lấy túi tại đó và mang mũ đến bàn bếp của Adam.
+Câu của cô cho Adam: Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning. Mũ đỏ đã khô từ sáng thứ Ba, nằm trong túi. Adam đi ra ghế đá sáng thứ Tư và sáng thứ Năm, không có mũ. Tối nay cô muốn Narron nghe câu trước khi cô gọi, vì cô chưa chắc mình nói được. Khi câu thấy dễ, cô rời câu đó. Cô từ chối để Narron nói hộ, vì cô đã giặt mũ và chính cô mang sang. Túi ở lại ghế nhà Narron tối nay, cô tự nói sau cuộc gọi. Sáng mai cô lấy túi tại đó và mang mũ đến bàn bếp của Adam.
 
-Một lần cô đếm nhầm một segment của podcast thành mười lần. Narron sửa trong chuyện. Cô không giảng quy tắc. Sau khi Narron khép chuyện, cô im và còn ngồi đến hết lời chào.
+Một lần cô tính việc nhắc đoạn podcast là luyện cho câu mũ. Narron sửa trong chuyện. Cô không giảng quy tắc. Sau khi Narron khép chuyện, cô im và còn ngồi đến hết lời chào.
 
-Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nói như một người vừa thấy phiền, không biến thành lệnh. Câu `For a minute I counted that podcast practice as part of my ten repeats` nói không chắc, rồi nhận lại.
+Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nói như một người vừa thấy phiền, không biến thành lệnh. Câu `For a minute I counted repeating the podcast segment as practice for the hat sentence` nói không chắc, rồi nhận lại.
 
 ## Cảm xúc
 
@@ -39,7 +39,7 @@ Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nó
 | Nói Soon, không gọi | Tiếc | `[sorry]` |
 | Chọn một đoạn podcast ba mươi giây và nhắc lại | Tiếc | `[sorry]` |
 | Để mũ trong túi, muốn nói đúng đoạn trước khi gọi | Tiếc | `[sorry]` |
-| Đếm nhầm thành mười lần | Không chắc | `[unsure]` |
+| Tính đoạn podcast là luyện câu mũ | Không chắc | `[unsure]` |
 | Nhận mười lần ở lại sáng thứ Ba | Vững | `[steady]` |
 | Ảnh ông ngồi ghế đá, không mũ, sáng đó quay lại đoạn podcast | Tiếc | `[sorry]` |
 | Thấy tên ông, để máy reo | Tiếc | `[sorry]` |
@@ -47,7 +47,7 @@ Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nó
 | Đêm thứ Tư, nửa tiếng liền, không nói được home | Mệt | `[tired]` |
 | Sợ ông không bắt được stay home | Tiếc | `[sorry]` |
 | Sáng thứ Năm, tin No hat, lần thứ hai | Tiếc | `[sorry]` |
-| Không làm thêm mười lần với bản thu | Vững | `[steady]` |
+| Không nhắc câu mũ thêm mười lần | Vững | `[steady]` |
 | Message, năm lần | Vững | `[steady]` |
 | Nói được hat, dry, home | Vui | `[pleased]` |
 | Không gọi, cuộc gọi nhỡ còn trên máy | Tiếc | `[sorry]` |

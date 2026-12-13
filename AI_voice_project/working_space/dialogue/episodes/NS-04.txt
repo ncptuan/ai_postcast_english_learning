@@ -6,8 +6,7 @@ Marta: [warmly] Hi.
 Narron: [warmly] Hi.
 Marta: [sorry] Tomorrow morning he goes to the bench again. I need to tell Dad his hat is dry and ask him to wait at home till I bring it over. Can I say it to you once before I call him? I'm not sure I can say it yet.
 Narron: [curious] What happened Tuesday morning, in your kitchen?
-Marta: [sorry] The hat was dry. It was in the bag by my door. I had washed it, and Adam didn't know.
-Narron: [soft] So the hat was ready, but he didn't know.
+Marta: [sorry] I'd washed the hat. It was dry and in the bag by my door, but I hadn't told Dad it was dry.
 Marta: [soft] I had a recording of just the hat sentence on my phone. Your hat is dry, so please stay home till I get there.
 Narron: [curious] What did you do with that recording?
 Marta: [steady] I played that recording at least ten times and practiced saying the sentence along with it. I thought I was done.
@@ -15,7 +14,7 @@ Narron: [curious] Did you tell him the hat was dry?
 Marta: [steady] I had a two- or three-minute message ready for him. It had the hat sentence in it. I was going to send it while he was having breakfast, but I didn't.
 Marta: [sorry] One sentence didn't feel like enough. I wanted to say more about Dad's walk, so I looked for ideas in a longer video. It was ten or fifteen minutes long.
 Narron: [curious] Did the video help you say the hat sentence?
-Marta: [tired] No. When I let the video play, I could only catch a few sentences. So I paused after each sentence and repeated what I heard. It was a bit of a hassle. When I tried my hat sentence, I got as far as hat, but I couldn't get to stay home.
+Marta: [tired] No. When I let the video play, I could only catch a few sentences. So I paused after each sentence and repeated what I heard. It was a bit of a hassle. When I tried the hat sentence, I got as far as the word hat. I couldn't say stay home.
 Marta: [unsure] I asked myself, is that how this works? Stop the video after every sentence and repeat?
 Narron: [steady] You don't have to pause after every sentence.
 Marta: [sorry] I told myself I'd call soon, but I didn't. The message stayed on my phone. The hat stayed in the bag by the door.
@@ -25,19 +24,19 @@ Marta: [sorry] No. The hat sentence wasn't in the podcast segment. Someone in th
 Narron: [soft] And the hat?
 Marta: [sorry] I left the hat in the bag. I wanted to get the podcast segment right before I called Dad. He still didn't know his hat was dry.
 Narron: [steady] You don't have to get that podcast segment right to call Adam.
-Marta: [unsure] For a minute I thought those podcast repeats counted toward my ten repeats of the hat sentence.
+Marta: [unsure] For a minute I counted repeating the podcast segment as practice for the hat sentence.
 Narron: [steady] But the hat sentence wasn't in the podcast. You practiced it with the recording on your phone at least ten times on Tuesday morning.
 Marta: [steady] Right. That was before I switched to the podcast.
 Narron: [curious] Wednesday morning. Where was he?
 Marta: [sorry] He sent me a photo of himself sitting on the bench outside his building. No hat. I'd gone back to that podcast segment that morning. I was practicing it when he left.
 Narron: [soft] He went without it.
 Marta: [sorry] When I saw the photo, I stopped practicing the podcast segment. If I waited ten days to call Dad, he'd go out without his hat again.
-Narron: [curious] That comment was about a podcast segment. Did you call Dad from your kitchen that afternoon?
+Narron: [curious] Did you call Dad from your kitchen that afternoon?
 Marta: [sorry] He called me. I saw his name, but I let it ring. I told myself I'd call him back soon. He didn't call again.
 Narron: [soft] Did you call him back?
 Marta: [sorry] No. I didn't trust myself to say the hat sentence yet.
 Narron: [curious] Wednesday night, still in your kitchen. Did you go back to that long video?
-Marta: [tired] No. I still hadn't called Dad back. I spent half an hour straight on the hat sentence. Not the message. Not the video. I was tired. I got to dry, but I couldn't get home out.
+Marta: [tired] No. I still hadn't called Dad back. I spent half an hour straight on the hat sentence. Not the message. Not the video. I was tired. I got as far as dry, but I couldn't say the word home.
 Narron: [soft] So you still couldn't say the whole sentence?
 Marta: [sorry] No. Adam was home, but I was scared he wouldn't catch stay home and would go out before I got there.
 Narron: [soft] But he didn't hear you get it wrong. He didn't hear from you at all.
@@ -45,7 +44,7 @@ Marta: [sorry] Right. I told myself I'd call when I could say it properly.
 Narron: [curious] What happened the next morning, on Thursday?
 Marta: [sorry] He went to the bench before I was up. Then he texted, No hat. That was the second morning. The hat was still in the bag by my door.
 Narron: [soft] Two mornings. The photo, then that text.
-Marta: [steady] I didn't do another ten with the hat recording. I still had to call Dad and take him the hat.
+Marta: [steady] I didn't repeat the hat sentence ten more times with the recording. I still had to call Dad and take him the hat.
 Narron: [gentle] After Adam got home on Thursday, what did you practice with?
 Marta: [steady] I stayed in my kitchen and went through my two- or three-minute message five times. That worked better for me than practicing for half an hour straight.
 Narron: [curious] Could you say the whole hat sentence this time?
@@ -57,8 +56,8 @@ Marta: [unsure] I got bored of the hat sentence. I nearly texted, I'll leave you
 Narron: [steady] So you'll take it to his place in the morning?
 Marta: [steady] Yes. I kept practicing the same sentence so I could call him and ask him to wait.
 Narron: [curious] What did you do on the way to this kitchen?
-Marta: [steady] The hat sentence felt hard again. I wanted to try a new video, but last time I only caught a few sentences and pausing after every sentence was a hassle. I left my phone in the bag with the hat.
-Narron: [amused] A new video feels easier.
+Marta: [steady] The hat sentence felt hard again. I wanted to try a new video, but I kept my phone in the bag with the hat.
+Narron: [amused] Starting another video felt easier than calling Dad.
 Marta: [sorry] I kept finding reasons to put off the call. And twice Dad went out without his hat.
 Marta: [steady] I kept coming back to the same sentence: Tuesday morning, Wednesday night, and this morning. Three days in a row. I didn't need a new sentence each day.
 Narron: [curious] Before you call, do you want to go through the whole message again?
@@ -73,7 +72,7 @@ Narron: [gentle] Want me to tell him the hat is dry?
 Marta: [steady] Thanks, but I'll tell him. I washed his hat, and I'm the one bringing it over.
 Narron: [warmly] He's at his kitchen table now. You can call him from here.
 Marta: [steady] Okay. I'm calling Dad now.
-Marta: [steady] Your hat is dry, so please stay home till I get there. I'll bring the red hat to your kitchen table in the morning.
+Marta: [steady] Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning.
 Narron: [curious] What did he say?
 Marta: [pleased] He said, I'll stay home till you get here. That's the first time I've told him the hat is dry. I'll leave the bag on this chair tonight.
 Narron: [pleased] He's staying home.
@@ -88,5 +87,5 @@ Narron: [warmly] Think of someone you need to call. What's the one thing they ne
 Narron: [warmly] That's the end of today's lesson.
 Narron: [warmly] Please subscribe on YouTube or like this video.
 Narron: [warmly] You can also follow us on Facebook and TikTok, or support the show with a donation. The links are in the description.
-Narron: [gently] You can say it tonight.
+Narron: [gently] You can say the one thing they need to hear tonight.
 Narron: [warmly] See you in the next episode. Bye.

@@ -15,9 +15,9 @@ Lời thu: `working_space/dialogue/episodes/NS-04.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn bếp nhà Narron, tối thứ Năm. Túi của Marta trên ghế, mũ đỏ của Adam ở trong túi. Adam ở bàn bếp nhà ông. Không số nhà, không tên đường, không tên chỗ làm |
 | Mở | Câu đầu là việc người nghe làm được hôm nay: ở lại một câu ngắn khi một video dài kéo mình ra khỏi câu đó. Cùng câu đó nói việc của Marta: cô đang giữ mũ đỏ của bố, mũ đã khô, ông chưa biết, ông đã ra ghế đá không có mũ, cô cần gọi trước khi ông ra lại. Rồi chào kênh. Narron giới thiệu Marta, bàn bếp nhà Narron, túi trên ghế, Adam ở bàn bếp nhà ông. Marta chào Hi. Sáng mai ông lại ra ghế đá. Cô cần báo mũ đã khô và nhờ ông đợi ở nhà đến khi cô mang mũ sang. Cô muốn Narron nghe một lần trước khi gọi. Cô chưa chắc mình nói được câu đó. Khoảng dưới một phút |
 
-Lời thoại 1475 từ. Ở khoảng 160 từ một phút, khoảng 9,2 phút. Dưới cửa sổ thường 12–15 phút.
+Lời thoại 1458 từ. Ở khoảng 160 từ một phút, khoảng 9,1 phút. Dưới cửa sổ thường 12–15 phút.
 
-Giọng bài: thoải mái. Câu đùa nằm trong chuyện: video mới nghe dễ hơn. Hai buổi sáng bố ra ngoài không có mũ, và mũ ở trong túi hơn là ngoài gió, nói thành hậu quả. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
+Giọng bài: thoải mái. Câu đùa nằm trong chuyện: bắt đầu một video khác nghe dễ hơn việc gọi bố. Hai buổi sáng bố ra ngoài không có mũ, và mũ ở trong túi hơn là ngoài gió, nói thành hậu quả. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
 
 Không gọi người nghe là Listener. Ba việc đứng trong chuyện, không thành ba bài giảng: mười lần với bản thu câu mũ, năm lần đi hết message hai hoặc ba phút, cùng câu đó ba ngày liền. `[clear]` một lần, ở câu mở. Không thêm `[clear]` cho đủ số. Không thêm chuyện cho đủ phút.
 
@@ -33,33 +33,33 @@ Tuổi 36 chỉ ở `guest_into.md`, không nói trong thoại.
 
 Mục này là đời Marta. Thứ tự nói nằm ở file thoại.
 
-Marta người Ba Lan. Sống gần Narron. Tối thứ Năm ngồi ở bàn bếp nhà Narron. Túi trên ghế là của cô. Trong túi là mũ đỏ của cha cô, Adam. Adam đang ở bàn bếp nhà ông. Sáng mai ông lại ra ghế đá ngoài chỗ ở của ông. Cô cần báo mũ đã khô và nhờ ông đợi ở nhà đến khi cô mang mũ sang. Câu cô nói với ông: Your hat is dry. Stay home. I'll bring the red hat to your kitchen table. Cô chưa chắc mình nói được chữ home. Thói quen của cô: khi câu thấy dễ, cô rời câu đó. Cô không tự hào về tuần này. Hai lần bố ra ngoài không có mũ. Narron vẫn thấy nửa tiếng liền, trên chính câu mũ, là cách nghiêm. Cái mũ đi một đường: sáng thứ Ba khô, trong túi cạnh cửa nhà cô; ở lại túi khi cô không gọi; sáng thứ Tư ông gửi ảnh mình ngồi trên ghế đá, không mũ; sáng thứ Năm mũ vẫn trong túi cạnh cửa và ông lại ra ghế đá; tối nay túi nằm trên ghế bàn Narron; sáng mai cô lấy túi tại ghế đó, mang mũ đến bàn bếp của Adam, và đặt vào tay ông.
+Marta người Ba Lan. Sống gần Narron. Tối thứ Năm ngồi ở bàn bếp nhà Narron. Túi trên ghế là của cô. Trong túi là mũ đỏ của cha cô, Adam. Adam đang ở bàn bếp nhà ông. Sáng mai ông lại ra ghế đá ngoài chỗ ở của ông. Cô cần báo mũ đã khô và nhờ ông đợi ở nhà đến khi cô mang mũ sang. Câu cô nói với ông: Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning. Cô chưa chắc mình nói được chữ home. Thói quen của cô: khi câu thấy dễ, cô rời câu đó. Cô không tự hào về tuần này. Hai lần bố ra ngoài không có mũ. Narron vẫn thấy nửa tiếng liền, trên chính câu mũ, là cách nghiêm. Cái mũ đi một đường: sáng thứ Ba khô, trong túi cạnh cửa nhà cô; ở lại túi khi cô không gọi; sáng thứ Tư ông gửi ảnh mình ngồi trên ghế đá, không mũ; sáng thứ Năm mũ vẫn trong túi cạnh cửa và ông lại ra ghế đá; tối nay túi nằm trên ghế bàn Narron; sáng mai cô lấy túi tại ghế đó, mang mũ đến bàn bếp của Adam, và đặt vào tay ông.
 
-**Sáng thứ Ba, bếp nhà Marta.** Mũ khô, trong túi cạnh cửa. Adam chưa biết. Trên điện thoại cô có bản thu chỉ câu đó. Cô nghe bản thu ít nhất mười lần và nói câu cùng với bản thu. Cô tưởng đã xong. Cô còn một message hai hoặc ba phút, cùng câu đó, định gửi lúc ông ăn sáng. Cô không gửi. Một câu thấy chưa đủ. Cô muốn nói về cả đoạn ông đi bộ, nên bật một video dài hơn. Video đó mười hoặc mười lăm phút.
+**Sáng thứ Ba, bếp nhà Marta.** Cô đã giặt mũ. Mũ khô, trong túi cạnh cửa, nhưng cô chưa nói với bố là mũ đã khô. Trên điện thoại cô có bản thu chỉ câu đó. Cô nghe bản thu ít nhất mười lần và nói câu cùng với bản thu. Cô tưởng đã xong. Cô còn một message hai hoặc ba phút, cùng câu đó, định gửi lúc ông ăn sáng. Cô không gửi. Một câu thấy chưa đủ. Cô muốn nói về cả đoạn ông đi bộ, nên bật một video dài hơn. Video đó mười hoặc mười lăm phút.
 
-Nếu không dừng, cô chỉ tới vài câu. Cô tới hat, chưa tới home. Cô dừng từng câu và nhắc lại. A bit of a hassle. Cô tự hỏi có phải cách này không. Narron nói không phải dừng sau mỗi câu. Cô tự nhủ sẽ gọi soon, nhưng không gọi. Message còn trên điện thoại. Mũ ở lại túi cạnh cửa.
+Nếu không dừng, cô chỉ tới vài câu. Cô tới chữ hat, không nói được stay home. Cô dừng từng câu và nhắc lại. A bit of a hassle. Cô tự hỏi có phải cách này không. Narron nói không phải dừng sau mỗi câu. Cô tự nhủ sẽ gọi soon, nhưng không gọi. Message còn trên điện thoại. Mũ ở lại túi cạnh cửa.
 
-**Đêm thứ Ba, vẫn bếp đó.** Cô vẫn không gọi. Cô chọn một đoạn podcast ba mươi giây và dành năm đến mười phút nhắc lại đoạn đó. Câu mũ không nằm trong đoạn podcast đó. Một bình luận nói luyện từng đoạn đến khi thấy phát âm perfect. Lúc đầu họ mất khoảng mười ngày để đi hết một đoạn, rồi nhanh hơn, và xong tám hoặc mười đoạn trong hai tháng. Cô để mũ trong túi. Cô muốn nói đúng đoạn podcast trước khi gọi bố. Ông vẫn chưa biết mũ đã khô. Narron nói cô không phải nói đúng đoạn podcast đó mới gọi Adam. Cô nhận một lúc cô đã đếm bài podcast đó vào mười lần của mình. Narron sửa trong chuyện: cô đã không nhắc lại bản thu câu mũ. Sáng thứ Ba cô nói câu cùng với bản thu đó, ít nhất mười lần. Cô nhận: cô đã chuyển sang podcast. Mười lần ở lại sáng thứ Ba. Một lần sửa không khép chuyện.
+**Đêm thứ Ba, vẫn bếp đó.** Cô vẫn không gọi. Cô chọn một đoạn podcast ba mươi giây và dành năm đến mười phút nhắc lại đoạn đó. Câu mũ không nằm trong đoạn podcast đó. Một bình luận nói luyện từng đoạn đến khi thấy phát âm perfect. Lúc đầu họ mất khoảng mười ngày để đi hết một đoạn, rồi nhanh hơn, và xong tám hoặc mười đoạn trong hai tháng. Cô để mũ trong túi. Cô muốn nói đúng đoạn podcast trước khi gọi bố. Ông vẫn chưa biết mũ đã khô. Narron nói cô không phải nói đúng đoạn podcast đó mới gọi Adam. Cô nhận một lúc cô đã tính việc nhắc đoạn podcast là luyện cho câu mũ. Narron sửa trong chuyện: cô đã không nhắc lại bản thu câu mũ. Sáng thứ Ba cô nói câu cùng với bản thu đó, ít nhất mười lần. Cô nhận: cô đã chuyển sang podcast. Mười lần ở lại sáng thứ Ba. Một lần sửa không khép chuyện.
 
-**Sáng thứ Tư.** Adam gửi ảnh mình ngồi trên ghế đá ngoài tòa nhà của ông. Không có mũ. Sáng hôm đó cô quay lại đoạn podcast, và đang luyện đoạn ấy lúc ông đi. Sau ảnh cô bỏ podcast. Cô không muốn thêm một buổi sáng như thế. Mười ngày sẽ là thêm những buổi sáng không có mũ. Hai tháng không phải tuần này. Narron nói bình luận đó là về một đoạn podcast, rồi hỏi chiều đó cô có gọi bố từ bếp nhà cô không.
+**Sáng thứ Tư.** Adam gửi ảnh mình ngồi trên ghế đá ngoài tòa nhà của ông. Không có mũ. Sáng hôm đó cô quay lại đoạn podcast, và đang luyện đoạn ấy lúc ông đi. Sau ảnh cô bỏ podcast. Cô không muốn thêm một buổi sáng như thế. Mười ngày sẽ là thêm những buổi sáng không có mũ. Hai tháng không phải tuần này. Narron hỏi chiều đó cô có gọi bố từ bếp nhà cô không.
 
 **Chiều thứ Tư, vẫn bếp cô.** Adam gọi. Cô thấy tên ông nhưng để máy reo. Cô tự nhủ sẽ gọi lại soon. Ông không gọi nữa. Narron hỏi cô có gọi lại không. Cô không tin mình nói được câu đó.
 
-**Đêm thứ Tư, vẫn bếp đó.** Narron hỏi cô có quay lại video dài đó không. Không. Cô vẫn chưa gọi lại bố. Nửa tiếng liền, trên câu mũ. Không phải message. Không phải video. Cô mệt. Cô tới dry, nhưng không nói được home. Narron hỏi vậy cô vẫn chưa nói được cả câu. Không. Adam đang ở nhà. Cô sợ ông không bắt được stay home rồi ra ngoài trước khi cô tới. Narron nói ông không nghe cô nói sai, vì ông không nghe cô gì cả. Cô tự nhủ sẽ gọi khi nói được cho đàng hoàng.
+**Đêm thứ Tư, vẫn bếp đó.** Narron hỏi cô có quay lại video dài đó không. Không. Cô vẫn chưa gọi lại bố. Nửa tiếng liền, trên câu mũ. Không phải message. Không phải video. Cô mệt. Cô tới dry, nhưng không nói được chữ home. Narron hỏi vậy cô vẫn chưa nói được cả câu. Không. Adam đang ở nhà. Cô sợ ông không bắt được stay home rồi ra ngoài trước khi cô tới. Narron nói ông không nghe cô nói sai, vì ông không nghe cô gì cả. Cô tự nhủ sẽ gọi khi nói được cho đàng hoàng.
 
-**Sáng thứ Năm.** Trước khi cô dậy, ông lại ra ghế đá. Ông nhắn No hat. Đó là buổi sáng thứ hai. Mũ vẫn trong túi cạnh cửa nhà cô. Cô không làm thêm mười lần với bản thu câu mũ. Cô vẫn phải gọi bố và mang mũ sang. Narron hỏi sau khi Adam về hôm thứ Năm, cô tập với cái gì.
+**Sáng thứ Năm.** Trước khi cô dậy, ông lại ra ghế đá. Ông nhắn No hat. Đó là buổi sáng thứ hai. Mũ vẫn trong túi cạnh cửa nhà cô. Cô không nhắc câu mũ thêm mười lần với bản thu. Cô vẫn phải gọi bố và mang mũ sang. Narron hỏi sau khi Adam về hôm thứ Năm, cô tập với cái gì.
 
 Cô ở lại bếp mình. Cô đi hết message hai hoặc ba phút năm lần. Với cô, cách đó hơn là luyện nửa tiếng liền. Cô nói được trọn câu mũ, tới stay home. Cô cuối cùng tin câu đó. Đó là message sáng nay, không phải đêm thứ Tư. Cô không gọi. Cuộc gọi nhỡ của ông còn trên điện thoại. Cô muốn Narron nghe câu trước khi cô trả lời ông.
 
 **Chiều thứ Năm, vẫn nhà cô.** Cô chán câu mũ, suýt nhắn sẽ để mũ trên ghế đá tối nay. Adam nhắn nhờ cô mang mũ sang trước khi ông ra ngoài ngày mai. Cô không gửi bản nháp. Mũ để ngoài gió thì không có ai ở đó. Narron hỏi vậy sáng mai cô mang sang chỗ ông. Cô nói có. Cô giữ luyện cùng câu để gọi và nhờ ông đợi.
 
-**Trên đường sang bếp Narron.** Câu mũ lại thấy khó. Cô muốn một video mới. Cô không bắt đầu video mới. Dừng từng câu đã là a bit of a hassle, và lần trước cô chỉ được vài câu. Cô không rút điện thoại. Điện thoại ở trong túi cùng mũ. Narron nói một video mới nghe dễ hơn. Cô kể cô cứ tìm lý do để hoãn cuộc gọi, và hai lần bố ra ngoài không có mũ.
+**Trên đường sang bếp Narron.** Câu mũ lại thấy khó. Cô muốn một video mới, nhưng cô giữ điện thoại trong túi cùng mũ. Cô không bắt đầu video mới. Narron nói bắt đầu một video khác nghe dễ hơn việc gọi bố. Cô kể cô cứ tìm lý do để hoãn cuộc gọi, và hai lần bố ra ngoài không có mũ.
 
 Rồi cô nói đã quay lại cùng câu: sáng thứ Ba, đêm thứ Tư, và sáng nay, ba ngày liền. Cô không cần câu mới mỗi ngày. Narron hỏi trước khi gọi, cô có muốn đi hết message một lần nữa không. Cô không. Năm lần đi hết message sáng nay đã giúp. Cô xin nói thử chỉ câu mũ. Narron bảo cô nói. Cô nói câu. Không có nhịp để túi qua đêm trước câu thử. Lý do không để mũ ngoài gió đã có ở bản nháp chiều thứ Năm.
 
 Narron nghe được chữ home. Cô nói đó là câu cô sẽ nói với bố. Cô không hẹn tập message thêm năm lần. Nếu lúc ông bắt máy chữ home ra sai, cô nói câu lại. Ông có thể nghe hai lần. Nếu cô kẹt ở stay home, cô nói câu lại. Cô không hẹn gọi thêm một lần nữa ở lượt này. Narron đề nghị nói hộ rằng mũ đã khô. Cô cảm ơn và từ chối. Cô đã giặt mũ, và chính cô mang sang.
 
-Cô gọi từ bếp Narron. Ông đang ở bàn bếp nhà ông. Cô nói câu, và nói sẽ mang mũ đỏ đến bàn bếp của ông. Ông nói sẽ ở nhà đến khi cô tới. Đó là lần đầu ông nghe câu đó từ cô. Túi ở lại ghế này tối nay. Sáng mai cô lấy túi tại đây, mang mũ thẳng đến bàn bếp của ông, đặt vào tay ông. Ghế đá chờ. Narron nói ông đã ra ngoài không có mũ hai lần, sáng mai ông đợi cô.
+Cô gọi từ bếp Narron. Ông đang ở bàn bếp nhà ông. Cô nói câu, và nói sẽ mang mũ đỏ cho ông ở bếp sáng hôm sau. Ông nói sẽ ở nhà đến khi cô tới. Đó là lần đầu ông nghe câu đó từ cô. Túi ở lại ghế này tối nay. Sáng mai cô lấy túi tại đây, mang mũ thẳng đến bàn bếp của ông, đặt vào tay ông. Ghế đá chờ. Narron nói ông đã ra ngoài không có mũ hai lần, sáng mai ông đợi cô.
 
 ## Gloss
 
@@ -73,7 +73,7 @@ Mười lần, bản thu câu mũ, nói câu cùng với bản thu:
 
 1. Sáng thứ Ba, cô làm xong và định gửi message lúc ông ăn sáng. Mới: cô không gửi, vì một câu thấy chưa đủ và cô muốn nói về cả đoạn đi bộ.
 2. Đêm thứ Ba, sau lúc đếm nhầm. Mới: mười lần là bản thu câu mũ, không phải đoạn podcast.
-3. Sáng thứ Năm, sau tin No hat. Mới: cô không làm thêm mười lần, mũ vẫn phải do cô mang sang.
+3. Sáng thứ Năm, sau tin No hat. Mới: cô không nhắc câu mũ thêm mười lần với bản thu, mũ vẫn phải do cô mang sang.
 
 Không có bài giảng riêng sau lần ba. Chỗ tách đoạn podcast khỏi mười lần đứng đêm thứ Ba.
 
@@ -91,11 +91,11 @@ Cùng câu, ba ngày liền, không cần câu mới mỗi ngày:
 
 Câu ba ngày đứng trước câu hỏi về message. Không có bài giảng riêng sau câu đó.
 
-Đoạn ba mươi giây được nói đêm thứ Ba. Việc tách đoạn đó khỏi mười lần bản thu cũng đứng đêm thứ Ba, lúc cô đếm nhầm. Video mười hoặc mười lăm phút ở lại sáng thứ Ba, với câu hỏi dừng từng câu, và được nhắc lại trên đường khi cô không bắt đầu video mới. Nửa tiếng liền là đêm thứ Tư, trên câu mũ, không phải video đó và không phải message. Bình luận về perfect, khoảng mười ngày để đi hết một đoạn, và hai tháng được nói để tách khỏi liều, không được luyện thành thước. Sau ảnh ghế đá, Narron chỉ nói bình luận đó là về một đoạn podcast, không đọc lại mười lần sáng thứ Ba.
+Đoạn ba mươi giây được nói đêm thứ Ba. Việc tách đoạn đó khỏi mười lần bản thu cũng đứng đêm thứ Ba, lúc cô đếm nhầm. Video mười hoặc mười lăm phút ở lại sáng thứ Ba, với câu hỏi dừng từng câu. Trên đường cô muốn video mới nhưng không bắt đầu, vì điện thoại ở trong túi cùng mũ. Nửa tiếng liền là đêm thứ Tư, trên câu mũ, không phải video đó và không phải message. Bình luận về perfect, khoảng mười ngày để đi hết một đoạn, và hai tháng được nói để tách khỏi liều, không được luyện thành thước. Sau ảnh ghế đá, Narron hỏi chiều đó cô có gọi bố từ bếp không, và không đọc lại mười lần sáng thứ Ba.
 
 ## Một câu lệch, sửa trong chuyện, không thành lần dừng
 
-Đêm thứ Ba cô đếm bài podcast vào mười lần của sáng thứ Ba. Narron nói cô đã không nhắc lại bản thu câu mũ. Sáng thứ Ba cô nói câu cùng với bản thu đó, ít nhất mười lần. Cô nói lại: cô đã chuyển sang podcast, mười lần ở lại sáng thứ Ba. Chuyện sang sáng thứ Tư. Một lần sửa không khép chuyện.
+Đêm thứ Ba cô tính việc nhắc đoạn podcast là luyện cho câu mũ. Narron nói cô đã không nhắc lại bản thu câu mũ. Sáng thứ Ba cô nói câu cùng với bản thu đó, ít nhất mười lần. Cô nói lại: cô đã chuyển sang podcast, mười lần ở lại sáng thứ Ba. Chuyện sang sáng thứ Tư. Một lần sửa không khép chuyện.
 
 Câu hỏi dừng từng câu ở sáng thứ Ba, trên video dài, không thành lần dừng. Narron nói không phải dừng sau mỗi câu. Cô không cấm mọi lần dừng, và không biến câu hỏi thành lệnh.
 
@@ -105,7 +105,7 @@ Marta không giảng quy tắc. Ba việc nằm trong các câu đã trích ở 
 
 Lần một, sau tin No hat sáng thứ Năm. Cô không đọc lại đủ mười lần. Câu đang nói:
 
-`I didn't do another ten with the hat recording. I still had to call Dad and take him the hat.`
+`I didn't repeat the hat sentence ten more times with the recording. I still had to call Dad and take him the hat.`
 
 Quay lại: `After Adam got home on Thursday, what did you practice with?` Cô nói cô ở bếp mình và đi hết message năm lần. Chỗ tách đoạn podcast khỏi mười lần đứng đêm thứ Ba, không đọc lại ở đây.
 
@@ -147,7 +147,7 @@ Người nghe nói theo hoặc không. Marta còn ngồi đến hết lời chà
 
 `You can also follow us on Facebook and TikTok, or support the show with a donation. The links are in the description.`
 
-`You can say it tonight.`
+`You can say the one thing they need to hear tonight.`
 
 `See you in the next episode. Bye.`
 
