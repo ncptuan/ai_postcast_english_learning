@@ -14,10 +14,10 @@ Khách mới. Không dùng quán của Emilia, bếp của Mateo, bàn cửa s�
 | Trục | Quá khứ đơn của động từ thường. Khẳng định dùng dạng quá khứ. Phủ định và câu hỏi dùng did rồi động từ nguyên mẫu. Không trộn was, were |
 | Ba từ | film, book, television |
 | Hướng | Ewa tâm sự. Cô nhờ Narron ngồi cùng đến khi Basia tới. Cô không xin cách nói. Hôm qua cô đã báo Basia chuyện chân gãy. Tối nay cô nợ Lena một câu: các bé đã xem phim gì. Narron xin ra mở cửa. Ewa từ chối. Cô tự nói với Basia ở cửa, rồi đưa chị vào sofa |
-| Chỗ ngồi | Bàn trong bếp nhà Narron, buổi tối. Sofa ở phòng trước, TV đang mở trong đó. Cửa trước ở phía sau sofa. Từ bàn nhìn thấy sofa. Lena và Olek ở sofa. Basia là chị của Ewa, mẹ của hai đứa. Basia chưa tới, rồi gõ cửa. Không số nhà, không tên đường, không tên chỗ làm. Không nói tên phim trước lúc Ewa ra cửa |
+| Chỗ ngồi | Bàn trong bếp nhà Narron, buổi tối. Sofa ở phòng khách, TV đang mở trong đó. *Lena and Olek are on the sofa in my living room.* Cửa trước ở phía sau sofa. Từ bàn nhìn thấy sofa. Lena và Olek ở sofa. Basia là chị của Ewa, mẹ của hai đứa. Basia chưa tới, rồi gõ cửa. Không số nhà, không tên đường, không tên chỗ làm. Không nói tên phim trước lúc Ewa ra cửa |
 | Mở | Câu đầu, `[clear]`: What did you do yesterday? Today, Ewa needs to tell Basia what film she saw with the children. Basia already knows Lena broke her leg. Vé nằm trên bàn bếp này. Rồi một câu chào kênh. Rồi Ewa là ai, quan hệ một câu, Basia là chị, Lena và Olek là con Basia, bàn bếp, buổi tối, sofa, TV đang mở. Ewa chào và cảm ơn vì Narron ngồi cùng đến khi Basia tới. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1374 từ. Nói rõ, khoảng 8,6 phút. Dưới khung thường 12–15 phút. Không thêm một chuyện khác để đủ phút.
+Lời thoại 1390 từ. Nói rõ, khoảng 8,7 phút. Dưới khung thường 12–15 phút. Không thêm một chuyện khác để đủ phút.
 
 `[clear]` đúng 4 lần: câu mở; *read* của năm ngoái nghe như *red*, không như *reed*; *didn't went* sai, *didn't go* đúng; *Did you watched* sai, *Did you watch* đúng. Lời kết không dùng `[clear]`. Narron có một lần `[soft]`, lúc ông ở lại bàn.
 
@@ -25,21 +25,21 @@ Ba lần dừng là ba phần của trục: khẳng định quá khứ, phủ đ
 
 ## Chuyện
 
-Một việc: hôm qua Ewa đã báo Basia chuyện Lena ngã và gãy chân, nhưng chưa nói các bé xem phim gì. Tối nay Lena nhờ cô nói điều đó, và cô đã nhận. Vé nằm trên bàn bếp. Basia tan làm thì tới cửa này. Hai đứa ở sofa phòng trước nhà Narron.
+Một việc: hôm qua Ewa đã báo Basia chuyện Lena ngã và gãy chân, nhưng chưa nói các bé xem phim gì. Tối nay Lena nhờ cô nói điều đó, và cô đã nhận. Vé nằm trên bàn bếp. Basia tan làm thì tới cửa này. Hai đứa ở sofa phòng khách nhà Narron.
 
 Sáng nay Olek kể cho Ewa: Basia về sau khi Lena đã ngủ, rồi đi làm lại trước khi Lena thức. Tối nay Ewa đưa hai đứa tới đây. Hai đứa đang nghỉ trên sofa. Basia tới sau giờ làm. Basia chưa gặp Lena từ lúc Lena ngã.
 
-Hôm qua Ewa gọi từ phòng trước nhà Basia. Phòng đó có television. Cô nói chuyện chân Lena, rồi nói bữa tối và TV. Cô không nói phim nào. Cô muốn nói điều đó ở bếp này, tối nay.
+Hôm qua Ewa gọi Basia từ phòng khách nhà Basia. *I called Basia from her living room yesterday.* Phòng đó có television. Cô nói chuyện chân Lena, rồi nói bữa tối và TV. Cô không nói phim nào. Cô muốn nói điều đó ở bếp này, tối nay.
 
-Sáng hôm qua vé nằm trên bàn bếp nhà Basia. Ewa mua vé ở cinema, để ở nhà Basia, rồi cầm theo khi đưa các bé đi xem. Cinema là nơi, không phải từ thứ tư của tập, không gloss. *Film* vẫn là thứ họ xem. Lena đọc tên phim trên vé và hỏi có được đi xem không. Ewa nhận. Olek nghe. Basia đi làm trước câu nhận đó. Ewa nói yes sau khi Basia đã ra khỏi nhà. Ewa đưa Lena và Olek đi xem phim. Không có người lớn thứ hai. Không nói *we took the children*.
+Sáng hôm qua Ewa mua vé ở cinema và để trên bàn bếp nhà Basia. *I bought the ticket at the cinema yesterday morning. I left it on Basia's kitchen table.* Narron hỏi đó có phải vé phim Lena muốn xem. Ewa nói yes. Sau đó cô cầm vé theo khi đưa các bé đi xem, và giữ vé để Basia xem tên phim. *Later, I took it with me when we left for the film. I kept it to show Basia the name of the film.* Cinema là nơi, không phải từ thứ tư của tập, không gloss. *Film* vẫn là thứ họ xem. Lena đọc tên phim trên vé và hỏi có được đi xem không. Ewa nhận. Olek nghe. Basia đi làm trước câu nhận đó. Ewa nói yes sau khi Basia đã ra khỏi nhà. Ewa đưa Lena và Olek đi xem phim. Không có người lớn thứ hai. Không nói *we took the children*.
 
 Họ xem hết phim. Lena ngồi bên trái Ewa, Olek bên phải, cả ba ngồi trước màn hình. Lena chỉ một cô bé trên màn hình và nói với Olek, Look at that girl. Lena nắm tay Ewa. Cả hai nói lại tên phim. Ra khỏi cinema, họ dừng ở bậc ngay ngoài cửa trước. Lena ngã ở bậc đó. *She fell and broke her leg.* Cô khóc, giữ chân và gọi tên Ewa.
 
-Olek giữ tay cô, ở lại trên bậc. Ewa không gọi từ bậc. Cô muốn đưa Lena tới bác sĩ trước. Cô bế Lena. Olek đi cùng. *We went to a doctor.* Bác sĩ băng trắng cứng lên chân Lena. Bác sĩ hỏi mẹ Lena. Ewa nói Basia đang đi làm. Bác sĩ bảo giữ băng, để Lena nghỉ, không cho bé đi trên chân đó. Không dùng *was*.
+Olek giữ tay cô, ở lại trên bậc. Ewa không gọi từ bậc. Cô muốn đưa Lena tới bác sĩ trước. Cô bế Lena. Olek đi cùng. *We went to a doctor.* Bác sĩ bó bột trắng cứng lên chân Lena. *He put a hard white cast on her leg.* Bác sĩ hỏi mẹ Lena. Ewa nói Basia đang đi làm. Bác sĩ bảo giữ bó bột, để Lena nghỉ, không cho bé đi trên chân đó. *Keep the cast on.* Không dùng *was*.
 
 Sách của Lena đóng trên sofa. Cô đọc sách đó. Ở bác sĩ Olek giữ sách bằng hai tay. Ewa chưa gọi Basia ở đó.
 
-Về đến nhà Basia, Ewa gọi. Lena ngồi, chân kê lên. Băng trắng vẫn ở trên chân, không nằm cạnh ghế. Ewa nói: Lena ngã ngoài cinema và gãy chân, bác sĩ băng lại. Rồi Basia hỏi bữa tối. Ewa nói, We'll eat soon. Lena can watch TV while I make dinner. Cô không nói phim nào. Đó là dự định trong cuộc gọi, không phải việc đã xong. Tối nay Lena nhờ cô nói với Basia các bé đã xem phim gì. Cô nhận.
+Về đến nhà Basia, Ewa gọi. Lena ngồi, chân kê lên. Bó bột vẫn ở trên chân, không nằm cạnh ghế. *The cast stayed on her leg.* Ewa nói: Lena ngã ngoài cinema và gãy chân, bác sĩ bó bột. *The doctor put a cast on it.* Rồi Basia hỏi bữa tối. Ewa nói, We'll eat soon. Lena can watch TV while I make dinner. Cô không nói phim nào. Đó là dự định trong cuộc gọi, không phải việc đã xong. Tối nay Lena nhờ cô nói với Basia các bé đã xem phim gì. Lena muốn Basia biết họ đã xem chuyện trong sách của bé. *She wants Basia to know we saw the story from her book.* Cô nhận.
 
 Lena nghe đoạn ăn tối và TV, đóng sách. Sách vẫn đóng trên sofa nhà Narron.
 
@@ -47,18 +47,18 @@ Năm ngoái, một lần, ở nhà Basia: *I read that book to her last year.* S
 
 Sáu giờ là lúc về tới nhà Basia, sau bác sĩ, không phải lúc rời chỗ bác sĩ và không phải giờ phim. Ewa bế Lena vào nhà. Olek bế sách. Trên điện thoại Basia hỏi, What time did you get back to my house? Ewa đáp sáu giờ. Basia đã nghe chuyện bác sĩ. Basia chưa nghe tên phim.
 
-Basia chưa tới. Ewa sẽ đưa vé khi Basia tới. Băng còn trên chân Lena. Lena không đứng dậy ra cửa được. Chân còn đau. Lena đang đợi Basia. Ewa gặp Basia ở cửa, rồi đưa chị tới Lena. Narron xin ra mở cửa. Ewa nhờ ông ở lại bàn. Cô cầm vé khi Basia gõ. Cô đã hứa với Lena. Từ cửa, Basia nhìn thấy Lena trên sofa, và nhìn thấy băng, nhưng nhìn thấy không phải đã tới sofa. Lena nhìn ra cửa. Olek ngồi cạnh Lena. Tay Lena trên sách. Ewa nghĩ Lena muốn đưa sách cho Basia. Ewa đợi ở bàn đến khi có tiếng gõ.
+Basia chưa tới. Ewa sẽ đưa vé khi Basia tới. Bó bột còn trên chân Lena. *The cast is still on her leg.* Lena không đứng dậy ra cửa được. Chân còn đau. Lena đang đợi Basia. Ewa gặp Basia ở cửa, rồi đưa chị tới Lena. Narron xin ra mở cửa. Ewa nhờ ông ở lại bàn. Cô cầm vé khi Basia gõ. Cô đã hứa với Lena. Từ cửa, Basia nhìn thấy Lena trên sofa, và nhìn thấy bó bột, nhưng nhìn thấy không phải đã tới sofa. *She can see the cast from there too.* Lena nhìn ra cửa. Olek ngồi cạnh Lena. Tay Lena trên sách. Ewa nghĩ Lena muốn đưa sách cho Basia. Ewa đợi ở bàn đến khi có tiếng gõ.
 
 Ewa cầm vé, đi ra cửa. Cô nói với Basia: hôm qua cô đưa Lena và Olek đi xem Heidi, Lena chọn vì đó là chuyện trong sách của bé, Lena nhờ cô nói các bé đã xem gì, rồi đưa vé và mời Basia vào ngồi với Lena. Không nhét bữa tối, TV, giờ về, hay tin gãy chân vào câu này. Tin chân đã có từ cuộc gọi hôm qua.
 
-Ewa quay lại bàn. Basia đã lấy vé ở cửa và đọc Heidi. Lena nghe từ sofa và nói yes. Lena mở sách và đưa. Basia đặt sách lên đùi. TV vẫn mở. Mặt Lena ở Basia, không ở TV. Basia có một tay trên băng trắng. Olek giữ tay kia.
+Ewa quay lại bàn. Basia đã lấy vé ở cửa và đọc Heidi. Lena nghe từ sofa và nói yes. Lena mở sách và đưa. Basia đặt sách lên đùi. TV vẫn mở. Mặt Lena ở Basia, không ở TV. Basia có một tay trên bó bột. *Basia has one hand on the cast.* Olek giữ tay kia.
 
 ## Gloss, trong nhịp, không dừng
 
 Ba từ không giảng thành bài riêng. Nghĩa nằm ở việc tai nghe được ngay sau đó.
 
-- television, khi Ewa nói cuộc gọi từ phòng trước của Basia. Narron: *This kitchen is not that front room. We say TV for the television in that room.* Câu đã khóa dùng TV. Tập không nói *telly*. Không định nghĩa TV bằng mỗi chữ *screen*.
-- film, khi Narron nhìn vé, trước câu Ewa kể vé mua ở đâu. *A film is a story on a big screen. You watch it.* Rồi ông hỏi đó có phải vé phim Lena muốn xem. Không nói *movie*. Không gloss *cinema*.
+- television, khi Ewa nói cuộc gọi từ phòng khách nhà Basia. Narron: *This kitchen is not that living room. We say TV for the television in that room.* Câu đã khóa dùng TV. Tập không nói *telly*. Không định nghĩa TV bằng mỗi chữ *screen*.
+- film, khi Narron nhìn vé, sau câu Ewa kể cô mua vé sáng hôm qua và để trên bàn bếp Basia, trước câu cô cầm vé đi xem. *A film is a story on a big screen. You watch it.* Rồi ông hỏi đó có phải vé phim Lena muốn xem. Không nói *movie*. Không gloss *cinema*.
 - book, khi Narron thấy sách đóng trên sofa. Ewa: *That is Lena's book. She reads it.* *reads* là hiện tại. *read* của năm ngoái, /red/, nằm ở lần dừng khẳng định. Không gloss *book* bằng *A book is words.*
 
 ## Bốn việc đã xong, rồi một lần dừng
@@ -136,7 +136,7 @@ Quay lại: *Basia isn't here yet.* Việc kế là Basia chưa biết phim nào
 - Bảng /d/, /t/, /ɪd/. Tập chỉ nói *read* của năm ngoái nghe như *red*, không như *reed*, vì chữ viết không đổi.
 - Quy tắc gấp phụ âm. Động từ của đêm này không cần.
 - *ago*. Không thêm.
-- *was, were*, và *did* đi với *be*. Đó là A1-08. Tập này không dùng *was, were*. Chỗ vé buổi sáng nói *stayed on*, không nói *was on*.
+- *was, were*, và *did* đi với *be*. Đó là A1-08. Tập này không dùng *was, were*. Vé sáng nói *I left it on Basia's kitchen table*, không nói *was on*. Bó bột nói *The cast stayed on her leg*, không nói *was still*.
 - Câu cấm thêm *-s*. Lần dừng không nói *We add -ed* cho mọi động từ.
 - *movie, telly, song, music*. Không phải ba từ của tập. *Cinema* chỉ là nơi họ xem và bậc ngoài cửa đó. Không gloss, không đổi *film* thành *cinema*.
 - *After that*. Không đổi *after the film* thành *After that*.

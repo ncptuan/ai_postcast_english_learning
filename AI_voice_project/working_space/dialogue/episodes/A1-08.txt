@@ -13,7 +13,7 @@ Elif: [serious] I think so. I was on holiday on her birthday last year. Selin to
 Narron: [gentle] So where were you last night?
 Elif: [steady] Last night I was not at Selin's party. I was at the bus station with Dad.
 Narron: [gentle] Why the station, on Selin's birthday?
-Elif: [steady] Dad was on his way here, but the bus was late. He was alone at the station, so I stayed with him.
+Elif: [steady] I was at home when Dad called. He was on his way here, but the bus was late. Dad was alone at the station, so I went there to wait with him.
 Elif: [steady] We waited at the station a long time. It was dark and we were cold. I've still got Dad's ticket in my pocket.
 Narron: [gentle] Do you want to show Selin the ticket?
 Elif: [steady] Yes. This is Dad's ticket from last night. Dad can tell Selin how long we waited.
@@ -25,28 +25,27 @@ Elif: [sad] Yes. We were on the bus together.
 Narron: [gentle] Where did you get off?
 Elif: [steady] We got off near my home and walked the rest of the way. We came inside and stopped at the kitchen door. The party at Mum's was over by then.
 Elif: [steady] Mum was waiting by the kitchen door with the blue card in her hand. Selin was asleep in my bedroom.
-Narron: [gentle] Were you in the bedroom with her?
-Elif: [steady] No. Dad and I were at the kitchen door. Mum said, Let her sleep. You can talk in the morning.
+Narron: [gentle] Did you go into the bedroom to see Selin?
+Elif: [steady] No. Dad and I stayed at the kitchen door. Mum said, Let her sleep. You can talk in the morning.
 Narron: [gentle] Where was the card after that?
 Elif: [steady] Mum left the card on this table and went home.
 Narron: [gentle] Where is your dad now?
 Elif: [steady] Dad's asleep in the front room. He's still tired from the long wait for the bus.
-Narron: [gentle] Where were you on her birthday last year?
-Elif: [sad] Last year, on her birthday, Mum and I were on holiday, in a town by the sea. We were away from this city. We were happy there. Selin was not with us.
+Narron: [gentle] Were you on holiday on your own last year?
+Elif: [sad] No, Mum was with me. We were on holiday in a town by the sea. We were away from this city. We were happy there. Selin was not with us.
 Narron: [gentle] Mum was with you. Where was Selin?
 Elif: [sad] Selin was at her party at Mum's. My chair was empty.
 Narron: [gentle] Did you see Selin at your mum's when you got back?
 Elif: [sad] Yes. Selin was quiet. Her hand was on the chair I'd left empty at Mum's. I was still happy about the trip. Selin wasn't.
 Elif: [sad] All I said was, The holiday was great. Selin stayed quiet.
-Narron: [steady] Elif said, Mum and I were on holiday. With we, that's We were on holiday.
 Narron: [clear] For last year, she says on holiday, not in holiday or at holiday.
 Narron: [gentle] Last year you only talked about the holiday. What do you want Selin to hear this morning?
 Elif: [serious] I want her to know where I was. I wasn't at her party. I am sorry. I don't want Selin to go quiet like that again.
 Narron: [gentle] Last year Mum was on holiday with you. Last night she was with Selin at the party.
 Narron: [gentle] Will you answer the question on the card when Selin comes in?
 Elif: [serious] Yes. I'll keep the card with me for now.
-Narron: [gentle] Does Selin know about the bus?
-Elif: [steady] No. We weren't at her party. Dad and I were at the station.
+Narron: [gentle] Does Selin know Dad's bus was late?
+Elif: [steady] No. Selin knows I wasn't at her party. She doesn't know why.
 Narron: [gentle] Did you tell Selin you were sorry last year?
 Elif: [quiet] No. I wasn't with Selin on her birthday, and all I talked about was the holiday. I was wrong.
 Narron: [clear] 'I wasn't with Selin' and 'I was not with Selin' mean the same thing.
@@ -59,12 +58,11 @@ Narron: [gentle] Do you want Dad to tell Selin what happened?
 Elif: [steady] Dad wants me to tell Selin where I was. He can help if she has questions. He's still in the front room.
 Elif: [steady] Did you see Selin at the end of the party?
 Narron: [steady] Yes. I was there until the end.
-Elif: [serious] Was my chair beside her?
-Narron: [steady] The blue card was on your chair. Her chair was next to your chair.
+Elif: [serious] Was my chair next to Selin's?
+Narron: [steady] Yes. Your chair was right next to Selin's. The blue card was on your chair.
 Elif: [steady] Was Selin's hand on the card?
 Narron: [sad] Yes. Her hand was on the card.
 Narron: [sad] At the end her friends left the room. It was dark. Selin was still in her own chair. She was quiet and sad.
-Narron: [clear] In Was Selin's hand on the card, was comes before Selin's hand.
 Elif: [sad] I didn't know Selin was still sitting there after her friends left. I wish I'd been there with her.
 Narron: [gentle] Now I know where you were. Do you want me to tell her?
 Elif: [serious] No. Stay with me. Don't say it for me. This is mine to say.
@@ -79,10 +77,10 @@ Narron: [gentle] Selin's come over to the table. Dad's still at the kitchen door
 Elif: [relieved] Dad said, 'The bus was late. Elif was with me at the station.' Then Selin told me, 'I was sad. You were not at my party. Now I know where you were.'
 Narron: [warmly] Selin sits down at the kitchen table and puts her hand on the blue card.
 Elif: [soft] Last year she was quiet. This morning she is talking to me.
-Narron: [gentle] And if Mum asks Selin where you were?
-Elif: [steady] Selin can tell her I was at the station with Dad, not on holiday.
-Narron: [warmly] I'm glad Selin knows now.
+Narron: [warmly] I'm glad you got to tell Selin yourself.
 Elif: [warmly] Thanks for staying. I'm glad she heard it from me.
+Narron: [steady] To check if Selin's hand was on the card, you asked, 'Was Selin's hand on the card?'
+Narron: [clear] You started with was.
 Narron: [warmly] Listener, where were you last night? Tell me in one sentence, if you want.
 Narron: [steady] That's the end of today's lesson.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.

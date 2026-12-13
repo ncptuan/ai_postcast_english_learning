@@ -19,7 +19,7 @@ Speaker key trong thoại và trong `voices.json`: **Elif**. Key chưa có. Thê
 
 Sáng thứ Hai cô ngồi với Narron ở bàn bếp nhà cô. Tấm thẻ xanh có tên cô, chữ Selin, nằm trên bàn. Selin viết thẻ cho cô. Thẻ nói `Where were you?` Tối qua là tiệc sinh nhật Selin ở nhà mẹ. Selin đang ngủ ở phòng ngủ nhà Elif, vì sau tiệc em ở đây. Elif chưa nói em biết đêm qua cô ở đâu. Selin sợ cô lại đi holiday như năm ngoái. Câu em đã nói là `Your chair was empty.` Định nghĩa holiday không nằm trong câu đó.
 
-Đêm qua cô ở bến xe với bố. Bố đang trên đường về nhà này, xe muộn, ông một mình ở bến, nên cô ở lại với ông. Bố mệt, mắt nhắm một lúc trong lúc chờ, im. Cô ở với ông đến khi xe đến. Hai người lên xe cùng nhau, xuống gần nhà cô, rồi đi bộ tới cửa bếp. Lúc đó tiệc ở nhà mẹ đã xong. Họ không về nhà mẹ. Mẹ đứng cửa, thẻ trong tay, Selin đang ngủ. Mẹ nói để em ngủ, nói chuyện vào sáng. Rồi mẹ để thẻ lên bàn này và về nhà. Bố ngủ ở phòng trước, vẫn mệt vì đợi xe lâu. Vé của bố ở túi cô, vé của đêm qua. Bố nói họ đã đợi lâu. Giờ in trên vé không chứng minh xe trễ.
+Đêm qua cô ở bến xe với bố. Cô đang ở nhà khi bố gọi. Bố đang trên đường về nhà này, xe muộn, ông một mình ở bến, nên cô đi ra bến để đợi cùng ông. Bố mệt, mắt nhắm một lúc trong lúc chờ, im. Cô ở với ông đến khi xe đến. Hai người lên xe cùng nhau, xuống gần nhà cô, rồi đi bộ tới cửa bếp. Lúc đó tiệc ở nhà mẹ đã xong. Họ không về nhà mẹ. Mẹ đứng cửa, thẻ trong tay, Selin đang ngủ. Mẹ nói để em ngủ, nói chuyện vào sáng. Rồi mẹ để thẻ lên bàn này và về nhà. Bố ngủ ở phòng trước, vẫn mệt vì đợi xe lâu. Vé của bố ở túi cô, vé của đêm qua. Bố nói họ đã đợi lâu. Giờ in trên vé không chứng minh xe trễ.
 
 Năm ngoái, đúng sinh nhật Selin, cô và mẹ ở holiday tại một thị trấn bên biển. Hai người vui ở đó. Selin ở tiệc tại nhà mẹ. Khi về tới nhà mẹ, Selin im, tay trên chiếc ghế cô đã để trống ở đó. Câu cô đã nói là `The holiday was great.` Selin im sau đó.
 
@@ -27,7 +27,7 @@ Năm ngoái, đúng sinh nhật Selin, cô và mẹ ở holiday tại một th�
 
 Narron tối qua ở tiệc, vì Selin. Thẻ ở ghế của Elif. Ghế của Selin ở cạnh ghế đó. Sáng nay ông mới biết cô đã ở đâu. Ông kể phòng tối, bạn em đã ra, Selin ở ghế của em, tay trên thẻ. Không có nhịp tuần trước ở cửa nhà ông.
 
-Khi Selin ra cửa bếp, cô nói bến xe, xin lỗi, rồi `I wasn't at your party`, rồi khi về cô chỉ kể kỳ nghỉ, và xin lỗi. Bố đứng cửa. Tay Selin trên thẻ, ở ghế bàn bếp. Vé nằm cạnh thẻ. Nếu mẹ hỏi, Selin có thể kể Elif đã ở bến với bố, không phải đi holiday.
+Khi Selin ra cửa bếp, cô nói bến xe, xin lỗi, rồi `I wasn't at your party`, rồi khi về cô chỉ kể kỳ nghỉ, và xin lỗi. Bố đứng cửa. Tay Selin trên thẻ, ở ghế bàn bếp. Vé nằm cạnh thẻ. Narron nói `I'm glad you got to tell Selin yourself.` Không có câu hỏi giả định mẹ sẽ hỏi Selin.
 
 ## Cảm xúc
 
@@ -47,11 +47,11 @@ Ba lần Narron dừng, Elif im và đợi. Không nói chen vào lời giải.
 | Ba lần dừng | Im, đợi | không nói |
 | Sợ câu thị trấn làm em im lại | Thẳng | `[serious]` |
 | I wasn't at her party, xin lỗi, năm ngoái cả hai đi, năm nay mẹ ở với Selin | Thẳng | `[serious]` |
-| We weren't, em chưa biết chuyện xe | Vững | `[steady]` |
+| Selin knows I wasn't at her party. She doesn't know why | Vững | `[steady]` |
 | Năm ngoái không ở với em, câu dễ, cô sai | Khẽ | `[quiet]` |
 | Sẽ nói bến xe trước, rồi xin lỗi vì tiệc | Thẳng | `[serious]` |
 | Bố thức, còn ở phòng trước; ông không nói hộ | Vững | `[steady]` |
-| Ba câu hỏi: Did you see Selin at the end, Was my chair beside her, Was Selin's hand on the card | Vững, rồi thẳng, rồi vững | `[steady]` rồi `[serious]` rồi `[steady]` |
+| Ba câu hỏi: Did you see Selin at the end, Was my chair next to Selin's, Was Selin's hand on the card | Vững, rồi thẳng, rồi vững | `[steady]` rồi `[serious]` rồi `[steady]` |
 | Cùng một đêm, hai nơi; đợi cửa bếp, nói mặt đối mặt | Thẳng | `[serious]` |
 | Từ chối để Narron nói hộ | Thẳng | `[serious]` |
 | Sẽ đặt thẻ lại lên bàn, vé cạnh thẻ | Vững | `[steady]` |
@@ -60,7 +60,6 @@ Ba lần Narron dừng, Elif im và đợi. Không nói chen vào lời giải.
 | Nói với Selin câu năm ngoái, xin lỗi | Buồn | `[sad]` |
 | Bố và Selin đáp | Nhẹ | `[relieved]` |
 | Năm ngoái em im, sáng nay em đang nói | Mềm | `[soft]` |
-| Nếu mẹ hỏi, Selin kể bến xe với bố, không phải đi holiday | Vững | `[steady]` |
 | Cảm ơn, mừng vì em nghe từ cô | Ấm | `[warmly]` |
 | Bốn ý Narron nói với khán giả | Im, còn ngồi | không nói |
 

@@ -10,14 +10,14 @@ Speaker key trong thoại và trong `voices.json`: **Ewa**. Key mới, giá tr�
 | Giới tính | nữ |
 | Quốc tịch | Polish |
 | Quê | Poland |
-| Đang ở | Bàn trong bếp nhà Narron, buổi tối. Ghế sofa ở phòng trước, TV đang mở, cửa trước ở phía sau sofa. Basia gõ cửa, Ewa ra cửa rồi quay lại bàn. Lena và Olek ở sofa suốt buổi. Không số nhà, không tên đường, không tên chỗ làm |
+| Đang ở | Bàn trong bếp nhà Narron, buổi tối. Ghế sofa ở phòng khách, TV đang mở, cửa trước ở phía sau sofa. Basia gõ cửa, Ewa ra cửa rồi quay lại bàn. Lena và Olek ở sofa suốt buổi. Không số nhà, không tên đường, không tên chỗ làm |
 | Accent | Tiếng Anh giọng Ba Lan. Đây là giọng của nhân vật |
 | Giọng thu | Tiếng Anh giọng Mỹ. ElevenLabs không có giọng Ba Lan, nên bản nghe là giọng Mỹ |
 | Độ tuổi | 36. Không nói tuổi trong tập |
 | Tốc độ | Tự nhiên, rõ. Chậm lại ở film, book, television, TV, và ở các câu quá khứ vừa kể, nhất là lúc nói với Basia ở cửa |
 | Quan hệ | She lives near me. |
 
-Buổi tối cô ngồi với Narron ở bàn bếp ông. Basia là chị cô. Lena và Olek, con của Basia, ở sofa phòng trước. Sáng nay Olek kể: Basia về sau khi Lena ngủ, rồi đi làm trước khi Lena thức. Hôm qua Ewa đã gọi và báo chân gãy, rồi nói ăn tối và TV, không nói phim nào. Vé cô mua ở cinema, để ở nhà Basia, sáng hôm qua nằm trên bàn bếp đó. Lena hỏi đi xem, Ewa nhận, Olek nghe. Ewa đưa hai đứa đi xem. Lena ngã ở bậc ngoài cửa cinema, gãy chân. Bác sĩ băng trắng cứng. Sáu giờ là lúc đến nhà Basia, sau bác sĩ. Tối nay Lena nhờ Ewa nói với Basia các bé đã xem phim gì. Ewa nhận lời.
+Buổi tối cô ngồi với Narron ở bàn bếp ông. Basia là chị cô. Lena và Olek, con của Basia, ở sofa phòng khách. Sáng nay Olek kể: Basia về sau khi Lena ngủ, rồi đi làm trước khi Lena thức. Hôm qua Ewa đã gọi Basia từ phòng khách nhà Basia và báo chân gãy, rồi nói ăn tối và TV, không nói phim nào. Sáng hôm qua cô mua vé ở cinema và để trên bàn bếp nhà Basia, rồi cầm theo khi đi xem, và giữ vé để Basia xem tên phim. Lena hỏi đi xem, Ewa nhận, Olek nghe. Ewa đưa hai đứa đi xem. Lena ngã ở bậc ngoài cửa cinema, gãy chân. Bác sĩ bó bột trắng cứng. Sáu giờ là lúc đến nhà Basia, sau bác sĩ. Tối nay Lena nhờ Ewa nói với Basia các bé đã xem phim gì. Lena muốn Basia biết họ đã xem chuyện trong sách của bé. Ewa nhận lời.
 
 Điểm yếu: cô nói được chuyện khó, rồi vẫn để trống một câu đã hứa. Năm ngoái chị cười và đưa sách lại cho Lena. Hôm qua cô báo chân và bữa tối, vé ở trong túi, tên phim không được nói. Quan điểm khác Narron: ông xin ra mở cửa. Cô từ chối. Cô tự nói với Basia, rồi đưa chị vào với Lena.
 
@@ -32,7 +32,7 @@ Ba lần Narron dừng, Ewa im và đợi. Không nói chen vào lời giải.
 | Chào, cảm ơn vì ông ngồi cùng | Ấm | `[warmly]` |
 | Olek kể sáng nay; cuộc gọi hôm qua; vé và câu yes | Vững | `[steady]` |
 | Buổi xem; ra bậc ngoài cinema | Vững | `[steady]` |
-| Ngã, gãy chân, không gọi từ bậc, bác sĩ, băng | Thẳng | `[serious]` |
+| Ngã, gãy chân, không gọi từ bậc, bác sĩ, bó bột | Thẳng | `[serious]` |
 | Sách của Lena; ở bác sĩ Olek giữ sách; cuộc gọi về nhà | Vững | `[steady]` |
 | Lena nhờ nói tên phim tối nay; cô nhận | Thẳng | `[serious]` |
 | Lena đóng sách; năm ngoái đọc sách; Basia đưa sách lại | Buồn | `[sad]` |
@@ -44,7 +44,7 @@ Ba lần Narron dừng, Ewa im và đợi. Không nói chen vào lời giải.
 | Lena nhìn cửa; tay trên sách | Vững | `[steady]` |
 | Ra cửa khi Basia gõ; nói với Basia | Thẳng | `[serious]` |
 | Quay lại bàn, kể Basia đọc tên trên vé | Vững | `[steady]` |
-| Basia ở cạnh Lena; sách mở; tay trên băng | Nhẹ | `[relieved]` |
+| Basia ở cạnh Lena; sách mở; tay trên bó bột | Nhẹ | `[relieved]` |
 | Cảm ơn | Ấm | `[warmly]` |
 | Một câu nói cùng | Vững | `[steady]` |
 | Bốn ý Narron nói với khán giả | Im, còn ngồi | không nói |
