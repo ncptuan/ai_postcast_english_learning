@@ -1,137 +1,127 @@
 # NS-04 — Nhận xét sau một lượt nghe
 
-Tối thứ Năm, ở bàn bếp nhà Narron, Marta phải gọi cho bố (Adam) để báo chiếc mũ đỏ cô giặt đã khô và nhờ ông ở nhà đợi, sáng mai cô mang mũ sang. Hai sáng liền ông đã ra ghế băng mà không có mũ. Bản tóm tắt mở đầu (d.1) khớp với lời thoại về việc này. Chỗ chưa khớp: d.14 nói cô định *gửi* một tin nhắn, d.77 và d.79 cho túi mũ nằm lại bếp Narron qua đêm (xem lỗi 1 và 3).
+Tối thứ Năm, ở bàn bếp nhà Narron, Marta phải gọi cho bố (Adam) để báo chiếc mũ đỏ cô giặt đã khô và nhờ ông ở nhà đợi tới khi cô mang mũ sang sáng mai. Hai sáng liền (thứ Tư, thứ Năm) ông đã ra ghế băng mà không có mũ. Cô né cuộc gọi bằng cách tập: tập câu mũ, xem video dài, lặp một đoạn podcast, tập "bản dài" năm lượt. Cuối tập cô gọi, ông nói sẽ ở nhà.
 
-Không có spec, rule hay file nào được đính kèm; tôi không mở file nào ngoài kịch bản.
+Không có spec, rule hay file nào được đính kèm; tôi chỉ mở kịch bản (và file review.md cũ của chính thư mục này, sau khi đã nghe xong). Số "d." là số dòng trong NS-04.txt.
+
+Phần mở đầu (d.1) khớp lời thoại về việc cần làm. Nó chỉ nói "video dài", trong khi lời thoại né bằng ba thứ: video (d.15–17), đoạn podcast (d.21–25), nửa tiếng tập một câu (d.39). Không sai, chỉ hẹp. Chỗ d.1 và d.4 đặt chiếc mũ và quãng đường thì chưa khớp với phần còn lại (xem lỗi 1, 2).
 
 ## Ba câu trả lời từ lời thoại
 
 1. **Ai phải làm?** Marta. Cô giặt mũ, giữ mũ, và là người mang sang (d.72: “I washed his hat, and I'm the one bringing it over.”).
-2. **Ai nhờ, hay cái gì làm nó là việc của cô?** Lúc đầu không ai nhờ: cô tự thấy phải báo (d.7). Mãi d.55 Adam mới nhắn “Can you bring my hat before I go out tomorrow?”, và Adam chỉ nhờ *mang mũ*, chưa nhờ gọi hay báo gì. Trước đó ông gọi cô một lần (d.35) và cô để chuông reo. Lời nhờ này còn yếu: tin nhắn của ông đã gồm cả “mang mũ” lẫn “trước khi tôi ra ngoài”, nên cuộc gọi không còn việc gì mới để làm. Xem lỗi 2.
-3. **Lý do có đứng vững không?** Một nửa. Mũ là của Adam nhưng nằm trong túi Marta; ông tự đi được và chưa biết mũ khô. Nhưng nghe một lần, thính giả không biết vì sao phải *gọi*, trong khi ông nhắn tin được và cô nhắn lại được. Không câu nào nói “cô muốn ông nghe từ chính cô”.
+2. **Ai nhờ, hay cái gì làm nó là việc của cô?** Đứng được. Adam gọi cô (d.35, cô để chuông reo), nhắn “No hat” (d.45), rồi nhắn “Do you have my hat?” (d.55). Mũ nằm ở cô. Đây là chỗ bản này tốt hơn lượt trước.
+3. **Lý do có đứng vững không?** Chưa. Có hai chỗ hở khi đếm ai làm được gì và ở đâu: Marta cầm mũ, bố ở nhà, cô sống gần Narron, vậy vì sao không đưa mũ sớm hơn mà phải hẹn "sáng mai" (lỗi 1); và Adam đã nhắn tin hỏi, một tin trả lời là xong việc, vậy vì sao phải gọi (lỗi 3).
 
 ## Việc bị vướng có đổi giữa chừng không?
 
-Câu mở: “Marta has her father's red hat. It's dry, but he doesn't know... She needs to call him before he goes out again tomorrow.” (d.1). Marta: “I need to tell Dad his hat is dry and ask him to wait at home till I bring it over.” (d.7). Các lần nói lại: “I hadn't told Dad it was dry.” (d.9); “He still didn't know his hat was dry.” (d.25); “If I waited ten days to call Dad, he'd go out without his hat again.” (d.33); “I didn't trust myself to say the hat sentence yet.” (d.37); “I still had to call Dad and take him the hat.” (d.47); cuộc gọi (d.74–75).
+Câu đầu nói việc sai: “She needs to call him before he goes out again tomorrow.” (d.1). Marta: “I need to tell Dad his hat is dry and ask him to wait at home till I bring it over.” (d.7). Nói lại: “I hadn't told Dad it was dry.” (d.9); “He still didn't know his hat was dry.” (d.25); “If I waited ten days to call Dad, he'd go out without his hat again.” (d.33); “I didn't trust myself to say the hat sentence yet.” (d.37); “I still hadn't called him back.” (d.53); “I kept practicing the same sentence so I could call him and ask him to wait.” (d.57); “I'm calling Dad now.” (d.74).
 
-Phần lớn là **một** việc: gọi bố. Điểm lệch là d.14: “I had a two- or three-minute message ready for him... I was going to send it while he was having breakfast, but I didn't.” Ở đây việc là *gửi* tin. Sau đó “message” còn là thứ cô tập năm lượt (d.49, 51, 64), còn “draft” ở d.55 là tin nhắn khác. Người nghe không biết cô định gọi hay gửi, và nếu gửi được thì vì sao d.7 lại nói “call”.
+Đây là **một** bức tranh: gọi bố, báo mũ khô, nhờ ở nhà. Không có lượt nào đổi sang việc khác. "Bản dài" (d.14, 20, 39, 49, 51, 63) và "video dài" (d.15, 38) được tách rõ ở d.39 (“Not the long version. Not the video.”), nên không phải lỗi gọi tên.
 
 ## Đường đi — kiểm riêng
 
-Các nơi và việc của từng nơi, theo thứ tự nghe:
+- **Bàn bếp Narron** (d.3): nơi hai người ngồi tối nay. “That bag on the chair” (d.4) đặt túi mũ ở đây.
+- **Bếp nhà Marta**: Narron đặt cô ở đây bằng d.8, 34, 38, 49; túi “by my door” (d.9, 20, 45). Rõ.
+- **Ghế băng ngoài tòa nhà Adam**: nơi ông đi dạo sáng (d.7, 31). D.55 cho nó thêm việc “nơi để mũ tối nay” nhưng cô bỏ bản nháp ngay trong lượt đó, nên không phải hai việc cùng đúng.
+- **Bàn bếp Adam**: ông ngồi đó bây giờ (d.4, 73); mũ sẽ vào tay ông ở đó (d.80). Rõ.
+- **Túi mũ**: d.45 ở cạnh cửa nhà Marta, d.4 ở trên ghế bếp Narron, d.59 cô mang nó theo trên đường tới đây (điện thoại “in the bag with the hat”: quan hệ *trong* túi, rõ), d.80 “I'll take the bag straight to his kitchen table” mà không nói từ đâu. Đây là chỗ gãy: lỗi 2.
 
-- **Bàn bếp Narron** (d.3): nơi Marta đang ngồi tối nay. “That bag on the chair” (d.4) đặt túi mũ trên ghế đó. “What did you do on the way to this kitchen?” (d.58) nói rõ cô đã di chuyển từ nhà mình sang. Rõ.
-- **Bếp nhà Marta**: Narron đặt cô ở đây bằng d.8, 34, 38; túi “by my door” (d.9, 25, 45). Rõ.
-- **Ghế băng ngoài tòa nhà Adam**: đích đi dạo của ông (d.7, 31–32). Ảnh ở d.31 cho thấy ông ngồi trên ghế. Rõ. D.55 cho ghế băng thêm việc “nơi để mũ tối nay” (“I'll leave your hat on the bench tonight”), nhưng bị hủy ngay trong chính lượt đó (“I didn't send my draft”), nên không phải hai việc cùng đúng.
-- **Bàn bếp Adam**: ông đợi ở nhà (d.4, 73), mũ sẽ vào tay ông ở đó (d.79). Rõ.
-- **Ghế bếp Narron lần hai (d.77, d.79)**: đây là chỗ gãy. Xem lỗi 3.
-
-Điện thoại “in the bag with the hat” (d.59): quan hệ là *trong* túi, rõ. “Your place” ở d.54 là nhà Marta; nghe được vì Narron đã gọi bếp mình là “my kitchen”.
-
-## Lỗi theo mức ảnh hưởng (10 lỗi; gãy truyện trước, cứng câu sau)
+## Lỗi theo mức ảnh hưởng (8 lỗi; gãy truyện trước, cứng câu sau)
 
 ### Gãy việc chính
 
-**1. Cuộc gọi hay tin nhắn? (d.14, 25, 49, 55)**
+**1. Không có lý do vì sao đợi tới sáng mai, nên cuộc gọi không cần (d.1, 4, 7, 55)**
 
-D.14, Marta: “I had a two- or three-minute message ready for him. It had the hat sentence in it. I was going to send it while he was having breakfast, but I didn't.”
+Từ thứ Ba tới thứ Năm Marta có mũ, bố ở nhà (d.41, 48, 73), cô “lives near me” (d.3). Không câu nào nói cô không đưa mũ qua được lúc nào đó. Thính giả nghe: nếu đưa mũ chiều thứ Năm thì khỏi gọi. Cuộc gọi chỉ cần khi cô thật sự không tới kịp, và điều đó chưa được nói.
 
-Việc đã nói là gọi (d.1, 7); ở đây việc là gửi. Hai thứ này không cùng một bức tranh. Thay đổi: gọi nó là “bản dài” và đặt nó vào cuộc gọi.
+- D.4, Narron: “Her father's red hat is in a bag by Marta's door, at her place. Her dad, Adam, is at his kitchen table, two hours away by train.”
+- D.7, Marta: “Tomorrow's my day off, but it's a two-hour train to his building, so I won't get there before nine. He's at the bench by eight. I need to tell Dad his hat is dry and ask him to wait at home till I bring it over. Can I say it to you once before I call him? I'm not sure I can say it yet.”
 
-- D.14, Marta: “I had a longer version ready for him, two or three minutes. It had the hat sentence in it. I was going to call him at breakfast, but I didn't.”
-- D.39, Marta: “Not the long version. Not the video.” D.49, Marta: “I stayed in my kitchen and went through the long version five times, start to end.” D.51: “Going through the long version helped.” D.63: “...do you want to go through the whole long version again?” D.64: “No. Going through it five times helped this morning.”
+Với lý do này, cả d.55 (“Do you have my hat?”) và d.57 đều đứng, và “wait” có nghĩa cụ thể.
 
-**2. Lời nhờ không đòi cuộc gọi (d.55–57)**
+**2. Túi mũ có mặt ở bếp Narron mà không có việc (d.4, 59, 80)**
 
-D.55, Marta: “...Then he texted, Can you bring my hat before I go out tomorrow?” Adam đã tự nhờ mang mũ và đã tự nói hạn. Cuộc gọi chỉ còn là lịch sự, không còn việc phải làm. Cô cũng bỏ qua cuộc gọi nhỡ của ông (d.35) mà cuối tập không nhắc.
+D.4 và d.59 cho thính giả thấy Marta mang mũ tới nhà Narron, nơi không có ai cần mũ. D.80 “Tomorrow morning I'll take the bag straight to his kitchen table” không có điểm xuất phát: từ bếp Narron thì mũ ngủ lại ở đây, từ nhà cô thì không cần mang mũ tới đây. Chỗ này là một chặng thừa, không lý do, ngay trước buổi sáng gấp.
 
-- D.55, Marta: “I was sick of the hat sentence. I nearly texted, I'll leave your hat on the bench tonight. Then he texted, Do you have my hat? I didn't send my draft. The hat would've been out in the wind with nobody there.”
-- D.57, Marta: “Yes. He asked about the hat, but he has to wait for me, and I want him to hear that from me, not read it.”
-- D.75, Marta, đầu lượt: “Dad, it's me. Sorry I missed your call. Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning.”
+- D.59, Marta: “The hat sentence felt hard again. I wanted to try a new video, but I kept my phone in my coat pocket.”
+- D.80, Marta: “Yeah. Tomorrow morning I'll take the bag from my door straight to his kitchen table. I'll put the hat in his hand. The bench can wait.”
 
-**3. Túi mũ ngủ lại ở bếp Narron (d.77, 79)**
+**3. Vì sao gọi mà không nhắn trả lời (d.55–57)**
 
-D.77: “I'll leave the bag on this chair tonight.” D.79: “Tomorrow morning I'll pick up the bag here and take the hat straight to his kitchen table.”
+D.55: Adam nhắn “Do you have my hat?”. Một tin “Yes, it's dry, please wait for me” là hết việc. D.57 “I want him to hear that from me, not read it” là sở thích, không phải lý do một người sẽ làm theo khi bố đã hai lần ra ghế không mũ.
 
-Cả tập nói mũ phải tới tay Adam trước khi ông ra ghế băng. Giờ cô để mũ lại một nơi thứ ba, xa nhà cô, rồi quay lại lấy. Không câu nào cho lý do, và nó thêm một chặng vào đúng buổi sáng gấp. Chiếc ghế bếp Narron vừa là nơi tạm để túi lúc nói chuyện (d.4), vừa là nơi giữ mũ qua đêm: hai việc không cùng cần.
+- D.57, Marta: “Yes. He asked about the hat, but he has to wait for me, and he sends me texts but never reads mine till he's out on the bench. So I have to call tonight, while he's home.”
 
-- D.77, Marta: “He said, I'll stay home till you get here. That's the first time I've told him the hat is dry.”
-- D.79, Marta: “Yeah. Tomorrow morning I'll take the bag straight to his kitchen table. I'll put the hat in his hand. The bench can wait.”
+(Nhất quán với d.31 và d.45: ông gửi ảnh và tin từ ghế băng.)
+
+**4. “Hai lần” không khớp với thứ Ba (d.8, 9, 14, 62, 1, 61)**
+
+Ông đi ghế băng mỗi sáng (d.7 “goes to the bench again”). Mũ khô và nằm trong túi từ sáng thứ Ba (d.9, 14). Vậy sáng thứ Ba ông cũng đi không mũ, và “twice” (d.1, 61) phải là ba. Thính giả đếm được.
+
+- D.9, Marta: “Tuesday, after Dad had gone to the bench. I'd washed the hat. It was dry and in the bag by my door, but I hadn't told Dad it was dry.”
+- D.14, Marta: “...two or three minutes. It had the hat sentence in it. I was going to call him that evening, but I didn't.”
+- D.62, Marta: “...the same sentence: Tuesday, Wednesday night, and this morning. Three days in a row.”
 
 ### Làm bài học nhòe
 
-**4. Hai bài học về cách tập chọi nhau (d.19, 49, 57, 62, 84)**
+**5. “Đừng dừng sau mỗi câu” không có đáp, và d.62 kéo sang bài khác (d.17–19, 49, 62, 84)**
 
-D.19 “You don't have to pause after every sentence” trả lời câu hỏi về video, nhưng Marta không đáp và không cho thấy thay bằng gì. D.49 “went through my two- or three-minute message five times... worked better for me than practicing for half an hour straight” cho thấy cái *có tác dụng*: nói liền từ đầu đến cuối. Nhưng d.57 và d.62 lại kết luận “I kept practicing the same sentence” và “I didn't need a new sentence each day”. Sau một lượt nghe, thính giả có hai quy tắc: nói liền không dừng, hay cứ lặp một câu. D.84 đọc lại câu về “pause” cho người nghe, trong khi cảnh cuối không có chỗ nào ai dừng từng câu.
+D.17: Marta nói khi để video chạy cô chỉ bắt được vài câu nên mới dừng từng câu. D.19, Narron: “You don't have to pause after every sentence.” rồi cô sang chuyện khác (d.20). Bằng chứng chỉ tới d.49 (“went through the long version five times, start to end”), nhưng d.49 không nói chữ "không dừng", nên người nghe phải tự nối. D.62 lại kết luận “the same sentence… I didn't need a new sentence each day”, trong khi cái có tác dụng ở d.49 là nói liền cả bản dài, không phải một câu. Nghe một lần, thính giả có hai quy tắc.
 
-- D.49, Marta: “I went through the long version five times, start to end, no stopping. That worked better than half an hour on one sentence.”
-- D.62, Marta: “I kept coming back to the same thing: Tuesday morning, Wednesday night, and this morning. I didn't need a new video each day.”
-- Giữ d.19, d.84, d.85: sau d.49 chúng có bằng chứng.
+- D.49, Marta: “I stayed in my kitchen and went through the long version five times, start to end, no stopping. That worked better than half an hour on one sentence.”
+- D.62, Marta: “I kept coming back to the same thing: Tuesday, Wednesday night, and this morning. Three days in a row. I didn't need a new video each day.”
 
-**5. Quá nhiều con số mười (d.15, 21, 23, 33)**
+Giữ d.19; sau d.49 nó có chứng cứ.
 
-“ten or fifteen minutes”, “five to ten minutes”, “about ten days”, “eight or ten segments in two months”, “ten days” (d.33), cộng “at least ten times” (d.12). Nghe một lần, người nghe không phân được cái nào là mười gì. Chỉ số “ten days” ở d.33 có ích, các số còn lại thì không.
+**6. Đoạn đọc theo không có câu dùng được, và d.83 gọi sai người (d.83–85)**
 
-- D.15, Marta: “...so I looked for more to say in a long video.” (bỏ độ dài)
-- D.21, Marta: “...I picked a thirty-second segment of a podcast and repeated it for a long time.”
-- D.23, Marta: “No. The hat sentence wasn't in the podcast segment. Someone in the comments said they worked on one segment for ten days until it was perfect.” (bỏ “eight or ten segments in two months”; d.33 vẫn nối được)
+D.83, Narron: “Marta, let's say these lines. Say them with me if you want.” Marta đang ngồi đó, nhưng d.84–86 nói với thính giả; gọi tên cô rồi nói “you” cho người khác là lệch người. D.84–85 là lời khuyên về cách tập, không phải câu để nói với ai; câu thật sự dùng được là d.66, mà đoạn đọc theo không có.
 
-**6. Một dòng không đặt được (d.15)**
-
-D.15, Marta: “I wanted to say more about Dad's walk.” Không nơi nào sau đó nhắc lại “Dad's walk”; người nghe không biết nó liên quan gì đến mũ. Câu thay ở lỗi 5 đã bỏ nó.
+- D.83, Narron: “Let's say these lines. Say them with me if you want.”
+- Thêm vào đầu đoạn, Narron: “Your hat is dry, so please stay home till I get there.”
+- Giữ d.84, 85, 86 như cũ. D.86 hỏi thính giả sẽ nói gì khi người kia nhấc máy: đó là chỗ bài học chạm tai.
 
 ### Chỉ làm câu cứng
 
-**7. Sổ sách quanh đoạn podcast (d.27–29)**
+**7. D.27–29: cùng một sự kiện nói ba lần, và d.29 không có thứ để chỉ vào**
 
-D.27, Marta: “For a minute I counted repeating the podcast segment as practice for the hat sentence.” D.28, Narron: “But the hat sentence wasn't in the podcast. You practiced it with the recording on your phone at least ten times on Tuesday morning.” D.29, Marta: “Right. That was before I switched to the podcast.” Hai lượt cuối đọc như ghi chú: người ta không kể lại nhau mốc đã nói ở d.12.
+D.22–23 đã nói đoạn podcast không có câu mũ. D.28 nói lại lần nữa. D.29, Marta: “Right. That was before I switched to the podcast.” — “That” không chỉ vào gì; không ai vừa nói về thứ trước podcast.
 
-- D.27, Marta: “For a minute I thought that counted as practice for the hat sentence.”
 - D.28, Narron: “But the hat sentence wasn't in the podcast.”
 - D.29, Marta: “Right. It wasn't.”
 
-**8. Hai câu hỏi cụt (d.8, 30)**
+**8. Hai câu trong cuộc gọi nghe như ghi chú (d.75, 78)**
 
-D.8, Narron: “What happened Tuesday morning, in your kitchen?” — không ai nói tới thứ Ba. D.30, Narron: “Wednesday morning. Where was he?” — cụt, nghe như dòng ghi chú.
+D.75, Marta: “Sorry I missed your call.” Cuộc gọi nhỡ là từ thứ Tư (d.35); tối thứ Năm người ta nói “didn't call you back”. D.78, Marta: “That's the first time I've told him the hat is dry.” Không ai nói câu này sau khi vừa nói xong với bố.
 
-- D.8, Narron: “So when did the hat get dry? Tuesday morning, in your kitchen?”
-- D.30, Narron: “And Wednesday morning? Where was your dad?”
-
-**9. Lời mời đọc theo (d.83)**
-
-D.83, Narron: “Marta, let's say these lines. You can say them with us if you want.” Gọi tên Marta rồi lại nói “you” cho thính giả, mà chỉ Narron đọc d.84–85.
-
-- D.83, Narron: “Let's say these lines. You can say them with me.”
-
-**10. Kết lặp lại (d.77–81)**
-
-D.78 “He's staying home.”, d.80 “Tomorrow he'll wait for you.” và d.81 “I asked Dad to stay home, and he understood.” đều nói lại điều d.77 đã cho nghe. D.81 không thêm gì.
-
-- Bỏ d.81. Sau “I'm glad, Marta.” chuyển thẳng sang d.83.
+- D.75, Marta: “Dad, it's me. Sorry I didn't call you back.”
+- D.78, Marta: “He said, I'll stay home till you get here. I finally told him.”
 
 ## Điều tôi giữ và vì sao
 
-- D.43 “But he didn't hear you get it wrong. He didn't hear from you at all.” Chặn đúng điều d.41 vừa gợi: người nghe dễ nhớ thành Adam từng nghe cô nói sai. Cắt đi thì nỗi lo thành sự kiện.
-- D.69 “If home comes out wrong when he answers, say the sentence again. He can hear it twice.” Câu dùng được duy nhất ở ngoài đời; d.85 chỉ nhắc lại.
-- D.72 “I washed his hat, and I'm the one bringing it over.” Đây là chỗ cho biết vì sao việc là của Marta. Nếu rút, câu hỏi “ai nợ việc này” không còn đáp.
+- D.35 (Adam gọi, cô để chuông reo) và d.55 (“Do you have my hat?”). Đây là chỗ Adam hỏi về mũ; rút đi thì cuộc gọi không còn ai nhờ.
+- D.42 “But he didn't hear you get it wrong. He didn't hear from you at all.” Chặn đúng điều d.41 vừa gợi: người nghe dễ nhớ thành Adam đã nghe cô nói sai.
+- D.67 “I heard the word home.” Trả đúng chỗ cô vấp ở d.17 và d.39.
+- D.69 “If home comes out wrong when he answers, say the sentence again. He can hear it twice.” Câu duy nhất dùng được ngoài đời; d.85 chỉ nhắc lại.
+- D.72 “I washed his hat, and I'm the one bringing it over.” Cho biết vì sao việc là của Marta.
 
 ## Bài học
 
-Sau một lượt tôi nhắc lại: **tập câu mình cần nói, nói liền không dừng từng câu, rồi gọi; nếu vấp, nói lại câu đó.** Cái này đứng được vì d.19, d.69 và d.85 đều ở trong cảnh. Nó nhòe vì d.57 và d.62 kéo sang “lặp một câu”, và vì d.84 đọc câu “pause” khi cảnh không có ai dừng. D.86 hỏi người nghe sẽ nói gì khi ai nhấc máy: đó là chỗ bài học chạm tai.
+Sau một lượt tôi nhắc lại: **nói câu mình cần nói, nói liền không dừng từng câu; nếu vấp, nói lại câu đó.** Hai nửa sau đứng được vì d.19, d.69, d.85 đều ở trong cảnh. Nó nhòe vì d.19 không có đáp tại chỗ, d.62 kéo sang "lặp một câu", và đoạn đọc theo (d.84–85) không có câu nào để thính giả mang đi nói với ai. D.86 hỏi người nghe sẽ nói gì khi ai nhấc máy: đó là chỗ bài học tới tai.
 
 ## So với lượt nhận xét trước
 
-Lượt đó có số dòng khác bản này (ví dụ nó trích “d.32 ảnh” trong khi bản này ảnh ở d.31), nên tôi nghe lại từ đầu.
+Lượt đó trích số dòng và câu khác bản này (ví dụ “I'll leave the bag on this chair tonight” ở d.77 không còn), nên tôi nghe lại từ đầu.
 
-**Không còn gây ra:** “I couldn't get to stay home” (nay “I couldn't say stay home”, d.17); “counted toward my ten” (nay “counted repeating the podcast segment as practice”, d.27); “That comment was about a podcast segment” (đã bỏ); câu “I wanted to try a new video, but last time I only caught a few sentences” (đã gọn); “to your kitchen table” (nay “to you in the kitchen”, d.75); đoạn d.91 “You can say it tonight” (nay d.90 nói rõ “the one thing they need to hear”).
+**Không còn gây ra:** "message" vừa là tin gửi vừa là bản nói (nay là "bản dài" và việc là gọi, d.14); lời nhờ của Adam không đòi cuộc gọi (nay ông gọi và nhắn nhiều lần, d.35, 45, 55); túi mũ ngủ lại bếp Narron qua đêm (d.80 nay là mang thẳng, nhưng xem lỗi 2); một đống số "ten" (còn d.12 “at least ten times”, d.23 và d.33 “ten days”, đều có việc); dòng “Dad's walk”; hai câu hỏi cụt d.8 và d.30; d.81 lặp lại phần kết.
 
-**Lượt trước đã cho qua mà tôi tính là lỗi:** cuộc gọi không có lời nhờ nào đòi (lỗi 2); túi mũ ngủ lại bếp Narron, lượt trước gọi là “tập kết trước lúc giao” (lỗi 3). **Vướng mới do bản sửa:** “message” (d.14, 49) nay chỉ hai thứ khác nhau là tin gửi và bản nói (lỗi 1); d.19 “pause after every sentence” đứng không có đáp (lỗi 4).
+**Bản sửa mở ra:** hiện nay mũ có mặt ở bếp Narron ngay từ d.4 mà không có việc (lỗi 2); d.29 mới không có thứ để chỉ vào (lỗi 7); đếm "hai sáng" so với thứ Ba (lỗi 4). **Còn từ trước:** d.19 chưa có đáp (lỗi 5).
 
 ## Điểm
 
-- **Tổng thể: 6,5/10.** Việc, người đúng và hậu quả đều nghe được, câu then chốt “Your hat is dry, so please stay home till I get there” là câu thật. Bị kéo xuống vì ba chỗ gãy: gọi hay gửi, lời nhờ không đòi cuộc gọi, và túi mũ nằm lại một nơi thứ ba. Đóng cả ba lỗi đầu và lỗi 4 thì lên 8; không phải trung bình cộng.
-- **Ý nghĩa: 8/10.** Hai lần ông ra ghế không mũ cho sự trì hoãn một cái giá thật.
-- **Logic: 6/10.** Việc không có người đòi cuộc gọi, vehicle đổi, và đường đi có một chặng vô cớ.
-- **Lời thoại tự nhiên: 6,5/10.** Cuộc gọi cuối nói thật; d.27–29, d.8, d.30 còn nghe như ghi chú.
-- **Bài học đọng lại: 6,5/10.** Hai quy tắc về cách tập chọi nhau; câu có dùng được là d.69 và d.86.
-- **Nhịp: 7/10.** Các số mười và đoạn kết nói lại làm chậm; phần giữa chạy đều.
+- **Tổng thể: 6/10.** Việc, người đúng và hậu quả nghe rõ; có người hỏi về mũ; câu then chốt “Your hat is dry, so please stay home till I get there” là câu thật. Bị giữ ở đây vì lý do chưa đứng (vì sao đợi tới sáng mai, vì sao gọi mà không nhắn) và đường đi của túi mũ. Đóng lỗi 1, 2, 3 thì logic hết gãy; thêm lỗi 4 và 5 thì lên 8. Không phải trung bình cộng.
+- **Ý nghĩa: 7,5/10.** Hai lần ông ra ghế không mũ cho sự trì hoãn một cái giá thật; "tập thay vì gọi" là điều có thật với người học.
+- **Logic: 5,5/10.** Một việc, có người hỏi, nhưng cuộc gọi chưa có lý do tồn tại, mũ có một chặng không việc, và con số "hai lần" không khớp thứ Ba.
+- **Lời thoại tự nhiên: 7/10.** Cuộc gọi cuối nói thật; d.29, d.75, d.78, d.83 còn cứng.
+- **Bài học đọng lại: 5,5/10.** Câu dùng được là d.69 và d.86; d.19 không có đáp tại chỗ, d.62 kéo sang bài khác, đoạn đọc theo không có câu mang đi nói.
+- **Nhịp: 7/10.** Hỏi-đáp "Did you…?" đều, phần giữa có chỗ nói lại cùng một sự kiện (d.22–29); phần kết gọn.

@@ -1,97 +1,99 @@
 # A1-08 — Nhận xét sau một lượt nghe
 
-Không mở spec, bài học, scenario, guest sheet hay `rules/`. Đây là cảm nhận của người nghe một lần. Số dòng thuộc `A1-08.txt`; trích lời không kèm nhãn giọng.
+Không mở spec, bài học, scenario, guest sheet hay `rules/`. Đây là cảm nhận của người nghe một lần. Số dòng thuộc `A1-08.txt` hiện tại (84 dòng); trích lời không kèm nhãn giọng. Đã nghe lại script trước khi đọc review cũ trong thư mục.
 
-**Việc của tập:** Elif tự nói với Selin rằng tối Chủ nhật mình ở bến xe với Dad, và xin lỗi vì vắng tiệc sinh nhật của Selin. Selin biết Elif lỡ tiệc nhưng chưa biết lý do. Sáng thứ Hai, Elif nói ở cửa bếp nhà mình. Selin đi từ phòng ngủ qua hành lang tới đó, rồi sang bàn có thiệp xanh và vé xe.
+**Việc của tập:** Elif tự nói với Selin rằng tối Chủ nhật mình ở bến xe với Dad, và xin lỗi vì vắng tiệc sinh nhật của Selin. Selin biết Elif lỡ tiệc nhưng chưa biết lý do. Sáng thứ Hai, Selin từ phòng ngủ đi qua hành lang tới cửa bếp nhà Elif, nơi Elif đợi, rồi sang bàn có thiệp xanh.
 
-1. **Ai phải làm?** Elif, người vắng mặt. Selin cần biết Elif ở đâu, không phải Mum hay Dad ở đâu.
-2. **Ai hỏi?** Selin viết tên Elif lên thiệp, rồi viết “Where were you?” (4, 8). Dad muốn Elif tự nói (58). Elif dặn Narron đừng nói hộ (68).
-3. **Vì sao vẫn là việc của Elif?** Thiệp gửi cho Elif và lời xin lỗi là của Elif. Dad và Narron đều biết chuyện bến xe nhưng không ai nhận lỗi thay. Cả hai chị em cùng ở một nhà vào sáng thứ Hai, nên nói được ngay. Lý do này đứng được, nhưng còn hai chỗ thiếu ở phần “vì sao Elif không có mặt” (lỗi 1, 2 dưới đây).
+1. **Ai phải làm?** Elif, người vắng mặt. Mum, Dad hay Narron biết chuyện nhưng không ai là người nợ lời xin lỗi.
+2. **Ai hỏi?** Selin viết tên Elif lên thiệp rồi viết “Where were you?” (4, 8). Narron hỏi “Will you answer the question on the card when Selin comes in?” (42).
+3. **Lý do còn đứng không?** Đứng ở phần “ai nợ”: Dad và Narron đều có thể nói hộ (19, 54, 64) nhưng Elif từ chối, “This is mine to say” (65). Cả ba cùng ở một nhà vào sáng thứ Hai nên nói được ngay. Nhưng **không đứng ở phần “vì sao Elif không đến tiệc”** (lỗi 1) và phần năm ngoái có chỗ không xảy ra được (lỗi 2).
 
 ## Những lượt nói chuyện sai trái (một bức tranh)
 
-- **Mở (1):** “Today you can say where you were. Elif missed her sister Selin's birthday party last night. Selin still doesn't know where Elif was.”
-- **Vào cuộc nói (4, 6, 8, 12–13):** “I want to talk to her when she wakes up.” / “I'm sorry I missed it.” / “It says, Where were you?” / “I want her to know where I was this time.” Narron: “So where were you last night?”
-- **Câu đáp (14–16, 19):** “Last night I was not at Selin's party. I was at the bus station with Dad.” / “Dad was alone at the station, so I went there to wait with him.” / “Dad can tell Selin how long we waited.”
-- **Việc định làm (43, 45–48, 53–55, 58, 68):** “I want her to know where I was.” / “Will you answer the question on the card when Selin comes in?” / “Selin knows I wasn't at her party. She doesn't know why.” / “I'll tell her I was at the station with Dad.” / “I'll tell her I'm sorry I missed her party.” / “This is mine to say.”
-- **Nói thật (74–75):** “Selin, last night I was at the station with Dad. The bus was late… I wasn't at your party. I'm sorry.” / “Last year I wasn't with you either…”
-- **Xong việc (77, 79–81, 87):** Selin: “Now I know where you were.” / “Thanks for staying. I'm glad she heard it from me.” / “If you missed someone's party, you can tell them where you were and say you're sorry you missed it.”
+- **Mở (1):** “Elif missed her sister Selin's birthday party last night. Selin still doesn't know where Elif was.”
+- **Vào cuộc nói (4, 6, 8, 12):** “I want to talk to her when she wakes up.” / “I'm sorry I missed it.” / “It says, Where were you?” / “I want her to know where I was this time.”
+- **Câu đáp (14, 16):** “I was not at Selin's party. I was at the bus station with Dad.” / “Dad was alone at the station, so I went there to wait with him.”
+- **Việc định làm (41, 42, 45, 50, 52, 65):** “I want her to know where I was.” / “Selin knows I wasn't at her party. She doesn't know why.” / “I'll tell her I was at the station with Dad.” / “I'll tell her I'm sorry I missed her party.” / “This is mine to say.”
+- **Nói thật (70–71):** “Selin, last night I was at the station with Dad… I wasn't at your party. I'm sorry.” / “Last year I wasn't with you either.”
+- **Xong việc (72, 83):** “Now I know where you were.” / “If you missed someone's party, you can tell them where you were and say you're sorry you missed it.”
 
-Đây là một bức tranh từ đầu đến cuối. Chuyện kỳ nghỉ năm ngoái là một lần vắng khác, Elif nêu ra để xin lỗi thêm, không đổi việc chính. Việc này thắng ở chỗ ý nghĩa: Elif không chỉ báo địa điểm mà còn sửa lại cách mình đã nói với Selin lần trước.
+Đây là một bức tranh từ đầu đến cuối: Elif vắng tiệc, Elif nợ câu “ở đâu”. Chuyện kỳ nghỉ năm ngoái là một lần vắng khác Elif nêu ra để xin lỗi thêm; nó không đổi việc chính và cho tập có ý nghĩa (Elif sửa cả cách mình đã đáp Selin lần trước, 38, 47, 71). Bản tóm tắt ở dòng 1 khớp với lời nói.
 
 ## Đường đi, thời gian
 
-- **Chỗ đứng:** bàn trong bếp nhà Elif. Selin ở phòng ngủ của Elif, Dad ở phòng trước, Mum về nhà mình (3, 10, 33). Rõ.
-- **Tối Chủ nhật:** nhà Elif (“I was at home when Dad called”, 16) → bến xe (Dad một mình, 16–17) → lên xe cùng nhau (23–24) → xuống gần nhà, đi bộ, vào nhà, dừng ở cửa bếp (26). Mỗi chặng có điểm đi và điểm đến. Chặng cũ “Elif tới bến từ đâu” đã có. Bến xe giữ đúng một việc: Dad chờ, Elif đến chờ cùng.
-- **Cửa bếp ↔ bàn:** Elif ra cửa đợi (70). Selin đi qua hành lang tới cửa (52, 73), rồi đi tiếp sang bàn (76, 78). Cửa và bàn liền nhau, quan hệ nghe được.
-- **Đồng hồ:** năm ngoái đi nghỉ, năm nay đứng ở bến trong lúc tiệc diễn ra (71). Tiệc xong trước khi họ về (26). Mum dặn chờ tới sáng (29). Đúng thứ tự, nhưng thứ tự đúng không lấp được các chỗ thiếu bên dưới.
+- **Chỗ đứng sáng nay:** bàn trong bếp (3), Selin ở phòng ngủ của Elif (10), Dad ở phòng trước (31), Mum về nhà mình (10). Rõ.
+- **Tối Chủ nhật:** nhà Elif (“I was at home”, 16) → bến xe (Dad chờ một mình, Elif tới chờ cùng, 16–17) → lên xe (22) → xuống gần nhà, đi bộ, vào nhà, dừng ở cửa bếp (24). Mỗi chặng có điểm đi và điểm đến. Bến giữ đúng một việc: nơi Dad chờ xe.
+- **Cửa bếp và bàn:** tối qua cửa bếp là nơi Elif, Dad dừng và Mum đợi (24–27). Sáng nay Elif đợi ở đó (67), Selin đi hành lang tới cửa (49, 69) rồi sang bàn (73–74). Một chỗ, một việc ở mỗi lúc; quan hệ cửa–bàn nghe được. Qua.
+- **Đồng hồ:** năm ngoái đi nghỉ, tối qua ở bến lúc tiệc diễn ra, tiệc xong trước khi họ về (24), Mum dặn chờ tới sáng (27). Đúng thứ tự. Nhưng thứ tự đúng không cứu được lý do ở bến (lỗi 1) và chuyện Mum ở lỗi 2.
 
 ## So với review trước
 
-Bản này không còn gây ra các lỗi sau:
-- Chặng Elif đi tới bến chưa có điểm xuất phát (16 nay có “I was at home”).
-- “Were you in the bedroom with her?” (nay 28 hỏi “Did you go into the bedroom…”).
-- Hai lượt về chiếc ghế chưa rõ ý (nay 61–62 hỏi thẳng).
-- Câu 48 lệch đáp (nay 48 tách “Selin biết gì / chưa biết gì”).
-- Đoạn “Mum hỏi Selin” thừa ở cuối.
-- Dòng “With we, that's…” chen giữa lời kể.
-- Lời giảng “was comes before” chen vào lúc Selin ngồi buồn (nay dời xuống 82–83).
+Bản này không còn gây ra:
+- Elif tới bến chưa có chỗ xuất phát (16 nay có “I was at home… leaving for Selin's party”).
+- Mum đưa Selin sang nhà Elif không lý do (10 nay có “because Selin wanted to wait for me”).
+- Narron hỏi “What did they say?” dù đứng cạnh (nay không còn).
+- Elif không đáp Narron ở 5–8 (nay “I know.” / “And…”).
+- Dòng so Mum trôi nổi và dòng “You were with Dad at the station…” lơ lửng (đã bỏ).
+- Hai lượt xác nhận trống ở đoạn lên xe (nay gộp).
+- Câu hỏi “Did you see Selin at the end?” không có cầu nối (nay có “you were at the party”).
 
-Bản sửa mở ra các vấn đề mới hoặc chưa xử lý: lỗi 1 (câu 16 vừa thêm “at home” mà không nói vì sao ở nhà lúc có tiệc), lỗi 7 (dòng 51 là lời giảng mới chen sau lời thú nhận), và lỗi 9 (phần kết quảng bá vẫn đứng trước ý chính). Lỗi 3 (76 “What did they say?”) cũng chưa được xử lý: nó đã có từ trước, bản trước chưa nêu.
+Bản sửa mở ra hoặc để lại: lỗi 3 (lời kể lại ở 72), lỗi 7 (64 đánh mất “Now I know” của Selin), lỗi 8 (vé xe không được dùng) và lỗi 9 (ý chính vẫn nằm sau quảng bá, đã có từ trước). Lỗi 1 là phiên bản còn lại của lỗi cũ: nay có “đang đi dự tiệc” nhưng lý do ở bến vẫn mỏng. Về hai lời giảng ngữ pháp (39, 48), review trước đòi cắt/đổi; lần này không đòi cắt, xem lỗi 5–6.
 
 ## 9 lỗi cần sửa để lên 8/10
 
-Ba lỗi đầu làm gãy chuyện. Sáu lỗi sau làm cứng lời hoặc vấp nhịp.
+Ba lỗi đầu làm gãy chuyện, theo thứ tự gãy nặng trước. Sáu lỗi sau làm cứng lời hoặc vấp nhịp.
 
-### 1. Gãy — nghe không biết vì sao Elif đang ở nhà lúc đó (16)
-“I was at home when Dad called.” Tiệc ở nhà Mum, Selin đang chờ. Không câu nào nói Elif định đi, hoặc sắp đi, hay vì sao bỏ tiệc để ra bến. Người nghe có thể nghĩ Elif vốn không định đến. Lý do ở bến cũng hơi mỏng: Dad chờ một mình là chưa đủ để bỏ tiệc em gái. Thay vì thêm nhiều chuyện, cho Elif nói thẳng việc cô đang làm và vì sao Dad cần cô:
-- **Elif (16):** “I was leaving for Selin's party when Dad called. He was on his way here, but the bus was late. Dad was alone at the station and he didn't know the way, so I went there to wait with him.”
+### 1. Gãy — lý do Elif bỏ tiệc không đứng được (16, 17, 70)
+“I was at home when Dad called. I was leaving for Selin's party. He was on his way to my home, but the bus was late. Dad was alone at the station, so I went there to wait with him.” Người nghe hỏi ngay: Dad là người lớn, xe trễ thì ông ấy chờ xe; Elif có thể đi dự tiệc, Dad tự tới. “Alone” chưa đủ để một người bỏ sinh nhật em gái. Thêm nữa, Dad vừa gọi được cho Elif, tức là Elif có điện thoại, mà cả đêm không ai báo Mum hay Selin — người nghe sẽ thắc mắc điều này khi nghe 45 (“She doesn't know why”). Cho Dad một cần cụ thể, và cho một câu vì sao không báo được:
+- **Elif (16):** “I was leaving for Selin's party when Dad called. He was coming to the party too, but the bus was late and he felt sick. Dad was alone at the station, so I went there to wait with him.”
+- **Elif (17):** “We waited at the station a long time. It was dark and we were cold. My phone died, so I couldn't call Mum. I've still got Dad's ticket in my pocket.”
+- **Elif (24):** đổi “so we came inside” giữ nguyên; đã khớp vì tiệc xong thì họ về nhà Elif.
+- **Elif (70):** giữ nguyên, nay “Dad was alone when I got there” đã có lý do đứng sau nó.
 
-### 2. Gãy — Mum đưa Selin sang nhà Elif mà không có lý do (10, 26–27)
-“She brought Selin here after the party. Selin's still asleep in my bedroom.” Elif không có nhà, Mum vẫn đưa Selin ngủ trong phòng Elif, rồi đứng đợi ở cửa bếp. Người nghe phải tự đoán vì sao, và đó là chỗ trả lời cho tấm thiệp. Đưa lý do vào câu 10, cùng giọng:
-- **Elif (10):** “Mum's at her own place. She brought Selin here after the party, because Selin wanted to wait for me. Selin's still asleep in my bedroom.”
+### 2. Gãy — năm ngoái Mum đi nghỉ cùng Elif mà tiệc của Selin lại ở nhà Mum (32–35, 37)
+“No, Mum was with me. We were on holiday in a town by the sea… Selin was at her party at Mum's. My chair was empty.” Mum ở biển với Elif thì ai tổ chức tiệc ở nhà Mum? Người nghe thấy cả Mum lẫn Elif bỏ tiệc của Selin, và lời xin lỗi chỉ của Elif nghe thiếu. Bỏ Mum khỏi chuyến đi, để mọi thứ sau đó (35, 37) giữ nguyên:
+- **Elif (33):** “No, I was with friends. We were on holiday in a town by the sea. We were away from this city. We were happy there. Selin was not with us.”
+- **Narron (34):** “Selin wasn't with you. Where was she?”
 
-### 3. Gãy — Narron ở bên Elif nhưng hỏi như người không có mặt (69, 76, 78)
-Narron nói “I'll stay. I'll be quiet” (69) rồi kể cảnh thành lời dẫn truyện (73, 78). Ở 76 Narron nói “Selin's come over to the table. Dad's still at the kitchen door. What did they say?” Nếu Narron đang đứng cạnh Elif ở cửa bếp thì đã nghe hết lời Dad và Selin, không thể hỏi “What did they say?”. Rồi Elif kể lại như Narron vắng mặt. Bỏ câu hỏi, để Elif phản ứng ngay trong cảnh:
-- **Narron (76):** “Selin's come over to the table. Dad's still at the kitchen door.”
-- **Elif (77):** “Dad said, ‘The bus was late. Elif was with me at the station.’ Then Selin told me, ‘I was sad. You were not at my party. Now I know where you were.’”
+### 3. Gãy — Elif kể lại điều vừa xảy ra trước mặt Narron (72)
+“Dad said, 'The bus was late. Elif was with me at the station.' Then Selin told me, 'I was sad. You were not at my party. Now I know where you were.'” Dad và Selin đang đứng ngay đó (69, 73), Narron đứng cạnh nghe hết, mà Elif nói như đang kể chuyện đã qua. Đây là đỉnh của tập và người nghe không đặt được: lời của ai, khi nào. Narron đã dẫn cảnh bằng thì hiện tại ở 69, 73, 74; để Narron đọc lời hai người ấy cùng thì, Elif đáp lại ngay trong cảnh:
+- **Narron (72):** “Dad says, 'The bus was late. Elif was with me at the station.' Selin says, 'I was sad. You were not at my party. Now I know where you were.'”
+- **Elif (72b):** “Thank you, Dad. Thank you, Selin.”
+- 73–75 giữ nguyên.
 
-### 4. Cứng lời — Elif không đáp lại điều Narron vừa nói (5–8)
-Narron nói “I was at your mum's for Selin's party” (5), Elif đáp “Sunday was Selin's birthday” (6). Narron nói “Mum was with Selin…” (7), Elif đáp “Selin wrote the card for me” (8). Hai lượt Elif đều tự kể, không nghe được Narron. Cho Elif nhận lời trước, rồi mới nói tiếp ý của mình:
-- **Elif (6):** “I know. Sunday was Selin's birthday, and I'm sorry I missed it.”
-- **Elif (8):** “And Selin wrote this card for me. It says, Where were you?”
+### 4. Cứng lời — Narron hỏi lệch sau tấm thiệp (8–9)
+Elif: “It says, Where were you?” Narron đáp “Where is your mum this morning?” Không ai hỏi vậy sau một câu như thế; người nghe cũng không thấy Mum liên quan thiệp. Thứ cần hỏi là vì sao Selin ở đây:
+- **Narron (9):** “Selin's here, not at your mum's? Where is your mum this morning?”
+- 10 giữ nguyên.
 
-### 5. Cứng lời — lượt 44 lơ lửng, không dính với gì
-Sau lời Elif “I don't want Selin to go quiet like that again” (43), Narron nói “Last year Mum was on holiday with you. Last night she was with Selin at the party” (44). Không ai cần so Mum lúc này, và Elif không đáp. Người nghe không biết dòng này để làm gì. Bỏ 44, cho 45 nối thẳng vào 43.
+### 5. Cứng lời — “she says” nghe là Selin (39)
+Dòng 38 kết bằng “Selin stayed quiet.” Rồi 39: “For last year, she says on holiday, not in holiday or at holiday.” “She” nghe như Selin, không phải Elif; và nó cắt đúng nhịp im lặng. Giữ câu này (ở 33 vừa có “on holiday in a town by the sea”, nên “in holiday” là chỗ nghe nhầm có thật), chỉ gọi tên người:
+- **Narron (39):** “Elif says on holiday, not in holiday or at holiday.”
 
-### 6. Cứng lời — lời giảng chen ngay sau lúc Elif đang buồn (41, 51)
-- **41:** “For last year, she says on holiday, not in holiday or at holiday.” Không ai nói *in holiday* hay *at holiday* trong cảnh, nên không có nghe nhầm nào để chặn, và nó cắt đúng lúc Selin đang im lặng (40). Thay bằng một lượt thật của Narron, dùng điều Elif đã nói:
-  - **Narron (41):** “Last year you were on holiday. Last night you were at the station.”
-- **51:** “‘I wasn't with Selin’ and ‘I was not with Selin’ mean the same thing.” Câu này chen ngay sau “I was wrong” (50). Không ai nghe nhầm hai cách nói, và nó kéo người nghe ra khỏi lời thú nhận. Bỏ 51, đưa vào phần tóm tắt cuối nếu muốn giữ (82–83).
+### 6. Cứng lời — lời giảng ngay sau lời thú nhận (48)
+Elif nói “I was wrong” (47) rồi Narron đáp “'I wasn't with Selin' and 'I was not with Selin' mean the same thing.” Người ta không đáp lời thú tội bằng câu ngữ pháp. Giữ nội dung vì “was not” (14) và “wasn't” (41, 47) đều xuất hiện, chỉ mở bằng một phản ứng người:
+- **Narron (48):** “That's hard to say. And 'I wasn't with Selin' and 'I was not with Selin' mean the same thing, so say it the way that's easy.”
 
-### 7. Cứng lời — lượt 59 nhảy vào không có cầu nối, và 71 là lời nhắc lơ lửng
-- **59:** Dad vừa được nhắc ở 58, Elif bỗng hỏi “Did you see Selin at the end of the party?” Người nghe không biết vì sao lúc này Elif cần hỏi. Cho Elif nói lý do:
-  - **Elif (59):** “Narron, you were at the party. Did you see Selin at the end?”
-- **71:** Narron vừa nói “I'll be quiet” (69), Elif nói tiếp (70), rồi Narron lại nói “You were with Dad at the station while Selin was at her party.” Dòng này lặp điều Elif sắp nói, không đáp lại ai (72 lại nói chuyện khác). Bỏ 71, hoặc thay bằng “I'm here” nếu cần một nhịp chờ.
+### 7. Cứng lời — Narron nói “Now I know where you were” quá sớm (64)
+Narron đã nghe Elif nói ở bến xe từ 14, nên “Now I know” ở 64 mâu thuẫn với chính mình, và cướp mất đúng cụm đó của Selin ở 72, là bằng chứng đã nghe được.
+- **Narron (64):** “That's a lot for her to hear. Do you want me to tell her?”
 
-### 8. Vấp nhịp — kể hai lần chuyện “Dad ở một mình” và hai lượt xác nhận trống (21–24)
-16 đã nói Dad một mình ở bến, 22 lại xác nhận “Yes. I stayed with Dad until the bus came.” 23–24 hỏi “Were you on the bus with him?” / “Yes. We were on the bus together.” Hai lượt chỉ để Elif nói “yes”, không thêm sự việc. Gộp thành một lượt:
-- **Narron (21):** “Did the bus come?”
-- **Elif (22):** “Yes. We rode it together.”
+### 8. Cứng lời — vé xe đặt xuống rồi không được dùng (19, 67, 70)
+Vé hiện ra ở 17, 19 (“show Selin the ticket”), 67 (đặt cạnh thiệp), rồi 70–75 không ai chạm tới. Một vật quay lại phải có việc nghe được ở câu dùng nó. Hoặc cho Elif dùng nó, hoặc bỏ:
+- **Elif (70, cuối):** “…I wasn't at your party. I'm sorry. Here's Dad's ticket from last night.”
 
-Rồi giữ 25–26 như hiện tại.
-
-### 9. Vấp nhịp — ý chính nằm sau quảng bá (85–87)
-“That's the end of today's lesson” (85) và lời đăng ký (86) đóng bài, nhưng 87 lại mở lại ý chính: “If you missed someone's party, you can tell them where you were and say you're sorry you missed it.” Giữ nguyên câu 87, đưa lên trước câu hỏi người nghe (84). Sau câu hỏi mới đóng bài, đọc quảng bá rồi chào.
+### 9. Vấp nhịp — ý chính nằm sau lời đóng bài và quảng bá (80–83)
+Narron nói “That's the end of today's lesson” (81), đọc kêu gọi (82), rồi mới tới câu ý chính (83). Giữ nguyên câu 83, đưa lên trước câu hỏi người nghe (80); sau câu hỏi mới đóng bài, đọc quảng bá, chào:
+- Thứ tự: 78, 79, 83, 80, 81, 82, 84.
 
 ## Nghe xong nhớ gì
 
-Người nghe có thể nhắc: Selin viết “Where were you?”. Elif đáp “I was at the station with Dad” và “I wasn't at your party”. Năm ngoái “We were on holiday”. “Was Selin's hand on the card?” bắt đầu bằng *was*. Các cách dùng này đúng trong cảnh và không rộng hơn cảnh. Quy tắc nghe được vẫn đứng, nhưng hai lời giảng (41, 51) làm nó nghe như bài, chưa phải lời hai người nói. Giữ 64 (Elif cần biết Selin đã chạm thiệp chưa) và giữ 79 “Now I know where you were”: lời ấy là bằng chứng Selin đã nghe.
+Người nghe nhắc lại: “I was at the station with Dad. I wasn't at your party.” “Last year we were on holiday.” “Was Selin's hand on the card?” bắt đầu bằng *was*. Các cách dùng đều đúng trong cảnh và không rộng hơn cảnh. Điều nhớ rõ nhất là “where were you” và “I'm sorry I missed it” (83). Bản không buộc nghe một quy tắc ngữ pháp rộng hơn cảnh. Hai chỗ đáng giữ: 58–61 (ghế cạnh Selin, tay Selin trên thiệp) vì nó đáp lại 37 (“Her hand was on the chair I'd left empty”) và là câu *Was…?* mà 78–79 dựa vào; và 65 “This is mine to say” vì nó là câu trả lời cho “Who must do it”. Cắt hai chỗ đó thì tập mất lý do cho việc Elif phải tự nói.
 
-- **Ý nghĩa: 8/10.** Việc có người hỏi và người nợ; Elif sửa cả lần vắng năm ngoái.
-- **Logic: 6,5/10.** Đường đi đã rõ. Còn thiếu vì sao Elif ở nhà lúc có tiệc, vì sao Mum đưa Selin sang, và Narron vừa ở bên Elif vừa hỏi lại lời đã nghe.
-- **Hội thoại tự nhiên: 7/10.** Mở đầu Elif không đáp Narron; hai lời giảng và hai dòng lơ lửng (44, 71).
-- **Bài học đến tai: 7,5/10.** Lời dùng đúng, nhưng bị chen giảng ở chỗ cảm xúc.
-- **Nhịp: 6,5/10.** Hai lượt xác nhận trống (21–24), ý chính sau quảng bá.
+- **Ý nghĩa: 8/10.** Có người hỏi, có người nợ, Elif sửa cả lần vắng năm ngoái.
+- **Logic: 6,5/10.** Đường đi rõ. Gãy ở lý do ở bến (không ai cần Elif ở đó), Mum đi nghỉ mà tiệc ở nhà Mum, và lời kể lại ở đỉnh (72).
+- **Hội thoại tự nhiên: 7/10.** Ổn từ 4–8 trở đi. Lệch ở 9, 39, 48, 64.
+- **Bài học đến tai: 7,5/10.** Lời dùng đúng; hai ghi chú ngữ pháp nằm trên nhịp cảm xúc; ý chính nằm sau quảng bá.
+- **Nhịp: 7/10.** Không còn các lượt xác nhận trống; còn lại phần kết (80–83).
 
-**Tổng thể: 7/10.** Để lên 8, đóng lỗi 1–3 (vì sao vắng tiệc, vì sao Mum đưa Selin sang, Narron có mặt hay không), rồi gỡ các lượt cứng 4–7 và gọn nhịp ở 8–9. Sau đó không cần một lượt review khác.
+**Tổng thể: 7/10.** Để lên 8, đóng lỗi 1–3 (lý do ở bến, năm ngoái không có Mum, lời kể lại ở 72), rồi gỡ các lượt cứng 4–8 và đổi thứ tự cuối (9). Sau đó không cần một lượt review khác.
