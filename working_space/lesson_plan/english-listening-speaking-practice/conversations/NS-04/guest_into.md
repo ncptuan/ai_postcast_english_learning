@@ -10,14 +10,14 @@ Speaker key trong thoại và trong `voices.json`: **Marta**. Key mới, giá tr
 | Giới tính | nữ |
 | Quốc tịch | Polish |
 | Quê | Poland |
-| Đang ở | Bàn bếp nhà Narron, tối thứ Năm. Túi của cô trên ghế, mũ đỏ của Adam ở trong túi. Adam ở bàn bếp nhà ông. Không nói số nhà, không tên đường |
+| Đang ở | Bàn bếp nhà Narron, tối thứ Năm. Mũ đỏ của Adam ở trong túi cạnh cửa nhà cô. Adam ở bàn bếp nhà ông, hai tiếng tàu. Không nói số nhà, không tên đường |
 | Accent | Tiếng Anh giọng Ba Lan. Không dùng giọng Anh–Anh hay Anh–Mỹ làm accent của nhân vật |
 | Giọng thu | Tiếng Anh giọng Mỹ. ElevenLabs không có giọng Ba Lan, nên bản nghe là giọng Mỹ |
 | Độ tuổi | 36. Tuổi không nói trong thoại |
 | Tốc độ | Thoải mái, tự nhiên. Chậm lại ở câu mười lần, câu năm lần, câu hai hoặc ba phút, câu nửa tiếng liền, câu ba ngày liền, câu thirty-second segments, và câu a bit of a hassle |
 | Quan hệ | She lives near Narron and is here this evening, at the table in Narron's kitchen. |
 
-Câu của cô cho Adam: Dad, it's me. Sorry I missed your call. Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning. Mũ đỏ đã khô từ sáng thứ Ba, nằm trong túi. Adam đi ra ghế đá sáng thứ Tư và sáng thứ Năm, không có mũ. Tối nay cô muốn Narron nghe câu trước khi cô gọi, vì cô chưa chắc mình nói được. Khi câu thấy dễ, cô rời câu đó. Cô từ chối để Narron nói hộ, vì cô đã giặt mũ và chính cô mang sang. Túi đang trên ghế lúc hai người nói. Cô không nói sẽ để túi lại ghế tối nay. Sáng mai cô mang túi thẳng đến bàn bếp của Adam và đặt mũ vào tay ông.
+Câu của cô cho Adam: Dad, it's me. Sorry I didn't call you back. Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning. Mũ đỏ khô từ thứ Ba, sau khi ông đã ra ghế đá, nằm trong túi. Adam đi ra ghế đá sáng thứ Tư và sáng thứ Năm, không có mũ. Tối nay cô muốn Narron nghe câu trước khi cô gọi, vì cô chưa chắc mình nói được. Khi câu thấy dễ, cô rời câu đó. Cô từ chối để Narron nói hộ, vì cô đã giặt mũ và chính cô mang sang. Mai cô nghỉ nhưng đi tàu hai tiếng, không tới trước chín giờ, còn ông ra ghế đá lúc tám giờ; ông chỉ đọc tin khi đã ra ghế đá nên cô phải gọi tối nay. Sáng mai cô lấy túi ở cửa nhà mình, mang thẳng đến bàn bếp của Adam và đặt mũ vào tay ông.
 
 Một lần cô tính việc nhắc đoạn podcast là luyện cho câu mũ. Narron sửa trong chuyện. Cô không giảng quy tắc. Sau khi Narron khép chuyện, cô im và còn ngồi đến hết lời chào.
 
@@ -32,7 +32,7 @@ Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nó
 | Mũ khô trong túi, Adam chưa biết | Tiếc | `[sorry]` |
 | Bản thu chỉ câu mũ | Mềm | `[soft]` |
 | Nói câu cùng với bản thu, mười lần | Vững | `[steady]` |
-| Bản dài hai hoặc ba phút, định gọi lúc ăn sáng, không gọi | Vững | `[steady]` |
+| Bản dài hai hoặc ba phút, định gọi tối đó, không gọi | Vững | `[steady]` |
 | Một câu chưa đủ, tìm video dài | Tiếc | `[sorry]` |
 | Chỉ tới hat, a bit of a hassle | Mệt | `[tired]` |
 | Tự hỏi có phải cách này không | Không chắc | `[unsure]` |
@@ -40,7 +40,7 @@ Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nó
 | Chọn một đoạn podcast ba mươi giây và nhắc lại | Tiếc | `[sorry]` |
 | Để mũ trong túi, muốn nói đúng đoạn trước khi gọi | Tiếc | `[sorry]` |
 | Tính đoạn podcast là luyện câu mũ | Không chắc | `[unsure]` |
-| Nhận đã chuyển sang podcast | Vững | `[steady]` |
+| Nhận câu mũ không có trong podcast | Vững | `[steady]` |
 | Ảnh ông ngồi ghế đá, không mũ, sáng đó quay lại đoạn podcast | Tiếc | `[sorry]` |
 | Thấy tên ông, để máy reo | Tiếc | `[sorry]` |
 | Chưa tin mình nói được câu | Tiếc | `[sorry]` |
