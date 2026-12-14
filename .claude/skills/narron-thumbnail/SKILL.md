@@ -12,7 +12,7 @@ The consumer is Narron with the YouTube form open, and a learner on a phone who 
 ## Resolution rules
 
 - Bare paths and `{skill-root}` resolve from this skill's installed directory.
-- `{project-root}` is the `AI_voice_project` directory, the one that contains `working_space` and `skills`. It is not the git root above it.
+- `{project-root}` is the git root, the directory that contains `working_space` and `skills`.
 
 ## The pictures
 

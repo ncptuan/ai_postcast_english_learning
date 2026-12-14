@@ -1,6 +1,6 @@
 # Review thính giả — A1-05 · v3
 
-Tái kiểm theo review v2. Kịch bản đọc: `AI_voice_project/working_space/dialogue/episodes/A1-05.txt`.
+Tái kiểm theo review v2. Kịch bản đọc: `working_space/dialogue/episodes/A1-05.txt`.
 
 ---
 
