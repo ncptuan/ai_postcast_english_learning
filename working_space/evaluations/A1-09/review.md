@@ -1,108 +1,109 @@
 # A1-09 — Review từ một lần nghe
 
-Tối nay, Ewa cần **nói cho Basia biết Ewa và hai đứa trẻ đã xem phim gì hôm qua**. Cô đang chờ ở bàn bếp nhà Narron, nơi có tấm vé. Basia đã nghe chuyện Lena gãy chân; tên phim mới là điều còn thiếu. Khi có tiếng gõ, Ewa cầm vé ra cửa trước, nói tên phim ở đó rồi mời Basia tới sofa với Lena.
+Tối nay, Ewa cần **nói cho Basia biết hôm qua Ewa đã đưa Lena và Olek đi xem phim gì**. Ewa chờ ở bàn bếp nhà Narron, tấm vé nằm trên bàn, hai bé ở sofa phòng khách. Basia chỉ mới biết Lena gãy chân qua điện thoại; tên phim thì chưa. Khi có tiếng gõ, Ewa cầm vé ra cửa, nói tên phim (*Heidi*) rồi mời Basia tới sofa với Lena. Narron gọi Ewa về bàn; Ewa kể lại Basia đọc tên phim, Lena xác nhận, rồi Lena mở sách cho mẹ.
 
-1. **Ai phải làm?** Ewa. Cô đưa Lena và Olek đi xem, biết tên phim và có vé để đưa cho Basia.
-2. **Ai nhờ?** Lena nhờ Ewa nói cho mẹ biết họ đã xem phim gì. Ewa nhận lời. Narron hỏi lại kế hoạch; Narron không phải người giao việc.
-3. **Lý do có đứng vững không?** Có. Vé do Ewa mua, sách là của Lena. Cả Lena và Olek biết tên phim; Basia cũng có thể tự đọc vé. Lena bị đau chân, không ra cửa đón mẹ được, nhưng vẫn nói được từ sofa. Việc thuộc về Ewa vì Lena nhờ và Ewa đã hứa, không phải vì người khác không làm được. Tại cửa Ewa tự nói *Heidi* trước khi đưa vé; Basia đọc lại tên, Lena nghe và xác nhận từ sofa.
+1. **Ai phải làm?** Ewa: cô đưa hai bé đi, giữ vé và đã hứa với Lena.
+2. **Ai nhờ?** Lena (34, 68). Narron chỉ hỏi lại kế hoạch.
+3. **Lý do có đứng vững không?** **Chưa.** Lena nói được tên phim (đã nói hai lần ở 20), Olek cũng nói được, Basia đọc được vé (đúng là Basia tự đọc ở 70). Cả bản chưa có câu nào cho nghe vì sao Lena cần *Ewa* nói thay, và cũng không có câu nào cho biết vì sao cuộc gặp diễn ra ở nhà Narron chứ không ở nhà Basia (xem lỗi 1).
 
-## Những lượt nêu và nhắc lại điều còn thiếu
+Tôi không mở đặc tả, bài học, scenario, hồ sơ khách hay bộ quy tắc. Tôi nghe bản thoại trước, rồi mới đọc `review.md` cũ.
 
-Số dòng theo `working_space/dialogue/episodes/A1-09.txt`; dấu `[…]` lược phần không liên quan trong cùng lượt.
+## Điều cần làm, được nói lại (một hình, không lệch)
 
-- **1, lời dẫn:** Narron: “Today you say what you did yesterday, the way Ewa needs to tell Basia what film the children saw. She already told Basia that Lena broke her leg. The ticket is on my kitchen table.”
-- **8, Ewa nêu vấn đề lần đầu:** “I called from Basia's front room yesterday. That room has a television. I told her about Lena's leg, then we talked about dinner and TV. I didn't tell her what film we saw. I want to tell her here tonight.”
-- **9–10:** Narron: “Will you tell Basia what film you saw when she gets here?” Ewa: “Yes.”
-- **32–34:** Ewa: “I said, Lena fell outside the cinema and broke her leg. The doctor put a wrap on it. Then Basia asked about dinner. I said, We'll eat soon. Lena can watch TV while I make dinner. I didn't tell her what film we saw.” Narron: “Did you tell her about the film later?” Ewa: “No. Tonight Lena asked me to tell Basia what film we saw. I said I would.”
-- **40:** Ewa: “Tonight I want to tell Basia what film we saw.”
-- **52:** Ewa: “She asked, When did you arrive home? I said, At six. I told her about the doctor. I didn't tell her what film we saw.”
-- **56, 60:** Ewa: “Basia knows we got to her house at six. She doesn't know what film we saw. I'll show her the ticket when she comes. It stays on this table until she knocks.” / “No, please stay at the table. I'll take the ticket when she knocks. I promised Lena. I'll tell Basia what film we saw.”
-- **70, 72, 75, việc được làm:** Ewa: “Hi, Basia. I took Lena and Olek to see Heidi yesterday. Lena picked it because it's the story in her book. She asked me to tell you what we saw. Here's the ticket. Let's go sit with her.” / “I'm back. Basia took the ticket at the door and read the name out loud. Lena heard her from the sofa and said yes.” Narron: “You told Basia what film you saw, Ewa. She's with Lena now.”
+Số dòng theo `working_space/dialogue/episodes/A1-09.txt`.
 
-Các lượt cùng chỉ một việc. “I'll show her the ticket” (56) là cách Ewa định dùng tấm vé, không thay lời hứa nói tên: lượt 60 nói rõ cả hai, và lượt 70 thực hiện cả hai. Hai lần nhắc chuyện gãy chân là phần Basia **đã biết**, không phải một việc thứ hai để làm ở cửa.
+- **1:** Narron: “Today, Ewa needs to tell Basia what film she saw with the children. Basia already knows Lena broke her leg.”
+- **8:** Ewa: “I told her about Lena's leg, then we talked about dinner and TV. I didn't tell her what film we saw. I want to tell her here tonight.”
+- **32, 34, 40:** “I didn't tell her what film we saw.” / “Tonight Lena asked me to tell Basia what film we saw. […] I said I would.” / “Tonight I want to tell Basia what film we saw.”
+- **52, 56, 60:** “I didn't tell her what film we saw.” / “Basia doesn't know what film we saw. I'll show her the ticket when she comes.” / “I promised Lena. I'll tell Basia what film we saw.”
+- **68, 73:** Ewa: “I took Lena and Olek to see Heidi yesterday. […] She asked me to tell you what we saw. Here's the ticket.” Narron: “You told Basia what film you saw, Ewa.”
+
+Các lượt cùng một hình: Ewa, tên phim, Basia, lời hứa với Lena. Việc “show the ticket” là cách Ewa làm, không phải việc thứ hai. Phần này không vỡ. Chỗ yếu là *lý do* (lỗi 1).
 
 ## Đường đi
 
-**Tối nay, tại nhà Narron.** Trước khi có ai đi, Ewa và Narron ngồi ở bàn bếp, vé trên bàn. Hai bé đã được Ewa đưa tới và ở trên sofa phòng trước. Từ bàn nhìn thấy sofa; cửa trước ở quá sofa theo hướng nhìn đó. Sofa vừa là mốc, vừa là chỗ hai bé chờ và là đích đến của Basia **sau** khi dừng ở cửa. Đứng ở cửa đã thấy được sofa nhưng chưa đến sofa. TV ở trong phòng trước, không đánh dấu cửa. Khi nghe tiếng gõ, Ewa mới rời bàn với vé. Basia dừng ở cửa để nghe tên phim, nhận và đọc vé; Lena vẫn ở sofa và nghe được. Sau lời mời tới sofa, Narron xác nhận Basia đã ngồi với Lena rồi gọi Ewa về; Ewa báo đã về bàn. Narron không đi ra cửa.
+**Tối nay, nhà Narron.** Ewa và Narron ở bàn bếp; vé trên bàn (1, 3). “From this table I see the sofa. The front door is past the sofa.” (5) cho một trục: bàn → sofa → cửa. Hai bé ở sofa (3, 6). Narron nhìn thấy sofa từ bàn, và từ cửa Basia thấy Lena cùng chiếc băng bột (61): đó là hai chuyện mới, giữ lại. Narron định ra mở cửa, Ewa bảo ở lại bàn (59–60) vì cô muốn tự làm; Narron nhận (62). Có tiếng gõ (66), Ewa cầm vé ra cửa (67), nói tên phim ở cửa (68). Basia tới sofa; Narron gọi Ewa về (69); Ewa nói đã về (70). Mỗi chỗ có một việc: bàn là chỗ chờ, sofa là nơi hai bé và đích của Basia, cửa là nơi Ewa nói và đưa vé. Một đường, không chỗ nào hai việc trái nhau. Chỉ có một mẩu hai nơi cùng tên “living room” có TV (lỗi 6).
 
-- **1, 3–6:** Narron: “The ticket is on my kitchen table.” / “We're at the table in my kitchen. It's evening. […] Lena and Olek are on the sofa in my front room. The TV is on in there.” Ewa: “Thanks for sitting with me until Basia gets here. She'll be here after work.” Narron: “From this table I see the sofa. The front door is past the sofa.” Ewa: “I brought Lena and Olek here this evening. They're resting on your sofa.”
-- **8–9, 29–30, 36:** Ewa: “I want to tell her here tonight.” Narron: “Will you tell Basia what film you saw when she gets here?” / “Is that Lena's book on the sofa? Did you take it with you yesterday?” Ewa: “Yes, that's Lena's book.” / “It's still closed on your sofa.”
-- **55–56, 58–63:** Narron: “Basia is not at the door yet. The ticket is still on this table.” Ewa: “I'll show her the ticket when she comes. It stays on this table until she knocks.” / “She can't get up to meet Basia at the door. […] I'll meet Basia at the door. Then I'll take her to Lena.” Narron: “Do you want me to get the door?” Ewa: “No, please stay at the table. I'll take the ticket when she knocks.” Narron: “From the door, Basia can see Lena on the sofa. She can see the wrap from there too.” / “I'll stay at this table.” Ewa: “Lena's looking at the door. Olek's sitting beside her.”
-- **66–72:** Narron: “I see Lena and Olek from this table.” Ewa: “Thanks. I'll wait here until Basia knocks. The kids can stay on the sofa.” Narron: “Basia knocks.” Ewa: “I've got the ticket. I'm going to the door.” / “Here's the ticket. Let's go sit with her.” Narron: “Basia's with Lena on the sofa now. Come back and sit with me, Ewa.” Ewa: “I'm back. Basia took the ticket at the door and read the name out loud. Lena heard her from the sofa and said yes.”
-- **74–76:** Ewa: “Basia is beside Lena. […] The TV is still on. […] Basia stays by Lena.” Narron: “She's with Lena now.” Ewa: “Thank you for staying at the table. […] Tonight Lena opened it for her, and Basia stayed beside her.”
+**Hôm qua.** Nhà Basia (vé trên bàn bếp) → rạp (ngồi, rồi dừng trên bậc ngay ngoài cửa rạp, Lena ngã) → bác sĩ (Ewa bế Lena) → nhà Basia lúc sáu giờ → gọi điện từ đó (11–32, 47–48). Các chỗ bậc, phòng khám và nhà Basia đều có tên và không nơi nào làm hai việc. Cuộc gọi không diễn ra ở bậc hay ở phòng khám (26, 30, 32). Đường đi nghe được.
 
-**Hôm qua, từ nhà Basia ra rạp, qua chỗ bác sĩ, rồi về lại nhà Basia.** Vé được mua ở rạp trước đó, có ở bàn bếp nhà Basia vào buổi sáng, rồi theo Ewa ra rạp. Trong rạp, màn hình định hướng chỗ ngồi, không định vị chỗ ngã. Họ ra khỏi cửa rạp nhưng dừng ngay trên bậc bên ngoài; đó là nơi Lena ngã và Olek ở cùng bé trước khi cả ba đi khám. Điểm dừng tiếp theo là phòng khám; người bế Lena là Ewa. Họ về tới nhà Basia lúc sáu giờ; Ewa bế Lena vào, rồi gọi từ phòng trước nhà Basia. Cuộc gọi không diễn ra ở bậc rạp hay phòng khám. Không cần đoán vị trí của bậc so với cửa rạp, và cửa này không phải cửa trước nhà Narron. Hai câu dùng *home* khiến điểm đến kém rõ ngay trong câu hỏi (lỗi 1), nhưng không tạo ra một điểm đến thứ hai: Ewa đã nói họ về nhà Basia ở dòng 32 và lại gọi đúng tên nhà ở dòng 48.
-
-- **8, 11–14, 16, 18:** Ewa: “I called from Basia's front room yesterday. That room has a television.” / “Yesterday morning the ticket was on Basia's kitchen table.” Narron: “Is that the ticket for the film Lena wanted to see?” Ewa: “I bought it at the cinema and left it at Basia's house. I took it with me when we left for the film.” / “Lena read the name of the film on the ticket and asked, Can we go and see it?” / “I took Lena and Olek to see a film.” / “Lena sat on my left, and Olek sat on my right. We all sat in front of the screen.”
-- **20–22, 24–28:** Ewa: “When we left the cinema, we stopped on the step just outside the front door.” Narron: “What happened when you came out?” Ewa: “Lena fell on that step.” / “Olek held her hand. He stayed on the step with Lena.” Narron: “Olek stayed. Did you call Basia from the step?” Ewa: “I didn't call from the step. I wanted to get Lena to a doctor first.” Narron: “How did you get Lena to the doctor?” Ewa: “I carried Lena. Olek stayed with us. We went to a doctor.”
-- **30–32, 47–49, 52–53, 56:** Ewa: “Olek held it at the doctor's. I didn't call Basia from there.” Narron: “When did you call Basia?” Ewa: “I called Basia when we got back to her house. Lena sat with her leg up. […] I said, Lena fell outside the cinema and broke her leg.” Narron: “Did you go straight home after the film?” Ewa: “No. We didn't go straight home. We went to the doctor first. We got to Basia's house at six. I carried Lena inside. Olek carried the book.” Narron: “You said, We didn't go straight home and I didn't see Basia yesterday.” Ewa: “She asked, When did you arrive home? I said, At six.” Narron: “When did you arrive home?” Ewa: “Basia knows we got to her house at six.”
-
-**Hai lần Basia về nhà khác với lần tới nhà Narron.** Ở mẩu chuyện năm ngoái, Ewa đã ở nhà Basia đọc sách cho Lena, Basia về đó sau khi Ewa đọc xong: **38–40**, Ewa: “I read that book to her last year at Basia's house.” Narron: “Did Basia come home that evening?” Ewa: “She came home after I finished reading.” Còn tối hôm qua và sáng nay là **6–7**: Ewa: “Olek told me this morning that Basia got home after Lena fell asleep. Basia left for work again before Lena woke up.” Narron: “So Basia didn't get to talk to Lena at home.” Nhà Basia lúc này đã có tên, và với Basia thì *home* đúng là nhà mình.
-
-**Đồng hồ, kiểm riêng.** Năm ngoái đọc sách. Hôm qua Basia đi làm trước khi Ewa nhận lời đưa hai bé đi; xem phim xong mới ngã, đi khám, về nhà lúc sáu giờ, rồi gọi. Bữa tối và TV là dự định nói trong cuộc gọi, không phải việc đã kéo dài từ trước cuộc gọi. Basia về sau khi Lena ngủ; Ewa nói hai chị em hôm qua chỉ nói qua điện thoại, không có lượt nào cho thấy họ cùng ở nhà lúc Basia về. Sáng nay Basia rời đi trước khi Lena thức. Ewa đưa hai bé sang nhà Narron tối nay và nói Lena đã nhờ cô trong tối nay, không nói lời nhờ đến trước hay sau lúc sang nhà Narron. Basia đến sau giờ làm. Thứ tự này xảy ra được; nó không thay cho bằng chứng Ewa nhận lời và nói tên phim, cũng không thay cho đường đi ở trên.
+**Đồng hồ (kiểm riêng).** Năm ngoái đọc sách (38–40). Hôm qua Basia đi làm trước khi Ewa nhận lời (16); xem phim, ngã, đi khám, về lúc sáu giờ, gọi (32, 48, 52). Basia về sau khi Lena ngủ, đi làm lại trước khi Lena thức (6). Tối nay Ewa mang hai bé tới nhà Narron. Xảy ra được. Nhưng kiểm đồng hồ không cứu được lỗi 1 và 2.
 
 ## 8 lỗi cần sửa để lên 8
 
-Không có lỗi làm gãy lời hứa hay chặn đường đi. Hai mục đầu làm người nghe phải tự gắn lại địa điểm hoặc thời điểm; các mục sau làm cứng lời, mờ hình hoặc chậm nhịp.
+Hai lỗi đầu làm lung lay chuyện; sáu lỗi sau làm cứng lời hoặc chậm nhịp.
 
-### 1. Địa điểm bị gọi là “home” từ hai góc nhìn
-**47–49, 52–53**, trích ở phần đường đi. Narron hỏi Ewa có đi thẳng *home* không; Basia cũng hỏi Ewa *When did you arrive home?* Lời kể chỉ xác lập đó là nhà Basia và hai bé, không xác lập đó là nhà Ewa. Trong cảnh kể ba người đi cùng, *home* vẫn hiểu được, nhưng khi Narron tách câu hỏi ra làm mẫu, người học phải tự đổi góc nhìn để tìm đúng nhà. Gọi tên điểm về ngay trong câu, đồng bộ cả lượt nhắc mẫu:
+### 1. Không ai nói vì sao *Ewa* phải nói, và vì sao gặp nhau ở nhà Narron (làm yếu lý do)
+**34:** Ewa: “No. Tonight Lena asked me to tell Basia what film we saw. She wants Basia to know we saw the story from her book. I said I would.” Lena đang ở trên sofa, nói được, và sắp đưa sách cho mẹ. Người nghe hỏi ngay: sao bé không tự nói “Mum, we saw Heidi”? Mà **4, 6** cũng không cho biết vì sao Ewa đưa một em bé bó bột sang nhà người hàng xóm để chờ mẹ.
 
-- **Narron (47):** “Did you go straight back to Basia's house after the film?”
-- **Ewa (48):** “No. We didn't go straight back to Basia's house. We went to the doctor first. We got back to Basia's at six. I carried Lena inside. Olek carried the book.”
-- **Narron (49):** “Didn't is short for did not. You said, ‘We didn't go straight back to Basia's house’ and ‘I didn't see Basia yesterday.’” Giữ các cặp *didn't go / didn't went* và *didn't see / didn't saw* ở 50.
-- **Ewa (52):** “Basia asked, ‘What time did you get back to my house?’ I said, ‘At six.’ I told her about the doctor. I didn't tell her what film we saw.”
-- **Narron (53):** “‘What time did you get back to my house?’ Listen. *Did you get*, not *did you got*.”
+- **Ewa (34):** “No. Tonight Lena asked me to tell Basia what film we saw. She said, You tell Mum first. Then I'll show her my book. I said I would.” Câu này nối thẳng với việc bé đóng sách ở 36 và mở sách ở 72.
+- **Ewa (6, cuối lượt):** “I brought Lena and Olek here this evening because Basia asked me to. Your house is on her way home from work. They're resting on your sofa.”
 
-### 2. Câu hỏi về cuộc gọi đến ngay sau lời hứa tối nay
-**34–36:** Ewa: “No. Tonight Lena asked me to tell Basia what film we saw. I said I would.” Narron: “Did Lena hear that call?” Ewa: “Lena heard me talk about dinner and TV. She closed her book. It's still closed on your sofa.” Sau *tonight*, *that call* kéo người nghe trở lại hôm qua nhưng không đặt mốc cho đến câu đáp. Sửa **Narron (35):** “Could Lena hear you when you called Basia yesterday?” Giữ câu đáp: nghe đúng đoạn bữa tối và TV rồi đóng sách là việc Lena làm, không phải lời người lớn đoán hộ cảm xúc của bé.
+### 2. “Lena picked it” mâu thuẫn với chuyện vé mua trước, và một vé cho ba người
+**11–14, 68:** Ewa mua vé buổi sáng (11) rồi mới có Lena đọc tên phim trên vé và hỏi “Can we go and see it?” (14). Vậy Lena không *chọn* phim; Ewa 68 lại nói “Lena picked it because it's the story in her book.” Ba người xem mà chỉ có một vé.
 
-### 3. Câu hỏi về buổi xem phim chỉ gọi lại điều vừa kể
-**16–18:** Ewa: “I took Lena and Olek to see a film.” Narron: “Did you watch that film yesterday?” Ewa: “We watched that film yesterday. Lena sat on my left, and Olek sat on my right. We all sat in front of the screen.” Không có dấu hiệu Ewa bỏ buổi xem hay ngày xem bị nghi ngờ. Hỏi điều Narron chưa biết: cả nhóm có xem hết không. Sửa luôn hai chỗ Narron trích lại câu. Ở 42, “Watched ends in -ed” đúng về chữ viết; thêm *write* để người nghe không chờ một âm tiết *-ed* sau *watch*.
+- **Ewa (13):** “Yes. Later, I took it with me when we left for the film, and I bought two more at the cinema. I kept this one. I wanted to show Basia which film we saw.”
+- **Ewa (68):** “I took Lena and Olek to see Heidi yesterday. Lena asked to go because it's the story in her book. She asked me to tell you what we saw. Here's the ticket. Let's go sit with her.”
 
-- **Narron (17):** “Did you watch the whole film?”
-- **Ewa (18):** “Yes, we watched the whole film. Lena sat on my left, and Olek sat on my right. We all sat in front of the screen.”
-- **Narron (42):** “We watched the whole film. We write *watched* with *-ed* at the end. Listen: *watched*.”
-- **Narron (54):** “Did you watch the whole film? Listen. *Did you watch*, not *did you watched*.”
+### 3. Cuốn sách xuất hiện từ trên trời (lời cứng)
+**28–30:** Ngay sau lời bác sĩ, Narron: “Is that Lena's book on the sofa? Did you take it with you yesterday?” Ewa: “Yes, that's Lena's book. Olek held it at the doctor's. I didn't call Basia from there.” Chưa ai nhắc sách; câu hỏi không bám vào gì vừa nói. Ewa còn trả lời cả câu 26 đã xong (“I didn't call Basia from there”).
 
-### 4. Hai bé nói “That one” nhưng không nghe ra đang chỉ ai
-**20:** Ewa: “Lena pointed at one face on the screen. She said, That one. Olek said, That one. Lena held my hand.” Với tai nghe, không biết hai bé đang chọn ai hay muốn người kia nhìn gì. Không cần nói lộ tên phim. **Ewa (đầu lượt 20):** “Lena pointed at a girl on the screen. ‘Look at that girl,’ she said to Olek. Then Lena held my hand.” Nếu đã hỏi xem hết phim ở mục 3, bỏ riêng “We stayed to the end of the film” ở đây. Vẫn giữ hai bé nói lại tên phim và lượt dừng trên bậc ngoài cửa rạp; đó là hai việc mới.
+- **Narron (29):** “What did Olek do at the doctor's?”
+- **Ewa (30):** “He held Lena's book. It's there on the sofa. He wouldn't put it down.”
 
-### 5. Cú ngã vô tình thành chuyện Lena chọn Ewa thay vì mẹ
-**22–23:** Ewa: “She cried. She said, It hurts. She held her leg. She said my name. She did not say Basia's name.” Narron: “Lena called for you.” Việc bé gọi người đang ở cạnh là có lý. Câu phủ định tên mẹ tự tạo ra một sự so sánh trong lúc Basia đang đi làm; đoạn sau không có hành động nào cần sự đối lập đó. **Ewa (cuối 22):** “She cried, held her leg and called my name.” Giữ lời Narron đáp và lượt Olek nắm tay Lena trên bậc.
+Câu 31–32 giữ nguyên.
 
-### 6. Lời mở và câu xác nhận vé có chỗ nói như đọc đề
-- **1, Narron:** “Today you say what you did yesterday, the way Ewa needs to tell Basia what film the children saw.” Nối một lời mời kể chuyện với nghĩa vụ của nhân vật bằng *the way* làm câu mở khó nghe hơn bản thân việc phải làm. **Narron:** “What did you do yesterday? Today, Ewa needs to tell Basia what film she saw with the children. Basia already knows Lena broke her leg. The ticket is on my kitchen table.”
-- **12–13:** Narron: “Is that the ticket for the film Lena wanted to see?” Ewa: “Yes. This is the ticket for the film Lena wanted to see. I bought it at the cinema and left it at Basia's house. I took it with me when we left for the film.” Ewa lặp nguyên điều được hỏi rồi mới kể điều cô biết. Giữ câu hỏi; cho **Ewa** đáp: “Yes. I bought the ticket at the cinema and left it at Basia's house. I took it with me when we left for the film.” Không bỏ hành trình của vé.
+### 4. Narron trích sai lời Ewa trước khi dạy
+**41, 43:** Narron: “You said, I read that book last year. Lena fell yesterday.” Ewa chưa nói “Lena fell yesterday” (22 là “Lena fell on that step”) và đã nói “I read that book to her last year” (38). Đã bảo “You said” thì phải đúng lời.
 
-### 7. Lúc chờ cửa, nhắc lại vị trí đã biết làm mất sức tiếng gõ
-**55–56, 66–68**, dẫn ở phần đường đi. Vé trên bàn và tầm nhìn từ bàn tới sofa đều đã có ở mở đầu. Lượt 60 vẫn cần vì Ewa trả lời ai sẽ mở cửa; “I'll wait here until Basia knocks” (67) vẫn cần để không nghe Ewa rời bàn sớm. Riêng “Basia knocks” (68) giống lời chỉ dẫn sân khấu hơn phản ứng của người đang ngồi trong bếp.
+- **Narron (41):** “You said, I read that book to her last year. You said, Lena fell on that step. Both things already happened.”
+- **Narron (43):** “In I read that book to her last year, read sounds like red, not reed.”
 
-- **Narron (55):** “Basia isn't here yet.” **Ewa (56):** “Basia doesn't know what film we saw. I'll show her the ticket when she comes.” Lúc này không cần báo Basia biết mốc sáu giờ thêm một lần.
-- Gộp **Ewa (65, 67)** thành “I think so. She's got her hand on it. I'll wait here until Basia knocks.” Bỏ câu lặp tầm nhìn ở 66. Giữ việc Lena đang nhìn cửa và Olek ngồi bên bé ở 63.
-- **Narron (68):** “Oh, there's a knock at the door.” Giữ ngay sau đó **Ewa (69):** “I've got the ticket. I'm going to the door.” Giữ cả 5 và 61: một câu đặt cửa quá sofa, một câu xác nhận Basia nhìn được Lena từ cửa.
+### 5. Hai câu hỏi mà Narron đã biết đáp án
+**45–48:** Narron: “You called Basia yesterday. Did you see her?” Ewa: “I didn't see Basia yesterday. We only talked on the phone.” Narron đã nghe ở 8 và 32 rằng chỉ có cuộc gọi. Rồi 47 “Did you go straight back to Basia's house after the film?” trong khi 28 và 32 vừa kể xong chuyện đi khám rồi mới về. Hai câu này chỉ để lấy mẫu *didn't see / didn't go*.
 
-### 8. Đoạn kết có hình hay nhưng câu hỏi không theo việc vừa xảy ra
-**72–74:** Ewa: “I'm back. Basia took the ticket at the door and read the name out loud. Lena heard her from the sofa and said yes.” Narron: “Where is Lena looking now?” Ewa: “Basia is beside Lena. Lena opened the book and held it out. Basia took the book and put it on her lap. The TV is still on. Lena is looking at Basia. She is not looking at the TV. Basia has one hand on the white wrap. Olek's holding her other hand. Basia stays by Lena.” *The name* có thể suy từ vé; nói lại *Heidi* cho nghe đúng từ khiến Lena xác nhận. Narron đã nhìn được Lena từ bàn; câu hỏi hướng mắt nghe như bảo Ewa tả hình, trong khi trước tiếng gõ Narron muốn biết bé có đưa sách cho mẹ không.
+- **Narron (45):** “Did you stay at Basia's until she got home?”
+- **Ewa (46):** “No. I didn't see Basia yesterday. We only talked on the phone.”
+- **Narron (47):** “So after the film you went to the doctor, not back to Basia's house?” Giữ 48 như cũ.
 
-- **Ewa (72):** “I'm back. Basia took the ticket at the door and read ‘Heidi’ out loud. Lena heard her from the sofa and said yes.”
-- **Narron (73):** “Did Lena show Basia the book?”
-- **Ewa (74):** “Yes. Lena opened the book and held it out. Basia put the book on her lap. The TV is still on. Lena is looking at Basia. She is not looking at the TV. Basia has one hand on the white wrap. Olek's holding her other hand.” Không cần “Basia stays by Lena” ở cuối lượt: Narron đã nói Basia ở với Lena trước và sau lượt này. Giữ câu đối lập với TV vì TV đang bật và hôm qua cuộc gọi đã chuyển sang đề tài đó.
+Giữ 49–50 và 53–54 như cũ.
+
+### 6. “That room has a television” là lời để bày cảnh
+**8:** Ewa: “I called Basia from her living room yesterday. That room has a television.” Không ai nói vậy với bạn. Lại có hai phòng khách, hai TV (3: TV nhà Narron đang bật), người nghe dễ gộp chúng. Việc của cái TV nghe ra ở 32 (“Lena can watch TV while I make dinner”), không cần ở 8.
+
+- **Ewa (8):** “I called Basia from her house yesterday. I told her about Lena's leg, then we talked about dinner and TV. I didn't tell her what film we saw. I want to tell her here tonight.”
+
+### 7. Chỗ ngồi ở rạp không làm việc gì
+**18:** “Lena sat on my left, and Olek sat on my right. We all sat in front of the screen.” Đoạn sau không dùng đến trái hay phải, câu cuối chỉ lấp nhịp.
+
+- **Ewa (18):** “Yes, we watched the whole film. Lena sat next to me, and Olek sat on her other side.” Giữ nguyên 19–20 (Lena nắm tay Ewa là điều mới).
+
+### 8. “Said yes” không có câu hỏi để đáp
+**70:** Ewa: “Basia took the ticket at the door and read Heidi out loud. Lena heard her from the sofa and said yes.” Không ai hỏi Lena gì; “yes” còn nhại lại “I said yes” ở 14, 16.
+
+- **Ewa (70):** “I'm back. Basia took the ticket at the door and read Heidi out loud. Lena heard her from the sofa and said, That's the one.”
+
+## Điều giữ, và vì sao
+
+- **26** “I didn't call from the step. I wanted to get Lena to a doctor first.” Có lý do thật cho *didn't call*.
+- **38** “It's the same story as the film.” Nối cuốn sách với lời nhờ.
+- **44** “to see, not to saw.” *Saw* đã vang suốt bản; sau *took* người mới dễ nghe nhầm nên câu này chặn một nhầm lẫn có thật.
+- **61** Narron: “From the door, Basia can see Lena on the sofa.” Cho biết cách cửa và sofa nằm với nhau.
+- **74** “Last year Basia gave the book back to Lena. Tonight Lena opened it for her…” Đáp lại 40, là chỗ cao nhất; người nghe đặt được nó nhờ 38–40.
 
 ## Điểm
 
-- **Ý nghĩa — 8,5/10.** Lena không cần mẹ nghe lại chuyện gãy chân; bé muốn mẹ nghe một chuyện của mình. Đóng sách khi cuộc gọi chuyển sang ăn tối và TV, rồi tự mở sách cho mẹ, cho thấy cuộc gặp tối nay khác cuộc gọi hôm qua thế nào. Giữ “It's the same story as the film” (38): đó là câu nối việc đưa sách với lời nhờ nói tên phim.
-- **Logic — 8,5/10.** Người nhận lời cũng là người nói tên phim. Ewa có lý do đứng ra dù Lena vẫn nói được từ sofa. Bàn, sofa và cửa có vị trí và thứ tự; mốc sáu giờ xác định lúc tới nhà Basia. Phần *home* và câu hỏi quay về cuộc gọi làm người nghe vấp, nhưng không buộc ai đổi chỗ hay làm lại một việc.
-- **Lời nói tự nhiên — 7/10.** Các câu ở rạp và trước/sau tiếng gõ đôi lúc thành lời kiểm tra hoặc tả cảnh. Giữ “I didn't call from the step. I wanted to get Lena to a doctor first” (26): Ewa có một lý do thật để nói *didn't call* đúng lúc đó.
-- **Bài học đọng lại — 8/10.** Sau một lần nghe, mình nhắc được: “Ewa *took* the children to see a film; cả ba *watched* phim. Trong câu đọc sách năm ngoái, *read* nghe như *red*. Ewa nói *didn't see*, *didn't go*; Narron hỏi *did you watch?*, không nói *did you watched?*.” Các mẫu này đúng trong chuyện, không biến đuôi *-ed* thành quy tắc cho mọi động từ. Giữ đối chiếu “*to see*, not *to saw*” (44) vì *took* ngay trước đó dễ khiến người mới đổi nhầm cả động từ sau. Ở cuối, Ewa trả lời câu hỏi về chính ngày hôm qua rồi người nghe được mời kể ngày của mình; đoạn xem phim chưa tự nhiên bằng đoạn đó.
-- **Nhịp — 7/10.** Cú ngã đổi việc phải làm; tiếng gõ đổi chỗ phải đến. Phần trước tiếng gõ kéo dài vì nhắc vé và trục nhìn nhiều lần. Gọt các lượt lặp, chừa đủ câu chỉ lúc Ewa còn ở bàn và lúc cô mới đi.
+- **Ý nghĩa — 8/10.** Lena muốn mẹ nghe chuyện của bé, không phải chuyện bữa tối; sách đóng rồi sách mở tạo được ý đó. Cần lỗi 1 để lý do rõ.
+- **Logic — 6,5/10.** Đường đi tốt, hình việc nhất quán. Nhưng lý do của Ewa lung lay (lỗi 1), phim “Lena picked” không khớp với vé mua trước (lỗi 2).
+- **Lời nói tự nhiên — 6,5/10.** Sách xuất hiện giữa chừng (3), trích sai lời (4), hai câu hỏi lấy mẫu (5), “That room has a television” (6).
+- **Bài học đọng lại — 7,5/10.** Một lần nghe nhắc được: *took, watched, read (như red), to see; didn't go, didn't see; did you get, did you watch*. Tất cả nằm trong chuyện, không thành luật rộng. Hạn chế là cả cụm 41–54 nghe như Narron đứng giảng giữa chuyện; lỗi 4 và 5 sửa được một phần.
+- **Nhịp — 6,5/10.** Đoạn giữa (41–54) bị cắt thành nhiều cú “Listen.” liên tiếp; nửa đầu có vài chi tiết nằm không (18, 29–30).
 
-**Tổng thể: 7,5/10.** Câu chuyện đã khép được lời hứa và đường đi. Để lên 8, gọi đúng mốc ngay trong các câu hỏi, cho câu hỏi ở rạp có điều thật để hỏi, và gọt phần chờ để người nghe tới được khoảnh khắc Lena mở sách cho mẹ mà không phải nghe lại sơ đồ căn nhà.
+**Tổng thể: 7/10.** Hình việc và đường đi đã đứng vững. Để lên 8: cho Lena một lý do nghe được để chọn Ewa (lỗi 1), sửa chỗ Lena chọn phim (lỗi 2), và gọt bốn chỗ lời cứng (3–6) để phần dạy không nghe như bài kiểm tra.
 
 ## So với bản nhận xét trước
 
-Cả ba lỗi lớn cũ đã hết: Ewa nói *Heidi* ở cửa trước khi đưa vé; Ewa nói rõ cô chờ ở bàn đến tiếng gõ rồi mới đi; cuộc gọi lúc về nhà không còn kể bữa tối và mấy giờ TV như việc đã xong. Các lỗi cũ còn lại cũng không lặp: Olek kể cụ thể chuyện giờ giấc, Narron chỉ kết luận Basia chưa **nói chuyện** với Lena; *tell her the film* và hai lời định nghĩa chen ngang đã biến mất; câu hỏi đưa Lena đi khám đứng trước lời kể về bác sĩ, và Ewa tự nối cuốn sách với phòng khám. Không còn lượt Olek nhìn vé rồi đáp sang chuyện khác. Cuốn sách đã nằm trên đùi Basia trước khi hai tay có việc. Phần học nêu rõ câu nào là lời Ewa, gọi tên Basia trong mẫu *didn't see*, bỏ nhắc đôi các cặp sửa sai và bỏ danh sách đọc đồng thanh ở cuối.
+Bản trước chấm 7,5 và đưa 8 lỗi. Bản này không còn gây ra các lỗi đó: *home* đã thành “Basia's house” (47–53); câu 35 đã đặt mốc “when you called Basia yesterday”; câu hỏi “watch the whole film” đã đổi; “That one” đã thành “Look at that girl”; Ewa không còn nói tên Basia ở cú ngã; lời mở và câu đáp vé đã gọn; phần chờ cửa đã gộp; đoạn kết hỏi “Did Lena show Basia the book?”.
 
-Chỗ mới vấp nhẹ ở đoạn đã sửa: khi trở lại bàn, Ewa chỉ nói “the name” thay cho “the name of the film”. Không làm mất kết quả, vì *Heidi* vừa được nói ở cửa, nhưng nếu nói lại đúng cái tên Basia đọc thì nghe ra ngay điều Lena vừa xác nhận. Không có lỗi gãy chuyện mới.
+Phần sửa mở ra chỗ mới: lượt 29–30 (sách), lượt 41 (trích sai), lượt 45 (câu hỏi lấy mẫu), và lượt 70 (“said yes”). Bản trước cũng bỏ lọt lỗi 1 và 2, vì nó coi “I promised Lena” là đủ và không đối chiếu “Lena picked it” với thứ tự mua vé.
 
-Bản nhận xét chỉ dựa trên bản thoại; không đối chiếu đặc tả, bài học, scenario, hồ sơ khách hay bộ quy tắc.
+Bản nhận xét chỉ dựa trên bản thoại.

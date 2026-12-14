@@ -14,14 +14,14 @@ Speaker key trong thoại và trong `voices.json`: **Marta**. Key mới, giá tr
 | Accent | Tiếng Anh giọng Ba Lan. Không dùng giọng Anh–Anh hay Anh–Mỹ làm accent của nhân vật |
 | Giọng thu | Tiếng Anh giọng Mỹ. ElevenLabs không có giọng Ba Lan, nên bản nghe là giọng Mỹ |
 | Độ tuổi | 36. Tuổi không nói trong thoại |
-| Tốc độ | Thoải mái, tự nhiên. Chậm lại ở câu mười lần, câu năm lần, câu hai hoặc ba phút, câu nửa tiếng liền, câu ba ngày liền, câu thirty-second segments, câu mười hoặc mười lăm phút, và câu a bit of a hassle |
+| Tốc độ | Thoải mái, tự nhiên. Chậm lại ở câu mười lần, câu năm lần, câu hai hoặc ba phút, câu nửa tiếng liền, câu ba ngày liền, câu thirty-second segments, và câu a bit of a hassle |
 | Quan hệ | She lives near Narron and is here this evening, at the table in Narron's kitchen. |
 
-Câu của cô cho Adam: Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning. Mũ đỏ đã khô từ sáng thứ Ba, nằm trong túi. Adam đi ra ghế đá sáng thứ Tư và sáng thứ Năm, không có mũ. Tối nay cô muốn Narron nghe câu trước khi cô gọi, vì cô chưa chắc mình nói được. Khi câu thấy dễ, cô rời câu đó. Cô từ chối để Narron nói hộ, vì cô đã giặt mũ và chính cô mang sang. Túi ở lại ghế nhà Narron tối nay, cô tự nói sau cuộc gọi. Sáng mai cô lấy túi tại đó và mang mũ đến bàn bếp của Adam.
+Câu của cô cho Adam: Dad, it's me. Sorry I missed your call. Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning. Mũ đỏ đã khô từ sáng thứ Ba, nằm trong túi. Adam đi ra ghế đá sáng thứ Tư và sáng thứ Năm, không có mũ. Tối nay cô muốn Narron nghe câu trước khi cô gọi, vì cô chưa chắc mình nói được. Khi câu thấy dễ, cô rời câu đó. Cô từ chối để Narron nói hộ, vì cô đã giặt mũ và chính cô mang sang. Túi đang trên ghế lúc hai người nói. Cô không nói sẽ để túi lại ghế tối nay. Sáng mai cô mang túi thẳng đến bàn bếp của Adam và đặt mũ vào tay ông.
 
 Một lần cô tính việc nhắc đoạn podcast là luyện cho câu mũ. Narron sửa trong chuyện. Cô không giảng quy tắc. Sau khi Narron khép chuyện, cô im và còn ngồi đến hết lời chào.
 
-Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nói như một người vừa thấy phiền, không biến thành lệnh. Câu `For a minute I counted repeating the podcast segment as practice for the hat sentence` nói không chắc, rồi nhận lại.
+Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nói như một người vừa thấy phiền, không biến thành lệnh. Câu `For a minute I thought that counted as practice for the hat sentence` nói không chắc, rồi nhận lại.
 
 ## Cảm xúc
 
@@ -32,15 +32,15 @@ Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nó
 | Mũ khô trong túi, Adam chưa biết | Tiếc | `[sorry]` |
 | Bản thu chỉ câu mũ | Mềm | `[soft]` |
 | Nói câu cùng với bản thu, mười lần | Vững | `[steady]` |
-| Message hai hoặc ba phút, không gửi | Vững | `[steady]` |
-| Muốn cả đoạn đi bộ, video mười hoặc mười lăm phút | Tiếc | `[sorry]` |
+| Bản dài hai hoặc ba phút, định gọi lúc ăn sáng, không gọi | Vững | `[steady]` |
+| Một câu chưa đủ, tìm video dài | Tiếc | `[sorry]` |
 | Chỉ tới hat, a bit of a hassle | Mệt | `[tired]` |
 | Tự hỏi có phải cách này không | Không chắc | `[unsure]` |
 | Nói Soon, không gọi | Tiếc | `[sorry]` |
 | Chọn một đoạn podcast ba mươi giây và nhắc lại | Tiếc | `[sorry]` |
 | Để mũ trong túi, muốn nói đúng đoạn trước khi gọi | Tiếc | `[sorry]` |
 | Tính đoạn podcast là luyện câu mũ | Không chắc | `[unsure]` |
-| Nhận mười lần ở lại sáng thứ Ba | Vững | `[steady]` |
+| Nhận đã chuyển sang podcast | Vững | `[steady]` |
 | Ảnh ông ngồi ghế đá, không mũ, sáng đó quay lại đoạn podcast | Tiếc | `[sorry]` |
 | Thấy tên ông, để máy reo | Tiếc | `[sorry]` |
 | Chưa tin mình nói được câu | Tiếc | `[sorry]` |
@@ -48,7 +48,7 @@ Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nó
 | Sợ ông không bắt được stay home | Tiếc | `[sorry]` |
 | Sáng thứ Năm, tin No hat, lần thứ hai | Tiếc | `[sorry]` |
 | Không nhắc câu mũ thêm mười lần | Vững | `[steady]` |
-| Message, năm lần | Vững | `[steady]` |
+| Bản dài, năm lần, từ đầu đến cuối | Vững | `[steady]` |
 | Nói được hat, dry, home | Vui | `[pleased]` |
 | Không gọi, cuộc gọi nhỡ còn trên máy | Tiếc | `[sorry]` |
 | Suýt để mũ trên ghế đá | Không chắc | `[unsure]` |
@@ -61,7 +61,6 @@ Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nó
 | Nếu kẹt ở stay home thì nói câu lại | Vững | `[steady]` |
 | Tự nói, không để Narron nói hộ | Vững | `[steady]` |
 | Nói câu cho Adam | Vững | `[steady]` |
-| Adam ở nhà đến khi cô tới, túi ở lại ghế | Vui | `[pleased]` |
-| Sáng mai lấy túi tại đây, đặt mũ vào tay ông | Vui | `[pleased]` |
-| Tin câu này | Mềm | `[soft]` |
+| Adam ở nhà đến khi cô tới, lần đầu nói mũ đã khô | Vui | `[pleased]` |
+| Sáng mai mang túi thẳng đến bàn bếp, đặt mũ vào tay ông | Vui | `[pleased]` |
 | Sau khi Narron khép chuyện và nói các câu | Im, còn ngồi | không nói |
