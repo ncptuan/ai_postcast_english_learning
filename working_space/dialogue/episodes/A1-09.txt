@@ -5,7 +5,7 @@ Ewa: [warmly] Hi. Thanks for sitting with me until Basia gets here. She'll be he
 Narron: [gentle] From this table I see the sofa. The front door is past the sofa.
 Ewa: [steady] Olek told me this morning that Basia got home after Lena fell asleep. Basia left for work again before Lena woke up. I brought Lena and Olek here this evening because Basia asked me to. Your house is on her way home from work. They're resting on your sofa.
 Narron: [gentle] So Basia didn't get to talk to Lena at home.
-Ewa: [steady] I called Basia from her house yesterday. I told her about Lena's leg, then we talked about dinner and the television. I didn't tell her what film we saw. I want to tell her here tonight.
+Ewa: [steady] I called Basia from Basia's house yesterday. I told her about Lena's leg, then we talked about dinner and the television. I didn't tell her what film we saw. I want to tell her here tonight.
 Narron: [gentle] Will you tell Basia what film you saw when she gets here?
 Ewa: [steady] Yes.
 Ewa: [steady] I bought the ticket at the cinema yesterday morning. I left it on Basia's kitchen table.
@@ -15,7 +15,7 @@ Ewa: [steady] Lena read the name of the film on the ticket and asked, Can we go 
 Narron: [gentle] Did Basia leave before you said yes?
 Ewa: [steady] Yes. I said yes after she left. I took Lena and Olek to see a film.
 Narron: [steady] Did you watch the whole film?
-Ewa: [steady] Yes, we watched the whole film. Lena sat next to me, and Olek sat on her other side.
+Ewa: [steady] Yes, we watched the whole film. Lena sat next to me, and Olek sat next to Lena.
 Narron: [gentle] What did Lena do during the film?
 Ewa: [steady] Lena pointed at a girl on the screen. Look at that girl, she said to Olek. Then Lena held my hand. Lena said the name of the film again. Olek said it too. When we left the cinema, we stopped on the step just outside the front door.
 Narron: [gentle] What happened when you came out?

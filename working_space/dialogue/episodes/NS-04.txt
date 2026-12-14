@@ -17,7 +17,7 @@ Narron: [curious] Did the video help you say the hat sentence?
 Marta: [tired] No. When I let the video play, I could only catch a few sentences. So I paused after each sentence and repeated what I heard. It was a bit of a hassle. When I tried the hat sentence, I got as far as the word hat. I couldn't say stay home.
 Marta: [unsure] I asked myself, is that how this works? Stop the video after every sentence and repeat?
 Narron: [steady] You don't have to pause after every sentence.
-Marta: [sorry] I told myself I'd call soon, but I didn't. The longer version stayed on my phone. The hat stayed in the bag by the door.
+Marta: [sorry] The longer version stayed on my phone. The hat stayed in the bag by the door.
 Marta: [sorry] Tuesday night I still didn't call. I picked a thirty-second segment of a podcast and repeated it for a long time.
 Narron: [curious] Was the hat sentence in that segment?
 Marta: [sorry] No. The hat sentence wasn't in the podcast segment. Someone in the comments said they worked on one segment for ten days until it was perfect.
@@ -40,7 +40,7 @@ Marta: [tired] No. I still hadn't called Dad back. I spent half an hour straight
 Narron: [soft] So you still couldn't say the whole sentence?
 Marta: [sorry] No. Adam was home, but I was scared he wouldn't catch stay home and would go out before I got there.
 Narron: [soft] But he didn't hear you get it wrong. He didn't hear from you at all.
-Marta: [sorry] Right. I told myself I'd call when I could say it properly.
+Marta: [sorry] Right.
 Narron: [curious] What happened the next morning, on Thursday?
 Marta: [sorry] He went to the bench before I was up. Then he texted, No hat. That was the second morning. The hat was still in the bag by my door.
 Narron: [soft] Two mornings. The photo, then that text.
@@ -72,7 +72,8 @@ Narron: [gentle] Want me to tell him the hat is dry?
 Marta: [steady] Thanks, but I'll tell him. I washed his hat, and I'm the one bringing it over.
 Narron: [warmly] He's at his kitchen table now. You can call him from here.
 Marta: [steady] Okay. I'm calling Dad now.
-Marta: [steady] Dad, it's me. Sorry I missed your call. Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning.
+Marta: [sorry] Dad, it's me. Sorry I missed your call.
+Marta: [steady] Your hat is dry, so please stay home till I get there. I'll bring the red hat to you in the kitchen tomorrow morning.
 Narron: [curious] What did he say?
 Marta: [pleased] He said, I'll stay home till you get here. That's the first time I've told him the hat is dry.
 Narron: [pleased] He's staying home.

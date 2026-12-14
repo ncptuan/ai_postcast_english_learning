@@ -13,7 +13,7 @@ Elif: [serious] I think so. I was on holiday on her birthday last year. Selin to
 Narron: [gentle] So where were you last night?
 Elif: [steady] Last night I was not at Selin's party. I was at the bus station with Dad.
 Narron: [gentle] Why the station, on Selin's birthday?
-Elif: [steady] I was at home when Dad called. I was leaving for Selin's party. He was on his way here, but the bus was late. Dad was alone at the station, so I went there to wait with him.
+Elif: [steady] I was at home when Dad called. I was leaving for Selin's party. He was on his way to my home, but the bus was late. Dad was alone at the station, so I went there to wait with him.
 Elif: [steady] We waited at the station a long time. It was dark and we were cold. I've still got Dad's ticket in my pocket.
 Narron: [gentle] Do you want to show Selin the ticket?
 Elif: [steady] Yes. This is Dad's ticket from last night. Dad can tell Selin how long we waited.
@@ -21,7 +21,7 @@ Elif: [sad] Dad was so tired he closed his eyes for a while. He didn't say much.
 Narron: [gentle] Did the bus come?
 Elif: [sad] Yes. We were on the bus together.
 Narron: [gentle] Where did you get off?
-Elif: [steady] We got off near my home and walked the rest of the way. We came inside and stopped at the kitchen door. The party at Mum's was over by then.
+Elif: [steady] We got off near my home and walked the rest of the way. The party at Mum's was over, so we came inside and stopped at the kitchen door.
 Elif: [steady] Mum was waiting by the kitchen door with the blue card in her hand. Selin was asleep in my bedroom.
 Narron: [gentle] Did you go into the bedroom to see Selin?
 Elif: [steady] No. Dad and I stayed at the kitchen door. Mum said, Let her sleep. You can talk in the morning.
@@ -66,11 +66,11 @@ Elif: [serious] No. Stay with me. Don't say it for me. This is mine to say.
 Narron: [steady] I'll stay. I'll be quiet.
 Elif: [steady] I'll put the card back on the table, with Dad's ticket next to it. Then I'll wait by the kitchen door.
 Elif: [steady] I can hear Selin in the bedroom. She's awake.
-Narron: [gentle] Dad comes out of the front room and follows Selin down the hall. Selin stops in front of Elif at the kitchen door.
+Narron: [gentle] Dad comes out of the front room, follows Selin down the hall, and stops beside Elif at the kitchen door. Selin stops in front of Elif.
 Elif: [serious] Selin, last night I was at the station with Dad. The bus was late. Dad was alone when I got there, so I stayed with him. I wasn't at your party. I'm sorry.
 Elif: [sad] Last year I wasn't with you either. When I got back, all I talked about was the holiday. I'm sorry.
-Narron: [gentle] Selin's come over to the table. Dad's still at the kitchen door.
 Elif: [relieved] Dad said, 'The bus was late. Elif was with me at the station.' Then Selin told me, 'I was sad. You were not at my party. Now I know where you were.'
+Narron: [gentle] Selin's come over to the table. Dad's still at the kitchen door.
 Narron: [warmly] Selin sits down at the kitchen table and puts her hand on the blue card.
 Elif: [soft] Last year she was quiet. This morning she is talking to me.
 Narron: [warmly] I'm glad you got to tell Selin yourself.

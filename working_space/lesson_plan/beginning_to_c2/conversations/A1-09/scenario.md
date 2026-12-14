@@ -17,7 +17,7 @@ Khách mới. Không dùng quán của Emilia, bếp của Mateo, bàn cửa s�
 | Chỗ ngồi | Bàn trong bếp nhà Narron, buổi tối. Sofa ở phòng khách, TV đang mở trong đó. *Lena and Olek are on the sofa in my living room.* Cửa trước ở phía sau sofa. Từ bàn nhìn thấy sofa. Lena và Olek ở sofa. Basia là chị của Ewa, mẹ của hai đứa. Basia chưa tới, rồi gõ cửa. Không số nhà, không tên đường, không tên chỗ làm. Không nói tên phim trước lúc Ewa ra cửa |
 | Mở | Câu đầu, `[clear]`: What did you do yesterday? Today, Ewa needs to tell Basia what film she saw with the children. Basia already knows Lena broke her leg. Vé nằm trên bàn bếp này. Rồi một câu chào kênh. Rồi Ewa là ai, quan hệ một câu, Basia là chị, Lena và Olek là con Basia, bàn bếp, buổi tối, sofa, TV đang mở. Ewa chào và cảm ơn vì Narron ngồi cùng đến khi Basia tới. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1409 từ. Nói rõ, khoảng 8,8 phút. Dưới khung thường 12–15 phút. Không thêm một chuyện khác để đủ phút.
+Lời thoại 1408 từ. Nói rõ, khoảng 8,8 phút. Dưới khung thường 12–15 phút. Không thêm một chuyện khác để đủ phút.
 
 `[clear]` đúng 4 lần: câu mở; *read* của năm ngoái nghe như *red*, không như *reed*; *didn't went* sai, *didn't go* đúng; *Did you watched* sai, *Did you watch* đúng. Lời kết không dùng `[clear]`. Narron có một lần `[soft]`, lúc ông ở lại bàn.
 
@@ -29,11 +29,11 @@ Một việc: hôm qua Ewa đã báo Basia chuyện Lena ngã và gãy chân, nh
 
 Sáng nay Olek kể cho Ewa: Basia về sau khi Lena đã ngủ, rồi đi làm lại trước khi Lena thức. Tối nay Ewa đưa hai đứa tới đây vì Basia nhờ. Nhà Narron nằm trên đường Basia về từ chỗ làm. *I brought Lena and Olek here this evening because Basia asked me to. Your house is on her way home from work. They're resting on your sofa.* Basia tới sau giờ làm. Basia chưa gặp Lena từ lúc Lena ngã.
 
-Hôm qua Ewa gọi Basia từ nhà Basia. *I called Basia from her house yesterday.* Cô nói chuyện chân Lena, rồi nói bữa tối và television. *I told her about Lena's leg, then we talked about dinner and the television.* Cô không nói phim nào. Cô muốn nói điều đó ở bếp này, tối nay. Không có phòng khách thứ hai.
+Hôm qua Ewa gọi Basia từ nhà Basia. *I called Basia from Basia's house yesterday.* Cô nói chuyện chân Lena, rồi nói bữa tối và television. *I told her about Lena's leg, then we talked about dinner and the television.* Cô không nói phim nào. Cô muốn nói điều đó ở bếp này, tối nay. Không có phòng khách thứ hai.
 
 Sáng hôm qua Ewa mua vé ở cinema và để trên bàn bếp nhà Basia. *I bought the ticket at the cinema yesterday morning. I left it on Basia's kitchen table.* Narron hỏi đó có phải vé phim Lena muốn xem. Ewa nói yes. Sau đó cô cầm vé theo khi đưa các bé đi xem, và mua thêm hai vé ở cinema. Cô giữ vé này. Cô muốn cho Basia thấy các bé đã xem phim nào. *Later, I took it with me when we left for the film, and I bought two more at the cinema. I kept this one. I wanted to show Basia which film we saw.* Cinema là nơi, không phải từ thứ tư của tập, không gloss. *Film* vẫn là thứ họ xem. Lena đọc tên phim trên vé và hỏi có được đi xem không. Ewa nhận. Olek nghe. Basia đi làm trước câu nhận đó. Ewa nói yes sau khi Basia đã ra khỏi nhà. Ewa đưa Lena và Olek đi xem phim. Không có người lớn thứ hai. Không nói *we took the children*.
 
-Họ xem hết phim. Lena ngồi cạnh Ewa, Olek ngồi bên kia của Lena. *Lena sat next to me, and Olek sat on her other side.* Lena chỉ một cô bé trên màn hình và nói với Olek, Look at that girl. Lena nắm tay Ewa. Cả hai nói lại tên phim. Ra khỏi cinema, họ dừng ở bậc ngay ngoài cửa trước. Lena ngã ở bậc đó. *She fell and broke her leg.* Cô khóc, giữ chân và gọi tên Ewa.
+Họ xem hết phim. Lena ngồi cạnh Ewa, Olek ngồi cạnh Lena. *Lena sat next to me, and Olek sat next to Lena.* Lena chỉ một cô bé trên màn hình và nói với Olek, Look at that girl. Lena nắm tay Ewa. Cả hai nói lại tên phim. Ra khỏi cinema, họ dừng ở bậc ngay ngoài cửa trước. Lena ngã ở bậc đó. *She fell and broke her leg.* Cô khóc, giữ chân và gọi tên Ewa.
 
 Olek giữ tay cô, ở lại trên bậc. Ewa không gọi từ bậc. Cô muốn đưa Lena tới bác sĩ trước. Cô bế Lena. Olek đi cùng. *We went to a doctor.* Bác sĩ bó bột trắng cứng lên chân Lena. *He put a hard white cast on her leg.* Bác sĩ hỏi mẹ Lena. Ewa nói Basia đang đi làm. Bác sĩ bảo giữ bó bột, để Lena nghỉ, không cho bé đi trên chân đó. *Keep the cast on.* Không dùng *was*.
 
