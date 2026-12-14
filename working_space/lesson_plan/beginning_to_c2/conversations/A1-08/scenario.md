@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-08.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn trong bếp nhà Elif, sáng thứ Hai. Cửa bếp mở ra hành lang trong nhà: tối qua Elif và bố vào nhà rồi dừng ở cửa đó; sáng nay Selin đi từ phòng ngủ qua hành lang tới cửa, Elif đợi ở đó, rồi Selin tới ghế. Bố ở phòng trước, rồi theo Selin ra hành lang và dừng ở cửa. Mẹ ở nhà mẹ. Không số nhà, không tên đường, không tên bến |
 | Mở | Câu đầu, `[clear]`, là việc người nghe nói được hôm nay: nói mình đã ở đâu, như Elif cần nói với em. Tiệc là tối qua. Em vẫn chưa biết. Rồi một câu chào kênh. Rồi Elif là ai, quan hệ một câu, bàn bếp nhà cô, sáng thứ Hai, Selin ở phòng ngủ. Elif: Hi. Thanks for coming over. Khoảng nửa phút. Không giảng trong mở đầu |
 
-Lời thoại 1243 từ. Nói rõ, khoảng 8 phút.
+Lời thoại 1208 từ. Nói rõ, khoảng 7,5 phút.
 
 `[clear]` đúng 4 lần: câu mở; một câu chốt năm ngoái nói `on holiday`, không `in holiday` hay `at holiday`; một câu chốt `'I wasn't with Selin' and 'I was not with Selin' mean the same thing.`; một câu chốt `You started with was.`, sau khi hai chị em đã nói xong và trước câu hỏi người nghe. Câu dẫn trước đó không gắn `[clear]`: `To check if Selin's hand was on the card, you asked, 'Was Selin's hand on the card?'` Lời kết không dùng `[clear]`. Elif có một lần `[quiet]`, lúc nhận câu năm ngoái là câu sai về đời, không phải câu sai ngữ pháp. Một lần `[soft]`, sau khi tay em đã trên thẻ, lúc năm ngoái em im và sáng nay em đang nói.
 
@@ -23,25 +23,25 @@ Ba lần dừng là ba phần của trục: câu khẳng định (`was` / `were`
 
 ## Chuyện
 
-Một việc: Selin chưa biết Elif ở đâu tối qua, và vẫn sợ cô lại đi holiday như năm ngoái. Sáng thứ Hai, bàn bếp nhà Elif. Elif chỉ thẻ xanh trên bàn. Selin viết tên cô lên đó. Selin viết thẻ cho Elif. Thẻ nói `Where were you?` Selin ngủ ở phòng ngủ nhà cô. Mẹ đưa em sang sau tiệc. Bố ngủ ở phòng trước. Mẹ đã về nhà mẹ.
+Một việc: Selin chưa biết Elif ở đâu tối qua, và vẫn sợ cô lại đi holiday như năm ngoái. Sáng thứ Hai, bàn bếp nhà Elif. Elif chỉ thẻ xanh trên bàn. Selin viết tên cô lên đó. Selin viết thẻ cho Elif. Thẻ nói `Where were you?` Selin ngủ ở phòng ngủ nhà cô. Mẹ đưa em sang sau tiệc, vì Selin muốn đợi Elif. Bố ngủ ở phòng trước. Mẹ đã về nhà mẹ.
 
-Narron nói trước rằng tối qua ông ở nhà mẹ, dự tiệc của Selin. Elif nói Chủ nhật là sinh nhật Selin, và cô xin lỗi vì đã vắng. Narron kể mẹ ở với Selin, bạn em ở bàn. Câu Elif cần nói là cho Selin, không cho cả bàn. Không hỏi `When was her party?` hay `Who was there?`: ông đã có mặt.
+Narron nói trước rằng tối qua ông ở nhà mẹ, dự tiệc của Selin. Elif nhận lời ông: `I know. Sunday was Selin's birthday, and I'm sorry I missed it.` Narron kể mẹ ở với Selin, bạn em ở bàn. Elif nối: `And Selin wrote this card for me. It says, Where were you?` Câu Elif cần nói là cho Selin, không cho cả bàn. Không hỏi `When was her party?` hay `Who was there?`: ông đã có mặt.
 
 Elif nghĩ Selin lo cô lại đi. Năm ngoái đúng sinh nhật, cô đi holiday. Selin đã nói `Your chair was empty.` Cô muốn em biết lần này cô ở đâu. Không nhét định nghĩa holiday vào giữa lời em. Phần kể sau mới ra thị trấn bên biển. Hai người vui ở đó. Selin ở tiệc tại nhà mẹ. Khi về tới nhà mẹ, em im, tay trên chiếc ghế cô đã để trống ở đó. Cô vẫn vui vì chuyến đi. Selin thì không. Câu cô đã nói chỉ là `The holiday was great.` Selin im sau đó.
 
-Đêm qua Elif không đi holiday. Cô không ở tiệc. Cô ở bến xe buýt với bố. Cô đang ở nhà khi bố gọi. Bố đang trên đường về nhà này, xe muộn, ông một mình ở bến, nên cô đi ra bến để đợi cùng ông. Cô tới thì ông đã một mình. Cô ở với ông đến khi xe đến. Trời tối, hai người lạnh, đợi lâu. Vé của bố còn trong túi cô. Đây là vé của bố từ tối qua. Bố là người nói với Selin họ đã đợi bao lâu. Bố mệt đến mức nhắm mắt một lúc. Ông ít nói. Cô cũng mệt, nhưng thức. Giờ in trên vé không chứng minh xe trễ, và không đẩy đêm của cô ra sau tiệc.
+Đêm qua Elif không đi holiday. Cô không ở tiệc. Cô ở bến xe buýt với bố. Cô đang ở nhà khi bố gọi, và cô đang đi tới tiệc của Selin. Bố đang trên đường về nhà này, xe muộn, ông một mình ở bến, nên cô đi ra bến để đợi cùng ông. Trời tối, hai người lạnh, đợi lâu. Vé của bố còn trong túi cô. Đây là vé của bố từ tối qua. Bố là người nói với Selin họ đã đợi bao lâu. Bố mệt đến mức nhắm mắt một lúc. Ông ít nói. Cô cũng mệt, nhưng thức. Narron hỏi xe đã đến chưa. Elif: `Yes. We were on the bus together.` Giờ in trên vé không chứng minh xe trễ, và không đẩy đêm của cô ra sau tiệc.
 
 Hai người ở trên xe cùng nhau. Họ xuống gần nhà Elif, đi nốt đoạn còn lại, vào nhà và dừng ở cửa bếp. Lúc đó tiệc ở nhà mẹ đã xong. Mẹ đợi ở cửa bếp, thẻ xanh trong tay. Selin ngủ ở phòng ngủ. Narron: `Did you go into the bedroom to see Selin?` Elif: `No. Dad and I stayed at the kitchen door.` Mẹ nói: `Let her sleep. You can talk in the morning.` Rồi mẹ để thẻ lên bàn này và về nhà.
 
 Bố ngủ ở phòng trước: `Dad's asleep in the front room. He's still tired from the long wait for the bus.` Ông muốn việc nói là của Elif. Narron hỏi `Do you want Dad to tell Selin what happened?` Elif: `Dad wants me to tell Selin where I was. He can help if she has questions. He's still in the front room.` Ông không đua ra cửa. Ông giúp nếu Selin có câu hỏi. Elif nghe ông thức ở phòng trước. Ông vẫn ở đó cho đến khi ông ra khỏi phòng trước và theo Selin xuống hành lang. Selin dừng trước mặt Elif ở cửa bếp, rồi ông ở lại cửa. Với Narron, cô nói cô sẽ kể bến xe trước, rồi xin lỗi vì đã vắng tiệc. Không kể lại kỳ nghỉ ở lượt này. Không có `We were happy there` chen lúc đang nói về bến. Câu đó chỉ ở đoạn năm ngoái, cùng lượt với thị trấn bên biển.
 
-Elif hỏi Narron có thấy Selin lúc cuối tiệc không. Ông ở đó đến cuối. Elif chưa thấy hai ghế. Cô hỏi `Was my chair next to Selin's?` Narron: `Yes. Your chair was right next to Selin's. The blue card was on your chair.` Rồi cô hỏi tay Selin có trên thẻ không. Ông nói có. Cuối buổi bạn em ra khỏi phòng, phòng tối, Selin vẫn ở ghế của em, im và buồn. Ghế đó không phải ghế bàn bếp sáng nay. Không hỏi `Where were you yesterday?`: ông đã nói từ đầu là mình ở tiệc.
+Elif nói Narron đã ở tiệc, rồi hỏi ông có thấy Selin lúc cuối không. Ông ở đó đến cuối. Elif chưa thấy hai ghế. Cô hỏi `Was my chair next to Selin's?` Narron: `Yes. Your chair was right next to Selin's. The blue card was on your chair.` Rồi cô hỏi tay Selin có trên thẻ không. Ông nói có. Cuối buổi bạn em ra khỏi phòng, phòng tối, Selin vẫn ở ghế của em, im và buồn. Ghế đó không phải ghế bàn bếp sáng nay. Không hỏi `Where were you yesterday?`: ông đã nói từ đầu là mình ở tiệc.
 
-Cô giữ thẻ bên mình lúc này, để trả lời câu trên thẻ khi Selin vào. Trước khi em ra, cô nói sẽ đặt thẻ lại lên bàn, vé của bố cạnh thẻ, rồi đợi ở cửa bếp. Narron nhắc hai nơi cùng lúc, chữ `while`: `You were with Dad at the station while Selin was at her party.` Rồi Elif nghe Selin trong phòng ngủ và báo em đã thức. Không nhắc lại cô sắp nói gì, và không nhắc lại lời hứa ở lại. Narron đề nghị nói hộ. Elif từ chối. Việc này là của cô. Em đi từ phòng ngủ qua hành lang. Selin dừng trước mặt Elif ở cửa bếp.
+Cô giữ thẻ bên mình lúc này, để trả lời câu trên thẻ khi Selin vào. Trước khi em ra, cô nói sẽ đặt thẻ lại lên bàn, vé của bố cạnh thẻ, rồi đợi ở cửa bếp. Elif nghe Selin trong phòng ngủ và báo em đã thức. Không nhắc lại cô sắp nói gì, và không nhắc lại lời hứa ở lại. Narron đề nghị nói hộ. Elif từ chối. Việc này là của cô. Em đi từ phòng ngủ qua hành lang. Selin dừng trước mặt Elif ở cửa bếp.
 
 Bố ra theo Selin xuống hành lang. Selin dừng trước mặt Elif ở cửa bếp. Elif nói: tối qua cô ở bến với bố, xe muộn, bố đã một mình lúc cô tới nên cô ở lại, cô không ở tiệc, cô xin lỗi. Rồi năm ngoái cô cũng không ở với em. Khi về, cô chỉ kể kỳ nghỉ. Cô xin lỗi.
 
-Narron: `Selin's come over to the table. Dad's still at the kitchen door. What did they say?` Elif: `Dad said, 'The bus was late. Elif was with me at the station.' Then Selin told me, 'I was sad. You were not at my party. Now I know where you were.'` Narron: `Selin sits down at the kitchen table and puts her hand on the blue card.` Năm ngoái em im. Sáng nay em đang nói với cô. Mắt bố không làm em tin. Không lấy tay trên thẻ làm lời đáp. Giữ `Now I know where you were` trong lời Selin.
+Narron: `Selin's come over to the table. Dad's still at the kitchen door.` Elif: `Dad said, 'The bus was late. Elif was with me at the station.' Then Selin told me, 'I was sad. You were not at my party. Now I know where you were.'` Narron: `Selin sits down at the kitchen table and puts her hand on the blue card.` Năm ngoái em im. Sáng nay em đang nói với cô. Mắt bố không làm em tin. Không lấy tay trên thẻ làm lời đáp. Giữ `Now I know where you were` trong lời Selin.
 
 Narron: `I'm glad you got to tell Selin yourself.` Elif cảm ơn ông đã ở lại, và mừng vì em nghe điều đó từ cô. Không hỏi giả định mẹ sẽ hỏi Selin cô đã ở đâu. Không nhắc lại bố còn đứng cửa. Không lấy tay trên thẻ làm lời đáp thứ hai.
 
@@ -59,8 +59,8 @@ Ba từ không được chèn bằng `you know`. Không nhét định nghĩa và
 
 Bốn mốc, trước lần dừng. Mỗi mốc một việc mới.
 
-1. Tiệc tối qua. Narron: `I was at your mum's for Selin's party last night.` Elif: `Sunday was Selin's birthday.` Narron: `Mum was with Selin, and Selin's friends were at the table.` Elif: `Selin wrote the card for me. It says, Where were you?` Không có `When was her party?` Không có `Who was there?` Không có `My card was on a chair there.` Cô không thấy ghế đó.
-2. Bến xe. `I was at the bus station with Dad.` `I was at home when Dad called. He was on his way here, but the bus was late. Dad was alone at the station, so I went there to wait with him.` `We waited at the station a long time. It was dark and we were cold. I've still got Dad's ticket in my pocket.` `Was Dad alone when you got to the station?` `Yes. I stayed with Dad until the bus came.` `We were on the bus together.` Không có `The bus was for this home.` Không có `He was alone until I was at the station.` Vé là của đêm qua. Bố nói với Selin họ đã đợi bao lâu. Không có giờ in trên vé làm bằng chứng xe trễ. Không hỏi một chuyến xe thứ hai.
+1. Tiệc tối qua. Narron: `I was at your mum's for Selin's party last night.` Elif: `I know. Sunday was Selin's birthday, and I'm sorry I missed it.` Narron: `Mum was with Selin, and Selin's friends were at the table.` Elif: `And Selin wrote this card for me. It says, Where were you?` Không có `When was her party?` Không có `Who was there?` Không có `My card was on a chair there.` Cô không thấy ghế đó.
+2. Bến xe. `I was at the bus station with Dad.` `I was at home when Dad called. I was leaving for Selin's party. He was on his way here, but the bus was late. Dad was alone at the station, so I went there to wait with him.` `We waited at the station a long time. It was dark and we were cold. I've still got Dad's ticket in my pocket.` `Did the bus come?` `Yes. We were on the bus together.` Không có `The bus was for this home.` Không có `He was alone until I was at the station.` Vé là của đêm qua. Bố nói với Selin họ đã đợi bao lâu. Không có giờ in trên vé làm bằng chứng xe trễ. Không hỏi một chuyến xe thứ hai.
 3. Cửa bếp, sau khi xuống xe. `Where did you get off?` `We got off near my home and walked the rest of the way. We came inside and stopped at the kitchen door. The party at Mum's was over by then.` `Mum was waiting by the kitchen door with the blue card in her hand.` `Selin was asleep in my bedroom.` `Did you go into the bedroom to see Selin?` `No. Dad and I stayed at the kitchen door.` `Mum said, Let her sleep. You can talk in the morning.` `Mum left the card on this table and went home.` Không có `Mum's home was a different door.` Không có `Then Mum was back at her home.`
 4. Năm ngoái. `Were you on holiday on your own last year?` `No, Mum was with me. We were on holiday in a town by the sea.` `We were away from this city.` `We were happy there.` `Selin was not with us.` `Selin was at her party at Mum's. My chair was empty.` `Did you see Selin at your mum's when you got back?` `Her hand was on the chair I'd left empty at Mum's.` `I was still happy about the trip.` `All I said was, The holiday was great.` `Selin stayed quiet.`
 
@@ -74,7 +74,7 @@ Quay lại: `Last year you only talked about the holiday. What do you want Selin
 
 ## Ba mốc Elif nói wasn't hoặc weren't, rồi một lần dừng
 
-1. Tối qua, câu chưa ra. `I wasn't at her party.` `I am sorry.` `I don't want Selin to go quiet like that again.` Cùng việc, chỗ của mẹ, Narron nói một lượt rồi sang câu trên thẻ: `Last year Mum was on holiday with you. Last night she was with Selin at the party.` Elif không nhắc lại. Không nói ghế trống lần này chỉ là của một mình cô, vì bố cũng không ở tiệc. Thẻ: `Will you answer the question on the card when Selin comes in?` `Yes. I'll keep the card with me for now.` Không hẹn `until then`. Cô không nói thẻ là dấu hiệu, và không nói thẻ đã ở trên ghế trước khi Narron kể.
+1. Tối qua, câu chưa ra. `I wasn't at her party.` `I am sorry.` `I don't want Selin to go quiet like that again.` Cùng việc, Narron sang câu trên thẻ. Không nói ghế trống lần này chỉ là của một mình cô, vì bố cũng không ở tiệc. Thẻ: `Will you answer the question on the card when Selin comes in?` `Yes. I'll keep the card with me for now.` Không hẹn `until then`. Cô không nói thẻ là dấu hiệu, và không nói thẻ đã ở trên ghế trước khi Narron kể.
 2. Đêm của bố. `Does Selin know Dad's bus was late?` `No. Selin knows I wasn't at her party. She doesn't know why.` Em biết cô vắng tiệc. Em chưa biết vì sao.
 3. Năm ngoái, câu không. Narron hỏi `Did you tell Selin you were sorry last year?` Elif: `No. I wasn't with Selin on her birthday, and all I talked about was the holiday. I was wrong.`
 
@@ -84,7 +84,7 @@ Câu `[clear]`: `'I wasn't with Selin' and 'I was not with Selin' mean the same 
 
 Không bịa `I weren't` hay `you wasn't`. Không dạy `I wasn't on holiday`. Câu đó không có trên trang đã mở. Cô nói holiday là năm ngoái, và đêm qua cô ở bến. Không dạy `The party wasn't very good`.
 
-Quay lại: `Selin's still in the bedroom. When she comes down the hall to the kitchen door, what do you want to say first?` Cô nói bến xe, rồi `I'll tell her I'm sorry I missed her party.` Không kể lại kỳ nghỉ ở lượt này. Không tranh với Narron về thứ tự. Không nói `We were happy there` ở đoạn này. Rồi cô hỏi Narron có thấy Selin lúc cuối tiệc không. Ông đã nói từ đầu là mình ở đó.
+Quay lại: `Selin's still in the bedroom. When she comes down the hall to the kitchen door, what do you want to say first?` Cô nói bến xe, rồi `I'll tell her I'm sorry I missed her party.` Không kể lại kỳ nghỉ ở lượt này. Không tranh với Narron về thứ tự. Không nói `We were happy there` ở đoạn này. Rồi cô nói Narron đã ở tiệc, và hỏi ông có thấy Selin lúc cuối không. Ông đã nói từ đầu là mình ở đó.
 
 `I wasn't at your party` nói với Selin ở cửa bếp, sau lần dừng, và có lời xin lỗi cho tối qua. Không mở lần dừng thứ hai.
 
@@ -92,7 +92,7 @@ Quay lại: `Selin's still in the bedroom. When she comes down the hall to the k
 
 Cô hỏi vì cô không có phòng đó. Narron có.
 
-1. `Did you see Selin at the end of the party?` `Yes. I was there until the end.` Không hỏi `Where were you yesterday?` Ông đã nói từ đầu là mình ở tiệc.
+1. `Narron, you were at the party. Did you see Selin at the end?` `Yes. I was there until the end.` Không hỏi `Where were you yesterday?` Ông đã nói từ đầu là mình ở tiệc.
 2. `Was my chair next to Selin's?` Cô chưa thấy hai ghế. `Yes. Your chair was right next to Selin's. The blue card was on your chair.` Không hỏi `Wasn't it Selin's party last night?` Cô đã biết đó là tiệc của em.
 3. `Was Selin's hand on the card?` Cô chưa thấy tay em. Câu này đứng ngay sau chi tiết hai ghế. `Yes. Her hand was on the card.` Cuối buổi bạn ra khỏi phòng, phòng tối, Selin vẫn ở ghế của em, im và buồn. Không có `her friends were out of the room.` Không có tuần trước.
 
@@ -116,7 +116,7 @@ Không hỏi lại `What do you want her to hear from you?` Elif nói ngay: `I d
 - `Yes, I was.` `No, I wasn't.` `No, they weren't.` không làm mẫu câu trả lời ngắn. Ông đáp bằng câu đủ: `Yes. I was there until the end.`
 - `I moved to Madrid when I was 15` và `I was seventeen when I met Bob` không nói. `moved` và `met` thuộc tập sau. Không suy tuổi khác. Không đọc số 15.
 - `Were you at the U2 concert?` không có buổi diễn đó.
-- `Where were you?` trong câu điện thoại bốn lần không lấy. Câu trên thẻ vẫn là `Where were you?` Narron đã nói từ đầu là mình ở tiệc, nên Elif không hỏi ông `Where were you yesterday?` Cô hỏi `Did you see Selin at the end of the party?`
+- `Where were you?` trong câu điện thoại bốn lần không lấy. Câu trên thẻ vẫn là `Where were you?` Narron đã nói từ đầu là mình ở tiệc, nên Elif không hỏi ông `Where were you yesterday?` Cô nói Narron đã ở tiệc, rồi hỏi `Did you see Selin at the end?`
 - Quà, `present`, Christmas, ngày nghỉ chính thức, `public holiday`, `the holidays`, động từ holiday, party nghĩa đảng, `going to`, quá khứ đơn dạy riêng, quá khứ tiếp diễn, `was born`, nghề, bị động: file bài để ngoài hoặc chuyện không tới.
 - `on holiday` đi trong lời giải của was/were, không thành lần dừng riêng. Câu `[clear]` của lần khẳng định chỉ bác `in holiday` và `at holiday` cho năm ngoái. Không bác `on holidays`.
 

@@ -51,7 +51,7 @@ Ba lần Narron dừng, Elif im và đợi. Không nói chen vào lời giải.
 | Năm ngoái không ở với em, câu dễ, cô sai | Khẽ | `[quiet]` |
 | Sẽ nói bến xe trước, rồi xin lỗi vì tiệc | Thẳng | `[serious]` |
 | Bố thức, còn ở phòng trước; ông không nói hộ | Vững | `[steady]` |
-| Ba câu hỏi: Did you see Selin at the end, Was my chair next to Selin's, Was Selin's hand on the card | Vững, rồi thẳng, rồi vững | `[steady]` rồi `[serious]` rồi `[steady]` |
+| Ba câu hỏi: Narron, you were at the party. Did you see Selin at the end?, Was my chair next to Selin's, Was Selin's hand on the card | Vững, rồi thẳng, rồi vững | `[steady]` rồi `[serious]` rồi `[steady]` |
 | Cùng một đêm, hai nơi; đợi cửa bếp, nói mặt đối mặt | Thẳng | `[serious]` |
 | Từ chối để Narron nói hộ | Thẳng | `[serious]` |
 | Sẽ đặt thẻ lại lên bàn, vé cạnh thẻ | Vững | `[steady]` |
