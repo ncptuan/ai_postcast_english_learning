@@ -47,7 +47,7 @@ Nếu không dừng, cô chỉ tới vài câu. Cô tới chữ hat, không nói
 
 **Đêm thứ Tư, vẫn bếp đó.** Narron hỏi cô có quay lại video dài đó không. Không. Cô vẫn chưa gọi lại bố. Nửa tiếng liền, trên câu mũ. Không phải bản dài. Không phải video. Cô mệt. Cô tới dry, nhưng không nói được chữ home. Narron hỏi vậy cô vẫn chưa nói được cả câu. Không. Adam đang ở nhà. Cô sợ ông không bắt được stay home rồi ra ngoài trước khi cô tới. Narron nói ông không nghe cô nói sai, vì ông không nghe cô gì cả. Cô nhận là ông không nghe cô gì cả.
 
-**Sáng thứ Năm.** Trước khi cô dậy, ông lại ra ghế đá. Ông nhắn No hat. Đó là buổi sáng thứ hai. Mũ vẫn trong túi cạnh cửa nhà cô. Cô không nhắc câu mũ thêm mười lần với bản thu. Cô vẫn phải gọi bố và mang mũ sang. Narron hỏi sau khi Adam về hôm thứ Năm, cô tập với cái gì.
+**Sáng thứ Năm.** Trước khi cô dậy, ông lại ra ghế đá. Ông nhắn No hat. Đó là buổi sáng thứ hai. Mũ vẫn trong túi cạnh cửa nhà cô. Cô không nhắc câu mũ thêm mười lần với bản thu. Cô vẫn phải gọi bố và mang mũ sang. Narron hỏi sau khi Adam về sáng thứ Năm, cô tập với cái gì.
 
 Cô ở lại bếp mình. Cô đi hết bản dài năm lần, từ đầu đến cuối. Với cô, cách đó hơn là luyện nửa tiếng liền. Cô nói được trọn câu mũ, tới stay home. Bản dài giúp. Đó là bản dài sáng nay, không phải đêm thứ Tư. Cô không gọi. Cuộc gọi nhỡ của ông còn trên điện thoại. Cô muốn Narron nghe câu trước khi cô trả lời ông.
 
@@ -106,7 +106,7 @@ Lần một, sau tin No hat sáng thứ Năm. Cô không đọc lại đủ mư�
 
 `I didn't repeat the hat sentence ten more times with the recording. I still had to call Dad and take him the hat.`
 
-Quay lại: `After Adam got home on Thursday, what did you practice with?` Cô nói cô ở bếp mình và đi hết bản dài năm lần, từ đầu đến cuối. Chỗ tách đoạn podcast khỏi câu mũ đứng đêm thứ Ba, không đọc lại mười lần ở đây.
+Quay lại: `After Adam got home on Thursday morning, what did you practice with?` Cô nói cô ở bếp mình và đi hết bản dài năm lần, từ đầu đến cuối. Chỗ tách đoạn podcast khỏi câu mũ đứng đêm thứ Ba, không đọc lại mười lần ở đây.
 
 Lần hai, tối nay, sau khi cô đã nói ba ngày liền. Narron hỏi có đi hết bản dài lần nữa không. Câu đang nói:
 
