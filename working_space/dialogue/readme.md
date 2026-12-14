@@ -8,7 +8,7 @@ Vào Voices trên sidebar. Mở Roger và Jack John. Voice ID nằm trong U
 
 3. Điền vào hai file
 Trong terminal:
-cd /Users/tuanngo/Documents/Work/github/ai_postcast_english_learning/AI_voice_project/working_space/dialogue
+cd /Users/tuanngo/Documents/Work/github/ai_postcast_english_learning/working_space/dialogue
 cp .env.example .env
 cp voices.example.json voices.json
 Sửa .env:

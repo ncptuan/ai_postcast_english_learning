@@ -4,7 +4,7 @@ Dành cho lần đầu làm YouTube. Làm lần lượt từ trên xuống. Mỗ
 
 Người xem gồm người Việt đang học tiếng Anh và người nước ngoài đang học tiếng Anh. Vì vậy chữ trên kênh viết bằng tiếng Anh. Viết tiếng Anh không phải luật YouTube. Đây là lựa chọn để người không đọc tiếng Việt vẫn hiểu kênh này làm gì.
 
-Báo cáo gốc, có đủ nguồn: `AI_voice_project/_bmad-output/planning-artifacts/research/market-youtube-channel-design-for-listeners-2026-11-19/research.md`
+Báo cáo gốc, có đủ nguồn: `_bmad-output/planning-artifacts/research/market-youtube-channel-design-for-listeners-2026-11-19/research.md`
 
 ## Từ bạn sẽ gặp
 

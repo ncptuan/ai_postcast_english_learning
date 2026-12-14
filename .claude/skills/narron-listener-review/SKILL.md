@@ -14,7 +14,7 @@ The consumer is Narron, deciding what to rewrite. The bar: the file opens with t
 ## Resolution rules
 
 - Bare paths and `{skill-root}` resolve from this skill's installed directory.
-- `{project-root}` → the project working directory. For Narron that directory is `AI_voice_project/`, not the git root.
+- `{project-root}` → the project working directory. For Narron that directory is the git root.
 
 ## What not to read
 

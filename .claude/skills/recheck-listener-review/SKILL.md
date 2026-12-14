@@ -15,7 +15,7 @@ The outcome is the next score file beside the review. The consumer is Narron, de
 
 ## What to read
 
-Read the review they sent and the episode they sent. Try each path as written, then the same path with a leading `AI_voice_project/` removed, then `{project-root}/` plus what remains. Use the first path that exists. If they send only the review, the episode is the file that review names, or else `{project-root}/working_space/dialogue/episodes/{ID}.txt`, where `{ID}` is the episode id in the review's folder or title.
+Read the review they sent and the episode they sent. Try each path as written, then `{project-root}/` plus what remains. Use the first path that exists. If they send only the review, the episode is the file that review names, or else `{project-root}/working_space/dialogue/episodes/{ID}.txt`, where `{ID}` is the episode id in the review's folder or title.
 
 Do not open the lesson spec, `planning.md`, anything under `working_space/rules/`, or `{project-root}/_bmad-output/specs/`. Judge a finding only by whether a listener still hits what that review named.
 

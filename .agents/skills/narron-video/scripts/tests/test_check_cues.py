@@ -13,7 +13,7 @@ SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS))
 from check_cues import flags_for  # noqa: E402
 
-CUES = Path("AI_voice_project/working_space/animation/A1-01/cues.json")
+CUES = Path("working_space/animation/A1-01/cues.json")
 SCRIPT = SCRIPTS / "check_cues.py"
 
 

@@ -12,7 +12,7 @@ The outcome is the spoken episode, plus any scenario sentence that would put an 
 ## Resolution rules
 
 - Bare paths and `{skill-root}` resolve from this skill's installed directory.
-- `{project-root}` → the project working directory. For Narron that directory is `AI_voice_project/`, not the git root.
+- `{project-root}` → the project working directory. For Narron that directory is the git root.
 
 ## Where the episode is
 
