@@ -36,7 +36,7 @@ Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nó
 | Một câu chưa đủ, tìm video dài | Tiếc | `[sorry]` |
 | Chỉ tới hat, a bit of a hassle | Mệt | `[tired]` |
 | Tự hỏi có phải cách này không | Không chắc | `[unsure]` |
-| Nói Soon, không gọi | Tiếc | `[sorry]` |
+| Bản dài còn trên điện thoại, mũ ở lại túi | Tiếc | `[sorry]` |
 | Chọn một đoạn podcast ba mươi giây và nhắc lại | Tiếc | `[sorry]` |
 | Để mũ trong túi, muốn nói đúng đoạn trước khi gọi | Tiếc | `[sorry]` |
 | Tính đoạn podcast là luyện câu mũ | Không chắc | `[unsure]` |
@@ -60,7 +60,8 @@ Không giả giọng bằng chính tả sai. Câu `It was a bit of a hassle` nó
 | Đây là câu cô sẽ nói với bố | Nhẹ | `[relieved]` |
 | Nếu kẹt ở stay home thì nói câu lại | Vững | `[steady]` |
 | Tự nói, không để Narron nói hộ | Vững | `[steady]` |
-| Nói câu cho Adam | Vững | `[steady]` |
+| Xin lỗi cuộc gọi nhỡ | Tiếc | `[sorry]` |
+| Nói câu mũ cho Adam | Vững | `[steady]` |
 | Adam ở nhà đến khi cô tới, lần đầu nói mũ đã khô | Vui | `[pleased]` |
 | Sáng mai mang túi thẳng đến bàn bếp, đặt mũ vào tay ông | Vui | `[pleased]` |
 | Sau khi Narron khép chuyện và nói các câu | Im, còn ngồi | không nói |

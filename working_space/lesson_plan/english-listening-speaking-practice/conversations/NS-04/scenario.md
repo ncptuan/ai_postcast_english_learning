@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/NS-04.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn bếp nhà Narron, tối thứ Năm. Túi của Marta trên ghế, mũ đỏ của Adam ở trong túi. Adam ở bàn bếp nhà ông. Không số nhà, không tên đường, không tên chỗ làm |
 | Mở | Câu đầu là việc người nghe làm được hôm nay: ở lại một câu ngắn khi một video dài kéo mình ra khỏi câu đó. Cùng câu đó nói việc của Marta: cô đang giữ mũ đỏ của bố, mũ đã khô, ông chưa biết, ông đã ra ghế đá không có mũ, cô cần gọi trước khi ông ra lại. Rồi chào kênh. Narron giới thiệu Marta, bàn bếp nhà Narron, túi trên ghế, Adam ở bàn bếp nhà ông. Marta chào Hi. Sáng mai ông lại ra ghế đá. Cô cần báo mũ đã khô và nhờ ông đợi ở nhà đến khi cô mang mũ sang. Cô muốn Narron nghe một lần trước khi gọi. Cô chưa chắc mình nói được câu đó. Khoảng dưới một phút |
 
-Lời thoại 1415 từ. Ở khoảng 160 từ một phút, khoảng 8,8 phút. Dưới cửa sổ thường 12–15 phút. Không thêm chuyện cho đủ phút.
+Lời thoại 1395 từ. Ở khoảng 160 từ một phút, khoảng 8,7 phút. Dưới cửa sổ thường 12–15 phút. Không thêm chuyện cho đủ phút.
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: bắt đầu một video khác nghe dễ hơn việc gọi bố. Hai buổi sáng bố ra ngoài không có mũ, và mũ ở trong túi hơn là ngoài gió, nói thành hậu quả. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
 
@@ -37,7 +37,7 @@ Marta người Ba Lan. Sống gần Narron. Tối thứ Năm ngồi ở bàn b�
 
 **Sáng thứ Ba, bếp nhà Marta.** Cô đã giặt mũ. Mũ khô, trong túi cạnh cửa, nhưng cô chưa nói với bố là mũ đã khô. Trên điện thoại cô có bản thu chỉ câu đó. Cô nghe bản thu ít nhất mười lần và nói câu cùng với bản thu. Cô tưởng đã xong. Cô còn một bản dài hai hoặc ba phút, cùng câu đó, định gọi lúc ông ăn sáng. Cô không gọi. Một câu thấy chưa đủ, nên cô tìm thêm để nói trong một video dài.
 
-Nếu không dừng, cô chỉ tới vài câu. Cô tới chữ hat, không nói được stay home. Cô dừng từng câu và nhắc lại. A bit of a hassle. Cô tự hỏi có phải cách này không. Narron nói không phải dừng sau mỗi câu. Cô tự nhủ sẽ gọi soon, nhưng không gọi. Bản dài còn trên điện thoại. Mũ ở lại túi cạnh cửa.
+Nếu không dừng, cô chỉ tới vài câu. Cô tới chữ hat, không nói được stay home. Cô dừng từng câu và nhắc lại. A bit of a hassle. Cô tự hỏi có phải cách này không. Narron nói không phải dừng sau mỗi câu. Bản dài còn trên điện thoại. Mũ ở lại túi cạnh cửa.
 
 **Đêm thứ Ba, vẫn bếp đó.** Cô vẫn không gọi. Cô chọn một đoạn podcast ba mươi giây và nhắc lại đoạn đó một lúc lâu. Câu mũ không nằm trong đoạn podcast đó. Một bình luận nói họ luyện một đoạn mười ngày đến khi thấy perfect. Cô để mũ trong túi. Cô muốn nói đúng đoạn podcast trước khi gọi bố. Ông vẫn chưa biết mũ đã khô. Narron nói cô không phải nói đúng đoạn podcast đó mới gọi Adam. Cô nhận một lúc cô tưởng việc đó tính là luyện cho câu mũ. Narron nói câu mũ không nằm trong podcast. Cô nhận: đó là trước khi cô chuyển sang podcast. Narron không đọc lại mười lần sáng thứ Ba. Một lần sửa không khép chuyện.
 
@@ -45,7 +45,7 @@ Nếu không dừng, cô chỉ tới vài câu. Cô tới chữ hat, không nói
 
 **Chiều thứ Tư, vẫn bếp cô.** Adam gọi. Cô thấy tên ông nhưng để máy reo. Cô tự nhủ sẽ gọi lại soon. Ông không gọi nữa. Narron hỏi cô có gọi lại không. Cô không tin mình nói được câu đó.
 
-**Đêm thứ Tư, vẫn bếp đó.** Narron hỏi cô có quay lại video dài đó không. Không. Cô vẫn chưa gọi lại bố. Nửa tiếng liền, trên câu mũ. Không phải bản dài. Không phải video. Cô mệt. Cô tới dry, nhưng không nói được chữ home. Narron hỏi vậy cô vẫn chưa nói được cả câu. Không. Adam đang ở nhà. Cô sợ ông không bắt được stay home rồi ra ngoài trước khi cô tới. Narron nói ông không nghe cô nói sai, vì ông không nghe cô gì cả. Cô tự nhủ sẽ gọi khi nói được cho đàng hoàng.
+**Đêm thứ Tư, vẫn bếp đó.** Narron hỏi cô có quay lại video dài đó không. Không. Cô vẫn chưa gọi lại bố. Nửa tiếng liền, trên câu mũ. Không phải bản dài. Không phải video. Cô mệt. Cô tới dry, nhưng không nói được chữ home. Narron hỏi vậy cô vẫn chưa nói được cả câu. Không. Adam đang ở nhà. Cô sợ ông không bắt được stay home rồi ra ngoài trước khi cô tới. Narron nói ông không nghe cô nói sai, vì ông không nghe cô gì cả. Cô nhận là ông không nghe cô gì cả.
 
 **Sáng thứ Năm.** Trước khi cô dậy, ông lại ra ghế đá. Ông nhắn No hat. Đó là buổi sáng thứ hai. Mũ vẫn trong túi cạnh cửa nhà cô. Cô không nhắc câu mũ thêm mười lần với bản thu. Cô vẫn phải gọi bố và mang mũ sang. Narron hỏi sau khi Adam về hôm thứ Năm, cô tập với cái gì.
 
