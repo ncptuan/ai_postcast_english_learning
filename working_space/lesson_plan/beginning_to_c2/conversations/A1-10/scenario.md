@@ -1,0 +1,144 @@
+# A1-10 — Kịch bản
+
+Lời thu: `working_space/dialogue/episodes/A1-10.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
+
+Khách mới. Không dùng quán của Emilia, bếp của Mateo, bàn cửa sổ của Yara, cửa hàng của Linnea, quầy của Noor, ghế hồ của Dalia, bếp của Elif, hay bàn bếp của Ewa.
+
+## Hàng
+
+| | |
+| --- | --- |
+| ID | A1-10 |
+| Tập | Túi xanh trong sảnh |
+| Bậc | A1 |
+| Trục | be going to cho kế hoạch đã có từ trước. Dạng là am, is hoặc are, rồi going to, rồi động từ nguyên mẫu. Không dạy gonna, không dạy dự đoán, không dạy mệnh lệnh, không dạy will |
+| Ba từ | weekend, vacation, summer |
+| Hướng | Hugo tâm sự. Anh nhờ Narron ngồi trên bậc đến khi Luz về, để anh nói đủ câu trước khi cô thấy túi. Anh không xin cách nói. Narron xin gọi Teo một câu ngắn. Hugo từ chối. Narron xin cất túi vào phòng. Hugo từ chối. Anh tự nói với Luz, rồi tự gọi Teo |
+| Chỗ ngồi | Bậc cửa trước nhà Hugo, chiều thứ Sáu, sau bốn giờ, trước năm giờ. Cửa mở. Từ bậc nhìn thấy sảnh. Hộp pizza trên bậc. Túi xanh của Luz trong sảnh, sát cửa. *We're on the front step of his house.* Luz chưa tới, rồi đi vào lối trước nhà. Teo chỉ có trên điện thoại, không có giọng. Luz không có dòng thoại (không có giọng trong `voices.json`): Hugo nhắc lại lời cô, và Narron nói hai câu về việc cô làm. Không số nhà, không tên đường, không tên chỗ làm |
+| Mở | Câu đầu, `[clear]`: Today you can say what people do, not only the city. If you say only a place, they pack a bag. Sáng nay Hugo nói London. Túi xanh của vợ anh ở trong sảnh, cô chưa về. Rồi một câu chào kênh. Rồi Hugo là ai, sống gần Narron, bậc cửa nhà anh, chiều thứ Sáu, cửa mở, hộp pizza, Luz là vợ, túi trong sảnh. Hugo chào và nói cần cô nghe hơn một chữ London trước khi cô vào nhà. Khoảng bốn mươi giây. Không giảng trong mở đầu |
+
+Lời thoại khoảng 1980 từ. Nói rõ, khoảng 12,4 phút. Trong khung thường 12–15 phút. Không cắt dưới 1920 từ.
+
+Ba người: Hugo, Luz, Teo. Ba đồ vật có việc: túi xanh (kèm áo xanh), hộp pizza, sách của Luz. Không có mẹ, bếp, súp, ghế, khăn, bánh mì, người ở chỗ làm, hay bạn của Narron.
+
+`[clear]` đúng 3 lần: câu mở; going to London chỉ là chỗ, They're going to visit London là kế hoạch; câu hỏi nên bắt đầu bằng Are. Lời kết với khán giả không dùng `[clear]`.
+
+Hai lần dừng là hai phần của trục: câu khẳng định cho kế hoạch đã có từ trước, rồi câu hỏi Are you going to. Không có lần dừng phủ định. Sửa trong chuyện là câu *going to London* và việc Hugo chỉ nói *California* năm ngoái. Chúng không thành lần dừng. Không gài thêm câu sai.
+
+## Chuyện
+
+Một việc: sáng nay Hugo nói một chỗ, London, nên Luz đặt túi xanh sát cửa, và Teo sẽ đưa tên hai người cho bạn anh ấy lúc năm giờ. Anh phải nói câu có việc, với Luz trước, rồi với Teo, trước năm giờ.
+
+Sáng, trên điện thoại với Teo. Bạn Teo có xe, còn hai chỗ trống đi London ngày mai. Teo hỏi hai người có muốn không. Hugo nói, như đang nghĩ: *going to London.* Luz ở trong sảnh, mặc áo khoác, nghe London, đặt túi xuống, đi làm, không nói một lời. Hugo còn đang nói điện thoại. Cửa đóng.
+
+Túi không phải túi mới. Mùa hè năm ngoái cô xếp nó cho một chuyến họ không đi. Áo xanh vẫn ở trên cùng. Sáng nay cô đặt lại đúng túi đó sát cửa. Hugo đoán đó là một câu hỏi: *Is this a trip?* Anh chưa trả lời.
+
+Hộp pizza là việc tối nay. Anh quyết từ thứ Tư, mua lúc trưa. *We are going to make a pizza this evening.* Chỉ hai người. Tin của Teo: *You too? My friends have two seats. They're going to visit London tomorrow. I can give them your names at five.* Bạn của Teo đi. Hugo và Luz không. Hugo bỏ *they* và *visit*, chỉ nói tên chỗ, nên Teo nghe thành một chuyến cho anh. Đó là điểm yếu của anh.
+
+Xe buýt của Luz bốn giờ bốn mươi lăm, xuống trạm cạnh cửa hàng, đi bộ về. Giờ đã sau bốn giờ. Giữa chừng Luz nhắn: xe trễ, về lúc năm giờ kém mười. Hugo không nhắn lại cô và không nhắn Teo.
+
+Narron xin gọi Teo và nói *not you*. Hugo từ chối. Một câu ngắn là một chỗ không có kế hoạch. Nếu Narron gọi, Teo nghe Narron và Luz không nghe ai. Narron hỏi năm ngoái. Narron hỏi sao không gọi Luz ở chỗ làm: giờ nghỉ trưa anh đã lỡ, sau đó máy cô nằm trong tủ đến lúc xe buýt. Anh muốn cô nghe ở bậc này, có nắng, có pizza.
+
+Năm ngoái: *We thought we'd go to France for our summer holiday.* France là một ý. Luz xếp túi. Rồi Hugo tìm khách sạn sát nước ở California và một chuyến bay rẻ. Anh nói với cô một chữ, California. Ở sân bay cô thấy trên máy anh. *My wife and I were on vacation in California.* Bốn ngày. Cô tử tế, nhưng buồn. Túi xanh ở nhà, áo vẫn trong. Anh nói California là một chỗ tốt. Cô không trả lời. Đêm cuối, nhìn mặt nước, cô nói áo xanh ở nhà. Anh nói sẽ mua áo mới. Cô nói cô không muốn áo mới, cô muốn biết kế hoạch. Anh không hiểu lúc đó. Bây giờ anh hiểu: anh đưa cô một chỗ, không phải một kế hoạch.
+
+Narron nói có thể cô muốn đi London, túi là một chữ yes. Hugo nghĩ không: cô có bài kiểm tra thứ Hai, và cô không bỏ sách. Anh nghĩ túi là một câu hỏi, nhưng anh không chắc, nên cô phải nghe anh và anh phải nghe cô.
+
+Chủ nhật tuần trước, ở nhà Teo, Luz cũng ở đó. Teo mời hai người cuối tuần sau, khi bạn anh ấy đã về từ London. Hugo nói *Next weekend we're going to see some friends.* Luz nói yes. Kế hoạch đó tốt, rồi sáng nay anh nói London đè lên.
+
+## Gloss, trong nhịp, không dừng
+
+Ba từ không giảng thành bài riêng. Nghĩa nằm ở việc tai nghe được ngay sau đó.
+
+- summer, ngay sau câu France. *Summer, you know, the hot months.* Rồi France là một ý.
+- vacation, khi Hugo nói câu California. *Vacation, you know, days when you don't go to work.* Rồi bốn ngày, khách sạn. Không giảng lại *were*. Không đổi câu này thành going to. Không nói *on holiday*.
+- weekend, do Narron nói, ngay sau khi Hugo nhắc cuối tuần này lần đầu. *This weekend is Saturday and Sunday. Weekend, you know, those two days.* Rồi tách cuối tuần này, sách của Luz, khỏi cuối tuần sau, nhà Teo. Không dạy *at the weekend* hay *on the weekend*.
+
+## Ba câu khẳng định, rồi một lần dừng
+
+Ba mốc của Hugo, trước lần dừng. Mỗi mốc một việc đã có từ trước, mỗi mốc một người nghe khác hoặc một giờ khác.
+
+1. Hộp trên bậc, quyết từ thứ Tư. *We are going to make a pizza this evening.*
+2. Tin của Teo về bạn anh ấy. *They're going to visit London tomorrow.* Không phải Hugo và Luz.
+3. Chủ nhật, ở nhà Teo. *Next weekend we're going to see some friends.* Bạn của Teo là cùng những người đó, không có nghĩa thứ hai.
+
+Narron không liệt kê cả ba. Lấy câu *Next weekend* làm ví dụ: sau going to là see, dạng am/is/are, kế hoạch đã có trước hôm nay. Một câu `[clear]`: *Going to London is only a place. They're going to visit London is a plan, because visit is what they do.* Hugo im.
+
+Quay lại: Narron hỏi về cuốn sách trên kệ cạnh túi. Việc kế là sách và bài kiểm tra.
+
+## Hai lần hỏi, rồi một lần dừng
+
+1. Tối qua, trong bếp. Hugo hỏi Luz *Are you going to study this weekend?* Cô nói, *All of it.*
+2. Trưa, Hugo viết câu đó thành tin nhắn cho cô và không gửi. Tin nhắn là một câu ngắn trong túi cô. Cô cần bậc này và mặt anh.
+
+Câu thứ ba là lúc Luz đã đứng trên bậc, sau lần dừng. Không để Hugo tập câu đó với Narron trước khi cô tới.
+
+Một câu `[clear]`: *Many people lose the first word. Say Are first, and the other person hears a question right away.* Narron không đọc thứ tự ô, không cấm *You are going to study?*. Hugo im.
+
+Quay lại: Luz chưa ở trên bậc. Hugo hỏi cô ở đây, rồi gọi Teo trước năm giờ.
+
+## Các lời từ chối của Hugo
+
+- Gọi Teo hộ: một câu ngắn là một chỗ không có kế hoạch. Hugo tự gọi, sau khi Luz nghe.
+- Cất túi vào phòng: cô đặt túi ở đó cho anh thấy. Nếu túi biến mất, cô nghĩ anh giấu, và đó là California lần nữa. Cô thấy túi, nghe anh, rồi tự chuyển túi.
+- Nhắn Luz hoặc Teo: tin nhắn là một chỗ không có giọng.
+
+## Kết
+
+Trước khi Luz tới, Hugo nói thứ tự: pizza trước vì là tin tốt, rồi London vì đó là cái túi, rồi câu hỏi về sách. Anh hồi hộp, tay lạnh.
+
+Luz tới lối trước. Hugo nói với cô: *We are going to make a pizza this evening.* Narron nói một câu: cô nhìn hộp, rồi nhìn túi. Hugo nói *They're going to visit London tomorrow.* Không phải hai người. Anh nói lời xin lỗi và nói cô đặt túi để anh nói. Anh hỏi: *Are you going to study this weekend?* Hugo nhắc lại lời cô: yes, thứ Hai là bài kiểm tra. Luz vào sảnh, lấy sách và áo xanh, đặt áo lên hộp pizza và tự mang túi lên lầu (Narron nói hai câu về việc này, đó là dấu hiệu được chứng kiến). Hugo nói *Next weekend we're going to see some friends* và Luz đã nói yes hôm Chủ nhật. Anh nói áo xanh để cho một mùa hè có kế hoạch, có thể tháng Sáu.
+
+Năm giờ kém năm Hugo gọi Teo, Narron nói giờ trước khi anh gọi. Hugo nói *They're going to visit London tomorrow, your friends. Not us.* và *Next weekend we're going to see some friends at your place.* Teo nói okay và nói với bạn hai chỗ trống.
+
+Narron chào để khép chuyện: `Luz heard you, Hugo. Teo has his answer. The bag is not in the hall.` Hugo cảm ơn vì ông ở lại bậc. Năm ngoái anh đưa cô một chỗ. Hôm nay anh đưa cô một kế hoạch.
+
+Hugo còn đó đến hết lời chào tạm biệt. Không có lời báo shadow lần hai. Narron nói một lần với Hugo và người nghe, rồi nói ba câu. Hugo nói theo ba câu đó.
+
+`Hugo, Listener, we are going to say these lines together. Say them with me if you want.`
+
+`We are going to make a pizza this evening.`
+
+`They're going to visit London tomorrow.`
+
+`Are you going to study this weekend?`
+
+Rồi Narron mời người nghe nói một việc của mình, hoặc không.
+
+`Listener, say one line about what you are going to do, if you want.`
+
+Rồi bốn ý, không gloss, không dừng, không `[clear]`:
+
+`That's the end of today's lesson.`
+
+`Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.`
+
+`Tell people what you are going to do, and not only the place, and they can plan with you.`
+
+`See you in the next episode. Bye.`
+
+## Để ngoài, và vì sao
+
+- *I'm going to study this weekend. I'm not going to study this weekend.* Các trang đã mở không in hai câu đó. Người học cuối tuần này là Luz. Hugo hỏi cô. Anh không nói hộ câu khẳng định.
+- *We're going to take a vacation. I'm going to be on vacation.* Không in. *vacation* chỉ đứng trong câu California, thì quá khứ.
+- *We're going to France for our summer holiday.* Suy từ câu *'d*, không in. France là ý năm ngoái. Họ không đi.
+- *Yes, I am. No, I'm not.* Chỉ một nguồn, trang Kids. Hugo nhắc lại lời Luz bằng *yes* và thứ Hai là bài kiểm tra. Không thành mẫu câu trả lời ngắn.
+- *gonna, will, was/were going to.* Không dạy.
+- Dự đoán và mệnh lệnh bằng going to. Không dạy.
+- *at the weekend, on the weekend, at weekends.* Không phải going to.
+- Động từ *vacation*, *We're taking a vacation*, *during the summer*. Không phải câu của tập.
+- *Christmas, Easter, card, present, gift, festival.* Ngoài lát này.
+- *holiday* chỉ nằm trong *summer holiday* của câu đã in.
+- *were* và *we'd* không dạy lại.
+- Câu go rồi to rồi chỗ (*We're going to Croatia*...). Không có động từ nguyên mẫu. Câu *going to London* của Hugo là lỗi đời, không phải mẫu.
+- Phủ định. Không có câu phủ định going to trong danh sách câu của tập. Chuyện nói *Not us*.
+- Câu hỏi What và câu trả lời ngắn của Kids. Không vào.
+
+## YouTube
+
+Chỉ ở file này.
+
+ID: A1-10. Khách: Hugo.
+
+Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
+
+[A1] Narron and Hugo talk about the pizza box on his front step, the blue bag in the hall, and the line Luz needs before five. This episode teaches be going to for plans, and the words weekend, vacation, and summer. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].

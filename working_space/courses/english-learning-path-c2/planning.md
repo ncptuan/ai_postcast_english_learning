@@ -41,7 +41,7 @@ Các hàng hội thoại ngắn, bài nói đã chuẩn bị, hội thoại chư
 | A1-07 | Làm được | can / can't / could / couldn't |  | Động từ cơ bản, lát khác |  | Reviewed | [A1-07](../../lesson_plan/beginning_to_c2/A1-07.md) |
 | A1-08 | Hồi đó tôi ở đâu | Quá khứ của to be |  | Ngày lễ |  | Reviewed | [A1-08](../../lesson_plan/beginning_to_c2/A1-08.md) |
 | A1-09 | Hôm qua | Quá khứ đơn |  | Giải trí | Bưu thiếp hoặc tin nhắn ngắn | Reviewed | [A1-09](../../lesson_plan/beginning_to_c2/A1-09.md) |
-| A1-10 | Sắp tới | going to | | Ngày lễ, lát khác | | Chưa | |
+| A1-10 | Sắp tới | going to |  | Ngày lễ, lát khác |  | Reviewed | [A1-10](../../lesson_plan/beginning_to_c2/A1-10.md) |
 | A1-11 | Tôi thích | like / hate / love + -ing | | Sở thích, lát khác | | Chưa | |
 | A1-12 | Cái này hơn | So sánh hơn và so sánh nhất | very | Tính từ thông dụng, 2–3 từ | | Chưa | |
 
