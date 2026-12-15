@@ -1,0 +1,12 @@
+# Cambridge dictionary, parent fetch after the curl challenge
+
+Accessed 2026-12-15. WebFetch returned the dictionary entries. The earlier curl digest only got a Cloudflare challenge. These quotes are from the fetched entries.
+
+- holiday noun sense 1: A1, [C or U], UK (US vacation). Definition: “a time when someone does not go to work or school but is free to do what they want, such as travel or relax”. Labels and sentences: “summer holiday” / “We thought we'd go to France for our summer holiday.”; “on holiday” / “Patricia is on holiday next week.”; “go on holiday” / “Where are you going on holiday?”; “for your holiday” / “Have you decided where you're going for your holiday(s) this year?” Sense 2: B1, “an official day when you do not have to go to work or school”, “a public holiday” / “St Patrick's Day is a holiday in Ireland.” Verb: no CEFR label on the verb. Source: https://dictionary.cambridge.org/dictionary/english/holiday. Publisher: Cambridge University Press. Footer copyright 2026.
+- birthday noun: A1. “Happy birthday, Flavio! Are you going to Ellen's birthday party next week? It's her 21st birthday.” Source: https://dictionary.cambridge.org/dictionary/english/birthday
+- Christmas: no CEFR label on the page opened. “We're going to my mother's for Christmas.” More examples: “Is there going to be a Christmas party at work this year?” Source: https://dictionary.cambridge.org/dictionary/english/christmas
+- Easter: no CEFR label on the page opened. “at Easter” / “I get two weeks off school at Easter.” More examples: “We're going to my parents for Easter.” Source: https://dictionary.cambridge.org/dictionary/english/easter
+- card, greetings: A2. Collocation label “anniversary/get-well cards” then “It's Steve's birthday on Thursday - I must send him a card.” Permission/payment card: B1. Playing card: A2. cards (games): A2. business card: B1. Source: https://dictionary.cambridge.org/dictionary/english/card
+- present, something given: A2. “a birthday/Christmas/wedding present”. Thesaurus example: “The coat was a birthday present from my sister.” Source: https://dictionary.cambridge.org/dictionary/english/present
+- gift, present: A2. “a birthday/wedding gift.” Source: https://dictionary.cambridge.org/dictionary/english/gift
+- festival: both senses B1. Religious/special day, and an organized set of events such as musical performances. Source: https://dictionary.cambridge.org/dictionary/english/festival
