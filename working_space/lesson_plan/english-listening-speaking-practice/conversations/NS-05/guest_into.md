@@ -10,14 +10,14 @@ Speaker key trong thoại và trong `voices.json`: **Asha**. Key mới, giá tr�
 | Giới tính | nữ |
 | Quốc tịch | Kenyan |
 | Quê | Kenya |
-| Đang ở | Bàn bếp nhà Narron, chiều thứ Bảy. Thẻ chăm cây trong tay. Trang review trên bàn đó. Chậu dương xỉ ở bồn rửa bếp nhà cô. Không nói số nhà, không tên đường |
+| Đang ở | Bàn bếp nhà Narron, chiều thứ Bảy. Thẻ cô viết cho cây của Idris trong tay. Trang review trên bàn đó. Chậu dương xỉ ở bồn rửa bếp nhà cô. Không nói số nhà, không tên đường |
 | Accent | Tiếng Anh giọng Kenya. Không dùng giọng Anh–Anh hay Anh–Mỹ làm accent của nhân vật |
 | Giọng thu | Tiếng Anh giọng Mỹ. ElevenLabs không có giọng Kenya, nên bản nghe là giọng Mỹ |
 | Độ tuổi | 34. Tuổi không nói trong thoại |
 | Tốc độ | Thoải mái, tự nhiên. Chậm lại ở tên thước, ở câu abstract, ở câu kết luận, ở các số 44, 31, 20, 8, 4, và ở các mốc ngày |
 | Quan hệ | She lives near Narron and is here this afternoon, at the table in Narron's kitchen. |
 
-Câu cô hỏi: trang review có được làm câu trả lời cho Idris không, để khỏi nói cô đã tưới cây mỗi đêm. Hai tuần trước, ở cửa nhà cô, lá còn xanh, cô nói thuộc lòng Water once a week. Ông để lại chậu. Đất trong chậu giờ ướt. Lá nâu và mềm. Cô vấp ở chữ week trên thẻ. Cô không muốn nói, nên cô ở lại với thẻ. Cô làm bản thu để ông khỏi phải gắng nghe, và vẫn muốn ông theo được cô. Sáng mai ông nhìn đất, không cần thẻ. Cô từ chối để Narron nhắn hộ, vì tay cô đã cầm bình tưới.
+Câu cô hỏi: trang review có được làm câu trả lời cho Idris không, để khỏi nói cô đã tưới cây mỗi đêm. Hai tuần trước, ở cửa nhà cô, lá còn xanh, cô nói thuộc lòng Water once a week. Ông để lại chậu. Đất trong chậu giờ ướt. Lá nâu và mềm. Cô không muốn nói, nên cô ở lại với thẻ. Sau hình mặt trời của ông, cô muốn gửi ông một thứ thật, và gửi bản thu, vì thẻ là việc cô làm tốt được. Sáng mai ông nhìn đất, không cần thẻ. Cô từ chối để Narron nhắn hộ, vì tay cô đã cầm bình tưới.
 
 Một lần cô suýt gửi câu interesting, enjoyable, and effective thay cho bình tưới. Narron sửa trong chuyện. Cô không giảng quy tắc. Sau khi Narron khép chuyện, cô im và còn ngồi đến hết lời chào.
 
@@ -32,11 +32,11 @@ Không giả giọng bằng chính tả sai. Câu `I almost called that my Kenya
 | Cửa nhà cô, lá xanh, câu thuộc lòng, ông để chậu | Tiếc | `[sorry]` |
 | Một tuần một lần là quá ít, bình tưới mỗi đêm, ở lại với thẻ | Tiếc | `[sorry]` |
 | Lá nâu và mềm | Tiếc | `[sorry]` |
-| Bản thu của thẻ, vấp chữ week, gửi chính bản thu đó | Vững | `[steady]` |
+| Bản thu của thẻ, gửi chính bản thu đó | Vững | `[steady]` |
 | Tin thứ Tư, I can follow you, suýt gọi là giọng Kenya nhỏ lại | Vững | `[steady]` |
-| Làm bản thu để ông khỏi gắng nghe | Vững | `[steady]` |
+| Muốn gửi ông thứ thật, thẻ là việc làm tốt được | Vững | `[steady]` |
 | Idris theo được thẻ, lá vẫn nâu | Cười nhẹ | `[smiling]` |
-| Sự chăm đó đi vào thẻ, sáng mai ông nhìn đất | Vững | `[steady]` |
+| Tập thẻ mỗi đêm, chưa đặt ngón tay vào đất, sáng mai ông nhìn đất | Vững | `[steady]` |
 | Suýt gửi ba thước như một lời khen | Vững | `[steady]` |
 | Sáng nay ở bồn rửa, thử nói câu thật với cây, chậm và bẹt | Mệt | `[tired]` |
 | Âm của week, segmental inconclusive, không phải số không, không phải can help | Vững | `[steady]` |
@@ -50,7 +50,6 @@ Không giả giọng bằng chính tả sai. Câu `I almost called that my Kenya
 | Các mốc ngày không nói việc của bình tưới | Vững | `[steady]` |
 | Tự nói, không để Narron nhắn hộ | Vững | `[steady]` |
 | Gọi Idris, không làm theo thẻ, tưới mỗi đêm, lá nâu | Tiếc | `[sorry]` |
-| Mời ông nhìn đất, thẻ để trên bàn bếp cô, không đọc | Vững | `[steady]` |
-| Ông sẽ nhìn đất, thẻ ở trên bàn bếp của cô | Nhẹ | `[relieved]` |
-| Không gửi trang này | Vui | `[pleased]` |
+| Mời ông nhìn đất, cất thẻ trước khi ông đến, không đọc | Vững | `[steady]` |
+| Ông sẽ nhìn đất, ngày mai không thẻ | Nhẹ | `[relieved]` |
 | Sau khi Narron khép chuyện và nói các câu | Im, còn ngồi | không nói |

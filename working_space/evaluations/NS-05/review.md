@@ -1,101 +1,101 @@
 # NS-05 — Cảm nhận của thính giả
 
-Không có spec, scenario, guest sheet hay file rule nào được đọc. Chỉ đọc `NS-05.txt`. Chưa có review cũ của NS-05, nên không có phần "đã hết lỗi nào".
+Tôi chỉ nghe `NS-05.txt` một lần, rồi mới mở `review.md` cũ. Tôi không mở spec, lesson, scenario, guest sheet hay file rule. Số dòng theo bản `NS-05.txt` hiện tại.
 
-**Điểm: tổng 6 / 10.** Ý nghĩa 8, logic 5, nói tự nhiên 5, bài học vào tai 4, nhịp 5.
+## Hành động trung tâm
 
-Tổng điểm là phán đoán, không phải trung bình. Điểm bị giữ ở 6 vì ba chỗ sự kiện không thể xảy ra như kịch bản kể (Chủ nhật trước khi lá nâu, cái đĩa vừa bị bỏ đi vừa còn đó, cái bình vừa còn cạnh chậu vừa nằm trong tủ). Thêm vào đó, nửa giữa tập là bài giảng về fluency/prosody. Bài giảng này không đổi quyết định của Asha và còn dạy sai "weak forms". Sửa hết 17 lỗi dưới đây thì tập lên 8. Chỉ sửa lỗi gãy truyện mà không gỡ nửa giữa thì tối đa 7.
+Asha phải nói với Idris, qua điện thoại hôm nay, rằng cô đã tưới chậu dương xỉ của anh bằng bình của anh mỗi đêm, và đất vẫn còn ướt.
 
-## Tập này kể gì (đối chiếu với kịch bản)
+Hình đầu tiên là dòng 1: "Asha watered a fern that isn't hers, and its owner doesn't know how much." Người nghe chỉ vào được: Asha, cái chậu, cái bình, chủ chậu không biết. Các lượt nói sau nói lại đúng hình đó:
+- dòng 7: "so I never have to tell him how much I watered it."
+- dòng 11: "I used the jug every night, and I never told him."
+- dòng 17: "I poured it out and said, good, he drinks a lot."
+- dòng 25: "I did that with the jug."
+- dòng 31: "so I watered it twice."
+- dòng 45: "A clear card is not the words you still have to say to him."
+- dòng 52: "he won't know it was the jug, every night, or that the soil is still wet."
+- dòng 59: "I watered the fern every night."
 
-Asha giữ chậu dương xỉ của Idris hai tuần. Cô tưới bằng bình mỗi đêm, lá nâu, rồi nói dối Idris là "he's fine". Idris đến lúc mười giờ sáng mai. Cô định gửi trang nghiên cứu về shadowing để khỏi phải nói chuyện mình đã làm. Narron giúp cô tách ba thứ ("dễ theo", "được hiểu", "giọng nhẹ") khỏi việc phải tự nói. Cô gọi điện, tự nói thật.
+Cái thẻ (dòng 44–45) và trang giấy là chỗ Asha núp sau, không phải một hành động khác. Hình là một, nên không có chỗ gãy hình.
 
-Phần mở đầu (dòng 1, 4, 7) khớp với talk. Nó không làm phẳng các nơi thành một chuyến. Nhưng nó chỉ nói "what she did / what I did". Hình ảnh đầu tiên của lỗi chỉ đến ở dòng 13 ("I used the jug every night"). Việc này chấp nhận được, vì từ đó đến dòng 74 đó vẫn là một hình ảnh: Asha, chậu dương xỉ của Idris, cái bình, mỗi đêm, trong bếp của cô.
+## Ba câu trả lời
 
-## Hành động trung tâm: ba câu trả lời
-
-Hình ảnh: Asha tưới dương xỉ của Idris mỗi đêm bằng cái bình, và cô chưa nói với anh. Những dòng nói lại đúng hình ảnh đó:
-
-- dòng 13: "I used the jug every night."
-- dòng 17: "I thought the fern was thirsty, so I gave it more water."
-- dòng 23: "I didn't say the leaves had brown tips."
-- dòng 27: "I did that with the jug."
-- dòng 34: "I watered the fern twice that night."
-- dòng 74: "I watered the fern every night. The leaves are brown and soft."
-
-Đây là một hình ảnh, không vỡ. Dòng 41 ("to show the card worked") đưa thêm lý do thứ hai để gửi trang. Xem lỗi 17.
-
-1. **Ai phải làm?** Asha. Cậu nghe được: chính tay cô cầm bình (dòng 71), và chỉ cô biết là bình, mỗi đêm.
-2. **Ai đã hỏi, hay vì sao là việc của cô?** Idris hỏi "how is he?" và cô trả lời sai (dòng 23). Đây là lý do mạnh nhất. Chậu cây là của anh (dòng 4). Narron không nhắc lại lý do này ở chỗ cần, nên phải sửa lỗi 15 và 7.
-3. **Lý do còn đứng không?** Gần như có. Idris sẽ thấy lá nâu dù cô có nói hay không. Dòng 64–67 đứng ở phía "anh sẽ thấy hết" và làm yếu chính lý do. Cái anh không thể thấy là: do bình, mỗi đêm, và đất còn ướt. Chỉ Asha biết điều đó, và biết thì mới cứu được cây (dòng 63: soil needs air). Câu này phải được nói ra trong talk. Xem lỗi 15.
-
-Ý nghĩa: có điểm. Một người xin lỗi bằng cách nói thật thay vì đưa một trang chứng minh. Câu "Nobody on that page watered a fern" là khoảnh khắc người nghe hiểu ngay.
+1. **Ai phải làm?** Asha. Cô là người cầm bình và là người biết đất còn ướt (dòng 50, 52). Narron đề nghị nhắn thay, Asha từ chối: "My hand held the jug. I'll say it." (dòng 55–56).
+2. **Ai hỏi?** Idris: "An hour ago he texted her again about the fern: how is he? Just tell me." (dòng 4). Chậu là của anh (dòng 4, 9).
+3. **Lý do còn đứng không?** Còn. Mười giờ sáng mai anh tới và thấy lá nâu, nhưng không biết có cái bình, mỗi đêm, và đất còn ướt (dòng 51–52). Câu anh hỏi về đĩa nước (dòng 62) cho thấy anh cần biết đúng điều đó.
 
 ## Tuyến đường
 
-Asha và Narron ngồi ở bàn trong bếp của Narron suốt tập. Chậu ở bồn rửa trong bếp của Asha. Cú nhảy về quá khứ: cửa nhà Asha hai tuần trước, đêm thứ ba, Chủ nhật, Thứ Tư, tối thứ Sáu, sáng nay. Có ba nơi bị gọi bằng "kitchen table" và hai chỗ bị đặt sai nơi (lỗi 4, 5). Cú nhảy thứ Sáu ↔ sáng nay xảy ra hai lần (lỗi 6).
+Tuyến là một đường: bàn bếp Narron → cuộc gọi → ngày mai ở bồn rửa nhà Asha. Mỗi nơi có một việc:
+- Bàn bếp Narron (dòng 3–4, 58): nơi họ ngồi và nơi cuộc gọi bắt đầu. Thẻ trong tay Asha; trang về luyện nói nằm trên bàn, cạnh điện thoại.
+- Bồn rửa nhà Asha (dòng 4, 11, 46–50, 64): chậu dương xỉ. Ngày mai Idris đứng ở đây lúc mười giờ, và cô sẽ để chậu ở đây (dòng 64).
+- Tủ bếp (dòng 50): nơi cất bình. Một việc.
+- Nhà Asha, tối thứ Sáu (dòng 35): nơi cô mở trang.
+- Nhà Asha, hai tuần trước (dòng 8–9): nơi nhận chậu và bình.
 
-## Danh sách lỗi (đầy đủ, gãy truyện trước)
+Ba cue và nơi chúng đánh dấu, đọc được trong một lần nghe:
+- "water in the dish under the pot" (dòng 17): nước nằm trong đĩa dưới chậu, ở bồn rửa, và câu nói cho biết đó là dấu đất quá ướt.
+- "one leaf had a brown tip" (dòng 15): cô đọc nó là dấu khát, và dòng sau cho thấy cô đọc sai.
+- "I put my finger in the soil. Still wet." (dòng 50): ngón tay trong đất là cách thử, và kết quả là ướt.
 
-### A. Gãy truyện
+## Ý nghĩa và sự kiện
 
-**1. Chủ nhật đầu tiên đến trước lá nâu đầu tiên.** Dòng 9: giao chậu vào một ngày Thứ Bảy. Dòng 17: lá nâu đầu tiên ở đêm thứ ba (tức Thứ Hai). Dòng 23: "On the first Sunday he wrote, how is he? ... I didn't say the leaves had brown tips." Chủ nhật đầu là đêm thứ hai, chưa có lá nâu, nên không có gì để giấu. Thay: "On the second Sunday he wrote, how is he?" Dòng 21 "I told nobody for two" đổi thành "nearly two" (từ đêm thứ ba đến nay chưa đủ hai tuần).
+Câu chuyện có điểm: đọc một tấm thẻ rõ không có nghĩa là nói được điều mình đã làm. Sự kiện xảy ra được theo thứ tự: cửa nhà (hai tuần trước), lá nâu đêm thứ ba, Idris hỏi một tuần sau và cô trả lời "he's fine", mặt trời, bản ghi âm, anh nói "I can follow you" (thứ Tư), tưới hai lần đêm đó, mở trang (tối thứ Sáu), nói với dương xỉ (sáng nay), gọi (chiều nay). Chỗ sai thời gian duy nhất là dòng 19, mâu thuẫn với dòng 21 (lỗi 3 dưới đây).
 
-**2. Cái đĩa vừa bị bỏ đi vừa còn đó.** Dòng 63: "I took the dish away." Dòng 67: "he will see the dish." Dòng 77: Idris hỏi về nước trong đĩa, cô đáp "I poured it out this morning." Thay dòng 63: "I put the jug in the cupboard. It's his jug. He gave it to me with the pot, so I want to give it back with the truth. I poured out the dish and stopped watering. It was too late for the brown leaves, but the soil needs time to dry."
+## Điểm
 
-**3. Cái bình sai thì, sai chỗ, sai chủ.** Dòng 13: "The watering jug sits by the pot", mà dòng 63 nói sáng nay đã cất vào tủ. Bình là của Idris (dòng 63) nhưng chủ chỉ hiện ra ở đó, còn dòng 9 chỉ giao chậu. Thay dòng 9 cuối: "I said it back to him, and he understood. He smiled, and he put the pot and his watering jug in my hands, and left them with me." Thay dòng 13: "Once a week felt too small, and I didn't say that at the door. The jug stood by the pot, and I used it every night. I didn't want to say that, so I stayed with the card."
+**Tổng 7 / 10.** Ý nghĩa 8, logic 7, nói tự nhiên 6, bài học vào tai 6, nhịp 7.
 
-**4. Narron hỏi sai nơi.** Dòng 8: "What did you tell Idris at his door?" Rồi Asha phải sửa lại: "I told him at my door." Thay dòng 8: "What did you tell Idris at your door?" Người nói chuyện bình thường sẽ không bắt khách tự sửa lại.
+Tổng là phán đoán, không phải trung bình. Hành động, tuyến đường và ba câu trả lời đều đứng, nên điểm không xuống dưới 7. Điểm dừng ở 7 vì hai chỗ: dòng 69–72 đọc bài học như bài tập, và cụm "less strong in accent" ở dòng 38 là cách dùng sai mà người nghe sẽ nhắc lại. Sửa đủ 8 lỗi dưới đây thì tập lên 8. Không cần review lần hai.
 
-**5. "Kitchen table" gọi bốn cái bàn, và một nơi mới không ai dựng.** Narron có "the table in my kitchen" (dòng 3). Asha có "your kitchen table" (dòng 38, 45) và "my kitchen table" (dòng 75, 79). Idris có "He's at his kitchen table" (dòng 72), nơi chưa từng được nói là đâu. Dòng 4 đã nói anh đến bếp của Asha vào ngày mai, nên thính giả không biết anh đang ở đâu bây giờ. Thay dòng 38: "Friday night, at home. Why did you open the page?" Thay dòng 45: "Still Friday night. What else did the page say?" Thay dòng 72: "You can call him from here."
+## Danh sách lỗi (8; không lỗi nào gãy truyện; xếp từ nặng đến nhẹ)
 
-**6. Tuyến đường nhảy thứ Sáu ↔ sáng nay hai lần.** Dòng 38–50 là thứ Sáu. Dòng 51–55 nhảy sang sáng nay. Dòng 56 ("Okay. Back to Friday night.") quay về thứ Sáu. Dòng 62 lại sang sáng nay. Hai câu của Narron chỉ để chỉnh chỗ, và người nghe một lần sẽ lạc. Thay bằng một lần: toàn bộ thứ Sáu (38–44, 57–61), sau đó đến sáng nay (62–63). Dòng 51–55 được thay như lỗi 9.
+1. **Dòng 69–72: bài học đọc như bài tập.** "Let's say these lines together." rồi ba định nghĩa và hai câu chốt. Bài học chỉ vào tai khi một người hỏi người kia. Thay bốn dòng bằng ba lượt:
+   - Dòng 69 → Narron: "So which of the three words covers the jug?"
+   - Dòng 70 → Asha: "None of them. They were all about the card."
+   - Dòng 71 → Narron: "Right. A clear card is not the words you still have to say to him."
 
-**7. Tin nhắn "don't read me the card" từ trên trời rơi xuống.** Dòng 4 nói một tiếng trước Idris nhắn như vậy, mà trước đó Idris chỉ khen "I can follow you". Không ai biết anh vì sao từ chối thẻ. Dòng 77 và 75 đều dựa vào nó. Thay dòng 4 câu thứ hai cuối: "An hour ago he texted her again: how is he? No card, just tell me." Như vậy Idris hỏi lần thứ hai, và thính giả thấy ngay ai đã hỏi.
+2. **Dòng 38 (Asha): "and sound less strong in accent"** không phải cách người nói tiếng Anh diễn đạt, và dòng 40, 70 dùng "how strong the accent sounded". Người nghe sẽ nhắc lại cụm sai. Thay: "and have a weaker accent."
 
-**15. Lý do phải nói bị tự làm yếu.** Dòng 64: "What will he feel?" Dòng 65: "But he sees the leaves at ten anyway." Dòng 66: "So the leaves tell him tomorrow." Dòng 67: "He will see the leaves, and he will see the dish. I can't hide a fern." Ba dòng liền đều nói "anh sẽ thấy", và không dòng nào nói điều anh không thấy được. Thay 64–67 bằng hai dòng:
-- Narron: "He comes at ten tomorrow. What does he see?"
-- Asha: "The brown leaves. He has had that fern for six years, so he'll be sad. But he won't know it was the jug, every night, or that the soil is still wet. Only I can tell him that."
+3. **Dòng 19 (Asha): "I told nobody for nearly two."** mâu thuẫn với dòng 21, nơi cô đã nhắn Idris "he's fine" sau một tuần. Thay: "I didn't tell anyone the truth for nearly two." Giữ nhịp với dòng 18.
 
-### B. Bài học không vào tai
+4. **Dòng 39 (Narron): "At your door that was his own rule, once a week. The jug was never in it."** Câu đầu phải đọc hai lần mới rõ. Thay: "At your door, his rule was once a week. The jug was never part of it."
 
-**9. Nửa giữa tập là bài giảng fluency/prosody, không dẫn đến quyết định nào.** Dòng 46–55 gộp fluency, prosody, rhythm, intonation, weak forms, pitch. Tính cả accentedness, intelligibility, comprehensibility thì tập có chín thuật ngữ. Thính giả nghe một lần không nhắc lại đúng được cái nào. Dòng 53 còn đặt một nhân vật rơm: "I won't tell him the fast card and that flat voice are one result." Không ai hỏi cô điều đó. Dòng 87 lặp lại ý đó làm lời học. Thay dòng 51–55 bằng ba dòng, giữ phần "cô thử nói thật với cây":
-- Narron: "This morning, at your sink. Did you try to say it?"
-- Asha: "I tried it on the fern. I watered the fern every night. It came out slow and flat. The card has a beat. That sentence didn't."
-- Narron: "You said the card a lot of times. You never said that sentence once."
+5. **Dòng 47 (Asha): "The card has a beat."** "Beat" nghe như nhạc, người nghe có thể hiểu lệch. Thay: "The card has a rhythm. That sentence didn't."
 
-Cắt dòng 46–50 và dòng 54–55. Đây là một câu thật người sẽ nói, và nó chuẩn bị cho dòng 57–61.
+6. **Dòng 4 (Narron): "A page about speaking practice is on this table, by her phone."** Không rõ trang in hay nằm trên điện thoại. Dòng 7 nói "send him this page", dòng 36 nói cô mở trang ở nhà. Thay: "A page about speaking practice is open on her phone, on this table."
 
-**10. "Weak forms" bị dạy sai.** Dòng 53: "I dropped the word the, and I dropped the word to." Dòng 54: "The small words, like the and to, are weak forms." Weak form là từ nhỏ nói ngắn và nhẹ, không phải từ bị bỏ. Thính giả sẽ nhớ "weak forms = bỏ từ", sai. Nếu dòng 51–55 bị thay như trên thì lỗi này tự hết. Nếu giữ thì câu phải là: "The small words, like the and to, are said short and quiet in a real sentence. In yours they came out slow and loud."
+7. **Dòng 1 (Narron): câu đầu là lời hứa bài học, hình hành động ở câu sau.** Người nghe vẫn nhận được hình trong cùng lượt, nên lỗi này nhẹ. Đảo thứ tự: "Asha watered a fern that isn't hers, and its owner doesn't know how much. Today you can tell a card someone reads well from the words they still have to say."
 
-**11. Narron khẳng định điều trang không nói.** Dòng 43: "It is not your Kenyan accent getting smaller." Dòng 41 vừa nói trang bảo shadowing có thể làm giọng bớt nặng. Narron cấm cái trang cho phép. Thay: "Accentedness is the third thing. It is how strong the accent sounded on that recording of a card. Lighter on the card doesn't tell you how you'll sound saying the jug sentence."
-
-**14. Ba dòng cuối bài học thuộc ba loại khác nhau.** Dòng 86 là định nghĩa thuật ngữ, 87 là prosody, 88 là điều thật sự cần mang đi. Thay dòng 87: "Easy to follow, understood, and a lighter accent are three different things." Giữ dòng 86 và 88. Dòng 89 và 93 ("You can put the page down and say the thing you did") giữ nguyên: hỏi Asha làm gì, đúng cách bài học đứng được.
-
-### C. Nói chưa tự nhiên
-
-**8. Lý do cái bình mỗi đêm bị rối.** Dòng 15: "his kitchen is cooler than mine, and the fern didn't need that much water." Cây đã ở bếp Idris sáu năm. Câu này không nói rõ bếp nào mát, nên đoạn giải thích không đứng được. Thay: "At home in Kenya we water the garden every evening, because it is hot. My hands did it before I thought. I never asked what a fern needs."
-
-**12. Hai cái "audio" và không ai biết của ai.** Dòng 29: "A short audio of the card was on my phone... I sent him one recording of me saying the card." Thính giả phải đoán đây là hai file hay một, và giọng ai. Thay: "I had one recording of me saying the card. Each night I played it and said the words with it. I can say water. I still stumble on the word week. I sent him that same recording. The page calls that shadowing."
-
-**13. Asha nói như đang đọc báo cáo.** Hai người sẽ không nói:
-- dòng 11 "The page calls that intelligibility." → cắt, để Narron nói ở dòng 42.
-- dòng 31 "The page has a word for how strong an accent sounds. It says accentedness." → cắt, để Narron nói ở dòng 43. Giữ "I thought, maybe my Kenyan accent is getting smaller."
-- dòng 41 "Forty-four studies were in it." → cắt. Giữ "It says shadowing can help people be easier to understand, and easier to follow, and sound less strong in accent."
-- dòng 48 "The conclusion puts fluency with the first three. Prosody stands on its own, and the page is less sure about it." → cắt cùng lỗi 9.
-
-**16. Bốn dòng cứng.**
-- dòng 10–11: "Was that line from the card?" Câu trả lời đã có ở dòng 9. Cắt cả hai; dòng 9 đã thêm "and he understood".
-- dòng 13: "When the true line is ugly, I stay with the card." Đã thay ở lỗi 3.
-- dòng 34: "I wanted the card to be true." Cô tưới hai lần vì cây trông buồn, không phải vì muốn thẻ đúng. Thay: "Happy. And that night I watered the fern twice. It looked sad, and I couldn't believe once a week was enough."
-- dòng 37: "I still want him to follow me." Thay: "I put all my care into the card and none into the fern. Tomorrow he looks at the soil. The card won't help with that."
-
-**17. Hai lý do khác nhau để gửi trang.** Dòng 7: gửi để "never have to say what I did". Dòng 41: gửi "to show the card worked". Thính giả nghe hai ý khác nhau. Thay dòng 41 câu cuối: "I wanted to send him that, and not have to say the jug."
+8. **Dòng 73 (Narron): "to the person who needs the real thing?"** "The real thing" chỉ xuất hiện ở đây. Thay: "What would you say without that card, to the person who needs to hear it?"
 
 ## Dòng đang làm việc, không nên cắt
 
-- **Dòng 35–36 (món súp quá mặn):** đây là lúc người nghe nghe được bài học bằng một việc thật mà không cần thuật ngữ. Cắt thì lesson chỉ còn trong thuật ngữ.
-- **Dòng 20–21 (cây húng quế, "I told nobody for two"):** hai người cười cùng một lỗi, giảm áp lực trước dòng 23. Giữ, chỉ sửa "two" → "nearly two".
-- **Dòng 59 ("Nobody on that page watered a fern"):** điểm rõ nhất cho ý nghĩa.
-- **Dòng 71 ("My hand held the jug. I'll say it."):** cắt dòng này thì Narron nói thay cô, và cú gọi điện mất đi lý do.
-- **Dòng 82 ("Lighter. Like I sounded on the recording."):** lặp lại chữ "lighter" ở dòng 31, lần này mang nghĩa nhẹ lòng. Cắt thì mất cái gõ cuối.
+- **Dòng 18–19 (basil, "nearly two"):** hai người cùng nhận một lỗi, và cô đáp lại "nearly two" để nhắc lại chuyện đó. Giữ dòng 18; chỉ sửa dòng 19 (lỗi 3).
+- **Dòng 25 ("I did that with the jug."):** câu thật đầu tiên, ngắn nhất tập.
+- **Dòng 40 ("Lighter on the card doesn't tell you how you'll sound saying what you did."):** chặn việc nghe nhầm rằng giọng nhẹ là đủ. Cắt thì "lighter" thành bằng chứng.
+- **Dòng 44 ("Nobody on that page watered a fern."):** chặn việc nghe nhầm rằng trang đó đủ để gửi.
+- **Dòng 45 ("A clear card is not the words you still have to say to him."):** là lần duy nhất trước cuộc gọi nói tương phản giữa thẻ và lời. Cắt thì cuộc gọi không có lý do bài học. Dòng 71 nhắc lại sau cuộc gọi, không thay được chỗ này.
+- **Dòng 56 ("My hand held the jug. I'll say it."):** lý do cô tự gọi.
+- **Dòng 62 (Idris hỏi về đĩa nước):** chứng minh lời Asha phải được nói ra.
+- **Dòng 66 ("Lighter. Not just on a recording."):** đóng chữ "lighter" của dòng 29 và 40 mà không đổi nghĩa.
+- **Dòng 67 ("At your door he heard water once a week. Today he heard what you did…"):** đặt hai lần nghe cạnh nhau, đúng chỗ.
+
+## So với review cũ
+
+Review cũ trích những dòng không có trong bản này (dòng 34 "none into the fern", dòng 73 và 77 gọi thẻ là "page", thứ tự 38/39 khác). Nó chấm một bản khác, nên tôi không dùng hành động, tuyến đường hay điểm của nó. Với các lỗi đã nêu:
+- Lỗi cũ 1 (thẻ "không nói gì về cái bình"): hết. Dòng 32–33 hỏi về đêm và trả lời "It only said once a week", khớp dòng 9.
+- Lỗi cũ 2 (dòng 34 "none into the fern"): hết. Dòng 34 nay là "I never put my finger in the soil."
+- Lỗi cũ 3 (gọi thẻ là "page"): hết. Dòng 73 và 77 dùng "card".
+- Lỗi cũ 4 (gửi bản ghi âm không lý do): hết. Dòng 27 có "I wanted to send him something true" và "The card was the one thing I could do well."
+- Lỗi cũ 5 (dòng 4, "he" chưa rõ): hết. Dòng 4 nay có "about the fern" ngay trước "how is he?".
+- Lỗi cũ 6 (dòng 36 sau khi đã gửi): hết. Thứ tự nay là dòng 27, 29–31, rồi 36.
+- Lỗi cũ 7 (dòng 31 hai ý chưa nối): hết. Dòng 31 nay nối "couldn't believe once a week was enough, so I watered it twice."
+- Lỗi cũ 8 (thứ tự ba ý ở 38 và 39; danh sách ở 42): thứ tự nay khớp, và 42 không còn "controlled tasks". Cụm "less strong in accent" ở dòng 38 là lỗi mới (lỗi 2 ở trên).
+- Lỗi cũ 9 (câu đầu dòng 1): còn, nhẹ hơn (lỗi 7 ở trên).
+
+Các lỗi 1, 2, 3, 4, 5, 6, 8 ở trên không có trong review cũ. Chúng là điều bản này có mà review cũ không nêu.
+
+## Bài học nghe được
+
+Quy tắc người nghe nhắc lại sau một lần nghe: đọc rõ một tấm thẻ không đồng nghĩa với việc nói được những lời mình còn phải nói. Quy tắc giữ trong cảnh. Asha nói được câu thật ở bồn rửa và với Idris, và không có cách nói nào trong tập bị cấm. Ba từ comprehensibility, intelligibility và accentedness được định nghĩa ở dòng 39–40 bằng việc của tấm thẻ. Cụm ở dòng 38 và lượt đọc bài ở dòng 69–72 làm bài học trượt (lỗi 1, 2). Sau khi sửa, người nghe mang đi được ba từ và một câu hỏi.
