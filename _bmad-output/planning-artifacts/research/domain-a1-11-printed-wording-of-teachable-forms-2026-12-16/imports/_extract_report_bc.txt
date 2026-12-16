@@ -1,0 +1,47 @@
+================================================================================
+ID: bc-a1a2-index
+URL: https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar
+FINAL: https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar
+STATUS: 000 USEFUL: False NOT_FOUND: False BYTES: 0
+TITLE: 
+DATES: []
+TARGET_HITS: []
+ERR: curl: (56) Recv failure: Operation timed out
+--- KEY ---
+--- FIRST 40 PARAS ---
+
+================================================================================
+ID: bc-ing-form-h11
+URL: https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/verbs-followed-ing-form
+FINAL: https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/verbs-followed-ing-form
+STATUS: 000 USEFUL: False NOT_FOUND: False BYTES: 0
+TITLE: 
+DATES: []
+TARGET_HITS: []
+ERR: curl: (56) Recv failure: Operation timed out
+--- KEY ---
+--- FIRST 40 PARAS ---
+
+================================================================================
+ID: bc-ing-or-inf-h11
+URL: https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/verbs-followed-ing-or-infinitive
+FINAL: https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/verbs-followed-ing-or-infinitive
+STATUS: 000 USEFUL: False NOT_FOUND: False BYTES: 0
+TITLE: 
+DATES: []
+TARGET_HITS: []
+ERR: curl: (56) Recv failure: Operation timed out
+--- KEY ---
+--- FIRST 40 PARAS ---
+
+================================================================================
+ID: bc-b1b2-ing-or-inf
+URL: https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/verbs-followed-ing-or-infinitive
+FINAL: https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/verbs-followed-ing-or-infinitive
+STATUS: 000 USEFUL: False NOT_FOUND: False BYTES: 0
+TITLE: 
+DATES: []
+TARGET_HITS: []
+ERR: curl: (56) Recv failure: Operation timed out
+--- KEY ---
+--- FIRST 40 PARAS ---

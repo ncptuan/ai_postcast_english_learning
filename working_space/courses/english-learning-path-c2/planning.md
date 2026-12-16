@@ -42,7 +42,7 @@ Các hàng hội thoại ngắn, bài nói đã chuẩn bị, hội thoại chư
 | A1-08 | Hồi đó tôi ở đâu | Quá khứ của to be |  | Ngày lễ |  | Reviewed | [A1-08](../../lesson_plan/beginning_to_c2/A1-08.md) |
 | A1-09 | Hôm qua | Quá khứ đơn |  | Giải trí | Bưu thiếp hoặc tin nhắn ngắn | Reviewed | [A1-09](../../lesson_plan/beginning_to_c2/A1-09.md) |
 | A1-10 | Sắp tới | going to |  | Ngày lễ, lát khác |  | Reviewed | [A1-10](../../lesson_plan/beginning_to_c2/A1-10.md) |
-| A1-11 | Tôi thích | like / hate / love + -ing | | Sở thích, lát khác | | Chưa | |
+| A1-11 | Tôi thích | like / hate / love + -ing |  | Sở thích, lát khác |  | Reviewed | [A1-11](../../lesson_plan/beginning_to_c2/A1-11.md) |
 | A1-12 | Cái này hơn | So sánh hơn và so sánh nhất | very | Tính từ thông dụng, 2–3 từ | | Chưa | |
 
 Mua sắm nằm ở tập A2-08 Hơn với than và tập A2-09 Nhất trong nhóm. Công việc nằm ở tập A2-05 Phải làm và tập A2-15 Trật tự từ. Không có tập riêng chỉ để hết một chủ đề từ.

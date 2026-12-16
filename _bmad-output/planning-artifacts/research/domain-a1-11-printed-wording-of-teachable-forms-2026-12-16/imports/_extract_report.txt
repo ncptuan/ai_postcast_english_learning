@@ -1,0 +1,123 @@
+================================================================================
+ID: cup-hate-like-love-prefer
+URL: https://dictionary.cambridge.org/grammar/british-grammar/hate-like-love-and-prefer
+FINAL: https://dictionary.cambridge.org/grammar/british-grammar/hate-like-love-and-prefer
+STATUS: 403
+TITLE: Just a moment...
+BYTES: 5762 BOT: True NOT_FOUND: False USEFUL: False
+DATES: []
+TARGET_HITS: []
+ERR: 
+--- LEVEL ---
+--- KEY PARAS ---
+--- FIRST PARAS (failed page) ---
+Just a moment...
+
+
+================================================================================
+ID: cup-verb-patterns
+URL: https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns-verb-infinitive-or-verb-ing
+FINAL: https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns-verb-infinitive-or-verb-ing
+STATUS: 403
+TITLE: Just a moment...
+BYTES: 5819 BOT: True NOT_FOUND: False USEFUL: False
+DATES: []
+TARGET_HITS: []
+ERR: 
+--- LEVEL ---
+--- KEY PARAS ---
+--- FIRST PARAS (failed page) ---
+Just a moment...
+
+
+================================================================================
+ID: cup-verb-patterns--verb-patterns
+URL: https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns
+FINAL: https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns
+STATUS: 403
+TITLE: Just a moment...
+BYTES: 5714 BOT: True NOT_FOUND: False USEFUL: False
+DATES: []
+TARGET_HITS: []
+ERR: 
+--- LEVEL ---
+--- KEY PARAS ---
+--- FIRST PARAS (failed page) ---
+Just a moment...
+
+
+================================================================================
+ID: cup-verbs-types
+URL: https://dictionary.cambridge.org/grammar/british-grammar/verbs-types
+FINAL: https://dictionary.cambridge.org/grammar/british-grammar/verbs-types
+STATUS: 403
+TITLE: Just a moment...
+BYTES: 5709 BOT: True NOT_FOUND: False USEFUL: False
+DATES: []
+TARGET_HITS: []
+ERR: 
+--- LEVEL ---
+--- KEY PARAS ---
+--- FIRST PARAS (failed page) ---
+Just a moment...
+
+
+================================================================================
+ID: cup-present-simple-continuous
+URL: https://dictionary.cambridge.org/grammar/british-grammar/present-simple-or-present-continuous
+FINAL: https://dictionary.cambridge.org/grammar/british-grammar/present-simple-or-present-continuous
+STATUS: 403
+TITLE: Just a moment...
+BYTES: 5806 BOT: True NOT_FOUND: False USEFUL: False
+DATES: []
+TARGET_HITS: []
+ERR: 
+--- LEVEL ---
+--- KEY PARAS ---
+--- FIRST PARAS (failed page) ---
+Just a moment...
+
+
+================================================================================
+ID: cup-present-simple-continuous--present-continuous-or-present-simple
+URL: https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-or-present-simple
+FINAL: https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-or-present-simple
+STATUS: 403
+TITLE: Just a moment...
+BYTES: 5807 BOT: True NOT_FOUND: False USEFUL: False
+DATES: []
+TARGET_HITS: []
+ERR: 
+--- LEVEL ---
+--- KEY PARAS ---
+--- FIRST PARAS (failed page) ---
+Just a moment...
+
+
+================================================================================
+ID: bc-ing-form
+URL: https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/verbs-followed-ing-form
+FINAL: https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/verbs-followed-ing-form
+STATUS: 000
+TITLE: 
+BYTES: 0 BOT: False NOT_FOUND: False USEFUL: False
+DATES: []
+TARGET_HITS: []
+ERR: curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)
+--- LEVEL ---
+--- KEY PARAS ---
+--- FIRST PARAS (failed page) ---
+
+================================================================================
+ID: bc-ing-form--verbs-followed-ing-form
+URL: https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/verbs-followed-ing-form
+FINAL: https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/verbs-followed-ing-form
+STATUS: 000
+TITLE: 
+BYTES: 0 BOT: False NOT_FOUND: False USEFUL: False
+DATES: []
+TARGET_HITS: []
+ERR: curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)
+--- LEVEL ---
+--- KEY PARAS ---
+--- FIRST PARAS (failed page) ---

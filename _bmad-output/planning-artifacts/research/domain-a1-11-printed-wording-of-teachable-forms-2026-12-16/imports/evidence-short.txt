@@ -1,0 +1,1021 @@
+
+######## INVENTORY ########
+P1 HEAD: British Council – EAQUALS || Core Inventory for General English
+--- INVENTORY P1 KEY LINES ---
+British Council – EAQUALS
+Core Inventory for General English
+
+---END EARLY PAGE SLICE---
+P2 HEAD: A Core Inventory for General English                            Foreword || Brian North, Angeles Ortega and Susan Sheehan || The embedding of the CEFR in English Language Teaching has been a long process || but we have now reached a stage where the CEFR levels and the competences are || Publication data                                                a core component of teacher training and of daily teacher practice. 
+--- INVENTORY P2 KEY LINES ---
+    A Core Inventory for General English                            Foreword
+    Brian North, Angeles Ortega and Susan Sheehan
+                                                                    The embedding of the CEFR in English Language Teaching has been a long process
+                                                                    but we have now reached a stage where the CEFR levels and the competences are
+    Publication data                                                a core component of teacher training and of daily teacher practice.
+    Copyright British Council/EAQUALS (European Association         As a global organisation we at the British Council appreciate the significance of the CEFR.
+    for Quality Language Services) except where otherwise stated.   Our websites and teacher resources are global and need the structure and definition
+    ISBN: 978-086355-653-1                                          provided by the CEFR to make our work more coherent.
+                                                                    The British Council is committed to supporting teachers of English worldwide and providing
+                                                                    them with training and resources.
+                                                                    Applying, and where needed adapting, the CEFR to their own teaching approach
+                                                                    is an important competence for teachers, and for many teachers extra training, resources
+                                                                    and support are needed to make this successful.
+                                                                    This project aims to be one of those resources – providing support to teachers in applying
+                                                                    the CEFR to their daily work, by providing a practical inventory of language points that
+                                                                    should be a part of a balanced course at each level of the CEFR.
+                                                                    Our goal is to provide direction for teachers in how to select inventory items and plan
+                                                                    lessons that will help students gain the competences they need within CEFR.
+                                                                    This project started many years ago as a modest attempt to pull together a core list of
+                                                                    discrete language points and key lexis for each level of the CEFR. I set it up as a database
+                                                                    of language points and exponents somewhat loosely tied to CEFR levels, as a guide to
+                                                                    coursebook contents and lesson planning. To help teachers focus on while planning lessons.
+                                                                    It was only partly successful as it did not benefit from the academic rigour and research
+                                                                    background which this kind of teaching resource needs.
+                                                                    We decided in 2009 to revive this project with the appropriate academic input and research,
+                                                                    and approached Brian North and EAQUALS to work together as partners in providing this
+                                                                    much-needed (and oft-requested) resource for teachers.
+                                                                    Brian North has led an international team of teachers and trainers, with Susan Sheehan
+                                                                    coordinating the British Council’s input, and the team has produced a fantastic resource that
+                                                                    I believe will be greatly welcomed by ELT teachers everywhere.
+                                                                    The project resources will be made available in different formats – poster, booklet, website,
+                                                                    ebook – so that we can reach as many teachers as possible.
+---END EARLY PAGE SLICE---
+[INVENTORY p.2 L21]                                                                     discrete language points and key lexis for each level of the CEFR. I set it up as a database
+[INVENTORY p.2 L21]                                                                     of language points and exponents somewhat loosely tied to CEFR levels, as a guide to
+[INVENTORY p.2 L21]                                                                     coursebook contents and lesson planning. To help teachers focus on while planning lessons.
+~
+P3 HEAD: Acknowledgements                                                    Contents || The British Council and EAQUALS would like to thank the following   1 The CEFR                                                   6 || people who contributed to the workshops in this project:            2 Project Aims                                               8 || Mila Angelova, Rachel Bowden, Peter Brown, Lucy Chambers, || 3 Project
+--- INVENTORY P3 KEY LINES ---
+    Acknowledgements                                                    Contents
+
+    The British Council and EAQUALS would like to thank the following   1 The CEFR                                                   6
+    people who contributed to the workshops in this project:            2 Project Aims                                               8
+    Mila Angelova, Rachel Bowden, Peter Brown, Lucy Chambers,
+                                                                        3 Project Procedure                                          9
+    Alistair Fortune, Tim Goodier, Clare Grundy, Roxane Harrison,
+    Andrew Hart, Neil Hatfield, Sam Hawes, Nicky Johnson,               4 Project Products                                           12
+    Nareene Kaloyan, Hanan Khalifa, Maja Kukoya, Martin Lowder,         5 CEFR-based Scenarios                                       13
+    Brian North, Niamh O’Leary, Barry O’Sullivan, Angeles Ortega,
+    Susan Sheehan, Jana Pirkova, Caroline Preston, Richard Simpson,     6 A Core Inventory: Documentation of Best Practice           18
+    Howard Smith, Liz Tuck, Marieta Tusheva.                            7 Guidelines for Users                                       20
+                                                                        8 Conclusion                                                 21
+
+
+                                                                        Appendices
+                                                                        A Salient Characteristics of CEFR levels – spoken language   23
+                                                                        B CEFR-based Scenarios                                       26
+                                                                        C Mapping Text Types                                         36
+                                                                        D Mapping Language Content                                   38
+                                                                        E Exponents for Language Content                             43
+
+
+
+
+4                                                                                                                                          5
+
+---END EARLY PAGE SLICE---
+[INVENTORY p.3 L3] 
+[INVENTORY p.3 L3]     The British Council and EAQUALS would like to thank the following   1 The CEFR                                                   6
+[INVENTORY p.3 L3]     people who contributed to the workshops in this project:            2 Project Aims                                               8
+~
+[INVENTORY p.3 L21]                                                                         D Mapping Language Content                                   38
+[INVENTORY p.3 L21]                                                                         E Exponents for Language Content                             43
+[INVENTORY p.3 L21] 
+~
+P4 HEAD: 1 The CEFR                                                                                                                                                                     Advanced || Proficiency || Upper Inter || The CEFR was published in 2001 in English1 and French after a period of development                                                             Intermediate || from 1992 to 1996 and piloting from 1997–20
+--- INVENTORY P4 KEY LINES ---
+    1 The CEFR                                                                                                                                                                     Advanced
+                                                                                                                                                                                                  Proficiency
+
+
+                                                                                                                                                                    Upper Inter
+    The CEFR was published in 2001 in English1 and French after a period of development                                                             Intermediate
+    from 1992 to 1996 and piloting from 1997–2000, has been translated into 40 languages                                             Pre-inter
+    and is now accepted as the international standard for language teaching and learning.                                     Elementary
+    The CEFR has two main aims: to encourage reflection by users over the way their current                            Beginners
+    practice meets the real world language needs of their learners and to provide a set of
+                                                                                                                        A1           A2             B1              B2             C1             C2
+    defined common reference levels (A1-C2) as points of reference to facilitate communication
+    and comparisons. The CEFR differs from other, national, language frameworks in two ways:                           The relationship is clearest from B1 to C1. Beginners books are clearly A1. Books labelled
+    n Firstly it highlights the competences a learner needs (pragmatic, linguistic, sociolinguistic,                   “elementary” span the content for A1 and A2. The greatest confusion is with books labelled
+          strategic, intercultural) as a language user and it develops the familiar but inadequate                     “pre-intermediate” since both schools and publishers use this expression in different ways.
+          four skills into a richer description of activities the learner undertakes (spoken and                       Essentially “pre-intermediate” appears to correspond most closely to the more demanding
+          written: reception, interaction, production and mediation).                                                  content of A2, sometimes called A2+. In the analysis in this project, beginners’ materials were
+                                                                                                                       analysed in relation to A1, pre-intermediate materials in relation to A2, and elementary
+    n Secondly it provides validated, scientifically calibrated descriptors of these different
+                                                                                                                       materials in relation to both A1 and A2.
+          aspects of its descriptive scheme2, except for intercultural competences and
+          mediation. The most comprehensive set of CEFR-based descriptors is available
+          at www.coe.int/portfolio. Consistent coverage for all levels in simplified “I can” form
+          is provided by the recent EAQUALS revision, also available on www.eaquals.org.
+          The original CEFR descriptors are presented in “I can” form in the EAQUALS/ALTE
+          electronic European Language Portfolio on www.eELP.org.
+    The relevance of the CEFR to language education is firstly that the descriptive scheme
+    offers a starting point to review curriculum content and secondly that the common reference
+    levels provide a framework for putting curriculum objectives, entry testing, syllabus definition,
+    materials organisation, progress testing and certification of proficiency into one coherent
+    local system that is appropriate to the context, related to real world language ability
+    and easily communicated, internally and externally.
+    The CEFR avoids using relative labels like “intermediate” because these mean very different
+    things in different contexts; neither schools nor publishers use these terms consistently
+    and they are also employed in different ways in different educational sectors and in relation
+    to different languages.
+    The analysis in this project confirms that the relationship between the CEFR levels
+    a
+---END EARLY PAGE SLICE---
+[INVENTORY p.4 L33]     and easily communicated, internally and externally.
+[INVENTORY p.4 L33]     The CEFR avoids using relative labels like “intermediate” because these mean very different
+[INVENTORY p.4 L33]     things in different contexts; neither schools nor publishers use these terms consistently
+~
+P5 HEAD: 2 Aims of the Project                                                                           3 Project Procedure || The intention of this project is to make the CEFR accessible to teachers and adult learners     The Core Inventory was developed through iterative and collaborative processes, exploiting || of General English. It is an attempt to answer the question put by many teachers over           expertise from 
+--- INVENTORY P5 KEY LINES ---
+    2 Aims of the Project                                                                           3 Project Procedure
+
+    The intention of this project is to make the CEFR accessible to teachers and adult learners     The Core Inventory was developed through iterative and collaborative processes, exploiting
+    of General English. It is an attempt to answer the question put by many teachers over           expertise from within the two partner organisations, including examination boards that are
+    the years of what to teach at each CEFR level. It maps the communality of interpretation        Associate Members of EAQUALS. The project built on existing work and projects conducted
+    of the CEFR for English in terms of curriculum content for 16+. As will be explained            by both partners and other experts.
+    in Section 7 the aim is not to tell teachers what to teach or to prescribe a particular         The project had five main stages. A series of workshops were held, in the context of an
+    teaching methodology. The main project aims are outlined below.                                 EAQUALS ‘Special Interest Project’ (SIP). In the workshops practitioners commented on and
+    To make the CEFR tangible and provide support and guidance for teachers                         sense-checked the work completed so far and suggested approaches for the successive
+    and syllabus designers                                                                          stages.
+    The question has often been raised as what the CEFR levels mean in terms of classroom           Stage 1 Data collection and analysis
+    aims. The Inventory represents the core of English language relevant at CEFR levels A1          A number of sources were drawn on including:
+    to C1. It can thus facilitate defining objectives, writing syllabuses and planning courses.
+                                                                                                    n an analysis of the language implied by CEFR descriptors;
+    To make the teaching/planning process more transparent
+                                                                                                    n an analysis of content common to the syllabuses of EAQUALS members whose CEFR
+    Learners can sometimes find it hard to understand the aim of a particular activity, lesson         implementation was a point of excellence;
+    or indeed course, and its connection to real world needs. The Inventory will assist learners
+    in the process of realising their language learning ambitions by helping them to focus on       n an analysis of content of different series of popular course books;
+    the different aspects of the language which need to be mastered for progress to be made.        n teacher surveys.
+    It also offers a structure for negotiations between teachers and learners on course content.
+                                                                                                    The data were analysed to find consensus: points which were common to a strong majority
+    To provide support for self-directed study                                                      (80%) in each of the data sources. This defined the “core.” Other points common to different
+    The Inventory can be used as a guide to essential language for self-directed study.             sources that were considered significant were retained as “less core;” these points are
+    The Core Inventory has been created with teachers and learners in mind. Each language           shown in italics in the lists of exponents in Appendix E.
+    point appears at the level(s) at which it is considered of most relevance to the learner        Stage 2 Creation of the Inventory
+    in the classroom. What we teach, what learners can do with the language, and what we test       Following the analysis of the data collected at Stage 1, examination boards (Cambridge
+    in examinations are not always identical. The Core Inventory does not aim to provide detailed   ESOL, City & Guilds, Trinity) provided further input into which language points they
+    guidance for course book or examination developers, for who detailed specifications already     considered to be most relevant. At this stage content for C1 was discussed in detail.
+    exist in the series Waystage, Threshold Level and Vantage Level, gradually being updated
+    by the English Profile project.                                                    
+---END EARLY PAGE SLICE---
+[INVENTORY p.5 L9]     teaching methodology. The main project aims are outlined below.                                 EAQUALS ‘Special Interest Project’ (SIP). In the workshops practitioners commented on and
+[INVENTORY p.5 L9]     To make the CEFR tangible and provide support and guidance for teachers                         sense-checked the work completed so far and suggested approaches for the successive
+[INVENTORY p.5 L9]     and syllabus designers                                                                          stages.
+~
+[INVENTORY p.5 L24]     To provide support for self-directed study                                                      (80%) in each of the data sources. This defined the “core.” Other points common to different
+[INVENTORY p.5 L24]     The Inventory can be used as a guide to essential language for self-directed study.             sources that were considered significant were retained as “less core;” these points are
+[INVENTORY p.5 L24]     The Core Inventory has been created with teachers and learners in mind. Each language           shown in italics in the lists of exponents in Appendix E.
+~
+[INVENTORY p.5 L25]     The Inventory can be used as a guide to essential language for self-directed study.             sources that were considered significant were retained as “less core;” these points are
+[INVENTORY p.5 L25]     The Core Inventory has been created with teachers and learners in mind. Each language           shown in italics in the lists of exponents in Appendix E.
+[INVENTORY p.5 L25]     point appears at the level(s) at which it is considered of most relevance to the learner        Stage 2 Creation of the Inventory
+~
+[INVENTORY p.5 L29]     in examinations are not always identical. The Core Inventory does not aim to provide detailed   ESOL, City & Guilds, Trinity) provided further input into which language points they
+[INVENTORY p.5 L29]     guidance for course book or examination developers, for who detailed specifications already     considered to be most relevant. At this stage content for C1 was discussed in detail.
+[INVENTORY p.5 L29]     exist in the series Waystage, Threshold Level and Vantage Level, gradually being updated
+~
+[INVENTORY p.5 L31]     exist in the series Waystage, Threshold Level and Vantage Level, gradually being updated
+[INVENTORY p.5 L31]     by the English Profile project.                                                                 Stage 3 Writing the exponents
+[INVENTORY p.5 L31]                                                                                                     Once the Inventory was finalised, teachers wrote a preliminary version of the exponents
+~
+[INVENTORY p.5 L32]     by the English Profile project.                                                                 Stage 3 Writing the exponents
+[INVENTORY p.5 L32]                                                                                                     Once the Inventory was finalised, teachers wrote a preliminary version of the exponents
+[INVENTORY p.5 L32]                                                                                                     which were refined and revised by project team members at an iterative series of workshops.
+~
+P6 HEAD: Core Inventory || A1                                         A2                                       B1                                     B2                                        C1                                         The Inventory represents the core || Functions    Directions                                 Describing habits and routines           Checking understanding                 Critiquing and review
+--- INVENTORY P6 KEY LINES ---
+                                                                                                                                                                                                                             Core Inventory
+             A1                                         A2                                       B1                                     B2                                        C1                                         The Inventory represents the core
+Functions    Directions                                 Describing habits and routines           Checking understanding                 Critiquing and reviewing                  Conceding a point                          of English language taught at Common
+             Describing habits and routines             Describing past experiences              Describing experiences and events      Describing experiences                    Critiquing and reviewing constructively    European Framework of Reference
+             Giving personal information                Describing people                        Describing feelings and emotion        Describing feelings and emotions          Defending a point of view persuasively
+                                                                                                 Describing places                                                                Developing an argument systematically
+                                                                                                                                                                                                                             (CEFR) levels A1 to C1 in English. Only
+             Greetings                                  Describing places                                                               Describing hopes and plans
+             Telling the time                           Describing things                        Expressing opinions; language of       Developing an argument                    Emphasizing a point, feeling, issue        the features most commonly included
+             Understanding and using numbers            Obligation and necessity                    agreeing and disagreeing            Encouraging and inviting another          Expressing attitudes and feelings          at each level have been listed. In any
+             Understanding and using prices             Requests                                 Initiating and closing conversation       speaker to continue, come in              precisely                               particular context, teachers and syllabus
+                                                        Suggestions                              Managing interaction (interrupting,    Expressing abstract ideas                 Expressing certainty, probability, doubt   writers would add other language points
+                                                                                                    changing topic, resuming or         Expressing agreement and                  Expressing opinions tentatively,
+                                                                                                    continuing)                            disagreement                              hedging                                 to this minimal core, based upon an
+                                                                                                                                        Expressing opinions                       Expressing reaction, e.g. indifference     analysis of the needs and interests
+                                                                                                                                        Expressing reaction, e.g. indifference    Expressing shades of opinion and           of the learners concerned. Decisions
+                                                                                                                                        Interacting informally, reacting,            certainty                               on recycling of language have also been
+                                                                                                                                           expressing interest, sympathy,         Responding to counterarguments
+                                                                                                                                           surprise
+---END EARLY PAGE SLICE---
+[INVENTORY p.6 L31]                 common uncountable nouns                  and frequency – including word order   Conditionals, 2nd and 3rd              Modals – can’t have, needn’t have         Narrative tenses for experience,           which it is considered of most relevance
+[INVENTORY p.6 L31]              I’d like                                   Adverbs of frequency                     Connecting words expressing            Modals of deduction and speculation          incl. passive                           to the learner in the classroom.
+[INVENTORY p.6 L31]              Imperatives (+/-)                          Articles – with countable and              cause and effect, contrast etc.      Narrative tenses                          Passive forms, all                         Language testers should note that
+~
+[INVENTORY p.6 L38]              Past Simple                                Future Time (will and going to)          Modals – should have/might have/etc    Phrasal verbs, extended                                                              stage. What we teach, what learners can
+[INVENTORY p.6 L38]              Possessive adjectives                      Gerunds                                  Modals: must/have to                   Relative clauses                                                                     do with the language, and what we test
+[INVENTORY p.6 L38]              Possessive s                               Going to                                 Past continuous                        Reported speech                                                                      in examinations are not always identical.
+~
+[INVENTORY p.6 L49]              To be, including question+negatives        Prepositional phrases (place, time       Wh- questions in the past                                                                                                   n an analysis of content common to
+[INVENTORY p.6 L49]              Verb + ing: like/hate/love                   and movement)                          Will and going to, for prediction                                                                                              various CEFR-based language school
+[INVENTORY p.6 L49]                                                         Prepositions of time: on/in/at                                                                                                                                          syllabuses and popular coursebooks
+~
+[INVENTORY p.6 L56]                                                         Questions
+[INVENTORY p.6 L56]                                                         Verb + ing/infinitive: like/                                                                                                                                         Status
+[INVENTORY p.6 L56]                                                           want-would like
+~
+[INVENTORY p.6 L57]                                                         Verb + ing/infinitive: like/                                                                                                                                         Status
+[INVENTORY p.6 L57]                                                           want-would like
+[INVENTORY p.6 L57]                                                                                                                                                                                                                              The Inventory documents current best
+~
+[INVENTORY p.6 L61]                                                         Zero and 1st conditional                                                                                                                                             practice, and can be used in conjunction
+[INVENTORY p.6 L61]                                                                                                                                                                                                                              with databases of learner language like
+[INVENTORY p.6 L61]                                                                                                                                                                                                                              the forthcoming English Profile.
+~
+P7 HEAD: 4 Project Products                                                                            5 CEFR-based Scenarios || The Core Inventory Project has 3 products: this book, an essential guide and a set            Scenarios are not a new concept in theoretical and applied linguistics, or language teaching/ || of classroom posters.                                                                         learning, but t
+--- INVENTORY P7 KEY LINES ---
+[INVENTORY p.7 L10]                                                                                                    Language users and language learners have scripts and schemata for scenarios they
+[INVENTORY p.7 L10]      and less core language points plus a mapping of text types across levels. This gives
+[INVENTORY p.7 L10]                                                                                                    are familiar with. Secondly, there is a strong association with real world language use rather
+~
+[INVENTORY p.7 L16]                                                                                                    for simulated yet realistic language use by the learner. In a real-world derived scenario,
+[INVENTORY p.7 L16]      set of language exponents exemplify the language points.
+[INVENTORY p.7 L16]                                                                                                    simulations replace mere role-plays as we move from fictional personalities in artificial
+~
+[INVENTORY p.7 L21]      areas and text types for levels A1 to C1, accompanied by a brief summary of the project       of competence in real (istic) language use. Properly conceived scenarios automatically
+[INVENTORY p.7 L21]      aims and guidance. It fits onto one A3 sheet and can be used by learners as a guide           create an appropriate background to support learning and teaching where the main
+[INVENTORY p.7 L21]      to essential language for self-directed study. It is produced on the previous pages and can   consideration is that of authenticity of situations, tasks, activities, texts and language data.
+~
+[INVENTORY p.7 L27]      includes “Can do” descriptors for activities and strategies, core language points with        n quality criteria (for evaluation);
+[INVENTORY p.7 L27]      exponents, and qualitative criteria. The posters make the content of the Inventory easily
+[INVENTORY p.7 L27]                                                                                                    n aspects of competence, from strategic, through pragmatic to linguistic
+~
+P8 HEAD: 14 || SCENARIO: BUSINESS MEETING || DOMAIN                                       CONTEXT                                    TASKS                                        ACTIVITIES                                   TEXTS || Occupational                                 Organisation: Multinational                Attending meeting                            Listening as member of live                  Sustained monologue
+--- INVENTORY P8 KEY LINES ---
+[INVENTORY p.8 L83]                     Giving opinion persuasively                                                                      Guided discovery – tonality/tonicity                                             business press.
+[INVENTORY p.8 L83]                                                                                                                      Mark up text with tone units/tonic stresses and practise reading aloud.
+[INVENTORY p.8 L83]                     Intonation                                                             Home         Classroom    Devil’s advocacy: Mini-presentations – learners write mini-presentation at       Laptop/desktop
+~
+P9 HEAD: This is the rationale behind the layout.3 To emphasise the importance of real world                                         The diagram below illustrates some ways in which activities might be sequenced. || orientation of the CEFR’s action-oriented approach, the top row of the scenario first page                                  The variants illustrated in the diagram do not correspond to the particular illustrative 
+--- INVENTORY P9 KEY LINES ---
+P10 HEAD: 6 A Core Inventory: Documentation                                                                  Future || A1          A2           B1          B2            C1 || of Good Practice                                                                                   Future Time (going to) || Future Time (present continuous) || Future Time (will & going to)                             Prediction   Prediction   Predictio
+--- INVENTORY P10 KEY LINES ---
+[INVENTORY p.10 L20]      more contrasts may be expected between an intuition-based and data-based approach                  Can/could
+[INVENTORY p.10 L20]      is with exponents. The exponents produced in this project are intended to be illustrative          Modals: Possibility
+[INVENTORY p.10 L20]      rather than exhaustive. They serve as examples to learners and teachers in the same way            Might, may
+~
+[INVENTORY p.10 L39]      The lighter shading represents a lower, but still very significant, level of consensus. In         Need to/needn’t
+[INVENTORY p.10 L39]      Appendix E, less core points are given in italics.                                                 Modals: Past
+[INVENTORY p.10 L39]                                                                                                         Should have/might have/etc
+~
+P11 HEAD: 7 Guidelines for Users                                                                                   8 Conclusion || The Core Inventory is intended as a reference work not as a practical tool. The aim was                   The Core Inventory is not seen as the definitive analysis of the needs of learners of English. || to provide a simple overview of the apparent consensus on what constitutes the most            
+--- INVENTORY P11 KEY LINES ---
+[INVENTORY p.11 L38]       need                                                       everything that is in the Inventory
+[INVENTORY p.11 L38]       Adapt the exponents to your own context by                 Cut and paste lists and exponents
+[INVENTORY p.11 L38]       changing names, place names, activities etc.               uncritically into your syllabus
+~
+[INVENTORY p.11 L40]       changing names, place names, activities etc.               uncritically into your syllabus
+[INVENTORY p.11 L40]       Give learners language exponents in a                      Make learners learn lists of exponents
+[INVENTORY p.11 L40]       context whenever possible
+~
+P12 HEAD: Appendices                                                         Appendix A: Salient Characteristics || (CEFR Section 3.6, simplified) || A Salient Characteristics of CEFR levels – spoken language   23 || B CEFR-based Scenarios                                       26 || It cannot be overemphasized that Level C2 is not intended to imply native-speaker || C Mapping Text Types                                      
+--- INVENTORY P12 KEY LINES ---
+[INVENTORY p.12 L9]                                                                         competence (North 2002: CEF Case Studies volume) showed the existence of ambilingual
+[INVENTORY p.12 L9]      E Exponents for Language Content                             43   speakers well above the highest defined level (C2). Wilkins had identified a seventh level of
+[INVENTORY p.12 L9]                                                                         “Ambilingual Proficiency” in his 1978 proposal for a European scale for unit-credit schemes.
+~
+[INVENTORY p.12 L11]                                                                         “Ambilingual Proficiency” in his 1978 proposal for a European scale for unit-credit schemes.
+[INVENTORY p.12 L11]                                                                         Italics in the text below represents direct citation of CEFR descriptors.
+[INVENTORY p.12 L11]                                                                         C2
+~
+[INVENTORY p.12 L26]                                                                         allowing gaps to be readily overcome with circumlocutions. There is little obvious searching
+[INVENTORY p.12 L26]                                                                         for expressions or avoidance strategies; only a conceptually difficult subject can hinder
+[INVENTORY p.12 L26]                                                                         a natural, smooth flow of language.
+~
+P13 HEAD: B2                                                                                                 predictable everyday situations, provided the other person helps if necessary; deal || Descriptors calibrated at Level B2 represent quite a break with the content so far.                with everyday situations with predictable content, though he/she will generally have || For example at the lower end of the band there 
+--- INVENTORY P13 KEY LINES ---
+[INVENTORY p.13 L7]      disadvantages of various options; develop an argument giving reasons in support                    experience; describe past activities and personal experiences; describe habits and routines;
+[INVENTORY p.13 L7]      of or against a particular point of view; take an active part in informal discussion in familiar   describe plans and arrangements; explain what he/she likes or dislikes about something.
+[INVENTORY p.13 L7]      contexts, commenting, putting point of view clearly, evaluating alternative proposals              A2
+~
+[INVENTORY p.13 L12]      to hypotheses.
+[INVENTORY p.13 L12]                                                                                                         level that the majority of descriptors stating social functions are to be found, like use simple
+[INVENTORY p.13 L12]      Secondly, running right through the level there are two new focuses. The first is being able       everyday polite forms of greeting and address; greet people, ask how they are and react to
+~
+[INVENTORY p.13 L19]      interaction with native speakers quite possible without imposing strain on either party.
+[INVENTORY p.13 L19]                                                                                                         specifications in “The Threshold Level” for adults living abroad, like: make simple transactions
+[INVENTORY p.13 L19]      The second new focus is a new degree of language awareness: correct mistakes if they have          in shops, post offices or banks; get simple information about travel; use public transport:
+~
+[INVENTORY p.13 L43]      problems in everyday life, for example cope with less routine situations on public transport;
+[INVENTORY p.13 L43]      deal with most situations likely to arise when making travel arrangements through an agent
+[INVENTORY p.13 L43]      or when actually travelling; enter unprepared into conversations on familiar topics.
+~
+P14 HEAD: 26 || SCENARIO: ON HOLIDAY                                                                                                                                                                                    A1 || DOMAIN               CONTEXT                                                TASKS                                       ACTIVITIES                                          TEXTS || Personal             Place
+--- INVENTORY P14 KEY LINES ---
+[INVENTORY p.14 L6]       Public               public transport, entertainment                        Travelling                                  & instructions                                      description
+[INVENTORY p.14 L6]                            People: officials, hotel/shop & other personnel,       Contracting and using services (e.g. hire   Reading instructions/for information &              Transactions, conversations
+[INVENTORY p.14 L6]                            other travellers/holidaymakers                         & pick up car; check in at hotel)           orientation                                         Forms, postcards
+~
+[INVENTORY p.14 L34]       Interaction                Can interact in a simple way but communication is totally
+[INVENTORY p.14 L34]                                  dependent on repetition, rephrasing and repair.                                                                                           I’d like
+[INVENTORY p.14 L34]                                                                                                                                                                            Prepositions and prepositional
+~
+[INVENTORY p.14 L40]       Coherence                  Can link words or groups of words with very basic linear                                              Lexical                             Nationalities and countries
+[INVENTORY p.14 L40]                                  connectors like “and” or “then”.                                                                                                          Personal information
+[INVENTORY p.14 L40]                                                                                                                                                                            Things in the town, shops and
+~
+[INVENTORY p.14 L52] 
+[INVENTORY p.14 L52]       EXPONENT                                                       COMPETENCE                           ACTIVITY                                                                    ASSESSMENT
+[INVENTORY p.14 L52]       There are 500 people in our village                            Understanding & using                Teacher presentation and controlled practice using appropriate              Sequence of short role plays
+~
+[INVENTORY p.14 L67]       She lives in Switzerland and goes skiing a lot                 Connecting words (and, but,          Using short texts teacher asks students to notice the connecting            Students write a postcard
+[INVENTORY p.14 L67]       I don’t like Indian food but I like Chinese                    because)                             words and the role they play in the text. For homework students             and teacher assesses how
+[INVENTORY p.14 L67]                                                                                                           complete a text with the necessary connecting words.                        the connecting words are
+~
+[INVENTORY p.14 L87]       Does this bus go to the town centre?                           Travel & services vocabulary         Students perform controlled practice in pairs.
+[INVENTORY p.14 L87]       I want to buy a phone                                          I’d like
+[INVENTORY p.14 L87]       I’d like a cup of coffee/I’d like to go home
+~
+[INVENTORY p.14 L88]       I want to buy a phone                                          I’d like
+[INVENTORY p.14 L88]       I’d like a cup of coffee/I’d like to go home
+[INVENTORY p.14 L88]                                                                      Establish contact with people        Teacher presentation and practice in small groups/pairs.                    This assessment can be
+~
+P15 HEAD: 28 || SCENARIO: OUT TOGETHER                                                                                                                                                                              A2 || DOMAIN                 CONTEXT                                           TASKS                                              ACTIVITIES                                       TEXTS || Personal               Place:
+--- INVENTORY P15 KEY LINES ---
+[INVENTORY p.15 L4]       DOMAIN                 CONTEXT                                           TASKS                                              ACTIVITIES                                       TEXTS
+[INVENTORY p.15 L4]       Personal               Place: workplace, school                          Planning an outing in a small group                Reading for orientation                          Informational printed
+[INVENTORY p.15 L4]                              People: friends or colleagues                     Finding information on where to go/what’s on       Spoken interaction: informal discussion          material (brochures, leaflets
+~
+[INVENTORY p.15 L46]                                                                                                                                                              Travel and services vocabulary
+[INVENTORY p.15 L46]       COHERENCE                Can link groups of words with simple connectors like “and, “but” and
+[INVENTORY p.15 L46]                                “because”.
+~
+[INVENTORY p.15 L71] 
+[INVENTORY p.15 L71]       3          Scan for specific services /information (e.g.    Classroom– Teacher 2                           Search reading activity                         Authentic leaflets, brochures, adverts etc
+[INVENTORY p.15 L71]                  times, prices)                                                                                  Information-gap group work                      for tourist and cultural offers
+~
+[INVENTORY p.15 L93]                  and use gesture to clarify.
+[INVENTORY p.15 L93]       7          All                                                                                             Search reading activity                         Websites and infos identified and collected
+[INVENTORY p.15 L93]                                                                   Classroom– Teacher 1                           Relating offers found                           by students
+~
+P16 HEAD: 30 || SCENARIO: ONLINE FORUM                                                                                                                                                                          B1 || DOMAIN                    CONTEXT                                          TASK                                           ACTIVITIES                                      TEXTS || Occupational/             Setting: W
+--- INVENTORY P16 KEY LINES ---
+[INVENTORY p.16 L4]       DOMAIN                    CONTEXT                                          TASK                                           ACTIVITIES                                      TEXTS
+[INVENTORY p.16 L4]       Occupational/             Setting: Work/domestic                           Reading online comments/conversation           Participating in online discussion/debate       Messageboard/blog posts
+[INVENTORY p.16 L4]       Personal                  Location: home/office                            Contributing to online discussion              Written production
+~
+[INVENTORY p.16 L9]       LEVEL                   B1                                                                          COMPETENCES
+[INVENTORY p.16 L9]       CAN-DOS*                Can read columns/blogs and other entries in which someone takes             STRATEGIC                     dentify unfamiliar words from the context on topics related to his/
+[INVENTORY p.16 L9]                               a stand on a current topic or event and understand the overall                                            her field and interests.
+~
+[INVENTORY p.16 L69]                       clarification – correct slips/errors
+[INVENTORY p.16 L69]       3               Identify unknown language from context – Identify key         Classroom                          Reading comprehension – work on                  Texts from special interest
+[INVENTORY p.16 L69]                       points and ideas in a text on a familiar topic and avoid                                         identifying main points, recognising opinion.    magazines/websites
+~
+[INVENTORY p.16 L75]       3               Pragmatic – agreeing disagreeing/politeness conventions       Classroom                          Analysis/discussion of conventions in online     Article – “Netiquette”
+[INVENTORY p.16 L75]                       Reading – understanding main ideas                                                               vs other discourse models
+[INVENTORY p.16 L75] 
+~
+[INVENTORY p.16 L93]      2 Lexis and grammar – working on lexis and structure
+[INVENTORY p.16 L93]      3 Reading skills – text comprehension work
+[INVENTORY p.16 L93]      4 Writing skills – writing accurately and fluently – managing interaction
+~
+P17 HEAD: 32 || SCENARIO: START UP                                                                                                                                                                                B2 || DOMAIN                 CONTEXT                                          TASKS                                             ACTIVITIES                                        TEXTS || Occupational           Organisat
+P18 HEAD: 34 || SCENARIO: RESEARCH                                                                                                                                                                                     C1 || DOMAIN             CONTEXT                                      TASKS                              ACTIVITIES                                                           TEXTS || Educational        Location: Un
+--- INVENTORY P18 KEY LINES ---
+[INVENTORY p.18 L6]                          Persons: Tutors/ Lecturers/                  Collect data                       Taking & making notes                                                Articles, reports & other academic/
+[INVENTORY p.18 L6]                          Researchers / Fellow students                Produce academic paper             Reading for information and argument                                 scientific texts
+[INVENTORY p.18 L6]                                                                                                          Writing an essay                                                     Notes, outline, essay
+~
+[INVENTORY p.18 L18]                                the original that the notes could also be useful to other people.             STRATEGIC                 Inferencing: Use contextual, grammatical and lexical cues to infer
+[INVENTORY p.18 L18]                                Can understand in detail lengthy, complex texts likely to be                                            attitude and intentions in other authors.
+[INVENTORY p.18 L18]                                encountered in academic life, identifying finer points of detail                                        Planning: Prepare an outline, integrating points from different sources.
+~
+[INVENTORY p.18 L76]                                                                                                                                                               Groups                         encyclopaedias
+[INVENTORY p.18 L76]                     Read about topic              ■■ Reading comprehension and efficiency cues                                                                                               Academic
+[INVENTORY p.18 L76]                                                                                                                                                               Whole class
+~
+[INVENTORY p.18 L78]                                                                                                                                                               Whole class
+[INVENTORY p.18 L78]                     Listen to lectures on         ■■ Practise to improve reading efficiency (anticipation, reading speed, timed reading)                                                     publications
+[INVENTORY p.18 L78]                     topic                                                                                                                                     Self-access centre
+~
+[INVENTORY p.18 L80]                     topic                                                                                                                                     Self-access centre
+[INVENTORY p.18 L80]                                                   ■■ Practise to improve reading comprehension (markers, increase vocabulary range)                                                          Online/live lectures
+[INVENTORY p.18 L80]                     Take notes                                                                                                                                Library
+~
+[INVENTORY p.18 L82]                     Take notes                                                                                                                                Library
+[INVENTORY p.18 L82]                                                   ■■ Read about topic (5 sources from books, journals, dissertations, other) and make notes,         copy                                    Reading exercises
+[INVENTORY p.18 L82]                     Make notes                       quotes, take references following formats. Practise quoting and referencing                              Home
+~
+P19 HEAD: Appendix C Mapping Text Types                                                                                                                       A1           A2         B1            B2           C1 || Produced by Brian North from analysis of CEFR descriptors: copyright withheld                               Spoken Sources || for a forthcoming publication.                                                           
+--- INVENTORY P19 KEY LINES ---
+P20 HEAD: Appendix D Mapping Language Content                                                               Discourse Functions || Initiating and closing conversation || Produced from main project sources (descriptor analysis, analysis of CEFR-based syllabi,          Checking understanding || course books, examination content)                                                                Managing interaction (interrupting, ||
+--- INVENTORY P20 KEY LINES ---
+[INVENTORY p.20 L33]                                                                                                        formal and informal speech and writing
+[INVENTORY p.20 L33]       Arrangements/ -ing to meet people
+[INVENTORY p.20 L33]                                                                                                        Simple Verb Forms
+~
+P21 HEAD: Present Perfect                                             Pronouns || Present Perfect                                             Personal - subject || Present Perfect / Past Simple                               Possessives || Present Perfect Continuous                                  Possessive adjectives || Gerund & Infinitive                                         Use of ‘s, s’ || I’d like                     
+--- INVENTORY P21 KEY LINES ---
+[INVENTORY p.21 L5]      Present Perfect Continuous                                  Possessive adjectives
+[INVENTORY p.21 L5]      Gerund & Infinitive                                         Use of ‘s, s’
+[INVENTORY p.21 L5]      I’d like                                                    Possessive pronouns
+~
+[INVENTORY p.21 L6]      Gerund & Infinitive                                         Use of ‘s, s’
+[INVENTORY p.21 L6]      I’d like                                                    Possessive pronouns
+[INVENTORY p.21 L6]      Gerunds                                                     Prepositions and prepositional phrases
+~
+[INVENTORY p.21 L7]      I’d like                                                    Possessive pronouns
+[INVENTORY p.21 L7]      Gerunds                                                     Prepositions and prepositional phrases
+[INVENTORY p.21 L7]      to + infinitive (express purpose)                           Common prepositions
+~
+[INVENTORY p.21 L8]      Gerunds                                                     Prepositions and prepositional phrases
+[INVENTORY p.21 L8]      to + infinitive (express purpose)                           Common prepositions
+[INVENTORY p.21 L8]      Verb + to + infinitive                                      Prepositional phrases (time &
+~
+[INVENTORY p.21 L9]      to + infinitive (express purpose)                           Common prepositions
+[INVENTORY p.21 L9]      Verb + to + infinitive                                      Prepositional phrases (time &
+[INVENTORY p.21 L9]                                                                  movement)
+~
+P22 HEAD: Wide range such as extremely, much || too                                           Appendix E Exponents || Collocation of intensifiers || Lexis || for Language Content || Nationalities and countries                   Content given in italics was considered less “core” in the analysis || Personal information || Food and drink
+--- INVENTORY P22 KEY LINES ---
+[INVENTORY p.22 L2]      Wide range such as extremely, much
+[INVENTORY p.22 L2]      too                                           Appendix E Exponents
+[INVENTORY p.22 L2]      Collocation of intensifiers
+~
+[INVENTORY p.22 L7]                                                    for Language Content
+[INVENTORY p.22 L7]      Nationalities and countries                   Content given in italics was considered less “core” in the analysis
+[INVENTORY p.22 L7]      Personal information
+~
+[INVENTORY p.22 L28]      …                                             n How much does the room cost?                                 n My brother goes to work at 8 o’clock.
+[INVENTORY p.22 L28]      Summarising exponents; briefly, all in all,      45 Euros per night.
+[INVENTORY p.22 L28]                                                                                                                   n I get the bus to college every day.
+~
+[INVENTORY p.22 L32]                                                    n The train ticket to York is 7 pounds
+[INVENTORY p.22 L32]      Colloquial language                                                                                          n I always go swimming on Tuesdays.
+[INVENTORY p.22 L32]                                                        50 (pence).
+~
+[INVENTORY p.22 L44]      Formal and informal registers                 n Do you have the time please?
+[INVENTORY p.22 L44]                                                                                                                   n I don’t like Indian food but I like Chinese.
+[INVENTORY p.22 L44]      Idiomatic expressions
+~
+P23 HEAD: 58 Imperatives (+/-)                        73 Future                                        124 Pronouns                                   n It starts at 6 o’clock. || n Sit down, please.                         74 Going to                                      125 Simple personal                            n They lived there for ten years. || n Go away!                                  n We are going to make a pizza
+--- INVENTORY P23 KEY LINES ---
+[INVENTORY p.23 L12]      59 Questions                                                                                                                                n She has a dog, but I don’t have a pet.
+[INVENTORY p.23 L12]                                                  85 I’d like                                      127 Possessive adjectives
+[INVENTORY p.23 L12]      60 Questions                                                                                                                                n I’d like an apple juice, please.
+~
+[INVENTORY p.23 L13]                                                  85 I’d like                                      127 Possessive adjectives
+[INVENTORY p.23 L13]      60 Questions                                                                                                                                n I’d like an apple juice, please.
+[INVENTORY p.23 L13]                                                  n I’d like a cup of coffee.                      n This is my seat.
+~
+[INVENTORY p.23 L14]      60 Questions                                                                                                                                n I’d like an apple juice, please.
+[INVENTORY p.23 L14]                                                  n I’d like a cup of coffee.                      n This is my seat.
+[INVENTORY p.23 L14]      n Is she from Egypt?                                                                                                                        n Your jacket is on the chair.
+~
+[INVENTORY p.23 L16]      n Is she from Egypt?                                                                                                                        n Your jacket is on the chair.
+[INVENTORY p.23 L16]                                                  n I’d like to go home.                           n Is this your pen?
+[INVENTORY p.23 L16]      n Do you like dancing?                                                                                                                      n I live by the sea.
+~
+[INVENTORY p.23 L17]                                                  n I’d like to go home.                           n Is this your pen?
+[INVENTORY p.23 L17]      n Do you like dancing?                                                                                                                      n I live by the sea.
+[INVENTORY p.23 L17]                                                                                                   n That’s our house.
+~
+[INVENTORY p.23 L19]                                                                                                   n That’s our house.
+[INVENTORY p.23 L19]      n What is your name?                        86 Verb + -ing like/hate/love
+[INVENTORY p.23 L19]                                                                                                                                                  140 Determiners
+~
+[INVENTORY p.23 L21]                                                                                                                                                  140 Determiners
+[INVENTORY p.23 L21]                                                  n I love swimming.                               128 Possessive ‘s
+[INVENTORY p.23 L21]      n Why are we waiting?
+~
+[INVENTORY p.23 L24]                                                                                                   n It’s Mary’s turn to buy coffee.              141 Basic (e.g. any, some, a lot of)
+[INVENTORY p.23 L24]                                                  n I don’t like waiting for buses.
+[INVENTORY p.23 L24]      n What time is it?                                                                                                                          n I need a lot of sleep.
+~
+[INVENTORY p.23 L26]      n What time is it?                                                                                                                          n I need a lot of sleep.
+[INVENTORY p.23 L26]                                                  n I hate being late.                             n The girl’s hair was bright red.
+[INVENTORY p.23 L26]      n How much does it cost?                                                                                                                    n Do you have any cheese?
+~
+[INVENTORY p.23 L28]      n How much does it cost?                                                                                                                    n Do you have any cheese?
+[INVENTORY p.23 L28]                                                  n I like sitting in the sun and doing nothing.   n This is the students’ room.
+[INVENTORY p.23 L28]      n When did you arrive?                                                                                                                      n I’d like some vegetables, please.
+~
+[INVENTORY p.23 L29]                                                  n I like sitting in the sun and doing nothing.   n This is the students’ room.
+[INVENTORY p.23 L29]      n When did you arrive?                                                                                                                      n I’d like some vegetables, please.
+[INVENTORY p.23 L29]                                                  103 Modals                                       129 Possessive pronouns
+~
+[INVENTORY p.23 L35]      64 Present simple                                                                                                                           145 Common
+[INVENTORY p.23 L35]                                                  n I can’t swim.                                  n That is her coat.
+[INVENTORY p.23 L35]      n She eats fruit every day.                                                                                                                 n She is wearing a red skirt.
+~
+[INVENTORY p.23 L61]                                                  n How many sisters do you have?
+[INVENTORY p.23 L61]      n She fell and broke her leg.                                                                n They like to play football in the evening.
+[INVENTORY p.23 L61]                                                  n Do you like cheese?                                                                           151 Adverbs
+~
+[INVENTORY p.23 L62]      n She fell and broke her leg.                                                                n They like to play football in the evening.
+[INVENTORY p.23 L62]                                                  n Do you like cheese?                                                                           151 Adverbs
+[INVENTORY p.23 L62]      n I lived in Paris for 6 months.                                                             n On Tuesdays she goes to college.
+~
+[INVENTORY p.23 L69]                                                                                                                                                  n We sometimes meet Susan here.
+[INVENTORY p.23 L69]      n I moved to Madrid when I was 15.          123 There is/there are                           n They live in Reading.
+[INVENTORY p.23 L69]                                                                                                                                                  n I never go to the gym after work.
+~
+P24 HEAD: 160 Intensifiers || 161 Very basic (very, really) || n I work in a factory. || n They like shopping. || A2 || n She’s a very tall girl. || 173 Clothes                                   2 Functions/notions                         n They are seeing Helen later tonight. || n John is a really good friend.              n You can’t wear jeans at work.               9 Describing habits and routines            18 Obligations
+--- INVENTORY P24 KEY LINES ---
+[INVENTORY p.24 L5] 
+[INVENTORY p.24 L5]                                                   n They like shopping.
+[INVENTORY p.24 L5]                                                                                                 A2
+~
+[INVENTORY p.24 L11]      166 Lexis                                    n I bought a new T-shirt.                     n On Sundays I visit my mother.             n We have to get home. Grandad is waiting
+[INVENTORY p.24 L11]      167 Nationalities and countries              n I don’t like wearing skirts or dresses.     n I phone my family at the weekend.            for us.
+[INVENTORY p.24 L11]      n Pedro is Spanish but he works in France.      I prefer jeans.                            n The director comes to our office          n We must hurry. We are late.
+~
+[INVENTORY p.24 L27]                                                                                                 n It’s small, round and made of rubber.
+[INVENTORY p.24 L27]      n I like fresh fruit for breakfast.                                                                                                    n Last year I went to Spain for a walking
+[INVENTORY p.24 L27]                                                   175 Dimensions                                12 Requests                                    holiday. Sometimes I stayed in local
+~
+[INVENTORY p.24 L34]                                                   n Scottish mountains are not very high.       n Could I have a glass of milk, please?        edge of a forest beside a small river.
+[INVENTORY p.24 L34]      n I don’t like fish.
+[INVENTORY p.24 L34]                                                   176 Ways of travelling                        n Could you pass the sugar, please?            I ate some food and watched the sun
+~
+[INVENTORY p.24 L51]                                                   192 Holidays                                  n You could try the Internet
+[INVENTORY p.24 L51]      171 Travel and services vocabulary                                                                                                        but I didn’t like it. Finally we stayed
+[INVENTORY p.24 L51]                                                   193 Work and jobs                             15 Invitations                                 a week in Capri.
+~
+[INVENTORY p.24 L54]      n Does this bus go to the town centre?
+[INVENTORY p.24 L54]                                                   194 Shopping                                  n Would you like to come to my party?       55 Verb forms
+[INVENTORY p.24 L54]      n I want to buy a phone.
+~
+[INVENTORY p.24 L64]      n They live in Brighton.
+[INVENTORY p.24 L64]                                                                                                 17 Arrangements/-ing to meet people         n Break the glass in an emergency.
+[INVENTORY p.24 L64] 
+~
+P25 HEAD: 59 Questions                                75 Present continuous for the future              88 Verb + to + infinitive                        n I must phone her tonight. It’s her || 60 Questions                                (arrangements)                                    n She wants to go home now.                         birthday. || n Nareene’s playing basketball tonight.           n I forgot to lock the door.
+--- INVENTORY P25 KEY LINES ---
+[INVENTORY p.25 L1] 
+[INVENTORY p.25 L1]      59 Questions                                75 Present continuous for the future              88 Verb + to + infinitive                        n I must phone her tonight. It’s her
+[INVENTORY p.25 L1]      60 Questions                                (arrangements)                                    n She wants to go home now.                         birthday.
+~
+[INVENTORY p.25 L22]      64 Present simple                           80 Present Perfect                                94 Phrasal Verbs                                    It’s bad for your teeth.
+[INVENTORY p.25 L22]      n Do you like British food?                 81 Present perfect                                95 Phrasal verbs, common                         121 Nouns
+[INVENTORY p.25 L22]                                                  n He has lost his wallet.                         n He got up at 6 o’clock.
+~
+[INVENTORY p.25 L26]                                                  n Have you got your results yet?                  n Put your coat on, it’s raining.                much and many
+[INVENTORY p.25 L26]      n I love this programme.
+[INVENTORY p.25 L26]                                                                                                    n The plane takes off in few minutes.            n She has eight chairs in her lounge.
+~
+[INVENTORY p.25 L34]      n What is he wearing?                       n Have they come back form the                    105 Can/could
+[INVENTORY p.25 L34]                                                     supermarket?                                   n Could I use your computer?                     n Would you like a piece of cake/cup
+[INVENTORY p.25 L34]      66 Past                                                                                         Yes. Of course you can.                           of tea?
+~
+[INVENTORY p.25 L41]                                                                                                    n Can I have some more spaghetti, please?        126 Possessives
+[INVENTORY p.25 L41]      n She bought some flowers for her mother.   84 Gerund and infinitive
+[INVENTORY p.25 L41]                                                                                                    106 Modals: Possibility                          128 Use of ‘s and s’
+~
+[INVENTORY p.25 L43]                                                                                                    106 Modals: Possibility                          128 Use of ‘s and s’
+[INVENTORY p.25 L43]      n I began to play chess when I was 5.       86 Gerunds
+[INVENTORY p.25 L43]                                                                                                                                                     n I’ll meet you outside Mary’s house.
+~
+[INVENTORY p.25 L50]                                                                                                    n John may know the answer                       n The children’s clothes are all dirty.
+[INVENTORY p.25 L50]      n It was raining, so we decided to          86b Verb + -ing/infinitive                            to your question.
+[INVENTORY p.25 L50]         get a taxi.                              (like / want - would like                                                                          129 Possessive pronouns
+~
+[INVENTORY p.25 L51]      n It was raining, so we decided to          86b Verb + -ing/infinitive                            to your question.
+[INVENTORY p.25 L51]         get a taxi.                              (like / want - would like                                                                          129 Possessive pronouns
+[INVENTORY p.25 L51]                                                  n I love playing tennis.                          108 Possibly, probably, perhaps                  n That’s not our ball, it’s theirs.
+~
+[INVENTORY p.25 L52]         get a taxi.                              (like / want - would like                                                                          129 Possessive pronouns
+[INVENTORY p.25 L52]                                                  n I love playing tennis.                          108 Possibly, probably, perhaps                  n That’s not our ball, it’s theirs.
+[INVENTORY p.25 L52]      69 Used to                                                                                    ■■ I’ll probably see you later.
+~
+[INVENTORY p.25 L54]      69 Used to                                                                                    ■■ I’ll probably see you later.
+[INVENTORY p.25 L54]                                                  n I hate washing up.                                                                               n It always wags its tail when it’s happy.
+[INVENTORY p.25 L54]      n She used to be a ballet dancer.
+~
+[INVENTORY p.25 L55]                                                  n I hate washing up.                                                                               n It always wags its tail when it’s happy.
+[INVENTORY p.25 L55]      n She used to be a ballet dancer.
+[INVENTORY p.25 L55]                                                  n I enjoy dancing                                 ■■ Lionel Messi is probably Argentina’s most
+~
+[INVENTORY p.25 L56]      n She used to be a ballet dancer.
+[INVENTORY p.25 L56]                                                  n I enjoy dancing                                 ■■ Lionel Messi is probably Argentina’s most
+[INVENTORY p.25 L56]      n He used to wear glasses but now                                                                                                              n Is Heather a friend of yours?
+~
+[INVENTORY p.25 L59]                                                                                                        famous footballer.
+[INVENTORY p.25 L59]                                                  n Would you like to go to the cinema?
+[INVENTORY p.25 L59]         he uses contacts.                                                                                                                           130 Prepositions and prepositional
+~
+[INVENTORY p.25 L63]      73 Future                                                                                                                                      phrases
+[INVENTORY p.25 L63]                                                  87 To + infinitive (express purpose)              111 Modals: Obligation & Necessity
+[INVENTORY p.25 L63]      74 Going to                                                                                                                                    132 Prepositions of time: on/at/in
+~
+[INVENTORY p.25 L68]                                                  n They are going to Scotland to see               n You must get to work on time.
+[INVENTORY p.25 L68]                                                                                                                                                     n I’ll read the book during the holidays.
+[INVENTORY p.25 L68]      n She’s going to have an operation             the Loch Ness monster.
+~
+P26 HEAD: 133 Prepositional phrases (place, time        149 Adjectives – comparative, –                 166 Lexis                                      178 Adjectives: personality, description, || and movement)                                 use of than                                                                                    feelings || 169 Food and drink || n He went inside the building.                n This book i
+--- INVENTORY P26 KEY LINES ---
+[INVENTORY p.26 L5]      n He went inside the building.                n This book is more interesting than these                                                     n Pedro is a quiet and serious boy.
+[INVENTORY p.26 L5]                                                                                                    n I love strawberries and cream.
+[INVENTORY p.26 L5]      n We walked along the beach.                     ones.                                                                                       n She is tall, blonde and wears very
+~
+[INVENTORY p.26 L20]                                                                                                       I want to buy some stamps.                  192 Holidays
+[INVENTORY p.26 L20]      n I love pizza, but the pizzas at Gino’s      151 Adverbs                                     n Where can I buy some coffee beans?           193 Work and jobs
+[INVENTORY p.26 L20]         are not very good.
+~
+[INVENTORY p.26 L57]         That night the volcano erupted.            ■■ The water is quite cold.
+[INVENTORY p.26 L57]      147 Ending in ‘-ed’ and ‘-ing’                ■■ I am so happy with my new flat.
+[INVENTORY p.26 L57]      n The film was really boring.
+~
+P27 HEAD: B1                                                                                         41 Checking understanding || From speaker’s point of view || 46 Discourse Markers || 48 Linkers: sequential – past time (later) || n Is that clear?                           n He finished the e-mail and then went out || 2 Functions/ notions                          n Well, actually . . . || n Do you follow me? || for a while.
+--- INVENTORY P27 KEY LINES ---
+[INVENTORY p.27 L29]         places. I went scuba-diving while my                                                    42 Managing interaction (interrupting,        of people you’ve invited.
+[INVENTORY p.27 L29]                                                    ■■ If you like action movies you will like
+[INVENTORY p.27 L29]         boyfriend went on an elephant ride.            this one                                 changing topic, resuming or continuing)    n Therefore, it is cheaper to take the bus.
+~
+[INVENTORY p.27 L34]         of food. We had a great time.                                                           n Sorry, to interrupt you but . . .
+[INVENTORY p.27 L34]                                                    ■■ I think you should read this book.                                                   discourse
+[INVENTORY p.27 L34]      21 Describing feelings, emotions,                                                          n I have a question.                       ■■ Right.
+~
+[INVENTORY p.27 L36]      21 Describing feelings, emotions,                                                          n I have a question.                       ■■ Right.
+[INVENTORY p.27 L36]                                                    ■■ I liked this book because . . .
+[INVENTORY p.27 L36]      attitudes                                                                                                                             ■■ Really?
+~
+[INVENTORY p.27 L49]      n I’m sorry to hear that.                     n Excuse me- can I talk to you for           Changing the topic
+[INVENTORY p.27 L49]                                                        a minute?                                                                           ■■ You know, I don’t like her either.
+[INVENTORY p.27 L49]                                                                                                 n Anyway, . . .
+~
+P28 HEAD: 55 Verb forms                                    n They had already paid by the time             89 Conditionals                                 106 Modals: Possibility || 66 Past                                               I asked for the bill.                      90 Zero and first conditional                   109 Might, may, will, probably || 67 Simple past                                   n Ahmed had just arr
+--- INVENTORY P28 KEY LINES ---
+[INVENTORY p.28 L10] 
+[INVENTORY p.28 L10]      n They had so much fun that they forgot          n If they continue to play this badly,          ■■ We’ll go swimming if the water is            n Are you going to have a party in your
+[INVENTORY p.28 L10]           to check what the time was.                    Liverpool are going to lose the cup.            warm enough.                                    new flat? I don’t know. I may, I may not.
+~
+[INVENTORY p.28 L41]           afternoons.                                    there in 2003 and 2007. Have you             97    Passives                                  n I have to make an appointment this
+[INVENTORY p.28 L41]      ■■ I never used /didn’t use to like olives,         been there?                                  98 Simple passive                                  week. It hurts!
+[INVENTORY p.28 L41]           but now I love them.                        n He’s won every match so far.                  n The lock was broken.
+~
+[INVENTORY p.28 L42]      ■■ I never used /didn’t use to like olives,         been there?                                  98 Simple passive                                  week. It hurts!
+[INVENTORY p.28 L42]           but now I love them.                        n He’s won every match so far.                  n The lock was broken.
+[INVENTORY p.28 L42]                                                                                                                                                       116 Ought to
+~
+[INVENTORY p.28 L54]           get up early and go to the beach.                for about 5 years.                                                                         117 Need to
+[INVENTORY p.28 L54]                                                                                                       n She said she liked brown bread.
+[INVENTORY p.28 L54]                                                       n I have studied French since I was                                                             ■■ I need to get back to work.
+~
+P29 HEAD: 118 Modals: Past                             155 (Adjectives and) adverbs                    ■■ The maths test was unbelievably easy.      189 Topics || 119 Should have, might have/etc.             n She’s a good singer. She sings really well.   ■■ That’s much too difficult for a B1 test.   195 Leisure activities || n We had a great time in Crete. You should   n The instructions were not very clear.                  
+--- INVENTORY P29 KEY LINES ---
+[INVENTORY p.29 L20] 
+[INVENTORY p.29 L20]      n I would like milk in my tea.               ■■ There will probably be some speeches         171 Travel and services vocabulary
+[INVENTORY p.29 L20]                                                      after the meal.                              n I’m sorry, we don’t accept cheques.
+~
+P30 HEAD: B2                                                                                               27 Synthesizing, evaluating, glossing || information || n Fantastic idea! || n Brilliant! || n To sum up, the government will need || 2 Functions/ notions                            ■■ He was born in a little village in the || to cut spending for the next five years.     n Great! || North East of Estonia on the 22nd
+--- INVENTORY P30 KEY LINES ---
+[INVENTORY p.30 L10]                                                         North East of Estonia on the 22nd
+[INVENTORY p.30 L10]      20 Describing experiences                                                                                                                         n Whatever.
+[INVENTORY p.30 L10]                                                         of October, 1928.                             n All in all, it was a miserable performance.
+~
+[INVENTORY p.30 L41]      n Why should we suffer just because             25 Expressing certainty, probability, doubt
+[INVENTORY p.30 L41]         our neighbours like loud parties?                                                             29 Expressing opinions                           n It was really good when ….
+[INVENTORY p.30 L41]                                                      ■■ I’m absolutely certain it’s going to rain.
+~
+[INVENTORY p.30 L58]      n How long are you going to Jamaica for?        26 Generalising and qualifying
+[INVENTORY p.30 L58]         I’d love to see the photos when you          ■■ On the whole I think it is a good idea.       31 Expressing agreement/ disagreement            n That’s the reason I don’t want to work
+[INVENTORY p.30 L58]         get back.                                    ■■ Generally speaking, the teachers are          n That’s just what I was thinking.                  there anymore.
+~
+P31 HEAD: ■■ Let me know if you have any questions?      n Pilar, would you like to kick off?             Invitation in one-to-one interaction            n Consequently, he moved to London || ■■ Does that make sense?                       n Shall we begin?                                n Don’t you agree? || to be closer to his family. || From listener’s point of view                  During the meeting                        
+--- INVENTORY P31 KEY LINES ---
+[INVENTORY p.31 L1] 
+[INVENTORY p.31 L1]      ■■ Let me know if you have any questions?      n Pilar, would you like to kick off?             Invitation in one-to-one interaction            n Consequently, he moved to London
+[INVENTORY p.31 L1]      ■■ Does that make sense?                       n Shall we begin?                                n Don’t you agree?
+~
+[INVENTORY p.31 L20]                                                     n We don’t have time to go into that matter
+[INVENTORY p.31 L20]                                                                                                         on this.                                     n To begin, I would like to introduce
+[INVENTORY p.31 L20]      ■■ So what you‘re really saying is . . .                                                                                                           my colleagues.
+~
+[INVENTORY p.31 L24]      ■■ Am I right in assuming . . .                                                                                                                 n Furthermore, I believe that the best way
+[INVENTORY p.31 L24]                                                     n Let’s get back to the issue under              n Hey, you did something like that,
+[INVENTORY p.31 L24]      42 Managing interaction (interrupting,            discussion, shall we?                            didn’t you?                                     forward is to provide more training.
+~
+[INVENTORY p.31 L38]                                                                                                      n Tell me all about it.
+[INVENTORY p.31 L38]      ■■ Yes, I know, but . . . !                    n I’d like to say a few words here.                                                              n Regarding our position on nuclear
+[INVENTORY p.31 L38]                                                                                                      n I don’t believe it!                              power, that has not changed.
+~
+[INVENTORY p.31 L72]      43 Taking the initiative in interaction                                                                                                            that made him famous, ‘Working Boy’.
+[INVENTORY p.31 L72]                                                     n I’m all ears.                                  n I would like to tell you more. However,
+[INVENTORY p.31 L72]      Control and delegation at start
+~
+[INVENTORY p.31 L75]                                                     n I’m listening.                                    that is as much as I am allowed to reveal    68 Past continuous (narrative)
+[INVENTORY p.31 L75]      n Andre, would you like begin?
+[INVENTORY p.31 L75]                                                                                                         at this time.                                n Antonio was walking away from the
+~
+P32 HEAD: trying to get home but the buses were     n Will you be using the car tomorrow?              tomorrow.                                    to be compulsory, has now been || not running. He was just crossing the                                                     n She wished she hadn’t hurt his feelings. || dropped from the syllabus. || 78 Future perfect || bridge to safety when he heard the                           
+--- INVENTORY P32 KEY LINES ---
+[INVENTORY p.32 L18]      70 Would expressing habit in the past        n Julia will have been studying Economics       n I’ll take you up on that offer.
+[INVENTORY p.32 L18]                                                                                                                                                n You shouldn’t have read her journal.
+[INVENTORY p.32 L18]      n Every autumn we would steal apples            for 5 years when she graduates next
+~
+P33 HEAD: ■■ The education I received was first-rate. || ■■ Charity begins at home. || n The story has been told many times || before. Nonetheless, it is still a warning   C1 || to us all. || 2 Functions/ notions                            27 Synthesizing, evaluating, || 151 Adverbs                                                                                                                                     glossing infor
+--- INVENTORY P33 KEY LINES ---
+[INVENTORY p.33 L14]                                                                                                      n Well it would be all right if they came out
+[INVENTORY p.33 L14]      n The train goes direct to London without       180 Summarising exponents                          and said it, but I have a bit of a problem   n To cut a long story short, he ended
+[INVENTORY p.33 L14]         even stopping at York.                       (briefly, all in all . . . )                       with . . .                                      up sleeping on my floor.
+~
+[INVENTORY p.33 L53]                                                                                                      probability, doubt
+[INVENTORY p.33 L53]      ■■ I am entirely satisfied that he followed                                                     n It is highly likely that the airport will     29 Expressing opinions
+[INVENTORY p.33 L53]         the correct procedure.                       189 Topics
+~
+P34 HEAD: 30 Expressing shades of opinion                n What are you trying to say?                       n There are several reasons for this: one . .      n He’s not Roger Federer but he is a very || and certainty                                                                                          . , two . . . , and finally . . .                 good tennis player. || n Absolutely! || n There’s no doubt about the fac
+--- INVENTORY P34 KEY LINES ---
+[INVENTORY p.34 L42]                                                                                                         n I have to admit that . . .                          I still think . . .
+[INVENTORY p.34 L42]         people exactly like me.                        that it . . .
+[INVENTORY p.34 L42]                                                                                                         n It is true that . . .                            n There is no evidence to show that ….
+~
+[INVENTORY p.34 L45]      n I thought the meeting was a missed           n The plot involves the disappearance
+[INVENTORY p.34 L45]         opportunity to actually do something           of a sacred sword and introduces us              n Though I hate to say it, I think you are         n On the contrary, . . .
+[INVENTORY p.34 L45]         good for a change. But I know that when        to various levels of castle intrigue.                right that . . .                               n I think you have misunderstood the point
+~
+[INVENTORY p.34 L53]         carry on just the same as before. If they      now from the castle kitchens. The master                                                               but there are problems with your
+[INVENTORY p.34 L53]                                                                                                         n The main point I’d like to emphasize here
+[INVENTORY p.34 L53]         really wanted to make a difference they        of gothic science fiction has provided                                                                 analysis of the situation.
+~
+[INVENTORY p.34 L67]      n To be honest, I simply don’t care.                                                               n After turning the whole house upside-            n No matter how you look at it, he made
+[INVENTORY p.34 L67]                                                        read the previous books in the series.
+[INVENTORY p.34 L67]      n Why bother?                                                                                          down, the police found nothing.                   a mistake.
+~
+P35 HEAD: 46 Discourse Markers                             55 Verb forms                                     n In the summer we went to Devon for             ■■ This time next year I’ll be sun bathing || 54a Markers to structure and signpost            66 Narrative tenses for experiences,                 years. My Dad would ask us to navigate.          on my yacht in Antibes. I’ll be mixing with || informal speech and writing 
+--- INVENTORY P35 KEY LINES ---
+[INVENTORY p.35 L7]                                                       67 Simple past (narrative)
+[INVENTORY p.35 L7]          we had last year. Mind you, we’ll still                                                           read the road signs. Usually we counted          fancy restaurants.
+[INVENTORY p.35 L7]                                                       n I went home that evening in a very                 cars too. I would count VWs; my more
+~
+[INVENTORY p.35 L30]                                                                                                            had been inseparable. Although he had            holiday.
+[INVENTORY p.35 L30]      n Profits are likely to fall this year.             scattered over every available space              known that it couldn’t last, it surprised
+[INVENTORY p.35 L30]         Consequently, we need to prepare our             in the dining room. John was keeping              him just how quickly things had changed.      ■■ If I were rich, I would have bought that
+~
+[INVENTORY p.35 L42]                                                                                                            been out celebrating the end of term
+[INVENTORY p.35 L42]      n Despite the clear danger that was                 her brothers loved exploring the coves
+[INVENTORY p.35 L42]                                                                                                            with her boyfriend, then there was only       ■■ I wish I’d studied a bit harder.
+~
+[INVENTORY p.35 L49]         responsible for what happened.                   down the rocky path that led to Shell Bay                                                          don’t you?
+[INVENTORY p.35 L49]                                                          and go for a swim before breakfast.            76 Futures (revision)                            ■■ If only he’d take more care of his health.
+[INVENTORY p.35 L49]      n The cost of fuel has gone up. Therefore
+~
+P36 HEAD: 97 Passives                                     166 Lexis                                          186 Eliminating false friends, e.g. || 99 Passive forms, all                           181 Collocations, e.g.                             ■■ In the chemistry class they performed || ■■ He’ll be given a warning.                    ■■ It’s there in black and white.                     an interesting experiment (as opposed
+--- INVENTORY P36 KEY LINES ---
+[INVENTORY p.36 L15]      ■■ He ought to be sacked for behaviour                                                                at his home in Nottingham last week.
+[INVENTORY p.36 L15]         like that.                                   182 Colloquial language, e.g.
+[INVENTORY p.36 L15]                                                                                                         ■■ John Wilson died in his sleep last week
+~
+[INVENTORY p.36 L34]         birthday. I felt embarrassed I didn’t take   ■■ I think he an accountant or something           189 Topics
+[INVENTORY p.36 L34]         a present.                                      like that.                                      198 Books and literature
+[INVENTORY p.36 L34]      ■■ He can’t have got my message.                ■■ The book is sort of similar to his first one.   199 News, lifestyles and current affairs
+~
+[INVENTORY p.36 L48]         if she had asked first.
+[INVENTORY p.36 L48]                                                      ■■ It’s not that I don’t like her; I detest her.
+[INVENTORY p.36 L48]      151 Adverbs
+~
+P37 HEAD: www.britishcouncil.org || www.eaquals.org || © British Council/EAQUALS 2010 || The British Council is the United Kingdom’s international organisation for cultural relations || and educational opportunities. A registered charity: 209131 (England and Wales) SC037733 (Scotland). || EAQUALS is an international accreditation body for language education providers. || An NGO to the Council of Europe.
+P38 HEAD: 
+
+######## POSTERS ########
+P1 HEAD: level A1 || Communicative                                                                                                                                                            Grammar and || Objectives                                                                                                                                                               Vocabulary Objectives || Here you will find a detailed 
+--- POSTERS P1 KEY LINES ---
+[POSTERS p.1 L13]      if I can repeat, repair and get help.                                            ■■ I can very simply describe where I live.                                         ■■ Going to                                             ■■ Prepositions of place                                  ■■ Things in the town, shops and
+[POSTERS p.1 L13]  ■■ I can ask and answer (simple personal) questions, like “What’s your name?”,                                                                                           ■■ How much/how many and very common                    ■■ Prepositions of time, including in/on/at                  shopping
+[POSTERS p.1 L13]     “How old are you?” if the other person speaks slowly and is very helpful.                                                                                                uncountable nouns                                                                                              ■■ Verbs – basic
+~
+[POSTERS p.1 L16]                                                                                                                                                                                                                                   ■■ Present continuous
+[POSTERS p.1 L16]                                                                                                                                                                           ■■ I’d like                                             ■■ Present simple
+[POSTERS p.1 L16]                                                                                                                                                                           ■■ Imperatives (+/-)                                    ■■ Pronouns: simple, personal
+~
+[POSTERS p.1 L18]                                                                                                                                                                           ■■ Imperatives (+/-)                                    ■■ Pronouns: simple, personal
+[POSTERS p.1 L18]  LISTENINg                                                                            READING                                                                             ■■ Intensifiers - very basic                            ■■ Questions
+[POSTERS p.1 L18]                                                                                                                                                                           ■■ Modals: can/can’t/could/couldn’t                     ■■ There is/are
+~
+[POSTERS p.1 L20]                                                                                                                                                                           ■■ Modals: can/can’t/could/couldn’t                     ■■ There is/are
+[POSTERS p.1 L20]  ■■ I can understand simple words and phrases, like “excuse me”, “sorry”,            ■■ I can recognise names, words and phrases I know and use them
+[POSTERS p.1 L20]      “thank you”, etc.                                                                    to understand very simple sentences if there are pictures.                      ■■ Past simple of “to be”                               ■■ To be, including questions+negatives
+~
+[POSTERS p.1 L40]                                                                                                                                                                          ■■ Where is the supermarket? It’s straight ahead.   ■■ Are you going to study this weekend?           ■■ Pedro is Spanish but he works in France.
+[POSTERS p.1 L40]                                                                                                                                                                          ■■ This is Mary. Pleased to meet you.                ■■ I’d like a cup of coffee.                      ■■ He’s an engineer.
+[POSTERS p.1 L40]                                                                                                                                                                          ■■ My name is Carlos.                                ■■ I like sitting in the sun and doing nothing.   ■■ I like fresh fruit for breakfast.
+~
+[POSTERS p.1 L41]                                                                                                                                                                          ■■ This is Mary. Pleased to meet you.                ■■ I’d like a cup of coffee.                      ■■ He’s an engineer.
+[POSTERS p.1 L41]                                                                                                                                                                          ■■ My name is Carlos.                                ■■ I like sitting in the sun and doing nothing.   ■■ I like fresh fruit for breakfast.
+[POSTERS p.1 L41]                                                                                                                                                                          ■■ I am from the north of China.                     ■■ He can speak Spanish, French and Italian.      ■■ Vegetables are good for you.
+~
+[POSTERS p.1 L45]                                                                                                                                                                          ■■ We are from South America.                        ■■ There’s a bank near the station.               ■■ I have a cup of tea every morning.
+[POSTERS p.1 L45]                                                                                                                                                                          ■■ Are you French? No I’m not.                       ■■ This is my laptop.                             ■■ I don’t like fish.
+[POSTERS p.1 L45]                                                                                                                                                                          ■■ Is she from Egypt?                                ■■ Our shop is on the High Street.                ■■ Does this bus go to the town centre?
+~
+[POSTERS p.1 L47]                                                                                                                                                                          ■■ Is she from Egypt?                                ■■ Our shop is on the High Street.                ■■ Does this bus go to the town centre?
+[POSTERS p.1 L47]                                                                                                                                                                          ■■ Do you like dancing?                              ■■ My sister is coming on Tuesday.
+[POSTERS p.1 L47] 
+~
+P2 HEAD: level A2 || Communicative                                                                                                                                                       Grammar and || Objectives                                                                                                                                                          Vocabulary Objectives || Here you will find a detailed list of wh
+--- POSTERS P2 KEY LINES ---
+[POSTERS p.2 L12]  ■■ I can ask and answer simple questions about home and country,                ■■ I can describe my hobbies and interests.                                          ■■ Adjectives – superlative –                                 ■■ Past simple                                              ■■ Food and drink
+[POSTERS p.2 L12]     work and free time, likes and dislikes.                                                                                                                              use of definite article
+[POSTERS p.2 L12]                                                                                  ■■ I can describe my home and where I live.                                                                                                        ■■ Phrasal verbs – common                                   ■■ Things in the town, shops and
+~
+[POSTERS p.2 L24]                                                                                                                                                                                                                                     ■■ Present continuous for future
+[POSTERS p.2 L24]  LISTENINg                                                                       READING                                                                              ■■ Future Time (will and going to)
+[POSTERS p.2 L24]                                                                                                                                                                       ■■ Gerunds                                                    ■■ Present perfect
+~
+[POSTERS p.2 L25]  LISTENINg                                                                       READING                                                                              ■■ Future Time (will and going to)
+[POSTERS p.2 L25]                                                                                                                                                                       ■■ Gerunds                                                    ■■ Present perfect
+[POSTERS p.2 L25]  ■■ I can understand simple information and questions about family, people,      ■■ I can understand short, simple texts containing familiar vocabulary               ■■ Going to                                                   ■■ Questions
+~
+[POSTERS p.2 L27]  ■■ I can understand simple information and questions about family, people,      ■■ I can understand short, simple texts containing familiar vocabulary               ■■ Going to                                                   ■■ Questions
+[POSTERS p.2 L27]     homes, work and hobbies.                                                        including international words.                                                                                                                  ■■ Verb + ing/infinitive: like/want-would like
+[POSTERS p.2 L27]                                                                                                                                                                       ■■ Imperatives
+~
+[POSTERS p.2 L50]  ■■ I can complete a questionnaire with information about my educational                                                                                            ■■ Mary has long blonde hair.                               ■■ How did they travel?                              ■■ I have to go to Madrid tomorrow. I’ve got a job
+[POSTERS p.2 L50]     background, my job, my interests and my skills.                                                                                                                 ■■ It’s green and it’s made of plastic.                     ■■ Do you like British food?                            interview.
+[POSTERS p.2 L50]  ■■ I can write about things and people I know well using simple language.                                                                                          ■■ Can you give me that book, please?                       ■■ The plane lands at six.                           ■■ You should stay in and study tonight. You’ve got
+~
+[POSTERS p.2 L54]                                                                                                                                                                     ■■ Can you open the window?                                 ■■ I was living in Spain when I met her.
+[POSTERS p.2 L54]                                                                                                                                                                                                                                                                                      ■■ Would you like a piece of cake / cup of tea?
+[POSTERS p.2 L54]                                                                                                                                                                     ■■ Why don’t we phone Jim?                                  ■■ It was raining, so we decided to get
+~
+[POSTERS p.2 L67]                                                                                                                                                                        and visited Heracleum and then Pompeii. After that       ■■ Have you ever been to Greece?                     ■■ Maths is the most difficult subject for me.
+[POSTERS p.2 L67]                                                                                                                                                                        we went to Procida, but I didn’t like it. Finally we     ■■ Have they come back from the supermarket?         ■■ A return ticket to Brighton, please.
+[POSTERS p.2 L67]                                                                                                                                                                        stayed a week in Capri.                                  ■■ If I stay in the sun I get a headache.            ■■ Can you tell me the way to IKEA?
+~
+P3 HEAD: level B1 || Communicative                                                                                                                                                                 Grammar and || Objectives                                                                                                                                                                    Vocabulary Objectives || Here you will find a
+--- POSTERS P3 KEY LINES ---
+[POSTERS p.3 L20]                                                                                                                                                                                 ■■ Future continuous                                         ■■ Reported speech (range of tenses)
+[POSTERS p.3 L20]  LISTENINg                                                                            READING                                                                                   ■■ Modals – must/can’t deduction                             ■■ Simple passive
+[POSTERS p.3 L20]                                                                                                                                                                                 ■■ Modals – might, may, will, probably                       ■■ Wh- questions in the past
+~
+[POSTERS p.3 L44]     relating news and giving or asking for simple information.                           and invite “correction” from the person I am talking to.
+[POSTERS p.3 L44]                                                                                                                                                                               ■■ I’m fed up with this British food.                     ■■ Okay,…                                                 ■■ She said she liked brown bread.
+[POSTERS p.3 L44]  ■■ I can write a short formal letter asking for or giving simple information.        ■■ I can ask for confirmation that a form is correct and correct some basic
+~
+P4 HEAD: level B2 || Communicative                                                                                                                                                          Grammar and || Objectives                                                                                                                                                             Vocabulary Objectives || Here you will find a detailed list
+--- POSTERS P4 KEY LINES ---
+[POSTERS p.4 L23] 
+[POSTERS p.4 L23]  LISTENINg                                                                         READING
+[POSTERS p.4 L23]  ■■ I can understand the main ideas of complex speech on concrete                  ■■ I can read with a large degree of independence, using dictionaries
+~
+[POSTERS p.4 L24]  LISTENINg                                                                         READING
+[POSTERS p.4 L24]  ■■ I can understand the main ideas of complex speech on concrete                  ■■ I can read with a large degree of independence, using dictionaries
+[POSTERS p.4 L24]     and abstract topics delivered in a standard dialect, including technical          and other reference sources selectively when necessary.
+~
+[POSTERS p.4 L35]                                                                                                                                                                        These phrases will be useful in the classroom and beyond.
+[POSTERS p.4 L35]  ■■ I can follow TV drama and the majority of films in standard dialect.              if a closer reading is worthwhile.                                               ■■ She screamed in anger at how stupid her brother           ■■ Let’s get back to the issue under discussion,            ■■ This time next year, I’ll be working in Japan
+[POSTERS p.4 L35]  ■■ I can understand TV news, current affairs, documentaries, interviews,          ■■ I can understand the main points in formal and informal letters relating to my      had been.                                                    shall we?                                                   and earning good money.
+~
+[POSTERS p.4 L37]  ■■ I can understand TV news, current affairs, documentaries, interviews,          ■■ I can understand the main points in formal and informal letters relating to my      had been.                                                    shall we?                                                   and earning good money.
+[POSTERS p.4 L37]     talk shows, etc.                                                                  personal and professional interests, with occasional use of a dictionary.        ■■ I am having a meeting with my boss on Friday.             ■■ I’d like to say a few words here.                        ■■ She won’t have left by then.
+[POSTERS p.4 L37]                                                                                                                                                                        ■■ How long are you going to Jamaica for?                    ■■ Yes, I think I can contribute to this point.             ■■ If I had studied harder, I’d be at university now.
+~
+[POSTERS p.4 L39]                                                                                                                                                                        ■■ How long are you going to Jamaica for?                    ■■ Yes, I think I can contribute to this point.             ■■ If I had studied harder, I’d be at university now.
+[POSTERS p.4 L39]                                                                                                                                                                           I’d love to see the photos when you get back.             ■■ Carry on.                                                ■■ If I’d got that job I applied for I’d be working
+[POSTERS p.4 L39] 
+~
+[POSTERS p.4 L46]                                                                                                                                                                                                                                     ■■ What makes you say that?
+[POSTERS p.4 L46]  ■■ I can write at length about topical issues, even though complex concepts       ■■ I can use standard phrases like “That’s a difficult question to answer”          ■■ All in all, it was a miserable performance.                                                                           ■■ Let’s splash out on a bottle of champagne.
+[POSTERS p.4 L46]                                                                                                                                                                                                                                     ■■ I’m all ears.
+~
+[POSTERS p.4 L65]                                                                                                                                                                        ■■ Fantastic idea!                                              night before the big event tomorrow.                     ■■ Shelly and Byron’s poetry, which used to
+[POSTERS p.4 L65]                                                                                                                                                                        ■■ Whatever.                                                 ■■ In spite of her illness during the course,                  be compulsory, has now been dropped from
+[POSTERS p.4 L65]                                                                                                                                                                        ■■ How’s that possible?                                         she managed to qualify successfully.                        the syllabus.
+~
+[POSTERS p.4 L83]                                                                                                                                                                                                                                     ■■ He had had a terrible day up until that point.              or two.
+[POSTERS p.4 L83]                                                                                                                                                                        ■■ Pilar, would you like to kick off?                        ■■ I was tired. I’d been working for sixteen hours.
+[POSTERS p.4 L83]                                                                                                                                                                        ■■ Shall we begin?                                           ■■ Had they been waiting long?
+~
+P5 HEAD: level C1 || Communicative                                                                                                                                                                Grammar and || Objectives                                                                                                                                                                   Vocabulary Objectives || Here you will find a d
+--- POSTERS P5 KEY LINES ---
+[POSTERS p.5 L23] 
+[POSTERS p.5 L23]  LISTENINg                                                                           READING                                                                                 Language Work
+[POSTERS p.5 L23]                                                                                                                                                                              This is the type of language work you’ll be studying with your teacher.
+~
+[POSTERS p.5 L25]                                                                                                                                                                              This is the type of language work you’ll be studying with your teacher.
+[POSTERS p.5 L25]  ■■ I can understand enough to follow extended speech on abstract and complex        ■■ I can understand in detail a wide range of lengthy, complex texts likely to be
+[POSTERS p.5 L25]     topics of academic or vocational relevance.                                         encountered in social, professional or academic life, though I may want time to      These phrases will be useful in the classroom and beyond.
+~
+[POSTERS p.5 L37]                                                                                                                                                                                 know who could do such a thing.                       ■■ In conclusion, before we……………we need to……………           ■■ I wish I’d studied a bit harder.
+[POSTERS p.5 L37]                                                                                                                                                                              ■■ It is highly likely that the airport will be closed   ■■ I see what you mean, but…                              ■■ I can’t make anything out; it’s really dark.
+[POSTERS p.5 L37]                                                                                                                                                                                 again tomorrow.                                       ■■ I take your point. I agree we need… / It’s certainly   ■■ She knew that her mother had put John up to it.
+~
+[POSTERS p.5 L45]                                                                                                                                                                                                                                          seems to me we have to face (facts/ the fact that…)
+[POSTERS p.5 L45]  ■■ I can write clear, well-structured texts on complex topics in an appropriate     ■■ I can select from a readily available range of expressions to preface my             ■■ It looks as if she’s going to be late.                                                                          ■■ He ought to be sacked for behaviour like that.
+[POSTERS p.5 L45]     style with good grammatical control.                                                remarks appropriately and to follow up what other people say.                                                                                 ■■ I do appreciate that what I proposed may be
+~
+P6 HEAD: 
+--- POSTERS P6 KEY LINES ---
+
+######## FONT SPANS (keyword) ########
+eaquals-core-inventory-april2011.pdf P3 FONT[BritishCouncilSans-Light] FLAGS[4] The British Council and EAQUALS would like to thank the following
+eaquals-core-inventory-april2011.pdf P4 FONT[BritishCouncilSans-Light] FLAGS[4] The CEFR avoids using relative labels like “intermediate” because these mean very different
+eaquals-core-inventory-april2011.pdf P6 FONT[BritishCouncilSans-Regul] FLAGS[4] Verb + ing: like/hate/love
+eaquals-core-inventory-april2011.pdf P6 FONT[BritishCouncilSans-Regul] FLAGS[4] Gerunds
+eaquals-core-inventory-april2011.pdf P6 FONT[BritishCouncilSans-Regul] FLAGS[4] Verb + ing/infinitive: like/
+eaquals-core-inventory-april2011.pdf P8 FONT[BritishCouncilSans-Light] FLAGS[4] Mark up text with tone units/tonic stresses and practise reading aloud.
+eaquals-core-inventory-april2011.pdf P13 FONT[BritishCouncilSans-Light] FLAGS[4+6] level that the majority of descriptors stating social functions are to be found, like use simple
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] Reading instructions/for information &
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] connectors like “and” or “then”.
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] I don’t like Indian food but I like Chinese
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] I’d like a cup of coffee/I’d like to go home
+eaquals-core-inventory-april2011.pdf P15 FONT[BritishCouncilSans-Light] FLAGS[4] Reading for orientation
+eaquals-core-inventory-april2011.pdf P15 FONT[BritishCouncilSans-Light] FLAGS[4] Can link groups of words with simple connectors like “and, “but” and
+eaquals-core-inventory-april2011.pdf P15 FONT[BritishCouncilSans-Light] FLAGS[4] Search reading activity
+eaquals-core-inventory-april2011.pdf P15 FONT[BritishCouncilSans-Light] FLAGS[4] Search reading activity
+eaquals-core-inventory-april2011.pdf P16 FONT[BritishCouncilSans-Light] FLAGS[4] Reading online comments/conversation
+eaquals-core-inventory-april2011.pdf P16 FONT[BritishCouncilSans-Light] FLAGS[4] Reading comprehension – work on
+eaquals-core-inventory-april2011.pdf P16 FONT[BritishCouncilSans-Light] FLAGS[4] Reading – understanding main ideas
+eaquals-core-inventory-april2011.pdf P16 FONT[BritishCouncilSans-Bold+BritishCouncilSans-Light] FLAGS[20+4] 3	 Reading skills – text comprehension work
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light] FLAGS[4] Reading for information and argument
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light] FLAGS[4] Reading exercises
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Reading comprehension and efficiency cues
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Practise to improve reading efficiency (anticipation, reading speed, timed reading)
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Practise to improve reading comprehension (markers, increase vocabulary range)
+eaquals-core-inventory-april2011.pdf P20 FONT[BritishCouncilSans-Light] FLAGS[4] Arrangements/ -ing to meet people
+eaquals-core-inventory-april2011.pdf P21 FONT[BritishCouncilSans-Bold] FLAGS[20] Gerund & Infinitive
+eaquals-core-inventory-april2011.pdf P21 FONT[BritishCouncilSans-Light] FLAGS[4] Gerunds
+eaquals-core-inventory-april2011.pdf P21 FONT[BritishCouncilSans-Light] FLAGS[4] Verb + to + infinitive
+eaquals-core-inventory-april2011.pdf P22 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I always go swimming on Tuesdays.
+eaquals-core-inventory-april2011.pdf P22 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I don’t like Indian food but I like Chinese.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Do you like dancing?
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I’d like a cup of coffee.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I’d like to go home.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Regul] FLAGS[4] 86 Verb + -ing like/hate/love
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love swimming.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I don’t like waiting for buses.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I hate being late.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I like sitting in the sun and doing nothing.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I can’t swim.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Do you like cheese?
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4+6] n	 They like to play football in the evening.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 They live in Reading.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4+6] n	 I’d like an apple juice, please.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4+6] n	 I’d like some vegetables, please.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I like fresh fruit for breakfast.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I don’t like fish.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 They like shopping.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+6] n	 I don’t like wearing skirts or dresses.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+6] n	 Would you like to come to my party?
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Itali] FLAGS[6] 17 Arrangements/-ing to meet people
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light] FLAGS[4] but I didn’t like it. Finally we stayed
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Do you like British food?
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love this programme.
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Regul] FLAGS[4] 84 Gerund and infinitive
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Regul] FLAGS[4] 86 Gerunds
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Regul] FLAGS[4] 86b Verb + -ing/infinitive
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Regul] FLAGS[4] (like / want - would like
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love playing tennis.
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I hate washing up.
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I enjoy dancing
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Would you like to go to the cinema?
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Itali] FLAGS[6] 88 Verb + to + infinitive
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Would you like a piece of cake/cup
+eaquals-core-inventory-april2011.pdf P26 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love pizza, but the pizzas at Gino’s
+eaquals-core-inventory-april2011.pdf P26 FONT[BritishCouncilSans-Itali] FLAGS[6] 147 Ending in ‘-ed’ and ‘-ing’
+eaquals-core-inventory-april2011.pdf P26 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love strawberries and cream.
+eaquals-core-inventory-april2011.pdf P27 FONT[BritishCouncilSans-Light] FLAGS[6] If you like action movies you will like
+eaquals-core-inventory-april2011.pdf P27 FONT[BritishCouncilSans-Light] FLAGS[6] You know, I don’t like her either.
+eaquals-core-inventory-april2011.pdf P28 FONT[BritishCouncilSans-Light] FLAGS[6] I never used /didn’t use to like olives,
+eaquals-core-inventory-april2011.pdf P28 FONT[BritishCouncilSans-Light] FLAGS[6] but now I love them.
+eaquals-core-inventory-april2011.pdf P28 FONT[BritishCouncilSans-Light] FLAGS[6] We’ll go swimming if the water is
+eaquals-core-inventory-april2011.pdf P29 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I would like milk in my tea.
+eaquals-core-inventory-april2011.pdf P30 FONT[BritishCouncilSans-Light] FLAGS[4] our neighbours like loud parties?
+eaquals-core-inventory-april2011.pdf P30 FONT[BritishCouncilSans-Light] FLAGS[4] I’d love to see the photos when you
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Andre, would you like begin?
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Pilar, would you like to kick off?
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I’d like to say a few words here.
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Hey, you did something like that,
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I would like to tell you more. However,
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 To begin, I would like to introduce
+eaquals-core-inventory-april2011.pdf P34 FONT[BritishCouncilSans-Light] FLAGS[4] people exactly like me.
+eaquals-core-inventory-april2011.pdf P34 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Though I hate to say it, I think you are
+eaquals-core-inventory-april2011.pdf P34 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 The main point I’d like to emphasize here
+eaquals-core-inventory-april2011.pdf P35 FONT[BritishCouncilSans-Light] FLAGS[4] and go for a swim before breakfast.
+eaquals-core-inventory-april2011.pdf P36 FONT[BritishCouncilSans-Light] FLAGS[4] like that.
+eaquals-core-inventory-april2011.pdf P36 FONT[BritishCouncilSans-Light] FLAGS[4] like that.
+eaquals-core-inventory-april2011.pdf P36 FONT[BritishCouncilSans-Light] FLAGS[4] It’s not that I don’t like her; I detest her.
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I can ask and answer (simple personal) questions, like “What’s your name?”,
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I can understand simple words and phrases, like “excuse  me”, “sorry”,
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Do you like dancing?
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I’d like a cup of coffee.
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I like sitting in the sun and doing nothing.
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I like fresh fruit for breakfast.
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I don’t like fish.
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Gerunds
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Verb + ing/infinitive: like/want-would like
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light] FLAGS[4] we went to Procida, but I didn’t like it. Finally we
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Do you like British food?
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Would you like a piece of cake / cup of tea?
+eaquals-core-inventory-posters-2018.pdf P3 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light] FLAGS[4] if a closer reading is worthwhile.
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I can use standard phrases like “That’s a difficult question to answer”
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light] FLAGS[4] I’d love to see the photos when you get back.
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Pilar, would you like to kick off?
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I’d like to say a few words here.
+eaquals-core-inventory-posters-2018.pdf P5 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P5 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■He ought to be sacked for behaviour like that.

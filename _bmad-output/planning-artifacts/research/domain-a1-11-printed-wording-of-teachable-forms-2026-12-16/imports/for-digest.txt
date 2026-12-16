@@ -1,0 +1,834 @@
+TARGETS
+'I love swimming' inv=1 all=1
+"don't like waiting" inv=0 all=0
+'do not like waiting' inv=0 all=0
+'hate being late' inv=1 all=1
+'sitting in the sun' inv=1 all=2
+'like dancing' inv=1 all=2
+'like reading' inv=0 all=0
+'going swimming' inv=0 all=0
+"I'd like" inv=0 all=0
+'I’d like' inv=13 all=16
+'I would like' inv=3 all=3
+
+========== INVENTORY PAGE 5 FULL ==========
+    2 Aims of the Project                                                                           3 Project Procedure
+
+    The intention of this project is to make the CEFR accessible to teachers and adult learners     The Core Inventory was developed through iterative and collaborative processes, exploiting
+    of General English. It is an attempt to answer the question put by many teachers over           expertise from within the two partner organisations, including examination boards that are
+    the years of what to teach at each CEFR level. It maps the communality of interpretation        Associate Members of EAQUALS. The project built on existing work and projects conducted
+    of the CEFR for English in terms of curriculum content for 16+. As will be explained            by both partners and other experts.
+    in Section 7 the aim is not to tell teachers what to teach or to prescribe a particular         The project had five main stages. A series of workshops were held, in the context of an
+    teaching methodology. The main project aims are outlined below.                                 EAQUALS ‘Special Interest Project’ (SIP). In the workshops practitioners commented on and
+    To make the CEFR tangible and provide support and guidance for teachers                         sense-checked the work completed so far and suggested approaches for the successive
+    and syllabus designers                                                                          stages.
+    The question has often been raised as what the CEFR levels mean in terms of classroom           Stage 1 Data collection and analysis
+    aims. The Inventory represents the core of English language relevant at CEFR levels A1          A number of sources were drawn on including:
+    to C1. It can thus facilitate defining objectives, writing syllabuses and planning courses.
+                                                                                                    n an analysis of the language implied by CEFR descriptors;
+    To make the teaching/planning process more transparent
+                                                                                                    n an analysis of content common to the syllabuses of EAQUALS members whose CEFR
+    Learners can sometimes find it hard to understand the aim of a particular activity, lesson         implementation was a point of excellence;
+    or indeed course, and its connection to real world needs. The Inventory will assist learners
+    in the process of realising their language learning ambitions by helping them to focus on       n an analysis of content of different series of popular course books;
+    the different aspects of the language which need to be mastered for progress to be made.        n teacher surveys.
+    It also offers a structure for negotiations between teachers and learners on course content.
+                                                                                                    The data were analysed to find consensus: points which were common to a strong majority
+    To provide support for self-directed study                                                      (80%) in each of the data sources. This defined the “core.” Other points common to different
+    The Inventory can be used as a guide to essential language for self-directed study.             sources that were considered significant were retained as “less core;” these points are
+    The Core Inventory has been created with teachers and learners in mind. Each language           shown in italics in the lists of exponents in Appendix E.
+    point appears at the level(s) at which it is considered of most relevance to the learner        Stage 2 Creation of the Inventory
+    in the classroom. What we teach, what learners can do with the language, and what we test       Following the analysis of the data collected at Stage 1, examination boards (Cambridge
+    in examinations are not always identical. The Core Inventory does not aim to provide detailed   ESOL, City & Guilds, Trinity) provided further input into which language points they
+    guidance for course book or examination developers, for who detailed specifications already     considered to be most relevant. At this stage content for C1 was discussed in detail.
+    exist in the series Waystage, Threshold Level and Vantage Level, gradually being updated
+    by the English Profile project.                                                                 Stage 3 Writing the exponents
+                                                                                                    Once the Inventory was finalised, teachers wrote a preliminary version of the exponents
+                                                                                                    which were refined and revised by project team members at an iterative series of workshops.
+                                                                                                    Stage 4 Identifying text types
+                                                                                                    One project member analysed the CEFR descriptors to identify source texts for different
+                                                                                                    CEFR levels. The results of this analysis can be found in Appendix C.
+                                                                                                    Stage 5 Writing CEFR-based scenarios
+                                                                                                    The project team wanted to make explicit the links between real world needs, curriculum
+                                                                                                    aims and the classroom. The final stage of the project was therefore to brainstorm illustrative
+                                                                                                    scenarios that are archetypical of the level concerned. The concept will be explained
+                                                                                                    in Section 5.
+
+
+
+
+8                                                                                                                                                                                                     9
+
+
+========== INVENTORY PAGE 6 FULL ==========
+                                                                                                                                                                                                                             Core Inventory
+             A1                                         A2                                       B1                                     B2                                        C1                                         The Inventory represents the core
+Functions    Directions                                 Describing habits and routines           Checking understanding                 Critiquing and reviewing                  Conceding a point                          of English language taught at Common
+             Describing habits and routines             Describing past experiences              Describing experiences and events      Describing experiences                    Critiquing and reviewing constructively    European Framework of Reference
+             Giving personal information                Describing people                        Describing feelings and emotion        Describing feelings and emotions          Defending a point of view persuasively
+                                                                                                 Describing places                                                                Developing an argument systematically
+                                                                                                                                                                                                                             (CEFR) levels A1 to C1 in English. Only
+             Greetings                                  Describing places                                                               Describing hopes and plans
+             Telling the time                           Describing things                        Expressing opinions; language of       Developing an argument                    Emphasizing a point, feeling, issue        the features most commonly included
+             Understanding and using numbers            Obligation and necessity                    agreeing and disagreeing            Encouraging and inviting another          Expressing attitudes and feelings          at each level have been listed. In any
+             Understanding and using prices             Requests                                 Initiating and closing conversation       speaker to continue, come in              precisely                               particular context, teachers and syllabus
+                                                        Suggestions                              Managing interaction (interrupting,    Expressing abstract ideas                 Expressing certainty, probability, doubt   writers would add other language points
+                                                                                                    changing topic, resuming or         Expressing agreement and                  Expressing opinions tentatively,
+                                                                                                    continuing)                            disagreement                              hedging                                 to this minimal core, based upon an
+                                                                                                                                        Expressing opinions                       Expressing reaction, e.g. indifference     analysis of the needs and interests
+                                                                                                                                        Expressing reaction, e.g. indifference    Expressing shades of opinion and           of the learners concerned. Decisions
+                                                                                                                                        Interacting informally, reacting,            certainty                               on recycling of language have also been
+                                                                                                                                           expressing interest, sympathy,         Responding to counterarguments
+                                                                                                                                           surprise etc.                          Speculating and hypothesising about        left to teachers and syllabus writers.
+                                                                                                                                        Opinion, justification                       causes, consequences etc.               The inventory can also be used
+                                                                                                                                        Speculating                               Synthesising, evaluating and glossing      by learners as a guide to essential
+                                                                                                                                        Taking the initiative in interaction         information                             language for self-directed study.
+                                                                                                                                        Synthesizing, evaluating, glossing info
+
+Grammar      Adjectives: common and demonstrative       Adjectives – comparative, – use of       Adverbs                                Adjectives and adverbs                    Futures (revision)                         Teaching not testing
+             Adverbs of frequency                         than and definite article              Broader range of intensifiers such     Future continuous                         Inversion with negative adverbials         The core inventory has been created
+             Comparatives and superlatives              Adjectives – superlative – use of          as too, enough                       Future perfect                            Mixed conditionals in past, present        with teachers and learners in mind. Each
+             Going to                                     definite article                       Comparatives and superlatives          Future perfect continuous                    and future                              language point appears at the level(s) at
+             How much/how many and very                 Adverbial phrases of time, place         Complex question tags                  Mixed conditionals                        Modals in the past
+                common uncountable nouns                  and frequency – including word order   Conditionals, 2nd and 3rd              Modals – can’t have, needn’t have         Narrative tenses for experience,           which it is considered of most relevance
+             I’d like                                   Adverbs of frequency                     Connecting words expressing            Modals of deduction and speculation          incl. passive                           to the learner in the classroom.
+             Imperatives (+/-)                          Articles – with countable and              cause and effect, contrast etc.      Narrative tenses                          Passive forms, all                         Language testers should note that
+             Intensifiers - very basic                    uncountable nouns                      Future continuous                      Passives                                  Phrasal verbs, especially splitting        learners are not expected to have
+             Modals: can/can’t/could/couldn’t           Countables and Uncountables:             Modals - must/can’t deduction          Past perfect                              Wish/if only regrets
+             Past simple of “to be”                       much/many                              Modals – might, may, will, probably    Past perfect continuous
+                                                                                                                                                                                                                             mastery of the language points at that
+             Past Simple                                Future Time (will and going to)          Modals – should have/might have/etc    Phrasal verbs, extended                                                              stage. What we teach, what learners can
+             Possessive adjectives                      Gerunds                                  Modals: must/have to                   Relative clauses                                                                     do with the language, and what we test
+             Possessive s                               Going to                                 Past continuous                        Reported speech                                                                      in examinations are not always identical.
+             Prepositions, common                       Imperatives                              Past perfect                           Will and going to, for prediction
+             Prepositions of place                      Modals – can/could                       Past simple                            Wish
+             Prepositions of time, including in/on/at   Modals – have to                         Past tense responses                   Would expressing habits, in the past                                                 Development methodology
+             Present continuous                         Modals – should                          Phrasal verbs, extended                                                                                                     A number of sources were drawn on,
+             Present simple                             Past continuous                          Present perfect continuous                                                                                                  including:
+             Pronouns: simple, personal                 Past simple                              Present perfect/past simple                                                                                                 n an analysis of the language implied
+             Questions                                  Phrasal verbs – common                   Reported speech (range of tenses)
+             There is/are                               Possessives – use of ‘s, s’              Simple passive                                                                                                                 by CEFR descriptors
+             To be, including question+negatives        Prepositional phrases (place, time       Wh- questions in the past                                                                                                   n an analysis of content common to
+             Verb + ing: like/hate/love                   and movement)                          Will and going to, for prediction                                                                                              various CEFR-based language school
+                                                        Prepositions of time: on/in/at                                                                                                                                          syllabuses and popular coursebooks
+                                                        Present continuous
+                                                        Present continuous for future
+                                                                                                                                                                                                                                for English, and
+                                                        Present perfect                                                                                                                                                      n a teacher survey.
+                                                        Questions
+                                                        Verb + ing/infinitive: like/                                                                                                                                         Status
+                                                          want-would like
+                                                                                                                                                                                                                             The Inventory documents current best
+                                                        Wh-questions in past
+                                                        Zero and 1st conditional                                                                                                                                             practice, and can be used in conjunction
+                                                                                                                                                                                                                             with databases of learner language like
+                                                                                                                                                                                                                             the forthcoming English Profile.
+Discourse    Connecting words, and, but, because        Linkers: sequential – past time          Connecting words expressing            Connecting words expressing cause         Linking devices, logical markers
+Markers                                                                                             cause and effect, contrast etc         and effect, contrast etc.              Markers to structure and signpost
+                                                                                                 Linkers: sequential past time          Discourse markers to structure               formal and informal speech
+                                                                                                                                           fromal speech                             and writing
+                                                                                                                                        Linkers: although, in spite of, despite
+                                                                                                                                        Linkers: sequential – past time –
+                                                                                                                                           subsequently
+
+Vocabulary   Food and drink                             Adjectives: personality, description,    Collocation                            Collocation                               Approximating (vague language)
+             Nationalities and countries                   feelings                              Colloquial language                    Colloquial language                       Collocation
+             Personal information                       Food and drink                           Things in the town, shops and                                                    Colloquial language
+             Things in the town, shops and shopping     Things in the town, shops and shopping      shopping                                                                      Differentiated use of vocabulary
+             Verbs – basic                              Travel and services                      Travel and services                                                              Eliminating false friends
+                                                                                                                                                                                  Formal and informal registers
+                                                                                                                                                                                  Idiomatic expressions
+
+Topics       Family life                                Education                                Books and literature                   Arts                                      Arts
+             Hobbies and pastimes                       Hobbies and pastimes                     Education                              Books and literature                      Books and literature
+             Holidays                                   Holidays                                 Film                                   Education                                 Film
+             Leisure activities                         Leisure activities                       Leisure activities                     Film                                      Media
+             Shopping                                   Shopping                                 Media                                  Media                                     News, lifestyles and current affairs
+             Work and jobs                              Work and jobs                            News, lifestyles and current affairs   News, lifestyles and current affairs      Scientific developments
+                                                                                                                                                                                  Technical and legal language
+ 10                                                                                                                                                                                                                                                              11
+
+
+========== INVENTORY PAGE 10 FULL ==========
+     6 A Core Inventory: Documentation                                                                  Future
+                                                                                                                                              A1          A2           B1          B2            C1
+
+
+     of Good Practice                                                                                   Future Time (going to)
+                                                                                                        Future Time (present continuous)
+                                                                                                        Future Time (will & going to)                             Prediction   Prediction   Prediction
+     The project team aimed to hold a mirror to the profession and look at how the CEFR is being        Future Continuous                                                      Prediction   Prediction
+     integrated into classroom practice. The aim was not to tell teachers what to teach. Rather,
+                                                                                                        Future Perfect                                                                      Prediction
+     it is to show how the CEFR can be implemented in classrooms around the world. The project
+     draws on a collective pool of experience with the CEFR. We hope users of the Inventory will        Future Perfect Continuous                                                           Prediction
+     find it beneficial to reflect on their experience and their current practice.                     A similar consensus can be seen in the table below which shows the order in which modal
+     The Core Inventory is a documentation of good practice. In the future it will be interesting to   verbs become relevant to the classroom.
+     compare the Inventory with data-based research conducted with learners (e.g. in the English
+                                                                                                        Modals: Can                         A1          A2           B1          B2           C1
+     Profile project) and note points of similarity and contrast. Fruitful avenues of research could
+     be opened up to investigate possible explanations or reasons for the differences. Where            Can/can’t
+     more contrasts may be expected between an intuition-based and data-based approach                  Can/could
+     is with exponents. The exponents produced in this project are intended to be illustrative          Modals: Possibility
+     rather than exhaustive. They serve as examples to learners and teachers in the same way            Might, may
+     as course book examples do.
+                                                                                                        Possibly, probably, perhaps
+     The methodology adopted by the project team could be considered by other institutions.
+                                                                                                        Might, may, will, probably
+     This could provide interesting points of comparison with the results presented in this book.
+                                                                                                        Must/can’t (deduction)
+     Members of the profession can assess the relevance to their own contexts.
+                                                                                                        Modals: Obligation & Necessity
+     One of the most fascinating aspects of the project was to track points of commonality across
+     the profession. As can be seen in the tables below the relevance of a language point to            Must/mustn’t
+     different CEFR levels can be mapped. The pattern below reflects the analysis of all the data       Have to
+     sources drawn on. Team members were genuinely surprised at the extent of agreement                 Must/have to
+     between the different types of sources: course books, teachers, examination boards, syllabus       Should
+     writers. This would seem to suggest that across the profession there is broad agreement on,
+                                                                                                        Ought to
+     for example, when different aspects of the future should be introduced into the classroom.
+     The lighter shading represents a lower, but still very significant, level of consensus. In         Need to/needn’t
+     Appendix E, less core points are given in italics.                                                 Modals: Past
+                                                                                                        Should have/might have/etc
+                                                                                                        Can’t have, needn’t have
+
+
+
+
+18                                                                                                                                                                                                       19
+
+
+========== INVENTORY PAGE 20 FULL ==========
+     Appendix D Mapping Language Content                                                               Discourse Functions
+                                                                                                       Initiating and closing conversation
+     Produced from main project sources (descriptor analysis, analysis of CEFR-based syllabi,          Checking understanding
+     course books, examination content)                                                                Managing interaction (interrupting,
+                                                                                                       changing topic, resuming or continuing
+                                                 A1   A2      B1          B2          C1
+                                                                                                       Taking the initiative in interaction
+      Functions / Notions
+                                                                                                       Encouraging and inviting another
+      Numbers                                                                                          speaker to continue, come in
+      Prices                                                                                           Interacting informally, reacting,
+                                                                                                       expressing interest, sympathy, surprise
+      Telling the time
+      Directions                                                                                       Discourse Markers
+      Greetings                                                                                        Connecting words, and, but, because
+
+      Giving personal information                                                                      Linkers: sequential - past time           first, finally                subsequently
+
+      Describing habits and routines                                                                   Connecting words expressing cause
+                                                                                                       and effect, contrast etc
+      Describing people
+                                                                                                       Linkers: although, in spite of, despite
+      Describing things
+                                                                                                       Linking devices: logical markers
+      Requests
+                                                                                                       Markers to structure informal spoken
+      Suggestions                                                                                      discourse
+      Advice                                                                                           Discourse markers to structure
+      Invitations                                                                                      formal speech
+
+      Offers                                                                                           Markers to structure and signpost
+                                                                                                       formal and informal speech and writing
+      Arrangements/ -ing to meet people
+                                                                                                       Simple Verb Forms
+      Obligation and necessity
+                                                                                                       To be
+      Describing places
+                                                                                                       Have got (British)
+      Describing past experiences
+      & storytelling                                                                                   Imperatives (+/- )
+
+      Describing feelings, emotion, attitudes                                         precisely        Questions
+      Describing hopes and plans                                                                       Questions forms
+      Giving precise information                                                                       Wh-questions in the past
+      Expressing abstract ideas                                                                        Complex question tags
+      Expressing certainty, probability, doubt                                                         Present
+      Generalising and qualifying                                                                      Simple Present
+      Synthesizing, evaluating, glossing info                                                          Present Continuous
+      Speculating, and hypothesing                                                    hypothesising    Past
+      Expressing opinions                                                             tentatively      Simple Past                                                             Narrative      Narrative
+      Expressing shades of opinion                                                                     Past Continuous                                                         Narrative      Narrative
+      Expressing Agreement / disagreement                                                              Used to                                                                 Narrative      Narrative
+      Expressing reaction, e.g. indifference                                                           Would expressing habit in the past                                                     Narrative
+      Critiquing and reviewing                                                                         Past Perfect                                                            Narrative      Narrative
+      Developing an argument                                                          systematically   Past Perfect Continuous                                                                Narrative
+      Conceding a point                                                                                Future
+      Emphasizing a point, feeling, issue                                                              Future Time (going to)
+      Defending a point of view                                                       persuasively     Future Time (present continuous)
+      Responding to counterarguments                                                                   Future Time (will & going to)                              Prediction   Prediction     Prediction
+                                                                                                       Future Continuous                                                       Prediction     Prediction
+                                                                                                       Future Perfect                                                                         Prediction
+                                                                                                       Future Perfect Continuous                                                              Prediction
+
+
+38                                                                                                                                                                                                         39
+
+
+========== INVENTORY PAGE 22 FULL ==========
+     Wide range such as extremely, much
+     too                                           Appendix E Exponents
+     Collocation of intensifiers
+
+     Lexis
+                                                   for Language Content
+     Nationalities and countries                   Content given in italics was considered less “core” in the analysis
+     Personal information
+     Food and drink
+     Things in the town, shops and shopping
+     Travel and services vocab
+                                                   A1
+     Verbs, basic
+     Clothes
+                                                   2 Functions/notions                                            8 Giving personal information
+     Colours                                       3 Understanding and Using Numbers                              n My name is Carlos.
+
+     Dimensions                                    n We have three cats and one dog.                              n I am from the north of China.
+     Ways of travelling
+                                                   n My father is 45 years old.                                   n I live in Beirut.
+     Objects and rooms
+     Adjectives: personality, description,
+                                                   n There are 500 people in our village.                         n I have two sisters and one brother.
+     feelings
+     Contrasting opinions - on the one hand
+                                                   4 Understanding and Using Prices                               9 Describing habit and routines
+     …                                             n How much does the room cost?                                 n My brother goes to work at 8 o’clock.
+     Summarising exponents; briefly, all in all,      45 Euros per night.
+                                                                                                                  n I get the bus to college every day.
+     Collocation
+                                                   n The train ticket to York is 7 pounds
+     Colloquial language                                                                                          n I always go swimming on Tuesdays.
+                                                       50 (pence).
+     Approximating (vague language)
+                                                   n I spend about 50 dollars a day.
+                                                                                                                  46 Discourse markers
+     Differentiating to choose the best in
+     context                                                                                                      47 Connecting words (and, but, because)
+                                                   5 Telling the time
+     Approximating (vague language)                                                                               n She lives in Switzerland and she goes
+                                                   n What’s the time? A quarter to seven.
+     Eliminating false friends                                                                                       skiing a lot.
+     Formal and informal registers                 n Do you have the time please?
+                                                                                                                  n I don’t like Indian food but I like Chinese.
+     Idiomatic expressions
+                                                   n Can you tell me the time, please?
+     Topics                                                                                                       n I go to bed early because my job starts
+                                                       It’s 9.45. (nine forty-five)                                      at 7.00.
+     Family life
+     Hobbies and pastimes
+                                                   n The train leaves at three o’clock.
+                                                                                                                  55 Verb forms
+     Holidays                                      6 Directions                                                   56 To be (including questions
+     Work and Jobs
+                                                   n The hotel is on the left.                                    and negatives)
+     Shopping
+                                                   n Go to the end of the street and                              n We are from South America.
+     Leisure activities
+     Education
+                                                       turn right.                                                n No I’m not tired.
+     Film                                          n Where is the supermarket?                                    n France is a wonderful country.
+     Books and literature                              It’s straight ahead.
+                                                                                                                  n I am a psychology student.
+     News, lifestyles and current affairs
+                                                   7 Greetings
+     Media                                                                                                        n Are you French? No I’m not.
+                                                   n Hi John, how are you today?
+     Arts
+                                                                                                                  57 Have got (British)
+     Scientific development                        n Good evening, Mr Jones.
+                                                                                                                  n Have you got any money?
+     Technical and legal language
+                                                   n This is Mary. Pleased to meet you.                           n I’ve got all of his CDs
+                                                                                                                  n We’ve got lots of time.
+
+
+
+
+42                                                                                                                                                                 43
+
+
+========== INVENTORY PAGE 23 FULL ==========
+     58 Imperatives (+/-)                        73 Future                                        124 Pronouns                                   n It starts at 6 o’clock.
+     n Sit down, please.                         74 Going to                                      125 Simple personal                            n They lived there for ten years.
+     n Go away!                                  n We are going to make a pizza this              n I bought a dictionary.                       n My sister is coming on Tuesday.
+                                                    evening.                                      n They live in Newcastle.
+     n Don’t talk to the driver.
+                                                                                                                                                 134 Articles
+                                                 n They’re going to visit London tomorrow.        n Sorry, I dropped it..
+     n Don’t spend too much money.
+                                                                                                                                                 135 Definite, indefinite
+                                                 n Are you going to study this weekend?           126 Possessives
+     59 Questions                                                                                                                                n She has a dog, but I don’t have a pet.
+                                                 85 I’d like                                      127 Possessive adjectives
+     60 Questions                                                                                                                                n I’d like an apple juice, please.
+                                                 n I’d like a cup of coffee.                      n This is my seat.
+     n Is she from Egypt?                                                                                                                        n Your jacket is on the chair.
+                                                 n I’d like to go home.                           n Is this your pen?
+     n Do you like dancing?                                                                                                                      n I live by the sea.
+                                                                                                  n That’s our house.
+     n What is your name?                        86 Verb + -ing like/hate/love
+                                                                                                                                                 140 Determiners
+                                                 n I love swimming.                               128 Possessive ‘s
+     n Why are we waiting?
+                                                                                                  n It’s Mary’s turn to buy coffee.              141 Basic (e.g. any, some, a lot of)
+                                                 n I don’t like waiting for buses.
+     n What time is it?                                                                                                                          n I need a lot of sleep.
+                                                 n I hate being late.                             n The girl’s hair was bright red.
+     n How much does it cost?                                                                                                                    n Do you have any cheese?
+                                                 n I like sitting in the sun and doing nothing.   n This is the students’ room.
+     n When did you arrive?                                                                                                                      n I’d like some vegetables, please.
+                                                 103 Modals                                       129 Possessive pronouns
+     63 Present                                                                                                                                  144 Adjectives
+                                                                                                  n This is my laptop.
+                                                 104 Can/can’t (ability)
+     64 Present simple                                                                                                                           145 Common
+                                                 n I can’t swim.                                  n That is her coat.
+     n She eats fruit every day.                                                                                                                 n She is wearing a red skirt.
+                                                 n He can speak Spanish, French and Italian.      n No. It’s mine.
+     n We go to the beach on Sundays.                                                                                                            n That’s a beautiful phone.
+                                                 n She can play chess.                            n Is that their car?
+     n They live near Edinburgh.
+                                                                                                                                                 146 Demonstrative
+                                                 105 Can/could (functional)                       130 Prepositions and prepositional
+     65 Present continuous                                                                                                                       n This pizza is really good.
+                                                 n Can/could I use your phone?                    phrases
+     n Ibrahim is studying medicine at Bristol                                                                                                   n What did that man say?
+                                                                                                  131 Prepositions, common
+        University.                              n Can/could I have a retunr?
+                                                                                                  n He is sitting at the table.                  n Those oranges look very nice.
+     n John’s working in France now.             n Can I help?
+                                                                                                  n We went to Sardinia last year.               n These people want to talk to us.
+     n It’s raining again.                       121 Nouns
+                                                                                                  n He comes from Scotland                       149 Comparative, superlative
+                                                 n How much/many and very common
+     66 Past                                                                                                                                     n She’s taller than Michelle.
+                                                   countable and uncountable                      132 Prepositional phrases
+     67 Past simple                                                                               (time and movement)                            n I am better at writing.
+                                                 n How much money do you have?
+     n After the meal we went to a club.                                                          n The holidays begin in July.
+                                                                                                                                                 n Tom is the oldest in the class.
+                                                 n How many sisters do you have?
+     n She fell and broke her leg.                                                                n They like to play football in the evening.
+                                                 n Do you like cheese?                                                                           151 Adverbs
+     n I lived in Paris for 6 months.                                                             n On Tuesdays she goes to college.
+                                                 n I bought an apple and some bread.                                                             152 Adverbs of frequency
+     68 Past simple (to be)                                                                       133a Prepositions of place
+                                                                                                                                                 n We always go shopping on Saturdays.
+     n It was very good.                         n Mira has very short hair.                      n Our shop is on the High Street.
+                                                                                                                                                 n We sometimes meet Susan here.
+     n I moved to Madrid when I was 15.          123 There is/there are                           n They live in Reading.
+                                                                                                                                                 n I never go to the gym after work.
+                                                 n There’s a bank near the station.               133a Prepositions of time, including
+     n We were happy there.
+                                                 n There are a lot of seats at the front.         in/on/at
+                                                                                                  n I’ll see you in December.
+                                                 n Is there a supermarket near here?
+
+
+
+44                                                                                                                                                                                          45
+
+
+========== INVENTORY PAGE 24 FULL ==========
+     160 Intensifiers
+     161 Very basic (very, really)
+                                                  n I work in a factory.
+
+                                                  n They like shopping.
+                                                                                                A2
+     n She’s a very tall girl.
+                                                  173 Clothes                                   2 Functions/notions                         n They are seeing Helen later tonight.
+     n John is a really good friend.              n You can’t wear jeans at work.               9 Describing habits and routines            18 Obligations and necessity
+     166 Lexis                                    n I bought a new T-shirt.                     n On Sundays I visit my mother.             n We have to get home. Grandad is waiting
+     167 Nationalities and countries              n I don’t like wearing skirts or dresses.     n I phone my family at the weekend.            for us.
+     n Pedro is Spanish but he works in France.      I prefer jeans.                            n The director comes to our office          n We must hurry. We are late.
+     n She comes from China but her husband       n My father wears a suit and tie to work.        every Tuesday.
+                                                                                                                                            19 Describing places
+        is English.                               n Is it cotton?                               10 Describing people                        n Edinburgh is the capital city of Scotland.
+     168 Personal information                     n I lost my new leather jacket.               n Marco has blue eyes.                         It has lots of old buildings. It is famous
+     n She’s married and has three children.                                                                                                   for its castle and its architecture. Every
+                                                                                                n Ekaterina is tall and slim.
+                                                  174 Colours                                                                                  year in summer it holds an international
+     n I am 26 years old, single and I work       n My favourite colours are red and green.     n Mary has long blonde hair.                   arts festival which brings performers
+        in a bank.                                                                                                                             and visitors from around the world.
+                                                  n He always wears black.                      11 Describing things
+     n He’s an engineer.
+                                                  n The houses near the sea are all blue        n It’s green and it’s made of plastic.      20 Describing past experiences and
+     169 Food and drink                              or pink.                                                                               storytelling
+                                                                                                n It’s small, round and made of rubber.
+     n I like fresh fruit for breakfast.                                                                                                    n Last year I went to Spain for a walking
+                                                  175 Dimensions                                12 Requests                                    holiday. Sometimes I stayed in local
+     n Vegetables are good for you.               n My room is very small.                      n Can you give me that book, please?           mountain hostels and sometimes
+     n What kind of coffee do you want?           n It’s a long street.                                                                        I slept in my tent. One evening I was
+                                                                                                n Can you open the window?
+     n I have a cup of tea every morning.                                                                                                      far from any village, so I camped at the
+                                                  n Scottish mountains are not very high.       n Could I have a glass of milk, please?        edge of a forest beside a small river.
+     n I don’t like fish.
+                                                  176 Ways of travelling                        n Could you pass the sugar, please?            I ate some food and watched the sun
+     170 Things in the town, shops and            n My friends get the bus to work but I take                                                  go down. I heard a small noise at the
+                                                    the train.                                  13 Suggestions                                 edge of the forest. I turned and saw two
+     shopping
+                                                                                                n Shall we go home now?                        pairs of eyes. Wolves!
+     n Where is the supermarket?                  n I usually fly to France, but sometimes
+                                                     I drive.                                   n Let’s go to the cinema?
+     n How much does this cost?                                                                                                             46 Discourse markers
+                                                                                                n Why don’t we phone Jim?                   48 Linkers: sequential – past time
+     n Where is the nearest internet café?        189 Topics
+                                                  190 Family life                               14 Advice                                   n First we went to Naples. We stayed there
+     n Where can I buy a . . . ?
+                                                                                                n You should ask the teacher.                  5 days and visited Heracleum and then
+     n I’m looking for a bank/chemist.            191 Hobbies and pastimes
+                                                                                                                                               Pompeii. After that we went to Progida,
+                                                  192 Holidays                                  n You could try the Internet
+     171 Travel and services vocabulary                                                                                                        but I didn’t like it. Finally we stayed
+                                                  193 Work and jobs                             15 Invitations                                 a week in Capri.
+     n Does this bus go to the town centre?
+                                                  194 Shopping                                  n Would you like to come to my party?       55 Verb forms
+     n I want to buy a phone.
+                                                  195 Leisure activities                        n Do you fancy going to the club tonight?   58 Imperatives (+/-)
+     n Where is the train station?
+                                                                                                16 Offers                                   n Somebody stop him!
+     172 Verbs, basic
+                                                                                                n Can I help you?                           n Push the bar.
+     n He is a student.
+                                                                                                n Shall I carry your bag?                   n Please don’t smoke in here.
+     n They live in Brighton.
+                                                                                                17 Arrangements/-ing to meet people         n Break the glass in an emergency.
+
+                                                                                                n We are meeting John at 8 o’clock.
+
+
+46                                                                                                                                                                                          47
+
+
+========== INVENTORY PAGE 25 FULL ==========
+     59 Questions                                75 Present continuous for the future              88 Verb + to + infinitive                        n I must phone her tonight. It’s her
+     60 Questions                                (arrangements)                                    n She wants to go home now.                         birthday.
+                                                 n Nareene’s playing basketball tonight.           n I forgot to lock the door.
+     n Did you pass your driving test?                                                                                                              113 Have to
+                                                 n I’m seeing him at 11.00 this morning.           n They hope to arrive at 9 o’clock.              n Students have to fill in a form if they
+     n Have you seen my new car?
+                                                 76 Future time (will & going to)                                                                     want to leave early.
+     n Is Sasha arriving today?                                                                    89 Conditionals
+                                                 n I’m going to see John on Saturday                                                                n I have to go to Madrid tomorrow.
+     61 Wh-questions in the past                                                                   90 Zero and first conditional
+                                                    ( . . . already decided)                                                                           I’ve got a job interview.
+     n Where did she go to university?                                                             n If I stay in the sun I get a headache.
+                                                 n I’ll tell him about the party ( . . . you are                                                    115 Should
+                                                                                                   n If I eat eggs I feel sick.
+     n How did they travel?                         deciding as you speak)                                                                          n You should stay in and study tonight.
+                                                                                                   n If I fail my exams, my father will be angry.
+     n When did it happen?                       n A: I am going to lose my match.                                                                    You’ve got an exam on Friday.
+                                                    B: No you won’t. I’ll help you.                n I’ll stay in if it rains this afternoon.
+     63 Present                                                                                                                                     n You shouldn’t drink so much cola.
+
+     64 Present simple                           80 Present Perfect                                94 Phrasal Verbs                                    It’s bad for your teeth.
+     n Do you like British food?                 81 Present perfect                                95 Phrasal verbs, common                         121 Nouns
+                                                 n He has lost his wallet.                         n He got up at 6 o’clock.
+     n The plane lands at six.                                                                                                                      122Countable and uncountable,
+                                                 n Have you got your results yet?                  n Put your coat on, it’s raining.                much and many
+     n I love this programme.
+                                                                                                   n The plane takes off in few minutes.            n She has eight chairs in her lounge.
+                                                 n Have you ever been to Greece?
+     65 Present continuous
+                                                                                                                                                    n How much furniture does he have?
+     n I am staying with Hilary at the moment.   n They’ve gone to Italy on holiday.               103 Modals
+                                                                                                                                                    n I need some help/advice.
+     n What is he wearing?                       n Have they come back form the                    105 Can/could
+                                                    supermarket?                                   n Could I use your computer?                     n Would you like a piece of cake/cup
+     66 Past                                                                                         Yes. Of course you can.                           of tea?
+                                                 n She hasn’t been to school this week.
+     67 Past simple                                                                                                                                 n I need as much information as possible.
+                                                                                                   n This could be England’s best chance.
+     n He gave me a nice present.                n I’ve known him for 5 years/since 2005.
+                                                                                                   n Can I have some more spaghetti, please?        126 Possessives
+     n She bought some flowers for her mother.   84 Gerund and infinitive
+                                                                                                   106 Modals: Possibility                          128 Use of ‘s and s’
+     n I began to play chess when I was 5.       86 Gerunds
+                                                                                                                                                    n I’ll meet you outside Mary’s house.
+                                                 n Walking is the best exercise.                   107 Might, May
+     68 Past continuous                                                                            n She might come. I don’t know.                  n That’s John’s car.
+                                                 n He goes jogging every morning.
+     n I was living in Spain when I met her.
+                                                                                                   n John may know the answer                       n The children’s clothes are all dirty.
+     n It was raining, so we decided to          86b Verb + -ing/infinitive                            to your question.
+        get a taxi.                              (like / want - would like                                                                          129 Possessive pronouns
+                                                 n I love playing tennis.                          108 Possibly, probably, perhaps                  n That’s not our ball, it’s theirs.
+     69 Used to                                                                                    ■■ I’ll probably see you later.
+                                                 n I hate washing up.                                                                               n It always wags its tail when it’s happy.
+     n She used to be a ballet dancer.
+                                                 n I enjoy dancing                                 ■■ Lionel Messi is probably Argentina’s most
+     n He used to wear glasses but now                                                                                                              n Is Heather a friend of yours?
+                                                                                                       famous footballer.
+                                                 n Would you like to go to the cinema?
+        he uses contacts.                                                                                                                           130 Prepositions and prepositional
+                                                 n I want another drink.                           ■■ Perhaps she’s late.
+     73 Future                                                                                                                                      phrases
+                                                 87 To + infinitive (express purpose)              111 Modals: Obligation & Necessity
+     74 Going to                                                                                                                                    132 Prepositions of time: on/at/in
+                                                 n I go jogging to get fit.                        112 Must/mustn’t                                 n He was born on Christmas Day.
+     n He’s going to buy a car next year.
+                                                 n They are going to Scotland to see               n You must get to work on time.
+                                                                                                                                                    n I’ll read the book during the holidays.
+     n She’s going to have an operation             the Loch Ness monster.
+                                                                                                   n I must go to bed. I’m really tired.
+        in October.                                                                                                                                 n The train arrives at 17.15.
+                                                 n I went to the post office to buy stamps.
+                                                                                                   n You mustn’t smoke here.
+
+
+
+48                                                                                                                                                                                               49
+
+
+========== INVENTORY PAGE 26 FULL ==========
+     133 Prepositional phrases (place, time        149 Adjectives – comparative, –                 166 Lexis                                      178 Adjectives: personality, description,
+     and movement)                                 use of than                                                                                    feelings
+                                                                                                   169 Food and drink
+     n He went inside the building.                n This book is more interesting than these                                                     n Pedro is a quiet and serious boy.
+                                                                                                   n I love strawberries and cream.
+     n We walked along the beach.                     ones.                                                                                       n She is tall, blonde and wears very
+                                                                                                   n Let’s get some fish and chips.
+     n They arrived at the station in the middle   n My sister is much older than me                                                                 smart clothes.
+        of the night.                                                                              170 Things in the town, shops and
+                                                   150 Adjectives – superlative, –                                                                n I am very happy with my new job,
+                                                                                                   shopping
+     134 Articles                                  use of definite article                                                                           but my boss is very strict.
+                                                                                                   n Keep left.
+     138 With countable and uncountable            n The fastest mammal in the world
+                                                                                                   n Insert exact money.                          189 Topics
+     nouns                                            is the cheetah.
+                                                                                                   n Do you know where the post office is?        191 Hobbies and pastimes
+     n She has blonde hair.                        n Maths is the most difficult subject for me.
+                                                                                                      I want to buy some stamps.                  192 Holidays
+     n I love pizza, but the pizzas at Gino’s      151 Adverbs                                     n Where can I buy some coffee beans?           193 Work and jobs
+        are not very good.
+                                                   152 Adverbs of frequency                                                                       194 Shopping
+     n I’ve got bad news for you.                                                                  171 Travel and services vocabulary
+                                                   n Have you ever been to the
+                                                                                                   n A return ticket to Brighton, please.         195 Leisure activities
+     n Everybody wants coffee.                       United States?
+                                                                                                   n Can you tell me the way to IKEA?             196 Education
+     140 Determiners                               n He often visits his family.
+                                                                                                   n What time do you close?
+     141 Basic (e.g. any, some, a lot of)          n He usually stays here with us.
+     n I don’t have any money.                                                                     n I’m looking for the bus station.
+                                                   n He always carries a bag.
+     n He spends a lot of time in his garage.      n She hardly ever leaves her room.              177 Objects and rooms
+                                                   153 Simple adverbs of place, manner             n The fruit is in a bowl in the dining room.
+     n Can I have some water, please?
+                                                   and time                                        n The kitchen is the warmest room
+     142 Wider range (e.g. all, none, not (any),   n There’s water everywhere.                        in the house.
+     enough, (a) few)
+                                                   n He quickly opened the door.                   n The tools are in the garage.
+     n I am going to have a party for
+        a few friends.                             n I am going to London tomorrow.
+
+     n We don’t have enough eggs to make           154 Adverbial phrases of time, place
+        our cake.                                  and frequency including word order
+                                                   n He went home yesterday.
+     n None of my friends are going to the club.
+                                                   n They were here today.
+     144 Adjectives
+                                                   160 Intensifiers
+     146 Demonstrative
+                                                   161 Very basic (very, really)
+     n Those children over there are very noisy.
+                                                   n She was left very unhappy.
+     n These shoes are killing me.                 n I am really sorry for losing your book.
+     n He left for the city on 19th February.      162 Basic (quite, so, a bit)
+        That night the volcano erupted.            ■■ The water is quite cold.
+     147 Ending in ‘-ed’ and ‘-ing’                ■■ I am so happy with my new flat.
+     n The film was really boring.
+                                                   ■■ It is getting a bit cold now. I want
+     n Her story was really amusing.                  to go home.
+     n The journey was really exciting.
+
+     n The crowd was already excited.
+
+
+
+50                                                                                                                                                                                            51
+
+
+========== POSTER A1 A2 KEY ==========
+
+----- POSTER PAGE 1 -----
+L9| ■■ I can use basic greeting and leave taking expressions.                            ■■ I can give personal information (address, telephone number, nationality,         ■■ Adjectives: common and demonstrative               ■■ Possessive adjectives                                  ■■ Food and drink
+L11| ■■ I can interact in a simple way, asking and answering basic questions,            ■■ I can very simply describe myself and my family.                                 ■■ Comparatives and superlatives                        ■■ Prepositions, common                                   ■■ Personal information
+L12|     if I can repeat, repair and get help.                                            ■■ I can very simply describe where I live.                                         ■■ Going to                                             ■■ Prepositions of place                                  ■■ Things in the town, shops and
+L13| ■■ I can ask and answer (simple personal) questions, like “What’s your name?”,                                                                                           ■■ How much/how many and very common                    ■■ Prepositions of time, including in/on/at                  shopping
+L16|                                                                                                                                                                          ■■ I’d like                                             ■■ Present simple
+L18| LISTENINg                                                                            READING                                                                             ■■ Intensifiers - very basic                            ■■ Questions
+L20| ■■ I can understand simple words and phrases, like “excuse me”, “sorry”,            ■■ I can recognise names, words and phrases I know and use them
+L21|     “thank you”, etc.                                                                    to understand very simple sentences if there are pictures.                      ■■ Past simple of “to be”                               ■■ To be, including questions+negatives
+L23| ■■ I can understand times and dates.                                                    “car park”, “no parking”, “no smoking”, “keep left”).
+L30| WRITING                                                                              STRATEGIES                                                                         Language Work
+L31| ■■ I can write simple sentences about myself, for example where I live               ■■ I can establish contact with people using simple words and phrases
+L32|    and what I do.                                                                       and gestures.                                                                   This is the type of language work you’ll be studying with your teacher.
+L33| ■■ I can write about myself and where I live, using short, simple phrases.           ■■ I can say when I do not understand.                                            These phrases will be useful in the classroom and beyond.
+L35|    important information about myself (name, surname, date of birth, nationality).                                                                                      ■■ We have three cats and one dog.                   ■■ When did you arrive?                           ■■ She is wearing a red skirt.
+L38|                                                                                                                                                                         ■■ What’s the time? A quarter to seven.              ■■ I moved to Madrid when I was 15.               ■■ We always go shopping on Saturdays.
+L39|                                                                                                                                                                         ■■ Where is the supermarket? It’s straight ahead.   ■■ Are you going to study this weekend?           ■■ Pedro is Spanish but he works in France.
+L40|                                                                                                                                                                         ■■ This is Mary. Pleased to meet you.                ■■ I’d like a cup of coffee.                      ■■ He’s an engineer.
+L41|                                                                                                                                                                         ■■ My name is Carlos.                                ■■ I like sitting in the sun and doing nothing.   ■■ I like fresh fruit for breakfast.
+L44|                                                                                                                                                                         ■■ We are from South America.                        ■■ There’s a bank near the station.               ■■ I have a cup of tea every morning.
+L45|                                                                                                                                                                         ■■ Are you French? No I’m not.                       ■■ This is my laptop.                             ■■ I don’t like fish.
+L47|                                                                                                                                                                         ■■ Do you like dancing?                              ■■ My sister is coming on Tuesday.
+L52|www.britishcouncil.org/learning                                                                                                                                                                                                                                                                                 www.eaquals.org
+
+----- POSTER PAGE 2 -----
+L11| ■■ I can ask and answer simple questions about home and country,                ■■ I can describe my hobbies and interests.                                          ■■ Adjectives – superlative –                                 ■■ Past simple                                              ■■ Food and drink
+L12|    work and free time, likes and dislikes.                                                                                                                              use of definite article
+L14| ■■ I can ask and answer simple questions about a past event. For example, the                                                                                        ■■ Adverbial phrases of time, place                                                                                          shopping
+L15|    time and place of a party, who was at the party and what happened there.     ■■ I can describe what I did at the weekend or on my last holiday.                      and frequency – including word order                       ■■ Possessives – use of ‘s, s’
+L24| LISTENINg                                                                       READING                                                                              ■■ Future Time (will and going to)
+L26| ■■ I can understand simple information and questions about family, people,      ■■ I can understand short, simple texts containing familiar vocabulary               ■■ Going to                                                   ■■ Questions
+L27|    homes, work and hobbies.                                                        including international words.                                                                                                                  ■■ Verb + ing/infinitive: like/want-would like
+L34|    provided that people speak slowly and clearly.                                  if I already know something about the subject. For example: news about sport
+L41| WRITING                                                                         STRATEGIES                                                                         This is the type of language work you’ll be studying with your teacher.
+L50|    background, my job, my interests and my skills.                                                                                                                 ■■ It’s green and it’s made of plastic.                     ■■ Do you like British food?                            interview.
+L51| ■■ I can write about things and people I know well using simple language.                                                                                          ■■ Can you give me that book, please?                       ■■ The plane lands at six.                           ■■ You should stay in and study tonight. You’ve got
+L52|    For example: descriptions of friends, what happened during the day.                                                                                                                                                                                                                 an exam on Friday.
+L53|                                                                                                                                                                    ■■ Can you open the window?                                 ■■ I was living in Spain when I met her.
+L54|                                                                                                                                                                                                                                                                                     ■■ Would you like a piece of cake / cup of tea?
+L55|                                                                                                                                                                    ■■ Why don’t we phone Jim?                                  ■■ It was raining, so we decided to get
+L58|                                                                                                                                                                                                                                ■■ She’s going to have an operation                  ■■ I’ll meet you outside Mary’s house.
+L61|                                                                                                                                                                       its architecture. Every year in summer it holds an       ■■ Nareene’s playing basketball tonight.             ■■ Those children over there are very noisy.
+L62|                                                                                                                                                                       international arts festival which brings performers      ■■ He has lost his wallet.                           ■■ These shoes are killing me.
+L67|                                                                                                                                                                       we went to Procida, but I didn’t like it. Finally we     ■■ Have they come back from the supermarket?         ■■ A return ticket to Brighton, please.
+L74|www.britishcouncil.org/learning                                                                                                                                                                                                                                                                                   www.eaquals.org
+
+========== FONT SPANS ==========
+FILE eaquals-core-inventory-april2011.pdf pages 37
+eaquals-core-inventory-april2011.pdf P3 FONT[BritishCouncilSans-Light] FLAGS[4] The British Council and EAQUALS would like to thank the following
+eaquals-core-inventory-april2011.pdf P4 FONT[BritishCouncilSans-Light] FLAGS[4] The CEFR avoids using relative labels like “intermediate” because these mean very different
+eaquals-core-inventory-april2011.pdf P6 FONT[BritishCouncilSans-Regul] FLAGS[4] I’d like
+eaquals-core-inventory-april2011.pdf P6 FONT[BritishCouncilSans-Regul] FLAGS[4] Verb + ing: like/hate/love
+eaquals-core-inventory-april2011.pdf P6 FONT[BritishCouncilSans-Regul] FLAGS[4] Gerunds
+eaquals-core-inventory-april2011.pdf P6 FONT[BritishCouncilSans-Regul] FLAGS[4] Verb + ing/infinitive: like/
+eaquals-core-inventory-april2011.pdf P6 FONT[BritishCouncilSans-Regul] FLAGS[4] want-would like
+eaquals-core-inventory-april2011.pdf P6 FONT[BritishCouncilSans-Regul] FLAGS[4] with databases of learner language like
+eaquals-core-inventory-april2011.pdf P8 FONT[BritishCouncilSans-Light] FLAGS[4] Mark up text with tone units/tonic stresses and practise reading aloud.
+eaquals-core-inventory-april2011.pdf P13 FONT[BritishCouncilSans-Light] FLAGS[4+6] level that the majority of descriptors stating social functions are to be found, like use simple
+eaquals-core-inventory-april2011.pdf P13 FONT[BritishCouncilSans-Light] FLAGS[4+6] specifications in “The Threshold Level” for adults living abroad, like: make simple transactions
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] Reading instructions/for information &
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] I’d like
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] connectors like “and” or “then”.
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] I don’t like Indian food but I like Chinese
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] I’d like a cup of coffee/I’d like to go home
+eaquals-core-inventory-april2011.pdf P14 FONT[BritishCouncilSans-Light] FLAGS[4] I’d like
+eaquals-core-inventory-april2011.pdf P15 FONT[BritishCouncilSans-Light] FLAGS[4] Reading for orientation
+eaquals-core-inventory-april2011.pdf P15 FONT[BritishCouncilSans-Light] FLAGS[4] Can link groups of words with simple connectors like “and, “but” and
+eaquals-core-inventory-april2011.pdf P15 FONT[BritishCouncilSans-Light] FLAGS[4] Search reading activity
+eaquals-core-inventory-april2011.pdf P15 FONT[BritishCouncilSans-Light] FLAGS[4] Search reading activity
+eaquals-core-inventory-april2011.pdf P16 FONT[BritishCouncilSans-Light] FLAGS[4] Reading online comments/conversation
+eaquals-core-inventory-april2011.pdf P16 FONT[BritishCouncilSans-Light] FLAGS[4] Can read columns/blogs and other entries in which someone takes
+eaquals-core-inventory-april2011.pdf P16 FONT[BritishCouncilSans-Light] FLAGS[4] Reading comprehension – work on
+eaquals-core-inventory-april2011.pdf P16 FONT[BritishCouncilSans-Light] FLAGS[4] Reading – understanding main ideas
+eaquals-core-inventory-april2011.pdf P16 FONT[BritishCouncilSans-Bold+BritishCouncilSans-Light] FLAGS[20+4] 3	 Reading skills – text comprehension work
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light] FLAGS[4] Reading for information and argument
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light] FLAGS[4] Reading exercises
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light] FLAGS[4] Read about topic
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Reading comprehension and efficiency cues
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Practise to improve reading efficiency (anticipation, reading speed, timed reading)
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Practise to improve reading comprehension (markers, increase vocabulary range)
+eaquals-core-inventory-april2011.pdf P18 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Read about topic (5 sources from books, journals, dissertations, other) and make notes,    copy
+eaquals-core-inventory-april2011.pdf P20 FONT[BritishCouncilSans-Light] FLAGS[4] Arrangements/ -ing to meet people
+eaquals-core-inventory-april2011.pdf P21 FONT[BritishCouncilSans-Bold] FLAGS[20] Gerund & Infinitive
+eaquals-core-inventory-april2011.pdf P21 FONT[BritishCouncilSans-Light] FLAGS[4] I’d like
+eaquals-core-inventory-april2011.pdf P21 FONT[BritishCouncilSans-Light] FLAGS[4] Gerunds
+eaquals-core-inventory-april2011.pdf P21 FONT[BritishCouncilSans-Light] FLAGS[4] Verb + to + infinitive
+eaquals-core-inventory-april2011.pdf P22 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I always go swimming on Tuesdays.
+eaquals-core-inventory-april2011.pdf P22 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I don’t like Indian food but I like Chinese.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Do you like dancing?
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Regul] FLAGS[4] 85 I’d like
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I’d like a cup of coffee.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I’d like to go home.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Regul] FLAGS[4] 86 Verb + -ing like/hate/love
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love swimming.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I don’t like waiting for buses.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I hate being late.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I like sitting in the sun and doing nothing.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I can’t swim.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Do you like cheese?
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4+6] n	 They like to play football in the evening.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 They live in Reading.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4+6] n	 I’d like an apple juice, please.
+eaquals-core-inventory-april2011.pdf P23 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4+6] n	 I’d like some vegetables, please.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I like fresh fruit for breakfast.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I don’t like fish.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 They like shopping.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+6] n	 I don’t like wearing skirts or dresses.
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+6] n	 Would you like to come to my party?
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Itali] FLAGS[6] 17 Arrangements/-ing to meet people
+eaquals-core-inventory-april2011.pdf P24 FONT[BritishCouncilSans-Light] FLAGS[4] but I didn’t like it. Finally we stayed
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Do you like British food?
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love this programme.
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Regul] FLAGS[4] 84 Gerund and infinitive
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Regul] FLAGS[4] 86 Gerunds
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Regul] FLAGS[4] 86b Verb + -ing/infinitive
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Regul] FLAGS[4] (like / want - would like
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love playing tennis.
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I hate washing up.
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I enjoy dancing
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Would you like to go to the cinema?
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Itali] FLAGS[6] 88 Verb + to + infinitive
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Would you like a piece of cake/cup
+eaquals-core-inventory-april2011.pdf P25 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I’ll read the book during the holidays.
+eaquals-core-inventory-april2011.pdf P26 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love pizza, but the pizzas at Gino’s
+eaquals-core-inventory-april2011.pdf P26 FONT[BritishCouncilSans-Itali] FLAGS[6] 147 Ending in ‘-ed’ and ‘-ing’
+eaquals-core-inventory-april2011.pdf P26 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I love strawberries and cream.
+eaquals-core-inventory-april2011.pdf P27 FONT[BritishCouncilSans-Light] FLAGS[6] If you like action movies you will like
+eaquals-core-inventory-april2011.pdf P27 FONT[BritishCouncilSans-Light] FLAGS[6] I think you should read this book.
+eaquals-core-inventory-april2011.pdf P27 FONT[BritishCouncilSans-Light] FLAGS[6] You know, I don’t like her either.
+eaquals-core-inventory-april2011.pdf P28 FONT[BritishCouncilSans-Light] FLAGS[6] I never used /didn’t use to like olives,
+eaquals-core-inventory-april2011.pdf P28 FONT[BritishCouncilSans-Light] FLAGS[6] but now I love them.
+eaquals-core-inventory-april2011.pdf P28 FONT[BritishCouncilSans-Light] FLAGS[6] We’ll go swimming if the water is
+eaquals-core-inventory-april2011.pdf P29 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I would like milk in my tea.
+eaquals-core-inventory-april2011.pdf P30 FONT[BritishCouncilSans-Light] FLAGS[4] our neighbours like loud parties?
+eaquals-core-inventory-april2011.pdf P30 FONT[BritishCouncilSans-Light] FLAGS[4] I’d love to see the photos when you
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Andre, would you like begin?
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Pilar, would you like to kick off?
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I’d like to say a few words here.
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Hey, you did something like that,
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 I would like to tell you more. However,
+eaquals-core-inventory-april2011.pdf P31 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 To begin, I would like to introduce
+eaquals-core-inventory-april2011.pdf P32 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 You shouldn’t have read her journal.
+eaquals-core-inventory-april2011.pdf P34 FONT[BritishCouncilSans-Light] FLAGS[4] people exactly like me.
+eaquals-core-inventory-april2011.pdf P34 FONT[BritishCouncilSans-Light] FLAGS[4] read the previous books in the series.
+eaquals-core-inventory-april2011.pdf P34 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 Though I hate to say it, I think you are
+eaquals-core-inventory-april2011.pdf P34 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] n	 The main point I’d like to emphasize here
+eaquals-core-inventory-april2011.pdf P35 FONT[BritishCouncilSans-Light] FLAGS[4] and go for a swim before breakfast.
+eaquals-core-inventory-april2011.pdf P35 FONT[BritishCouncilSans-Light] FLAGS[4] read the road signs. Usually we counted
+eaquals-core-inventory-april2011.pdf P36 FONT[BritishCouncilSans-Light] FLAGS[4] like that.
+eaquals-core-inventory-april2011.pdf P36 FONT[BritishCouncilSans-Light] FLAGS[4] like that.
+eaquals-core-inventory-april2011.pdf P36 FONT[BritishCouncilSans-Light] FLAGS[4] It’s not that I don’t like her; I detest her.
+FILE eaquals-core-inventory-posters-2018.pdf pages 5
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I’d like
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I can ask and answer (simple personal) questions, like “What’s your name?”,
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I can understand simple words and phrases, like “excuse  me”, “sorry”,
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Do you like dancing?
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I’d like a cup of coffee.
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I like sitting in the sun and doing nothing.
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I like fresh fruit for breakfast.
+eaquals-core-inventory-posters-2018.pdf P1 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I don’t like fish.
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Gerunds
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Verb + ing/infinitive: like/want-would like
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light] FLAGS[4] work and free time, likes and dislikes.
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light] FLAGS[4] we went to Procida, but I didn’t like it. Finally we
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Do you like British food?
+eaquals-core-inventory-posters-2018.pdf P2 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Would you like a piece of cake / cup of tea?
+eaquals-core-inventory-posters-2018.pdf P3 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I can read with a large degree of independence, using dictionaries
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light] FLAGS[4] if a closer reading is worthwhile.
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I can use standard phrases like “That’s a difficult question to answer”
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light] FLAGS[4] I’d love to see the photos when you get back.
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■Pilar, would you like to kick off?
+eaquals-core-inventory-posters-2018.pdf P4 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■I’d like to say a few words here.
+eaquals-core-inventory-posters-2018.pdf P5 FONT[BritishCouncilSans-Bold] FLAGS[20] READING
+eaquals-core-inventory-posters-2018.pdf P5 FONT[BritishCouncilSans-Light+ZapfDingbatsITC] FLAGS[0+4] ■He ought to be sacked for behaviour like that.
