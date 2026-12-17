@@ -1,7 +1,7 @@
-Narron: [clear] Today you can tell a card someone reads well from the words they still have to say. Asha watered a fern that isn't hers, and its owner doesn't know how much.
+Narron: [clear] Asha watered a fern that isn't hers, and its owner doesn't know how much. Today you'll hear why a card you read well is not the words you still have to say.
 Narron: [warmly] Welcome back to Narron podcast. This is a podcast for learning English.
 Narron: [warmly] This is Asha. She lives near me. It's Saturday afternoon, and we're at the table in my kitchen.
-Narron: [steady] She has a small card in her hand, the one she wrote for Idris's fern. A page about speaking practice is on this table, by her phone. The fern is in a pot at the sink in her kitchen, not here. It belongs to Idris, and she is keeping it for him. An hour ago he texted her again about the fern: how is he? Just tell me. He comes to her kitchen tomorrow at ten.
+Narron: [steady] She has a small card in her hand, the one she wrote for Idris's fern. A page about speaking practice is open on her phone, on this table. The fern is in a pot at the sink in her kitchen, not here. It belongs to Idris, and she is keeping it for him. An hour ago he texted her again about the fern: how is he? Just tell me. He comes to her kitchen tomorrow at ten.
 Asha: [warmly] Hi.
 Narron: [warmly] Hi.
 Asha: [unsure] Idris sees the fern tomorrow. I want to send him this page tonight, so I never have to tell him how much I watered it. It's a page about people who practice speaking out loud.
@@ -16,7 +16,7 @@ Asha: [sorry] On the third night. One leaf had a brown tip. I thought the fern w
 Narron: [curious] Did you check the soil before you watered?
 Asha: [sorry] No. Every morning there was water in the dish under the pot. I poured it out and said, good, he drinks a lot. I didn't think the soil could be too wet.
 Narron: [smiling] I killed a basil plant once, the same way. I watered it every day, and I told nobody for a week.
-Asha: [smiling] A week! I think I'm worse. I told nobody for nearly two.
+Asha: [smiling] A week! I think I'm worse. I didn't tell anyone the truth for nearly two.
 Narron: [gentle] And Idris? Did he ask about the fern?
 Asha: [sorry] A week later he wrote, how is he? I wrote, he's fine, he loves the window. That wasn't true. I didn't say the leaves had brown tips. After that I was afraid to say anything.
 Narron: [curious] What did he answer?
@@ -26,7 +26,7 @@ Asha: [sorry] The leaves are brown and soft. I did that with the jug.
 Narron: [curious] And the card you learned by heart. What happened to it?
 Asha: [steady] After the sun I wanted to send him something true. I had one recording of me saying the card. Each night I played it and said the words with it. The page calls that shadowing. So I sent him the recording. The card was the one thing I could do well.
 Narron: [curious] What did he write back?
-Asha: [steady] On the Wednesday after that he wrote, I can follow you. The page calls that comprehensibility. He also wrote that I sound lighter on the recording. I thought, maybe my Kenyan accent is getting smaller.
+Asha: [steady] On the Wednesday after that he wrote, I can follow you. He also wrote that I sound lighter on the recording. I thought, maybe my Kenyan accent is getting smaller.
 Narron: [curious] How did you feel after his text?
 Asha: [sorry] Happy. I thought, good, I can do something right. That night the fern looked sad, and I couldn't believe once a week was enough, so I watered it twice.
 Narron: [smiling] So he could follow the card. Did the card say what you did at night?
@@ -35,8 +35,8 @@ Asha: [steady] I practiced the card every night. I never put my finger in the so
 Narron: [curious] Friday night, at home. Why did you open the page?
 Asha: [unsure] I couldn't sleep. I wanted one line that says the recording of my card was a good thing to send him. The page was about speaking practice, so I looked for a line about the card.
 Narron: [curious] And what does it say?
-Asha: [steady] It says shadowing can help people be easier to follow, and easier to understand, and sound less strong in accent. I felt good. I wanted to send him that, and not have to tell him about the jug.
-Narron: [steady] That is three different things, and his text only covers the card. Comprehensibility is how easy the card was to follow. Intelligibility is whether he got what you said. At your door that was his own rule, once a week. The jug was never in it.
+Asha: [steady] It says shadowing can help people be easier to follow, and easier to understand, and have a weaker accent. I felt good. I wanted to send him that, and not have to tell him about the jug.
+Narron: [steady] That is three different things, and his text only covers the card. Comprehensibility is how easy the card was to follow. Intelligibility is whether he got what you said. At your door, his rule was once a week. The jug was never part of it.
 Narron: [steady] Accentedness is the third thing. It is how strong the accent sounded on that recording of a card. Lighter on the card doesn't tell you how you'll sound saying what you did.
 Narron: [gentle] Still Friday night. What else did the page say?
 Asha: [steady] It says most of the studies had people read a page out loud, or say a line they know by heart. That's my card, and my line at the door. It says reading better may not mean talking better.
@@ -44,15 +44,13 @@ Narron: [curious] So is the page enough to send him?
 Asha: [steady] No. It's about reading a card out loud. Nobody on that page watered a fern.
 Narron: [clear] A clear card is not the words you still have to say to him.
 Narron: [gentle] This morning, at your sink. Did you say out loud what you did to the fern?
-Asha: [tired] I said it to the fern. I watered you every night. It came out slow and flat. The card has a beat. That sentence didn't.
+Asha: [tired] I said it to the fern. I watered you every night. It came out slow and flat. The card has a rhythm. That sentence didn't.
 Narron: [steady] You said the card a lot of times. That sentence you said once, to a fern.
 Narron: [gentle] Okay. What did you do with the jug this morning, after that?
 Asha: [steady] I put my finger in the soil. Still wet. I put the jug in the cupboard. It's his jug. I poured out the dish and stopped watering. It was too late for the brown leaves, but the soil needs time to dry.
 Narron: [gentle] He comes at ten tomorrow. What does he see?
 Asha: [sorry] The brown leaves. He has had that fern for six years, so he'll be sad. But he won't know it was the jug, every night, or that the soil is still wet. Only I can tell him that.
-Narron: [gentle] So what is the page for?
-Asha: [steady] Nothing. I won't send it. It's about reading a card, and he asked about the fern.
-Narron: [gentle] Want me to text him? I'd say: the leaves are brown, Asha used the jug every night, look at the soil when you come.
+Narron: [gentle] You could just text him. The leaves are brown, I used the jug every night, look at the soil when you come.
 Asha: [steady] Thanks. No. My hand held the jug. I'll say it.
 Narron: [warmly] You can call him from here.
 Asha: [steady] I'm calling him now.
@@ -67,10 +65,9 @@ Asha: [relieved] Lighter. Not just on a recording.
 Narron: [warmly] At your door he heard water once a week. Today he heard what you did: the jug, every night.
 Narron: [warmly] I'm glad, Asha.
 Narron: [warmly] Let's say these lines together.
-Narron: [steady] Comprehensibility is how easy the card was to follow. Intelligibility is whether he got what you said. Accentedness is how strong the accent sounded.
-Narron: [steady] All three were about the card. None of them was the jug.
+Narron: [steady] None of the three words covers the jug. All three were about the card.
 Narron: [steady] A clear card is not the words you still have to say to him.
-Narron: [warmly] Think of a card you can read clearly. What would you say without that card, to the person who needs the real thing?
+Narron: [warmly] Think of a card you can read clearly. What would you say without that card, to the person who needs to hear it?
 Narron: [warmly] That's the end of today's lesson.
 Narron: [warmly] Please subscribe on YouTube or like this video.
 Narron: [warmly] You can also follow us on Facebook and TikTok, or support the show with a donation. The links are in the description.

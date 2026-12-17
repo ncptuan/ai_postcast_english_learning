@@ -35,7 +35,6 @@ Priya im khi Narron dừng và đợi. Không cười vào câu cô nói sai. Kh
 | Từ chối Narron | Vững | `[steady]` |
 | Gọi Greg, nói xe buýt trước | Vững, hơi run | `[steady]` |
 | Greg bảo đừng xin lỗi | Nhẹ | `[steady]` |
-| Nói thật về phỏng vấn | Cười | `[smiling]` |
 | Sau cuộc gọi, tay run | Vững | `[steady]` |
 | Tờ lịch, 8:00 bằng bút | Nhẹ | `[steady]` |
 | Shadow | Vững | `[steady]` |

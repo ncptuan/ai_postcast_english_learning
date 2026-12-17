@@ -13,9 +13,9 @@ Lời thu: `working_space/dialogue/episodes/NS-05.txt` — chỉ câu nói. ID, 
 | Từ mới | Không khóa. Hàng không có ô chủ đề từ |
 | Hướng | Asha xin lời khuyên. Cô hỏi trang review có được làm câu trả lời cho Idris không, để khỏi nói việc cô đã làm với cây dương xỉ. Cô không đến để học các bước nhại |
 | Chỗ ngồi | Bàn bếp nhà Narron, chiều thứ Bảy. Thẻ cô viết cho cây của Idris trong tay Asha. Trang review trên bàn đó, cạnh điện thoại của cô. Chậu dương xỉ nâu ở bồn rửa bếp nhà cô, không ở đây. Không số nhà, không tên đường, không tên chỗ làm |
-| Mở | Câu đầu là việc người nghe làm được hôm nay: phân biệt một thẻ đọc cho người ta theo được, với lời còn phải nói. Câu hai: Asha tưới cây không phải của cô, chủ cây chưa biết bao nhiêu. Việc của Asha: thẻ dễ cho Idris theo, ông vẫn cần nghe cô đã làm gì với cây. Rồi chào kênh. Narron giới thiệu Asha, bàn bếp nhà Narron, chiều thứ Bảy, thẻ, trang review, chậu ở bồn rửa bếp nhà cô, tin nhắn một giờ trước (how is he? Just tell me), mười giờ sáng mai. Asha chào Hi và hỏi trang này có được làm câu trả lời không. Khoảng dưới một phút |
+| Mở | Câu đầu: Asha tưới cây không phải của cô, chủ cây chưa biết bao nhiêu. Câu hai là việc người nghe làm được hôm nay: nghe vì sao một thẻ đọc tốt không phải là lời còn phải nói (`Today you'll hear why a card you read well is not the words you still have to say.`). Việc của Asha: thẻ dễ cho Idris theo, ông vẫn cần nghe cô đã làm gì với cây. Rồi chào kênh. Narron giới thiệu Asha, bàn bếp nhà Narron, chiều thứ Bảy, thẻ, trang review, chậu ở bồn rửa bếp nhà cô, tin nhắn một giờ trước (how is he? Just tell me), mười giờ sáng mai. Asha chào Hi và hỏi trang này có được làm câu trả lời không. Khoảng dưới một phút |
 
-Lời thoại 1454 từ. Ở khoảng 160 từ một phút, khoảng 9,1 phút. Dưới cửa sổ thường 12–15 phút.
+Lời thoại 1406 từ. Ở khoảng 160 từ một phút, khoảng 8,8 phút. Dưới cửa sổ thường 12–15 phút.
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: Narron hỏi thẻ có nói gì cô làm ban đêm không, Asha đáp không, thẻ chỉ nói một tuần một lần, Idris theo được thẻ, lá vẫn nâu. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
 
@@ -47,7 +47,7 @@ Rồi trang gọi chỗ dựa quá nhiều vào bài nói có kiểm soát. Th�
 
 Cô cũng không bảo trang còn đang chờ. File phụ ghi submitted, under review, nộp 2 tháng 4 năm 2025. Nhãn đó là của file. Tạp chí nhận 7 tháng 8 năm 2025. Đăng online 1 tháng 9 năm 2025. Ngày in trên bản ghi Crossref là 3 tháng 7 năm 2025. Ngày 3 tháng 7 không phải ngày online. Các mốc đó không nói cô đã làm gì với bình tưới.
 
-Narron đề nghị nhắn hộ: lá nâu, Asha dùng bình mỗi đêm, khi ông đến hãy nhìn đất. Cô cảm ơn và từ chối. Tay cô đã cầm bình. Cô gọi từ bếp Narron. Cô nói cô không làm theo thẻ, cô tưới mỗi đêm, lá nâu và mềm. Khi ông đến hãy nhìn đất. Cô sẽ cất thẻ trước khi ông đến, cô không đọc. Ông nói sẽ nhìn đất, ngày mai không thẻ. Cô không gửi trang review. Trang ở lại trên bàn bếp Narron.
+Narron gợi ý cô tự nhắn: lá nâu, tôi dùng bình mỗi đêm, khi ông đến hãy nhìn đất (`You could just text him...`). Cô cảm ơn và từ chối, vì cô muốn nói, không nhắn. Tay cô đã cầm bình. Cô gọi từ bếp Narron. Cô nói cô không làm theo thẻ, cô tưới mỗi đêm, lá nâu và mềm. Khi ông đến hãy nhìn đất. Cô sẽ cất thẻ trước khi ông đến, cô không đọc. Ông nói sẽ nhìn đất, ngày mai không thẻ. Cô không gửi trang review. Trang ở lại trên bàn bếp Narron.
 
 ## Gloss
 
@@ -62,7 +62,7 @@ Mỗi chỗ vài mốc khác nhau. Không đọc lại một câu cho đủ số
 Ba thước comprehensibility, intelligibility, accentedness:
 
 1. Cửa nhà cô, hai tuần trước. Mới: ông hiểu Water once a week. Trang gọi đó là intelligibility.
-2. Tin thứ Tư. Mới: I can follow you, trang gọi comprehensibility. Cô nghe nhẹ hơn trên bản thu, cô nghĩ có thể giọng Kenya nhỏ lại, Narron nói đó là accentedness.
+2. Tin thứ Tư. Mới: I can follow you. Cô nghe nhẹ hơn trên bản thu, cô nghĩ có thể giọng Kenya nhỏ lại, Narron nói đó là accentedness.
 3. Tối thứ Sáu. Mới: câu in general the evidence presented suggests that shadowing training can help improve learners' comprehensibility, intelligibility, and accentedness. Cô suýt gửi cả câu như một lời khen cho sáng mai.
 
 Bài nói có kiểm soát:
@@ -90,7 +90,7 @@ Lần một, sau câu cô suýt gửi ba thước như một lời khen. Câu đ
 
 Narron:
 
-`That is three different things, and his text only covers the card. Comprehensibility is how easy the card was to follow. Intelligibility is whether he got what you said. At your door that was his own rule, once a week. The jug was never in it.`
+`That is three different things, and his text only covers the card. Comprehensibility is how easy the card was to follow. Intelligibility is whether he got what you said. At your door, his rule was once a week. The jug was never part of it.`
 
 `Accentedness is the third thing. It is how strong the accent sounded on that recording of a card. Lighter on the card doesn't tell you how you'll sound saying what you did.`
 
@@ -108,23 +108,21 @@ Câu `[clear]` là câu duy nhất Narron nói ở lần dừng này. Quay lại
 
 ## Khép
 
-Narron đề nghị nhắn hộ. Cô từ chối vì tay cô đã cầm bình. Cô gọi từ bàn này. Idris nói sẽ nhìn đất, ngày mai không thẻ. Cô không gửi trang. Narron chào để khép chuyện: `I'm glad, Asha.` Rồi một lần, trước các câu, Narron mời nói cùng:
+Narron gợi ý cô tự nhắn. Cô từ chối vì tay cô đã cầm bình và muốn nói ra. Cô gọi từ bàn này. Idris nói sẽ nhìn đất, ngày mai không thẻ. Cô không gửi trang. Narron chào để khép chuyện: `I'm glad, Asha.` Rồi một lần, trước các câu, Narron mời nói cùng:
 
 `Let's say these lines together.`
 
-Các câu sau là câu Narron đã nói:
+Các câu sau là câu Narron nói một mình (không đọc lại ba định nghĩa; Asha không nói theo):
 
-`Comprehensibility is how easy the card was to follow. Intelligibility is whether he got what you said. Accentedness is how strong the accent sounded.`
-
-`All three were about the card. None of them was the jug.`
+`None of the three words covers the jug. All three were about the card.`
 
 `A clear card is not the words you still have to say to him.`
 
 Sau đó Narron mời người nghe một việc của chính họ:
 
-`Think of a card you can read clearly. What would you say without that card, to the person who needs the real thing?`
+`Think of a card you can read clearly. What would you say without that card, to the person who needs to hear it?`
 
-Người nghe nói theo hoặc không. Asha còn ngồi đến hết lời chào tạm biệt. Cô không nói các ý sau. Narron không gloss, không dừng, không dùng `[clear]`.
+Người nghe nói theo hoặc không. Asha còn ngồi đến hết lời chào tạm biệt. Cô không nói các ý sau. Sau lần dừng hai, bài không nói lại phán quyết về trang review (không có đoạn "So what is the page for?" thứ hai). Narron không gloss, không dừng, không dùng `[clear]`.
 
 `That's the end of today's lesson.`
 
