@@ -43,7 +43,7 @@ Các hàng hội thoại ngắn, bài nói đã chuẩn bị, hội thoại chư
 | A1-09 | Hôm qua | Quá khứ đơn |  | Giải trí | Bưu thiếp hoặc tin nhắn ngắn | Reviewed | [A1-09](../../lesson_plan/beginning_to_c2/A1-09.md) |
 | A1-10 | Sắp tới | going to |  | Ngày lễ, lát khác |  | Reviewed | [A1-10](../../lesson_plan/beginning_to_c2/A1-10.md) |
 | A1-11 | Tôi thích | like / hate / love + -ing |  | Sở thích, lát khác |  | Reviewed | [A1-11](../../lesson_plan/beginning_to_c2/A1-11.md) |
-| A1-12 | Cái này hơn | So sánh hơn và so sánh nhất | very | Tính từ thông dụng, 2–3 từ | | Chưa | |
+| A1-12 | Cái này hơn | So sánh hơn và so sánh nhất | very | Tính từ thông dụng, 2–3 từ |  | Reviewed |  |
 
 Mua sắm nằm ở tập A2-08 Hơn với than và tập A2-09 Nhất trong nhóm. Công việc nằm ở tập A2-05 Phải làm và tập A2-15 Trật tự từ. Không có tập riêng chỉ để hết một chủ đề từ.
 
@@ -51,7 +51,7 @@ Mua sắm nằm ở tập A2-08 Hơn với than và tập A2-09 Nhất trong nh�
 
 | ID | Tập | Trục | Chất liệu trong cùng lần dừng | Chủ đề từ, mỗi tập 2–3 từ | Nghe hoặc viết trong chuyện | Đã tạo research chưa |
 | --- | --- | --- | --- | --- | --- | --- |
-| A2-01 | Sắp xếp ngày mai | Hiện tại tiếp diễn cho tương lai | | Đi lại và dịch vụ | Lịch | Chưa |
+| A2-01 | Sắp xếp ngày mai | Hiện tại tiếp diễn cho tương lai |  | Đi lại và dịch vụ | Lịch | Reviewed |
 | A2-02 | Sẽ hay định | will và going to | | Đi lại và dịch vụ, lát khác | Thông báo ngắn | Chưa |
 | A2-03 | Đã từng | Hiện tại hoàn thành (present perfect) | Chưa đối chiếu với quá khứ đơn. Việc đó là tập B1 | Giải trí, lát khác | | Chưa |
 | A2-04 | Đang thì xảy ra | Quá khứ tiếp diễn (past continuous) | Câu hỏi wh ở quá khứ. Kể việc đã qua là tình huống | Tính từ tính cách, mô tả, cảm xúc: 2–3 từ cảm xúc | | Chưa |
