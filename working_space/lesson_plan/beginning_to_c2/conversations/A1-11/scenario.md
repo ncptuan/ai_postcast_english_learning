@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-11.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn bếp nhà Narron, cạnh cửa sổ, buổi tối. Không nêu số nhà, tên đường, tên studio |
 | Mở | `[clear]` câu đầu: `Late again, and the bus is the reason? Today you'll hear one woman say so to her boss, and three lines for what you like and hate.` Rồi chào kênh, rồi Priya là ai, một câu quan hệ, chủ đề. Khoảng nửa phút |
 
-Lời thoại khoảng 1.910 từ, khoảng 11,9 phút, trong khoảng 12–15 phút. Tối nay là tối thứ Sáu; thứ Hai là ngày đầu bắt đầu lúc tám giờ.
+Lời thoại khoảng 1.961 từ, khoảng 12,3 phút, trong khoảng 12–15 phút. Tối nay là tối thứ Sáu; thứ Hai là ngày đầu bắt đầu lúc tám giờ.
 
 `[clear]` đúng 4 lần: câu mở; lần dừng về câu hỏi; lần dừng về khẳng định; lần dừng về phủ định. Lời kết với khán giả không dùng `[clear]`.
 
@@ -23,15 +23,15 @@ Lời thoại khoảng 1.910 từ, khoảng 11,9 phút, trong khoảng 12–15 p
 
 Priya làm lễ tân ở một studio nhảy. Ông chủ Greg dạy lớp sớm. Ông hỏi cô hai câu lúc phỏng vấn: có thích nhảy không, và có mở cửa lúc sáu giờ rưỡi được không. Cô trả lời yes cả hai.
 
-Ca của cô bắt đầu lúc sáu giờ rưỡi: cô mở cửa và bật đèn trước khi Greg đến lúc sáu giờ năm mươi. Xe buýt sáu giờ mười hay trễ, có hôm không đến. Tháng trước cô trễ bốn lần. Lần thứ tư Greg nói: "one more time, and we talk." Cô vẫn xin lỗi, không nói chuyện xe buýt, vì Greg không biết.
+Ca của cô bắt đầu lúc sáu giờ rưỡi: cô mở cửa, bật đèn và bật máy sưởi trước khi Greg đến lúc sáu giờ năm mươi. Xe buýt sáu giờ mười hay trễ, có hôm không đến. Tháng trước cô trễ bốn lần. Lần thứ tư Greg nói: "one more time, and we talk." Cô vẫn xin lỗi, không nói chuyện xe buýt, vì Greg không biết.
 
 Chuyện cũ: ở cửa hàng trước, cô cũng trễ bốn lần, cũng nói sorry, không nói xe buýt, rồi mất việc vào tháng Ba. Chị Meena trả tiền phòng hai tháng. Chị không nói gì. Mỗi Chủ nhật chị gọi, hỏi Did you eat?, rồi bảo cô nên nói ra nhiều hơn. Cô biết mình nợ chị bao nhiêu mỗi đêm. Mỗi tuần cô gửi chị bốn mươi đô.
 
-Narron đề nghị gọi giúp Greg. Priya từ chối bằng tính cách của cô: "if you say it, I'm still the girl who says sorry." Cô tự nói.
+Narron đề nghị gọi giúp Greg. Priya từ chối bằng tính cách của cô: "if you say it, I'm still the girl who lets someone else talk." Cô tự nói.
 
-Trong bếp Narron, cô gọi Greg. Cô nói xe buýt trước, rồi giờ, và nói cô sẽ đi chuyến xe sau. Greg không cho cô đổi lý do, chỉ bảo đừng xin lỗi, nói giờ. Anh cho tám giờ, và nói đừng trễ thứ Hai, rồi nhắc mang tờ lịch đến. Cô nói cảm ơn, không xin lỗi.
+Trong bếp Narron, cô gọi Greg. Cô nói xe buýt trước, rồi giờ, và nói cô sẽ đi chuyến 7:10 (đã nói với Narron trước cuộc gọi là cô xin tám giờ). Greg không cho cô đổi lý do, chỉ bảo đừng xin lỗi. Anh hỏi ai mở cửa, rồi nói anh đến lúc sáu giờ năm mươi nên tự mở, và bảo cô đưa chìa trước thứ Hai. Anh cho tám giờ, và nói đừng trễ thứ Hai, rồi nhắc mang tờ lịch đến. Cô nói cảm ơn, không xin lỗi.
 
-Kết: Tờ lịch có chữ 6:30 bị gạch. Priya tự viết 8:00 dưới đó bằng bút. Thứ Hai Greg tự mở cửa, vì anh đến lúc sáu giờ năm mươi để dạy lớp sớm, và cô đưa anh chìa trước. Chủ nhật tới Meena sẽ hỏi Did you eat, và cô nói có, và kể về tám giờ.
+Kết: Tờ lịch có chữ 6:30 bị gạch. Priya tự viết 8:00 dưới đó bằng bút. Thứ Hai Greg tự mở cửa, vì anh đến lúc sáu giờ năm mươi để dạy lớp sớm, và cô đưa anh chìa trước, như anh bảo. Phòng lạnh mười phút và học viên đầu tiên chào Greg thay vì chào cô. Chủ nhật tới Meena sẽ hỏi Did you eat, và cô nói có, và kể về tám giờ.
 
 ## Vật neo
 
@@ -85,9 +85,9 @@ Quay lại: `Okay, we were at Greg. What's the hardest part of saying it?`
 
 Lời giải:
 
-`Hey, Listener. I don't like waiting for buses. Don't like is the negative. Then a verb with -ing: waiting. People often say I don't like wait. The first verb is don't like. The second verb has -ing. That is the whole shape.`
+`Hey, Listener. Priya said it before: I don't like waiting for buses. Don't like is the negative. Then a verb with -ing: waiting. People often say I don't like wait. The first verb is don't like. The second verb has -ing. That is the whole shape.`
 
-Câu `[clear]`: `Hey, Listener. I don't like waiting for buses.`
+Câu `[clear]`: `Hey, Listener. Priya said it before: I don't like waiting for buses.`
 
 Quay lại: `Okay, we were at eight. What's on your paper now?`
 
