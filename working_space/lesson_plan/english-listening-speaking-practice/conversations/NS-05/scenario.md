@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/NS-05.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn bếp nhà Narron, chiều thứ Bảy. Thẻ cô viết cho cây của Idris trong tay Asha. Trang review trên bàn đó, cạnh điện thoại của cô. Chậu dương xỉ nâu ở bồn rửa bếp nhà cô, không ở đây. Không số nhà, không tên đường, không tên chỗ làm |
 | Mở | Câu đầu: Asha tưới cây không phải của cô, chủ cây chưa biết bao nhiêu. Câu hai là việc người nghe làm được hôm nay: nghe vì sao một thẻ đọc tốt không phải là lời còn phải nói (`Today you'll hear why a card you read well is not the words you still have to say.`). Việc của Asha: thẻ dễ cho Idris theo, ông vẫn cần nghe cô đã làm gì với cây. Rồi chào kênh. Narron giới thiệu Asha, bàn bếp nhà Narron, chiều thứ Bảy, thẻ, trang review, chậu ở bồn rửa bếp nhà cô, tin nhắn một giờ trước (how is he? Just tell me), mười giờ sáng mai. Asha chào Hi và hỏi trang này có được làm câu trả lời không. Khoảng dưới một phút |
 
-Lời thoại 1399 từ. Ở khoảng 160 từ một phút, khoảng 8,7 phút. Dưới cửa sổ thường 12–15 phút.
+Lời thoại 1403 từ. Ở khoảng 160 từ một phút, khoảng 8,8 phút. Dưới cửa sổ thường 12–15 phút.
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: Narron hỏi thẻ có nói gì cô làm ban đêm không, Asha đáp không, thẻ chỉ nói một tuần một lần, Idris theo được thẻ, lá vẫn nâu. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
 
@@ -31,9 +31,9 @@ Mục này là đời Asha. Thứ tự nói nằm ở file thoại.
 
 Asha người Kenya. Sống gần Narron. Chiều thứ Bảy ngồi ở bàn bếp nhà Narron. Trong tay là thẻ chăm cây. Trên bàn là một trang review. Chậu dương xỉ của Idris ở bồn rửa bếp nhà cô. Đất trong chậu ướt. Lá đã nâu và mềm. Sáng nay cô đặt ngón tay vào đất, còn ướt, rồi cất bình của Idris vào tủ. Một giờ trước ông nhắn lại how is he, chỉ nói cho ông. Mười giờ sáng mai ông đến bếp nhà cô.
 
-Hai tuần trước, thứ Bảy, ở cửa nhà cô. Lá còn xanh. Cô nói thuộc lòng dòng trên thẻ: Water once a week. Ông hiểu dòng đó, cười, đặt chậu và cái bình của ông vào tay cô rồi để lại. Ở cửa cô không nói gì thêm. Cô mang chậu và bình về bồn rửa nhà cô. Mỗi đêm cô dùng bình tưới và không nói với ông. Cô cứ nói thẻ.
+Hai tuần trước, thứ Bảy, ở cửa nhà cô. Lá còn xanh. Cô nói thuộc lòng dòng trên thẻ: Water once a week. Ông hiểu dòng đó, cười, đặt chậu và cái bình của ông vào tay cô rồi để lại, vì ông đi vắng hai tuần. Ở cửa cô không nói gì thêm. Cô mang chậu và bình về bồn rửa nhà cô. Mỗi đêm cô dùng bình tưới và không nói với ông. Cô cứ nói thẻ.
 
-Cô có một bản thu cô nói thẻ. Mỗi đêm cô bật bản thu và nói chữ trên thẻ cùng nó. Trang gọi việc đó là shadowing. Sau hình mặt trời của ông, cô muốn gửi ông một thứ thật. Rồi cô gửi ông bản thu, vì thẻ là việc cô làm tốt được. Với cô đó là thẻ và bản thu, không phải một bài dạy độ trễ. Thứ Tư ông viết I can follow you, và viết cô nghe nhẹ hơn trên bản thu. Cô nghĩ có thể giọng Kenya của cô nhỏ lại. Narron nói đó là accentedness. Narron hỏi thẻ có nói gì cô làm ban đêm không, cô đáp không, thẻ chỉ nói một tuần một lần. Cô tập thẻ mỗi đêm, không đặt ngón tay vào đất. Sáng mai ông nhìn đất trong chậu. Ông không cần thẻ cho việc đó.
+Cô có một bản thu cô nói thẻ. Mỗi đêm cô bật bản thu và nói chữ trên thẻ cùng nó. Trang gọi việc đó là shadowing. Sau hình mặt trời của ông, cô muốn gửi ông một thứ tốt. Rồi cô gửi ông bản thu, vì thẻ là việc cô làm tốt được. Với cô đó là thẻ và bản thu, không phải một bài dạy độ trễ. Thứ Tư ông viết I can follow you, và viết cô nghe nhẹ hơn trên bản thu. Cô nghĩ có thể giọng Kenya của cô nhỏ lại. Narron nói đó là accentedness. Narron hỏi thẻ có nói gì cô làm ban đêm không, cô đáp không, thẻ chỉ nói một tuần một lần. Cô tập thẻ mỗi đêm, không đặt ngón tay vào đất. Sáng mai ông nhìn đất trong chậu. Ông không cần thẻ cho việc đó.
 
 Tối thứ Sáu, ở nhà. Cô suýt gửi một câu khen gộp ba thước cho ngày mai.
 
