@@ -17,9 +17,9 @@ Speaker key trong thoại và trong `voices.json`: **Asha**. Key mới, giá tr�
 | Tốc độ | Thoải mái, tự nhiên. Chậm lại ở tên thước, ở câu abstract, ở câu kết luận, ở các số 44, 31, 20, 8, 4, và ở các mốc ngày |
 | Quan hệ | She lives near Narron and is here this afternoon, at the table in Narron's kitchen. |
 
-Câu cô hỏi: trang review có được làm câu trả lời cho Idris không, để khỏi nói cô đã tưới cây mỗi đêm. Hai tuần trước, ở cửa nhà cô, lá còn xanh, cô nói thuộc lòng Water once a week. Ông để lại chậu. Đất trong chậu giờ ướt. Lá nâu và mềm. Cô không muốn nói, nên cô ở lại với thẻ. Sau hình mặt trời của ông, cô muốn gửi ông một thứ thật, và gửi bản thu, vì thẻ là việc cô làm tốt được. Sáng mai ông nhìn đất, không cần thẻ. Narron gợi ý cô tự nhắn, cô từ chối vì tay cô đã cầm bình tưới và muốn nói ra.
+Câu cô hỏi: trang review có được làm câu trả lời cho Idris không, để khỏi nói cô đã tưới cây mỗi đêm. Hai tuần trước, ở cửa nhà cô, lá còn xanh, cô nói thuộc lòng Water once a week. Ông để lại chậu. Đất trong chậu giờ ướt. Lá nâu và mềm. Cô không muốn nói, nên cô ở lại với thẻ. Sau hình mặt trời của ông, cô muốn gửi ông một thứ thật, và gửi bản thu, vì thẻ là việc cô làm tốt được. Sáng mai ông nhìn đất, không cần thẻ. Narron gợi ý cô tự nhắn, cô từ chối vì lần trước chính cô nhắn he's fine, lần này cô muốn nói ra.
 
-Một lần cô suýt gửi câu interesting, enjoyable, and effective thay cho bình tưới. Narron sửa trong chuyện. Cô không giảng quy tắc. Sau khi Narron khép chuyện, cô im và còn ngồi đến hết lời chào.
+Một lần cô suýt gửi câu interesting, enjoyable, and effective thay cho bình tưới. Narron sửa trong chuyện. Cô không giảng quy tắc. Sau khi Narron khép chuyện và hỏi ba từ nào phủ bình tưới, cô đáp một câu rồi im và còn ngồi đến hết lời chào.
 
 Không giả giọng bằng chính tả sai. Câu `I almost called that my Kenyan accent getting smaller` nói như một người vừa suýt gọi nhầm, rồi để Narron giữ chữ accentedness.
 
@@ -52,4 +52,5 @@ Không giả giọng bằng chính tả sai. Câu `I almost called that my Kenya
 | Gọi Idris, không làm theo thẻ, tưới mỗi đêm, lá nâu | Tiếc | `[sorry]` |
 | Mời ông nhìn đất, cất thẻ trước khi ông đến, không đọc | Vững | `[steady]` |
 | Ông sẽ nhìn đất, ngày mai không thẻ | Nhẹ | `[relieved]` |
-| Sau khi Narron khép chuyện và nói các câu | Im, còn ngồi | không nói |
+| Narron hỏi ba từ nào phủ bình tưới: None of them. They were all about the card. | Vững | `[steady]` |
+| Sau câu đó, đến hết lời chào | Im, còn ngồi | không nói |
