@@ -1,0 +1,4 @@
+# Digest curriculum r1-1 (accessed 2026-12-17)
+- Core Inventory 2011 (EAQUALS/British Council), PDF read as text: A2 grammar list prints "Present continuous" and "Present continuous for future". Item 75 "Present continuous for the future (arrangements)": "Nareene's playing basketball tonight." / "I'm seeing him at 11.00 this morning." Item 17 "Arrangements/-ing to meet people": "We are meeting John at 8 o'clock." ("They are seeing Helen later tonight." sits at the head of the A2 page, column break from item 17). Questions: "Is Sasha arriving today?". Item 76 prints "I'm going to see John on Saturday ( . . . already decided)". "The plane lands at six." in the timetable/present-simple area. Can-do "make arrangements to meet" prints.
+- Posters 2018 A2: "I can talk about my plans for the weekend or my next holiday."; "The train to London leaves at 4:30"; "Travel and services" vocabulary topic, no word list.
+- Not read: CEFR Companion Volume (coe.int HTTP 403).
