@@ -1,113 +1,115 @@
 # Nhận xét người nghe — A1-11
 
-**Hành động của tập:** Priya gọi cho sếp Greg, nói thẳng "the bus" thay vì "sorry", và xin vào ca lúc 8:00 thay vì 6:30 vì xe 6:10 hay đến trễ.
+**Hành động của tập:** Priya gọi cho sếp Greg, nói thẳng "the bus" thay vì "sorry", và xin vào ca lúc 8:00 thay vì 6:30 vì xe 6:10 hay trễ.
 
-Tôi chỉ đọc `working_space/dialogue/episodes/A1-11.txt`. Không mở đặc tả, bài học, scenario, guest sheet hay thư mục rules. Không có tệp nào được đính kèm. Thư mục đã có một `review.md` cũ. Tôi nghe kịch bản trước rồi mới đọc nó. Số dòng dưới đây tính theo kịch bản hiện tại.
+Tôi chỉ đọc `working_space/dialogue/episodes/A1-11.txt`. Không mở đặc tả, bài học, scenario, guest sheet hay thư mục rules. Không có tệp nào được đính kèm. Thư mục đã có một `review.md` cũ. Tôi nghe kịch bản trước rồi mới đọc nó, và đã thay nó bằng bản này. Số dòng tính theo kịch bản hiện tại.
 
-**Bản cũ — những điều bản này không còn gây ra:**
-- Greg không còn viết "eight" lên tờ giấy khi đang ở đầu dây bên kia. Priya tự viết [97] và Narron nói đúng điều đó [98].
-- Priya không còn chạy ra bến khi cô đã là người đầu tiên ở đó. Giờ cô đứng chờ [63].
-- [27] "I say sorry, and I stop" không còn mâu thuẫn với [31].
-- Dòng "leave early", dòng Priya tự giải nghĩa "dance", dòng đọc sách "on the bus", dòng tiền Meena "tomorrow" và hẹn bơi "on Saturday" đều đã mất.
-- Câu mở [1] đã nói "three lines".
+## So với bản review cũ
 
-**Bản này mở thêm hoặc còn lại:** cái cửa studio vẫn chưa thành một việc, và cách sửa ở [21] mở ra một câu hỏi mới (lỗi 1). Số lần trễ bây giờ mâu thuẫn nhau (lỗi 2). Lỗi 3–6 là chỗ mới của bản này.
+**Bản này không còn gây ra:**
+- "Four times" và "late almost every day" không còn đánh nhau: [79] giờ nói "late four times last month", [62] không còn "last Tuesday", [68] là bốn lần ghi trên tờ giấy.
+- [30] hỏi "How many times", khớp với câu trả lời "Four times".
+- [83] giờ là "give me the times", không còn hai chữ "time" lẫn nhau.
+- [102] đã đổi sang "took my mornings", đúng thì.
+- Greg không còn "looking at the door" ở [21].
+
+**Bản này mở thêm:** cách sửa cái cửa ở [21] và [108] làm lộ một chỗ gãy mới ngay trong chính nó (lỗi 1). Lời hỏi về bơi [101] vẫn còn đứng một mình (lỗi 2).
 
 ## Điều sai đầu tiên và những lần nhắc lại
 
-[1] chưa có người nào, bến nào. Bức tranh đầu tiên người nghe chỉ vào được là [14]–[19]: Priya, xe 6:10, bến lạnh, xe trễ, và cô nói "The bus is the problem. Not me."
+[1] chỉ hứa, chưa có người hay nơi. Bức tranh đầu tiên người nghe chỉ vào được là [14]–[19]: Priya ở bến, xe 6:10 trễ hai mươi phút hoặc không đến, "The bus is the problem. Not me."
 
-Các dòng nói lại đúng bức tranh đó: [27] "I say sorry, and I stop", [36] "Sorry, sorry", [38]–[40] tiệm cũ (sorry, không nói xe, mất việc), [47] "I want to say the bus", [61], [79], [82] "I didn't know how to say the bus."
+Các dòng nói lại cùng bức tranh đó: [27] "I say sorry, and I stop", [36], [37]–[40] tiệm cũ (nói sorry, không nói xe, mất việc), [47], [61], [79], [82] "I didn't know how to say the bus."
 
-Chỉ một bức tranh. Không có bức tranh thứ hai chen vào. Phần mở đầu [1] khớp với tập: một người nói với sếp rằng lý do là xe buýt.
+Đây là một bức tranh. Phần mở [1] khớp với tập.
 
 ## Ba câu trả lời từ lời thoại
 
-1. **Ai phải làm:** Priya. Ca và cái cửa là của cô [6], người trễ là cô [31].
+1. **Ai phải làm:** Priya. Cô là người trễ [31] và là người có ca [6].
 2. **Ai hỏi / vì sao là việc của cô:** Greg nói "one more time, and we talk" [31], cô hiểu là bị cho nghỉ [33], và cô từ chối để Narron gọi giùm: "I'm the one who was late. I say it." [65]. Đứng được.
-3. **Lý do còn đứng khi đếm ai sở hữu, ai làm được, ở đâu: chưa đứng.** Hai chỗ hở.
-   - Cái cửa lúc 6:30 là việc của cô [6], Greg "needs the door open" [63], nhưng Greg ở trong studio [21] và cuối cùng chính Greg mở cửa [108] "because he is there anyway". Người nghe không biết vì sao Greg không tự mở được trước đây.
-   - Xe "late almost every day" [79] nhưng cô chỉ trễ làm bốn lần tháng trước [31].
+3. **Lý do còn đứng khi đếm ai sở hữu, ai đã làm được, ở đâu: chưa đứng.** Lý do của Greg là "the door has to open at six-thirty" [50] và cửa là việc của Priya [6], [63]. Nhưng [108] nói Greg "teaches the early class, so he is there anyway" và chỉ cần nhận chìa khóa. Nếu Greg vẫn ở đó lúc sáu giờ rưỡi và nhận chìa là mở được, thì từ đầu không ai cần Priya ở đó lúc 6:30, và lý do để bắt cô đúng giờ ấy mất. Người nghe hỏi ngay: vậy sao Greg không tự mở?
 
 ## Tuyến đường
 
-Quote từng chỗ có việc:
-- **Bến xe:** [14], [17] "cold stop", [53] cô là người đầu tiên đến, [62] Narron thấy cô một mình, [63] cô chờ. Một việc: chờ xe. Không mâu thuẫn.
-- **Cửa studio:** [6] "I open the door before the first lesson", [12] Greg đưa chìa khóa, [21] "Three students were waiting outside in the cold... Greg was inside, in his dance shoes, looking at the door", [63] "Greg needs the door open at six-thirty", [108] "Greg... is there anyway". Cái cửa có hai việc không cùng đúng: nó là việc riêng của Priya, và nó là thứ Greg tự mở được. Ở [21] người nghe phải đoán cửa khóa hay mở, ai giữ chìa, và vì sao Greg đứng trong nhìn học viên đứng ngoài lạnh. **Đây là lỗi 1.**
-- **Bàn bếp của Narron:** nơi cô gọi điện [3], [78]. Một việc.
-- **Tờ giấy:** [12] mặt trước 6:30, [68] mặt sau ghi giờ xe, [97] cô tự viết "eight". Các thứ này nằm ở một chỗ, trong tay cô. Ổn.
-- **Xe 6:10 và giường lúc 6:10:** đã tách rõ ở [100].
+- **Bến xe:** [14], [17] "cold stop", [53] cô đến đầu tiên, [62], [63]. Một việc: chờ xe. Ổn.
+- **Cửa studio:** [6] "I open the door before the first lesson", [12] "He gave me the keys", [21] "Greg was inside, in his dance shoes. The door was locked, and the only key was in my bag", [50] "The door has to open at six-thirty", [63] "the door is mine at six-thirty", [108] "Greg... is there anyway". Cái cửa có hai việc không cùng đúng: nó là việc riêng của Priya lúc 6:30, và nó là việc Greg làm được vì Greg ở đó sẵn. Ở [21], Greg ở **trong** studio mà cửa khóa và chìa **duy nhất** nằm trong túi Priya: người nghe phải đoán Greg vào bằng cách nào. **Đây là chỗ gãy.**
+- **Bàn bếp của Narron:** nơi cô gọi [3], [78]. Một việc.
+- **Tờ giấy:** [12] mặt trước 6:30, [68] mặt sau ghi giờ xe, [97] cô tự viết "eight". Ổn.
+- **Xe 6:10 / 7:10 / giường:** tách rõ ở [100]. Ổn.
 
-Thứ tự thời gian đứng được: tối nay gọi, Chủ nhật tới nói với Meena [110], thứ Hai vào ca 8:00. Nhưng thứ tự đúng không cứu cái cửa.
+Thứ tự thời gian đứng được: tối nay gọi, Chủ nhật nói với Meena [110], thứ Hai vào ca 8:00. Nhưng thứ tự đúng không cứu cái cửa.
 
 ## Có ý nghĩa không, và sự kiện có xảy ra được không
 
-Có ý nghĩa. Xin lỗi như một thói quen sợ hãi, còn nói ra sự thật kèm giờ cụ thể mới là cách xin được thứ mình cần. [48] "Sorry is a good word. It just isn't the whole story." giữ cho ý này không thành "đừng bao giờ xin lỗi".
+Có ý nghĩa. Xin lỗi như phản xạ sợ hãi, còn nói đúng sự thật kèm bằng chứng mới xin được điều mình cần. [48] "Sorry is a good word. It just isn't the whole story." giữ cho ý này không thành "đừng bao giờ xin lỗi".
 
-Sự kiện xảy ra được, trừ hai chỗ: Greg đứng trong studio trong khi học viên đứng ngoài (lỗi 1), và "late almost every day" cùng "four times" (lỗi 2).
+Sự kiện xảy ra được, trừ cái cửa (lỗi 1).
 
 ## Lời thoại: có như hai người thật không
 
-Phần lớn nghe như hai người thật: [14]–[19], [28]–[33], [64]–[66], [73]–[80], [82]–[89]. Những dòng bị gượng: [30], [83], [101]–[102], và một dòng dạy ở [10]. Từng dòng nằm ở danh sách lỗi.
+Phần lớn nghe như người thật: [14]–[19], [28]–[33], [64]–[66], [73]–[80], [82]–[89]. Những chỗ gượng nằm ở lỗi 2–8.
 
 Các dòng đang giữ được chỗ của mình, không nên cắt:
-- **[48]** chặn việc người nghe hiểu "sorry" là từ xấu.
-- **[64]–[66]** Narron đề nghị gọi giùm, Priya từ chối. Nếu cắt, cuộc gọi [78] mất lý do cô là người nói.
-- **[38]–[40]** tiệm cũ cho thấy cái giá của chỉ nói sorry. Nếu cắt, [47] chỉ còn là quyết tâm không có lý do.
-- **[42]–[45]** Meena trả tiền phòng, cho [72] "Then I look for a new job" có sức nặng.
-- **[10], [95]** "People often say I don't like wait" chặn lỗi thật ngay sau khi mẫu câu xuất hiện.
+- **[48]** chặn việc hiểu "sorry" là từ xấu.
+- **[64]–[66]** Narron đề nghị gọi giùm, Priya từ chối. Cắt thì [78] mất lý do cô là người nói.
+- **[38]–[40]** tiệm cũ cho thấy cái giá của chỉ nói sorry. Cắt thì [47] chỉ còn là quyết tâm không có lý do.
+- **[41]–[45]** Meena trả tiền phòng cho [72] "Then I look for a new job" có sức nặng và cho [112] một chỗ hạ cánh.
+- **[10], [95]** "People often say..." chặn lỗi thật ngay sau mẫu câu. [10] nay đúng: nó nói "Do you like dance?" nghe là môn nghệ thuật, không phải sai ngữ pháp.
 
 ## Bài học có chạm tai người nghe không
 
-Gần như có. Ba lần dạy, mỗi lần nằm ngay sau một lần dùng thật: [9]–[10], [56]–[57], [94]–[95]. Quy tắc người nghe nhớ: *like, love, hate rồi động từ có -ing; don't like rồi động từ có -ing.* Phần lặp lại [113]–[117] và lời mời [118] ổn.
-
-Một chỗ lệch: [10] nói người ta "often say Do you like dance?" như một lỗi, trong khi "Do you like dance?" là câu có thật (dance là môn nghệ thuật). Người nghe nhớ nhầm là câu đó sai. Xem lỗi 6.
+Có. Ba lần dạy, mỗi lần ngay sau một lần dùng thật: [9]–[10], [56]–[57], [94]–[95]. Quy tắc người nghe nhớ: *like, love, hate rồi động từ có -ing; don't like rồi động từ có -ing.* Nằm trong phạm vi cảnh vừa cho thấy. Ba câu mẫu [114]–[116] đều đã xuất hiện trong chuyện ([55], [79], [102]). Chỗ yếu duy nhất là "I love swimming": câu này đến từ một chuyện bơi lội không có chỗ đỡ (lỗi 2).
 
 ## Điểm
 
-- **Tổng thể: 6 / 10.** Câu chuyện có điểm, giọng nói tốt, bài học đúng chỗ. Nhưng cái cửa còn hai việc không cùng đúng, và số lần trễ tự mâu thuẫn, nên câu trả lời thứ ba chưa đứng.
+- **Tổng thể: 6 / 10.** Chuyện có điểm, giọng tốt, bài đúng chỗ. Nhưng câu trả lời thứ ba vẫn chưa đứng vì cái cửa có hai việc, nên tổng thể ở lại với lỗi đó. Sửa lỗi 1 đưa lên 7; sửa hết đưa tới 8.
 - Ý nghĩa: 8 / 10
 - Logic: 5 / 10
 - Lời thoại tự nhiên: 7 / 10
 - Bài học đến tai người nghe: 7 / 10
 - Nhịp: 8 / 10
 
-Sửa lỗi 1–2 đưa logic lên 7–8 và tổng thể lên 7. Sửa hết 6 lỗi thì đạt 8.
-
 ## Danh sách lỗi đầy đủ, từ nặng nhất
 
-**Lỗi làm hỏng câu chuyện / tuyến đường**
+**Lỗi làm hỏng câu chuyện**
 
-**1. [21], [50], [63], [108] Cái cửa studio: ai giữ chìa, vì sao Greg ở trong mà học viên đứng ngoài, và "Greg needs the door open" trong khi Greg ở đó sẵn. (Một nơi, hai việc không cùng đúng)**
-Nguyên văn: [21] "Greg was inside, in his dance shoes, looking at the door." [50] "The desk needs a person at six-thirty." [63] "...because Greg needs the door open at six-thirty." [108] "Greg. He teaches the early class, so he is there anyway."
-Thay bằng:
-- [21] Priya: "...Three students were waiting outside in the cold. They looked at me, and I said sorry to them too. Greg was inside, in his dance shoes. The door was locked, and the only key was in my bag. He didn't say anything. That was worse."
-- [50] Narron: "Greg has a point, though. The door has to open at six-thirty."
-- [63] Priya: "Yes. And the bus was late again. I don't like waiting for buses. But I wait, because the door is mine at six-thirty."
-- [108] Priya: "Greg. He teaches the early class, so he is there anyway. I'll give him the key before Monday. The first students will say hello to him, not to me. That's okay."
-
-**2. [31], [62], [68], [79] "Four times" tháng trước, nhưng xe "late almost every day"; và cô bị "one more time, and we talk" mà [62] Narron lại thấy xe trễ thêm một lần nữa. (Số lần mâu thuẫn, lý do xin lùi giờ không đứng)**
-Nguyên văn: [31] "Four times." [62] "...last Tuesday, in the dark." [68] "Monday, twenty minutes late. Tuesday, twenty-five. Wednesday, it never came. Thursday, twenty." [79] "The six-ten bus is late almost every day."
-Thay bằng:
-- [62] Narron: "I saw you at the stop one morning last month, in the dark. You were the only one there."
-- [68] Priya: "The bus first. I wrote the four times on the back of the paper. The first, twenty minutes late. The second, twenty-five. The third, it never came. The fourth, twenty. If I start with the time, he thinks I just want a later start."
-- [79] Priya: "I hate being late, Greg. The six-ten bus was late four times last month. I have the times on my paper. If I take a later bus, can I start at eight?"
+**1. [6], [12], [21], [50], [63], [107]–[108] Cái cửa: Greg ở trong khi chìa duy nhất ở túi Priya, và Greg "there anyway" khiến 6:30 không còn là việc của cô.**
+Chọn một sự thật: Greg đến lúc sáu giờ năm mươi, không có chìa, nên trước đó cửa và đèn là việc của Priya. Thay bằng:
+- [6] Priya: "...Greg owns it, and he teaches the early class. He comes at ten to seven. The students dance, and I say hello at the door. My shift starts at six-thirty. I open the door and turn on the lights before he comes. When they say hello back, I'm happy."
+- [12] Priya: "He gave me the key and a paper with my hours. ..." (phần còn lại giữ nguyên)
+- [21] Priya: "...I got to the studio at seven. Three students were waiting outside in the cold, and Greg was with them, in his dance shoes. They looked at me, and I said sorry to them too. The door was locked, and the only key was in my bag. He didn't say anything. That was worse."
+- [50] Narron: "Greg has a point, though. Somebody has to open the door before he comes."
+- [107] Narron: "And who opens the door on Monday, before you come at eight?"
+- [108] Priya: "Greg. He comes at ten to seven anyway. I'll give him my key before Monday. The first students will say hello to him, not to me. That's okay."
 
 **Lỗi làm cứng câu**
 
-**3. [83] "He said don't say sorry, say the time." (Hai "time": giờ 8:00 hay giờ xe)**
-Người nghe không biết "the time" là giờ nào, rồi [89] mới nói là giờ xe.
-Thay bằng: [83] Priya: "He said don't say sorry, give me the times. He said eight is fine. He said, don't be late on Monday. Come at eight, and bring the paper. He was joking. Mostly."
+**2. [101]–[102] "Do you swim here?" (câu hỏi từ trời rơi xuống; chuyện bơi chỉ để có câu "I love swimming")**
+Trước đó không ai nhắc đến bơi, nên Narron không có lý do hỏi. Nối nó với việc buổi sáng của cô. Thay bằng:
+- [101] Narron: "Mornings of your own. What did you do with mornings before this job?"
+- [102] Priya: "At home in Chennai I swim every morning. I love swimming. The early shift took my mornings here."
+- [103]–[104] giữ nguyên.
 
-**4. [30] "How late were you last month?" (Hỏi mức độ, trả lời số lần)**
-Thay bằng: [30] Narron: "Greg wrote six-thirty on your paper. How many times were you late last month?"
+**3. [62]–[63] "I saw you at the stop one morning last month" (chen vào ngay sau [61] mà người nghe không biết dòng này để làm gì)**
+Cho nó một việc: Narron làm nhân chứng, rồi dẫn thẳng vào lời đề nghị gọi giùm [64]. Thay bằng:
+- [62] Narron: "I saw you at the stop one morning last month, in the dark. You were the only one there, and the bus was late."
+- [63] Priya: "Yes. I don't like waiting for buses. But I wait, because the shift is mine at six-thirty."
 
-**5. [101]–[102] "with your mornings so short" và "the early shift takes my mornings". (Sai thì: vừa đổi ca 8:00 xong mà vẫn nói buổi sáng ngắn)**
+**4. [67], [69] "start with the time" (hai nghĩa: giờ muốn xin hay giờ xe trễ; [68] rồi nói "four times")**
 Thay bằng:
-- [101] Narron: "Do you swim here?"
-- [102] Priya: "Not yet. At home in Chennai I swim every morning. I love swimming. The early shift took my mornings."
+- [67] Narron: "Start with the bus, or start with the new start time?"
+- [69] Narron: "Then say the bus first. Then the time you want. Then stop talking, and let him talk."
 
-**6. [10] "People often say Do you like dance?" (Dạy như một lỗi, nhưng câu này có thật)**
-Thay bằng: [10] Narron: "Do goes first. Then you. Then like. Then the verb with -ing, dancing. People often say Do you like dance? That sounds like the art, not you dancing. Keep the -ing at the end."
+**5. [53] "Four-thirty. I walk to the stop in the dark" (dậy 4:30 cho xe 6:10 mà cô đã là người đầu tiên ở bến: người nghe thấy dư hai tiếng)**
+Thay bằng: [53] Priya: "Five-thirty. I walk to the stop in the dark, and I'm the first person there every day."
 
-**Tổng: 6 lỗi — 2 lỗi làm hỏng câu chuyện hoặc tuyến đường, 4 lỗi làm cứng câu.**
+**6. [34] "Every morning. And the bus is late again." (Narron nói "again" về một chuyến xe chưa được nhắc; câu nghe như lặp lời để đệm)**
+Thay bằng: [34] Narron: "Every morning, in the dark. And when you walk in late, what do you say to him?" Rồi bỏ [35].
+
+**7. [42] "She worries, and she pays." (sai thì: [42] đầu câu đã nói "paid for it for two months")**
+Thay bằng: [42] Priya: "My sister Meena paid for it for two months. She's my big sister. She worried, and she paid. That is hard for me. Every Sunday she calls me. ..."
+
+**8. [91] Narron nhắc lại "You said thank you, not sorry." (vừa nghe Priya nói xong câu đó ở [90])**
+Thay bằng: [91] Narron: "That was the hard part."
+
+**Tổng: 8 lỗi — 1 lỗi làm hỏng câu chuyện, 7 lỗi làm cứng câu.**

@@ -33,7 +33,7 @@ Sáng, trên điện thoại với Teo. Bạn Teo có xe và đi London ngày ma
 
 Túi không phải túi mới. Mùa hè năm ngoái cô xếp nó cho một chuyến họ không đi. Áo xanh vẫn ở trên cùng. Sáng nay cô đặt lại đúng túi đó sát cửa. Hugo đoán đó là một câu hỏi: *Is this a trip?* Anh chưa trả lời.
 
-Hộp pizza là việc tối nay: bộ làm pizza gồm bột, phô mai, cà chua, nói ngay khi Hugo trả lời về hộp. Anh quyết từ thứ Tư, mua lúc trưa. *We are going to make a pizza this evening.* Chỉ hai người. Tin của Teo: *So you're coming? Good. My friends have two seats. They're going to visit London tomorrow. I'm going to give them your names at five.* Teo tính đưa tên lúc năm giờ, không chờ thêm. Bạn của Teo đi. Hugo và Luz không. Hugo bỏ *they* và *visit*, chỉ nói tên chỗ, nên Teo nghe thành một chuyến cho anh. Đó là điểm yếu của anh.
+Hộp pizza là việc tối nay, một hộp rỗng lấy ở tiệm cho cái pizza tự làm: bộ làm pizza gồm bột, phô mai, cà chua, nói ngay khi Hugo trả lời về hộp. Anh quyết từ thứ Tư, mua lúc trưa. *We are going to make a pizza this evening.* Chỉ hai người. Tin của Teo: *So you're coming? Good. My friends have two seats. They're going to visit London tomorrow. I'm going to give them your names at five.* Teo tính đưa tên lúc năm giờ, không chờ thêm. Bạn của Teo đi. Hugo và Luz không. Hugo bỏ *they* và *visit*, chỉ nói tên chỗ, nên Teo nghe thành một chuyến cho anh. Đó là điểm yếu của anh.
 
 Xe buýt của Luz bốn giờ ba mươi lăm, xuống trạm cạnh cửa hàng, đi bộ về. Giờ đã sau bốn giờ. Giữa chừng Luz nhắn: xe trễ, về lúc năm giờ kém mười. Hugo không nhắn lại cô và không nhắn Teo.
 
@@ -86,7 +86,7 @@ Quay lại: Luz chưa ở trên bậc. Hugo hỏi cô ở đây, rồi gọi Teo
 
 Trước khi Luz tới, Hugo nói thứ tự: pizza trước vì là tin tốt, rồi London vì đó là cái túi, rồi câu hỏi về sách. Anh hồi hộp, tay lạnh.
 
-Luz tới lối trước. Hugo nói với cô: *We are going to make a pizza this evening.* Narron nói một câu: cô nhìn hộp, rồi nhìn túi. Hugo nói *They're going to visit London tomorrow.* Không phải hai người. Anh nói lời xin lỗi, nói thêm Teo hỏi hai người có muốn hai chỗ không và Teo đưa tên cho bạn lúc năm giờ, và nói cô đặt túi để anh nói. Anh hỏi: *Are you going to study this weekend?* Narron nhắc lời cô: yes, thứ Hai là bài kiểm tra, học cả hai ngày. Hugo đáp Good. Luz vào sảnh, lấy sách và áo xanh, đặt áo lên hộp pizza và tự mang túi lên lầu (Narron nói hai câu về việc này, đó là dấu hiệu được chứng kiến). Hugo nói *Next weekend we're going to see some friends* và Luz đã nói yes hôm Chủ nhật. Anh nói áo xanh để cho một mùa hè có kế hoạch, có thể tháng Sáu.
+Luz tới lối trước. Hugo nói với cô: *We are going to make a pizza this evening.* Narron nói một câu: cô nhìn hộp, rồi nhìn túi. Hugo nói *They're going to visit London tomorrow.* Không phải hai người. Anh nói lời xin lỗi, nói thêm Teo hỏi hai người có muốn hai chỗ không và Teo đưa tên cho bạn lúc năm giờ, và hỏi cô có đặt túi để anh nói không. Anh hỏi: *Are you going to study this weekend?* Narron nhắc lời cô: yes, thứ Hai là bài kiểm tra, học cả hai ngày. Hugo đáp Good, rồi nói ở nhà nếu cô cũng muốn thế; Narron nhắc cô nói có, và túi là để anh hỏi cô. Luz vào sảnh, lấy sách và áo xanh, đặt áo lên hộp pizza và tự mang túi lên lầu (Narron nói hai câu về việc này, đó là dấu hiệu được chứng kiến). Hugo nói *Next weekend we're going to see some friends* và Luz đã nói yes hôm Chủ nhật. Anh nói áo xanh để cho một mùa hè có kế hoạch, có thể tháng Sáu.
 
 Năm giờ kém năm Hugo gọi Teo, Narron nói giờ trước khi anh gọi. Narron hỏi *And Luz?* và Hugo đáp anh nghe cô ở trên lầu, lát nữa cô xuống để làm pizza. Hugo nói *We don't take the seats. Luz is going to study this weekend.* và *Next weekend we're going to see your friends at your place.* Teo nói okay, cười, và nói sáng nay anh tưởng hai người đi.
 
@@ -94,7 +94,7 @@ Narron chào để khép chuyện: `Luz heard you, Hugo. Teo has his answer. The
 
 Hugo còn đó đến hết lời chào tạm biệt. Không có lời báo shadow lần hai. Narron nói một lần với Hugo và người nghe, rồi nói ba câu. Hugo nói theo ba câu đó.
 
-`Hugo, Listener, we are going to say these lines together. Say them with me if you want.`
+`Hugo, we are going to say these lines together. Say them with me if you want, and you at home, too.`
 
 `We are going to make a pizza this evening.`
 
@@ -108,7 +108,7 @@ Rồi Narron mời người nghe nói một việc của mình, hoặc không.
 
 Rồi bốn ý, không gloss, không dừng, không `[clear]`:
 
-`That's the end of today's lesson.`
+`That's the end of today's episode.`
 
 `Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.`
 

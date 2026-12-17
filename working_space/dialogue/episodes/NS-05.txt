@@ -6,7 +6,7 @@ Asha: [warmly] Hi.
 Narron: [warmly] Hi.
 Asha: [unsure] Idris sees the fern tomorrow. I want to send him this page tonight, so I never have to tell him how much I watered it. It's a page about people who practice speaking out loud.
 Narron: [gentle] Two weeks ago. What happened at your door?
-Asha: [sorry] It was a Saturday. The leaves were green. He told me his rule, water once a week. I wrote it on a card and learned it by heart. I said it back to him, and he understood. He smiled, and he put the pot and his watering jug in my hands, and left them with me.
+Asha: [sorry] It was a Saturday. The leaves were green. He told me his rule, water once a week. I wrote it on a card and learned it by heart. I said it back to him, and he understood. He smiled, and he put the pot and his watering jug in my hands. He was going away for two weeks, so he left them with me.
 Narron: [curious] What did you do after he left?
 Asha: [sorry] I took them to my sink. I used the jug every night, and I never told him. I just kept saying the card.
 Narron: [curious] Why every night? He said once a week.
@@ -16,7 +16,7 @@ Asha: [sorry] On the third night. One leaf had a brown tip. I thought the fern w
 Narron: [curious] Did you check the soil before you watered?
 Asha: [sorry] No. Every morning there was water in the dish under the pot. I poured it out and said, good, the fern drinks a lot. I didn't think the soil could be too wet.
 Narron: [smiling] I killed a basil plant once, the same way. I watered it every day, and I told nobody for a week.
-Asha: [smiling] A week! I think I'm worse. I didn't tell anyone the truth for nearly two.
+Asha: [smiling] A week! I think I'm worse. It's nearly two weeks now.
 Narron: [gentle] And Idris? Did he ask about the fern?
 Asha: [sorry] A week later he wrote, how is the fern? I wrote, he's fine, he loves the window. That wasn't true. I didn't say the leaves had brown tips. After that I was afraid to say anything.
 Narron: [curious] What did he answer?
@@ -24,13 +24,13 @@ Asha: [sorry] A thumbs up, and a small picture of the sun. I looked at that sun 
 Narron: [soft] What do the leaves look like now?
 Asha: [sorry] The leaves are brown and soft. I did that with the jug.
 Narron: [curious] And the card you learned by heart. What happened to it?
-Asha: [steady] After the sun I wanted to send him something true. I had one recording of me saying the card. Each night I played it and said the words with it. The page calls that shadowing. So I sent him the recording. The card was the one thing I could do well.
+Asha: [steady] After the sun I wanted to send him something good. I had one recording of me saying the card. Each night I played it and said the words with it. The page calls that shadowing. So I sent him the recording. The card was the one thing I could do well.
 Narron: [curious] What did he write back?
 Asha: [steady] On the Wednesday after that he wrote, I can follow you. He also wrote that I sound lighter on the recording. I thought, maybe my Kenyan accent is getting smaller.
 Narron: [curious] How did you feel after his text?
-Asha: [sorry] Happy. I thought, good, I can do something right. That night the fern looked sad, and I couldn't believe once a week was enough, so I watered it twice that night.
-Narron: [smiling] So he could follow the card. Did the card say what you did at night?
-Asha: [smiling] No. It only said once a week. Idris could follow the card. The leaves are still brown.
+Asha: [unsure] Happy. I thought, good, I can do something right. That night the fern looked sad, and I couldn't believe once a week was enough, so I watered it twice that night.
+Narron: [steady] So he could follow the card. Did the card say what you did at night?
+Asha: [steady] No. It only said once a week. Idris could follow the card. The leaves are still brown.
 Asha: [steady] I practiced the card every night. I never put my finger in the soil.
 Narron: [curious] Friday night, at home. Why did you open the page?
 Asha: [unsure] I couldn't sleep. I wanted one line that says the recording of my card was a good thing to send him. The page was about speaking practice, so I looked for a line about the card.

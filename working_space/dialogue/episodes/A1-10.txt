@@ -9,7 +9,7 @@ Hugo: [serious] No. I was still on the phone. Then the door closed.
 Narron: [gentle] Why did she put that bag by the door?
 Hugo: [serious] It's not a new bag. She packed it last summer for a trip, and we didn't take that trip. A blue shirt is still in it, at the top. This morning she put the same bag by the open door. I think she is asking me, Is this a trip? I didn't answer her.
 Narron: [gentle] And the pizza box?
-Hugo: [steady] That's for tonight. I bought the dough, the cheese, and the tomatoes at noon. We are going to make a pizza this evening. I decided on Wednesday. It's her favorite, and this week is hard for her. Tonight is only the two of us.
+Hugo: [steady] That's for tonight. The box is empty. I bought the dough, the cheese, and the tomatoes at noon, and I took a box from the shop for the pizza. We are going to make a pizza this evening. I decided on Wednesday. It's her favorite, and this week is hard for her. Tonight is only the two of us.
 Narron: [gentle] So tonight is you and Luz. What did Teo write after the call?
 Hugo: [steady] I have his text here. He wrote, So you're coming? Good. My friends have two seats. They're going to visit London tomorrow. I'm going to give them your names at five.
 Narron: [gentle] His friends go. And you and Luz?
@@ -36,7 +36,6 @@ Narron: [gentle] Maybe she wants to go to London. Maybe the bag is a yes.
 Hugo: [steady] I don't think so. She has her test on Monday, and she always studies before a test. I think the bag is a question. But I don't know, and that's why she must hear me, and I must hear her.
 Narron: [gentle] Do you and Luz have any other plan with Teo?
 Hugo: [steady] Yes. Last Sunday, at his place. Luz was there too. Teo asked us to come the weekend after this one. His friends are back from London by then, and he wants us to meet them. I said, We're going to see your friends. Luz said yes. That plan was good, and then I said London on top of it.
-Narron: [warmly] Hey, Listener.
 Narron: [steady] Hugo said, We're going to see your friends. Look at the word after going to. It's see. We say am, is, or are, then going to, then what we do. We use it for a plan that is already made. Hugo and Luz made this one at Teo's place on Sunday.
 Narron: [clear] Going to London only says the place. They're going to visit London says who goes, and what they do.
 Narron: [steady] Hugo said only London, so Teo heard a trip for Hugo too.
@@ -44,7 +43,6 @@ Narron: [gentle] Okay, Hugo. Luz has a book on the shelf by the bag. Is that for
 Hugo: [serious] Yes. But I never asked her about this weekend.
 Narron: [steady] This weekend is Saturday and Sunday. Weekend, you know, those two days. Next weekend is the one after that. So this weekend may be her book, and next weekend is Teo's place.
 Hugo: [serious] Yes. London is tomorrow, on Saturday. Maybe she wants those seats. Maybe she wants to study. I don't know. At noon I wrote her a message, Are you going to study this weekend? I didn't send it. A message is only a few words on her phone. She needs to hear it from me, and she needs to see my face.
-Narron: [warmly] Hey, Listener.
 Narron: [steady] Hugo wrote, Are you going to study this weekend? He wants to know what Luz does on Saturday and Sunday.
 Narron: [clear] In a question, Are comes first. Then you, then going to, then what she does. Say Are first, and the other person hears a question right away.
 Narron: [gentle] Okay. Luz is not on this step yet. What about the bag? I can take it to the bedroom before she comes up the path.
@@ -70,10 +68,11 @@ Hugo: [serious] Luz.
 Hugo: [warmly] Hi. Come up on the step a minute. We are going to make a pizza this evening. Just us.
 Narron: [gentle] She looks at the box. Then she looks past us, at the blue bag.
 Hugo: [serious] This morning I said, going to London. Only the place. Teo's friends have two seats in their car, and Teo asked if we want them. They're going to visit London tomorrow, and Teo is going to give them our names at five. I didn't tell you that. I'm sorry.
-Hugo: [serious] You put the bag by the door so I would tell you. Yes? I'm telling you now. I want you to hear the plan from me, and not find out when a car stops outside tomorrow morning.
+Hugo: [serious] Did you put the bag by the door so I would tell you? I'm telling you now. I want you to hear the plan from me, and not find out when a car stops outside tomorrow morning.
 Hugo: [serious] Are you going to study this weekend?
 Narron: [gentle] She says yes. Monday, the test, all of it.
-Hugo: [relieved] Good. Then we stay.
+Hugo: [relieved] Good. Then we stay home, if you want that too.
+Narron: [gentle] She says she does, and she says the bag was for you to ask her.
 Narron: [gentle] She is laughing now. She went in, and she came back with her book and the blue shirt.
 Hugo: [steady] Next weekend we're going to see some friends. Teo's friends, at his place. You said yes on Sunday. I didn't forget.
 Narron: [gentle] She put the shirt on the pizza box.
@@ -86,13 +85,13 @@ Narron: [gentle] And Luz?
 Hugo: [warmly] I hear her upstairs. Soon she comes down, and we make the pizza.
 Narron: [warmly] Luz heard you, Hugo. Teo has his answer. The bag is not in the hall.
 Hugo: [warmly] Thank you for staying on the step. Last summer I gave her a place. Today I gave her a plan.
-Narron: [warmly] Hugo, Listener, we are going to say these lines together. Say them with me if you want.
+Narron: [warmly] Hugo, we are going to say these lines together. Say them with me if you want, and you at home, too.
 Narron: [steady] We are going to make a pizza this evening.
 Narron: [steady] They're going to visit London tomorrow.
 Narron: [steady] Are you going to study this weekend?
 Hugo: [steady] We are going to make a pizza this evening. They're going to visit London tomorrow. Are you going to study this weekend?
 Narron: [warmly] Listener, say one line about what you are going to do, if you want.
-Narron: [steady] That's the end of today's lesson.
+Narron: [steady] That's the end of today's episode.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.
 Narron: [steady] Tell people what you are going to do, and not only the place, and they can plan with you.
 Narron: [warmly] See you in the next episode. Bye.
