@@ -13,7 +13,7 @@ Lời thu: `working_space/dialogue/episodes/A1-11.txt` — chỉ câu nói. ID, 
 | Ba từ | swim, dance, read |
 | Hướng | Khách tâm sự và tự làm việc: Priya kể chuyện trễ giờ, rồi tự gọi cho ông chủ ngay trong bếp Narron, báo lại kết quả |
 | Chỗ ngồi | Bàn bếp nhà Narron, cạnh cửa sổ, buổi tối. Không nêu số nhà, tên đường, tên studio |
-| Mở | `[clear]` câu đầu: `Late again, and the bus is the reason? Today you'll hear one woman say so to her boss, and three lines for what you like and hate.` Rồi chào kênh, rồi Priya là ai, một câu quan hệ, chủ đề. Khoảng nửa phút |
+| Mở | `[clear]` câu đầu: `Late again. Is the bus the reason? Today you'll hear one woman say so to her boss, and three lines for what you like and hate.` Rồi chào kênh, rồi Priya là ai, một câu quan hệ, chủ đề. Khoảng nửa phút |
 
 Lời thoại khoảng 1.961 từ, khoảng 12,3 phút, trong khoảng 12–15 phút. Tối nay là tối thứ Sáu; thứ Hai là ngày đầu bắt đầu lúc tám giờ.
 
@@ -31,7 +31,7 @@ Narron đề nghị gọi giúp Greg. Priya từ chối bằng tính cách của
 
 Trong bếp Narron, cô gọi Greg. Cô nói xe buýt trước, rồi giờ, và nói cô sẽ đi chuyến 7:10 (đã nói với Narron trước cuộc gọi là cô xin tám giờ). Greg không cho cô đổi lý do, chỉ bảo đừng xin lỗi. Anh hỏi ai mở cửa, rồi nói anh đến lúc sáu giờ năm mươi nên tự mở, và bảo cô đưa chìa trước thứ Hai. Anh cho tám giờ, và nói đừng trễ thứ Hai, rồi nhắc mang tờ lịch đến. Cô nói cảm ơn, không xin lỗi.
 
-Kết: Tờ lịch có chữ 6:30 bị gạch. Priya tự viết 8:00 dưới đó bằng bút. Thứ Hai Greg tự mở cửa, vì anh đến lúc sáu giờ năm mươi để dạy lớp sớm, và cô đưa anh chìa trước, như anh bảo. Phòng lạnh mười phút và học viên đầu tiên chào Greg thay vì chào cô. Chủ nhật tới Meena sẽ hỏi Did you eat, và cô nói có, và kể về tám giờ.
+Kết: Tờ lịch có chữ 6:30 bị gạch. Priya tự viết 8:00 dưới đó bằng bút. Thứ Hai Greg tự mở cửa, vì anh đến lúc sáu giờ năm mươi để dạy lớp sớm, và cô đưa anh chìa trước, như anh bảo. Phòng còn lạnh lúc đầu và học viên đầu tiên chào Greg thay vì chào cô. Chủ nhật tới Meena sẽ hỏi Did you eat, và cô nói có, và kể về tám giờ.
 
 ## Vật neo
 
@@ -58,7 +58,7 @@ Priya nói nối, không gọi người nghe.
 
 Lời giải:
 
-`Hey, Listener. Do you like dancing? Do goes first. Then you. Then like. Then the verb with -ing, dancing. People often say Do you like dance? That sounds like the art, not you dancing. Keep the -ing at the end.`
+`Hey, Listener. Do you like dancing? Do goes first. Then you. Then like. Then the verb with -ing, dancing. People often say Do you like dance? That can sound like the art, not you dancing. Today, keep the -ing at the end.`
 
 Câu `[clear]`: `Hey, Listener. Do you like dancing?`
 
@@ -72,7 +72,7 @@ Quay lại: `Okay, we were at your six-thirty. What did Greg say on your first d
 
 Lời giải:
 
-`Hey, Listener. I hate being late. Hate, like, and love have the same shape. After them, say a verb with -ing. Being late. People often forget the -ing, and that's the place to listen.`
+`Hey, Listener. I hate being late. Today, hate, like, and love come before a verb with -ing. Being late. People often forget the -ing, and that's the place to listen.`
 
 Câu `[clear]`: `Hey, Listener. I hate being late.`
 
@@ -97,7 +97,7 @@ Narron: `Eight is the right time. You said it to Greg, and you wrote the new tim
 
 Shadow, một lần, không báo lần hai. Trước câu, Narron nói:
 
-`Priya, Listener, we are going to say these lines together. Say them with me if you want.`
+`Priya, now we say these lines together. Say them with us if you want.`
 
 Narron nói:
 
@@ -113,7 +113,7 @@ Sau shadow, Narron mời người nghe nói một việc của chính họ:
 
 Rồi bốn ý, không gloss, không dừng, không `[clear]`:
 
-- `That's the end of today's lesson.`
+- `That's the end of today's episode.`
 - `Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.`
 - `You don't have to be perfect. You only have to say the line.`
 - `See you in the next episode. Bye.`
