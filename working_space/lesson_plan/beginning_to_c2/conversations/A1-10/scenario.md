@@ -17,7 +17,7 @@ Khách mới. Không dùng quán của Emilia, bếp của Mateo, bàn cửa s�
 | Chỗ ngồi | Bậc cửa trước nhà Hugo, chiều thứ Sáu, sau bốn giờ, trước năm giờ. Cửa mở. Từ bậc nhìn thấy sảnh. Hộp pizza trên bậc. Túi xanh của Luz trong sảnh, sát cửa. *We're on the front step of his house.* Luz chưa tới, rồi đi vào lối trước nhà. Teo chỉ có trên điện thoại, không có giọng. Luz không có dòng thoại (không có giọng trong `voices.json`): Narron nhắc lời cô và nói về việc cô làm. Không số nhà, không tên đường, không tên chỗ làm |
 | Mở | Câu đầu, `[clear]`: Today you can say what people do, not only the city. If you say only a place, people think a trip. Sáng nay Hugo nói London. Túi xanh của vợ anh ở cạnh cửa, cô chưa về. Rồi một câu chào kênh. Rồi Hugo là ai, sống gần Narron, bậc cửa nhà anh, chiều thứ Sáu, cửa mở, hộp pizza, Luz là vợ, túi trong sảnh. Hugo chào và nói cần cô nghe hơn một chữ London trước khi cô vào nhà. Khoảng bốn mươi giây. Không giảng trong mở đầu |
 
-Lời thoại khoảng 1906 từ. Nói rõ, khoảng 11,9 phút. Trong khung thường 12–15 phút.
+Lời thoại khoảng 1907 từ. Nói rõ, khoảng 11,9 phút. Trong khung thường 12–15 phút.
 
 Ba người: Hugo, Luz, Teo. Ba đồ vật có việc: túi xanh (kèm áo xanh), hộp pizza, sách của Luz. Không có mẹ, bếp, súp, ghế, khăn, bánh mì, người ở chỗ làm, hay bạn của Narron.
 
@@ -61,7 +61,7 @@ Ba mốc của Hugo, trước lần dừng. Mỗi mốc một việc đã có t�
 2. Tin của Teo về bạn anh ấy. *They're going to visit London tomorrow.* Không phải Hugo và Luz.
 3. Chủ nhật, ở nhà Teo. *We're going to see your friends.* Hôm nay Hugo nói lại với Luz: *Next weekend we're going to see some friends.* Bạn của Teo là cùng những người đó, không có nghĩa thứ hai.
 
-Narron không liệt kê cả ba. Lấy câu *We're going to see your friends* làm ví dụ: sau going to là see, dạng am/is/are, kế hoạch đã có rồi (*a plan that is already made*, không nói "trước hôm nay"). Một câu `[clear]`: *Going to London doesn't say who goes, or what they do. They're going to visit London says both: they go, and they visit.* Hugo im.
+Narron không liệt kê cả ba. Lấy câu *We're going to see your friends* làm ví dụ: sau going to là see, dạng am/is/are, kế hoạch đã có rồi (*a plan that is already made*, không nói "trước hôm nay"). Một câu `[clear]`: *Going to London only says the place. They're going to visit London says who goes, and what they do.* Hugo im.
 
 Quay lại: Narron hỏi cuốn sách trên kệ cạnh túi có phải cho bài kiểm tra không. Việc kế là sách và bài kiểm tra.
 
