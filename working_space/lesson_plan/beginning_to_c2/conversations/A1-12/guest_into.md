@@ -17,7 +17,7 @@ Speaker key trong thoại: **Ada**. Key đã được thêm vào `working_space/
 | Tốc độ | Chậm, rõ, vì cô là giáo viên. Nhanh hơn chút khi kể Tom nói "fine". Chậm lại khi kể tấm ảnh năm ngoái và khi nói xin lỗi Tom |
 | Quan hệ | She teaches the fourth class at the school near my house. |
 
-Cô có thói quen ghi mọi việc vào sổ rồi chờ. Cô thoải mái thừa nhận điều đó. Quan điểm của cô khác Narron: Narron nói cứ cho Tom đứng hàng sau như cậu xin, Ada nói cậu xin vì sợ.
+Cô có thói quen ghi mọi việc vào sổ rồi chờ. Cô thoải mái thừa nhận điều đó. Quan điểm của cô khác Narron: Narron nói cứ cho Tom đứng hàng sau như cậu xin, 
 
 ## Cảm xúc
 
@@ -27,7 +27,7 @@ Ada không khóc. Không cười vào chỗ Tom đau. Không giả giọng trẻ
 | --- | --- | --- |
 | Chào, giới thiệu | Thoải mái | `[warmly]` |
 | Kể Tom xin hàng sau, lý do hôm nay | Bình tĩnh | `[steady]` |
-| Tom sợ, bằng chứng ngôi sao trên khăn giấy | Nghiêm | `[serious]` |
+| Không thể để Tom ở hàng sau, bằng chứng ngôi sao trên khăn giấy | Nghiêm | `[serious]` |
 | Tấm ảnh năm ngoái, mẹ Tom, ảnh treo tường | Buồn, chậm | `[sad]` |
 | Giữ ảnh để nhớ nhìn | Vững | `[steady]` |
 | Từ chối Narron cắt giúp | Nghiêm | `[serious]` |
