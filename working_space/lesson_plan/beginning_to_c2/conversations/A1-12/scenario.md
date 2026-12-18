@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/A1-12.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Lớp học của Ada ở trường gần nhà Narron, sau giờ học, bốn giờ chiều thứ Năm. Không nêu số nhà, tên đường, tên trường |
 | Mở | `[clear]` câu đầu: `Last year, a sign hid a little boy's face in a class photo. Tomorrow is the photo again.` Rồi chào kênh, rồi Ada là ai, chỗ ngồi, lúc nào, việc cần làm. Khoảng nửa phút |
 
-Lời thoại khoảng 1.874 từ (đếm bỏ tên người nói và tag, chia 160), khoảng 11,7 phút, trong khoảng 12–15 phút.
+Lời thoại khoảng 1.853 từ (đếm bỏ tên người nói và tag, chia 160), khoảng 11,6 phút, trong khoảng 12–15 phút.
 
 `[clear]` đúng 4 lần: câu mở; lần dừng về so sánh hơn; lần dừng về so sánh nhất; lần dừng về very. Lời kết với khán giả không dùng `[clear]`.
 
@@ -23,13 +23,13 @@ Lời thoại khoảng 1.874 từ (đếm bỏ tên người nói và tag, chia 
 
 Ada dạy lớp bốn. Ngày mai buổi sáng là ảnh lớp. Thợ chụp ảnh vừa đổi ngày, từ tuần sau sang ngày mai. Hôm nay ở cửa lớp của Ada, Tom nói: "Put me at the back, next to Anna." Ada im lặng. Hôm thứ Hai mẹ Tom gọi và nói tối nào Tom cũng hỏi: "Do I have to be in the photo?" Ada hay ghi vào sổ rồi chờ. Lần này cô không chờ nữa.
 
-Chuyện cũ: năm ngoái lớp có một tấm biển "Room Four". Ada viết chữ, Tom vẽ ngôi sao vàng. Ada cho Tom đứng hàng trước, ở giữa, cầm tấm biển. Tấm biển cao hơn Tom một bàn tay. Trong ảnh chỉ thấy tấm biển và hai bàn tay. Mẹ Tom nói: "I only see two hands." Tom đứng cạnh, im lặng. Tháng Mười ảnh treo tường một tuần rồi Ada gỡ xuống cất vào ngăn kéo, một bạn hỏi "Where is Tom?", cả lớp cười, Anna đứng lên bảo dừng. Tom cười bằng miệng. Một tháng sau đó Tom không vẽ ngôi sao nào. Ada giữ tấm ảnh trong ngăn kéo để nhớ nhìn trước khi gửi ảnh cho các gia đình.
+Chuyện cũ: năm ngoái lớp có một tấm biển "Room Four". Ada viết chữ, Tom vẽ ngôi sao vàng. Ada cho Tom đứng hàng trước, ở giữa, cầm tấm biển. Tấm biển cao hơn Tom. Trong ảnh chỉ thấy tấm biển và hai bàn tay. Mẹ Tom nói: "I only see two hands." Tom đứng cạnh, im lặng. Tháng Mười ảnh treo tường một tuần rồi Ada gỡ xuống cất vào ngăn kéo, một bạn hỏi "Where is Tom?", cả lớp cười, Anna đứng lên bảo dừng. Tom cười bằng miệng. Một tháng sau đó Tom không vẽ ngôi sao nào. Ada giữ tấm ảnh trong ngăn kéo để nhớ nhìn trước khi gửi ảnh cho các gia đình.
 
 Hôm nay Tom xin đứng hàng sau, cạnh Anna, vì ở hàng sau không ai nhìn cậu. Ada nói tấm biển năm ngoái cũng làm hàng trước thành chỗ xấu với cậu, nhưng cậu vẫn muốn có người nhìn thấy. Bằng chứng: trưa nay Tom vẽ một ngôi sao lên khăn giấy, ngôi sao đầu tiên cậu tự vẽ từ tháng Mười.
 
 Bất đồng với Narron: Narron nói cứ cho cậu đứng hàng sau như cậu xin. Ada nói không thể cho cậu đứng hàng sau, vì cậu vẽ ngôi sao là muốn có người nhìn thấy.
 
-Narron đề nghị cắt tấm biển giúp. Ada từ chối bằng tính cách của cô: năm ngoái cô đưa tấm biển cho Tom mà không nhìn cậu, lần này cô tự làm. Narron hỏi sao không hỏi Tom vì sao muốn hàng sau; Ada nói cô đã hỏi lúc ăn trưa, Tom chỉ nói "Fine". Cô muốn nói ra chứ không viết ra giấy như năm ngoái.
+Narron đề nghị cắt tấm biển giúp. Ada từ chối bằng tính cách của cô: năm ngoái cô đưa tấm biển cho Tom mà không nhìn cậu, lần này cô tự làm. Narron hỏi sao không hỏi Tom vì sao muốn hàng sau; Ada nói cô đã hỏi lúc ăn trưa, Tom chỉ nói "Fine". Năm ngoái cô đưa biển mà không nói gì; lần này cô nói ra thành lời.
 
 Ada xếp chỗ: Tom hàng trước, giữa, vì giữa là chỗ đẹp nhất: cô thấy mọi khuôn mặt. Anna cao nhất lớp đứng hàng sau, ngay sau Tom. Anna tự xin chỗ đó sau bữa trưa: "Can I stand behind Tom? He is a very good friend." Anna giữ bí mật cả buổi chiều, không nói gì với Tom. Thợ ảnh mỗi năm hô to "Smallest in front, tallest at the back!". Năm nay Ada đứng cạnh thợ ảnh và đọc tên trước. Narron khuyên báo với thợ ảnh trước khi trẻ đến: tám giờ rưỡi, ở cửa lớp của Ada.
 
@@ -37,7 +37,7 @@ Cột chiều cao ở khung cửa: ngày đầu năm Ada kẻ vạch bút chì c
 
 Bốn giờ rưỡi mỗi ngày Tom và Anna chờ mẹ ở phòng bên cạnh, và Tom ghé cửa lớp Ada chào tạm biệt. Narron nói Tom đến lúc bốn giờ rưỡi, cắt tấm biển ngay. Ada cắt theo vạch của Tom, dưới ngôi sao, nhỏ hơn Tom; cả mặt Tom ở trên tấm biển. Ngôi sao còn nguyên, hơi lệch, vì ngôi sao của Tom luôn hơi lệch.
 
-Narron hỏi nếu Tom nói "fine" thì sao. Ada nói cô chờ và nói lại bằng lời khác, không đưa giấy, và nếu Tom từ chối chỗ giữa cô không ép, mà hỏi cậu muốn chỗ nào ở hàng trước. Narron khuyên bắt đầu từ tấm biển, vì tấm biển mới là chuyện của Tom, nếu bắt đầu từ hàng trước thì Tom nghe lại chữ "front". Ada nhận lời.
+Narron hỏi nếu Tom nói "fine" thì sao. Ada nói cô chờ và nói lại bằng lời khác, và nếu Tom từ chối chỗ giữa cô không ép, mà hỏi cậu muốn chỗ nào ở hàng trước. Narron khuyên bắt đầu từ tấm biển, vì tấm biển mới là chuyện của Tom, nếu bắt đầu từ hàng trước thì Tom nghe lại chữ "front". Ada nhận lời.
 
 Tom vào. Ada nói với Tom, Narron hỏi Tom nói gì, Ada kể lại. Tom nói "It's fine", rồi "The back is better. At the back, nobody sees me." Ada: cô biết, năm ngoái tấm biển che em, cô xin lỗi, tấm biển mới là của em. Tom đứng ở vạch của mình, cầm tấm biển nhỏ. Mặt cậu ở trên tấm biển. Tom nói: "I am taller than the sign." Anna đứng ở cửa, ngay sau Tom, đầu cao hơn đầu Tom. Anna nói: "Tomorrow I'm at the back, behind you. People see all of me, and all of you." Tom nói: "Good." Ada hỏi lại: "Front, middle, and you hold the sign?" Tom nói: "Okay." Rồi Tom xin xem lại ảnh năm ngoái, nhìn lâu, nói: "It's only hands.", rồi cười bằng mắt. Mẹ Tom đến cửa.
 
@@ -66,7 +66,7 @@ Ada nói nối, không gọi người nghe.
 ## Lần dừng 1 — so sánh hơn, ba lần
 
 1. Narron hỏi và Ada đáp: `Is Tom tall, like Anna?` / `No. Anna is taller than Tom. She is very tall.`
-2. Ada, về tấm biển năm ngoái: `The sign was taller than Tom by one hand.`
+2. Ada, về tấm biển năm ngoái: `The sign was taller than Tom.`
 3. Ada nói với Tom, cũng về tấm biển năm ngoái: `The sign was taller than you.` Lần này sau lần dừng, nên chỉ là lần nhắc lại trong cuộc gặp, không tính vào lần dừng.
 
 Ba mốc đủ trước lần dừng: câu hỏi của Narron về Anna và Tom, cái nhìn của Tom về hàng sau, tấm biển năm ngoái. Ada kể chữ và hình đơn giản: `I wrote the words, and Tom drew a yellow star next to them.`
