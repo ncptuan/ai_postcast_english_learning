@@ -1,4 +1,4 @@
-Narron: [clear] Who is taller, and who is the smallest? Today you can say it, the way Ada does for her class photo tomorrow.
+Narron: [clear] Last year, a sign hid a little boy's face in a class photo. Tomorrow is the photo again.
 Narron: [warmly] Welcome back to Narron podcast. This is a podcast for learning English.
 Narron: [warmly] This is Ada. She teaches the fourth class at the school near my house. We're in her classroom, after school. It's Thursday, four o'clock, and the photo of her class is tomorrow morning. Today Ada needs to tell one boy where he stands.
 Ada: [warmly] Hi. Thank you for coming. The room is quiet now, and that helps me think.
@@ -6,8 +6,8 @@ Narron: [gentle] You said it's about Tom.
 Ada: [steady] Yes. At my classroom door today, he said, "Put me at the back, next to Anna." He didn't look at me when he said it. Anna stood next to him with her arms folded. Then they went to lunch. I said nothing.
 Narron: [gentle] Why now?
 Ada: [steady] The photographer, the man with the camera, changed the day. It was next week, and now it's tomorrow. And on Monday, Tom's mum called me. She said Tom asks every night, "Do I have to be in the photo?" I write things in my notebook, and then I wait. I can't wait anymore.
-Narron: [gentle] Is Tom taller than Anna?
-Ada: [steady] No, he isn't. Anna is taller than Tom. She is very tall.
+Narron: [gentle] Is Tom tall, like Anna?
+Ada: [steady] No. Anna is taller than Tom. She is very tall.
 Narron: [gentle] And Tom?
 Ada: [steady] Tom is small. Smaller than everyone. Every year, the tall children stand at the back, and the small children stand in front. That's my rule. Then you can see every face.
 Narron: [gentle] So Tom picks the back to hide.
@@ -15,11 +15,11 @@ Ada: [steady] Yes. At the back, nobody looks at him. But last year the front was
 Narron: [gentle] Maybe the back is what he wants. Put him at the back.
 Ada: [serious] I can't. At lunch today he drew a star on a small paper, the first star on his own since last October. A boy who draws a star wants somebody to see it.
 Narron: [soft] How did a sign hurt him?
-Ada: [sad] Last year we had a sign, with the words Room Four. I wrote the words. I am better at writing. Tom drew a yellow star next to them. He is better at drawing. I put him in the front, in the middle, and I gave him the sign to hold. The sign was taller than Tom by one hand. In the photo, I see the sign, and two hands. I don't see his face.
+Ada: [sad] Last year we had a sign, with the words Room Four. I wrote the words, and Tom drew a yellow star next to them. I put him in the front, in the middle, and I gave him the sign to hold. The sign was taller than Tom by one hand. In the photo, I see the sign, and two hands. I don't see his face.
 Narron: [soft] Did Tom see the photo?
 Ada: [sad] His mum did. She came to me and said, "I only see two hands." Tom stood next to her. He said nothing. I keep that photo in this drawer. I don't throw it away.
 Narron: [soft] Why do you keep it?
-Ada: [steady] So I remember to look. Before I send a photo to the families, I take this one out and put it next to the new one. This year I need to look before tomorrow, not after.
+Ada: [steady] So I remember to look. Before I send a photo to the families, I take this one out and put it next to the new one. This year I look at him first, before the photo, not after.
 Narron: [soft] And the other children?
 Ada: [sad] Last October, the photo hung on the wall for a week. Then I took it down and put it in this drawer. A boy said, "Where is Tom?" Everybody laughed. Anna stood up and said, "Stop it!" Tom laughed too, but only with his mouth. After that, he didn't draw a star on his own. Not on his book, not on his hand. He always drew one before.
 Narron: [soft] So at the back, there is no sign.
@@ -32,7 +32,7 @@ Ada: [steady] Yes. I made a new one, with the same words, Room Four. On Monday, 
 Narron: [gentle] Give it to me. I can cut it for you.
 Ada: [serious] No, thank you. It is Tom's sign, and I want to do it myself.
 Narron: [curious] Why not ask him why he wants the back?
-Ada: [steady] I did ask. He says, "Fine." He says fine about everything. Last year I wrote my plan on paper and said nothing to the children. This time I say it out loud.
+Ada: [steady] I asked him at lunch. He said, "Fine." He says fine about everything. Last year I wrote my plan on paper and said nothing to the children. This time I say it out loud.
 Narron: [gentle] Okay. Where does Tom stand tomorrow?
 Ada: [steady] In the front, in the middle. It's the best place: I see every face.
 Narron: [curious] And Anna? Is she still at the back?
@@ -45,21 +45,21 @@ Narron: [steady] The tallest is one child from the whole class. We say the, then
 Narron: [gentle] Why does Anna stand behind him?
 Ada: [soft] Anna asked me. Every year, she stands in the corner at the back, and in every photo the edge cuts her face in half. This year, after lunch, she came to my desk and said, "Can I stand behind Tom? He is a very good friend."
 Narron: [warmly] She left the corner for him.
-Ada: [smiling] And she kept it a secret all afternoon. She sat next to Tom at lunch and said nothing. That is hard for Anna. She says everything. And Tom doesn't know. Tom waits for his mum in the room next door, and Anna waits there too. Every day at half past four, Tom comes to my door to say goodbye.
+Ada: [smiling] And she kept it a secret all afternoon. That is hard for Anna. She says everything. Tom doesn't know. He waits for his mum in the room next door, and Anna waits there too. Every day at half past four, Tom comes to my door to say goodbye.
 Narron: [gentle] Who tells the children where to stand tomorrow, you or the photographer?
 Ada: [serious] He does. Every year he says in a loud voice, "Smallest in front, tallest at the back!" Everybody hears it. This year I stand next to him, and I say the names first, before he says a word.
-Narron: [gentle] Good. Then Tom hears his name, and not the word smallest. Tell the photographer your plan before the children come.
+Narron: [gentle] Good. Then Tom hears his name first. Tell the photographer your plan before the children come.
 Ada: [soft] Yes. At half past eight, at my classroom door, before anyone is there.
 Narron: [gentle] Good. Tom comes at half past four. Cut the sign now.
 Ada: [steady] Yes. Tom's line on the door frame tells me how much.
 Narron: [gentle] I'll wait here.
 Ada: [steady] Done. I cut it under Tom's line. The sign is very small now. It can't hide his face.
-Narron: [gentle] How much smaller than the old one?
-Ada: [steady] Two hands smaller. It's smaller than Tom now, by one hand.
+Narron: [gentle] How small is it now?
+Ada: [steady] Smaller than Tom. His whole face is above it.
 Narron: [gentle] And the star?
 Ada: [smiling] Still there. A little crooked. Tom's stars are always a little crooked.
 Narron: [warmly] Hey, Listener.
-Narron: [clear] Anna said it: "He is a very good friend."
+Narron: [clear] Anna said it about Tom: "He is a very good friend."
 Narron: [steady] Very goes before the word. Very good, very tall, very small. It makes the word stronger. It doesn't compare two things. We say very tall, and we say taller than Tom.
 Narron: [gentle] What if Tom says fine?
 Ada: [serious] Then I wait, and I say it again in other words. I don't give him a paper. And if he says no to the middle, I don't push him. I ask him which place in the front he wants.
@@ -96,8 +96,8 @@ Narron: [warmly] You said it, Ada. You looked at him, and he saw you.
 Narron: [warmly] Ada, Listener, we are going to say these lines together. Say them with me if you want.
 Narron: [steady] Tom is taller than the sign.
 Narron: [steady] Anna is the tallest in the class.
-Narron: [steady] Tom is a very good friend.
-Ada: [steady] Tom is taller than the sign. Anna is the tallest in the class. Tom is a very good friend.
+Narron: [steady] Anna is a very good friend.
+Ada: [steady] Tom is taller than the sign. Anna is the tallest in the class. Anna is a very good friend.
 Narron: [warmly] Listener, say one line about your own life, about two people or two things you know, if you want.
 Narron: [steady] That's the end of today's lesson.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.

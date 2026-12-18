@@ -13,9 +13,9 @@ Lời thu: `working_space/dialogue/episodes/A1-12.txt` — chỉ câu nói. ID, 
 | Ba từ | tall, small, good |
 | Hướng | Khách xin lời khuyên của Narron, rồi tự làm việc: Ada hỏi nên nói gì với một cậu bé, Narron khuyên bắt đầu từ tấm biển, Ada tự nói với Tom ngay trong lớp |
 | Chỗ ngồi | Lớp học của Ada ở trường gần nhà Narron, sau giờ học, bốn giờ chiều thứ Năm. Không nêu số nhà, tên đường, tên trường |
-| Mở | `[clear]` câu đầu: `Who is taller, and who is the smallest? Today you can say it, the way Ada does for her class photo tomorrow.` Rồi chào kênh, rồi Ada là ai, chỗ ngồi, lúc nào, việc cần làm. Khoảng nửa phút |
+| Mở | `[clear]` câu đầu: `Last year, a sign hid a little boy's face in a class photo. Tomorrow is the photo again.` Rồi chào kênh, rồi Ada là ai, chỗ ngồi, lúc nào, việc cần làm. Khoảng nửa phút |
 
-Lời thoại khoảng 1.902 từ (đếm bỏ tên người nói và tag, chia 160), khoảng 11,9 phút, trong khoảng 12–15 phút.
+Lời thoại khoảng 1.874 từ (đếm bỏ tên người nói và tag, chia 160), khoảng 11,7 phút, trong khoảng 12–15 phút.
 
 `[clear]` đúng 4 lần: câu mở; lần dừng về so sánh hơn; lần dừng về so sánh nhất; lần dừng về very. Lời kết với khán giả không dùng `[clear]`.
 
@@ -29,13 +29,13 @@ Hôm nay Tom xin đứng hàng sau, cạnh Anna, vì ở hàng sau không ai nh�
 
 Bất đồng với Narron: Narron nói cứ cho cậu đứng hàng sau như cậu xin. Ada nói không thể cho cậu đứng hàng sau, vì cậu vẽ ngôi sao là muốn có người nhìn thấy.
 
-Narron đề nghị cắt tấm biển giúp. Ada từ chối bằng tính cách của cô: năm ngoái cô đưa tấm biển cho Tom mà không nhìn cậu, lần này cô tự làm. Narron hỏi sao không hỏi Tom vì sao muốn hàng sau; Ada nói cô đã hỏi, Tom chỉ nói "Fine". Cô muốn nói ra chứ không viết ra giấy như năm ngoái.
+Narron đề nghị cắt tấm biển giúp. Ada từ chối bằng tính cách của cô: năm ngoái cô đưa tấm biển cho Tom mà không nhìn cậu, lần này cô tự làm. Narron hỏi sao không hỏi Tom vì sao muốn hàng sau; Ada nói cô đã hỏi lúc ăn trưa, Tom chỉ nói "Fine". Cô muốn nói ra chứ không viết ra giấy như năm ngoái.
 
-Ada xếp chỗ: Tom hàng trước, giữa, vì giữa là chỗ đẹp nhất: cô thấy mọi khuôn mặt. Anna cao nhất lớp đứng hàng sau, ngay sau Tom. Anna tự xin chỗ đó sau bữa trưa: "Can I stand behind Tom? He is a very good friend." Anna giữ bí mật cả buổi chiều, ngồi cạnh Tom và không nói gì. Thợ ảnh mỗi năm hô to "Smallest in front, tallest at the back!". Năm nay Ada đứng cạnh thợ ảnh và đọc tên trước. Narron khuyên báo với thợ ảnh trước khi trẻ đến: tám giờ rưỡi, ở cửa lớp của Ada.
+Ada xếp chỗ: Tom hàng trước, giữa, vì giữa là chỗ đẹp nhất: cô thấy mọi khuôn mặt. Anna cao nhất lớp đứng hàng sau, ngay sau Tom. Anna tự xin chỗ đó sau bữa trưa: "Can I stand behind Tom? He is a very good friend." Anna giữ bí mật cả buổi chiều, không nói gì với Tom. Thợ ảnh mỗi năm hô to "Smallest in front, tallest at the back!". Năm nay Ada đứng cạnh thợ ảnh và đọc tên trước. Narron khuyên báo với thợ ảnh trước khi trẻ đến: tám giờ rưỡi, ở cửa lớp của Ada.
 
 Cột chiều cao ở khung cửa: ngày đầu năm Ada kẻ vạch bút chì cho từng bé. Vạch Anna ở trên cùng, vạch Tom ở dưới cùng. Tháng Chín Tom kiễng chân để vạch cao hơn, Ada bảo "Heels down, Tom."
 
-Bốn giờ rưỡi mỗi ngày Tom và Anna chờ mẹ ở phòng bên cạnh, và Tom ghé cửa lớp Ada chào tạm biệt. Narron nói Tom đến lúc bốn giờ rưỡi, cắt tấm biển ngay. Ada cắt theo vạch của Tom, dưới ngôi sao, nhỏ hơn Tom một bàn tay. Ngôi sao còn nguyên, hơi lệch, vì ngôi sao của Tom luôn hơi lệch.
+Bốn giờ rưỡi mỗi ngày Tom và Anna chờ mẹ ở phòng bên cạnh, và Tom ghé cửa lớp Ada chào tạm biệt. Narron nói Tom đến lúc bốn giờ rưỡi, cắt tấm biển ngay. Ada cắt theo vạch của Tom, dưới ngôi sao, nhỏ hơn Tom; cả mặt Tom ở trên tấm biển. Ngôi sao còn nguyên, hơi lệch, vì ngôi sao của Tom luôn hơi lệch.
 
 Narron hỏi nếu Tom nói "fine" thì sao. Ada nói cô chờ và nói lại bằng lời khác, không đưa giấy, và nếu Tom từ chối chỗ giữa cô không ép, mà hỏi cậu muốn chỗ nào ở hàng trước. Narron khuyên bắt đầu từ tấm biển, vì tấm biển mới là chuyện của Tom, nếu bắt đầu từ hàng trước thì Tom nghe lại chữ "front". Ada nhận lời.
 
@@ -63,14 +63,13 @@ Ada nói nối, không gọi người nghe.
 - Small: `Small, you know, not much size, like a small hand.`
 - Good: không gloss. Đã quen từ trước.
 
-## Lần dừng 1 — so sánh hơn, bốn lần
+## Lần dừng 1 — so sánh hơn, ba lần
 
-1. Narron hỏi và Ada đáp: `Is Tom taller than Anna?` / `No, he isn't. Anna is taller than Tom.`
-2. Ada, về chữ và hình: `I am better at writing.` / `He is better at drawing.`
-3. Ada, về tấm biển năm ngoái: `The sign was taller than Tom by one hand.`
-4. Ada nói với Tom, cũng về tấm biển năm ngoái: `The sign was taller than you.` Lần này sau lần dừng, nên chỉ là lần nhắc lại trong cuộc gặp, không tính vào lần dừng.
+1. Narron hỏi và Ada đáp: `Is Tom tall, like Anna?` / `No. Anna is taller than Tom. She is very tall.`
+2. Ada, về tấm biển năm ngoái: `The sign was taller than Tom by one hand.`
+3. Ada nói với Tom, cũng về tấm biển năm ngoái: `The sign was taller than you.` Lần này sau lần dừng, nên chỉ là lần nhắc lại trong cuộc gặp, không tính vào lần dừng.
 
-Ba mốc đủ trước lần dừng: câu hỏi của Narron về Anna và Tom, cái nhìn của Tom về hàng sau, tấm biển năm ngoái. Câu `I am better at writing` và `He is better at drawing` đi cùng mốc tấm biển năm ngoái.
+Ba mốc đủ trước lần dừng: câu hỏi của Narron về Anna và Tom, cái nhìn của Tom về hàng sau, tấm biển năm ngoái. Ada kể chữ và hình đơn giản: `I wrote the words, and Tom drew a yellow star next to them.`
 
 Lời giải:
 
@@ -97,14 +96,14 @@ Quay lại: `Okay, we were at Anna, behind Tom. Why does she stand there?`
 ## Lần dừng 3 — very, ba lần
 
 1. Ada, về Anna, ở đầu tập: `She is very tall.`
-2. Ada kể Anna nói: `He is a very good friend.` (Narron nhắc lại trong lần dừng: `Anna said it: "He is a very good friend."`)
+2. Ada kể Anna nói: `He is a very good friend.` (Narron nhắc lại trong lần dừng: `Anna said it about Tom: "He is a very good friend."`)
 3. Ada, về tấm biển đã cắt: `The sign is very small now.`
 
 Lời giải:
 
 `Hey, Listener. Anna said it: "He is a very good friend." Very goes before the word. Very good, very tall, very small. It makes the word stronger. It doesn't compare two things. We say very tall, and we say taller than Tom.`
 
-Câu `[clear]`: `Anna said it: "He is a very good friend."`
+Câu `[clear]`: `Anna said it about Tom: "He is a very good friend."`
 
 Quay lại: `What if Tom says fine?`
 
@@ -120,7 +119,7 @@ Narron nói:
 
 - `Tom is taller than the sign.`
 - `Anna is the tallest in the class.`
-- `Tom is a very good friend.`
+- `Anna is a very good friend.`
 
 Ada nói lại ba câu đó.
 
