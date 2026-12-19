@@ -64,4 +64,4 @@ Không giả giọng bằng chính tả sai. Câu `I check every word before I s
 | Thứ Bảy trước bíp bắt tôi đợi, hôm nay bắt tôi đang nói | Nhẹ | `[relieved]` |
 | Nghe bản cũ, giữ bản mới cạnh nó | Vững | `[steady]` |
 | Mika: Talk first, and keep talking | Cười | `[smiling]` |
-| Nói theo ba câu shadow | Vững | `[steady]` |
+| Nói theo bốn câu shadow | Vững | `[steady]` |
