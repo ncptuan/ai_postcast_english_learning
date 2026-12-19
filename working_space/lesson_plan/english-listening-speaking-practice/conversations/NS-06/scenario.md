@@ -19,9 +19,7 @@ Lời thoại 2016 từ. Ở 160 từ một phút, khoảng 12,6 phút. Trong c�
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: đồng hồ trứng, con gái đếm 45 trên đồng hồ bếp, "tôi là thợ bánh ở thư viện", Mika "đọc con số khá". Câu đùa không vào lời giải, không thay lần dừng.
 
-Bài không khóa từ. Không gloss `you know`. Chỉ có ba gloss ngắn trong nhịp: `shadowing` (lấy đúng lời báo cáo: nói câu ngay sau khi nghe) do Ren nói, `improved / significantly` do Narron nói (`enough to count, not just luck`), và `accuracy` do Narron nói (`how few mistakes`, để nối với `mistakes` ở các lượt sau). `Exhausting` Ren tự gloss (`very tiring`). `Complexity` Ren gloss bằng câu có hai phần.
-
-Narron gọi người nghe là Listener ở đầu mỗi lần dừng.
+Bài không khóa từ. Không gloss `you know`. Chỉ có ba gloss ngắn trong nhịp: `shadowing` (lấy đúng lời báo cáo: nói câu ngay sau khi nghe) do Ren nói, `improved / significantly` do Narron nói (`enough to count, not just luck`), và `accuracy` do Narron nói (`how many mistakes you make when you speak`, để nối với `mistakes` ở các lượt sau). `Exhausting` Ren tự gloss (`very tiring`). `Complexity` Ren gloss bằng câu có hai phần.
 
 `[clear]` bốn lần: câu mở, và một câu duy nhất ở mỗi trong ba lần dừng. Phần còn lại của lần dừng dùng `[steady]`. Lời kết không dùng `[clear]`.
 
@@ -109,7 +107,7 @@ Lần ba, sau câu của Ren về báo cáo năm 2013. Narron nói không có nh
 
 ## Khép
 
-Narron đóng vai màn hình lần hai, câu hỏi mới. Bíp rơi trên because như tuần trước, nhưng anh đang nói. Ren nghe bản cũ rồi giữ bản mới cạnh nó. Mika trả lời. Narron chào để khép chuyện: `I'm glad, Ren. Did Mika answer your message?`
+Narron đóng vai máy tính lần hai, câu hỏi mới. Bíp rơi trên because như tuần trước, nhưng anh đang nói. Ren nghe bản cũ rồi giữ bản mới cạnh nó. Mika trả lời. Narron chào để khép chuyện: `I'm glad, Ren. Did Mika answer your message?`
 
 Shadow: Trước đó Narron hỏi giả sử Mika hỏi lại tối nay thì Ren viết gì (`Say Mika asks again tonight`); Ren nói: cả hai nhóm khá lên trong cùng 45 giây, `It may help. I don't know how much.` Rồi Narron mời Ren và người nghe nói cùng, rồi nói bốn câu, câu thứ tư là `It may help. I don't know how much.` Ren nói lại từng câu ngay sau Narron, mỗi câu một lượt.
 
@@ -123,7 +121,7 @@ Shadow: Trước đó Narron hỏi giả sử Mika hỏi lại tối nay thì Re
 
 Sau đó Narron mời người nghe một việc của chính họ:
 
-`Listener, say one line about something you want to try. What do you know about it, and what don't you know yet? Say it if you want.`
+`You too, say one line about something you want to try. What do you know about it, and what don't you know yet? Say it if you want.`
 
 Rồi bốn ý lời kết (câu động lực: `Saying what you know, and saying "it may help, I don't know how much," is good English.`), mỗi ý một hoặc hai câu, câu động lực đúng một câu.
 
