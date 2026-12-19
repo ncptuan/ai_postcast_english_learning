@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/NS-06.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Phòng học nhỏ có cửa ở thư viện công cộng, sáng thứ Bảy. Ren đặt phòng một giờ để nói thành tiếng. Trên bàn: đồng hồ hẹn giờ nhà bếp của Ren (dùng để luộc trứng) và điện thoại có báo cáo cùng bản ghi của thứ Bảy trước. Không số nhà, không tên đường, không tên chỗ làm. Chữ `table` trong thoại chỉ bảng số của báo cáo. Cái bàn là `desk` |
 | Mở | Câu đầu là việc người nghe làm được hôm nay: nói báo cáo tìm thấy gì và con số không cho thấy gì, như Ren làm trước bài thi thứ Hai. Rồi chào kênh. Narron nói Ren sống gần, sáng thứ Bảy, phòng học ở thư viện, một giờ, thứ Hai chín giờ máy tính hỏi một câu và có 45 giây, việc ở bếp khách sạn, đồng hồ và điện thoại. Ren chào, nói đồng hồ là của bếp nhà, dùng cho trứng. Khoảng một phút |
 
-Lời thoại 2002 từ. Ở 160 từ một phút, khoảng 12,5 phút. Trong cửa sổ thường 12–15 phút.
+Lời thoại 2014 từ. Ở 160 từ một phút, khoảng 12,6 phút. Trong cửa sổ thường 12–15 phút.
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: đồng hồ trứng, con gái đếm 45 trên đồng hồ bếp, "tôi là thợ bánh ở thư viện", Mika "đọc con số khá". Câu đùa không vào lời giải, không thay lần dừng.
 
@@ -101,23 +101,25 @@ Lần một, sau câu của Ren về hai mươi lăm trên 45 giây. Câu đang 
 
 `Last Saturday I talked for maybe twenty-five of the 45. The report says that in the same 45 seconds, both groups said more.`
 
-Narron gọi tên hai số của fluency, lấy hai mươi giây im của Ren làm ví dụ, và dạy câu `fluency went up, and mistakes stayed the same`. Câu `[clear]`: `Saying more is not saying longer sentences.` Quay lại: `Okay, we were at the table. Does it say the sentences got longer?` Ren nói hai con số p.
+Narron gọi tên hai số của fluency, lấy hai mươi giây im của Ren làm ví dụ, và dạy câu `fluency went up, and mistakes stayed the same`. Câu `[clear]`: `Saying more is not saying longer sentences.` Quay lại: `Okay, back to the table. Does it say the sentences got longer?` Ren nói hai con số p.
 
 Lần hai, sau Ren nói `I don't know`. Narron nói số nhỏ dưới point oh five có nghĩa, hai số fluency đều nhỏ, .58 và .57 lớn, không có nghĩa. Câu dạy: `The summary says the sentences got longer. The table does not show that.` Câu `[clear]`: `A summary can say more than its table.` Quay lại: `Okay, so what did the students' sentences look like at the end?` Ren nói bảy, tám từ.
 
-Lần ba, sau câu của Ren về báo cáo năm 2013. Narron nói không có nhóm không tập, cả hai nhóm tập và cùng năm câu hỏi hai lần, nên không tách được phần của shadowing. Narron nói rõ báo cáo không in câu này, đó là suy từ cách làm. Một báo cáo, một giáo viên: maybe, I don't say sure. Câu `[clear]`: `Both groups got better. That doesn't mean shadowing did it.` Quay lại: `Okay, we were at Monday. What do you say first?` Ren nói anh nói ngay từ giây đầu.
+Lần ba, sau câu của Ren về báo cáo năm 2013. Narron nói không có nhóm không tập, cả hai nhóm tập và cùng năm câu hỏi hai lần, nên không tách được phần của shadowing. Narron nói rõ báo cáo không in câu này, đó là suy từ cách làm. Một báo cáo, một giáo viên: maybe, I don't say sure. Câu `[clear]`: `Both groups got better. That doesn't mean shadowing did it.` Quay lại: `Okay, back to Monday. What do you say first?` Ren nói anh nói ngay từ giây đầu.
 
 ## Khép
 
 Narron đóng vai màn hình lần hai, câu hỏi mới. Bíp rơi trên because như tuần trước, nhưng anh đang nói. Ren nghe bản cũ rồi giữ bản mới cạnh nó. Mika trả lời. Narron chào để khép chuyện: `I'm glad, Ren. Did Mika answer your message?`
 
-Shadow: Trước đó Narron hỏi Ren viết gì cho Mika tối nay; Ren nói: cả hai nhóm khá lên trong cùng 45 giây, `It may help. I don't know how much.` Rồi Narron mời Ren và người nghe nói cùng, rồi nói ba câu. Ren nói theo cả ba trong một lượt, thêm câu `It may help. I don't know how much.`
+Shadow: Trước đó Narron hỏi giả sử Mika hỏi lại tối nay thì Ren viết gì (`Say Mika asks again tonight`); Ren nói: cả hai nhóm khá lên trong cùng 45 giây, `It may help. I don't know how much.` Rồi Narron mời Ren và người nghe nói cùng, rồi nói bốn câu, câu thứ tư là `It may help. I don't know how much.` Ren nói lại cả bốn trong một lượt.
 
 `In the same 45 seconds, both groups said more.`
 
 `The table does not show longer sentences.`
 
 `Both groups practiced. There was no group that did nothing.`
+
+`It may help. I don't know how much.`
 
 Sau đó Narron mời người nghe một việc của chính họ:
 
