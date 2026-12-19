@@ -31,7 +31,7 @@ Minjun: [steady] Thank you, but no. Last spring I was the one who lost him. This
 Narron: [gentle] Then I'll wait in the car at the station.
 Minjun: [smiling] The car is my job too. Sorry, Narron. I'm doing all of it.
 Narron: [gentle] How does he know which ticket to buy?
-Minjun: [steady] The picture. My town's name is on the screen, and he matches the picture to the machine, like a game. He called it his homework.
+Minjun: [steady] The picture. My town's name is on the screen, and the ten forty train is the one he touches. He matches the picture to the machine, like a game. He called it his homework.
 Narron: [gentle] So you're proud, and he's proud.
 Minjun: [smiling] We're the same. Come, look at the calendar on my wall. I write everything there.
 Narron: [gentle] Show me tomorrow on the wall.
@@ -73,7 +73,7 @@ Minjun: [steady] Yes. It's saved in his phone, so he reads it in the air, and ag
 Narron: [gentle] Okay, and after you meet him?
 Minjun: [steady] We walk to my car and go home. We're having dinner at six, at my home. I'm making his soup.
 Narron: [gentle] His soup?
-Minjun: [soft] Every winter he made me this soup, with tofu and a little red pepper. Tomorrow I make it for him.
+Minjun: [soft] Every winter he made me this soup, with tofu and a little red pepper. Tomorrow I'm making it for him.
 Narron: [gentle] What are you doing tonight, for the soup?
 Minjun: [steady] I'm going to the shop for tofu after you leave. It's open until ten. Then I'm washing the big pot.
 Narron: [gentle] Put dinner on the card too.
@@ -104,12 +104,12 @@ Narron: [gentle] Mine too, a little.
 Narron: [gentle] And the wall?
 Minjun: [steady] Under Appa, tomorrow's square now says: Seven fifteen, flight. Ten forty, platform two. Six, dinner.
 Narron: [gentle] Now the square says it. And the card?
-Minjun: [soft] It's in his phone now. And tomorrow I'm holding up one more card on platform two, so he sees the number and my face together.
-Narron: [gentle] He'll keep that card. Fathers keep cards.
+Minjun: [soft] It's in his phone now. Will he keep it?
+Narron: [gentle] Fathers keep cards.
 Minjun: [soft] He kept every school paper I ever brought home, even the bad ones. Yes, he'll keep it.
 Minjun: [warmly] And tomorrow he stands in the right place. I'm there first.
 Narron: [gentle] And when he gets off the train, what are you doing first?
-Minjun: [soft] I'm taking his bag first. Then I'm saying sorry for the station.
+Minjun: [soft] I'm taking his bag first. Then I'm saying sorry for last spring.
 Narron: [gentle] He'll say, "It's fine."
 Minjun: [smiling] He will. But I'll say it anyway. I'm saying it on platform two, not on a phone.
 Narron: [warmly] Minjun, Listener, we are going to say these lines together. Say them with us if you want.
