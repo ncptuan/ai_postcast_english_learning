@@ -7,121 +7,108 @@ Chỉ đọc kịch bản `A2-01.txt`. Không mở spec, bài học, scenario, g
 | Mục | Điểm |
 |---|---|
 | Ý nghĩa của câu chuyện | 8 |
-| Logic | 6 |
+| Logic | 7 |
 | Lời thoại tự nhiên | 7 |
 | Bài học có tới tai người nghe không | 8 |
 | Nhịp | 8 |
-| **Tổng** | **6** |
+| **Tổng** | **7** |
 
-Tổng điểm là nhận định của tôi, không phải trung bình. Một lỗi giữ nó ở 6: lý do "phải gửi ngay" dựa vào việc bố đọc thẻ **trên máy bay**, nhưng chính tập nói điện thoại của bố đã tắt (lỗi 1). Sửa lỗi 1 và năm lỗi làm cứng lời bên dưới thì tổng lên 8, và người viết không cần một vòng review nữa.
+Tổng điểm là nhận định của tôi, không phải trung bình. Câu chuyện có ý nghĩa, đường đi là một lối, lý do "gửi ngay" đứng được. Điểm bị giữ ở 7 vì ba chỗ: không rõ ai chọn chuyến tàu 10:40 (lỗi 1), một tấm thẻ thứ hai không có việc để làm ở đoạn cao trào (lỗi 4), và hai câu nói ngược với chính bài học vừa dạy (lỗi 2, 3). Sửa hết 5 lỗi dưới đây thì tổng lên 8, người viết không cần một vòng review nữa.
 
 ## Tập này kể gì (đối chiếu với kịch bản)
 
-Tối thứ Năm, Minjun phải gửi bố một tấm thẻ tiếng Anh ghi nơi và giờ gặp, trước khi bố lên máy bay. Tấm thẻ đầu lặp lại đúng câu mơ hồ của mùa xuân năm ngoái ("at the station"). Minjun nhớ "platform four", nhưng khi tra thì đúng là "platform two". Bố trả lời bằng tiếng Anh. Bản tóm tắt này khớp với lời thoại, gồm bức tranh đầu tiên về chuyện sai (dòng 16) và đường đi một lối.
+Tối thứ Năm, Minjun phải gửi bố một tấm thẻ tiếng Anh ghi nơi và giờ gặp, trước khi điện thoại của bố vào chế độ máy bay. Tấm thẻ đầu lặp đúng câu mơ hồ của mùa xuân năm ngoái ("at the station"). Minjun nhớ "platform four", nhưng tra thì là "platform two". Bố trả lời bằng tiếng Anh. Bản tóm tắt này khớp với lời thoại, gồm câu nêu chuyện sai đầu tiên (dòng 1, rồi dòng 16) và đường đi một lối.
 
 ## Hành động trung tâm và ba câu hỏi
 
 **Hành động:** viết cho bố một tấm thẻ có nơi và giờ gặp, để lần này bố không đứng sai chỗ chờ như ở ga Busan.
 
-Bức tranh về chuyện sai được nói lần đầu ở dòng 16, và mọi lần nói lại đều là cùng bức tranh đó:
+Lần đầu nói chuyện sai là dòng 1: "You say, 'Let's meet tomorrow,' and nobody knows where." Bức tranh cụ thể là dòng 16. Hai dòng cùng một chuyện: lời hẹn thiếu chỗ. Các lần nói lại:
 
 - Dòng 16: "I sent him one line: 'I'll meet you at the station.' ... The station has two big doors... I waited at the front. He waited at the back."
 - Dòng 18: "Next time, tell me the place and the time."
-- Dòng 22 và 24: "See you tomorrow at the station, Appa!" rồi "It's the same line. I wrote last spring again."
+- Dòng 22–24: "See you tomorrow at the station, Appa!" → "It's the same line. I wrote last spring again."
 - Dòng 40: "tomorrow has no place. That's the old mistake again."
-- Dòng 45 và 49: "If he stands on the wrong one, it's the back door again." / "he'd stand there and wait again."
+- Dòng 45 và 49: "it's the back door again" / "he'd stand there and wait again."
 
-Không có chỗ nào hai bức tranh khác nhau. Dòng 8 ("Write the place and the time on a card") đã đặt sẵn yêu cầu trước khi chuyện cũ được kể, và chuyện cũ khớp với nó.
+Không chỗ nào là hai bức tranh khác nhau. Dòng 8 (bố nhờ viết "the place and the time") đã đặt yêu cầu trước khi chuyện cũ được kể, và dòng 16 giải thích nó.
 
-- **Ai phải làm:** Minjun. Anh là người gửi câu thiếu cửa và để bố đứng hai tiếng dưới mưa (dòng 16–18). Vững.
-- **Ai nhờ:** bố, dòng 8 và dòng 18. Vững.
-- **Lý do còn đứng không, khi tính ai làm được, lúc nào, ở đâu: gần đứng, trừ một chỗ.**
-  - Narron có xe và rảnh (dòng 29), nhưng Minjun từ chối vì "I'm the one who finds him" và bố muốn tự mua vé (dòng 30). Lý do này nghe được.
-  - "Sao không gửi thẻ sáng mai?" đã có đáp án ở dòng 6: Minjun muốn bố đọc chậm, một mình, trong mười hai giờ bay. Đáp án này tốt.
-  - Nhưng cũng dòng 6 nói điện thoại **tắt** khi bố lên máy bay. Dòng 72 lại nói bố "reads the card on the plane". Điện thoại tắt thì không đọc được. Nếu bố không đọc được trên máy bay, thẻ gửi tối nay hay sáng mai khi hạ cánh đều như nhau, và lý do "phải gửi ngay" mất chỗ đứng. Đây là lỗi 1.
+- **Ai phải làm:** Minjun, người gửi câu thiếu cửa và để bố đứng hai tiếng dưới mưa (dòng 16–18). Vững.
+- **Ai nhờ:** bố, dòng 8 và 18. Vững.
+- **Lý do còn đứng không: đứng.**
+  - Sao không gửi sáng mai? Dòng 6: Minjun muốn bố đọc chậm, một mình, trong mười hai giờ bay; điện thoại vào chế độ máy bay thì thẻ đã lưu trong máy (dòng 72 khớp: "saved in his phone, so he reads it in the air"). Nghe được.
+  - Sao không để Narron lái xe đón? Dòng 30: Minjun là người lạc bố lần trước, nay là người tìm bố, và bố muốn tự mua vé. Nghe được.
+  - Sao không gọi? Dòng 55: bố không gọi. Nghe được.
 
 ## Lộ trình
 
-Bố đi một đường: cổng Busan, máy bay, sân bay bên Mỹ với máy bán vé, tàu, platform two. Minjun đi một đường: bàn bếp, tường lịch, mua hoa, ga, platform two.
+Bố đi một đường: cổng Busan → máy bay → sân bay bên Mỹ, máy bán vé → tàu → platform two. Minjun: bàn bếp → tường lịch → mua hoa → ga → platform two.
 
 | Chỗ | Việc của nó | Dòng |
 |---|---|---|
 | Bàn bếp nhà Minjun | nơi hai người nói chuyện | 3 |
 | Tường lịch | Minjun chỉ ô "tomorrow" (có câu "Come, look" báo việc đổi chỗ) | 36–40, 104–105 |
 | Cổng sân bay Busan | bố đang ngồi, sắp lên máy bay | 6, 51, 96 |
-| Sân bay bên Mỹ, máy bán vé | bố hạ cánh và mua vé | 26–34, 63 |
+| Sân bay bên Mỹ, máy bán vé | bố hạ cánh, mua vé | 26–34, 63 |
 | Ga của Minjun, platform four | chỗ Minjun đoán, hoá ra sai | 42–47 |
-| Ga của Minjun, platform two | chỗ gặp đúng | 47–68, 90, 107, 114 |
+| Ga của Minjun, platform two | chỗ gặp đúng | 47–68, 90, 114 |
 | Ga cũ ở Busan, cửa trước và cửa sau | chuyện cũ | 16, 45, 68 |
 
-Platform four và platform two có việc khác nhau (đoán sai, đúng), không chỗ nào mang hai việc không thể cùng đúng. Quan hệ giữa chuyện cũ và chỗ mới được nói ra ở dòng 68: "Platform two is inside. No front door, no back door." Chữ "airport" ở dòng 6 là "the airport in Busan", còn dòng 27 "when he lands" đã đủ để người nghe hiểu là sân bay bên này. Không phải lỗi.
+Không chỗ nào mang hai việc không thể cùng đúng. Platform four và platform two có việc khác nhau (đoán sai / đúng). "The airport in Busan" (dòng 6) và "the airport here" (dòng 28) được nói rõ. Quan hệ giữa chuyện cửa cũ và chỗ mới được nói đúng một câu, dòng 68: "Platform two is inside. No front door, no back door." Cái bảng ở dòng 90 có quan hệ nghe được: "over the platform... I'll be under it". Lộ trình không phải lỗi, trừ một lỗ ở chuyện chọn chuyến tàu (lỗi 1).
 
-Một cue chưa rõ nằm ở dòng 90 ("board"), tính ở lỗi 6.
+## Danh sách lỗi (5 lỗi). Đầy đủ: sửa hết là tới 8.
 
-## Danh sách lỗi (6 lỗi). Đầy đủ: sửa hết là tới 8.
+### A. Làm lỏng logic (sửa trước)
 
-### A. Phá câu chuyện (sửa trước)
+**1. Dòng 34 và 63: ai chọn chuyến 10:40?** Dòng 30 và 34: bố mua vé ở máy sáng mai, khớp hình với màn hình, "like a game". Nhưng dòng 42, 63, 86 coi 10:40 là chuyến của bố, kể cả "if he misses his train... the next one, twenty minutes later". Người nghe một lần sẽ hỏi: nếu bố tự bấm ở máy, sao chắc là chuyến 10:40? Cần một câu cho biết hình Minjun gửi đã chỉ đúng chuyến đó.
 
-**1. Điện thoại tắt trên máy bay, nhưng bố đọc thẻ trên máy bay.** Các dòng 6, 72, 93, 102 đều dùng "phone goes off / comes on / is off". Dòng 72 Narron hỏi "When does his phone come on again?", và câu trả lời "When the plane lands" tự nó nói điện thoại không dùng được trên máy bay, rồi cùng lượt đó nói "He reads the card on the plane". Hai vế không cùng đúng.
+- Dòng 34 Minjun: "The picture. My town's name is on the screen, and the ten forty train is the one he touches. He matches the picture to the machine, like a game. He called it his homework."
 
-Cách sửa gọn nhất là để điện thoại ở chế độ máy bay: thẻ đã lưu trong máy, bố đọc được, nhưng Minjun không nhắn được nữa. Lý do "phải gửi ngay" đứng vững, và dòng 93, 96–98 vẫn chạy.
-
-- Dòng 6 Minjun: "My father is at the airport in Busan now. His phone goes to airplane mode when he gets on the plane. That's in one hour. Then he has twelve hours in the air, and I want the card saved in his phone before that. I want him to read it slowly, by himself. The message has to go now."
-- Dòng 71–72, thay bằng:
-  - Narron: "Then the card has to be easy for a man who sends one thumb. Can he read it up there?"
-  - Minjun: "Yes. It's saved in his phone, so he reads it in the air, and again when he lands, and again on the train."
-- Dòng 93 Narron: "Okay, the card is ready. Send a picture of it, before the phone goes to airplane mode."
-- Dòng 102 Minjun: "Now his phone is in airplane mode. He's getting on the plane. My hands are warm again."
-
-Dòng 86 ("I send him one line" sau khi hạ cánh) và dòng 98–100 vẫn đúng, vì lúc đó điện thoại đã có tín hiệu.
+Dòng 42, 63, 64–66 giữ nguyên.
 
 ### B. Chỉ làm cứng lời, nhưng người nghe sẽ vấp
 
-**2. Dòng 45, "I think we check."** Narron lặp "I think" của Minjun ngay dòng trước. Người ta nói "Let's check", không nói "I think we check".
+**2. Dòng 76, "Tomorrow I make it for him."** Dòng 74 vừa nói "I'm making his soup" và dòng 61 vừa dạy kế hoạch ngày mai dùng am/is/are + -ing. Dòng 76 lại nói "I make" cho ngày mai, người học nghe thành cách nói đúng. Thay bằng:
 
-- Dòng 45 Narron: "Let's check. If he stands on the wrong one, it's the back door again."
+- Dòng 76 Minjun: "Every winter he made me this soup, with tofu and a little red pepper. Tomorrow I'm making it for him."
 
-**3. Dòng 48, "So your plan was wrong, and now it's right."** Minjun chưa gửi gì, nên chưa có "plan sai" nào cả, và câu nghe như trách. Người bạn sẽ nói chuyện vừa xảy ra.
+**3. Dòng 74, giờ không ở cuối câu.** Dòng 61 bảo "Say the time at the end of the line". Dòng 74 là "We're having dinner at six, at my home." Mọi câu khác trong tập (26, 82, 120, 123) đều để giờ ở cuối. Thay bằng:
 
-- Dòng 48 Narron: "Good thing we checked."
+- Dòng 74 Minjun: "We walk to my car and go home. We're having dinner at my home at six. I'm making his soup."
 
-Dòng 49 giữ nguyên.
+**4. Dòng 107–108, tấm thẻ thứ hai không có việc.** "One more card on platform two, so he sees the number and my face together." Người nghe không đặt được thẻ này ghi gì, vì bảng platform đã có số (dòng 90), và "He'll keep that card" ở dòng 108 không rõ là thẻ nào, thẻ trong điện thoại hay thẻ trên sân ga. Đây là lúc cảm xúc lên cao, nên lời phải đặt được ngay. Thay bằng một tấm thẻ duy nhất, giữ nguyên dòng 109:
 
-**4. Dòng 13, Narron nói về Minjun ở ngôi thứ ba rồi hỏi thẳng Minjun.** "Minjun has lived here eight years... Why did it take so long?" Câu bắt đầu nói với thính giả rồi quay sang hỏi Minjun giữa chừng, nên "so long" không rõ là ai.
+- Dòng 107 Minjun: "It's in his phone now. Will he keep it?"
+- Dòng 108 Narron: "Fathers keep cards."
 
-- Dòng 13 Narron: "Okay. English. You've lived here eight years, and this is his first time. Why did it take so long?"
+**5. Dòng 112, "sorry for the station".** Giờ có hai ga trong chuyện (ga Busan ngày xưa và ga của Minjun), và Minjun đang nói ở platform two. "The station" có thể nghe là ga hôm nay. Thay bằng:
 
-Dòng 14 giữ nguyên.
+- Dòng 112 Minjun: "I'm taking his bag first. Then I'm saying sorry for last spring."
 
-**5. Dòng 101, "That's how he says he's fine."** Dòng 20 đã cho người nghe "I'm fine. Eat well." là cách bố giấu cảm xúc. Nhưng "Wear a coat tomorrow" là chăm sóc, không phải "I'm fine". Ở đỉnh cảm xúc, người nghe nên đặt được câu này ngay.
-
-- Dòng 101 Narron: "Same as 'Eat well.'"
-
-**6. Dòng 90, "the board" chưa ai nói.** Đây là lần đầu có cái bảng, và người nghe không biết là bảng ở đâu, của chỗ nào.
-
-- Dòng 90 Minjun: "Then I stay on platform two. The board over the platform says the time, and I'll be under it. He can read a board. He studied."
+Dòng 113–114 giữ nguyên.
 
 ## Bài học
 
-Điều người nghe mang về sau một lần nghe: dùng am/is/are + -ing cho kế hoạch đã sắp xếp cho ngày mai, và đặt giờ ở cuối câu. Dòng 61 nằm trong cảnh: "I'm meeting you on platform two at ten forty", "My father is buying his own ticket tomorrow morning", "I'm cleaning his room at nine" đều có giờ ở cuối. Câu "They're plans, not guesses" không cấm một câu nào mà tập đã dùng đúng, và dòng 63 nay là kế hoạch thật của bố. Dòng 81–82 và 91–92 cho đúng thế một người hỏi người kia "What are you doing tomorrow morning?" và đáp lại bằng kế hoạch của cảnh. Dòng 124 mời người nghe nói về ngày mai của chính họ. Bài học tới tai người nghe, không cần giảng thêm.
+Điều người nghe mang về sau một lần nghe: dùng am/is/are + -ing cho kế hoạch đã sắp xếp của ngày mai, giờ ở cuối câu; câu hỏi là "What are you doing tomorrow morning?" và trả lời bằng kế hoạch. Quy tắc ở dòng 61 nằm trong cảnh, không cấm câu nào đã dùng đúng (trừ dòng 74 và 76, lỗi 2–3). Dòng 63 là kế hoạch thật của bố, dòng 81–82 là một người hỏi người kia "What are you doing tomorrow morning?" và đáp bằng kế hoạch của cảnh, dòng 91–92 và 122–123 lặp lại đúng thế đó, dòng 124 mời người nghe nói kế hoạch của họ. Bài học tới tai người nghe, không cần giảng thêm. Dòng 86 và 90 dùng thì hiện tại cho tình huống "nếu", đây là nói tự nhiên, không phải lỗi.
 
 ## Những dòng đang làm việc, đừng cắt
 
 - **Dòng 23–24** ("Which station? Which door?" → "It's the same line."). Người nghe tự thấy lỗi, không ai giảng. Dòng 40 và 45 dựa vào nó.
-- **Dòng 40–41** ("tomorrow has no place" → "Then it's not the old mistake yet."). Mở đường cho việc tra lại, giữ cho đoạn sau có nhịp.
+- **Dòng 28** ("the airport here is far from my town"). Chặn việc nghe nhầm "airport" là sân bay Busan ở dòng 6.
+- **Dòng 40–41** ("tomorrow has no place" → "Then it's not the old mistake yet."). Mở đường cho việc tra lại.
 - **Dòng 55** ("He won't call."). Chặn câu người nghe nghĩ ngay, "sao không bảo bố gọi", và gắn với dòng 18.
-- **Dòng 57** ("The two is the biggest."). Cho người nghe hình ảnh cụ thể của tấm thẻ.
+- **Dòng 57** ("The two is the biggest."). Hình cụ thể của tấm thẻ.
 - **Dòng 68** ("No front door, no back door."). Câu duy nhất cho biết quan hệ giữa chuyện cửa cũ và platform bây giờ. Cắt thì người nghe phải đoán.
-- **Dòng 85–86** (lỡ tàu → tàu sau, kiểm tra lại, gửi một dòng). Có sự thật mới (tàu sau là chuyến khác nên platform có thể đổi). Dòng 89–90 lặp lại "đứng yên chờ" nhưng thêm "He can read a board. He studied.", nên cũng giữ.
-- **Dòng 98–101** (bố viết "ready", rồi "Wear a coat tomorrow"). Đỉnh cảm xúc, và nó có chỗ đặt vì dòng 20 đã có "Eat well".
-- **Dòng 114** ("I'm saying it on platform two, not on a phone."). Trả lời đúng dòng 16, lúc Minjun chỉ gửi một dòng qua điện thoại.
+- **Dòng 85–86** (lỡ tàu → tàu sau, tra lại, gửi một dòng). Có sự thật mới: tàu sau là chuyến khác nên platform có thể đổi. Dòng 89–90 lặp ý "đứng yên chờ" nhưng thêm "board over the platform... under it" và "He can read a board", nên cũng giữ.
+- **Dòng 98–101** (bố viết "ready", rồi "Wear a coat tomorrow", rồi "Same as 'Eat well.'"). Đỉnh cảm xúc, người nghe đặt được vì dòng 20 đã có "Eat well".
+- **Dòng 114** ("I'm saying it on platform two, not on a phone."). Trả lời đúng dòng 16, khi Minjun chỉ gửi một dòng qua điện thoại.
 
 ## So với review cũ
 
-Review cũ nói về một bản trước. So với kịch bản hiện tại:
+Review cũ có 6 lỗi, và các dòng nó trích (như "I think we check", "So your plan was wrong", điện thoại tắt mà vẫn đọc trên máy bay) không còn trong kịch bản này.
 
-**Không còn gây ra nữa:** "eight years" không đặt được (dòng 13 nay có lời nói rõ); "last month's train" do Narron nhắc trước (dòng 43 nay chỉ hỏi platform four); câu hỏi sai thì ở dòng 111 (nay là "what are you doing first?" với "gets off the train"); "The time is late, and I wait" (dòng 86 nay gọn); dòng 63 đoán thủ tục hải quan (nay là việc bố đã sắp); "I wrote one more card" (dòng 107 nay là kế hoạch); "the airport" hai nghĩa (dòng 27–28 nay đã rõ nhờ "when he lands"); "Then... dinner at six" (dòng 74 nay không nối sai).
+**Không còn gây ra nữa:**
+- Lỗi 1 cũ (điện thoại tắt, bố vẫn đọc thẻ trên máy bay): dòng 6 và 72 nay nói thẻ đã lưu trong máy và điện thoại ở chế độ máy bay, hai vế cùng đúng.
+- Dòng 45 ("Let's check"), 48 ("Good thing we checked"), 13 ("You've lived here eight years"), 101 ("Same as 'Eat well.'"), 90 (cái bảng nay có "over the platform... under it"): đều đã sửa, không còn gây vấp.
 
-**Vẫn còn, ở dạng khác:** lý do "phải gửi ngay". Review cũ chỉ ra rằng "I can't tell him anything" sai theo dòng 72; bản hiện tại đã bỏ câu đó và thay bằng "đọc chậm trên máy bay". Nhưng đúng chỗ dòng 72 mà review cũ đề nghị ("He reads the card on the plane, and again on the train") lại mở ra lỗi mới: điện thoại tắt thì không đọc trên máy bay được (lỗi 1). Lỗi này là bản sửa tự mở ra.
-
-**Bản sửa tự mở ra khác:** không có. Các dòng 45, 48, 13, 101, 90 là lỗi lời thoại, không do review cũ gây ra.
+**Bản sửa tự mở ra:** không có lỗi nào của review cũ bị mở lại. Các lỗi 1–5 ở trên là lỗi mới tôi nghe được trong bản này; lỗi 4 (tấm thẻ thứ hai) là chỗ bản sửa cũ để lại một câu chưa có việc.

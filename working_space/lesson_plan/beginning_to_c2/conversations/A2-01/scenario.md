@@ -17,7 +17,7 @@ Lời thu: `working_space/dialogue/episodes/A2-01.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn bếp trong nhà Minjun, tối thứ Năm, sau bảy giờ. Không nêu số nhà, tên đường |
 | Mở | `[clear]` câu đầu: `You say, "Let's meet tomorrow," and nobody knows where. Today you can say your plan for tomorrow, the way Minjun tells his father.` Rồi chào kênh, rồi Minjun là ai, chỗ, lúc, việc. Khoảng nửa phút |
 
-Lời thoại 1.977 từ, khoảng 12,4 phút, trong khoảng 12–15 phút.
+Lời thoại 1.966 từ, khoảng 12,3 phút, trong khoảng 12–15 phút.
 
 `[clear]` đúng 3 lần: câu mở; lần dừng khẳng định; lần dừng câu hỏi. Lời kết với khán giả không dùng `[clear]`.
 
@@ -35,7 +35,7 @@ Minjun viết thẻ đầu tiên: «See you tomorrow at the station, Appa!», đ
 
 Thẻ: chữ Appa ở đầu, ba dòng (chuyến bay, vé, sân ga), số viết to vì chữ xấu và mắt bố sẽ mệt trên tàu. Narron khuyên thêm «Call me if you're lost»; Minjun từ chối vì bố không gọi, bố chờ. Vì vậy sân ga phải đúng.
 
-Kết, được chứng kiến: Minjun gửi ảnh thẻ. Bố gõ lâu rồi trả lời bằng tiếng Anh: «OK. Platform two. Ten forty. I am ready.» Rồi thêm một tin: «Wear a coat tomorrow. It is cold.» Điện thoại bố sang chế độ máy bay. Minjun viết vào ô ngày mai trên lịch giấy dưới chữ Appa: 7:15 flight, 10:40 platform 2, 6 dinner. Sáng mai anh giơ thêm một tấm thẻ trên platform two. Minjun sẽ xin lỗi chuyện ga ngay tại sân ga, không qua điện thoại.
+Kết, được chứng kiến: Minjun gửi ảnh thẻ. Bố gõ lâu rồi trả lời bằng tiếng Anh: «OK. Platform two. Ten forty. I am ready.» Rồi thêm một tin: «Wear a coat tomorrow. It is cold.» Điện thoại bố sang chế độ máy bay. Minjun viết vào ô ngày mai trên lịch giấy dưới chữ Appa: 7:15 flight, 10:40 platform 2, 6 dinner. Thẻ nằm trong điện thoại bố. Minjun sẽ xin lỗi chuyện ga ngay tại sân ga, không qua điện thoại.
 
 ## Vật neo
 
@@ -43,7 +43,7 @@ Lịch giấy trên tường, ô ngày mai chỉ có chữ Appa. Tấm thẻ tr�
 
 - Lịch, lần đầu: ô trống, thiếu giờ và nơi. Thẻ, lần đầu: bố xin một tấm thẻ.
 - Giữa: thẻ thành công cụ, nhận số sân ga đúng, và số to.
-- Cuối: bố đọc và trả lời bằng tiếng Anh; ô lịch ghi ba dòng bằng bút; thẻ in thứ hai Minjun giữ lên ở ga.
+- Cuối: bố đọc và trả lời bằng tiếng Anh; ô lịch ghi ba dòng bằng bút; thẻ nằm lại trong điện thoại bố.
 
 ## Gloss, trong nhịp, không dừng
 
