@@ -13,17 +13,17 @@ Lời thu: `working_space/dialogue/episodes/A2-01.txt` — chỉ câu nói. ID, 
 | Bậc | A2 |
 | Trục | Hiện tại tiếp diễn cho tương lai: am/is/are + V-ing + mốc giờ |
 | Ba từ | flight, ticket, platform (chưa khóa) |
-| Hướng | Khách xin lời khuyên: Minjun nhờ Narron soát tấm thẻ kế hoạch trước khi điện thoại của bố tắt lúc lên máy bay. Narron đề nghị lái xe đón, Minjun từ chối |
+| Hướng | Khách xin lời khuyên: Minjun nhờ Narron soát tấm thẻ kế hoạch trước khi điện thoại của bố chuyển sang chế độ máy bay lúc lên máy bay. Narron đề nghị lái xe đón, Minjun từ chối |
 | Chỗ ngồi | Bàn bếp trong nhà Minjun, tối thứ Năm, sau bảy giờ. Không nêu số nhà, tên đường |
 | Mở | `[clear]` câu đầu: `You say, "Let's meet tomorrow," and nobody knows where. Today you can say your plan for tomorrow, the way Minjun tells his father.` Rồi chào kênh, rồi Minjun là ai, chỗ, lúc, việc. Khoảng nửa phút |
 
-Lời thoại 1.975 từ, khoảng 12,3 phút, trong khoảng 12–15 phút.
+Lời thoại 1.977 từ, khoảng 12,4 phút, trong khoảng 12–15 phút.
 
 `[clear]` đúng 3 lần: câu mở; lần dừng khẳng định; lần dừng câu hỏi. Lời kết với khán giả không dùng `[clear]`.
 
 ## Chuyện
 
-Bố Minjun, từ Busan, sang Mỹ lần đầu vào sáng mai (máy bay hạ cánh 7:15) sau tám năm nói «sang năm». Tối nay ông đang ở sân bay Busan. Điện thoại của ông tắt trong một giờ, lúc lên máy bay, rồi ông có mười hai tiếng trên trời. Minjun muốn thẻ nằm trong máy ông trước đó để ông đọc chậm một mình; điện thoại bật lại lúc hạ cánh. Ông xin Minjun một tấm thẻ viết bằng tiếng Anh, ghi nơi và giờ, từ tuần trước. Ông học tiếng Anh ba tháng để đọc nó. Minjun viết mỗi đêm, sáu tấm bỏ thùng rác, tấm nào cũng thấy sai mà không biết sai ở đâu; tối nay anh mới gọi Narron.
+Bố Minjun, từ Busan, sang Mỹ lần đầu vào sáng mai (máy bay hạ cánh 7:15) sau tám năm nói «sang năm». Tối nay ông đang ở sân bay Busan. Trong một giờ nữa điện thoại của ông sang chế độ máy bay, lúc lên máy bay, rồi ông có mười hai tiếng trên trời. Minjun muốn thẻ được lưu sẵn trong máy ông trước đó để ông đọc chậm một mình trên máy bay; Minjun thì không nhắn thêm được nữa. Ông xin Minjun một tấm thẻ viết bằng tiếng Anh, ghi nơi và giờ, từ tuần trước. Ông học tiếng Anh ba tháng để đọc nó. Minjun viết mỗi đêm, sáu tấm bỏ thùng rác, tấm nào cũng thấy sai mà không biết sai ở đâu; tối nay anh mới gọi Narron.
 
 Chuyện cũ, còn đau đến tối nay: mùa xuân trước, Minjun về Busan một tuần và nhắn bố «I'll meet you at the station». Ga có hai cửa. Minjun đợi cửa trước, bố đợi cửa sau, hai tiếng dưới mưa, trong chiếc áo khoác đẹp. Ông không gọi vì ông không thích gọi. Ông chỉ nói «It's fine. Next time, tell me the place and the time.» Từ đó mỗi cuộc gọi kết bằng «I'm fine. Eat well.» Ông chưa nói là ông giận.
 
@@ -35,7 +35,7 @@ Minjun viết thẻ đầu tiên: «See you tomorrow at the station, Appa!», đ
 
 Thẻ: chữ Appa ở đầu, ba dòng (chuyến bay, vé, sân ga), số viết to vì chữ xấu và mắt bố sẽ mệt trên tàu. Narron khuyên thêm «Call me if you're lost»; Minjun từ chối vì bố không gọi, bố chờ. Vì vậy sân ga phải đúng.
 
-Kết, được chứng kiến: Minjun gửi ảnh thẻ. Bố gõ lâu rồi trả lời bằng tiếng Anh: «OK. Platform two. Ten forty. I am ready.» Rồi thêm một tin: «Wear a coat tomorrow. It is cold.» Điện thoại bố tắt. Minjun viết vào ô ngày mai trên lịch giấy dưới chữ Appa: 7:15 flight, 10:40 platform 2, 6 dinner. Sáng mai anh giơ thêm một tấm thẻ trên platform two. Minjun sẽ xin lỗi chuyện ga ngay tại sân ga, không qua điện thoại.
+Kết, được chứng kiến: Minjun gửi ảnh thẻ. Bố gõ lâu rồi trả lời bằng tiếng Anh: «OK. Platform two. Ten forty. I am ready.» Rồi thêm một tin: «Wear a coat tomorrow. It is cold.» Điện thoại bố sang chế độ máy bay. Minjun viết vào ô ngày mai trên lịch giấy dưới chữ Appa: 7:15 flight, 10:40 platform 2, 6 dinner. Sáng mai anh giơ thêm một tấm thẻ trên platform two. Minjun sẽ xin lỗi chuyện ga ngay tại sân ga, không qua điện thoại.
 
 ## Vật neo
 
@@ -78,7 +78,7 @@ Lời giải:
 
 Câu `[clear]`: `Hey, Listener. "What are you doing tomorrow morning?" Say are before you.`
 
-Quay lại: `Okay, the card is ready. Send a picture of it, before the phone goes off.`
+Quay lại: `Okay, the card is ready. Send a picture of it, before the phone goes to airplane mode.`
 
 ## Khép
 
