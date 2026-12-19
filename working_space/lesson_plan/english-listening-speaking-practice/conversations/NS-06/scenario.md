@@ -15,11 +15,11 @@ Lời thu: `working_space/dialogue/episodes/NS-06.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Phòng học nhỏ có cửa ở thư viện công cộng, sáng thứ Bảy. Ren đặt phòng một giờ để nói thành tiếng. Trên bàn: đồng hồ hẹn giờ nhà bếp của Ren (dùng để luộc trứng) và điện thoại có báo cáo cùng bản ghi của thứ Bảy trước. Không số nhà, không tên đường, không tên chỗ làm. Chữ `table` trong thoại chỉ bảng số của báo cáo. Cái bàn là `desk` |
 | Mở | Câu đầu là việc người nghe làm được hôm nay: nói báo cáo tìm thấy gì và con số không cho thấy gì, như Ren làm trước bài thi thứ Hai. Rồi chào kênh. Narron nói Ren sống gần, sáng thứ Bảy, phòng học ở thư viện, một giờ, thứ Hai chín giờ máy tính hỏi một câu và có 45 giây, việc ở bếp khách sạn, đồng hồ và điện thoại. Ren chào, nói đồng hồ là của bếp nhà, dùng cho trứng. Khoảng một phút |
 
-Lời thoại 1961 từ. Ở 160 từ một phút, khoảng 12,3 phút. Trong cửa sổ thường 12–15 phút.
+Lời thoại 2002 từ. Ở 160 từ một phút, khoảng 12,5 phút. Trong cửa sổ thường 12–15 phút.
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: đồng hồ trứng, con gái đếm 45 trên đồng hồ bếp, "tôi là thợ bánh ở thư viện", Mika "đọc con số khá". Câu đùa không vào lời giải, không thay lần dừng.
 
-Bài không khóa từ. Không gloss `you know`. Chỉ có hai gloss ngắn trong nhịp: `shadowing` (lấy đúng lời báo cáo: nói câu ngay sau khi nghe) do Ren nói, và `improved / significantly` do Narron nói (`enough to count, not just luck`). `Exhausting` Ren tự gloss (`very tiring`). `Complexity` Ren gloss bằng câu có hai phần.
+Bài không khóa từ. Không gloss `you know`. Chỉ có ba gloss ngắn trong nhịp: `shadowing` (lấy đúng lời báo cáo: nói câu ngay sau khi nghe) do Ren nói, `improved / significantly` do Narron nói (`enough to count, not just luck`), và `accuracy` do Narron nói (`how few mistakes`, để nối với `mistakes` ở các lượt sau). `Exhausting` Ren tự gloss (`very tiring`). `Complexity` Ren gloss bằng câu có hai phần.
 
 Narron gọi người nghe là Listener ở đầu mỗi lần dừng.
 
@@ -51,15 +51,15 @@ Sau lần dừng hai, báo cáo nói câu trung bình bảy, tám từ, cùng lo
 
 Anh nói: cả hai nhóm khá lên, vậy shadowing có tác dụng. Narron hỏi có nhóm nào không tập không. Không. Chỉ hai nhóm, cả hai tập, và cùng năm câu hỏi ở đầu và cuối. Anh nói thêm: báo cáo từ 2013, sinh viên trong lớp, còn anh là thợ bánh trong thư viện. Narron nói đó là điều đáng nói: một báo cáo, và những người đó không phải anh. Đó là lần dừng ba.
 
-Anh lo nếu nói ngay thì mắc lỗi. Narron: lỗi trên mỗi câu trong báo cáo không đổi, nói nhiều hơn không làm mỗi câu tệ hơn, và shadowing không làm mỗi câu tốt hơn. Anh nói: mắc lỗi và đi tiếp.
+Anh lo nếu nói ngay thì mắc lỗi. Narron: báo cáo không thử thứ Hai; trong báo cáo sinh viên nói nhiều hơn và lỗi trên mỗi câu không đổi, nên có thể nói trước ít tốn. Anh nói: mắc lỗi và đi tiếp, anh không biết khách sạn muốn gì, nhưng câu ngắn có điểm dừng hơn câu lớn không có.
 
-Kết: Narron đóng vai màn hình lần nữa, Ren nói sáu câu ngắn về tiệm bánh và bắt đầu câu thứ bảy. Bíp lại rơi trên because. Narron đếm: im một lần, ngắn. Ren: Thứ Bảy tuần trước tiếng bíp bắt tôi đang đợi. Hôm nay nó bắt tôi đang nói. Anh nghe lại bản ghi cũ ("bad Saturday, finished") và giữ bản mới cạnh nó. Mika trả lời: good. Talk first, and keep talking.
+Kết: Narron đóng vai màn hình lần nữa, với câu hỏi mới như thứ Hai (What do you do on a day off?). Ren nói bốn câu ngắn về ngày nghỉ và bắt đầu câu thứ năm. Bíp lại rơi trên because. Narron đếm: im một lần, ngắn. Ren: Thứ Bảy tuần trước tiếng bíp bắt tôi đang đợi. Hôm nay nó bắt tôi đang nói. Anh nghe lại bản ghi cũ ("bad Saturday, finished") và giữ bản mới cạnh nó. Mika trả lời: good. Talk first, and keep talking.
 
 Vật neo: đồng hồ trứng (đặt vấn đề: 45 giây; công cụ: chạy thử; kết quả: reo khi anh đang nói) và điện thoại (bản ghi thứ Bảy trước; báo cáo; tin của Mika; bản ghi mới cạnh bản cũ).
 
 ## Gloss
 
-Không có từ mới. Hai gloss ngắn trong nhịp (xem trên). Không lấy nghĩa Cambridge của `fluency` B2 làm nội dung dạy. Fluency trong tập là hai số của báo cáo, do Ren nói trong chuyện và Narron gọi tên ở lần dừng một.
+Không có từ mới. Ba gloss ngắn trong nhịp (xem trên). Không lấy nghĩa Cambridge của `fluency` B2 làm nội dung dạy. Fluency trong tập là hai số của báo cáo, do Ren nói trong chuyện và Narron gọi tên ở lần dừng một.
 
 ## Ba chỗ Ren nói vì chuyện cần
 
@@ -109,27 +109,27 @@ Lần ba, sau câu của Ren về báo cáo năm 2013. Narron nói không có nh
 
 ## Khép
 
-Narron đóng vai màn hình lần hai. Bíp rơi trên because như tuần trước, nhưng anh đang nói. Ren nghe bản cũ rồi giữ bản mới cạnh nó. Mika trả lời. Narron chào để khép chuyện: `I'm glad, Ren. Did Mika answer your message?`
+Narron đóng vai màn hình lần hai, câu hỏi mới. Bíp rơi trên because như tuần trước, nhưng anh đang nói. Ren nghe bản cũ rồi giữ bản mới cạnh nó. Mika trả lời. Narron chào để khép chuyện: `I'm glad, Ren. Did Mika answer your message?`
 
-Shadow: Narron mời Ren và người nghe nói cùng, rồi nói ba câu. Ren nói theo cả ba trong một lượt.
+Shadow: Trước đó Narron hỏi Ren viết gì cho Mika tối nay; Ren nói: cả hai nhóm khá lên trong cùng 45 giây, `It may help. I don't know how much.` Rồi Narron mời Ren và người nghe nói cùng, rồi nói ba câu. Ren nói theo cả ba trong một lượt, thêm câu `It may help. I don't know how much.`
 
 `In the same 45 seconds, both groups said more.`
 
 `The table does not show longer sentences.`
 
-`Both groups practiced. No group did nothing.`
+`Both groups practiced. There was no group that did nothing.`
 
 Sau đó Narron mời người nghe một việc của chính họ:
 
 `Listener, say one line about something you want to try. What do you know about it, and what don't you know yet? Say it if you want.`
 
-Rồi bốn ý lời kết, mỗi ý một hoặc hai câu, câu động lực đúng một câu.
+Rồi bốn ý lời kết (câu động lực: `Saying what you know, and saying "it may help, I don't know how much," is good English.`), mỗi ý một hoặc hai câu, câu động lực đúng một câu.
 
 ## Để ngoài
 
 Nói rõ vì không có mốc trong đời này, hoặc vì nói ra sẽ trộn các hàng NS-02, NS-03, NS-04, NS-05.
 
-Không dạy các bước nhại, không dạy độ trễ. Nhóm kia "nghe cả câu, đợi một chút, nói lại", không nói số giây. Không đặt 15–20 phút mỗi buổi, mỗi tuần một buổi thành liều khuyên. Mười phút mỗi đêm là việc riêng của Ren, không phải khuyên. Không nói mười lần, đoạn 30 giây, 5–10 phút mỗi đoạn. Không nói thước phát âm của review (comprehensibility, intelligibility, accentedness, prosody, segmental).
+Không dạy các bước nhại, không dạy độ trễ. Nhóm kia "nghe cả câu, dừng một giây, nói lại", không nói số giây. Không đặt 15–20 phút mỗi buổi, mỗi tuần một buổi thành liều khuyên. Mười phút mỗi đêm là việc riêng của Ren, không phải khuyên. Không nói mười lần, đoạn 30 giây, 5–10 phút mỗi đoạn. Không nói thước phát âm của review (comprehensibility, intelligibility, accentedness, prosody, segmental).
 
 Không nói accuracy là lợi ích. Không nói MA, MI, MI của nhóm O giảm, nền accuracy cao hơn của nhóm O. Không nói Words/AS, Cl/AS, SR, PT như viết tắt. Không gán F=11.72 hay F=6.27 cho tốc độ hay thời gian có phát âm. Không nói p=8.89. Không nói η². Chỉ nói p nhỏ dưới .05, p=.58 và p=.57.
 
