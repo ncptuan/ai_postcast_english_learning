@@ -15,7 +15,7 @@ Speaker key trong thoại: **Ada**. Key đã được thêm vào `working_space/
 | Giọng thu | Chưa chọn. Nếu nhà cung cấp giọng không có giọng nữ Nigeria, chọn giọng nữ tiếng Anh châu Phi gần nhất, hoặc giọng nữ nói chậm, rõ, ấm, không gắt. Ghi vào đây giọng đã chọn và lý do. Không giả accent bằng cách viết sai chính tả trong lời thoại |
 | Độ tuổi | 41. Không nói tuổi trong tập |
 | Tốc độ | Chậm, rõ, vì cô là giáo viên. Nhanh hơn chút khi kể Tom nói "fine". Chậm lại khi kể tấm ảnh năm ngoái và khi nói xin lỗi Tom |
-| Quan hệ | She teaches the fourth class at the school near my house. |
+| Quan hệ | She teaches fourth grade at the school near my house. |
 
 Cô có thói quen ghi mọi việc vào sổ rồi chờ. Cô thoải mái thừa nhận điều đó. Quan điểm của cô khác Narron: Narron nói cứ cho Tom đứng hàng sau như cậu xin, 
 

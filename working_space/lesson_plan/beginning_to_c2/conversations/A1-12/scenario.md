@@ -39,7 +39,7 @@ Bốn giờ rưỡi mỗi ngày Tom và Anna chờ mẹ ở phòng bên cạnh, 
 
 Narron hỏi nếu Tom nói "fine" thì sao. Ada nói cô chờ và nói lại bằng lời khác, và nếu Tom từ chối chỗ giữa cô không ép, mà hỏi cậu muốn chỗ nào ở hàng trước. Narron khuyên bắt đầu từ tấm biển, vì tấm biển mới là chuyện của Tom, nếu bắt đầu từ hàng trước thì Tom nghe lại chữ "front". Ada nhận lời.
 
-Tom vào. Ada nói với Tom, Narron hỏi Tom nói gì, Ada kể lại. Tom nói "It's fine", rồi "The back is better. At the back, nobody sees me." Ada: cô biết, năm ngoái tấm biển che em, cô xin lỗi, tấm biển mới là của em. Tom đứng ở vạch của mình, cầm tấm biển nhỏ. Mặt cậu ở trên tấm biển. Tom nói: "I am taller than the sign." Anna đứng ở cửa, ngay sau Tom, đầu cao hơn đầu Tom. Anna nói: "Tomorrow I'm at the back, behind you. People see all of me, and all of you." Tom nói: "Good." Ada hỏi lại: "Front, middle, and you hold the sign?" Tom nói: "Okay." Rồi Tom xin xem lại ảnh năm ngoái, nhìn lâu, nói: "It's only hands.", rồi cười bằng mắt. Mẹ Tom đến cửa.
+Tom vào. Ada nói với Tom, Narron hỏi Tom nói gì, Ada kể lại. Tom nói "It's fine", rồi "The back is better. At the back, nobody sees me." Ada: cô biết, năm ngoái tấm biển che em, cô xin lỗi, tấm biển mới là của em. Tom đứng ở vạch của mình, cầm tấm biển nhỏ. Mặt cậu ở trên tấm biển. Tom nói: "I am taller than the sign." Anna đứng ở cửa, ngay sau Tom, đầu cao hơn đầu Tom. Anna nói: "Tomorrow I'm at the back, behind you. People see all of me, and all of you." Tom nói: "Good." Ada hỏi lại: "So, you'll stand in the front, in the middle, and hold the sign?" Tom nói: "Okay." Rồi Tom xin xem lại ảnh năm ngoái, nhìn lâu, nói: "It's only hands.", rồi cười bằng mắt. Mẹ Tom đến cửa.
 
 Kết: dấu hiệu được chứng kiến là mặt Tom ở trên tấm biển, Tom nói câu của mình, và Anna đứng sau cậu. Mẹ Tom ngày mai sẽ thấy một khuôn mặt. Ada ghi một dòng vào sổ tối nay rồi gạch đi vì xong rồi. Tấm ảnh mới ngày mai sẽ nằm cạnh tấm ảnh cũ trong ngăn kéo.
 
@@ -73,7 +73,7 @@ Ba mốc đủ trước lần dừng: câu hỏi của Narron về Anna, cái nh
 
 Lời giải:
 
-`Hey, Listener. The sign was taller than Tom. Tall, taller, and the little word than. Taller than Tom. That's the sign and Tom, one next to the other. Small does the same. Small, smaller, than. We say taller than Tom.`
+`The sign was taller than Tom. Tall, taller, and the little word than. Taller than Tom. That's the sign and Tom, one next to the other. Small changes to smaller. We say taller than Tom, or smaller than Tom.`
 
 Câu `[clear]`: `The sign was taller than Tom.`
 
@@ -87,7 +87,7 @@ Quay lại: `Okay, we were at the sign. Do you have a sign this year?`
 
 Lời giải:
 
-`Hey, Listener. Anna is the tallest in the class. The tallest is one child from the whole class. We say the, tallest, in the class. We don't say than here. Than is for two things. The is for one thing from the group. Small is the same. The smallest. Good has its own word, the best. Ada said it too: the middle is the best place.`
+`Anna is the tallest in the class. We say the tallest when we compare one child with the whole class. Anna is the tallest in the class. We say than when we compare two people or two things: taller than Tom. Small is the same. The smallest. Good has its own word, the best. Ada said it too: the middle is the best place.`
 
 Câu `[clear]`: `Anna is the tallest in the class.`
 
@@ -101,7 +101,7 @@ Quay lại: `Okay, we were at Anna, behind Tom. Why does she stand there?`
 
 Lời giải:
 
-`Hey, Listener. Anna said it: "He is a very good friend." Very goes before the word. Very good, very tall, very small. It makes the word stronger. It doesn't compare two things. We say very tall, and we say taller than Tom.`
+`Anna said it: "He is a very good friend." Very goes before the word. Very good, very tall, very small. It makes the word stronger. It doesn't compare two things. We say very tall, and we say taller than Tom.`
 
 Câu `[clear]`: `Anna said it about Tom: "He is a very good friend."`
 
@@ -113,7 +113,7 @@ Narron: `You said it, Ada. You looked at him, and he saw you look.`
 
 Hỏi đáp thật, không đọc mẫu. Narron nói:
 
-`Ada, Listener, one more time. Ada, is the sign taller than Tom now?`
+`One more question, Ada. Is the sign taller than Tom now?`
 
 Ada: `No. Tom is taller than the sign.`
 
