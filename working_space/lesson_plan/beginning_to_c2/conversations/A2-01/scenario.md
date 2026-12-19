@@ -17,13 +17,13 @@ Lời thu: `working_space/dialogue/episodes/A2-01.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn bếp trong nhà Minjun, tối thứ Năm, sau bảy giờ. Không nêu số nhà, tên đường |
 | Mở | `[clear]` câu đầu: `You say, "Let's meet tomorrow," and nobody knows where. Today you can say your plan for tomorrow, the way Minjun tells his father.` Rồi chào kênh, rồi Minjun là ai, chỗ, lúc, việc. Khoảng nửa phút |
 
-Lời thoại 1.952 từ, khoảng 12,2 phút, trong khoảng 12–15 phút.
+Lời thoại 1.975 từ, khoảng 12,3 phút, trong khoảng 12–15 phút.
 
 `[clear]` đúng 3 lần: câu mở; lần dừng khẳng định; lần dừng câu hỏi. Lời kết với khán giả không dùng `[clear]`.
 
 ## Chuyện
 
-Bố Minjun, từ Busan, sang Mỹ lần đầu vào sáng mai sau tám năm nói «sang năm». Tối nay ông đang ở sân bay Busan. Điện thoại của ông tắt trong một giờ, lúc lên máy bay. Ông xin Minjun một tấm thẻ viết bằng tiếng Anh, ghi nơi và giờ. Ông học tiếng Anh ba tháng để đọc nó.
+Bố Minjun, từ Busan, sang Mỹ lần đầu vào sáng mai (máy bay hạ cánh 7:15) sau tám năm nói «sang năm». Tối nay ông đang ở sân bay Busan. Điện thoại của ông tắt trong một giờ, lúc lên máy bay, rồi ông có mười hai tiếng trên trời. Minjun muốn thẻ nằm trong máy ông trước đó để ông đọc chậm một mình; điện thoại bật lại lúc hạ cánh. Ông xin Minjun một tấm thẻ viết bằng tiếng Anh, ghi nơi và giờ, từ tuần trước. Ông học tiếng Anh ba tháng để đọc nó. Minjun viết mỗi đêm, sáu tấm bỏ thùng rác, tấm nào cũng thấy sai mà không biết sai ở đâu; tối nay anh mới gọi Narron.
 
 Chuyện cũ, còn đau đến tối nay: mùa xuân trước, Minjun về Busan một tuần và nhắn bố «I'll meet you at the station». Ga có hai cửa. Minjun đợi cửa trước, bố đợi cửa sau, hai tiếng dưới mưa, trong chiếc áo khoác đẹp. Ông không gọi vì ông không thích gọi. Ông chỉ nói «It's fine. Next time, tell me the place and the time.» Từ đó mỗi cuộc gọi kết bằng «I'm fine. Eat well.» Ông chưa nói là ông giận.
 
@@ -33,9 +33,9 @@ Narron đề nghị lái xe ra sân bay đón. Minjun từ chối bằng tính c
 
 Minjun viết thẻ đầu tiên: «See you tomorrow at the station, Appa!», đúng lỗi cũ. Narron hỏi «Which station? Which door?» và anh nhận ra. Khi nói kế hoạch thật, anh nói platform four theo trí nhớ chuyến tháng trước. Narron hỏi lại; anh tra trang của công ty tàu: chuyến từ sân bay vào platform two. Nếu gửi số bốn, bố lại đứng sai chỗ.
 
-Thẻ: chữ Appa ở đầu, ba dòng (chuyến bay, vé, sân ga), số viết to vì chữ xấu và mắt bố mệt. Narron khuyên thêm «Call me if you're lost»; Minjun từ chối vì bố không gọi, bố chờ. Vì vậy sân ga phải đúng.
+Thẻ: chữ Appa ở đầu, ba dòng (chuyến bay, vé, sân ga), số viết to vì chữ xấu và mắt bố sẽ mệt trên tàu. Narron khuyên thêm «Call me if you're lost»; Minjun từ chối vì bố không gọi, bố chờ. Vì vậy sân ga phải đúng.
 
-Kết, được chứng kiến: Minjun gửi ảnh thẻ. Bố gõ lâu rồi trả lời bằng tiếng Anh: «OK. Platform two. Ten forty. I am ready.» Rồi thêm một tin: «Wear a coat tomorrow. It is cold.» Điện thoại bố tắt. Minjun viết vào ô ngày mai trên lịch giấy dưới chữ Appa: 9:15 flight, 10:40 platform 2, 6 dinner. Sáng mai anh giơ thẻ đã in trên platform two. Minjun sẽ xin lỗi chuyện ga ngay tại sân ga, không qua điện thoại.
+Kết, được chứng kiến: Minjun gửi ảnh thẻ. Bố gõ lâu rồi trả lời bằng tiếng Anh: «OK. Platform two. Ten forty. I am ready.» Rồi thêm một tin: «Wear a coat tomorrow. It is cold.» Điện thoại bố tắt. Minjun viết vào ô ngày mai trên lịch giấy dưới chữ Appa: 7:15 flight, 10:40 platform 2, 6 dinner. Sáng mai anh giơ thêm một tấm thẻ trên platform two. Minjun sẽ xin lỗi chuyện ga ngay tại sân ga, không qua điện thoại.
 
 ## Vật neo
 
@@ -49,30 +49,28 @@ Lịch giấy trên tường, ô ngày mai chỉ có chữ Appa. Tấm thẻ tr�
 
 Minjun nói nối, không gọi người nghe.
 
-- Flight: `His flight, you know, the trip on the plane, is arriving at nine fifteen tomorrow morning.`
-- Ticket: `Ticket, you know, the paper that lets you ride.`
-- Platform: `Platform, you know, the place by the track where you wait for the train.`
+Không còn câu giải nghĩa «you know» trong thoại; ba từ đứng trong câu thường (`His flight is arriving at seven fifteen tomorrow morning.`, `...buying his own ticket tomorrow morning, at the airport machine.`, `...on platform four.`), nghĩa do cảnh làm rõ. Muốn giữ một lời giải nghĩa, để Narron nói với khán giả, không để Minjun nói với Narron.
 
 ## Lần dừng 1 — khẳng định, bốn lần
 
-1. `His flight is arriving at nine fifteen tomorrow morning.` Mốc: giờ máy bay.
-2. `My father is buying his own ticket tomorrow morning, at the machine.` Mốc: đồ vật, và tính cách của bố.
+1. `His flight is arriving at seven fifteen tomorrow morning.` Mốc: giờ máy bay.
+2. `My father is buying his own ticket tomorrow morning, at the airport machine.` Mốc: đồ vật, và tính cách của bố.
 3. `I'm meeting him there, on platform four.` Mốc: nơi, lần sai.
 4. `I'm meeting you on platform two at ten forty.` Mốc: nơi, đã sửa. Câu này là câu dừng.
 
 Lời giải:
 
-`Many learners think -ing is only for something happening now. It can also be for tomorrow. We use am, is, or are and a verb with -ing for a plan we already made. The plan has a time and a place, and somebody else knows it. They're plans, not guesses. Say the time at the end of the line, like ten forty or tomorrow.`
+`Many learners think -ing is only for something happening now. It can also be for tomorrow. We use am, is, or are and a verb with -ing for a plan we already decided and arranged. They're plans, not guesses. Say the time at the end of the line, like ten forty or tomorrow.`
 
 Câu `[clear]`: `Hey, Listener. Minjun says, "I'm meeting you on platform two at ten forty." That's tomorrow, not now.`
 
-Quay lại: `Okay, the card has the platform. Now, what is he doing between the plane and the platform?`
+Quay lại: `Okay, the card has the platform. Now, what is he doing tomorrow between the plane and the platform?`
 
 ## Lần dừng 2 — câu hỏi, ba lần
 
-1. Narron: `Is he arriving on platform four, or is that from another day?` Câu hỏi có/không.
+1. Narron: `Platform four. Is he arriving on platform four?` Câu hỏi có/không.
 2. Narron: `What are you doing tomorrow morning?` Câu hỏi what.
-3. Narron: `Is he arriving at ten forty on the company's page too, or only in your head?` Câu hỏi có/không. (Câu `What are you doing tonight, for the soup?` đứng trước, nghĩa là bốn lần.)
+3. Narron: `Does the page say ten forty too, or is that only in your head?` Câu hỏi có/không. (Câu `What are you doing tonight, for the soup?` đứng trước, nghĩa là bốn lần.)
 
 Lời giải:
 
