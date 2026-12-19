@@ -13,119 +13,131 @@ Tôi chỉ đọc `A1-12.txt` (105 dòng nói). Không mở spec, bài học, sc
 | Nhịp | 8 |
 | **Tổng** | **7.5** |
 
-Tổng là nhận định của tôi, không phải trung bình. Việc của tập rõ, có người nợ việc đó, cái kết đáp lại cái mở (biển nhỏ hơn Tom, "I am taller than the sign", "It's only hands"). Tổng dừng ở 7.5 vì hai chỗ làm người nghe khựng: dòng 41 nói "Nobody says it" ngay trước khi dòng 50 cho thợ ảnh hô "Smallest in front" mỗi năm (lỗi 1), và Narron "wait next door" đúng phòng Anna đang chờ, rồi sau đó còn hỏi "What did Anna say?" như người không có mặt (lỗi 2). Thêm bốn chỗ làm cứng câu hoặc bài học. Sửa cả 6 lỗi thì tổng lên 8.
+Tổng là nhận định của tôi, không phải trung bình. Việc của tập rõ, có người nợ việc đó, đường đi là một đường, cái kết đáp lại cái mở. Tổng dừng ở 7.5 vì năm chỗ nhỏ, không chỗ nào làm vỡ truyện. Hai chỗ làm người nghe phải đoán (thứ tự cái ảnh treo tường, cái vạch trên khung cửa đo cái biển thế nào). Một chỗ làm bài học dễ nghe nhầm ("then" lẫn "than"). Hai chỗ làm câu cứng (Narron biết Anna cao trước khi nghe, đoạn đọc mẫu cuối tập). Sửa cả 5 lỗi thì tổng lên 8.
 
 ## So với review cũ trong thư mục
 
-Tôi nghe bản này trước rồi mới mở review cũ. Những lỗi cũ bản này không còn gây ra: dòng 1 không còn là mẫu luyện (mở bằng cái biển giấu mặt); dòng 51 không còn "not the word smallest"; dòng 35 là "I asked him at lunch", khớp dòng 6 và 16; dòng 48 không còn bữa trưa đảo thứ tự; dòng 62 có chủ ("Anna said it about Tom"); dòng 99 là "Anna is a very good friend"; dòng 9–10 là "Is Tom tall, like Anna?"; dòng 18 không còn "better at writing"; dòng 22 có đối tượng "look at him".
+Tôi nghe bản này trước rồi mới mở review cũ. Cả sáu lỗi cũ bản này không còn gây ra: dòng 41 không còn "Nobody says it" nên khớp thợ ảnh hô "Smallest in front" ở 50; Narron đi "outside" (70) chứ không vào phòng Anna đang chờ, và "What did Anna say?" (86) đúng với người không có mặt; dòng 12 không còn "smaller than everyone"; dòng 35 không còn "plan on paper"; dòng 18 không còn "by one hand"; dòng 6 không còn "arms folded".
 
-Còn lại từ review cũ: chữ "hand" hai nghĩa ở dòng 18 (lỗi 5). Bản sửa mở ra hoặc làm lộ thêm: dòng 41 so với 50, Narron "next door", "smaller than everyone" so với quy tắc ở dòng 44, "plan on paper" ở dòng 35, "arms folded" ở dòng 6.
+Bản sửa không mở lỗi nặng. Năm lỗi còn lại ở dưới là lỗi mới hoặc lỗi review cũ chưa bắt: dòng 9, 29 và 44, 24, 54 và 56, 96–100.
 
 ## Việc của tập
 
-Ada phải nói với Tom: ngày mai Tom đứng hàng trước, giữa lớp; trước đó cô xin lỗi về cái biển năm ngoái và cắt biển mới nhỏ hơn Tom.
+Ada phải nói với Tom: ngày mai Tom đứng hàng trước, giữa lớp. Trước đó cô xin lỗi về cái biển năm ngoái và đưa cho cậu cái biển mới đã cắt nhỏ hơn Tom.
 
-Phần giới thiệu (dòng 1, 3) khớp talk: biển giấu mặt một cậu bé, và "Ada needs to tell one boy where he stands". Cuối tập (72–92) đúng là việc đó.
+Phần giới thiệu (1, 3) khớp talk: biển giấu mặt một cậu bé, và "Ada needs to tell one boy where he stands". Cuối tập (72–92) là đúng việc đó.
 
 ### Câu "chuyện gì sai": các lượt nói
 
+- Dòng 1: "a sign hid a little boy's face in a class photo."
 - Dòng 6: Tom xin "Put me at the back, next to Anna", không nhìn cô.
 - Dòng 13–14: "So Tom picks the back to hide." / "…last year the front was bad for him too, because of my sign."
 - Dòng 18, 20: biển cao hơn Tom, trong ảnh chỉ thấy biển và hai bàn tay; mẹ Tom: "I only see two hands."
-- Dòng 24: ảnh treo tường, "Where is Tom?", cả lớp cười.
+- Dòng 24: "Where is Tom?", cả lớp cười.
 - Dòng 41 (câu cuối): "last year I gave the smallest boy a sign taller than he is."
 - Dòng 56: "It can't hide his face."
 - Dòng 68: "The sign is the real problem for him."
-- Dòng 50: thợ ảnh hô "Smallest in front, tallest at the back!" Đây là chỗ lệch nhẹ (lỗi 1), không phải hình thứ hai: dòng 51 chỉ nói Tom nghe tên mình trước.
+- Dòng 78–79: Tom: "At the back, nobody sees me." / Ada: "Last year the sign hid you."
 
-Từ 6 đến 83 là một hình: cái biển năm ngoái giấu mặt Tom, nên Tom tự giấu mình ở hàng sau; biển nhỏ lại thì mặt Tom nhô lên trên mép. Các lượt kể trên cùng một bức tranh.
+Dòng 8 ("Do I have to be in the photo?") là nỗi sợ của Tom, cùng một hình: sợ bị nhìn vì cái biển năm ngoái. Không phải hình thứ hai. Dòng 50 (thợ ảnh hô "Smallest in front") là việc xảy ra mỗi năm, và dòng 51 xử lý bằng cách nói tên Tom trước. Cả chuỗi là một bức tranh: cái biển cao hơn Tom giấu mặt cậu, nên Tom tự giấu mình ở hàng sau, nên Ada cắt biển nhỏ hơn Tom và nói thẳng.
 
 ### Ba câu trả lời từ lời thoại
 
-1. **Ai phải làm?** Ada. Biển là của cô, cô đặt nó vào tay Tom (18, 73). Narron đề nghị cắt hộ, cô từ chối vì "It is Tom's sign" (32–33), nên không ai khác làm thay được.
-2. **Ai nhờ, hay điều gì làm việc này thành của cô?** Tom xin điều ngược lại (6, 78). Lý do nằm ở phía cô, nghe được: cái biển của cô (18), cuộc gọi của mẹ Tom (8), ngôi sao Tom vẽ lúc ăn trưa (16), Anna xin đứng sau Tom (46).
-3. **Lý do còn đứng vững khi tính chủ, ai làm được, ở đâu?** Còn. Biển và lớp thuộc Ada; thợ ảnh là người hô chỗ nên cô nói tên trước (49–52); chỗ đứng ở lớp của cô.
+1. **Ai phải làm?** Ada. Biển là của cô, cô đặt nó vào tay Tom (18, 73). Narron đề nghị cắt hộ, cô từ chối: "It is Tom's sign, and I want to do it myself." (32–33).
+2. **Ai nhờ, hay điều gì làm việc này thành của cô?** Tom xin điều ngược lại (6, 78). Lý do nghe được nằm ở phía cô: cái biển của cô (18), cuộc gọi của mẹ Tom (8), ngôi sao Tom tự vẽ lúc ăn trưa (16), Anna xin đứng sau Tom (46).
+3. **Lý do còn đứng vững khi tính chủ, ai làm được, ở đâu?** Còn. Biển và lớp thuộc Ada. Thợ ảnh là người hô chỗ, nên cô nói tên trước (49–52). Chỗ đứng ở lớp của cô, và không ai khác làm thay được lời xin lỗi.
 
 ### Tuyến đường
 
-Các lượt cho một nơi một việc: lớp học của Ada, sau giờ học (3); cửa lớp, nơi Tom xin chỗ (6), nơi Tom đến chào lúc 4:30 (48, 69) và nơi gặp thợ ảnh lúc 8:30 sáng mai (52); khung cửa có vạch chiều cao, "here by this door" (41, 54, 79); "the room next door", nơi Tom và Anna chờ mẹ (48) và nơi Narron đi chờ (70); hàng trước giữa cho Tom (37), hàng sau giữa cho Anna (39).
+Mỗi nơi một việc:
+- Lớp học của Ada, sau giờ học (3).
+- Cửa lớp: nơi Tom xin chỗ (6), nơi Tom đến chào lúc 4:30 (48, 69), nơi gặp thợ ảnh lúc 8:30 sáng mai (52).
+- Khung cửa có vạch chiều cao, "here by this door" (41, 54, 79).
+- Phòng bên cạnh, nơi Tom và Anna chờ mẹ (48). Narron không còn đi vào đó, vì "outside" (70).
+- Hàng trước giữa cho Tom (37), hàng sau giữa cho Anna (39).
 
-Mỗi nơi có một việc, trừ "the room next door": phòng đó là chỗ Tom và Anna chờ, rồi Narron cũng nói chờ ở đó. Hai việc đó không cùng đúng với 85–86 (lỗi 2). Còn lại đường đi là một đường.
+Không nơi nào có hai việc không cùng đúng. Có một chỗ cái vạch (cue) và việc đo cái biển chưa nói rõ cách nằm cạnh nhau: lỗi 4.
 
-## Danh sách lỗi (đủ, 6 lỗi)
+## Danh sách lỗi (đủ, 5 lỗi)
 
-### Làm vỡ câu chuyện hoặc làm người nghe phải đoán
+### Làm người nghe phải đoán
 
-**1. Dòng 41 mâu thuẫn dòng 50.**
-Dòng 41: "Tom is the smallest in the class. He knows it. Nobody says it, but he knows it." Dòng 50: thợ ảnh "every year he says in a loud voice, 'Smallest in front, tallest at the back!' Everybody hears it." Hai dòng nói ngược nhau về cùng một điều. Hậu quả: người nghe không rõ vì sao Ada phải nói tên Tom trước (51), vì chính dòng 41 vừa nói chưa ai gọi Tom như vậy.
+**1. Dòng 24: ảnh treo tường lúc nào, trước hay sau khi mẹ Tom đến?**
+Dòng 20: mẹ Tom thấy ảnh, đến nói "I only see two hands", và Ada cất ảnh vào ngăn kéo. Dòng 24: "the photo hung on the wall for a week. Then I took it down and put it in this drawer." Nghe một lần, người nghe tưởng Ada treo ảnh lên sau khi mẹ Tom đã phàn nàn. Cô giáo biết ảnh làm đau Tom mà vẫn treo, điều đó trái với cả người cô muốn là. Nó còn trùng dòng 20 ở chỗ "drawer".
 
-Thay dòng 41 (bỏ câu "Nobody says it"):
+Thay dòng 24:
 
-> Ada: [steady] The door frame, here by this door. On the first day of school, I put a pencil line for each child. Anna's line is at the top. Tom's line is at the bottom. In September he stood on his toes for it, and I said, "Heels down, Tom." Tom is the smallest in the class. He knows it. And last year I gave the smallest boy a sign taller than he is.
+> Ada: [sad] Last October, the photo hung on the wall for a week, before his mum came to me. A boy said, "Where is Tom?" Everybody laughed. Anna stood up and said, "Stop it!" Tom laughed too, but only with his mouth. After that, he didn't draw a star on his own. Not on his book, not on his hand. He always drew one before.
 
-**2. Dòng 70 và 86: Narron "wait next door" chỗ Anna đang chờ.**
-Dòng 48 nói Tom và Anna chờ mẹ ở phòng bên cạnh. Dòng 70 Narron "I'll wait next door", tức là đi vào đúng phòng đó, lúc Tom vừa từ đó sang. Rồi Anna đứng ở cửa phía sau Tom (85), còn Narron hỏi "What did Anna say?" (86) như chưa từng thấy cô bé. Người nghe phải đoán Narron ở đâu và có gặp Anna không.
+**2. Dòng 54 và 56: cái vạch trên khung cửa đo cái biển như thế nào?**
+Dòng 54: "Tom's line on the door frame tells me how much." Dòng 56: "I cut it under Tom's line." Cái vạch là chiều cao của Tom (41). Người nghe phải đoán "how much" là cắt đến đâu, và "under" cái vạch là đặt biển cạnh vạch hay cắt thấp hơn vạch. Đây là việc làm nên cái kết (83: mặt nhô lên trên mép biển), nên phải nghe ra.
 
-Thay dòng 70:
+Thay dòng 54:
 
-> Narron: [gentle] I hear the walk. Yes. I'll go outside for a bit.
+> Ada: [steady] Yes. I hold the sign next to Tom's line on the door frame, and I cut it well under the line.
 
-(Dòng 72 "it's a quarter to five, and Tom is gone" giữ nguyên: Narron quay lại sau khi Tom đi.)
+Thay dòng 56:
 
-### Làm cứng câu nói hoặc bài học
+> Ada: [steady] Done. It's well under Tom's line. The sign is very small now. It can't hide his face.
 
-**3. Dòng 12: "Smaller than everyone" trái quy tắc dòng 44.**
-Ở 44 Narron dạy "Than is for two things… We don't say than here." Dòng 12 đã nói "than" với cả nhóm. Người nghe một lần sẽ nhớ một quy tắc rồi nghe lại thấy dòng 12 sai với nó. Câu này không cần: dòng 41 đã nói "the smallest in the class" ở chỗ đúng.
+### Làm cứng câu hoặc bài học
 
-Thay dòng 12:
+**3. Dòng 9: Narron biết Anna cao trước khi nghe.**
+"Is Tom tall, like Anna?" Đây là lần đầu người nghe nghe Anna là người thế nào. Narron mới đến, chưa gặp Anna, nên không có lý do để biết Anna cao. Câu mang một sự thật mới vào miệng người chưa nghe nó.
 
-> Ada: [steady] Tom is small. Every year, the tall children stand at the back, and the small children stand in front. That's my rule. Then you can see every face.
+Thay dòng 9 và 10 (dòng 11, 12 giữ nguyên):
 
-**4. Dòng 35: "I wrote my plan on paper" không ai đặt được.**
-"My plan" chưa nói ở đâu. Năm ngoái điều Ada làm sai là đặt biển vào tay Tom mà không nhìn cậu (18, 73), chứ không phải viết kế hoạch ra giấy. Dòng 65 "I don't give him a paper" mới lại mượn cái giấy đó.
+> Narron: [gentle] Is Anna tall?
+> Ada: [steady] Yes. Anna is taller than Tom. She is very tall.
 
-Thay dòng 35:
+**4. Dòng 29 và 44: "then than" và "then tallest".**
+Dòng 29: "Tall, taller, and then than." Dòng 44: "We say the, then tallest, and then in the class." Bài học đang dạy "than". Người học nghe "then" và "than" gần như một âm. Nghe "and then than", họ không biết từ nào là từ của bài, từ nào là chữ nối. Đây là chỗ người học nghe lẫn đúng hai từ cần phân.
 
-> Ada: [steady] I asked him at lunch. He said, "Fine." He says fine about everything. Last year I gave him the sign and said nothing. This time I say it out loud.
+Thay dòng 29:
 
-Thay dòng 65 (chỉ câu giữa): "Then I wait, and I say it again in other words. I don't push him. And if he says no to the middle, I ask him which place in the front he wants."
+> Narron: [steady] Tall, taller, and the little word than. Taller than Tom. That's the sign and Tom, one next to the other. Small does the same. Small, smaller, than. We say taller than Tom.
 
-**5. Dòng 18: "by one hand" và "two hands".**
-"By one hand" là đơn vị đo. "Two hands" ở cùng lượt là hai bàn tay của Tom trong ảnh, hình đau nhất của tập (20, 90). Người nghe dễ nghe cả hai là một thứ, và không cần số đo ở đây (dòng 28 và 73 đã đủ: "taller than Tom").
+Thay dòng 44:
 
-Thay dòng 18 (hai câu giữa):
+> Narron: [steady] The tallest is one child from the whole class. We say the, tallest, in the class. We don't say than here. Than is for two things. The is for one thing from the group. Small is the same. The smallest. Good has its own word, the best. Ada said it too: the middle is the best place.
 
-> Ada: [sad] Last year we had a sign, with the words Room Four. I wrote the words, and Tom drew a yellow star next to them. I put him in the front, in the middle, and I gave him the sign to hold. The sign was taller than Tom. In the photo, I see the sign, and two hands. I don't see his face.
+**5. Dòng 96–100: ba câu mẫu đọc đồng thanh.**
+Ba câu "Tom is taller than the sign / Anna is the tallest in the class / Anna is a very good friend" là câu mẫu, Ada đọc lại y nguyên một lượt. Cả ba đã được nói thật trong cảnh (85, 39, 46). Đọc lại như bài tập làm thành một đoạn ngoài đời thật và làm kết mất hơi ấm của 95. Nó chỉ vào tai khi Narron hỏi và Ada đáp cái cô sẽ nói thật. Dòng 97–99 của Narron giữ làm lời mở, bỏ dòng 98–99, thay 100 bằng hỏi đáp.
 
-**6. Dòng 6: "Anna stood next to him with her arms folded."**
-Người nghe phải đoán tay khoanh là giận, giữ Tom, hay chống lại. Sau đó Anna là người xin đứng sau Tom (46) và bảo vệ cậu (24), nên cử chỉ này kéo sai hướng ngay từ lúc đầu.
+Thay dòng 96–100:
 
-Thay dòng 6 (câu giữa): "Anna stood next to him and looked at me."
+> Narron: [warmly] Ada, Listener, one more time. Ada, is the sign taller than Tom now?
+> Ada: [steady] No. Tom is taller than the sign.
+> Narron: [gentle] And who is the tallest in the class?
+> Ada: [smiling] Anna is the tallest in the class. And she is a very good friend.
+
+(Dòng 101–105 giữ nguyên.)
 
 ## Chuyện có nghĩa không, có xảy ra được không
 
-Có nghĩa. Cô giáo làm hỏng một bức ảnh bằng cái biển, và lần này sửa bằng đúng thứ đó, rồi nói thẳng với Tom. Xảy ra được: biển cắt dưới vạch của Tom thì mặt Tom nằm trên mép biển (56, 83).
+Có nghĩa. Cô giáo làm hỏng một bức ảnh bằng cái biển, và lần này sửa bằng đúng thứ đó, rồi nói thẳng với Tom. Xảy ra được: biển cắt thấp hơn vạch của Tom thì mặt Tom nhô lên trên mép biển (56, 83).
 
-Thứ tự thời gian: 4:00 bắt đầu (3), 4:30 Tom đến (48, 53), 4:45 xong (72), 8:30 sáng mai thợ ảnh (52). Chạy được, không đảo. Nhưng thứ tự thời gian chỉ là một việc; việc và đường đi đã kiểm riêng ở trên.
+Thứ tự thời gian: 4:00 bắt đầu (3), 4:30 Tom đến (48, 53), 4:45 xong (72), 8:30 sáng mai thợ ảnh (52). Chạy được, không đảo. Nhưng đó chỉ là thời gian. Việc và đường đi đã kiểm riêng ở trên.
 
 ## Nghe có phải hai người nói không
 
 Phần lớn là có. Những dòng đang làm việc, và vì sao đừng cắt:
 
+- Dòng 16 ("A boy who draws a star wants somebody to see it."): giữ, là lý do Ada không đặt Tom ở hàng sau theo lời Tom.
 - Dòng 33 ("It is Tom's sign, and I want to do it myself."): giữ, là lý do Narron không cắt hộ.
 - Dòng 41 ("Heels down, Tom."): giữ, cho thấy vạch đo ai và Tom biết mình nhỏ.
 - Dòng 56 ("It can't hide his face."): giữ, nối thẳng dòng 18.
 - Dòng 68 ("Start with the sign… he hears the front again."): giữ. Nó ngăn lỗi mà cảnh vừa mời ra: mở bằng "the front" làm Tom nghe lại điều năm ngoái.
 - Dòng 85–90 ("I am taller than the sign", "It's only hands.", cười bằng mắt): giữ. Bài học thành lời nói thật, đáp lại 20 và 24.
 
-Các dòng cứng nằm ở lỗi 3, 4, 6.
+Các dòng cứng là lỗi 3 và 5.
 
 ## Bài học
 
-Quy tắc người nghe nhắc lại được: hai thứ thì "taller than"; một thứ trong cả nhóm thì "the tallest in the class"; "very" đứng trước từ, không so sánh. Cả ba được dùng thật trong cảnh: "The sign was taller than you" (73), "The sign is smaller than you" (81), "I am taller than the sign" (85), "Anna is the tallest in the class" (39), "very tall" (10), "very small" (56), "very good friend" (46). Quy tắc nằm trong những lần dùng đó, không rộng hơn.
+Quy tắc người nghe nhắc lại được: hai thứ thì "taller than"; một thứ trong cả nhóm thì "the tallest in the class"; "very" đứng trước từ, không so sánh. Cả ba được dùng thật trong cảnh: "The sign was taller than you" (73), "The sign is smaller than you" (81), "I am taller than the sign" (85), "Anna is the tallest in the class" (39), "very tall" (10), "very small" (56), "very good friend" (46). Quy tắc nằm trong những lần dùng đó, không rộng hơn, và dòng 12 không còn trái dòng 44.
 
-Chỗ vướng duy nhất: "smaller than everyone" (dòng 12) trái với "We don't say than here" (44). Sửa lỗi 3 thì bài học vào tai trọn vẹn.
+Chỗ vướng: lỗi 4 (người học nghe "then" thành "than" ngay trong câu dạy) và lỗi 5 (đọc mẫu thay vì đáp thật). Sửa hai chỗ đó thì bài học vào tai trọn vẹn.
 
 ## Tóm tắt
 
-Phần hay nhất là cuối tập: biển nhỏ hơn Tom, Tom cầm nó lên, mặt nhô lên trên mép, "I am taller than the sign", rồi "It's only hands" và tiếng cười bằng mắt. Việc cần làm: bỏ "Nobody says it" ở 41 để khớp thợ ảnh ở 50, cho Narron đi chỗ không có Anna ở 70, và gỡ bốn câu cứng (12, 35, 18, 6). Sau đó tổng chạm 8 mà không phải viết lại tập.
+Phần hay nhất vẫn là cuối tập: biển nhỏ hơn Tom, Tom cầm nó lên, mặt nhô lên trên mép, "I am taller than the sign", rồi "It's only hands" và tiếng cười bằng mắt. Việc cần làm: sắp lại thứ tự cái ảnh treo tường ở 24, nói rõ cái vạch đo biển ở 54 và 56, để Narron hỏi "Is Anna tall?" ở 9, bỏ "then" khỏi câu dạy "than" ở 29 và 44, và đổi đoạn đọc mẫu 96–100 thành hỏi đáp. Không cần viết lại tập.

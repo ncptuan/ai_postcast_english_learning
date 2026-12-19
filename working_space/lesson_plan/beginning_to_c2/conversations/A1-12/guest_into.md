@@ -39,6 +39,6 @@ Ada không khóc. Không cười vào chỗ Tom đau. Không giả giọng trẻ
 | Tom cầm tấm biển, mặt ở trên | Nhẹ | `[relieved]` |
 | Anna nói ở cửa, Tom nói "Good" | Cười nhẹ | `[smiling]` |
 | Tom xem ảnh cũ, cười bằng mắt | Mềm | `[soft]` |
-| Shadow | Vững | `[steady]` |
+| Hỏi đáp cuối | Vững, rồi cười nhẹ | `[steady]` `[smiling]` |
 
 Không có giọng của Tom, Anna, thợ ảnh hay mẹ Tom. Mọi lời của họ do Ada kể lại bằng lời mình.
