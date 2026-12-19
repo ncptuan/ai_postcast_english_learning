@@ -21,7 +21,7 @@ Anh làm ở tiệm bánh, vào ca lúc năm giờ. Anh muốn chuyển sang b�
 
 Điểm yếu: anh đợi một câu thật hay trước khi nói, kiểm từng chữ, và bỏ bốn đêm nhại. Quan điểm khác Narron: anh nghĩ câu ngắn nghe như trẻ con và câu dài mới là tiếng Anh tốt. Narron nghĩ câu rõ, ngắn, nói liền nhau là đủ. Anh từ chối lời đề nghị viết thư xin thêm thời gian vì anh muốn cùng bài thi với mọi người. Anh không đến để học các bước nhại. Anh đến để biết có tin được tóm tắt không.
 
-Thứ Bảy tuần trước, ở nhà, anh im hai mươi giây rồi nói một câu lớn và lạc, tiếng bíp rơi đúng chữ because. Bản ghi vẫn trong điện thoại. Anh không xoá được và không nghe lại được. Hôm nay, sau khi nói sáu câu ngắn, bíp lại rơi trên because, nhưng anh đang nói. Anh nghe bản cũ rồi giữ bản mới cạnh nó.
+Thứ Bảy tuần trước, ở nhà, anh im hai mươi giây rồi nói một câu lớn và lạc, tiếng bíp rơi đúng chữ because. Bản ghi vẫn trong điện thoại. Anh không xoá được và không nghe lại được. Hôm nay, với câu hỏi mới, sau khi nói bốn câu ngắn, bíp lại rơi trên because, nhưng anh đang nói. Anh nghe bản cũ rồi giữ bản mới cạnh nó.
 
 Không giả giọng bằng chính tả sai. Câu `I check every word before I say it. In Japanese, the sentence is already there.` nói như một người thành thật về chuyện riêng của mình, không xin lỗi.
 
@@ -59,7 +59,7 @@ Không giả giọng bằng chính tả sai. Câu `I check every word before I s
 | Nói ngay từ giây đầu, câu ngắn | Vững | `[steady]` |
 | Lo mắc lỗi; mắc lỗi và đi tiếp | Không chắc, rồi vững | `[unsure]`, `[steady]` |
 | Nhại tối nay, không biết bao nhiêu | Cười | `[smiling]` |
-| Lần thử cuối: sáu câu ngắn | Vững | `[steady]` |
+| Lần thử cuối: bốn câu ngắn, câu hỏi mới | Vững | `[steady]` |
 | Bíp rơi trên because lần nữa | Cười | `[smiling]` |
 | Thứ Bảy trước bíp bắt tôi đợi, hôm nay bắt tôi đang nói | Nhẹ | `[relieved]` |
 | Nghe bản cũ, giữ bản mới cạnh nó | Vững | `[steady]` |
