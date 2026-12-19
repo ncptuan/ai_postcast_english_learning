@@ -2,7 +2,7 @@ Narron: [clear] You say, "Let's meet tomorrow," and nobody knows where. Today yo
 Narron: [warmly] Welcome back to Narron podcast. This is a podcast for learning English.
 Narron: [warmly] This is Minjun. He lives near me, and he is from Busan, in Korea. We're at the kitchen table in his home. It's Thursday evening, just after seven. His father is coming to America tomorrow, for the first time. Minjun needs me for one message.
 Minjun: [warmly] Hi, Narron. Thanks for coming. I'm sorry I called you in a hurry.
-Narron: [gentle] It's okay. Tell the listener why it's a hurry.
+Narron: [gentle] It's okay. Tell us why you're in a hurry.
 Minjun: [steady] My father is at the airport in Busan now. His phone goes to airplane mode when he gets on the plane. That's in one hour. Then he has twelve hours in the air, and I want the card saved in his phone before that. I want him to read it slowly, by himself. The message has to go now.
 Narron: [gentle] What did he ask you for?
 Minjun: [steady] A card, in English. Last week he said, "Write the place and the time on a card, so I can read it." He studied English for three months, for this trip. He wants to read my message by himself.
@@ -46,7 +46,7 @@ Narron: [gentle] Let's check. If he stands on the wrong one, it's the back door 
 Minjun: [sad] Yes. You're right. One minute.
 Minjun: [steady] The train company's page says the train from the airport comes in on platform two. Not four. Last month was a different train.
 Narron: [gentle] Good thing we checked.
-Minjun: [relieved] Platform two. If I sent four, he'd stand there and wait again. I'm glad I didn't send it.
+Minjun: [relieved] Platform two. If I wrote four on the card, he'd wait at the wrong platform again. I'm glad I checked.
 Narron: [gentle] Put it on the card.
 Minjun: [steady] A white card, with a pen. My father will read it at the gate. A short card is better than a long message. At the top I write Appa, like in a letter.
 Narron: [gentle] What does it say under that?
@@ -57,14 +57,14 @@ Narron: [gentle] Okay. Is the writing clear?
 Minjun: [steady] My handwriting is bad, and his eyes will be tired on the train. So the numbers are big. The two is the biggest.
 Narron: [gentle] Good. Read me the platform line.
 Minjun: [steady] I'm meeting you on platform two at ten forty.
-Narron: [clear] Hey, Listener. Minjun says, "I'm meeting you on platform two at ten forty." That's tomorrow, not now.
-Narron: [gentle] Many learners think -ing is only for something happening now. It can also be for tomorrow. We use am, is, or are and a verb with -ing for a plan we already decided and arranged. They're plans, not guesses. Say the time at the end of the line, like ten forty or tomorrow.
+Narron: [clear] Minjun says, "I'm meeting you on platform two at ten forty." That's tomorrow, not now.
+Narron: [gentle] Many learners think -ing is only for something happening now. It can also be for tomorrow. We use am, is, or are and a verb with -ing for a plan we already decided and arranged. Say the time at the end of the line, like ten forty or tomorrow.
 Narron: [gentle] Okay, the card has the platform. Now, what is he doing tomorrow between the plane and the platform?
 Minjun: [steady] He's getting his bag, and then he's buying his ticket at the machine. That's slow after a long flight. That's why he's arriving at ten forty, and not earlier.
 Narron: [gentle] Does the page say ten forty too, or is that only in your head?
 Minjun: [steady] One minute.
 Minjun: [relieved] The page says ten forty. The same.
-Narron: [gentle] Does the station have two doors again?
+Narron: [gentle] Does this station have a front door and a back door, like Busan?
 Minjun: [smiling] Platform two is inside. No front door, no back door. He gets off the train, and I'm there.
 Narron: [gentle] Did he practice platform two, like the ticket machine?
 Minjun: [soft] No. The card is the first time. I sent him a picture of the machine, and he sent me one thumb. He never writes more.
@@ -88,7 +88,7 @@ Narron: [gentle] So the place matters more than the time.
 Minjun: [steady] Yes. That's why the platform line is the one I check twice.
 Narron: [gentle] What if the train is late?
 Minjun: [serious] Then I stay on platform two. The board over the platform says the time, and I'll be under it. He can read a board. He studied.
-Narron: [clear] Hey, Listener. "What are you doing tomorrow morning?" Say are before you.
+Narron: [clear] "What are you doing tomorrow morning?" Say are before you.
 Narron: [gentle] A question about a plan is the same pattern, with the order changed. Start with am, is, or are. "Is he arriving on platform four?" starts with is, and the answer is yes or no. With what, say what first. Then are, then you, then doing. "What are you doing tomorrow morning?" The answer is the plan: I'm cleaning his room at nine.
 Narron: [gentle] Okay, the card is ready. Send a picture of it, before the phone goes to airplane mode.
 Minjun: [quiet] Sent. Two ticks. He has it.
@@ -112,7 +112,7 @@ Narron: [gentle] And when he gets off the train, what are you doing first?
 Minjun: [soft] I'm taking his bag first. Then I'm saying sorry for last spring.
 Narron: [gentle] He'll say, "It's fine."
 Minjun: [smiling] He will. But I'll say it anyway. I'm saying it on platform two, not on a phone.
-Narron: [warmly] Minjun, Listener, we are going to say these lines together. Say them with us if you want.
+Narron: [warmly] Minjun, we are going to say these lines together. Say them with us if you want.
 Narron: [steady] His flight is arriving at seven fifteen.
 Minjun: [steady] His flight is arriving at seven fifteen.
 Narron: [steady] My father is buying his own ticket tomorrow morning.
@@ -122,7 +122,7 @@ Minjun: [steady] I'm meeting him on platform two at ten forty.
 Narron: [steady] What are you doing tomorrow morning?
 Minjun: [steady] I'm cleaning his room at nine.
 Narron: [warmly] Listener, say one line about your own plan for tomorrow, with a time, if you want.
-Narron: [steady] That's the end of today's lesson.
+Narron: [steady] That's the end of today's episode.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.
 Narron: [steady] One plan with a time and a place is enough to start today.
 Narron: [warmly] See you in the next episode. Bye.

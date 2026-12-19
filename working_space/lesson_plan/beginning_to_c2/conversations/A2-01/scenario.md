@@ -60,9 +60,9 @@ Không còn câu giải nghĩa «you know» trong thoại; ba từ đứng trong
 
 Lời giải:
 
-`Many learners think -ing is only for something happening now. It can also be for tomorrow. We use am, is, or are and a verb with -ing for a plan we already decided and arranged. They're plans, not guesses. Say the time at the end of the line, like ten forty or tomorrow.`
+`Many learners think -ing is only for something happening now. It can also be for tomorrow. We use am, is, or are and a verb with -ing for a plan we already decided and arranged. Say the time at the end of the line, like ten forty or tomorrow.`
 
-Câu `[clear]`: `Hey, Listener. Minjun says, "I'm meeting you on platform two at ten forty." That's tomorrow, not now.`
+Câu `[clear]`: `Minjun says, "I'm meeting you on platform two at ten forty." That's tomorrow, not now.`
 
 Quay lại: `Okay, the card has the platform. Now, what is he doing tomorrow between the plane and the platform?`
 
@@ -76,13 +76,13 @@ Lời giải:
 
 `A question about a plan is the same pattern, with the order changed. Start with am, is, or are. "Is he arriving on platform four?" starts with is, and the answer is yes or no. With what, say what first. Then are, then you, then doing. "What are you doing tomorrow morning?" The answer is the plan: I'm cleaning his room at nine.`
 
-Câu `[clear]`: `Hey, Listener. "What are you doing tomorrow morning?" Say are before you.`
+Câu `[clear]`: `"What are you doing tomorrow morning?" Say are before you.`
 
 Quay lại: `Okay, the card is ready. Send a picture of it, before the phone goes to airplane mode.`
 
 ## Khép
 
-Narron: `Minjun, Listener, we are going to say these lines together. Say them with us if you want.`
+Narron: `Minjun, we are going to say these lines together. Say them with us if you want.`
 
 Shadow, một lần: ba câu khẳng định (flight, ticket, platform two) và một câu hỏi với câu trả lời. Narron nói, Minjun nói lại.
 
@@ -90,7 +90,7 @@ Sau shadow: `Listener, say one line about your own plan for tomorrow, with a tim
 
 Rồi bốn ý, không gloss, không dừng, không `[clear]`:
 
-- `That's the end of today's lesson.`
+- `That's the end of today's episode.`
 - `Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.`
 - `One plan with a time and a place is enough to start today.`
 - `See you in the next episode. Bye.`
