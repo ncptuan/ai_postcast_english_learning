@@ -13,13 +13,13 @@ Narron: [gentle] That's the timer. I counted twelve seconds before your first wo
 Narron: [curious] What are you doing in those twelve seconds?
 Ren: [unsure] I check every word before I say it. In Japanese, the sentence is already there. In English, I build it first, and then I'm afraid of it.
 Narron: [gentle] Is that what happened last Saturday?
-Ren: [sorry] Yes. I was at home, at my laptop. I waited for one big, good sentence. Then I got lost in it, and the beep came on the word because. I kept the recording on my phone. I can't delete it. I can't play it again, either.
+Ren: [sorry] Yes. I was at home, at my laptop. I waited twenty seconds for one big, good sentence. Then I got lost in it, and the beep came on the word because. The recording is still on my phone. I didn't play it again. I don't want to hear myself wait.
 Narron: [gentle] I can write to the hotel for you. I can ask for a little time to think before you talk.
 Ren: [steady] Thanks, no. Everyone gets 45 seconds. If I ask for more, they expect less from me. I want the same test as everyone. I just don't want to wait again.
 Narron: [curious] How long is 45 seconds?
 Ren: [steady] On Friday I counted it at the bakery, by the oven. It's long when you're quiet. It's short when you're talking.
 Narron: [curious] What will they ask on Monday?
-Ren: [steady] I don't know. The practice site has five questions. Your last job. A hard day. Something you're proud of. Monday's may be different.
+Ren: [steady] I don't know. The practice site has a list of questions. Monday's may be different.
 Narron: [warmly] Okay. Then tell me about the report. How did you find it?
 Ren: [soft] On Thursday night, in bed, on my phone. I looked for help with a test like mine. Forty-five seconds, and no time to prepare. I found a research report, and its test was the same. The question comes on a screen, and you have 45 seconds. I almost laughed.
 Narron: [curious] Why did that make you laugh?
@@ -43,26 +43,25 @@ Narron: [gentle] Then it's what one person wrote. It's not a test result. And yo
 Ren: [smiling] Another person wrote, I don't know if it's the most effective way to practice speaking. It's something I do and I think it helps. I liked him better.
 Narron: [warmly] He says what he does, and what he thinks. That's honest, and it's one person.
 Ren: [smiling] A third person wrote that it's exhausting. Very tiring. I thought, yes. Four nights.
-Narron: [curious] And the numbers in the report? You said there's a table.
-Ren: [steady] At midnight I read it. The report is in Japanese, and I can read that. Fluency has two numbers. One is how many sounds a person says in one second. The other is how much of the 45 seconds a person is really talking. Both went up.
+Narron: [curious] Does the report have numbers?
+Ren: [steady] Yes, a table with numbers. At midnight I read it. The report is in Japanese, and I can read that. Fluency has two numbers. One is how many sounds a person says in one second. The other is how much of the 45 seconds a person is really talking. Both went up.
 Narron: [curious] Did one group go up more?
 Ren: [steady] The table says no. About the same. Nobody was ahead.
 Narron: [curious] The second one. Is that your twenty seconds of nothing?
 Ren: [sorry] Yes. Last Saturday I talked for maybe twenty-five of the 45. The report says that in the same 45 seconds, both groups said more.
 Narron: [warmly] Hey, Listener.
-Narron: [steady] Fluency, in this report, is two numbers. One is how many sounds a person says in a second. The other is how much of the time the person is really talking. Ren's twenty seconds of nothing is a low number on the second one.
+Narron: [steady] Ren's twenty seconds of nothing is a low number on that second one. In the report, that number went up.
 Narron: [steady] We say, fluency went up, and mistakes stayed the same. In the same 45 seconds, both groups said more.
-Narron: [clear] Said more is not said longer.
+Narron: [clear] Saying more is not saying longer sentences.
 Narron: [gentle] Okay, we were at the table. Does it say the sentences got longer?
-Ren: [unsure] That's what I looked for. Words in a sentence, point five eight. Sentences with two parts, point five seven. I looked at those two for a long time. They don't look like the summary.
+Ren: [unsure] That's what I looked for. Each thing has a number that says if the change counts. Words in a sentence: point five eight. Sentences with two parts: point five seven. I looked at those two for a long time. They don't look like the summary.
 Narron: [curious] What does the summary say about the two parts?
 Ren: [steady] The English summary ends, practices like these can improve fluency and complexity. Complexity means sentences with two parts, like, I liked it because the people were kind.
 Narron: [curious] And the Japanese summary?
-Ren: [steady] That one is different. It says the sentences did not get more complex, but they got longer. The English summary even calls the students two things. Lower intermediate in the first line, and beginning level in the last.
-Narron: [curious] So which page do you believe?
-Ren: [unsure] I don't know.
+Ren: [steady] That one is different. It says the sentences did not get more complex, but they got longer.Narron: [curious] So which page do you believe?
+Ren: [unsure] On Thursday night, I didn't know. Should I keep my plan for Monday?
 Narron: [warmly] Hey, Listener.
-Narron: [steady] In a table like this, a small number, under point oh five, counts. Both fluency numbers are small. Point five eight and point five seven are big. They don't count.
+Narron: [steady] Each thing in the table has one number that says if the change counts. Under point oh five counts. For the two fluency things, the number is under point oh five. Point five eight and point five seven are much bigger. They don't count.
 Narron: [steady] So the table says, the words in a sentence did not change enough to count. The sentences with two parts did not change enough to count, either. The summaries say more than the table.
 Narron: [steady] We say it like this. The summary says the sentences got longer. The table does not show that.
 Narron: [clear] A summary can say more than its table.
@@ -73,7 +72,7 @@ Ren: [unsure] Eight words. That sounds like a child. I worked in a bakery. I lik
 Narron: [curious] Was it clear?
 Ren: [steady] It was clear. Yes. It's shorter than my big sentence, and it ends.
 Narron: [warmly] And nobody waits twenty seconds for it.
-Ren: [sorry] So the long sentences don't come by Monday. My plan is gone.
+Ren: [sorry] Now I see. The long sentences don't come by Monday. My plan is gone.
 Narron: [gentle] Your phone is lighting up.
 Ren: [steady] It's Mika, my wife. She wants to know if the report is good news. Yes or no.
 Narron: [curious] What do you write?
@@ -85,11 +84,11 @@ Ren: [steady] No. Only two groups, and both practiced.
 Narron: [curious] And the five questions at the end?
 Ren: [steady] The same five as at the start. Everyone answered each one twice.
 Ren: [unsure] And it's from 2013. They were students in a class. I'm a baker in a library.
-Narron: [steady] That's a fair thing to say. It's one report, and those people are not you.
+Narron: [steady] Yes, that matters. It's one report, and those people are not you.
 Narron: [warmly] Hey, Listener.
-Narron: [steady] There was no group with no practice. Everyone practiced, and everyone answered the same five questions twice. So when both groups get better, we can't say how much came from shadowing, and how much came from the second time with the same questions.
-Narron: [steady] The report doesn't write this line. I say it from how they set it up. It's one report, from one teacher. I say maybe, not proved.
-Narron: [clear] Both groups got better is not shadowing did it.
+Narron: [steady] Both groups practiced. So when both groups get better, we can't say how much came from shadowing, and how much came from the second time with the same questions.
+Narron: [steady] The report doesn't write this line. I say it from how they set it up. It's one report, from one teacher. I say maybe. I don't say sure.
+Narron: [clear] Both groups got better. That doesn't mean shadowing did it.
 Narron: [gentle] Okay, we were at Monday. What do you say first?
 Ren: [steady] I start at the first second. One short sentence. Then another one. I don't wait for a big one.
 Ren: [unsure] But if I talk at once, I make mistakes.
@@ -104,15 +103,17 @@ Ren: [smiling] It rang on because again.
 Narron: [smiling] Same word. Different 45 seconds. That's six sentences, and you started a seventh. You were quiet one time, and it was short.
 Ren: [relieved] Last Saturday the beep caught me waiting. Today it caught me talking.
 Narron: [gentle] Do you want to hear the old one now?
-Ren: [steady] Yes. It's a bad Saturday, and it's finished. I can play it. And I keep the new one next to it.
+Ren: [steady] Yes. It's a bad Saturday, and it's finished. I can play it now.
+Narron: [gentle] How was it?
+Ren: [smiling] Long. Twenty seconds is very long to hear. I keep the new one next to it.
 Narron: [warmly] I'm glad, Ren. Did Mika answer your message?
 Ren: [smiling] She wrote back. She says, good. Talk first, and keep talking.
 Narron: [smiling] She read the numbers well.
 Narron: [warmly] Ren, Listener, we are going to say these lines together. Say them with me if you want.
 Narron: [steady] In the same 45 seconds, both groups said more.
 Narron: [steady] The table does not show longer sentences.
-Narron: [steady] There was no group with no practice.
-Ren: [steady] In the same 45 seconds, both groups said more. The table does not show longer sentences. There was no group with no practice.
+Narron: [steady] Both groups practiced. No group did nothing.
+Ren: [steady] In the same 45 seconds, both groups said more. The table does not show longer sentences. Both groups practiced. No group did nothing.
 Narron: [warmly] Listener, say one line about something you want to try. What do you know about it, and what don't you know yet? Say it if you want.
 Narron: [warmly] That's the end of today's lesson.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.
