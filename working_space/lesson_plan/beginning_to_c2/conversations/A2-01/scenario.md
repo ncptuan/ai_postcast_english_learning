@@ -17,7 +17,7 @@ Lời thu: `working_space/dialogue/episodes/A2-01.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Bàn bếp trong nhà Minjun, tối thứ Năm, sau bảy giờ. Không nêu số nhà, tên đường |
 | Mở | `[clear]` câu đầu: `You say, "Let's meet tomorrow," and nobody knows where. Today you can say your plan for tomorrow, the way Minjun tells his father.` Rồi chào kênh, rồi Minjun là ai, chỗ, lúc, việc. Khoảng nửa phút |
 
-Lời thoại 1.966 từ, khoảng 12,3 phút, trong khoảng 12–15 phút.
+Lời thoại 1.969 từ, khoảng 12,3 phút, trong khoảng 12–15 phút.
 
 `[clear]` đúng 3 lần: câu mở; lần dừng khẳng định; lần dừng câu hỏi. Lời kết với khán giả không dùng `[clear]`.
 

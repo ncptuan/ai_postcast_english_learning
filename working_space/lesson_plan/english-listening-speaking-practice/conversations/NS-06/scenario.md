@@ -101,11 +101,11 @@ Lần một, sau câu của Ren về hai mươi lăm trên 45 giây. Câu đang 
 
 `Last Saturday I talked for maybe twenty-five of the 45. The report says that in the same 45 seconds, both groups said more.`
 
-Narron gọi tên hai số của fluency, lấy hai mươi giây im của Ren làm ví dụ, và dạy câu `fluency went up, and mistakes stayed the same`. Câu `[clear]`: `Said more is not said longer.` Quay lại: `Okay, we were at the table. Does it say the sentences got longer?` Ren nói hai con số p.
+Narron gọi tên hai số của fluency, lấy hai mươi giây im của Ren làm ví dụ, và dạy câu `fluency went up, and mistakes stayed the same`. Câu `[clear]`: `Saying more is not saying longer sentences.` Quay lại: `Okay, we were at the table. Does it say the sentences got longer?` Ren nói hai con số p.
 
 Lần hai, sau Ren nói `I don't know`. Narron nói số nhỏ dưới point oh five có nghĩa, hai số fluency đều nhỏ, .58 và .57 lớn, không có nghĩa. Câu dạy: `The summary says the sentences got longer. The table does not show that.` Câu `[clear]`: `A summary can say more than its table.` Quay lại: `Okay, so what did the students' sentences look like at the end?` Ren nói bảy, tám từ.
 
-Lần ba, sau câu của Ren về báo cáo năm 2013. Narron nói không có nhóm không tập, cả hai nhóm tập và cùng năm câu hỏi hai lần, nên không tách được phần của shadowing. Narron nói rõ báo cáo không in câu này, đó là suy từ cách làm. Một báo cáo, một giáo viên: maybe, not proved. Câu `[clear]`: `Both groups got better is not shadowing did it.` Quay lại: `Okay, we were at Monday. What do you say first?` Ren nói anh nói ngay từ giây đầu.
+Lần ba, sau câu của Ren về báo cáo năm 2013. Narron nói không có nhóm không tập, cả hai nhóm tập và cùng năm câu hỏi hai lần, nên không tách được phần của shadowing. Narron nói rõ báo cáo không in câu này, đó là suy từ cách làm. Một báo cáo, một giáo viên: maybe, I don't say sure. Câu `[clear]`: `Both groups got better. That doesn't mean shadowing did it.` Quay lại: `Okay, we were at Monday. What do you say first?` Ren nói anh nói ngay từ giây đầu.
 
 ## Khép
 
@@ -117,7 +117,7 @@ Shadow: Narron mời Ren và người nghe nói cùng, rồi nói ba câu. Ren n
 
 `The table does not show longer sentences.`
 
-`There was no group with no practice.`
+`Both groups practiced. No group did nothing.`
 
 Sau đó Narron mời người nghe một việc của chính họ:
 
