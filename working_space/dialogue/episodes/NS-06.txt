@@ -7,7 +7,7 @@ Narron: [smiling] Today it's for you. Why this job?
 Ren: [steady] I work in a bakery now. I start at five in the morning. The hotel kitchen starts at nine, and then I can walk my daughter to school.
 Narron: [curious] Does your daughter know about the test?
 Ren: [smiling] She counted 45 on the clock in our kitchen, and she said, that's so short, Papa. It is. Last Saturday I tried a practice test, and it went wrong.
-Narron: [gentle] Let's hear it. I'm the screen. Question one. Tell us about your last job. Go.
+Narron: [gentle] Let's hear it. I'll be the computer. Question one. Tell us about your last job. Go.
 Ren: [unsure] Um. One moment. I worked in a bakery for six years, and I started at five in the morning, and the work was hard but the people were kind, and I want a new job because
 Narron: [gentle] That's the timer. I counted twelve seconds of nothing before you said "um."
 Narron: [curious] What are you doing in those twelve seconds?
@@ -33,7 +33,7 @@ Ren: [smiling] Ten minutes every night, with a podcast. Three weeks now. I skipp
 Narron: [smiling] Four nights. Honest.
 Narron: [curious] What does the summary say?
 Ren: [steady] It says, the results indicate that fluency and sentence length improved significantly while the accuracy remained the same.
-Narron: [steady] Improved means got better. Significantly means enough to count, not just luck. Accuracy means how few mistakes.
+Narron: [steady] Improved means got better. Significantly means enough to count, not just luck. Accuracy means how many mistakes you make when you speak.
 Ren: [smiling] On Thursday I was so happy. I thought, after three weeks, my long sentences come out fast. On Monday I start with one big sentence, and I don't wait. That was my plan.
 Narron: [curious] Did you read anything else that night?
 Ren: [steady] The comments under a post, does shadowing help speaking. One person wrote, yes, 100%, shadowing isn't just for accent training, it's huge for fluency and grammar.
@@ -49,25 +49,23 @@ Narron: [curious] Did one group go up more?
 Ren: [steady] The table says no. About the same. Nobody was ahead.
 Narron: [curious] The time really talking. Is that where your twenty seconds of nothing shows?
 Ren: [sorry] Yes. Last Saturday I talked for maybe twenty-five of the 45. The report says that in the same 45 seconds, both groups said more.
-Narron: [warmly] Hey, Listener.
 Narron: [steady] Ren's twenty seconds of nothing is a low number for time really talking. In the report, that number went up.
 Narron: [steady] We say, fluency went up, and mistakes stayed the same. In the same 45 seconds, both groups said more.
 Narron: [clear] Saying more is not saying longer sentences.
 Narron: [gentle] Okay, back to the table. Does it say the sentences got longer?
 Ren: [unsure] That's what I looked for. Each thing has a number that says if the change counts. Words in a sentence: point five eight. Sentences with two parts: point five seven. I looked at those two for a long time. They don't look like the summary.
 Narron: [curious] What does the summary say about the two parts?
-Ren: [steady] The English summary ends, practices like these can improve fluency and complexity. Complexity means sentences with two parts, like, I liked it because the people were kind.
+Ren: [steady] The English summary ends with this: practices like these can improve fluency and complexity. Complexity means sentences with two parts, like, I liked it because the people were kind.
 Narron: [curious] And the Japanese summary?
 Ren: [steady] That one is different. It says the sentences did not get more complex, but they got longer.
 Narron: [curious] So which summary do you believe?
 Ren: [unsure] On Thursday night, I didn't know which one. Should I keep my plan for Monday?
-Narron: [warmly] Hey, Listener.
-Narron: [steady] Each thing in the table has one number that says if the change counts. Under point oh five counts. For sounds in one second, and for time really talking, the number is under point oh five. Point five eight and point five seven are much bigger. They don't count.
+Narron: [steady] Each thing in the table has one number that says if the change counts. In this report, a number under point oh five counts as real, not just luck. For sounds in one second, and for time really talking, the number is under point oh five. Point five eight and point five seven are much bigger. They don't count.
 Narron: [steady] So the table says, the words in a sentence did not change enough to count. The sentences with two parts did not change enough to count, either. The summaries say more than the table.
 Narron: [steady] We say it like this. The summary says the sentences got longer. The table does not show that.
 Narron: [clear] A summary can say more than its table.
 Narron: [gentle] Okay, so what did the students' sentences look like at the end?
-Ren: [steady] The report says seven or eight words in a sentence. About the same kind of sentences as before, and more of them.
+Ren: [steady] The report says seven or eight words in a sentence. The sentences were about the same kind as before, but there were more of them.
 Narron: [curious] How many words is it? I worked in a bakery for six years.
 Ren: [unsure] Eight words. That sounds like a child. I worked in a bakery. I liked the people. That's not a job sentence.
 Narron: [curious] Was it clear?
@@ -79,25 +77,24 @@ Ren: [steady] It's Mika, my wife. She wants to know if the report is good news. 
 Narron: [curious] What do you write?
 Ren: [steady] It's not yes or no. I write, the summary says sentences get longer. The table does not show that. But fluency went up, in the same 45 seconds.
 Narron: [warmly] That's a good message. It says what the summary says, and what the numbers say.
-Ren: [steady] And both groups got better. So shadowing works, and I keep my ten minutes.
+Ren: [steady] Both groups got better. Shadowing may help, so I'll keep my ten minutes.
 Narron: [curious] Was there a group that did nothing for twelve weeks?
 Ren: [steady] No. Only two groups, and both practiced.
 Narron: [curious] And the five questions at the end?
 Ren: [steady] The same five as at the start. Everyone answered each one twice.
 Ren: [unsure] And it's from 2013. They were students in a class. I'm a baker in a library.
 Narron: [steady] Yes, that matters. It's one report, and those people are not you.
-Narron: [warmly] Hey, Listener.
 Narron: [steady] Both groups practiced. So when both groups get better, we can't say how much came from shadowing, and how much came from the second time with the same questions.
 Narron: [steady] The report doesn't write this line. I say it from how they set it up. It's one report, from one teacher. I say maybe. I don't say sure.
 Narron: [clear] Both groups got better. That doesn't mean shadowing did it.
 Narron: [gentle] Okay, back to Monday. What do you say first?
 Ren: [steady] I start at the first second. One short sentence. Then another one. I don't wait for a big one.
 Ren: [unsure] But if I talk at once, I make mistakes.
-Narron: [steady] The report didn't test Monday. In it, the students said more, and the mistakes in each sentence stayed about the same. So maybe talking first costs you little. You'll see on Monday.
+Narron: [steady] The report didn't test Monday. In it, the students said more, and the mistakes in each sentence stayed about the same. So maybe you can start with a short sentence and keep going. You'll see on Monday.
 Ren: [steady] So I make mistakes, and I keep going. I don't know what the hotel wants. But a short sentence that ends is better than a big one that doesn't.
 Narron: [curious] And the shadowing tonight?
 Ren: [smiling] Ten minutes, with the podcast. It may help. I don't know how much, and that's okay.
-Narron: [warmly] Do you want to try it again, and record it? I'm the screen again. New question, like Monday. Question two. What do you do on a day off? Go.
+Narron: [warmly] Do you want to try it again, and record it? I'll be the computer again. New question, like Monday. Question two. What do you do on a day off? Go.
 Ren: [steady] On my day off I make breakfast for my daughter. Then I make lunch. We go to the park. She runs, and I watch. I like Sunday, because
 Narron: [warmly] That's the timer.
 Ren: [smiling] It rang on because again.
@@ -112,7 +109,7 @@ Ren: [smiling] She wrote back. She says, good. Talk first, and keep talking.
 Narron: [smiling] She read your message well.
 Narron: [curious] Say Mika asks again tonight. Does shadowing work? What do you write?
 Ren: [steady] Both groups got better in the same 45 seconds. It may help. I don't know how much.
-Narron: [warmly] Ren, Listener, we are going to say these lines together. Say them with me if you want.
+Narron: [warmly] Ren, we're going to say these lines together. Say them with me if you want.
 Narron: [steady] In the same 45 seconds, both groups said more.
 Ren: [steady] In the same 45 seconds, both groups said more.
 Narron: [steady] The table does not show longer sentences.
@@ -121,8 +118,8 @@ Narron: [steady] Both groups practiced. There was no group that did nothing.
 Ren: [steady] Both groups practiced. There was no group that did nothing.
 Narron: [steady] It may help. I don't know how much.
 Ren: [steady] It may help. I don't know how much.
-Narron: [warmly] Listener, say one line about something you want to try. What do you know about it, and what don't you know yet? Say it if you want.
-Narron: [warmly] That's the end of today's lesson.
+Narron: [warmly] You too, say one line about something you want to try. What do you know about it, and what don't you know yet? Say it if you want.
+Narron: [warmly] That's the end of today's episode.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.
 Narron: [steady] Saying what you know, and saying "it may help, I don't know how much," is good English.
 Narron: [warmly] See you in the next episode. Bye.
