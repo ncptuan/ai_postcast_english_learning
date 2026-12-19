@@ -6,8 +6,8 @@ Narron: [gentle] You said it's about Tom.
 Ada: [steady] Yes. At my classroom door today, he said, "Put me at the back, next to Anna." He didn't look at me when he said it. Anna stood next to him and looked at me. Then they went to lunch. I said nothing.
 Narron: [gentle] Why now?
 Ada: [steady] The photographer, the man with the camera, changed the day. It was next week, and now it's tomorrow. And on Monday, Tom's mum called me. She said Tom asks every night, "Do I have to be in the photo?" I write things in my notebook, and then I wait. I can't wait anymore.
-Narron: [gentle] Is Tom tall, like Anna?
-Ada: [steady] No. Anna is taller than Tom. She is very tall.
+Narron: [gentle] Is Anna tall?
+Ada: [steady] Yes. Anna is taller than Tom. She is very tall.
 Narron: [gentle] And Tom?
 Ada: [steady] Tom is small. Every year, the tall children stand at the back, and the small children stand in front. That's my rule. Then you can see every face.
 Narron: [gentle] So Tom picks the back to hide.
@@ -21,12 +21,12 @@ Ada: [sad] His mum did. She came to me and said, "I only see two hands." Tom sto
 Narron: [soft] Why do you keep it?
 Ada: [steady] So I remember to look. Before I send a photo to the families, I take this one out and put it next to the new one. This year I look at him first, before the photo, not after.
 Narron: [soft] And the other children?
-Ada: [sad] Last October, the photo hung on the wall for a week. Then I took it down and put it in this drawer. A boy said, "Where is Tom?" Everybody laughed. Anna stood up and said, "Stop it!" Tom laughed too, but only with his mouth. After that, he didn't draw a star on his own. Not on his book, not on his hand. He always drew one before.
+Ada: [sad] Last October, the photo hung on the wall for a week, before his mum came to me. A boy said, "Where is Tom?" Everybody laughed. Anna stood up and said, "Stop it!" Tom laughed too, but only with his mouth. After that, he didn't draw a star on his own. Not on his book, not on his hand. He always drew one before.
 Narron: [soft] So at the back, there is no sign.
 Ada: [sad] Yes. No sign, no hands. Only a boy behind a friend.
 Narron: [warmly] Hey, Listener.
 Narron: [clear] The sign was taller than Tom.
-Narron: [steady] Tall, taller, and then than. Taller than Tom. That's the sign and Tom, one next to the other. Small does the same. Small, smaller, than. We say taller than Tom.
+Narron: [steady] Tall, taller, and the little word than. Taller than Tom. That's the sign and Tom, one next to the other. Small does the same. Small, smaller, than. We say taller than Tom.
 Narron: [gentle] Okay, we were at the sign. Do you have a sign this year?
 Ada: [steady] Yes. I made a new one, with the same words, Room Four. On Monday, I asked Tom to draw the star again. He drew it without a word. The new sign is the same size as last year's, so tomorrow it hides him again. I need to make it smaller than Tom. The star stays on it. The star is his.
 Narron: [gentle] Give it to me. I can cut it for you.
@@ -41,7 +41,7 @@ Narron: [gentle] How do you know she is the tallest?
 Ada: [steady] The door frame, here by this door. On the first day of school, I put a pencil line for each child. Anna's line is at the top. Tom's line is at the bottom. In September he stood on his toes for it, and I said, "Heels down, Tom." Tom is the smallest in the class. He knows it. And last year I gave the smallest boy a sign taller than he is.
 Narron: [warmly] Hey, Listener.
 Narron: [clear] Anna is the tallest in the class.
-Narron: [steady] The tallest is one child from the whole class. We say the, then tallest, and then in the class. We don't say than here. Than is for two things. The is for one thing from the group. Small is the same. The smallest. Good has its own word, the best. Ada said it too: the middle is the best place.
+Narron: [steady] The tallest is one child from the whole class. We say the, tallest, in the class. We don't say than here. Than is for two things. The is for one thing from the group. Small is the same. The smallest. Good has its own word, the best. Ada said it too: the middle is the best place.
 Narron: [gentle] Why does Anna stand behind him?
 Ada: [soft] Anna asked me. Every year, she stands in the corner at the back, and in every photo the edge cuts her face in half. This year, after lunch, she came to my desk and said, "Can I stand behind Tom? He is a very good friend."
 Narron: [warmly] She left the corner for him.
@@ -51,9 +51,9 @@ Ada: [serious] He does. Every year he says in a loud voice, "Smallest in front, 
 Narron: [gentle] Good. Then Tom hears his name first. Tell the photographer your plan before the children come.
 Ada: [soft] Yes. At half past eight, at my classroom door, before anyone is there.
 Narron: [gentle] Good. Tom comes at half past four. Cut the sign now.
-Ada: [steady] Yes. Tom's line on the door frame tells me how much.
+Ada: [steady] Yes. I hold the sign next to Tom's line on the door frame, and I cut it well under the line.
 Narron: [gentle] I'll wait here.
-Ada: [steady] Done. I cut it under Tom's line. The sign is very small now. It can't hide his face.
+Ada: [steady] Done. It's well under Tom's line. The sign is very small now. It can't hide his face.
 Narron: [gentle] How small is it now?
 Ada: [steady] Smaller than Tom. His whole face is above it.
 Narron: [gentle] And the star?
@@ -93,11 +93,10 @@ Ada: [soft] Yes. Then his mum came to the door. Tom said goodbye, and Anna went 
 Narron: [warmly] She does. And the old photo?
 Ada: [soft] I keep it in the drawer. Tomorrow the new photo goes next to it. Thank you for waiting. I think I say it better when someone is near.
 Narron: [warmly] You said it, Ada. You looked at him, and he saw you.
-Narron: [warmly] Ada, Listener, we are going to say these lines together. Say them with me if you want.
-Narron: [steady] Tom is taller than the sign.
-Narron: [steady] Anna is the tallest in the class.
-Narron: [steady] Anna is a very good friend.
-Ada: [steady] Tom is taller than the sign. Anna is the tallest in the class. Anna is a very good friend.
+Narron: [warmly] Ada, Listener, one more time. Ada, is the sign taller than Tom now?
+Ada: [steady] No. Tom is taller than the sign.
+Narron: [gentle] And who is the tallest in the class?
+Ada: [smiling] Anna is the tallest in the class. And she is a very good friend.
 Narron: [warmly] Listener, say one line about your own life, about two people or two things you know, if you want.
 Narron: [steady] That's the end of today's lesson.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.
