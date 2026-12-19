@@ -15,7 +15,7 @@ Lời thu: `working_space/dialogue/episodes/NS-06.txt` — chỉ câu nói. ID, 
 | Chỗ ngồi | Phòng học nhỏ có cửa ở thư viện công cộng, sáng thứ Bảy. Ren đặt phòng một giờ để nói thành tiếng. Trên bàn: đồng hồ hẹn giờ nhà bếp của Ren (dùng để luộc trứng) và điện thoại có báo cáo cùng bản ghi của thứ Bảy trước. Không số nhà, không tên đường, không tên chỗ làm. Chữ `table` trong thoại chỉ bảng số của báo cáo. Cái bàn là `desk` |
 | Mở | Câu đầu là việc người nghe làm được hôm nay: nói báo cáo tìm thấy gì và con số không cho thấy gì, như Ren làm trước bài thi thứ Hai. Rồi chào kênh. Narron nói Ren sống gần, sáng thứ Bảy, phòng học ở thư viện, một giờ, thứ Hai chín giờ máy tính hỏi một câu và có 45 giây, việc ở bếp khách sạn, đồng hồ và điện thoại. Ren chào, nói đồng hồ là của bếp nhà, dùng cho trứng. Khoảng một phút |
 
-Lời thoại 2014 từ. Ở 160 từ một phút, khoảng 12,6 phút. Trong cửa sổ thường 12–15 phút.
+Lời thoại 2016 từ. Ở 160 từ một phút, khoảng 12,6 phút. Trong cửa sổ thường 12–15 phút.
 
 Giọng bài: thoải mái. Câu đùa nằm trong chuyện: đồng hồ trứng, con gái đếm 45 trên đồng hồ bếp, "tôi là thợ bánh ở thư viện", Mika "đọc con số khá". Câu đùa không vào lời giải, không thay lần dừng.
 
@@ -111,7 +111,7 @@ Lần ba, sau câu của Ren về báo cáo năm 2013. Narron nói không có nh
 
 Narron đóng vai màn hình lần hai, câu hỏi mới. Bíp rơi trên because như tuần trước, nhưng anh đang nói. Ren nghe bản cũ rồi giữ bản mới cạnh nó. Mika trả lời. Narron chào để khép chuyện: `I'm glad, Ren. Did Mika answer your message?`
 
-Shadow: Trước đó Narron hỏi giả sử Mika hỏi lại tối nay thì Ren viết gì (`Say Mika asks again tonight`); Ren nói: cả hai nhóm khá lên trong cùng 45 giây, `It may help. I don't know how much.` Rồi Narron mời Ren và người nghe nói cùng, rồi nói bốn câu, câu thứ tư là `It may help. I don't know how much.` Ren nói lại cả bốn trong một lượt.
+Shadow: Trước đó Narron hỏi giả sử Mika hỏi lại tối nay thì Ren viết gì (`Say Mika asks again tonight`); Ren nói: cả hai nhóm khá lên trong cùng 45 giây, `It may help. I don't know how much.` Rồi Narron mời Ren và người nghe nói cùng, rồi nói bốn câu, câu thứ tư là `It may help. I don't know how much.` Ren nói lại từng câu ngay sau Narron, mỗi câu một lượt.
 
 `In the same 45 seconds, both groups said more.`
 
