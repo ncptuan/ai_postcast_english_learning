@@ -47,7 +47,7 @@ Narron: [curious] Does the report have numbers?
 Ren: [steady] Yes, a table with numbers. At midnight I read it. The report is in Japanese, and I can read that. Fluency has two numbers. One is how many sounds a person says in one second. The other is how much of the 45 seconds a person is really talking. Both went up.
 Narron: [curious] Did one group go up more?
 Ren: [steady] The table says no. About the same. Nobody was ahead.
-Narron: [curious] The time really talking. Is that your twenty seconds of nothing?
+Narron: [curious] The time really talking. Is that where your twenty seconds of nothing shows?
 Ren: [sorry] Yes. Last Saturday I talked for maybe twenty-five of the 45. The report says that in the same 45 seconds, both groups said more.
 Narron: [warmly] Hey, Listener.
 Narron: [steady] Ren's twenty seconds of nothing is a low number for time really talking. In the report, that number went up.
@@ -71,9 +71,9 @@ Ren: [steady] The report says seven or eight words in a sentence. About the same
 Narron: [curious] How many words is it? I worked in a bakery for six years.
 Ren: [unsure] Eight words. That sounds like a child. I worked in a bakery. I liked the people. That's not a job sentence.
 Narron: [curious] Was it clear?
-Ren: [steady] It was clear. Yes. It's shorter than my big sentence, and it ends.
+Ren: [steady] It's clear. Yes. It's shorter than my big sentence, and it ends.
 Narron: [warmly] And nobody waits twenty seconds for it.
-Ren: [sorry] Now I see. The long sentences don't come by Monday. My plan is gone.
+Ren: [sorry] Now I see. I can't count on long sentences by Monday. My plan is gone.
 Narron: [gentle] Your phone is lighting up.
 Ren: [steady] It's Mika, my wife. She wants to know if the report is good news. Yes or no.
 Narron: [curious] What do you write?
@@ -98,7 +98,7 @@ Ren: [steady] So I make mistakes, and I keep going. I don't know what the hotel 
 Narron: [curious] And the shadowing tonight?
 Ren: [smiling] Ten minutes, with the podcast. It may help. I don't know how much, and that's okay.
 Narron: [warmly] Do you want to try it again, and record it? I'm the screen again. New question, like Monday. Question two. What do you do on a day off? Go.
-Ren: [steady] On my day off I walk my daughter to school. Then I make lunch. We go to the park. She runs, and I watch. I like Sunday, because
+Ren: [steady] On my day off I make breakfast for my daughter. Then I make lunch. We go to the park. She runs, and I watch. I like Sunday, because
 Narron: [warmly] That's the timer.
 Ren: [smiling] It rang on because again.
 Narron: [smiling] Same word. New question. That's four sentences, and you started a fifth. You didn't wait.
@@ -114,10 +114,13 @@ Narron: [curious] Say Mika asks again tonight. Does shadowing work? What do you 
 Ren: [steady] Both groups got better in the same 45 seconds. It may help. I don't know how much.
 Narron: [warmly] Ren, Listener, we are going to say these lines together. Say them with me if you want.
 Narron: [steady] In the same 45 seconds, both groups said more.
+Ren: [steady] In the same 45 seconds, both groups said more.
 Narron: [steady] The table does not show longer sentences.
+Ren: [steady] The table does not show longer sentences.
 Narron: [steady] Both groups practiced. There was no group that did nothing.
+Ren: [steady] Both groups practiced. There was no group that did nothing.
 Narron: [steady] It may help. I don't know how much.
-Ren: [steady] In the same 45 seconds, both groups said more. The table does not show longer sentences. Both groups practiced. There was no group that did nothing. It may help. I don't know how much.
+Ren: [steady] It may help. I don't know how much.
 Narron: [warmly] Listener, say one line about something you want to try. What do you know about it, and what don't you know yet? Say it if you want.
 Narron: [warmly] That's the end of today's lesson.
 Narron: [warmly] Subscribe on YouTube or like this video, and follow us on Facebook or TikTok, or donate. The links are in the description.
