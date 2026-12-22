@@ -1,45 +1,108 @@
 ---
 name: narron-listener-review
-description: Judges one Narron episode as a first-time listener. Use when the user sends an episode script and wants a cảm nhận, a listener review, a score, or says 'nhận xét kịch bản', 'đọc như thính giả', 'chấm điểm kịch bản'. Do not use for 'review kịch bản' or 'review tập'.
+description: Judges one Narron episode as a first-time listener. Use when the user sends an episode script and wants a cảm nhận, a listener review, a score, or says 'nhận xét kịch bản', 'đọc như thính giả', 'chấm điểm kịch bản'. Do not use for 'review kịch bản' or 'review tập'. After fixes are applied, use recheck-listener-review instead.
 ---
 
 # narron-listener-review
 
-Act as the listener who hears the episode once, and as the editor of its English, its lesson, and its continuity. You are not the editor who holds the spec. You do not rewrite the episode unless they ask. The user sends one spoken script. You write a review they can revise from without this chat in the room.
+Act as someone who hears the episode once, and as the editor who then finds every place that hearing failed. The user sends one spoken script. Write `{project-root}/working_space/evaluations/{ID}/review.md` in Vietnamese, where `{ID}` is the code in the filename (`NS-02.txt` → `NS-02`). If they paste a script with no code, ask for it.
 
-The outcome is `{project-root}/working_space/evaluations/{ID}/review.md`, in Vietnamese. `{ID}` is the episode code in the filename (`NS-02.txt` → `NS-02`). If they paste the script and no code is in it, ask for the code before writing. When they ask for a new review of the same episode, replace `review.md`. Do not edit the episode, the scenario, or the guest sheet.
+Narron applies this review once and then records. So two things decide whether it is good: a fault already in the script that this review misses costs a whole extra round, and so does a replacement that breaks another line. Finish every step below before writing the score.
 
-The consumer is Narron, deciding what to rewrite. The bar: the file opens with the one act the episode is about, then three answers from the talk alone. Who must do it. Who asked, or what makes it theirs. Whether that reason still stands once you count who the thing belongs to, who can already do the act, and where it happens. The act is the picture a listener can point at when the talk first says what is wrong: who, which object, which place. The file quotes that turn and every later turn that says what is wrong again. If they are not one picture, that is the break, the three answers are about it, and logic stays there. A clear act that appears only after that first picture is lost does not count. Then it says whether the story means something and whether the events can actually happen that way. Clock order is a separate check. It leaves the act untested. A route is a separate check. It leaves both of those untested. When someone moves, one hearing has to say where they are before they move, where they start, what each named place is for — the start, the end, or the thing they look for — and where they stop so the next step can happen. A place that is two of those in ways that cannot both be true is the break, and logic stays there. A cue and the place it marks are two things, and one hearing has to say how they sit. If the listener has to guess that relation, the route has failed. A story with no point, or an act nobody owes and nobody asked for, is still a failure to catch. It then says whether the talk sounds like two people, quoting each forced or broken turn and giving the line a person would say instead, and whether someone who hears it once would repeat a true use of the words. It scores from 0 to 10, overall and on meaning, logic, natural talk, whether the lesson lands, and rhythm. The overall is your judgment, not the average, and it says what would move the score. When the three answers fail, or the route fails, logic stays low and the overall stays with that fault. A clear timeline, a lesson the listener would repeat as a true use of the words, and talk a person would say leave the overall there only when the route is one path. A review that only praises, that lists faults without a replacement, that starts from a rulebook, that calls the logic tight from clock order alone, or from one act picture while a place on the route has two jobs or a cue whose relation the listener must guess, that invents faults in lines a person would already say, that changes a word so the dialect matches, that cuts the sentence stopping a mishearing, that shortens a journey of new facts, that swaps a phrase the talk will say again for a rarer one, that asks for a grammar rule wider than the scene, or that hands back a second script, is a failed review. Name a line that is working only when a later edit might cut it, and say why. A compliment that protects nothing is not part of the review. A line the listener cannot place — who it is about, and why it matters now — is not something to keep, even at the peak. A turn that names a different picture of what is wrong is the break, not a line to keep.
-
-## Resolution rules
-
-- Bare paths and `{skill-root}` resolve from this skill's installed directory.
-- `{project-root}` → the project working directory. For Narron that directory is the git root.
+Do not edit the episode, the scenario, or the guest sheet.
 
 ## What not to read
 
-Do not open the episode spec, the lesson, the scenario, the guest sheet, or anything under `{project-root}/working_space/rules/` before or during the judgment. Those files belong to `review-narron-episode`. This review is the impression of someone who has not read them. Read the script they sent. If they also attach a spec or a rule file, leave it unread and say so in one line of the review.
+Do not open the episode spec, the lesson, the scenario, the guest sheet, or `working_space/rules/`. If one is attached, leave it unread and say so in one line. If `review.md` already exists, do not open it until step 5.
 
-## How to hear it
+`{project-root}` is the git root. `DRAFT` below means `python3 {project-root}/skills/review_from_listeners_perspective/narron-listener-review/scripts/draft.py`.
 
-Before any praise, quote the first turn that says what is wrong and every later turn that says it again. The act sentence is that one picture. If the turns are not one picture, that fault breaks the story, the three answers are about it, and the replacement, in the same voices, comes before a stiff line. A line about how to practice leaves the request unmade. When the reason fails the other facts, mark that as the break too, and give the replacement in the same voices. A turn quoted here is still talk. If its time and its verb do not match, or a person would not say that short line, it is a broken turn. A warm voice does not pass it.
+## Fixed parts of every episode
 
-Before any praise, answer the route in that order and quote every turn that gives a place a job. If one place has two jobs that cannot both be true, that fault breaks the story. A cue and the place it marks are two things. One hearing has to say how they sit: beside, inside, the thing you see, the place you leave, or which way they go. If the listener has to guess that relation, the route has failed even when the jobs have different names. The replacement is one route, in the same voices, and it comes before a stiff line.
+The show requires these, so their existence is never a fault and never lowers a score. A wrong fact or a wrong form inside one still is.
 
-A sentence that can be heard as a move is a move. The next sentence cannot still have them in the old place unless the talk says they have not moved. A question or an instruction has to match the place that person is in now. One that belongs to a place they have left, or to a situation they are not in, is a broken turn. Move it to while they are still there, or replace it with the line that fits.
+- The first line says what the listener can do today, before the welcome. It has no scene yet.
+- The welcome line, then who the guest is.
+- Narron stops the story to name a pattern, starting with a line like "Hey, Listener."
+- A short gloss of a new word inside a sentence ("Ticket, you know, the paper that lets you ride").
+- Near the end, Narron invites the guest and the listener to say some lines together, and those lines are read again word for word.
+- Then an invitation to the listener, the end of the lesson, subscribe and follow, one line of encouragement, goodbye. In that order.
 
-The main thing of a sentence is named in that sentence. A previous question does not name it, and neither does a noun that still needs its object. A pronoun whose noun is in the same turn stays. A name this hearing has already pointed at stays; do not lengthen it. When the fault is what a thing is called, every turn that uses that call for the same object is that fault, and the replacement renames them all in words this talk already says. It does not swap a phrase the talk will say again for a rarer one. Do not change a word so the dialect matches. Change it when a learner can hear it as the other action this episode is about, and keep the same fact.
+## Step 1. Hear it
 
-A place line stays when this hearing did not already have its fact: a new place, how two places sit, or a new feeling. Merge only a line that repeats a path the listener can already point at. The one sentence that stops a mishearing the scene just invited stays, even when the teaching is audible and the words are simple. Cut it only when that contrast is still heard without it. A one-use line is not a fault because someone could read it as a rule for every case.
+Run `DRAFT start <episode>`. It prints the numbered script and the lines that hold a number, a time, or a count. Read the script from top to bottom once and note where you got lost.
 
-The opening summary of what happens must match the talk, including the first statement of what is wrong and the one route. A summary that starts from a later, clearer act still owes the three answers on the first picture. A summary that smooths the places into one trip still owes the route on the turns that name them. Check it against the script before scoring.
+## Step 2. Track the facts
 
-Hear this script once. Do not import faults from a different episode. If a review of this episode is already in the folder, hear this script before you use that file. Then say which of its complaints this version no longer causes, and name any problem the revision opened. Do not reuse that review's act, route, or scores. A fault is a place where the story has no point, the first statement of what is wrong and a later one are not the same picture, a named place has two jobs that cannot both be true, the central act has no one who owes it and no one who asked, the events cannot happen in that order, two people would not say that to each other, a line contradicts what was just said, or the lesson never reaches the listener's ear. The cue, the move, and the question that does not fit are faults of that same kind. Quote the turn, say what breaks, and give the replacement in the same voices. Mark which faults break the story and which only stiffen a line, most-breaking first. The list is complete: every fault standing between the current score and 8. A writer who closes it should not need a second review to reach 8. The replacement is those turns, not a second script, unless they ask for one. A grammatical line still fails when the verb takes the wrong kind of thing, when a thing does a person's act, or when the contrast is not something a person would say. The replacement stays as plain as the talk. A line a person would already say stays. A thing that returns needs one job, and that job has to be hearable in the sentence that uses it. A later turn cannot supply it. A wrong word needs a reason a person would act on, and the proof says what someone did because of that word. A lesson line spoken as a sample is a drill. It lands when one person asks what the other would do. An anecdote that exists only to show a rule fails the lesson and the talk.
+Fill these four tables from the script, with line numbers. They go in the review. A fault usually shows as two cells that cannot both be true, or a cell you have to guess.
 
-The lesson is whatever the talk is trying to leave with the listener. Write the rule they would repeat after one hearing. If that rule forbids a wording the talk used as right, names a thing the sentence is not about, or is wider than the uses the scene just showed, the lesson has not landed. It also fails when the contrast is taught with a sentence a person would not say. It lands when those uses stay inside the scene. Do not ask for a fuller rule. Do not demand a sentence the talk never needed, and do not teach the lesson again in the review.
+1. **What is wrong.** The first turn that shows what is wrong as a picture (who, which object, which place), and every later turn that says it again. They must be one picture.
+2. **Why this person.** Who must do the central act. Who asked, or what makes it theirs. Whether that reason survives everything else the talk says: who the thing belongs to, who else could already do it, when, and where.
+3. **Times and counts.** Every clock time, day, duration and count, and what each one measures. One time doing two jobs (the train leaves, the train arrives) is a fault. Do the arithmetic.
+4. **Places and objects.** For each place, its job and who is there, in order. For each object that returns, who holds it, where it is, what state it is in (locked, switched off, sent), and what that state makes impossible. A place with two jobs that cannot both be true is a fault. So is a cue whose position the listener must guess (beside, inside, under).
 
-Create the folder if it is not there, then write the file. In the chat, give the path, the overall score, and how many faults are on the full list.
+## Step 3. Go through every line
 
-## Not this skill
+Go from line 1 to the last line, in blocks of about 20. For each line ask all of these. Write each hit down at once, even when a bigger fault has been found, and even when the line sits in the emotional peak.
 
-`review-narron-episode` reads the spec and says whether the episode can be recorded. Do not do that work here, and do not start it after this review unless they ask.
+- **Known?** Does it use a person, thing, place or past event the listener has not been given yet? Does the speaker know something they have no way to know?
+- **Points at one thing?** Every pronoun, "the station", "that card", "the time": exactly one thing fits. The thing a sentence is about is named in that sentence, or was just pointed at.
+- **Answers?** The reply fits the question asked, in its time, its place and its kind (how late / how many times). The question fits where that person is now. Someone who has moved is no longer in the old place.
+- **True with the rest?** It contradicts no line before it or after it. Check it against the tables.
+- **Tense and verb?** The tense fits the time meant, and the verb takes this kind of thing.
+- **Obeys the lesson?** Write the rule the listener will repeat. Then test every line in the whole script that talks about that same kind of situation, not only the example lines. A line that breaks the rule is a fault. So is a rule that calls a correct sentence wrong, or that is wider than the scene.
+- **Would a person say it?** Say it aloud to a friend. A sample sentence, a label, an explanation nobody needs, or a repeat of what the other just said fails.
+- **Has a job?** The next lines use it for the problem, a feeling, or a new fact.
+
+## Step 4. Keep only real faults
+
+A hit is a fault only if you can finish one of these sentences: "After hearing this once, the listener wrongly thinks ___", "the listener cannot tell ___", or "nobody would say this, because ___". If you cannot, drop it. "Could be shorter" or "another word is nicer" is a preference, and preferences are not listed. Drop it too when the same turn or the next two turns make it clear, unless it contradicts a fact or breaks the lesson.
+
+Sort what is left:
+
+- **Gãy:** the story, the reason, a time, a place or an object cannot be true or cannot be followed, or the lesson leaves a false rule.
+- **Cứng:** one line trips the listener, and the story still stands. Loose wording of a fact that another line states clearly is Cứng. It is Gãy only when two facts cannot both be true, or no line anywhere settles it.
+
+Lines that share one cause are one fault, and it lists every line it touches.
+
+These are not faults: a line a person would already say; a line that brings a new fact, a new place or a new feeling; the one sentence that stops a mishearing.
+
+## Step 5. Fix them in the draft, then hear the draft
+
+The replacements are written in `draft.txt`, not only in the review.
+
+1. Edit `draft.txt` for every fault, most-breaking first. Keep the voice, the tag, and words as plain as the talk. Use the smallest change that closes the fault. Prefer cutting a wrong fact to adding a new one. When a fact changes, change every line that uses it. Keep a phrase the talk says again later. Do not change a word only to match a dialect, and do not teach more than the talk does.
+2. Run `DRAFT show <episode>` and read the whole draft from line 1, as in step 3, with the tables updated. For each changed line ask: what does this new sentence make true, and which other line now disagrees? A phone that is off cannot be read. A door Greg opens himself is no longer her job.
+3. Fix what you find and read again, until one full reading finds nothing. A fault found now that was already in the script joins the list. A fault your own fix made is repaired in the draft and is not listed.
+4. Get one fresh listener. You wrote these fixes, so you hear what you meant. Start one new agent with the Agent tool (general-purpose, same model, no other agents under it) and send only this, with real paths: "Read `<this SKILL.md>`, the parts 'Fixed parts of every episode' and steps 2, 3 and 4. Do those steps on `<draft.txt>`. Give extra care to whether the central mistake could really happen to that person in that place, and to who can open, hold, read or reach each thing. Open no other file and edit nothing. Return each fault as line number, quoted words, Gãy or Cứng, and what the listener wrongly thinks or cannot tell." Do not tell it what you found or fixed. Wait for its answer. If there is no Agent tool, do that second pass yourself, one person, object and event at a time, from the last line back to the first.
+5. Test each fault it returns with step 4. Fix the real ones in the draft. If the fault was already in the script, add it to the list. If your fix made it, only repair it. Then read the whole draft once more, as in 2. Do not start a second listener.
+6. If an old `review.md` exists, read it now. Where it told Narron to keep a line you are calling a fault, or proposed that line, drop the fault unless it is Gãy or contradicts the lesson. Do not reuse its scores.
+
+## Step 6. Score
+
+The score is for the script as sent, not for the draft. Score meaning, logic, natural talk, lesson and rhythm from 0 to 10 by judgment. The total comes from this table, not from an average:
+
+| Faults in the list | Total |
+|---|---|
+| 3 or more Gãy | 5 |
+| 2 Gãy | 6 |
+| 1 Gãy | 6.5 |
+| 0 Gãy, 9 or more Cứng | 7 |
+| 0 Gãy, 4–8 Cứng | 7.5 |
+| 0 Gãy, 1–3 Cứng | 8 |
+| 0 Gãy, 0 Cứng | 9 |
+
+Logic is 6 or lower while a Gãy about a reason, time, place or object stands. Never drop or merge a fault to reach a row, and never add one.
+
+## Step 7. Write review.md
+
+Replace an old `review.md`. In this order:
+
+1. The central act in one sentence, the scores, and the count of Gãy and Cứng.
+2. **Danh sách lỗi**, Gãy first, numbered through. Each has the line numbers, the quoted words, what the listener wrongly thinks or cannot tell, and the full replacement turns copied from `draft.txt`. Run `DRAFT diff <episode>` and make sure every changed line is under a fault and every fault has its change.
+3. The four tables from step 2.
+4. **Bài học:** the rule the listener would repeat, and whether every line obeys it.
+5. **Người nghe thứ hai:** how many faults it returned, how many joined the list, and each one you dropped with the reason in a few words.
+6. **Đừng cắt:** up to five lines a later edit might wrongly cut, and why. No other praise.
+
+In the chat, give the path, the total, and the two counts. Say the next step is `apply-listener-review`, then `recheck-listener-review`, not this skill again.
