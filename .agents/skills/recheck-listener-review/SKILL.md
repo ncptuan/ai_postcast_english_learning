@@ -1,30 +1,55 @@
 ---
 name: recheck-listener-review
-description: Rescores a listener review from the current script. Use when the user says 'chấm lại file review', 'so với kịch bản hiện tại', or sends a review.md and the episode and wants to know if it reaches 8. Do not use for 'review kịch bản', 'review tập', or a first listener review.
+description: Rescores a listener review after its fixes are applied. Use when the user says 'chấm lại file review', 'chấm lại sau khi sửa', 'so với kịch bản hiện tại', or sends a review.md and the episode and wants to know if it reaches 8. Do not use for 'review kịch bản', 'review tập', or a first listener review.
 ---
 
 # recheck-listener-review
 
-Act as the scorer of the review in hand. The user sends that review and the episode as it is now. Score only the findings already in that review. A fault the review did not name is out of this pass, including a new break in the act or the route.
+Act as the scorer of the review in hand. Answer two questions about the episode as it is now: is each fault that review listed closed, and did the edits break anything? Lines that were not edited were already judged, so a new complaint about one is out of this pass. That is what lets the score settle.
 
-The outcome is the next score file beside the review. The consumer is Narron, deciding whether this episode is ready or the same listed faults still have to be edited, without this chat. The bar: every finding the review still counts as wrong is closed, partial, or still open against the current line; the review's own scores move only for that reason; the file says whether the total now reaches 8. The episode is not edited. The review they sent is not edited. No replacement line: that review already has one.
-
-## Resolution rules
-
-- `{project-root}` → the project working directory.
+The outcome is the next score file beside the review. Narron uses it to decide whether to record. Do not edit the episode or the review.
 
 ## What to read
 
-Read the review they sent and the episode they sent. Try each path as written, then `{project-root}/` plus what remains. Use the first path that exists. If they send only the review, the episode is the file that review names, or else `{project-root}/working_space/dialogue/episodes/{ID}.txt`, where `{ID}` is the episode id in the review's folder or title.
+Read the review and the episode. Try each path as written, then under `{project-root}/` (the git root). If only the review is sent, the episode is `{project-root}/working_space/dialogue/episodes/{ID}.txt`, where `{ID}` is the review's folder. Do not open the lesson spec, `planning.md`, `working_space/rules/`, or `_bmad-output/specs/`.
 
-Do not open the lesson spec, `planning.md`, anything under `working_space/rules/`, or `{project-root}/_bmad-output/specs/`. Judge a finding only by whether a listener still hits what that review named.
+## Step 1. The listed faults
 
-## The score file
+Mark each one, quoting the current line:
 
-Write it beside the review as the next unused name in that series: `review-v2.md`, then `review-v3.md`. Never overwrite a file that is already there. Write in the language of the review they sent. Keep that review's score names. The file is a rescore, so leave out the review's hearing sections.
+- **Đã đóng:** a listener no longer hits that complaint.
+- **Còn một phần:** smaller, still there.
+- **Còn nguyên:** the line still shows what the review named. A nearby sentence that changed is not a fix.
 
-Closed means a listener no longer hits that complaint. Partial means the complaint is smaller and still there. Still open means the current line still shows what the review named. A nearby sentence that changed is not a fix. Quote the current line that shows the status. A note the review says to keep is not a fault.
+## Step 2. The edited lines
 
-Move a score only when the findings that review tied to it changed status. Say why it moved. The total reaches 8 only when every finding that review listed as standing between the previous total and 8 is closed. One partial or still-open finding on that list leaves the total under 8. When the review has no such list, 8 requires every finding it still counts as wrong to be closed.
+Run `python3 {project-root}/skills/review_from_listeners_perspective/narron-listener-review/scripts/draft.py since <episode>`. It prints every line that changed since the review heard the script. If it says a file is missing, use the lines the review's replacements touched.
 
-A rescore that adds a fault the review did not name, writes a replacement, or raises the total to 8 while a listed finding is still open is a failed rescore.
+Read the whole episode once with that list beside you. Then fill a table with one row for every edited line: the line number, what the new words make true (who, where, when, how many, who holds or opens what), every other line in the episode about that same person, object, place or time, and whether they can all be true. Look too for a reference that lost its thing, a question that no longer fits its answer, and a break of the lesson's rule. The table goes in the file.
+
+Every doubt you had goes in the file. If two lines cannot both be true as spoken, it counts as a fault, even when you can invent an explanation the talk never says. Count a new fault only when an edited line is part of it, and only when you can say what the listener wrongly thinks or cannot tell. A preference is not a fault. Give each new fault its replacement, checked against the rest of the script. An old fault gets none: its review has one.
+
+If you happen to hear a real break in lines nobody edited, put it in one line under **Ngoài phạm vi**. It does not change the score.
+
+## Step 3. The score
+
+Count what stands: listed faults that are partly or fully open, plus new faults. Each is Gãy (the story, reason, time, place or object cannot be true or followed, or the lesson leaves a false rule) or Cứng (one line trips, the story stands; loose wording of a fact another line states clearly is Cứng). An older review may use other names for these two. The total comes from this table:
+
+| Faults standing | Total |
+|---|---|
+| 3 or more Gãy | 5 |
+| 2 Gãy | 6 |
+| 1 Gãy | 6.5 |
+| 0 Gãy, 9 or more Cứng | 7 |
+| 0 Gãy, 4–8 Cứng | 7.5 |
+| 0 Gãy, 0–3 Cứng | 8 |
+
+A recheck stops at 8. It did not judge the unedited lines again, so it cannot say more than ready.
+
+Keep the review's other score names, and move one only when a fault tied to it changed status or a new fault belongs to it. Say why.
+
+## The file
+
+Write the next unused name in the series: `review-v2.md`, then `review-v3.md`. Never overwrite one. Use the language of the review. Put the total and whether it reaches 8 first, then the status of each listed fault, then new faults from the edits, then the table of edited lines, then Ngoài phạm vi if there is any.
+
+In the chat, give the path, the total, and what is left. At 8, say it is ready. Under 8, the next step is `apply-listener-review` on this new file.
