@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render a two-speaker script to one mp3 via the ElevenLabs Text to Dialogue API.
+"""Render a two-speaker script to one mp3, with ElevenLabs (default) or a local Voicebox.
 
 Script format — one turn per line:
 
@@ -13,6 +13,9 @@ Usage:
     cp .env.example .env          # put ELEVENLABS_API_KEY in .env
     cp voices.example.json voices.json
     python3 render_dialogue.py episodes/episode.example.txt
+
+Local and free (open the Voicebox app first; voices are in voicebox_voices.json):
+    python3 render_dialogue.py episodes/episode.example.txt --engine voicebox
 """
 
 from __future__ import annotations
@@ -26,6 +29,8 @@ import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
+
+import voicebox_engine
 
 API = "https://api.elevenlabs.io/v1/text-to-dialogue"
 HERE = Path(__file__).resolve().parent
@@ -140,13 +145,31 @@ def stitch(parts: list[Path], out: Path) -> None:
     print("ffmpeg not found; parts were joined by appending mp3 bytes. Speech was not slowed.", file=sys.stderr)
 
 
+def render_voicebox(args: argparse.Namespace) -> None:
+    voices_path = args.voices if args.voices != HERE / "voices.json" else HERE / "voicebox_voices.json"
+    voices = json.loads(voices_path.read_text())
+    turns = parse_script(args.script.read_text(), voices)
+    out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
+    if out.exists() and not args.force:
+        raise SystemExit(f"{out} already exists. Use --force to replace it, or --out for another file.")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    voicebox_engine.render(turns, voices, out)
+    print(out)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Render a Narron/guest script to one mp3.")
     parser.add_argument("script", type=Path, help="Script file, one 'Name: line' per turn")
     parser.add_argument("--voices", type=Path, default=HERE / "voices.json")
     parser.add_argument("--out", type=Path, default=None, help="Output mp3 (default: out/<script name>.mp3)")
-    parser.add_argument("--model", default="eleven_v4")
+    parser.add_argument("--model", default="eleven_v4", help="ElevenLabs model")
+    parser.add_argument("--engine", choices=["elevenlabs", "voicebox"], default="elevenlabs")
+    parser.add_argument("--force", action="store_true", help="voicebox: overwrite an existing mp3")
     args = parser.parse_args()
+
+    if args.engine == "voicebox":
+        render_voicebox(args)
+        return
 
     load_env(HERE / ".env")
     api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()

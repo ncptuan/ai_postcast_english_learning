@@ -1,0 +1,21 @@
+{
+  "Narron":  {"profile": "Narron", "engine": "chatterbox_turbo", "tempo": 1.0},
+  "Emilia":  {"kokoro": "af_bella"},
+  "Mateo":   {"kokoro": "am_michael"},
+  "Yara":    {"kokoro": "af_sarah"},
+  "Saskia":  {"kokoro": "af_nova"},
+  "Linnea":  {"kokoro": "af_kore"},
+  "Noor":    {"kokoro": "af_aoede"},
+  "Dalia":   {"kokoro": "af_nicole"},
+  "Elif":    {"kokoro": "af_heart"},
+  "Ewa":     {"kokoro": "af_alloy"},
+  "Hugo":    {"kokoro": "am_fenrir"},
+  "Priya":   {"kokoro": "af_river"},
+  "Ada":     {"kokoro": "af_jessica"},
+  "Minjun":  {"kokoro": "am_eric"},
+  "Leila":   {"kokoro": "af_sky"},
+  "Callum":  {"kokoro": "am_liam"},
+  "Marta":   {"kokoro": "af_sarah"},
+  "Asha":    {"kokoro": "af_bella"},
+  "Ren":     {"kokoro": "am_puck"}
+}

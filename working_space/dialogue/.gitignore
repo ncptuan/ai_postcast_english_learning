@@ -2,3 +2,4 @@
 voices.json
 out/
 voice-samples
+__pycache__/
