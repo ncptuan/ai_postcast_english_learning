@@ -205,7 +205,22 @@ Tiền tố của `voice_id`: `af_` nữ Mỹ, `am_` nam Mỹ, `bf_` nữ Anh, `
 - Thêm khoảng nghỉ giữa các lượt và chuẩn hoá âm lượng.
 - API không có tham số tốc độ. Muốn đọc chậm lại, dùng ffmpeg `atempo` (ví dụ `atempo=0.9`).
 - Giữ nguyên tên và định dạng file đầu ra cũ thì các bước phía sau (phụ đề, render video) không phải sửa.
-- Với dự án Narron: `working_space/dialogue/render_dialogue.py` hiện **vẫn dùng ElevenLabs**. Phần nối sang Voicebox chưa làm.
+
+### Trong dự án Narron
+
+`render_dialogue.py` mặc định vẫn dùng ElevenLabs. Muốn dùng Voicebox, mở app rồi chạy từ gốc repo:
+
+```bash
+python3 working_space/dialogue/render_dialogue.py working_space/dialogue/episodes/{ID}.txt --engine voicebox
+```
+
+- Gán giọng trong `working_space/dialogue/voicebox_voices.json`. Nhân vật mới thì thêm một dòng.
+- Narron dùng giọng clone, khôi phục bằng **Import Voice** với `working_space/dialogue/profile-narron.voicebox.zip`.
+- Giọng Kokoro được tạo tự động trong Voicebox ở lần chạy đầu.
+- Script không ghi đè mp3 đã có. Thêm `--force` để thay, hoặc `--out` để ghi ra file khác.
+- Từng lượt thoại được lưu trong `out/{ID}-voicebox-parts`. Chạy lại chỉ sinh những câu đã đổi. Muốn đọc lại một câu, xoá file của câu đó.
+- Tag cảm xúc bị xoá. Narron chỉ giữ các tag Chatterbox Turbo hiểu.
+- Kokoro không giả được accent riêng của từng nhân vật; khách nghe giọng Mỹ.
 
 ## 9. Chưa kiểm chứng
 

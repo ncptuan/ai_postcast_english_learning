@@ -1,0 +1,128 @@
+"""Render a script with a local Voicebox server: one generation per turn, joined by ffmpeg.
+
+Used by render_dialogue.py --engine voicebox. Speaker settings are in voicebox_voices.json:
+    {"profile": "Narron", "engine": "chatterbox_turbo"}  a cloned voice saved in Voicebox
+    {"kokoro": "af_heart"}                               a Kokoro preset voice
+"tempo" is optional (ffmpeg atempo, default 0.9).
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import shutil
+import subprocess
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+BASE = "http://127.0.0.1:17493"
+PAUSE_SECONDS = 0.35
+DEFAULT_TEMPO = 0.9
+# Tags Chatterbox Turbo performs. Every other [tag] is removed before sending.
+CHATTERBOX_TAGS = {
+    "laugh", "chuckle", "gasp", "cough", "sigh", "groan", "sniff", "shush", "clear throat",
+    "angry", "crying", "dramatic", "fear", "happy", "narration", "sarcastic", "surprised",
+    "whispering", "advertisement",
+}
+
+
+def call(path: str, body: dict | None = None):
+    data = None if body is None else json.dumps(body).encode()
+    req = urllib.request.Request(BASE + path, data=data, headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as res:
+            payload = res.read()
+            return payload if res.headers.get_content_type().startswith("audio/") else json.loads(payload)
+    except urllib.error.HTTPError as exc:
+        raise SystemExit(f"Voicebox {exc.code} {path}: {exc.read().decode('utf-8', 'replace')}") from exc
+    except urllib.error.URLError as exc:
+        raise SystemExit(f"Cannot reach Voicebox at {BASE}. Open the Voicebox app first.") from exc
+
+
+def clean_text(text: str, engine: str) -> str:
+    def keep(match: re.Match) -> str:
+        tag = match.group(1).strip().lower()
+        return f"[{tag}]" if engine == "chatterbox_turbo" and tag in CHATTERBOX_TAGS else ""
+
+    return " ".join(re.sub(r"\[([^\]]*)\]", keep, text).split())
+
+
+def resolve(name: str, spec: dict, profiles: dict[str, str]) -> tuple[str, str]:
+    """Return (profile_id, engine), creating a Kokoro preset profile when missing."""
+    if "kokoro" in spec:
+        label = f"kokoro_{spec['kokoro']}"
+        if label not in profiles:
+            profiles[label] = call("/profiles", {
+                "name": label, "language": "en", "voice_type": "preset", "preset_engine": "kokoro",
+                "preset_voice_id": spec["kokoro"], "default_engine": "kokoro",
+            })["id"]
+        return profiles[label], "kokoro"
+    if spec["profile"] not in profiles:
+        raise SystemExit(
+            f"{name}: Voicebox has no voice named '{spec['profile']}'. "
+            "Import profile-narron.voicebox.zip with Import Voice."
+        )
+    return profiles[spec["profile"]], spec["engine"]
+
+
+def generate(profile_id: str, engine: str, text: str, out: Path) -> None:
+    job = call("/generate", {"profile_id": profile_id, "engine": engine, "text": text})
+    deadline = time.time() + 900
+    while time.time() < deadline:
+        row = call(f"/history/{job['id']}")
+        if row["status"] == "completed":
+            partial = out.with_suffix(".partial")
+            partial.write_bytes(call(f"/audio/{job['id']}"))
+            partial.replace(out)
+            return
+        if row["status"] == "failed":
+            raise SystemExit(f"Voicebox failed on: {text}\n{row['error']}")
+        time.sleep(2)
+    raise SystemExit(f"Voicebox did not finish within 15 minutes: {text}")
+
+
+def stitch(parts: list[tuple[Path, float]], out: Path) -> None:
+    args, chains = [], []
+    for i, (path, tempo) in enumerate(parts):
+        args += ["-i", str(path)]
+        chains.append(
+            f"[{i}:a]atempo={tempo},loudnorm=I=-18:TP=-1.5:LRA=11,"
+            f"aresample=44100,aformat=channel_layouts=mono,apad=pad_dur={PAUSE_SECONDS}[a{i}]"
+        )
+    joined = "".join(f"[a{i}]" for i in range(len(parts)))
+    graph = ";".join(chains) + f";{joined}concat=n={len(parts)}:v=0:a=1[out]"
+    subprocess.run(
+        ["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", graph, "-map", "[out]",
+         "-c:a", "libmp3lame", "-b:a", "128k", str(out)],
+        check=True,
+    )
+
+
+def render(turns: list[tuple[str, str]], voices: dict[str, dict], out: Path) -> None:
+    if not shutil.which("ffmpeg"):
+        raise SystemExit("The voicebox engine needs ffmpeg on PATH.")
+    profiles = {p["name"]: p["id"] for p in call("/profiles")}
+    part_dir = out.parent / f"{out.stem}-voicebox-parts"
+    part_dir.mkdir(parents=True, exist_ok=True)
+
+    parts: list[tuple[Path, float]] = []
+    for index, (speaker, raw) in enumerate(turns, 1):
+        spec = voices[speaker]
+        profile_id, engine = resolve(speaker, spec, profiles)
+        text = clean_text(raw, engine)
+        if not text:
+            continue
+        # The name carries a hash of voice and words, so a rerun only redoes what changed.
+        key = hashlib.sha1(f"{profile_id}|{engine}|{text}".encode()).hexdigest()[:10]
+        part = part_dir / f"{index:03d}_{speaker}_{key}.wav"
+        state = "cached"
+        if not part.exists():
+            started = time.time()
+            generate(profile_id, engine, text, part)
+            state = f"{time.time() - started:.0f}s"
+        print(f"{index}/{len(turns)} {speaker}: {state}", flush=True)
+        parts.append((part, float(spec.get("tempo", DEFAULT_TEMPO))))
+    stitch(parts, out)

@@ -29,3 +29,5 @@ python3 render_dialogue.py episodes/ten-tap.txt
 Tập dài bị cắt thành nhiều phần. Máy chưa có ffmpeg, nên ghép mp3 sẽ kém sạch. Cài một lần:
 brew install ffmpeg
 Sau đó chạy lại lệnh trên.
+
+Dùng Voicebox (chạy trên máy, không tốn phí) thay ElevenLabs: thêm `--engine voicebox`. Xem `working_space/docs/voicebox-huong-dan.md`.
