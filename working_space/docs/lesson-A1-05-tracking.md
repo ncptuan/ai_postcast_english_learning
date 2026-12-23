@@ -273,7 +273,7 @@ Chưa kiểm: xem và nghe trọn video, xem trên điện thoại, người h�
 - Narron thấy ổn, không yêu cầu sửa video, phụ đề hay bản dịch.
 - Chưa có người học A1 xem thử và làm ba câu hỏi (plan khuyên, không bắt buộc).
 
-## Bước 5. Thumbnail và mô tả (2026-12-23) — chờ Narron duyệt và đăng
+## Bước 5. Thumbnail và mô tả (2026-12-23) — đã duyệt, chờ đăng
 
 ### 5.1. Đã làm
 
@@ -311,8 +311,11 @@ Skill viết cho podcast, nên lesson làm khác ở các điểm:
 
 ### 5.5. Còn chờ Narron
 
-- Duyệt ảnh và chữ.
 - Đăng riêng tư, gửi link, điền link qua lại, rồi công khai. Podcast A1-05 cũng chưa có `link.md`.
+
+### 5.6. Narron duyệt (2026-12-23)
+
+- Narron duyệt thumbnail và phần chữ ngay lượt đầu, không yêu cầu sửa.
 
 ## Bài học cho workflow
 
@@ -340,3 +343,4 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Bước 4 | Mỗi ID cần thêm `subs.vi.json`; lệnh `srt` báo lỗi nếu lệch câu | `narron-video` |
 | Bước 4 | Narron duyệt ngay lượt đầu: phụ đề tiếng Anh chỉ ở câu bảng không viết, tiếng Việt để trong `.srt` riêng. Giữ cách này cho các ID sau | `narron-video` |
 | Bước 5 | Lesson cần thư mục, kiểu ảnh và stamp tiêu đề riêng. Đưa vào `references/lesson.md` của skill | `narron-thumbnail` |
+| Bước 5 | Narron duyệt: ảnh bảng phấn có nhãn LESSON, tiêu đề kết bằng `Narron English Lesson`, không ghi A1. Giữ cho các ID sau | `narron-thumbnail` |

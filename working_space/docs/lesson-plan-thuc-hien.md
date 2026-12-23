@@ -25,7 +25,7 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 | 2 | Audio A1-05 | Xong |
 | 3 | Bảng phấn và đoạn thử 20 giây | Xong |
 | 4 | Video lesson A1-05 hoàn chỉnh | Xong |
-| 5 | Thumbnail, mô tả và đăng A1-05 | **Chờ Narron duyệt và đăng** |
+| 5 | Thumbnail, mô tả và đăng A1-05 | **Đã duyệt, chờ Narron đăng** |
 | 6 | Quy tắc lesson và script kiểm tra | Chưa làm |
 | 7 | Sửa bốn skill | Chưa làm |
 | 8 | Chạy thử flow trên ba ID khác | Chưa làm |
@@ -152,3 +152,4 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | 2026-12-23 | Narron duyệt tiếng phấn. Bước 4: xuất hai video đầy đủ 3:20, phụ đề đốt vào hình, `.srt` tiếng Anh và tiếng Việt. Chờ Narron xem |
 | 2026-12-23 | Narron duyệt cả hai video. Bước 4 xong. Tiếp theo là bước 5 |
 | 2026-12-23 | Bước 5: thumbnail bảng phấn, tiêu đề, mô tả, caption, bài Facebook cho lesson A1-05. Chờ Narron duyệt và đăng |
+| 2026-12-23 | Narron duyệt thumbnail và phần chữ của bước 5. Còn đăng video và gửi link |
