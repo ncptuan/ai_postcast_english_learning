@@ -12,15 +12,18 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 - Làm A1-05 bằng tay trước (bước 1–5), rồi mới sửa skill (bước 6–7).
 - Xong việc nào thì đánh dấu `[x]` việc đó và cập nhật bảng dưới.
 - Podcast đã có thì chỉ đọc, không sửa.
+- Viết kịch bản thì đối chiếu từng mục với đặc tả gốc để tìm chỗ thiếu.
+- Mỗi ID có một file tracking trong `docs/`, ghi lại từng bước đã làm: [A1-05](lesson-A1-05-tracking.md).
+- Mỗi lần review cũng ghi vào file tracking: đã kiểm gì, kết quả, đã sửa gì, và bài học cho workflow. Bước 6 và 7 viết skill từ phần bài học này.
 
 ## Tiến độ
 
 | Bước | Việc | Trạng thái |
 |---|---|---|
 | 0 | Chốt thiết kế | Xong |
-| 1 | Kịch bản lesson A1-05 | **Tiếp theo** |
-| 2 | Audio A1-05 | Chưa làm |
-| 3 | Bảng phấn và đoạn thử 20 giây | Chưa làm |
+| 1 | Kịch bản lesson A1-05 | Xong |
+| 2 | Audio A1-05 | Xong |
+| 3 | Bảng phấn và đoạn thử 20 giây | **Tiếp theo** |
 | 4 | Video lesson A1-05 hoàn chỉnh | Chưa làm |
 | 5 | Thumbnail, mô tả và đăng A1-05 | Chưa làm |
 | 6 | Quy tắc lesson và script kiểm tra | Chưa làm |
@@ -30,19 +33,19 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 
 ## Bước 1. Kịch bản lesson A1-05
 
-- [ ] Viết file cặp `working_space/lesson/beginning_to_c2/A1-05/pair.md` theo mục 4. Podcast A1-05 đã thu, nên lấy câu chung từ podcast.
-- [ ] Viết `lesson.md` cùng thư mục, từ bản nháp ở mục 10. Mỗi câu ghi rõ bảng làm gì: viết, vẽ, lau hoặc để trống.
-- [ ] Viết `working_space/dialogue/episodes/A1-05-lesson.txt`, chỉ gồm lời đọc.
-- [ ] Tự kiểm tra theo mục 6: đúng đặc tả, 400–550 từ, câu chung có trong cả hai kịch bản, không lộ đáp án việc giao nghe.
+- [x] Viết file cặp `working_space/lesson/beginning_to_c2/A1-05/pair.md` theo mục 4. Podcast A1-05 đã thu, nên lấy câu chung từ podcast.
+- [x] Viết `lesson.md` cùng thư mục, từ bản nháp ở mục 10. Mỗi câu ghi rõ bảng làm gì: viết, vẽ, lau hoặc để trống.
+- [x] Viết `working_space/dialogue/episodes/A1-05-lesson.txt`, chỉ gồm lời đọc.
+- [x] Tự kiểm tra theo mục 6: đúng đặc tả, 400–550 từ, câu chung có trong cả hai kịch bản, không lộ đáp án việc giao nghe.
 
 **Narron duyệt:** lời giảng có dễ hiểu và đúng ý không.
 
 ## Bước 2. Audio A1-05
 
-- [ ] Thêm cách ghi khoảng lặng vào kịch bản, và cho `render_dialogue.py` chèn đúng chỗ, với cả Voicebox và ElevenLabs. Kịch bản podcast cũ phải chạy như trước.
-- [ ] Thu một đoạn ngắn bằng Voicebox, nghe cạnh podcast A1-05 để so giọng Narron. Giống thì dùng Voicebox (không tốn phí), lệch thì dùng ElevenLabs.
-- [ ] Thu cả bài ra `dialogue/out/A1-05-lesson.mp3`. Tổng thời lượng 3–5 phút.
-- [ ] Lấy thời điểm từng từ từ audio.
+- [x] Thêm cách ghi khoảng lặng vào kịch bản, và cho `render_dialogue.py` chèn đúng chỗ, với cả Voicebox và ElevenLabs. Kịch bản podcast cũ phải chạy như trước.
+- [x] Thu một đoạn ngắn bằng Voicebox, nghe cạnh podcast A1-05 để so giọng Narron. Giống thì dùng Voicebox (không tốn phí), lệch thì dùng ElevenLabs.
+- [x] Thu cả bài ra `dialogue/out/A1-05-lesson.mp3`. Tổng thời lượng 3–5 phút.
+- [x] Lấy thời điểm từng từ từ audio.
 
 **Narron duyệt:** tốc độ đọc, và khoảng lặng có đủ để trả lời không.
 
@@ -52,7 +55,7 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 - [ ] Chép động cơ vẽ Chalkboard vào repo, kèm giấy phép và font EMS Delight. Bỏ chữ Hán, ô kẻ và bảng trượt.
 - [ ] Làm trang vẽ dùng chung, đọc nội dung từ file dữ liệu của từng ID.
 - [ ] Làm bốn thao tác: viết theo từng từ, vẽ hình, lau, để trống.
-- [ ] Làm bộ hình cho A1-05: hộp, mặt bàn, dấu ghim, phố, xe buýt.
+- [ ] Làm bộ hình cho A1-05: hộp, mặt bàn, dấu ghim, phố, xe buýt, người (đứng, ngồi), khung thành phố, sách, ghế, cửa hàng, trường, tờ giấy, mũi tên.
 - [ ] Làm hai bố cục, dọc trước rồi ngang. Không có Narron trên bảng.
 - [ ] Xuất 6–8 ảnh tĩnh mỗi khung và xem bản dọc trên điện thoại.
 - [ ] Xuất đoạn 20 giây bản dọc, có một câu ví dụ và một lần viết sai rồi lau.
@@ -85,7 +88,7 @@ Kết quả: `animation/A1-05-lesson/A1-05-lesson.vertical.mp4` và `A1-05-lesso
 - [ ] Viết `_bmad-output/specs/spec-lesson-video/SPEC.md` từ những gì đã đạt ở A1-05, gồm cả khung riêng cho khoá NS.
 - [ ] Viết `pair_status.py {ID}` theo mục 3.3 đến 3.5, kèm test.
 - [ ] Sửa câu kết trong SPEC podcast thành "today's episode". Chỉ áp dụng cho tập mới.
-- [ ] Cập nhật `AGENTS.md` với đường dẫn và lệnh mới.
+- [ ] Cập nhật `AGENTS.md` với đường dẫn và lệnh mới, gồm dòng `[pause 3]` trong file lời đọc.
 
 **Xong khi:** script báo đúng trạng thái của 19 ID đang có podcast.
 
@@ -93,7 +96,7 @@ Kết quả: `animation/A1-05-lesson/A1-05-lesson.vertical.mp4` và `A1-05-lesso
 
 Sửa trong `skills/`, rồi chép sang `.claude/skills/` và `.agents/skills/`. Giữ nguyên tên skill. Quy tắc lesson nằm ở `references/lesson.md` của từng skill.
 
-- [ ] `narron-episode`: lập file cặp, viết cả hai kịch bản.
+- [ ] `narron-episode`: lập file cặp, viết cả hai kịch bản, đối chiếu từng mục với đặc tả và ghi file tracking.
 - [ ] `review-narron-episode`: chấm cả hai trong một lượt, ra kết luận riêng từng bên và phần liên kết.
 - [ ] `narron-video`: podcast dùng renderer cũ, lesson dùng bảng phấn.
 - [ ] `narron-thumbnail`: làm cả hai bộ. Podcast mới mở tiêu đề bằng câu chuyện.
@@ -136,3 +139,9 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | Ngày | Đã làm hoặc đã đổi |
 |---|---|
 | 2026-12-23 | Chốt thiết kế: flow hai lượt, Chalkboard, viết theo lời, hai khung với khung dọc là chính, không có Narron trên bảng, giữ tên skill |
+| 2026-12-23 | Viết xong bước 1: `pair.md`, `lesson.md`, `A1-05-lesson.txt` (28 lượt, 419 từ). Câu chung có trong cả hai kịch bản, đáp án không nằm trong lesson. Bổ sung danh sách hình ở bước 3. Chờ duyệt |
+| 2026-12-23 | Đối chiếu lesson A1-05 với đặc tả, sửa 3 chỗ thiếu (nay 29 lượt, 449 từ). Thêm file tracking. Vẫn chờ duyệt |
+| 2026-12-23 | Narron duyệt bước 1 sau khi sửa lượt 2, 18, 28 và việc giao nghe (29 lượt, 454 từ). Tiếp theo là bước 2 |
+| 2026-12-23 | Bước 2: thêm `[pause 3]`, thu `A1-05-lesson.mp3` bằng Voicebox ở tempo 0,85 (3:20), lấy `words.json`. Chờ Narron so giọng và nghe duyệt |
+| 2026-12-23 | Review audio: lời, thời lượng, khoảng lặng, âm lượng đạt. Sửa `align_words.py` để từ không bắt đầu trong quãng lặng, tạo lại `words.json`. Vẫn chờ Narron nghe duyệt |
+| 2026-12-23 | Narron nghe và duyệt audio, giữ bản Voicebox, không thu lại. Bước 2 xong. Tiếp theo là bước 3 |

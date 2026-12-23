@@ -84,13 +84,13 @@ def generate(profile_id: str, engine: str, text: str, out: Path) -> None:
     raise SystemExit(f"Voicebox did not finish within 15 minutes: {text}")
 
 
-def stitch(parts: list[tuple[Path, float]], out: Path) -> None:
+def stitch(parts: list[tuple[Path, float, float]], out: Path) -> None:
     args, chains = [], []
-    for i, (path, tempo) in enumerate(parts):
+    for i, (path, tempo, pause) in enumerate(parts):
         args += ["-i", str(path)]
         chains.append(
             f"[{i}:a]atempo={tempo},loudnorm=I=-18:TP=-1.5:LRA=11,"
-            f"aresample=44100,aformat=channel_layouts=mono,apad=pad_dur={PAUSE_SECONDS}[a{i}]"
+            f"aresample=44100,aformat=channel_layouts=mono,apad=pad_dur={pause}[a{i}]"
         )
     joined = "".join(f"[a{i}]" for i in range(len(parts)))
     graph = ";".join(chains) + f";{joined}concat=n={len(parts)}:v=0:a=1[out]"
@@ -101,15 +101,23 @@ def stitch(parts: list[tuple[Path, float]], out: Path) -> None:
     )
 
 
-def render(turns: list[tuple[str, str]], voices: dict[str, dict], out: Path) -> None:
+def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Path, tempo_override: float | None = None) -> None:
     if not shutil.which("ffmpeg"):
         raise SystemExit("The voicebox engine needs ffmpeg on PATH.")
     profiles = {p["name"]: p["id"] for p in call("/profiles")}
     part_dir = out.parent / f"{out.stem}-voicebox-parts"
     part_dir.mkdir(parents=True, exist_ok=True)
 
-    parts: list[tuple[Path, float]] = []
-    for index, (speaker, raw) in enumerate(turns, 1):
+    parts: list[tuple[Path, float, float]] = []
+    total = sum(1 for speaker, _ in turns if speaker is not None)
+    index = 0
+    for speaker, raw in turns:
+        if speaker is None:
+            # A written pause replaces the short gap after the turn above it.
+            path, tempo, pause = parts[-1]
+            parts[-1] = (path, tempo, float(raw) + (0 if pause == PAUSE_SECONDS else pause))
+            continue
+        index += 1
         spec = voices[speaker]
         profile_id, engine = resolve(speaker, spec, profiles)
         text = clean_text(raw, engine)
@@ -123,6 +131,6 @@ def render(turns: list[tuple[str, str]], voices: dict[str, dict], out: Path) -> 
             started = time.time()
             generate(profile_id, engine, text, part)
             state = f"{time.time() - started:.0f}s"
-        print(f"{index}/{len(turns)} {speaker}: {state}", flush=True)
-        parts.append((part, float(spec.get("tempo", DEFAULT_TEMPO))))
+        print(f"{index}/{total} {speaker}: {state}", flush=True)
+        parts.append((part, tempo_override or float(spec.get("tempo", DEFAULT_TEMPO)), PAUSE_SECONDS))
     stitch(parts, out)
