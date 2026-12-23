@@ -173,7 +173,7 @@ Sau shadowing và lời mời tự nói, Narron hướng đến khán giả và 
 CTA cần ngắn, rõ và tự nhiên. Tách ý để người nghe hiểu rằng họ có thể chọn hành động phù hợp; không gộp thành câu dài gây nhầm lẫn.
 
 Ví dụ:
-“That's the end of today's lesson. Please subscribe on YouTube or like this video. You can also follow us on Facebook and TikTok, or support the show with a donation. The links are in the description.”
+“That's the end of today's episode. Please subscribe on YouTube or like this video. You can also follow us on Facebook and TikTok, or support the show with a donation. The links are in the description.”
 
 Sau đó là một câu động viên, rồi:
 “See you in the next episode. Bye.”

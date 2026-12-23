@@ -26,8 +26,8 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 | 3 | Bảng phấn và đoạn thử 20 giây | Xong |
 | 4 | Video lesson A1-05 hoàn chỉnh | Xong |
 | 5 | Thumbnail, mô tả và đăng A1-05 | **Đã duyệt, chờ Narron đăng** |
-| 6 | Quy tắc lesson và script kiểm tra | Chưa làm |
-| 7 | Sửa bốn skill | Chưa làm |
+| 6 | Quy tắc lesson và script kiểm tra | Xong |
+| 7 | Sửa bốn skill | **Tiếp theo** |
 | 8 | Chạy thử flow trên ba ID khác | Chưa làm |
 | 9 | Làm bù các ID cũ | Chưa làm |
 
@@ -85,10 +85,10 @@ Kết quả: `animation/A1-05-lesson/A1-05-lesson.vertical.mp4` và `A1-05-lesso
 
 ## Bước 6. Quy tắc lesson và script kiểm tra
 
-- [ ] Viết `_bmad-output/specs/spec-lesson-video/SPEC.md` từ những gì đã đạt ở A1-05, gồm cả khung riêng cho khoá NS.
-- [ ] Viết `pair_status.py {ID}` theo mục 3.3 đến 3.5, kèm test.
-- [ ] Sửa câu kết trong SPEC podcast thành "today's episode". Chỉ áp dụng cho tập mới.
-- [ ] Cập nhật `AGENTS.md` với đường dẫn và lệnh mới, gồm dòng `[pause 3]` trong file lời đọc.
+- [x] Viết `_bmad-output/specs/spec-lesson-video/SPEC.md` từ những gì đã đạt ở A1-05, gồm cả khung riêng cho khoá NS.
+- [x] Viết `pair_status.py {ID}` theo mục 3.3 đến 3.5, kèm test.
+- [x] Sửa câu kết trong SPEC podcast thành "today's episode". Chỉ áp dụng cho tập mới.
+- [x] Cập nhật `AGENTS.md` với đường dẫn và lệnh mới, gồm dòng `[pause 3]` trong file lời đọc.
 
 **Xong khi:** script báo đúng trạng thái của 19 ID đang có podcast.
 
@@ -153,3 +153,6 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | 2026-12-23 | Narron duyệt cả hai video. Bước 4 xong. Tiếp theo là bước 5 |
 | 2026-12-23 | Bước 5: thumbnail bảng phấn, tiêu đề, mô tả, caption, bài Facebook cho lesson A1-05. Chờ Narron duyệt và đăng |
 | 2026-12-23 | Narron duyệt thumbnail và phần chữ của bước 5. Còn đăng video và gửi link |
+| 2026-12-23 | Bước 6: viết SPEC lesson, `lesson/pair_status.py` kèm 10 test, đổi câu kết podcast thành "today's episode", cập nhật `AGENTS.md`. Script báo đúng 19 ID. Chờ Narron duyệt |
+| 2026-12-23 | Review bước 6: test và 19 ID đạt, còn 4 chỗ cần sửa trong `pair_status.py` và 1 chỗ trong SPEC lesson (tracking mục 6.4). Chưa sửa |
+| 2026-12-23 | Sửa hết các chỗ review nêu (17 test đạt). Bước 6 xong. Tiếp theo là bước 7. Bước 5 vẫn chờ Narron đăng và gửi link |
