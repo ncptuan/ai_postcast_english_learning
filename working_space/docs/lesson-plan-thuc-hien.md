@@ -23,7 +23,7 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 | 0 | Chốt thiết kế | Xong |
 | 1 | Kịch bản lesson A1-05 | Xong |
 | 2 | Audio A1-05 | Xong |
-| 3 | Bảng phấn và đoạn thử 20 giây | **Tiếp theo** |
+| 3 | Bảng phấn và đoạn thử 20 giây | Xong |
 | 4 | Video lesson A1-05 hoàn chỉnh | Chưa làm |
 | 5 | Thumbnail, mô tả và đăng A1-05 | Chưa làm |
 | 6 | Quy tắc lesson và script kiểm tra | Chưa làm |
@@ -51,14 +51,14 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 
 ## Bước 3. Bảng phấn và đoạn thử 20 giây
 
-- [ ] Ghim phiên bản lemo-opuscar trong repo này, commit `439b98a`.
-- [ ] Chép động cơ vẽ Chalkboard vào repo, kèm giấy phép và font EMS Delight. Bỏ chữ Hán, ô kẻ và bảng trượt.
-- [ ] Làm trang vẽ dùng chung, đọc nội dung từ file dữ liệu của từng ID.
-- [ ] Làm bốn thao tác: viết theo từng từ, vẽ hình, lau, để trống.
-- [ ] Làm bộ hình cho A1-05: hộp, mặt bàn, dấu ghim, phố, xe buýt, người (đứng, ngồi), khung thành phố, sách, ghế, cửa hàng, trường, tờ giấy, mũi tên.
-- [ ] Làm hai bố cục, dọc trước rồi ngang. Không có Narron trên bảng.
+- [x] Ghim phiên bản lemo-opuscar trong repo này, commit `439b98a`.
+- [x] Chép động cơ vẽ Chalkboard vào repo, kèm giấy phép và font EMS Delight. Bỏ chữ Hán, ô kẻ và bảng trượt.
+- [x] Làm trang vẽ dùng chung, đọc nội dung từ file dữ liệu của từng ID.
+- [x] Làm bốn thao tác: viết theo từng từ, vẽ hình, lau, để trống.
+- [x] Làm bộ hình cho A1-05: hộp, mặt bàn, dấu ghim, phố, xe buýt, người (đứng, ngồi), khung thành phố, sách, ghế, cửa hàng, trường, tờ giấy, mũi tên.
+- [x] Làm hai bố cục, dọc trước rồi ngang. Không có Narron trên bảng.
 - [ ] Xuất 6–8 ảnh tĩnh mỗi khung và xem bản dọc trên điện thoại.
-- [ ] Xuất đoạn 20 giây bản dọc, có một câu ví dụ và một lần viết sai rồi lau.
+- [x] Xuất đoạn 20 giây bản dọc, có một câu ví dụ và một lần viết sai rồi lau.
 
 **Narron duyệt:** chữ chạy khớp lời, không trễ, không lộ trước, và đọc rõ trên điện thoại. Đây là điểm duyệt quan trọng nhất. Chưa đạt thì sửa ở đây, không đi tiếp.
 
@@ -145,3 +145,7 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | 2026-12-23 | Bước 2: thêm `[pause 3]`, thu `A1-05-lesson.mp3` bằng Voicebox ở tempo 0,85 (3:20), lấy `words.json`. Chờ Narron so giọng và nghe duyệt |
 | 2026-12-23 | Review audio: lời, thời lượng, khoảng lặng, âm lượng đạt. Sửa `align_words.py` để từ không bắt đầu trong quãng lặng, tạo lại `words.json`. Vẫn chờ Narron nghe duyệt |
 | 2026-12-23 | Narron nghe và duyệt audio, giữ bản Voicebox, không thu lại. Bước 2 xong. Tiếp theo là bước 3 |
+| 2026-12-23 | Bước 3: chép động cơ phấn vào `animation/chalk/`, làm trang vẽ chung và `board.json` cho A1-05, xuất 8 ảnh mỗi khung và đoạn thử 21 giây. Chờ Narron xem trên điện thoại |
+| 2026-12-23 | Narron hài lòng với đoạn thử, muốn bảng sáng hơn. Làm 3 màu mới để chọn |
+| 2026-12-23 | Narron chọn bảng xanh lá. Xuất lại đoạn thử và ảnh tĩnh hai khung. Bước 3 xong. Tiếp theo là bước 4 |
+| 2026-12-23 | Làm sớm tiếng phấn của bước 4 cho đoạn thử (`chalk/sfx.mjs`). Chờ Narron nghe |
