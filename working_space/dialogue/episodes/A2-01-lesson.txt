@@ -1,0 +1,38 @@
+Narron: [clear] I'm meeting Jane. Is that now, or later? The words look like now, but it can be a plan for later.
+Narron: [warmly] Hi, I'm Narron. Today you will learn to talk about plans you have arranged.
+Narron: [steady] Here is the big idea. Am, is, or are, then a verb ending in ing. When you add a time, it can be a plan.
+Narron: [steady] It is for a plan that is arranged, often with another person.
+Narron: [steady] Look at this sentence. I'm meeting Jane at 8 o'clock on Saturday.
+Narron: [steady] Where is Jane now? We don't know. The meeting is later, on Saturday.
+Narron: [steady] I'm, then meeting. The time is 8 o'clock on Saturday.
+Narron: [steady] Think of your own calendar. You write the name, the day, and the hour. That is a plan you can say like this.
+Narron: [steady] Another one. We are having dinner with friends tonight.
+Narron: [steady] With we, use are. Then having, and then tonight.
+Narron: [clear] Be careful. We don't say: I, meeting Jane. You need am. I am meeting Jane.
+Narron: [steady] The time tells people when. Look. I'm seeing the dentist tomorrow.
+Narron: [steady] Seeing the dentist sounds like now. Tomorrow moves it to the next day.
+Narron: [steady] You can use tonight, tomorrow, this weekend, or on Saturday.
+Narron: [steady] My father is buying his own ticket tomorrow morning.
+Narron: [steady] With my father, use is. Buying ends in ing, and tomorrow morning is the time.
+Narron: [steady] His flight is arriving at seven fifteen. That is a time on a calendar.
+Narron: [steady] Now you can say a plan. Next, ask about a plan.
+Narron: [steady] Now ask. Is Sasha arriving today?
+Narron: [steady] Is moves to the front. Then Sasha, then arriving.
+Narron: [steady] To ask about the plan, start with what. What are you doing this weekend?
+Narron: [steady] What, then are, then you, then doing. Then the time.
+Narron: [clear] We don't say, what you are doing? Are comes before you.
+Narron: [warmly] Your turn. I'll say a sentence with something missing. You say the missing part.
+Narron: [steady] Number one. The word is meet. I'm, blank, Jane on Saturday.
+[pause 3]
+Narron: [steady] Meeting. I'm meeting Jane on Saturday.
+Narron: [steady] Number two. Say am, is, or are. We, blank, having dinner tonight.
+[pause 3]
+Narron: [steady] Are. We are having dinner tonight.
+Narron: [steady] Number three. Make a question. Start with is. Sasha is arriving today.
+[pause 3]
+Narron: [steady] Is Sasha arriving today?
+Narron: [steady] So: am, is, or are, a verb with ing, and a time. In a question, am, is, or are comes before the person.
+Narron: [steady] What are you doing tomorrow morning? Think of your own answer.
+Narron: [warmly] In our podcast, Minjun's father is flying to America, and Minjun needs to send him a card with the plan.
+Narron: [steady] Listen for tonight. After I leave, where is Minjun going, and what for?
+Narron: [warmly] The podcast is next. See you there.

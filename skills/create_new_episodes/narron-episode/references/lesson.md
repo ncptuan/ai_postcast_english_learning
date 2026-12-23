@@ -9,16 +9,16 @@ Paths below are under `{project-root}/working_space/`.
 Write it before either script. It has these headings, as in the A1-05 file:
 
 - `## Ý chính`: one or two sentences, the Trục of the lesson file.
-- `## Câu chung`: 1 to 3 numbered sentences, each `1. Sentence.`, locked by the lesson file. Both scripts say each one word for word.
+- `## Câu chung`: 1 to 3 numbered sentences, each `1. Sentence.`. Both scripts say each one word for word. Prefer a sentence that the lesson file locks and the podcast also says unchanged. If the podcast has none, take a podcast sentence that follows the lesson file's rules, and note in the tracking file that it comes from the story.
 - `## Phần riêng`: what only the lesson teaches, what only the podcast has.
 - `## Việc giao nghe`: what the viewer listens for in the podcast.
-- One line `**Đáp án, không đưa vào lesson:**` followed by the podcast sentence in backticks, with the answer words inside it in double quotes: `` `"The hotel is in the left."` ``. Without the double quotes the check fails.
-- `## Tiêu đề`: a table with both titles, written now, together. Lesson: opens with the grammar words a learner types, ends `Narron English Lesson`. New podcast: opens with the story, then what it teaches, ends `Narron English Podcast`, and names the accent the listener hears with the word accent (Giọng thu in `guest_into.md` when that row exists, otherwise Accent). Fill the podcast title after the guest is written. A podcast that already has `upload.md` keeps its title. Three parts split by ` | ` (`\|` inside the table), 100 characters or fewer, no level, no episode number.
+- One line `**Đáp án, không đưa vào lesson:**` followed by the whole podcast sentence in backticks, with only the words the viewer has to find inside double quotes (the lesson may not say those words together): `` `"The hotel is in the left."` ``. Without the double quotes the check fails.
+- `## Tiêu đề`: a table with both titles, written now, together. Lesson: opens with the grammar words a learner types, ends `Narron English Lesson`. New podcast: opens with the story, then what it teaches, ends `Narron English Podcast`, and names the accent the listener hears with the word accent (Giọng thu in `guest_into.md` when that row exists, otherwise Accent). Fill the podcast title after the guest is written. A podcast that already has `upload.md` keeps its title; if that title contradicts `guest_into.md` (for example the accent), copy it unchanged and tell Narron. Three parts split by ` | ` (`\|` inside the table), 100 characters or fewer, no level, no episode number.
 - `## Link YouTube`: a table, `chưa có` for both.
 
 When one side already exists, fill the pair file from it and write only the other:
 
-- Podcast exists: take the shared sentences and the listening task out of its txt, word for word.
+- Podcast exists: take the shared sentences out of its txt word for word, and choose one listening task yourself: something said aloud there that uses what the lesson teaches, preferably from the middle of the story.
 - Lesson exists but no podcast: keep `pair.md` as it is. The new story must say every shared sentence and contain the detail the lesson sends the viewer to hear.
 
 Order in one run: pair file, podcast, lesson, link check.
@@ -27,7 +27,7 @@ Order in one run: pair file, podcast, lesson, link check.
 
 Write `lesson/{course}/{ID}/lesson.md`: a table `| # | Lời Narron | Bảng |`, numbered from 1 through the whole file, in the parts below. The Bảng cell says what the board does: viết, vẽ, gạch, lau, để trống.
 
-Then write `dialogue/episodes/{ID}-lesson.txt` from the Lời column: one `Narron: [tag] words` line per row, same words, same order. A `[pause 3]` line goes right after each question and before its answer.
+Then write `dialogue/episodes/{ID}-lesson.txt` from the Lời column: one `Narron: [tag] words` line per row, same words, same order, with delivery tags as in `A1-05-lesson.txt`. A `[pause 3]` line goes right after each question and before its answer.
 
 Rules:
 
@@ -48,7 +48,7 @@ Grammar lesson (A1 to C2):
 | 4. Your turn | 40–60 s | three questions, `[pause 3]` after each |
 | 5. To the podcast | 15–25 s | the idea again, one thing to listen for |
 
-NS lesson (a way of practising, not grammar): (1) where learners go wrong, (2) the method in two or three steps, on the board, (3) Narron models one short sentence, (4) the viewer copies it twice, a `[pause …]` each time, (5) one thing to listen for. Keep the strength of claim the NS lesson file has; one learner's report is not a general rule. This frame has not been tried yet, so say so to Narron.
+NS lesson (a way of practising, not grammar): (1) where learners go wrong, (2) the method in two or three steps, on the board, (3) Narron models one short sentence, (4) the viewer does it twice **the way that NS lesson file describes**, (5) one thing to listen for. A method done after the speaker (repeat after a pause) puts the `[pause …]` after the model sentence. A method done at the same time as the speaker (shadowing) puts the `[pause …]` before it, to get ready, and the viewer speaks together with the next turn. Say clearly which one. An NS title opens with the practice words a learner types, such as "Shadowing English". Keep the strength of claim the NS lesson file has; one learner's report is not a general rule. Coaching and linking lines are allowed, but add no claim the file does not support. Tell Narron if the frame does not fit the method.
 
 The figures the board can already draw are in `animation/chalk/page/figures.js`. Use those first. They are shared: a new one is added, an existing one is not changed. Name any new figure the script needs when you report.
 
