@@ -450,6 +450,42 @@ Kiểm tra: 24/24 test đạt (thêm 4). `--all` đủ 19 ID, không ID nào l�
 
 Chưa kiểm: chưa có model nào chạy các skill, việc này ở bước 8. Đoạn lệch có sẵn trong `how-to-judge.md` (mục 7.4) vẫn để nguyên.
 
+## Bước 8 và 9 gộp một lần chạy (2026-12-23) — đang chạy
+
+### 8.1. Review giữa chừng (19:27, commit `532c25a`)
+
+Đã kiểm: đọc lời của 19 lesson mới (18 ID cũ và A2-02), chạy `pair_status.py --all`, so `words.json` với kịch bản, xem video NS-02 mỗi 10 giây ở cả hai khung, đọc phần skill mà lần chạy này đã sửa. Chưa kiểm: nghe audio, podcast A2-02, đối chiếu từng mục của 19 bài với đặc tả. Chỉ đọc, không sửa file nào của lần chạy.
+
+| Khâu | Tình trạng |
+| --- | --- |
+| Kịch bản | 19/19 có, liên kết đạt, Narron chưa duyệt |
+| Audio | 18/19 có mp3 (thiếu NS-05). Đang thu lại các lượt sai. Chưa bài nào `record`, tức chưa bài nào được duyệt |
+| Kịch bản đổi sau khi lấy `words.json` | A1-03, A1-04, A1-08, A1-09, A1-11, A1-12, A2-01. Phải lấy lại mốc từ |
+| Video | Chỉ NS-02, và đã cũ vì audio vừa thu lại |
+
+**Kịch bản cần sửa**
+
+| Bài, lượt | Vấn đề | Đề xuất |
+| --- | --- | --- |
+| NS-04, 14 | "three days in a row is better than once a day" so hai thứ không cùng loại, người nghe không hiểu | "The writer's example is the same text, three days in a row." |
+| A1-04, 18 | "So in the word there's, it means there is": không rõ "it" là gì | "In there's, apostrophe s means there is. In Lotte's bag, apostrophe s shows that the bag belongs to Lotte." |
+| A1-12, 15 | Nói "Better compares two sides" nhưng ví dụ "I am better at writing" chỉ có một bên | Dùng câu có than mà đặc tả đã in: "He is a better player than Ronaldo." |
+| A1-03, 11 | "One thing is happening, or many people are doing something. The form tells us it is happening." không dạy gì | "It can be one person or many people. We still use am, is, or are, and then ing." |
+| NS-03, 14–18 | Năm lượt kể ba người bất đồng về độ trễ, làm loãng ba bước | Rút còn một hoặc hai lượt, giữ tối thiểu 400 từ |
+| NS-01, 22–25 | Bài gọi là shadowing nhưng người xem nói **sau** Narron. NS-02 dạy nói cùng lúc, NS-03 nói lặp lại sau là cách khác | Nói rõ: "Here, you say it after me." |
+| NS-05, NS-06 | Là bài đọc nghiên cứu, nhiều từ khó (comprehensibility, intelligibility, accentedness), không phải cách luyện để làm mẫu | Tạm hoãn, Narron quyết định |
+
+**Video NS-02**
+
+- Bảng trống khi Narron đang nói, ở khoảng giây 95 và 155.
+- Hình nhỏ, nửa dưới bảng dọc gần như trống. Trang giấy và cái cửa ở cuối không cho biết đây là lời mời sang podcast.
+- "tone accent" viết liền nhau, đọc như một cụm từ sai.
+
+**Lỗi quy trình**
+
+- `pair_status.py` báo audio "có" cho 7 bài có `words.json` lệch kịch bản, vì chưa `record` nên không biết là cũ. Nên so chữ trong `words.json` với file txt.
+- Lần chạy này làm cả 19 kịch bản và gần hết audio trước điểm duyệt đầu tiên.
+
 ## Bài học cho workflow
 
 Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm vào đây.
@@ -485,3 +521,6 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Review bước 7 | `SKILL.md` và `references/lesson.md` không được chỉ hai hướng khác nhau. Quy tắc chung cho cả hai bên phải nằm ở chỗ luôn được đọc | Cả bốn skill |
 | Review bước 7 | So bảng bài học này với từng skill trước khi báo xong. Bước kiểm audio đã bị sót vì không skill nào nhận khâu audio | Cả bốn skill |
 | Review bước 7 | File đã tạo không có nghĩa là Narron đã duyệt. Chỉ `record` sau khi duyệt, và lấy bản ghi đó làm dấu đã duyệt | `narron-video` |
+| Review bước 8–9 | Làm hàng loạt thì phải dừng ở một bài mẫu cho mỗi khâu. Duyệt mẫu xong mới làm các bài còn lại | Cả bốn skill |
+| Review bước 8–9 | `words.json` phải khớp chữ với kịch bản. Không khớp thì audio chưa xong, kể cả khi chưa `record` | `pair_status.py` |
+| Review bước 8–9 | Câu so sánh dịch từ nguồn phải đọc lại như người học: hai vế có cùng loại không | `review-narron-episode` |
