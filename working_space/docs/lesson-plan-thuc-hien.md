@@ -27,8 +27,8 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 | 4 | Video lesson A1-05 hoàn chỉnh | Xong |
 | 5 | Thumbnail, mô tả và đăng A1-05 | **Đã duyệt, chờ Narron đăng** |
 | 6 | Quy tắc lesson và script kiểm tra | Xong |
-| 7 | Sửa bốn skill | **Tiếp theo** |
-| 8 | Chạy thử flow trên ba ID khác | Chưa làm |
+| 7 | Sửa bốn skill | Xong |
+| 8 | Chạy thử flow trên ba ID khác | **Tiếp theo** |
 | 9 | Làm bù các ID cũ | Chưa làm |
 
 ## Bước 1. Kịch bản lesson A1-05
@@ -96,12 +96,14 @@ Kết quả: `animation/A1-05-lesson/A1-05-lesson.vertical.mp4` và `A1-05-lesso
 
 Sửa trong `skills/`, rồi chép sang `.claude/skills/` và `.agents/skills/`. Giữ nguyên tên skill. Quy tắc lesson nằm ở `references/lesson.md` của từng skill.
 
-- [ ] `narron-episode`: lập file cặp, viết cả hai kịch bản, đối chiếu từng mục với đặc tả và ghi file tracking.
-- [ ] `review-narron-episode`: chấm cả hai trong một lượt, ra kết luận riêng từng bên và phần liên kết.
-- [ ] `narron-video`: podcast dùng renderer cũ, lesson dùng bảng phấn.
-- [ ] `narron-thumbnail`: làm cả hai bộ. Podcast mới mở tiêu đề bằng câu chuyện.
+- [x] `narron-episode`: lập file cặp, viết cả hai kịch bản, đối chiếu từng mục với đặc tả và ghi file tracking.
+- [x] `review-narron-episode`: chấm cả hai trong một lượt, ra kết luận riêng từng bên và phần liên kết.
+- [x] `narron-video`: podcast dùng renderer cũ, lesson dùng bảng phấn.
+- [x] `narron-thumbnail`: làm cả hai bộ. Podcast mới mở tiêu đề bằng câu chuyện.
 
 **Xong khi:** thử đủ bốn trường hợp ở mục 3.2, và bên đã có không bị đổi file nào.
+
+Đã thử bốn trường hợp bằng test của `pair_status.py`. Chưa có lần nào cho model chạy chính các skill; việc đó làm ở bước 8, trên Sonnet 5.6 medium.
 
 ## Bước 8. Chạy thử flow trên ba ID
 
@@ -156,3 +158,6 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | 2026-12-23 | Bước 6: viết SPEC lesson, `lesson/pair_status.py` kèm 10 test, đổi câu kết podcast thành "today's episode", cập nhật `AGENTS.md`. Script báo đúng 19 ID. Chờ Narron duyệt |
 | 2026-12-23 | Review bước 6: test và 19 ID đạt, còn 4 chỗ cần sửa trong `pair_status.py` và 1 chỗ trong SPEC lesson (tracking mục 6.4). Chưa sửa |
 | 2026-12-23 | Sửa hết các chỗ review nêu (17 test đạt). Bước 6 xong. Tiếp theo là bước 7. Bước 5 vẫn chờ Narron đăng và gửi link |
+| 2026-12-23 | Bước 7: bốn skill xử lý hai bên (mục `Two sides` và `references/lesson.md`), thêm `plan`, `snapshot`, `verify` cho `pair_status.py` (20 test đạt). Chưa cho model chạy thử skill. Chờ Narron duyệt |
+| 2026-12-23 | Review bước 7: 20 test đạt, còn 6 chỗ cần sửa và 5 chỗ nhỏ (tracking mục 7.5). Chưa sửa |
+| 2026-12-23 | Sửa hết 11 chỗ review nêu, thêm bước kiểm liên kết vào hai skill `apply-*` (24 test đạt). Bước 7 xong. Tiếp theo là bước 8. Bước 5 vẫn chờ Narron đăng và gửi link |

@@ -174,6 +174,91 @@ class Tree(unittest.TestCase):
         with self.assertRaises(ValueError):
             ps.status(self.root, "B1-01")
 
+    def actions(self, stage="write", **kw):
+        return {side: v["action"] for side, v in ps.plan(self.root, "A1-05", stage, **kw)["sides"].items()}
+
+    def test_plan_for_the_four_cases_and_the_existing_side_stays(self):
+        for has_podcast, has_lesson in ((False, False), (True, False), (False, True), (True, True)):
+            with self.subTest(podcast=has_podcast, lesson=has_lesson):
+                self.tearDown()
+                self.setUp()
+                if has_podcast:
+                    self.podcast()
+                if has_lesson:
+                    self.lesson()
+                self.assertEqual(self.actions(), {"podcast": "skip" if has_podcast else "make",
+                                                  "lesson": "skip" if has_lesson else "make"})
+                before = ps.outputs(self.root, "A1-05")
+                if not has_podcast:
+                    self.podcast()
+                if not has_lesson:
+                    self.lesson()
+                self.assertEqual(ps.changed_since(self.root, "A1-05", before), [])
+
+    def test_plan_one_side_redo_finish_and_blocked(self):
+        self.podcast()
+        self.assertEqual(self.actions(only="lesson"), {"podcast": "off", "lesson": "make"})
+        self.assertEqual(self.actions(redo=["podcast"])["podcast"], "redo")
+        self.assertEqual(self.actions("video"), {"podcast": "blocked", "lesson": "blocked"})
+        self.put("lesson/c/A1-05/lesson.md")
+        self.assertEqual(self.actions()["lesson"], "finish")
+
+    def test_verify_fails_when_an_existing_file_changes(self):
+        self.podcast()
+        saved = str(self.root / "before.json")
+        self.assertEqual(self.run_main("snapshot", "A1-05", saved)[0], 0)
+        self.lesson()
+        self.assertEqual(self.run_main("verify", "A1-05", saved)[0], 0)
+        self.put("dialogue/episodes/A1-05.txt", "Linnea: changed\n")
+        code, text = self.run_main("verify", "A1-05", saved)
+        self.assertEqual(code, 1)
+        self.assertIn("dialogue/episodes/A1-05.txt", text)
+
+    def recorded_lesson(self):
+        self.lesson()
+        self.put("dialogue/out/A1-05-lesson.mp3")
+
+    def test_plan_video_goes_on_when_only_the_word_times_are_missing(self):
+        self.recorded_lesson()
+        side = ps.plan(self.root, "A1-05", "video")["sides"]["lesson"]
+        self.assertEqual(side["action"], "make")
+        self.assertIn("words.json", side["text"])
+
+    def test_plan_stops_on_a_stale_previous_stage(self):
+        self.recorded_lesson()
+        self.put("animation/A1-05-lesson/words.json")
+        ps.record(self.root, "A1-05", "lesson", "audio")
+        self.assertEqual(self.actions("video")["lesson"], "make")
+        self.put("dialogue/episodes/A1-05-lesson.txt", "Narron: changed\n")
+        side = ps.plan(self.root, "A1-05", "video")["sides"]["lesson"]
+        self.assertEqual(side["action"], "blocked")
+        self.assertIn("audio đã cũ", side["text"])
+
+    def test_redo_needs_the_previous_stage(self):
+        for name in ("A1-05-lesson.mp4", "A1-05-lesson.vertical.mp4"):
+            self.put(f"animation/A1-05-lesson/{name}")
+        self.assertEqual(self.actions("video")["lesson"], "skip")
+        self.assertEqual(self.actions("video", redo=["lesson"])["lesson"], "blocked")
+
+    def test_verify_covers_the_data_files_and_the_right_id(self):
+        names = ["lesson/c/A1-05/pair.md", "animation/A1-05-lesson/subs.vi.json", "animation/A1-05-lesson/thumb.json",
+                 "animation/A1-05/cues.json", "chanel_management/youtube/A1-05/link.md"]
+        for name in names:
+            self.put(name)
+        saved = str(self.root / "before.json")
+        self.run_main("snapshot", "A1-05", saved)
+        self.put("lesson/c/A1-05/stamps.json", "{}")
+        self.assertEqual(self.run_main("verify", "A1-05", saved)[0], 0)
+        for name in names:
+            self.put(name, "changed")
+        code, text = self.run_main("verify", "A1-05", saved)
+        self.assertEqual(code, 1)
+        for name in names:
+            self.assertIn(name, text)
+        self.put("lesson_plan/c/A1-06.md")
+        with contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(self.run_main("verify", "A1-06", saved)[0], 2)
+
 
 if __name__ == "__main__":
     unittest.main()

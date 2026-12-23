@@ -35,3 +35,5 @@ When the suggested words can be heard as a different action from the one the sce
 When a spoken line the scenario quotes changes, change that quote and the life sentence that would restore it. Change `guest_into.md` only when it quotes the old line.
 
 If the talk gets shorter, count spoken words with `uv run {project-root}/skills/create_new_episodes/review-narron-episode/scripts/spoken_count.py <episode>`. If it cannot run, strip the speaker names and the bracket tags and divide by 160. Judge that count against the window in the spec. Do not add a story, a name, or an object to buy the minutes back. Say the count in the reply when it leaves the usual band.
+
+When `{project-root}/working_space/lesson/{course}/{ID}/pair.md` exists (`{course}` is the folder the scenario is in), run `python3 {project-root}/working_space/lesson/pair_status.py {ID}` after the edits. If a change removed a shared sentence or the listening answer, put those words back when the note still holds with them. Otherwise report it with a proposed change. Do not edit the lesson side. Report audio it calls `đã cũ`.

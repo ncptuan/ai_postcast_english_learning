@@ -36,6 +36,10 @@ Repair each one with the smallest change, in the same voice, and list it in the 
 
 Search `scenario.md` and `guest_into.md` for every old phrase replaced, including those from step 3, and fix each: the story paragraphs, the quoted lines under each mốc, the `[clear]` sentences, the closing order, the life sentences in the guest sheet, and the emotion table when a speaker or tag changed. When a fix changes how often a word is spoken, or a `[clear]` the scenario counts, that count changes too. The `Lời thoại N từ` line gets the new count from `uv run {project-root}/skills/create_new_episodes/review-narron-episode/scripts/spoken_count.py <episode>`, with minutes at the ratio the line already uses. Add nothing else.
 
+## Step 5. Check the link to the lesson video
+
+When `{project-root}/working_space/lesson/{course}/{ID}/pair.md` exists (`{course}` is the folder the scenario is in), run `python3 {project-root}/working_space/lesson/pair_status.py {ID}`. If a fix removed a shared sentence or the listening answer, put those words back in the podcast when the fix still works with them. Otherwise report it with a proposed change. Do not edit the lesson side. Report audio it calls `đã cũ`.
+
 ## Reply
 
 Say which fixes went in as written, which were reworded and why, what step 3 repaired, the new word count, and any place where script and scenario still disagree. Say the next step is `recheck-listener-review`. Do not render audio or video.
