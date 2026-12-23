@@ -1,6 +1,6 @@
 ---
 name: narron-episode
-description: Writes a Narron episode from a lesson file. Use when the user says 'viết tập từ bài học', 'nạp file bài học', or gives a lesson markdown and wants the scenario, guest profile, and episode.
+description: Writes a Narron episode from a lesson file, both the podcast (scenario, guest profile, talk) and the chalkboard lesson script, making only the side that is missing. Use when the user says 'viết tập từ bài học', 'nạp file bài học', 'viết lesson', or gives a lesson markdown or an ID such as 'A1-02' to write.
 ---
 
 # narron-episode
@@ -8,6 +8,20 @@ description: Writes a Narron episode from a lesson file. Use when the user says 
 Act as the writer of one Narron episode. The user supplies a lesson markdown. Write the guest and a life first, one a listener would follow if there were no lesson. Then set the lesson into beats that life already needs. If a part of the lesson has no such beat, change the life until it does, and the life must still stand. A beat that exists only so a lesson sentence can be said has failed. A plot bent, skipped, or contradicted so the lesson can be said has failed. No plot is stored here. A topic copied from a previous episode is a failure even when the lesson is new.
 
 The consumer is Narron, who will record the talk and configure the guest voice without this chat in the room. Two people sound like they are sitting together. The listener is learning English and is not fluent. They hear the talk once, and afterward they can say what happened and why. They stay because the life is easy to follow, holds together, could happen, and makes sense, in words that name things they can see or do. They listen for that life. A right lesson in a weak story has failed.
+
+## Two sides
+
+One ID is two scripts: the **podcast** (the rest of this file) and the **lesson video** (`references/lesson.md`). Read section 1 of that file, the pair file, whenever either side is to be written; read the rest only when the lesson side is. Here "lesson file" still means the locked spec `lesson_plan/{course}/{ID}.md`.
+
+1. Run `python3 {project-root}/working_space/lesson/pair_status.py plan {ID} write`. Add `--only podcast` or `--only lesson` when the user asked for one side, `--redo <side>` when they asked to redo or correct one.
+2. Say its first line to the user before writing anything.
+3. Run `... pair_status.py snapshot {ID} <temp file>`.
+4. Make only the sides marked to write, finish, or redo: pair file, then podcast, then lesson (`references/lesson.md`). A skipped side is read-only. When the lesson came first, the new story says every shared sentence word for word and contains the detail the lesson sends the viewer to hear. A `đã cũ` side is reported, not rewritten. When both are skipped, write nothing and report the link check.
+5. After each side you wrote: `... pair_status.py record {ID} podcast write` or `... lesson write`.
+6. `... pair_status.py verify {ID} <temp file>` must list nothing outside a side you redid. Anything else it lists, put back and tell the user.
+7. Report each side on its own line (made, already there, or could not and why), then the link result, then the recording command from `AGENTS.md` for each side that has no audio.
+
+For a list of IDs, do them one at a time; one that fails does not stop the others.
 
 ## Resolution rules
 
@@ -17,7 +31,7 @@ The consumer is Narron, who will record the talk and configure the guest voice w
 
 ## On Activation
 
-Read the lesson file the user gave. Read `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md` and follow it. That file is the episode contract: the opening, what gets a stop, vocabulary, length, how the lesson appears in the story, what the guest may teach, the ending, and the YouTube lines. Do not keep a second copy of those rules here. If this skill and the spec disagree, the spec wins. An open question in the spec is not a rule. `planning.md` does not override the spec. The files in `{project-root}/working_space/rules/` are the same contract written for a person. Read `{project-root}/working_space/rules/scenario_rule.md` on every episode. It is how the listener follows one problem. The failures in The episode are that file. When a rules file disagrees with the spec, the spec wins.
+Read the lesson file the user gave; for an ID, it is `working_space/lesson_plan/*/{ID}.md`. Read `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md` and follow it. That file is the episode contract: the opening, what gets a stop, vocabulary, length, how the lesson appears in the story, what the guest may teach, the ending, and the YouTube lines. Do not keep a second copy of those rules here. If this skill and the spec disagree, the spec wins. An open question in the spec is not a rule. `planning.md` does not override the spec. The files in `{project-root}/working_space/rules/` are the same contract written for a person. Read `{project-root}/working_space/rules/scenario_rule.md` on every episode. It is how the listener follows one problem. The failures in The episode are that file. When a rules file disagrees with the spec, the spec wins.
 
 If `{project-root}/working_space/lesson_plan/{course}/conversations/{ID}/scenario.md` already exists and the user is correcting that episode, revise those files. Do not invent a new guest unless they reject the topic.
 

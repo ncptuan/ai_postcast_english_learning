@@ -4,10 +4,16 @@
     python3 working_space/lesson/pair_status.py A1-05 [A1-06 ...]
     python3 working_space/lesson/pair_status.py --all [--json]
     python3 working_space/lesson/pair_status.py record A1-05 lesson audio
+    python3 working_space/lesson/pair_status.py plan A1-05 write [--only lesson] [--redo lesson]
+    python3 working_space/lesson/pair_status.py snapshot A1-05 /tmp/before.json
+    python3 working_space/lesson/pair_status.py verify A1-05 /tmp/before.json
 
 Stages: write, audio, video, publish. A stage is "co" (all its files), "chua" (none), "do" (some),
 or "cu" (complete, but an input changed since `record` stored its hash; nothing is redone).
 An empty file counts as missing. An ID that cannot be read is reported and the others still run (exit 2).
+`plan` says, before a stage starts, what to do with each side. A side whose previous stage is missing
+or "cu" is blocked. `snapshot` hashes every file both sides already have, with the pair file, the links
+and the data files; `verify` afterwards lists those that changed or vanished (exit 1).
 `record` is run by whoever has just finished a stage. A stage never recorded is never "cu".
 """
 import argparse
@@ -187,6 +193,68 @@ def check_link(root, course, ident):
     return ("loi" if problems else "dat" if "podcast" in said else "chua"), problems
 
 
+VERBS = {"write": "viết", "audio": "thu", "video": "dựng", "publish": "làm"}
+
+
+def obstacle(info, need):
+    """Why the previous stage cannot be built on, or None. A recorded lesson that only lacks words.json can be."""
+    name = STAGE_NAMES[need]
+    if info["state"] == "cu":
+        return f"chưa làm, {name} đã cũ (đổi: {', '.join(info['changed'])}); hỏi Narron: làm lại {name}, hay vẫn dùng"
+    if info["state"] == "chua" or (info["state"] == "do" and not only_words_missing(info)):
+        return f"chưa làm được, cần {name}"
+    return None
+
+
+def only_words_missing(info):
+    return info["state"] == "do" and all(name.endswith("-lesson/words.json") for name in info["missing"])
+
+
+def plan(root, ident, stage, only=None, redo=()):
+    """What to do with each side at one stage: make, finish, skip, stale, blocked, redo or off."""
+    result = status(root, ident)
+    sides = {}
+    for side in SIDES:
+        info, need = result[side][stage], NEEDS.get(stage)
+        if only and side != only:
+            action, text = "off", "không được gọi"
+        elif info["state"] == "chua":
+            action, text = "make", f"chưa có, sẽ {VERBS[stage]}"
+        elif info["state"] == "do":
+            action, text = "finish", "làm dở, chỉ làm file còn thiếu: " + ", ".join(info["missing"])
+        elif side in redo:
+            action, text = "redo", "đã có, làm lại theo yêu cầu"
+        elif info["state"] == "cu":
+            action, text = "stale", "đã cũ, không tự làm lại (đổi: " + ", ".join(info["changed"]) + ")"
+        else:
+            action, text = "skip", "đã có, bỏ qua"
+        if need and action in ("make", "finish", "redo"):
+            before = result[side][need]
+            if why := obstacle(before, need):
+                action, text = "blocked", why
+            elif only_words_missing(before):
+                text += " (tạo words.json trước)"
+        sides[side] = {"action": action, "text": text}
+    line = f"{ident} · {STAGE_NAMES[stage]}: " + " · ".join(f"{side} {sides[side]['text']}" for side in SIDES)
+    return {"line": line, "sides": sides, "link": result["link"]}
+
+
+def outputs(root, ident):
+    """Hash of every file the two sides own. stamps.json is left out: `record` is meant to change it."""
+    course = course_of(root, ident)
+    files = {p for side in SIDES for stage in STAGES for p in stage_files(root, course, ident, side, stage)}
+    files.add(root / "lesson" / course / ident / "pair.md")
+    for name in (ident, f"{ident}-lesson"):
+        for folder in (root / "animation" / name, *(root / "chanel_management").glob(f"*/{name}")):
+            files.update(folder.glob("*"))
+    return {str(p.relative_to(root)): digest(p) for p in sorted(files) if there(p) and p.name != ".DS_Store"}
+
+
+def changed_since(root, ident, before):
+    """Files that existed at the snapshot and are now different or gone. New files are fine."""
+    return sorted(name for name, old in before.items() if digest(root / name) != old)
+
+
 def status(root, ident):
     course = course_of(root, ident)
     stamps = read_stamps(root, course, ident)
@@ -236,6 +304,8 @@ def main(argv=None):
     parser.add_argument("args", nargs="*", help="IDs, or: record ID podcast|lesson write|audio|video|publish")
     parser.add_argument("--all", action="store_true", help="every ID that has a script")
     parser.add_argument("--json", action="store_true")
+    parser.add_argument("--only", choices=SIDES, help="plan: the user asked for one side")
+    parser.add_argument("--redo", choices=SIDES, action="append", default=[], help="plan: the user asked to redo a side")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent.parent, help="the working_space folder")
     opts = parser.parse_args(argv)
     try:
@@ -245,6 +315,29 @@ def main(argv=None):
             record(opts.root, *opts.args[1:])
             print("đã ghi", " ".join(opts.args[1:]))
             return 0
+        if opts.args[:1] == ["plan"]:
+            if len(opts.args) != 3 or opts.args[2] not in STAGES:
+                parser.error("plan ID write|audio|video|publish")
+            result = plan(opts.root, *opts.args[1:], only=opts.only, redo=opts.redo)
+            link = result["link"]
+            print(json.dumps(result, ensure_ascii=False, indent=2) if opts.json else
+                  "\n".join([result["line"]] + [f"  liên kết: {p}" for p in link["problems"]]))
+            return 0
+        if opts.args[:1] in (["snapshot"], ["verify"]):
+            if len(opts.args) != 3:
+                parser.error("snapshot|verify ID FILE")
+            command, ident, file = opts.args
+            if command == "snapshot":
+                Path(file).write_text(json.dumps({"id": ident, "files": outputs(opts.root, ident)}, indent=2) + "\n")
+                print("đã chụp", ident)
+                return 0
+            saved = json.loads(Path(file).read_text())
+            if saved.get("id") != ident:
+                raise ValueError(f"{file} là bản chụp của {saved.get('id')}, không phải {ident}")
+            before = saved["files"]
+            changed = changed_since(opts.root, ident, before)
+            print("\n".join(["đã đổi file có từ trước:"] + changed) if changed else f"{len(before)} file có từ trước không đổi")
+            return 1 if changed else 0
         idents = all_ids(opts.root) if opts.all else opts.args
         if not idents:
             parser.error("cần ít nhất một ID, hoặc --all")
@@ -254,7 +347,7 @@ def main(argv=None):
                 results.append(status(opts.root, ident))
             except ValueError as error:
                 results.append({"id": ident, "error": str(error)})
-    except ValueError as error:
+    except (ValueError, FileNotFoundError) as error:
         print(error, file=sys.stderr)
         return 2
     print(json.dumps(results, ensure_ascii=False, indent=2) if opts.json else "\n".join(report(r) for r in results))

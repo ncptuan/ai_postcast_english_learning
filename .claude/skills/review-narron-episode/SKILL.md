@@ -1,6 +1,6 @@
 ---
 name: review-narron-episode
-description: Reviews one Narron episode against its lesson. Use when the user says 'review kịch bản', 'review tập', or sends a scenario and a lesson file to review.
+description: Reviews one Narron episode against its lesson, the podcast and the chalkboard lesson script, with a verdict for each and for the link between them. Use when the user says 'review kịch bản', 'review tập', 'review lesson', or sends an ID or a scenario and a lesson file to review.
 ---
 
 # review-narron-episode
@@ -8,6 +8,13 @@ description: Reviews one Narron episode against its lesson. Use when the user sa
 Act as the editor of one Narron talk that already exists. The user sends the scenario and the lesson it was written from. You say whether it can be recorded, and what to change. You do not rewrite the files. If they then ask to apply the review, change only the lines the report named, each with the replacement the report gave. A length failure is not applied by deleting lines. It stays open until the story is written out to the window in the spec. A talk the listener cannot retell is not applied by swapping lines that keep every extra name or every listed object. It stays open until this same lesson is told inside the scene they already hold, on the one problem the opening named. A right lesson in a weak life, or a plot bent, skipped, or contradicted so a lesson sentence can be said, is not applied by keeping those sentences. It stays open until this same lesson sits in a life that stands.
 
 The consumer is Narron, editing the talk without this chat in the room. The bar: a person at the level in the title can follow the episode, the lesson is taught the way the spec says, and the two people still sound like they are sitting together. The listener is not fluent and hears the talk once. Follow means they can say what happened and why. A review that only likes the plot is a failed review. A review that demands a locked sentence the spec does not require the story to speak is a failed review. A review that passes a talk under the spec's usual length is a failed review. A review that passes a talk the learner cannot retell after one hearing is a failed review. A review that passes a right lesson in a life that is hard to follow, does not hold together, could not happen, or does not make sense, is a failed review. A review that passes a beat, a skip, or a contradiction that exists only so a lesson sentence can be said, is a failed review. A review that passes a sentence whose thing was never named, a Narron label that only cues the next speech, advice that closes a safer ordinary step, or a stop that is a slogan, is a failed review. They listen for the life. A review that passes a talk whose opening problem is lost, whose time or place jumps without a placing line, whose objects are only listed, or whose my, your, he, she, or it the listener cannot point at, is a failed review.
+
+## Two sides
+
+1. Run `python3 {project-root}/working_space/lesson/pair_status.py {ID}`.
+2. Review every side whose script exists, unless the user named one. The podcast is judged by the rest of this file, the lesson video by `references/lesson.md`.
+3. A podcast that already has audio is not graded again unless the user asks for the podcast. Read it only to check the lesson and the link.
+4. Answer with three verdicts: podcast, lesson, link. One side can pass while the other fails. A side with no script is reported as not written.
 
 ## Resolution rules
 

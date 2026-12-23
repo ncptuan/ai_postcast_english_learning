@@ -378,6 +378,78 @@ Narron đồng ý sửa hết rồi đánh dấu xong.
 
 Kiểm tra: 17/17 test đạt (thêm 7). `--all` vẫn đủ 19 ID, không ID nào lỗi, làm dở hay đã cũ. A1-05 đủ bốn khâu, liên kết đạt, link YouTube cả hai bên chưa có.
 
+## Bước 7. Sửa bốn skill (2026-12-23) — xong, đã duyệt
+
+### 7.1. Đã làm
+
+| Phần | File |
+| --- | --- |
+| Mục `Two sides` trong `SKILL.md`, quy tắc lesson trong `references/lesson.md` | `narron-episode`, `review-narron-episode`, `narron-video`, `narron-thumbnail` (ba bản sao) |
+| Lệnh `plan`, `snapshot`, `verify` | `lesson/pair_status.py` |
+| Tiêu đề podcast mới mở bằng câu chuyện | `narron-thumbnail` |
+
+Ngoài plan: thêm ba lệnh vào script để skill không tự suy luận bên nào làm, và có cách chứng minh bên đã có không đổi.
+
+### 7.2. Kiểm tra
+
+- 20/20 test đạt. Bốn trường hợp ở mục 3.2 được thử trên cây thư mục giả: `plan` chọn đúng bên, `verify` không thấy file cũ nào đổi, và báo lỗi khi cố ý sửa file podcast.
+- `plan A1-05` ở cả bốn khâu: bỏ qua cả hai. `plan A1-02 write`: chỉ viết lesson.
+- Lệnh xuất ảnh mỗi 5 giây trong hướng dẫn chạy được trên A1-05 (40 ảnh); 24 file cũ không đổi.
+- `SKILL.md` và `references/lesson.md` của ba bản sao giống nhau.
+
+### 7.3. Chưa kiểm
+
+- Chưa có model nào chạy các skill mới. Test trên chỉ thử script, không thử việc model có làm theo skill hay không.
+- Phần khung NS và việc thêm hình mới vào `figures.js` chưa thử.
+- Thumbnail lesson cần đúng ba từ khoá; bài không có ba từ thì skill hỏi lại.
+
+### 7.4. Lệch có sẵn, không đụng tới
+
+`.agents/skills/review-narron-episode/references/how-to-judge.md` có một đoạn (về cái kết có dấu hiệu thấy được) mà `skills/` và `.claude/` không có.
+
+### 7.5. Review (2026-12-23) — đã sửa hết, xem 7.6
+
+Đã kiểm: đọc hết phần thay đổi, chạy lại 20 test (đạt), so ba bản sao của skill, đối chiếu hướng dẫn bảng phấn với `board.js`, `render.mjs`, `thumb.mjs`, và thử `plan`, `verify` trên cây thư mục giả. Chưa cho model chạy skill.
+
+Đạt: `plan` chọn đúng bên trên A1-05, A1-02, NS-02, A1-09. Các thao tác trong `board.json`, lệnh `stills`, `clip`, `full`, `srt` được mô tả đúng với code. `SKILL.md` và `references/lesson.md` giống nhau ở ba bản.
+
+| # | Mức | Vấn đề | Nên là |
+| --- | --- | --- | --- |
+| 1 | Cần sửa | Thu xong mp3 nhưng chưa có `words.json` thì `plan … video` báo "chưa làm được, cần audio". `SKILL.md` bảo dừng, còn `references/lesson.md` bảo tạo `words.json`. Mọi lesson mới đều gặp | Có mp3 thì khâu video được đi tiếp: tạo `words.json`, rồi dựng |
+| 2 | Cần sửa | Lesson có trước, podcast chưa có: cách viết podcast theo câu chung nằm trong `references/lesson.md`, nhưng `narron-episode` chỉ đọc file đó khi phải viết lesson | Đọc phần file cặp mỗi khi viết một trong hai bên |
+| 3 | Cần sửa | Kịch bản sửa sau khi thu, video chưa có: `plan … video` báo "sẽ dựng", không nhắc audio đã cũ | Dừng bên đó và báo audio đã cũ |
+| 4 | Cần sửa | Không skill nào yêu cầu cho máy chép lại audio và Narron nghe duyệt, dù SPEC CAP-5 bắt buộc và A1-05 đã sai 4 trong 29 lượt | Thêm vào đầu `narron-video/references/lesson.md`, trước khi dựng bảng |
+| 5 | Cần sửa | `snapshot` bỏ qua `pair.md`, `link.md`, `subs.vi.json`, `thumb.json`, `cues.json`. Đổi cả năm file, `verify` vẫn báo "không đổi". Dùng nhầm bản chụp của ID khác cũng không báo | Chụp mọi file dữ liệu của hai bên, lưu ID trong bản chụp |
+| 6 | Cần sửa | Quy tắc tiêu đề podcast trong file cặp không nhắc giọng. `narron-thumbnail` lấy tiêu đề từ đó, nhưng coi tiêu đề thiếu giọng là hỏng | Ghi yêu cầu nêu giọng vào phần `## Tiêu đề` |
+| 7 | Nhỏ | Review lesson NS vẫn hỏi "ba câu hỏi" và không kiểm mức khẳng định (SPEC CAP-4) | Thêm tiêu chí riêng cho NS |
+| 8 | Nhỏ | Podcast thiếu một mp4 thì lệnh `both` render đè cả file đang có | Dùng `landscape` hoặc `portrait` |
+| 9 | Nhỏ | `--redo … video` khi mất mp3 vẫn báo "làm lại" | Báo thiếu audio |
+| 10 | Nhỏ | Phần điền link giả định cả hai video vừa tải lên riêng tư. Khi làm bù, podcast đã công khai | Thêm trường hợp này: dán lại mô tả podcast trên YouTube |
+| 11 | Nhỏ | Thêm slot hay hình cho bài mới có thể vô tình đổi slot của A1-05 | Ghi rõ: chỉ thêm, không đổi cái đang có |
+
+### 7.6. Sửa sau review và duyệt (2026-12-23)
+
+Narron đồng ý sửa hết rồi đánh dấu xong.
+
+| # | Đã sửa |
+| --- | --- |
+| 1 | Có mp3 mà chỉ thiếu `words.json` thì `plan … video` báo "sẽ dựng (tạo words.json trước)" |
+| 2 | `narron-episode` đọc phần file cặp khi viết bất kỳ bên nào. `SKILL.md` ghi rõ: lesson có trước thì chuyện phải chứa câu chung và chi tiết đã giao nghe |
+| 3 | Khâu trước đã cũ thì khâu sau dừng, và hỏi Narron làm lại hay vẫn dùng |
+| 4 | `narron-video/references/lesson.md` có mục 1 mới: so lời máy nghe với kịch bản, thu lại lượt sai, Narron nghe duyệt rồi mới `record`. Chỉ bỏ qua khi `stamps.json` đã có `lesson.audio` |
+| 5 | `snapshot` chụp thêm file cặp, link và mọi file dữ liệu ở thư mục của hai bên (không gồm thư mục con như `out/`, `sprites/`), và lưu ID. `verify` nhầm ID thì báo lỗi |
+| 6 | Tiêu đề podcast trong file cặp phải nêu giọng |
+| 7 | Review NS có tiêu chí riêng: các bước, câu mẫu, hai lượt làm theo, mức khẳng định |
+| 8 | Podcast thiếu một mp4 thì chỉ render khung đó |
+| 9 | `--redo` khi thiếu khâu trước thì báo dừng |
+| 10 | Podcast đã công khai thì Narron dán lại mô tả trong YouTube Studio |
+| 11 | Hình và slot dùng chung: chỉ thêm, không đổi cái đang có |
+| Thêm | `apply-listener-review` và `apply-self-review` kiểm lại liên kết khi ID có `pair.md` |
+
+Kiểm tra: 24/24 test đạt (thêm 4). `--all` đủ 19 ID, không ID nào lỗi, làm dở hay đã cũ. Bước kiểm audio thử trên bản thu A1-05 với kịch bản cố ý đổi hai chỗ "don't" thành "didn't": máy báo đúng cả hai. Với kịch bản thật, `words.json` tạo lại giống hệt bản đang dùng.
+
+Chưa kiểm: chưa có model nào chạy các skill, việc này ở bước 8. Đoạn lệch có sẵn trong `how-to-judge.md` (mục 7.4) vẫn để nguyên.
+
 ## Bài học cho workflow
 
 Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm vào đây.
@@ -408,3 +480,8 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Bước 6 | Mọi skill hỏi trạng thái bằng `pair_status.py` và `record` sau mỗi khâu | Cả bốn skill |
 | Bước 6 | Script kiểm tra không được báo "đạt" khi nó chưa kiểm được. Thiếu dữ liệu để kiểm thì phải báo lỗi | `pair_status.py`, cả bốn skill |
 | Bước 6 | Chạy một danh sách ID thì một ID lỗi không được làm dừng các ID khác | `pair_status.py`, cả bốn skill |
+| Bước 7 | Việc có đáp án đúng sai (bên nào làm, file cũ có đổi không) để script làm, không để model tự suy luận | `pair_status.py` |
+| Review bước 7 | Bốn trường hợp mới chỉ thử ở khâu viết. Phải thử cả lúc chuyển khâu: mp3 có mà `words.json` chưa, audio đã cũ mà video chưa có | `pair_status.py` |
+| Review bước 7 | `SKILL.md` và `references/lesson.md` không được chỉ hai hướng khác nhau. Quy tắc chung cho cả hai bên phải nằm ở chỗ luôn được đọc | Cả bốn skill |
+| Review bước 7 | So bảng bài học này với từng skill trước khi báo xong. Bước kiểm audio đã bị sót vì không skill nào nhận khâu audio | Cả bốn skill |
+| Review bước 7 | File đã tạo không có nghĩa là Narron đã duyệt. Chỉ `record` sau khi duyệt, và lấy bản ghi đó làm dấu đã duyệt | `narron-video` |
