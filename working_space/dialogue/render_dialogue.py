@@ -6,6 +6,8 @@ Script format — one turn per line:
     Narron: [warmly] Hey Kelvin, how was your first week?
     Kelvin: [tired] Oh man, it was hectic. [sigh] I am managing, slowly.
 
+A line that is only [pause 3] puts 3 seconds of silence after the turn above it.
+
 Speaker names must match keys in voices.json. The website Dialogue box is only
 for auditioning a short scene. This script sends the whole episode.
 
@@ -23,6 +25,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -35,6 +38,7 @@ import voicebox_engine
 API = "https://api.elevenlabs.io/v1/text-to-dialogue"
 HERE = Path(__file__).resolve().parent
 CHAR_LIMIT = 1800
+PAUSE_LINE = re.compile(r"\[pause (\d+(?:\.\d+)?)\]", re.IGNORECASE)
 
 
 def load_env(path: Path) -> None:
@@ -48,8 +52,9 @@ def load_env(path: Path) -> None:
         os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
-def parse_script(text: str, voices: dict[str, str]) -> list[tuple[str, str]]:
-    turns: list[tuple[str, str]] = []
+def parse_script(text: str, voices: dict[str, str]) -> list[tuple[str | None, str]]:
+    """Return (speaker, words) turns. A pause is (None, seconds)."""
+    turns: list[tuple[str | None, str]] = []
     speaker: str | None = None
     buf: list[str] = []
 
@@ -63,6 +68,14 @@ def parse_script(text: str, voices: dict[str, str]) -> list[tuple[str, str]]:
     for raw in text.splitlines():
         line = raw.strip()
         if not line or line.startswith("#"):
+            continue
+        pause = PAUSE_LINE.fullmatch(line)
+        if pause:
+            if speaker is None and not turns:
+                raise SystemExit("A pause cannot come before the first turn.")
+            flush()
+            speaker, buf = None, []
+            turns.append((None, pause.group(1)))
             continue
         name, sep, rest = line.partition(":")
         if sep and name in voices:
@@ -95,6 +108,25 @@ def chunk_turns(turns: list[tuple[str, str]], voices: dict[str, str]) -> list[li
     return batches
 
 
+def split_at_pauses(turns: list[tuple[str | None, str]]) -> list[tuple[list[tuple[str, str]], float]]:
+    """Group turns into (turns, seconds of silence after them)."""
+    segments: list[tuple[list[tuple[str, str]], float]] = []
+    current: list[tuple[str, str]] = []
+    for speaker, text in turns:
+        if speaker is None:
+            if current:
+                segments.append((current, float(text)))
+                current = []
+            else:
+                before, seconds = segments[-1]
+                segments[-1] = (before, seconds + float(text))
+        else:
+            current.append((speaker, text))
+    if current:
+        segments.append((current, 0.0))
+    return segments
+
+
 def render_batch(api_key: str, inputs: list[dict[str, str]], model_id: str, previous_request_id: str | None) -> tuple[bytes, str | None]:
     body: dict = {"inputs": inputs, "model_id": model_id}
     if previous_request_id:
@@ -125,8 +157,25 @@ def render_batch(api_key: str, inputs: list[dict[str, str]], model_id: str, prev
 SPEECH_FILTER = "atempo=0.9,volume=6dB,alimiter=limit=0.95:attack=5:release=50:level=disabled"
 
 
-def stitch(parts: list[Path], out: Path) -> None:
+def stitch(parts: list[Path], out: Path, pauses: list[float] | None = None) -> None:
     ffmpeg = shutil.which("ffmpeg")
+    if pauses and any(pauses):
+        if not ffmpeg:
+            raise SystemExit("A script with [pause] needs ffmpeg on PATH.")
+        inputs, chains = [], []
+        for i, (part, seconds) in enumerate(zip(parts, pauses)):
+            inputs += ["-i", str(part)]
+            # Pad after atempo, so the silence keeps its written length.
+            pad = f",apad=pad_dur={seconds}" if seconds else ""
+            chains.append(f"[{i}:a]{SPEECH_FILTER}{pad},aresample=44100[a{i}]")
+        joined = "".join(f"[a{i}]" for i in range(len(parts)))
+        graph = ";".join(chains) + f";{joined}concat=n={len(parts)}:v=0:a=1[out]"
+        subprocess.run(
+            [ffmpeg, "-v", "error", "-y", *inputs, "-filter_complex", graph, "-map", "[out]",
+             "-c:a", "libmp3lame", "-b:a", "128k", str(out)],
+            check=True,
+        )
+        return
     if ffmpeg:
         listing = out.with_suffix(".txt")
         listing.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
@@ -153,7 +202,7 @@ def render_voicebox(args: argparse.Namespace) -> None:
     if out.exists() and not args.force:
         raise SystemExit(f"{out} already exists. Use --force to replace it, or --out for another file.")
     out.parent.mkdir(parents=True, exist_ok=True)
-    voicebox_engine.render(turns, voices, out)
+    voicebox_engine.render(turns, voices, out, args.tempo)
     print(out)
 
 
@@ -164,6 +213,7 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=None, help="Output mp3 (default: out/<script name>.mp3)")
     parser.add_argument("--model", default="eleven_v4", help="ElevenLabs model")
     parser.add_argument("--engine", choices=["elevenlabs", "voicebox"], default="elevenlabs")
+    parser.add_argument("--tempo", type=float, default=None, help="voicebox: speech speed for this run, e.g. 0.85 (slower)")
     parser.add_argument("--force", action="store_true", help="voicebox: overwrite an existing mp3")
     args = parser.parse_args()
 
@@ -184,7 +234,12 @@ def main() -> None:
         raise SystemExit(f"Paste real voice IDs for: {', '.join(missing)}")
 
     turns = parse_script(args.script.read_text(), voices)
-    batches = chunk_turns(turns, voices)
+    batches: list[list[dict[str, str]]] = []
+    silence: list[float] = []
+    for segment, seconds in split_at_pauses(turns):
+        chunks = chunk_turns(segment, voices)
+        batches += chunks
+        silence += [0.0] * (len(chunks) - 1) + [seconds]
     out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
     part_dir = out.parent / f"{out.stem}-parts"
     part_dir.mkdir(parents=True, exist_ok=True)
@@ -199,7 +254,7 @@ def main() -> None:
         parts.append(part)
         print(f"{part.name}: {len(inputs)} turns, {sum(len(item['text']) for item in inputs)} chars")
 
-    stitch(parts, out)
+    stitch(parts, out, silence)
     print(out)
 
 

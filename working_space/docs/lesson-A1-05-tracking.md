@@ -1,0 +1,168 @@
+# Tracking: lesson A1-05
+
+File này ghi lại đã làm gì, theo thứ tự nào, và vì sao. Trạng thái tổng nằm ở [lesson-plan-thuc-hien.md](lesson-plan-thuc-hien.md). Thiết kế nằm ở [lesson-di-cung-podcast.md](lesson-di-cung-podcast.md).
+
+## Bước 1. Kịch bản (2026-12-23) — xong, đã duyệt
+
+### 1.1. Tài liệu đã đọc
+
+| File | Dùng để |
+| --- | --- |
+| [lesson-plan-thuc-hien.md](lesson-plan-thuc-hien.md) | Việc phải làm ở bước 1 |
+| [lesson-di-cung-podcast.md](lesson-di-cung-podcast.md) | Khung lesson (mục 5), tiêu chí (mục 6), bản nháp (mục 10) |
+| [A1-05.md](../lesson_plan/beginning_to_c2/A1-05.md) | Đặc tả đã khoá, là nghiên cứu gốc |
+| [scenario.md](../lesson_plan/beginning_to_c2/conversations/A1-05/scenario.md), [A1-05.txt](../dialogue/episodes/A1-05.txt) | Podcast đã thu, chỉ đọc |
+| [upload.md](../chanel_management/youtube/A1-05/upload.md) của podcast | Tiêu đề và mô tả đã viết |
+| [render_dialogue.py](../dialogue/render_dialogue.py) | Định dạng file lời đọc |
+
+### 1.2. Việc đã làm
+
+1. Viết [pair.md](../lesson/beginning_to_c2/A1-05/pair.md).
+2. Viết [lesson.md](../lesson/beginning_to_c2/A1-05/lesson.md) từ bản nháp mục 10, thêm thao tác bảng cho từng lượt.
+3. Sinh [A1-05-lesson.txt](../dialogue/episodes/A1-05-lesson.txt) từ bảng trong `lesson.md`.
+4. Kiểm tra vòng 1: số từ, câu chung, không lộ đáp án, script đọc được file. Câu ví dụ mới được so với đặc tả bằng mắt, **chưa đối chiếu theo từng mục**.
+5. Đối chiếu vòng 2 với đặc tả theo từng mục (yêu cầu của Narron), rồi sửa 3 chỗ thiếu.
+
+### 1.3. Sửa so với bản nháp mục 10 (vòng 1)
+
+- Bỏ "A city is not a surface", thay bằng "They are inside the city".
+- Thêm "We say, they live in Helsinki" để bảng có chỗ lau **on** và viết **in**.
+- "Find her shop" thành "find the way to her shop".
+- Thay "ảnh tập podcast" bằng hình vẽ phấn.
+
+### 1.4. Đối chiếu với đặc tả (vòng 2)
+
+**Chỗ thiếu đã sửa**
+
+| Đặc tả nói | Kịch bản thiếu | Đã sửa |
+| --- | --- | --- |
+| on còn dùng cho đang ở trên phương tiện công cộng | Ý chính và tổng kết chỉ nói mặt phẳng và phố | Lượt 3 và 26 thêm "or a bus" |
+| Ba câu Helsinki, High Street, supermarket không thay cho nhau | Điểm on không có chỗ hay sai | Thêm lượt 13: "We don't say, our shop is at the High Street" |
+| at dùng cho một điểm (`Come and sit at the table`) | Nói "a point" nhưng không chỉ ra ví dụ nào | Lượt 18 thêm "At shows the point where you sit" (đổi lại ở vòng 3, mục 1.6) |
+
+Lưu ý ở lượt 13: đặc tả khoá câu `on the High Street`, nhưng không ghi riêng rằng `at the High Street` là sai. Câu "We don't say" lấy theo podcast đã thu và [scenario.md](../lesson_plan/beginning_to_c2/conversations/A1-05/scenario.md). Nó chỉ nói về câu này, không phải luật cho mọi tên phố.
+
+**Có trong đặc tả, cố ý không đưa vào lesson**
+
+| Mục | Lý do |
+| --- | --- |
+| Mệnh lệnh (Sit down, please; Don't + động từ) | Lesson chỉ dạy trục, tối đa ba điểm (thiết kế mục 5) |
+| Chỉ đường (turn right, on the left, straight ahead) | Cùng lý do. Ngoài ra `on the left` là đáp án việc giao nghe |
+| Từ `hotel` | Câu của từ này là đáp án |
+| `I live at 15 Craig Street` (at với địa chỉ) | Đặc tả ghi cách đọc số 15 còn mở |
+| `They live in Reading` | Trùng ý với Helsinki |
+| `They're at the supermarket` | Trùng ý với at school, at work |
+| `He is sitting at the table` | Hiện tại tiếp diễn thuộc A1-03 |
+| Biển báo, poster | Phần đọc của hàng, không thuộc trục in, on, at |
+| at school và in class; on the bus và by train | Đặc tả chỉ có một nguồn hoặc không dạy `by` |
+| `Not: in the table` | Một nguồn, còn mở. Lesson chỉ nói "not on top of it" |
+| in với xe hơi, sông, núi; on với tầng, sông, đảo | Một nguồn, còn mở. Đặc tả không dạy |
+
+### 1.5. Kết quả sau khi sửa
+
+| Kiểm tra | Kết quả |
+| --- | --- |
+| Số lượt, số từ | 29 lượt, 454 từ sau vòng 3 (yêu cầu 400–550) |
+| Ba câu chung có trong cả hai kịch bản | Đạt |
+| Lời lesson không chứa `hotel`, `on the left`, `in the left` | Đạt |
+| Khoảng lặng 3 giây | Sau lượt 20, 22, 24. Chưa có ký hiệu trong file txt, làm ở bước 2 |
+| Thời lượng 3–5 phút | Chưa đo, đo ở bước 2 |
+| Người học làm được ba câu hỏi | Chưa thử với người thật |
+
+### 1.6. Duyệt và sửa lần cuối (vòng 3)
+
+Narron đồng ý sửa ba chỗ rồi duyệt.
+
+| Lượt | Vấn đề | Đã sửa |
+| --- | --- | --- |
+| 18 | "At shows the point where you sit" làm điểm đó thành cái ghế. Trong `at the table`, điểm là cái bàn | "The table is the point, and you are there." Dấu ghim đặt trên bàn |
+| 28 | "Can you fix it?" cần `on the left`, lesson không dạy | Hỏi Linnea đổi thành từ nào. Sửa cả việc giao nghe trong `pair.md` |
+| 2, 28 | Bảng viết chữ Narron không nói | Lượt 2 để trống. Lượt 28 viết `Which word is wrong?` đúng lúc nói |
+
+Đã chốt:
+
+- Mô tả YouTube của podcast để nguyên, dù có nêu lỗi `in the left`.
+- Hai tiêu đề cùng mở bằng "in, on, at" được chấp nhận với A1-05. ID mới thì podcast mở bằng câu chuyện.
+
+Chuyển sang bước 2: lời đọc ước tính hơn 3 phút một chút ở 150 từ/phút, nên cần đọc chậm hơn podcast.
+
+## Bước 2. Audio (2026-12-23) — xong, đã duyệt
+
+### 2.1. Sửa công cụ
+
+- Dòng riêng `[pause 3]` chèn 3 giây lặng: [render_dialogue.py](../dialogue/render_dialogue.py), [voicebox_engine.py](../dialogue/voicebox_engine.py).
+- Thêm `--tempo` để đọc chậm cho riêng một lần chạy (chỉ Voicebox).
+- Thêm [align_words.py](../animation/common/align_words.py), lấy thời điểm từng từ (model `small.en`, cần `faster-whisper`, đang cài ở `animation/common/.tools`).
+- Kiểm tra: [test_render_pause.py](../dialogue/test_render_pause.py) đạt. 20 kịch bản podcast, mỗi bản đọc với 2 bảng giọng, cho kết quả như code cũ. Đường ElevenLabs chỉ thử phần ghép bằng file âm thanh giả, **chưa gọi API thật**.
+
+### 2.2. Lệnh đã chạy (từ `working_space/`)
+
+```bash
+python3 dialogue/render_dialogue.py dialogue/episodes/A1-05-lesson.txt --engine voicebox --tempo 0.85 --force
+ffmpeg -i dialogue/out/A1-05-lesson.mp3 -ar 16000 -ac 1 /tmp/lesson16k.wav
+PYTHONPATH=animation/common/.tools python3 animation/common/align_words.py \
+  dialogue/episodes/A1-05-lesson.txt /tmp/lesson16k.wav animation/A1-05-lesson/words.json
+```
+
+### 2.3. Chọn tốc độ
+
+Ở tempo 1,0 bài dài 2:51, ngắn hơn mốc 3–5 phút. Ở 0,85 bài dài 3:20, khoảng 159 từ/phút khi đang nói và 137 từ/phút tính cả khoảng lặng.
+
+### 2.4. Câu đọc sai đã thu lại
+
+Máy chép lại cả 29 đoạn để so với kịch bản. Bốn đoạn sai: lượt 13 ("didn't" thay cho "don't"), lượt 16 ("That" thay cho "At"), lượt 20 ("Helsinki" méo), lượt 27 ("And mum"). Đã thu lại đến khi máy nghe đúng.
+
+Các đoạn tốt nằm ở `dialogue/out/A1-05-lesson-voicebox-parts/`, không theo git. Xoá thư mục này rồi thu lại thì có thể sai ở chỗ khác, phải kiểm lại.
+
+### 2.5. Thời điểm từng từ
+
+`words.json` có 454 từ, 449 từ khớp với máy nghe. 5 từ còn lại (tên "Narron", và "I am" ở lượt 4, 5) có thời điểm ước lượng, kiểm lại ở bước 3.
+
+**Sửa sau khi review:** máy nghe hay đặt đầu từ vào quãng lặng trước nó, nên phấn sẽ viết trước lời. [align_words.py](../animation/common/align_words.py) giờ tìm các quãng lặng từ 0,2 giây trong audio và dời từ đứng sau về đúng lúc tiếng bắt đầu.
+
+| Kiểm tra | Trước | Sau |
+| --- | --- | --- |
+| Từ bắt đầu trong quãng lặng | 38 | 0 |
+| Lượt 4, "I" | 27,26 | 27,88 |
+| Lượt 29, "See" | 198,04 | 198,49 |
+
+Test: [test_align_words.py](../animation/common/test_align_words.py), 7 test đạt. Thu lại lượt nào thì chạy lại lệnh ở mục 2.2.
+
+### 2.6. Review (2026-12-23)
+
+Claude không nghe được audio, nên đo file và cho hai mô hình `whisper-large-v3-turbo` (cả bài) và `whisper-large-v3` (8 lượt đáng nghi) chép lại.
+
+| Kiểm tra | Kết quả |
+| --- | --- |
+| Lời đọc | Không thiếu câu nào. Bốn lượt thu lại đều đúng. Chỉ "Narron", "Linnea" (lượt 27) và "I am" bị chép lệch |
+| Thời lượng | 3:20 |
+| Tốc độ khi đang nói | 159 từ/phút. Narron trong podcast khoảng 200, đo theo `cues.json` |
+| Ba khoảng lặng | 3,1–3,2 giây |
+| Âm lượng | -18,2 LUFS, đỉnh -1,7 dB. Podcast -19,0 LUFS |
+| Cao độ giọng (trung vị) | 128 Hz, podcast 138 Hz. Không cho biết hai giọng có giống nhau không, phải nghe |
+| Thời điểm từng từ | Có từ sớm tới 0,6 giây. Đã sửa, xem mục 2.5 |
+
+**Có cần thu lại audio không:** hiện tại không. Lỗi thời điểm nằm ở `words.json`, file mp3 không đổi. Narron đã nghe và duyệt, xem mục 2.7.
+
+**Thu lại một lượt:** xoá file wav của lượt đó trong `A1-05-lesson-voicebox-parts/` (số đầu tên file là số lượt), rồi chạy cả ba lệnh ở mục 2.2. Các lượt khác được dùng lại.
+
+### 2.7. Narron duyệt (2026-12-23)
+
+Narron nghe và thấy ổn. Giữ bản thu Voicebox ở tempo 0,85, không thu lại lượt nào. Chuyển sang bước 3.
+
+## Bài học cho workflow
+
+Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm vào đây.
+
+| Từ | Bài học | Đưa vào |
+| --- | --- | --- |
+| Bước 1 | Đối chiếu từng mục với đặc tả. So bằng mắt đã sót 3 chỗ | `narron-episode` |
+| Bước 1 | Lời giải thích phải khớp với hình. "The point where you sit" chỉ cái ghế, trong khi điểm là cái bàn | `narron-episode`, `review-narron-episode` |
+| Bước 1 | Việc giao nghe chỉ hỏi điều lesson đã dạy, hoặc điều nghe được trong podcast | `review-narron-episode` |
+| Bước 1 | Bảng chỉ viết chữ Narron nói, trừ phần tổng kết | `narron-episode`, `review-narron-episode` |
+| Bước 1 | So bằng máy: `lesson.md` khớp file txt, đủ câu chung, không lộ đáp án | `review-narron-episode` |
+| Bước 2 | Lesson dùng `--tempo 0.85` và `[pause 3]` sau mỗi câu hỏi | `narron-episode` và lệnh thu |
+| Bước 2 | Sau khi thu, cho máy chép lại từng lượt và so với kịch bản. Bốn trong 29 lượt đã sai | Bước thu audio |
+| Bước 2 | Sai lượt nào chỉ thu lại lượt đó, rồi lấy lại `words.json` | Bước thu audio |
+| Bước 2 | Không từ nào được bắt đầu trong quãng lặng. `align_words.py` đã tự xử lý | `narron-video` |
+| Bước 2 | Máy không kết luận được về giọng, tên riêng và "I am" / "I'm". Phải có người nghe | Điểm duyệt audio |

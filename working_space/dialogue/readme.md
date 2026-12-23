@@ -41,6 +41,11 @@ Thay `{ID}` bằng mã tập, ví dụ `A2-02`. Nhớ có `--engine voicebox`, n
 |---|---|
 | `--force` | Ghi đè mp3 đã có. Không có nó, script dừng để giữ bản cũ |
 | `--out <file.mp3>` | Ghi ra file khác, để so với bản cũ |
+| `--tempo 0.85` | Đọc chậm hơn cho riêng lần chạy này. Lesson dùng mức này |
+
+### Khoảng lặng
+
+Một dòng riêng `[pause 3]` chèn 3 giây lặng sau lượt ngay trên nó. Dùng được với cả Voicebox và ElevenLabs, và cần ffmpeg.
 
 ### Giọng
 

@@ -1,0 +1,32 @@
+Narron: [clear] In the kitchen. On the desk. At school. Three small words, and they are easy to mix up.
+Narron: [warmly] Hi, I'm Narron. In this short lesson, you will learn how to choose.
+Narron: [steady] Here is the big idea. In is for inside. On is for a surface, a street, or a bus. At is for a point, or a place where we do something.
+Narron: [steady] Let's start with in. Look at this sentence. I am in the kitchen.
+Narron: [steady] The kitchen is a space. I am inside it. So we say in.
+Narron: [steady] A city is a bigger space, and it works the same way. They live in Helsinki.
+Narron: [clear] Be careful here. We don't say, they live on Helsinki. They are inside the city.
+Narron: [steady] We say, they live in Helsinki.
+Narron: [steady] Now, on. The books are on the desk.
+Narron: [steady] The desk has a top. The books touch it. So we say on.
+Narron: [steady] We also use on with the name of a street. Our shop is on the High Street.
+Narron: [steady] Think of the street as a long line. The shop is somewhere on that line.
+Narron: [clear] We don't say, our shop is at the High Street. We say, our shop is on the High Street.
+Narron: [steady] There is one more on. He's on the bus now. For a bus, we say on, even when he is sitting inside.
+Narron: [steady] The last word is at. The children are at school.
+Narron: [steady] Here, we are not thinking about the walls or the rooms. School is the place where they learn. At tells us that place.
+Narron: [steady] It is the same with work. I'm at work.
+Narron: [steady] And we say: Come and sit at the table. You sit in a chair, and the table is in front of you. You are not on top of it. The table is the point, and you are there.
+Narron: [warmly] Now it's your turn. I'll say a sentence with one word missing. You say the word.
+Narron: [steady] Number one. They live, blank, Helsinki.
+[pause 3]
+Narron: [steady] In. They live in Helsinki. It's a city, so they live inside it.
+Narron: [steady] Number two. The books are, blank, the desk.
+[pause 3]
+Narron: [steady] On. The books are on the desk. They touch the top.
+Narron: [steady] Number three. The children are, blank, school.
+[pause 3]
+Narron: [steady] At. The children are at school. It's the place where they learn.
+Narron: [steady] So, in for inside. On for a surface, a street, or a bus. At for a point, or a place where we do something.
+Narron: [warmly] Now hear these words in real life. In our podcast, Linnea is helping her mum find the way to her shop. Her mum has a paper with directions, but one small word is wrong.
+Narron: [steady] Which word is wrong? Is it in, on, or at? And what does Linnea change it to?
+Narron: [warmly] The podcast is next. See you there.
