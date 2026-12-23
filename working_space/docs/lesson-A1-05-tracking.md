@@ -273,6 +273,47 @@ Chưa kiểm: xem và nghe trọn video, xem trên điện thoại, người h�
 - Narron thấy ổn, không yêu cầu sửa video, phụ đề hay bản dịch.
 - Chưa có người học A1 xem thử và làm ba câu hỏi (plan khuyên, không bắt buộc).
 
+## Bước 5. Thumbnail và mô tả (2026-12-23) — chờ Narron duyệt và đăng
+
+### 5.1. Đã làm
+
+| Phần | File |
+| --- | --- |
+| Thumbnail ngang, dọc | `chanel_management/youtube/A1-05-lesson/wide.jpg`, `short.jpg` |
+| Tiêu đề, mô tả YouTube (Anh, Việt) | `youtube/A1-05-lesson/upload.md` |
+| Caption TikTok | `tiktok/A1-05-lesson/caption.md` |
+| Bài Facebook | `facebook/A1-05-lesson/post.md` |
+| Vẽ thumbnail | `animation/chalk/thumb.mjs`, `page/thumb.js`, chữ lấy từ `A1-05-lesson/thumb.json` |
+
+Lệnh (từ `working_space/`): `node animation/chalk/thumb.mjs animation/A1-05-lesson`
+
+### 5.2. Khác với skill `narron-thumbnail`
+
+Skill viết cho podcast, nên lesson làm khác ở các điểm:
+
+- Thư mục riêng `A1-05-lesson/`, không đè bộ podcast.
+- Ảnh là bảng phấn, không có Narron đứng.
+- Phần ba của tiêu đề là `Narron English Lesson`, không phải `Narron English Podcast`.
+- Không nêu nước và giọng vì lesson không có khách.
+- Bỏ `A1` trong tiêu đề nháp ở `pair.md`, theo luật kênh không gắn cấp độ.
+- Ảnh là JPG khoảng 1 MB (PNG nặng 6–7 MB, quá mức 2 MB khi đăng từ điện thoại).
+
+### 5.3. Kiểm tra
+
+- Xem hai ảnh, đặt cạnh thumbnail podcast: phân biệt được.
+- Tiêu đề Anh và Việt đều không quá 100 ký tự. Mô tả không nói đáp án của podcast.
+- URL chép từ `social_link.md`. Chưa có link video nên không thêm.
+
+### 5.4. Lỗi gặp và đã sửa
+
+- Dòng "Which one do you say?" tràn khung ở cả ngang và dọc. Cho chữ tự co theo bề ngang.
+- Ảnh dọc: chấm chữ i chạm nhãn LESSON.
+
+### 5.5. Còn chờ Narron
+
+- Duyệt ảnh và chữ.
+- Đăng riêng tư, gửi link, điền link qua lại, rồi công khai. Podcast A1-05 cũng chưa có `link.md`.
+
 ## Bài học cho workflow
 
 Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm vào đây.
@@ -298,3 +339,4 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Bước 4 | Kiểm phụ đề đè chữ bằng máy. Phấn chồng phấn vẫn phải xem ảnh cả bài | `narron-video` |
 | Bước 4 | Mỗi ID cần thêm `subs.vi.json`; lệnh `srt` báo lỗi nếu lệch câu | `narron-video` |
 | Bước 4 | Narron duyệt ngay lượt đầu: phụ đề tiếng Anh chỉ ở câu bảng không viết, tiếng Việt để trong `.srt` riêng. Giữ cách này cho các ID sau | `narron-video` |
+| Bước 5 | Lesson cần thư mục, kiểu ảnh và stamp tiêu đề riêng. Đưa vào `references/lesson.md` của skill | `narron-thumbnail` |
