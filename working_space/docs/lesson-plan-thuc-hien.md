@@ -25,7 +25,7 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 | 2 | Audio A1-05 | Xong |
 | 3 | Bảng phấn và đoạn thử 20 giây | Xong |
 | 4 | Video lesson A1-05 hoàn chỉnh | Xong |
-| 5 | Thumbnail, mô tả và đăng A1-05 | Chưa làm |
+| 5 | Thumbnail, mô tả và đăng A1-05 | **Chờ Narron duyệt và đăng** |
 | 6 | Quy tắc lesson và script kiểm tra | Chưa làm |
 | 7 | Sửa bốn skill | Chưa làm |
 | 8 | Chạy thử flow trên ba ID khác | Chưa làm |
@@ -77,8 +77,8 @@ Kết quả: `animation/A1-05-lesson/A1-05-lesson.vertical.mp4` và `A1-05-lesso
 
 ## Bước 5. Thumbnail, mô tả và đăng A1-05
 
-- [ ] Làm thumbnail dọc và ngang. Nhìn là phân biệt được Lesson với Podcast.
-- [ ] Viết tiêu đề và mô tả YouTube, caption TikTok, bài Facebook.
+- [x] Làm thumbnail dọc và ngang. Nhìn là phân biệt được Lesson với Podcast.
+- [x] Viết tiêu đề và mô tả YouTube, caption TikTok, bài Facebook.
 - [ ] Đăng ở chế độ riêng tư, lưu link vào `link.md`, điền link qua lại giữa hai video, rồi công khai. Podcast A1-05 cũng chưa có `link.md`.
 
 **Narron làm:** đăng video và gửi lại link.
@@ -151,3 +151,4 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | 2026-12-23 | Làm sớm tiếng phấn của bước 4 cho đoạn thử (`chalk/sfx.mjs`). Chờ Narron nghe |
 | 2026-12-23 | Narron duyệt tiếng phấn. Bước 4: xuất hai video đầy đủ 3:20, phụ đề đốt vào hình, `.srt` tiếng Anh và tiếng Việt. Chờ Narron xem |
 | 2026-12-23 | Narron duyệt cả hai video. Bước 4 xong. Tiếp theo là bước 5 |
+| 2026-12-23 | Bước 5: thumbnail bảng phấn, tiêu đề, mô tả, caption, bài Facebook cho lesson A1-05. Chờ Narron duyệt và đăng |

@@ -31,7 +31,7 @@ Trên tờ giấy có một từ sai. Từ nào: in, on hay at? Linnea đổi th
 
 | Bên | Tiêu đề |
 | --- | --- |
-| Lesson (nháp, chốt ở bước 5) | In, on, at: which one do you say? \| A1 English Grammar Lesson \| Narron |
+| Lesson | In, on, at: which one do you say? \| Prepositions of place, English lesson \| Narron English Lesson |
 | Podcast (đã có, giữ nguyên) | In, on, and at in English \| The stop after the hotel, American accent \| Narron English Podcast |
 
 ## Link YouTube
