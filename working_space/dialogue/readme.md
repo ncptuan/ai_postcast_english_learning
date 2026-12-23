@@ -1,3 +1,69 @@
+# Tạo audio cho một tập
+
+Có hai cách. Cả hai đọc `episodes/{ID}.txt` và ghi ra `out/{ID}.mp3`, nên bước làm video không đổi.
+
+| Cách | Chi phí | Giọng gán ở |
+|---|---|---|
+| **Voicebox** (chạy trên máy) | Không tốn phí | `voicebox_voices.json` |
+| **ElevenLabs** (mặc định của script) | Tính phí | `voices.json` |
+
+Các lệnh ở mục A chạy từ **gốc repo**.
+
+## A. Voicebox
+
+### Cài một lần
+
+1. Cài Voicebox theo `working_space/docs/voicebox-huong-dan.md`, mục 5.
+2. Cài ffmpeg: `brew install ffmpeg`.
+3. Trong app, tải hai model **Kokoro** và **Chatterbox Turbo**. Tải lần lượt, xong model này mới tải model kia.
+4. Bấm **Import Voice**, chọn `working_space/dialogue/profile-narron.voicebox.zip`. Giọng phải có tên đúng là `Narron`. Máy đã có giọng này thì bỏ qua.
+
+### Chạy thử
+
+Mở app Voicebox, rồi chạy:
+
+```bash
+python3 working_space/dialogue/render_dialogue.py working_space/dialogue/episodes/episode.example.txt \
+  --engine voicebox --out working_space/dialogue/out/voicebox-test/example.mp3
+
+afplay working_space/dialogue/out/voicebox-test/example.mp3
+```
+
+### Chạy một tập
+
+```bash
+python3 working_space/dialogue/render_dialogue.py working_space/dialogue/episodes/{ID}.txt --engine voicebox
+```
+
+Thay `{ID}` bằng mã tập, ví dụ `A2-02`. Nhớ có `--engine voicebox`, nếu không script sẽ gọi ElevenLabs và tính phí.
+
+| Tuỳ chọn | Tác dụng |
+|---|---|
+| `--force` | Ghi đè mp3 đã có. Không có nó, script dừng để giữ bản cũ |
+| `--out <file.mp3>` | Ghi ra file khác, để so với bản cũ |
+
+### Giọng
+
+- Narron dùng giọng clone, chạy bằng Chatterbox Turbo.
+- Khách dùng giọng Kokoro, chọn theo giới tính và tuổi. Skill `narron-episode` tự thêm khách mới vào `voicebox_voices.json`. Danh sách giọng được chọn nằm ở `kokoro_pool.json`.
+- Muốn đổi giọng một khách, sửa `voice_id` của họ trong `voicebox_voices.json`. Nghe mẫu các giọng ở `out/voicebox-test/kokoro-voices/` (thư mục này không theo git).
+- Voicebox không giả accent theo quốc tịch. Tập nào cần đúng accent thì dùng ElevenLabs.
+
+### Sửa một câu
+
+Chạy lại chỉ sinh những câu đã đổi lời hoặc đổi giọng, các câu khác lấy từ `out/{ID}-voicebox-parts/`. Muốn đọc lại một câu mà không đổi lời, xoá file của câu đó trong thư mục này rồi chạy lại kèm `--force`.
+
+### Khi bị lỗi
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| `Cannot reach Voicebox` | Mở app Voicebox |
+| `Voicebox has no voice named 'Narron'` | Import file giọng ở bước 4 |
+| `Line has no known speaker` | Thêm nhân vật đó vào `voicebox_voices.json` |
+| `already exists` | Thêm `--force` hoặc `--out` |
+| Lỗi lạ khi sinh giọng (`Unexpected result type`) | Tắt app, chạy `lsof -ti :17493` rồi `kill` PID đó, mở lại app |
+
+## B. ElevenLabs
 
 1. Lấy API key
 Mở 
@@ -29,5 +95,3 @@ python3 render_dialogue.py episodes/ten-tap.txt
 Tập dài bị cắt thành nhiều phần. Máy chưa có ffmpeg, nên ghép mp3 sẽ kém sạch. Cài một lần:
 brew install ffmpeg
 Sau đó chạy lại lệnh trên.
-
-Dùng Voicebox (chạy trên máy, không tốn phí) thay ElevenLabs: thêm `--engine voicebox`. Xem `working_space/docs/voicebox-huong-dan.md`.

@@ -1,0 +1,138 @@
+# Plan thực hiện: lesson đi cùng podcast
+
+Lập ngày 2026-12-23. File này trả lời **làm gì, theo thứ tự nào, tới đâu rồi**. Lý do và thiết kế chi tiết nằm ở [lesson-di-cung-podcast.md](lesson-di-cung-podcast.md); các số mục nhắc tới bên dưới là mục trong file đó.
+
+## Đích đến
+
+Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thiếu rồi làm bên đó. Mỗi ID đủ bộ có 4 video: podcast dọc, podcast ngang, lesson dọc, lesson ngang.
+
+## Cách làm việc
+
+- Làm lần lượt từng bước. Cuối mỗi bước có một **điểm duyệt**: Narron xem và đồng ý thì mới sang bước sau.
+- Làm A1-05 bằng tay trước (bước 1–5), rồi mới sửa skill (bước 6–7).
+- Xong việc nào thì đánh dấu `[x]` việc đó và cập nhật bảng dưới.
+- Podcast đã có thì chỉ đọc, không sửa.
+
+## Tiến độ
+
+| Bước | Việc | Trạng thái |
+|---|---|---|
+| 0 | Chốt thiết kế | Xong |
+| 1 | Kịch bản lesson A1-05 | **Tiếp theo** |
+| 2 | Audio A1-05 | Chưa làm |
+| 3 | Bảng phấn và đoạn thử 20 giây | Chưa làm |
+| 4 | Video lesson A1-05 hoàn chỉnh | Chưa làm |
+| 5 | Thumbnail, mô tả và đăng A1-05 | Chưa làm |
+| 6 | Quy tắc lesson và script kiểm tra | Chưa làm |
+| 7 | Sửa bốn skill | Chưa làm |
+| 8 | Chạy thử flow trên ba ID khác | Chưa làm |
+| 9 | Làm bù các ID cũ | Chưa làm |
+
+## Bước 1. Kịch bản lesson A1-05
+
+- [ ] Viết file cặp `working_space/lesson/beginning_to_c2/A1-05/pair.md` theo mục 4. Podcast A1-05 đã thu, nên lấy câu chung từ podcast.
+- [ ] Viết `lesson.md` cùng thư mục, từ bản nháp ở mục 10. Mỗi câu ghi rõ bảng làm gì: viết, vẽ, lau hoặc để trống.
+- [ ] Viết `working_space/dialogue/episodes/A1-05-lesson.txt`, chỉ gồm lời đọc.
+- [ ] Tự kiểm tra theo mục 6: đúng đặc tả, 400–550 từ, câu chung có trong cả hai kịch bản, không lộ đáp án việc giao nghe.
+
+**Narron duyệt:** lời giảng có dễ hiểu và đúng ý không.
+
+## Bước 2. Audio A1-05
+
+- [ ] Thêm cách ghi khoảng lặng vào kịch bản, và cho `render_dialogue.py` chèn đúng chỗ, với cả Voicebox và ElevenLabs. Kịch bản podcast cũ phải chạy như trước.
+- [ ] Thu một đoạn ngắn bằng Voicebox, nghe cạnh podcast A1-05 để so giọng Narron. Giống thì dùng Voicebox (không tốn phí), lệch thì dùng ElevenLabs.
+- [ ] Thu cả bài ra `dialogue/out/A1-05-lesson.mp3`. Tổng thời lượng 3–5 phút.
+- [ ] Lấy thời điểm từng từ từ audio.
+
+**Narron duyệt:** tốc độ đọc, và khoảng lặng có đủ để trả lời không.
+
+## Bước 3. Bảng phấn và đoạn thử 20 giây
+
+- [ ] Ghim phiên bản lemo-opuscar trong repo này, commit `439b98a`.
+- [ ] Chép động cơ vẽ Chalkboard vào repo, kèm giấy phép và font EMS Delight. Bỏ chữ Hán, ô kẻ và bảng trượt.
+- [ ] Làm trang vẽ dùng chung, đọc nội dung từ file dữ liệu của từng ID.
+- [ ] Làm bốn thao tác: viết theo từng từ, vẽ hình, lau, để trống.
+- [ ] Làm bộ hình cho A1-05: hộp, mặt bàn, dấu ghim, phố, xe buýt.
+- [ ] Làm hai bố cục, dọc trước rồi ngang. Không có Narron trên bảng.
+- [ ] Xuất 6–8 ảnh tĩnh mỗi khung và xem bản dọc trên điện thoại.
+- [ ] Xuất đoạn 20 giây bản dọc, có một câu ví dụ và một lần viết sai rồi lau.
+
+**Narron duyệt:** chữ chạy khớp lời, không trễ, không lộ trước, và đọc rõ trên điện thoại. Đây là điểm duyệt quan trọng nhất. Chưa đạt thì sửa ở đây, không đi tiếp.
+
+## Bước 4. Video lesson A1-05 hoàn chỉnh
+
+- [ ] Render từng đoạn cho cả hai khung, rồi ghép.
+- [ ] Thêm tiếng phấn nhỏ dưới giọng.
+- [ ] Ẩn phụ đề ở những câu bảng đang viết. Phụ đề bản dọc kết thúc ở y = 1480.
+- [ ] Xuất phụ đề `.srt` tiếng Anh và bản dịch tiếng Việt.
+- [ ] Kiểm tra: thời lượng khớp audio, nét cuối vẽ xong, hai bản cùng nội dung.
+- [ ] Ghi lại thời gian render, để ước tính cho các ID sau.
+
+Kết quả: `animation/A1-05-lesson/A1-05-lesson.vertical.mp4` và `A1-05-lesson.mp4`.
+
+**Narron duyệt:** cả hai video. Nên nhờ thêm 2–3 người học A1 xem và thử làm ba câu hỏi.
+
+## Bước 5. Thumbnail, mô tả và đăng A1-05
+
+- [ ] Làm thumbnail dọc và ngang. Nhìn là phân biệt được Lesson với Podcast.
+- [ ] Viết tiêu đề và mô tả YouTube, caption TikTok, bài Facebook.
+- [ ] Đăng ở chế độ riêng tư, lưu link vào `link.md`, điền link qua lại giữa hai video, rồi công khai. Podcast A1-05 cũng chưa có `link.md`.
+
+**Narron làm:** đăng video và gửi lại link.
+
+## Bước 6. Quy tắc lesson và script kiểm tra
+
+- [ ] Viết `_bmad-output/specs/spec-lesson-video/SPEC.md` từ những gì đã đạt ở A1-05, gồm cả khung riêng cho khoá NS.
+- [ ] Viết `pair_status.py {ID}` theo mục 3.3 đến 3.5, kèm test.
+- [ ] Sửa câu kết trong SPEC podcast thành "today's episode". Chỉ áp dụng cho tập mới.
+- [ ] Cập nhật `AGENTS.md` với đường dẫn và lệnh mới.
+
+**Xong khi:** script báo đúng trạng thái của 19 ID đang có podcast.
+
+## Bước 7. Sửa bốn skill
+
+Sửa trong `skills/`, rồi chép sang `.claude/skills/` và `.agents/skills/`. Giữ nguyên tên skill. Quy tắc lesson nằm ở `references/lesson.md` của từng skill.
+
+- [ ] `narron-episode`: lập file cặp, viết cả hai kịch bản.
+- [ ] `review-narron-episode`: chấm cả hai trong một lượt, ra kết luận riêng từng bên và phần liên kết.
+- [ ] `narron-video`: podcast dùng renderer cũ, lesson dùng bảng phấn.
+- [ ] `narron-thumbnail`: làm cả hai bộ. Podcast mới mở tiêu đề bằng câu chuyện.
+
+**Xong khi:** thử đủ bốn trường hợp ở mục 3.2, và bên đã có không bị đổi file nào.
+
+## Bước 8. Chạy thử flow trên ba ID
+
+- [ ] Một ID mới, chưa có gì: flow làm cả podcast và lesson.
+- [ ] A1-02, đã có podcast: flow chỉ làm lesson.
+- [ ] NS-02, đã có podcast: flow chỉ làm lesson, theo khung làm mẫu.
+
+**Narron duyệt:** cả ba ID, và flow chạy hết mà không phải sửa tay.
+
+## Bước 9. Làm bù các ID cũ
+
+- [ ] Xem số liệu các cặp đã đăng: người xem rời lesson ở giây nào, bao nhiêu người đi từ lesson sang podcast.
+- [ ] Quyết định làm tiếp, đổi cách làm, hay dừng.
+- [ ] Nếu tiếp, chọn thứ tự rồi làm từng nhóm nhỏ. Viết và review xong một nhóm rồi mới thu audio.
+
+| Nhóm | Các ID còn lại sau bước 8 |
+|---|---|
+| A1 | A1-01, A1-03, A1-04, A1-06 đến A1-12 |
+| A2 | A2-01 |
+| NS | NS-01, NS-03, NS-04. NS-05 và NS-06 làm sau cùng |
+
+A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. Khi gọi khâu video cho các ID này, flow làm cả hai bên.
+
+## Những điều chưa chắc
+
+| Chưa biết | Trả lời ở |
+|---|---|
+| Giọng Narron trên Voicebox có khớp giọng trong podcast đã đăng không | Bước 2 |
+| Phấn có theo kịp lời ở tốc độ đọc cho người A1 không | Bước 3 |
+| Render một lesson hai khung mất bao lâu | Bước 4 |
+| Khung lesson cho khoá NS có dạy được không | Bước 8 |
+
+## Nhật ký
+
+| Ngày | Đã làm hoặc đã đổi |
+|---|---|
+| 2026-12-23 | Chốt thiết kế: flow hai lượt, Chalkboard, viết theo lời, hai khung với khung dọc là chính, không có Narron trên bảng, giữ tên skill |
