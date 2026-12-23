@@ -150,6 +150,83 @@ Claude không nghe được audio, nên đo file và cho hai mô hình `whisper-
 
 Narron nghe và thấy ổn. Giữ bản thu Voicebox ở tempo 0,85, không thu lại lượt nào. Chuyển sang bước 3.
 
+## Bước 3. Bảng phấn và đoạn thử (2026-12-23) — xong
+
+### 3.1. Đã làm
+
+| Phần | File |
+| --- | --- |
+| Động cơ phấn chép từ lemo-opuscar `439b98a` (chỉ code MIT, không chép file `.md` của thư viện) | [chalk/lemo/](../animation/chalk/lemo/), [PIN.json](../animation/chalk/PIN.json) |
+| Font EMS Delight (OFL) | [chalk/fonts/](../animation/chalk/fonts/) |
+| Trang vẽ dùng chung: viết theo từng từ, vẽ, lau, để trống, hai bố cục | [board.js](../animation/chalk/page/board.js) |
+| Bộ hình | [figures.js](../animation/chalk/page/figures.js) |
+| Xuất ảnh tĩnh và đoạn video | [render.mjs](../animation/chalk/render.mjs) |
+| Dữ liệu bảng của A1-05, đủ 29 lượt | [board.json](../animation/A1-05-lesson/board.json) |
+
+Chỉ lấy khung gỗ và mặt bảng. Bỏ chữ Hán, ô kẻ, bảng trượt, khay phấn, đồng hồ và lớp hậu kỳ WebGL.
+
+### 3.2. Lệnh (từ `working_space/`)
+
+```bash
+(cd animation/chalk && npm install)
+node animation/chalk/render.mjs animation/A1-05-lesson stills vertical 23.8,51.5
+node animation/chalk/render.mjs animation/A1-05-lesson stills landscape 23.8,51.5
+node animation/chalk/render.mjs animation/A1-05-lesson clip vertical 34.9 56.2
+```
+
+Kết quả nằm ở `animation/A1-05-lesson/out/`, không theo git.
+
+### 3.3. Kiểm tra
+
+| Kiểm tra | Kết quả |
+| --- | --- |
+| Từ viết trước khi được nói (so với `words.json`) | 0 |
+| Chữ viết xong trễ nhất so với lúc nói xong | 0,33 giây |
+| Chữ trên bảng không có trong lời | "1.", "2.", "3.", "A1-05" |
+| Chồng chữ, chồng hình | Đã sửa. Quét cả bài 4 giây một khung, hai khung hình, không thấy |
+| Đoạn thử | 1080×1920, 30 fps, 21,3 giây (giây 34,9–56,2, lượt 6–9) |
+| Đọc rõ trên điện thoại, chữ khớp lời khi nghe | **Chưa kiểm**, Claude không xem được trên điện thoại và không nghe được |
+
+### 3.4. Lỗi gặp khi xem ảnh và đã sửa
+
+- Chữ `in` trên cùng của khung ngang chạm khung gỗ.
+- Câu ví dụ khung dọc còn nhỏ. Tăng cỡ, và không để một từ rơi một mình xuống dòng cuối.
+- Cảnh cuối: câu hỏi, ba từ và "Podcast A1-05" chồng nhau. Cho vị trí riêng.
+- Cảnh trường: dấu ghim và "I'm at work" đè lên hình.
+- Hình cửa hàng có cửa sổ chồng cửa. Chân người ngồi lẫn vào chân ghế.
+- Nét gạch câu sai quá mờ.
+- Đầu lượt 27 bảng trống khoảng 5 giây. Vẽ xe buýt sớm hơn.
+
+### 3.5. Còn chờ Narron
+
+- Xem `animation/A1-05-lesson/out/A1-05-lesson.vertical.clip.mp4` trên điện thoại.
+- Xem `stills-vertical.jpg` và `stills-landscape.jpg` cùng thư mục.
+
+### 3.6. Narron duyệt lượt 1 (2026-12-23)
+
+- Narron hài lòng với đoạn thử.
+- Góp ý: màu bảng quá tối, có cảm giác hơi "creepy". Muốn tươi sáng hơn.
+- Nguyên nhân: nền `#0f1c15` gần như đen, mảng loang tối, khung nâu sẫm.
+- Đã sửa: tách màu thành theme trong `page/board.js` (`dark`, `green`, `teal`, `blue`), thử bằng `THEME=green node animation/chalk/render.mjs …`.
+- Kiểm: xuất cùng hai cảnh cho 4 theme vào `animation/A1-05-lesson/out/themes-vertical.jpg`. Chữ trắng và vàng đọc được trên cả 4 (xem trên máy, chưa xem trên điện thoại).
+- Còn chờ: Narron chọn màu. Sau đó đặt làm mặc định và xuất lại clip cùng ảnh tĩnh hai khung.
+
+### 3.7. Chọn màu xanh lá và xuất lại (2026-12-23)
+
+- Narron chọn xanh lá. `green` là mặc định trong `page/board.js`.
+- Xuất lại: 8 ảnh mỗi khung, `stills-vertical.jpg`, `stills-landscape.jpg`, đoạn thử dọc 34,9–56,2 giây.
+- Kiểm: `early 0`, trễ nhiều nhất 0,33 giây; đoạn thử 1080×1920, hình và tiếng đều 21,3 giây. Xem hai tờ ảnh và 8 khung lấy từ đoạn thử: chữ đọc được, nét gạch và lau `on` còn thấy rõ.
+- Chưa kiểm: xem bản màu mới trên điện thoại.
+
+### 3.8. Thêm tiếng phấn (2026-12-23) — chờ Narron nghe
+
+- Narron muốn nghe tiếng sột soạt nhỏ khi viết bảng.
+- `animation/chalk/sfx/`: hai bản ghi phấn thật, CC0, từ Wikimedia Commons (`CREDITS.md`).
+- `animation/chalk/sfx.mjs`: cắt bản ghi thành 109 đoạn ngắn, bỏ đoạn rít. Mỗi nét trên bảng có một tiếng sột soạt dài đúng bằng nét đó. Mỗi lần lau có tiếng quét nhẹ (tổng hợp).
+- `render.mjs clip` tự tạo `out/A1-05-lesson.chalk.wav` và trộn dưới giọng. Chỉnh độ to bằng `CHALK_DB` (mặc định -36).
+- Kiểm: tiếng phấn đỉnh -17 dB, giọng trung bình -18 dB; đoạn thử đỉnh -1,8 dB (không vỡ tiếng), hình và tiếng đều 21,3 giây.
+- Chưa kiểm: nghe bằng tai (độ to, có giống phấn không).
+
 ## Bài học cho workflow
 
 Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm vào đây.
@@ -166,3 +243,8 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Bước 2 | Sai lượt nào chỉ thu lại lượt đó, rồi lấy lại `words.json` | Bước thu audio |
 | Bước 2 | Không từ nào được bắt đầu trong quãng lặng. `align_words.py` đã tự xử lý | `narron-video` |
 | Bước 2 | Máy không kết luận được về giọng, tên riêng và "I am" / "I'm". Phải có người nghe | Điểm duyệt audio |
+| Bước 3 | Mỗi ID chỉ cần `board.json`, mốc thời gian ghi theo "lượt:từ". Render báo lỗi nếu lau mất nét đang viết hoặc không tìm thấy từ mốc | `narron-video` |
+| Bước 3 | Ảnh tĩnh chọn tay không đủ. Phải quét cả bài vài giây một khung, cả hai khung hình, mới thấy chỗ chồng chữ và bảng trống | `narron-video` |
+| Bước 3 | Cảnh nhiều thành phần (cuối bài, hai câu một lúc) cần vị trí riêng cho từng khung | `narron-video` |
+| Bước 3 | Màu bảng gần đen bị thấy u ám. Chọn màu bảng bằng ảnh so sánh ngay ở lần xuất ảnh tĩnh đầu tiên | `narron-video` |
+| Bước 3 | Narron muốn có tiếng phấn ngay từ đoạn thử. Đoạn thử đầu tiên nên có cả tiếng phấn | `narron-video` |

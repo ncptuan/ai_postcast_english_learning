@@ -1,0 +1,12 @@
+{
+ "repo": "https://github.com/lemomo-ai/lemo-opuscar",
+ "commit": "439b98a",
+ "licence": "MIT (code), Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab",
+ "note": "Code only. No .md file of the library is copied (CC BY-NC). latin.js and grain.js are extracts.",
+ "sha256": {
+  "core/lib.js": "f6aafa10a156d52b066a39b9445b4d23f3261b326042a92b95bdea4ba71bac24",
+  "lemo/chalk.js": "c2179ce30731663d06536ece9f260c091315c3f53dca2867e47da90336cf73d5",
+  "lemo/latin.js": "237a8c3841b5ccfc6ccd0185d3ccacd8b72e45212da7833565f571dadb7b78c4",
+  "lemo/grain.js": "6b3627f2917f6addbdb9b0ed4677fade6822de2b653c530cbfb2a09397977445"
+ }
+}

@@ -1,0 +1,650 @@
+{
+ "id": "A1-05",
+ "ops": [
+  {
+   "write": "h1",
+   "line": 1,
+   "text": "in",
+   "slot": "hook1",
+   "size": "key",
+   "accent": [
+    "in"
+   ]
+  },
+  {
+   "write": "h2",
+   "line": 1,
+   "text": "on",
+   "slot": "hook2",
+   "size": "key",
+   "accent": [
+    "on"
+   ],
+   "from": "on"
+  },
+  {
+   "write": "h3",
+   "line": 1,
+   "text": "at",
+   "slot": "hook3",
+   "size": "key",
+   "accent": [
+    "at"
+   ],
+   "from": "at"
+  },
+  {
+   "erase": "all",
+   "at": "3:^"
+  },
+  {
+   "write": "b1",
+   "line": 3,
+   "text": "in",
+   "slot": "key1",
+   "size": "key",
+   "accent": [
+    "in"
+   ],
+   "from": "in"
+  },
+  {
+   "draw": "b1f",
+   "figure": "box",
+   "at": "3:inside",
+   "slot": "fig1",
+   "dur": 1.1
+  },
+  {
+   "write": "b2",
+   "line": 3,
+   "text": "on",
+   "slot": "key2",
+   "size": "key",
+   "accent": [
+    "on"
+   ],
+   "from": "on"
+  },
+  {
+   "draw": "b2f",
+   "figure": "table",
+   "at": "3:surface",
+   "slot": "fig2",
+   "dur": 1.0
+  },
+  {
+   "write": "b3",
+   "line": 3,
+   "text": "at",
+   "slot": "key3",
+   "size": "key",
+   "accent": [
+    "at"
+   ],
+   "from": "at"
+  },
+  {
+   "draw": "b3f",
+   "figure": "pin",
+   "at": "3:point",
+   "slot": "fig3",
+   "dur": 1.1
+  },
+  {
+   "erase": "all",
+   "at": "4:^"
+  },
+  {
+   "write": "ik",
+   "line": 4,
+   "text": "in",
+   "slot": "key",
+   "size": "key",
+   "accent": [
+    "in"
+   ],
+   "from": "in"
+  },
+  {
+   "write": "s4",
+   "line": 4,
+   "text": "I am in the kitchen.",
+   "slot": "text",
+   "accent": [
+    "in"
+   ],
+   "from": "I"
+  },
+  {
+   "draw": "f5",
+   "figure": "box",
+   "at": "5:kitchen",
+   "slot": "fig",
+   "dur": 1.2
+  },
+  {
+   "draw": "f5p",
+   "figure": "inbox",
+   "at": "5:inside",
+   "slot": "fig",
+   "dur": 0.9
+  },
+  {
+   "erase": [
+    "s4",
+    "f5",
+    "f5p"
+   ],
+   "at": "6:^"
+  },
+  {
+   "draw": "f6",
+   "figure": "city",
+   "at": "6:city",
+   "slot": "fig",
+   "dur": 2.2
+  },
+  {
+   "write": "s6",
+   "line": 6,
+   "text": "They live in Helsinki.",
+   "slot": "text",
+   "accent": [
+    "in"
+   ],
+   "from": "They"
+  },
+  {
+   "erase": [
+    "s6"
+   ],
+   "at": "7:^"
+  },
+  {
+   "write": "s7",
+   "line": 7,
+   "text": "They live on Helsinki.",
+   "slot": "text",
+   "accent": [
+    "on"
+   ],
+   "from": "they"
+  },
+  {
+   "strike": "s7.2",
+   "id": "x7",
+   "at": "7:Helsinki"
+  },
+  {
+   "erase": [
+    "s7.2",
+    "x7"
+   ],
+   "at": "8:say"
+  },
+  {
+   "write": "r8",
+   "line": 8,
+   "text": "in",
+   "slot": "text",
+   "over": "s7.2",
+   "accent": [
+    "in"
+   ],
+   "from": "in"
+  },
+  {
+   "erase": "all",
+   "at": "9:^"
+  },
+  {
+   "write": "ok",
+   "line": 9,
+   "text": "on",
+   "slot": "key",
+   "size": "key",
+   "accent": [
+    "on"
+   ],
+   "from": "on"
+  },
+  {
+   "write": "s9",
+   "line": 9,
+   "text": "The books are on the desk.",
+   "slot": "text",
+   "accent": [
+    "on"
+   ],
+   "from": "The"
+  },
+  {
+   "draw": "f10",
+   "figure": "table",
+   "at": "10:desk",
+   "slot": "fig",
+   "dur": 1.0
+  },
+  {
+   "draw": "f10b",
+   "figure": "books",
+   "at": "10:books",
+   "slot": "fig",
+   "dur": 1.0
+  },
+  {
+   "erase": [
+    "s9",
+    "f10",
+    "f10b"
+   ],
+   "at": "11:^"
+  },
+  {
+   "write": "s11",
+   "line": 11,
+   "text": "Our shop is on the High Street.",
+   "slot": "text",
+   "accent": [
+    "on"
+   ],
+   "from": "Our"
+  },
+  {
+   "draw": "f12",
+   "figure": "street",
+   "at": "12:street",
+   "slot": "fig",
+   "dur": 1.3
+  },
+  {
+   "draw": "f12s",
+   "figure": "shop",
+   "at": "12:shop",
+   "slot": "fig",
+   "dur": 1.2
+  },
+  {
+   "erase": [
+    "s11",
+    "f12",
+    "f12s"
+   ],
+   "at": "13:^"
+  },
+  {
+   "write": "s13",
+   "line": 13,
+   "text": "Our shop is at the High Street.",
+   "slot": "text",
+   "accent": [
+    "at"
+   ],
+   "from": "our"
+  },
+  {
+   "strike": "s13.3",
+   "id": "x13",
+   "at": "13:Street"
+  },
+  {
+   "erase": [
+    "s13.3",
+    "x13"
+   ],
+   "at": "13:we:2"
+  },
+  {
+   "write": "r13",
+   "line": 13,
+   "text": "on",
+   "slot": "text",
+   "over": "s13.3",
+   "accent": [
+    "on"
+   ],
+   "from": "is:2"
+  },
+  {
+   "erase": [
+    "s13",
+    "r13"
+   ],
+   "at": "14:^"
+  },
+  {
+   "draw": "f14",
+   "figure": "bus",
+   "at": "14:bus",
+   "slot": "fig",
+   "dur": 1.3
+  },
+  {
+   "draw": "f14p",
+   "figure": "rider",
+   "at": "14:sitting",
+   "slot": "fig",
+   "dur": 0.7,
+   "color": "yellow"
+  },
+  {
+   "write": "s14",
+   "line": 14,
+   "text": "He's on the bus now.",
+   "slot": "text",
+   "accent": [
+    "on"
+   ],
+   "from": "Hes"
+  },
+  {
+   "erase": "all",
+   "at": "15:^"
+  },
+  {
+   "write": "ak",
+   "line": 15,
+   "text": "at",
+   "slot": "key",
+   "size": "key",
+   "accent": [
+    "at"
+   ],
+   "from": "at"
+  },
+  {
+   "write": "s15",
+   "line": 15,
+   "text": "The children are at school.",
+   "slot": "text",
+   "accent": [
+    "at"
+   ],
+   "from": "The:2"
+  },
+  {
+   "draw": "f16",
+   "figure": "school",
+   "at": "16:School",
+   "slot": "school",
+   "dur": 1.5
+  },
+  {
+   "draw": "f16p",
+   "figure": "pin_above",
+   "at": "16:At",
+   "slot": "school",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "draw": "f17",
+   "figure": "pin",
+   "at": "17:work",
+   "slot": "workpin",
+   "dur": 0.7
+  },
+  {
+   "write": "s17",
+   "line": 17,
+   "text": "I'm at work.",
+   "slot": "work",
+   "accent": [
+    "at"
+   ],
+   "from": "Im"
+  },
+  {
+   "erase": "all",
+   "at": "18:^",
+   "keep": [
+    "ak"
+   ]
+  },
+  {
+   "write": "s18",
+   "line": 18,
+   "text": "Come and sit at the table.",
+   "slot": "text",
+   "accent": [
+    "at"
+   ],
+   "from": "Come"
+  },
+  {
+   "draw": "f18c",
+   "figure": "chair",
+   "at": "18:chair",
+   "slot": "fig",
+   "dur": 0.6
+  },
+  {
+   "draw": "f18s",
+   "figure": "sitter",
+   "at": "18:chair",
+   "slot": "fig",
+   "dur": 1.0,
+   "delay": 0.6
+  },
+  {
+   "draw": "f18t",
+   "figure": "table_side",
+   "at": "18:table:2",
+   "slot": "fig",
+   "dur": 0.9
+  },
+  {
+   "draw": "f18p",
+   "figure": "pin_on_table",
+   "at": "18:point",
+   "slot": "fig",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "19:^"
+  },
+  {
+   "write": "yt",
+   "line": 19,
+   "text": "Your turn",
+   "slot": "title",
+   "from": "your"
+  },
+  {
+   "write": "q1",
+   "line": 20,
+   "text": "1. They live ___ Helsinki.",
+   "slot": "q1"
+  },
+  {
+   "write": "a1",
+   "line": 21,
+   "text": "in",
+   "slot": "q1",
+   "over": "q1.3",
+   "accent": [
+    "in"
+   ]
+  },
+  {
+   "write": "q2",
+   "line": 22,
+   "text": "2. The books are ___ the desk.",
+   "slot": "q2"
+  },
+  {
+   "write": "a2",
+   "line": 23,
+   "text": "on",
+   "slot": "q2",
+   "over": "q2.4",
+   "accent": [
+    "on"
+   ]
+  },
+  {
+   "write": "q3",
+   "line": 24,
+   "text": "3. The children are ___ school.",
+   "slot": "q3"
+  },
+  {
+   "write": "a3",
+   "line": 25,
+   "text": "at",
+   "slot": "q3",
+   "over": "q3.4",
+   "accent": [
+    "at"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "26:^"
+  },
+  {
+   "write": "t1",
+   "line": 26,
+   "text": "in",
+   "slot": "key1",
+   "size": "key",
+   "accent": [
+    "in"
+   ],
+   "from": "in"
+  },
+  {
+   "draw": "t1f",
+   "figure": "box",
+   "at": "26:in",
+   "slot": "fig1",
+   "dur": 0.9,
+   "delay": 0.3
+  },
+  {
+   "write": "t2",
+   "line": 26,
+   "text": "on",
+   "slot": "key2",
+   "size": "key",
+   "accent": [
+    "on"
+   ],
+   "from": "On"
+  },
+  {
+   "draw": "t2f",
+   "figure": "table",
+   "at": "26:surface",
+   "slot": "fig2",
+   "dur": 0.9
+  },
+  {
+   "write": "t3",
+   "line": 26,
+   "text": "at",
+   "slot": "key3",
+   "size": "key",
+   "accent": [
+    "at"
+   ],
+   "from": "At"
+  },
+  {
+   "draw": "t3f",
+   "figure": "pin",
+   "at": "26:point",
+   "slot": "fig3",
+   "dur": 0.9
+  },
+  {
+   "erase": "all",
+   "at": "27:^"
+  },
+  {
+   "draw": "p1",
+   "figure": "bus",
+   "at": "27:words",
+   "slot": "look1",
+   "dur": 2.2
+  },
+  {
+   "draw": "p2",
+   "figure": "shop",
+   "at": "27:shop",
+   "slot": "look2",
+   "dur": 1.2
+  },
+  {
+   "draw": "p3",
+   "figure": "paper",
+   "at": "27:paper",
+   "slot": "paper",
+   "dur": 1.6
+  },
+  {
+   "erase": [
+    "p1",
+    "p2"
+   ],
+   "at": "28:^"
+  },
+  {
+   "write": "wq",
+   "line": 28,
+   "text": "Which word is wrong?",
+   "slot": "ask",
+   "from": "Which"
+  },
+  {
+   "write": "c1",
+   "line": 28,
+   "text": "in",
+   "slot": "pick1",
+   "size": "key",
+   "accent": [
+    "in"
+   ],
+   "from": "in"
+  },
+  {
+   "write": "c2",
+   "line": 28,
+   "text": "on",
+   "slot": "pick2",
+   "size": "key",
+   "accent": [
+    "on"
+   ],
+   "from": "on"
+  },
+  {
+   "write": "c3",
+   "line": 28,
+   "text": "at",
+   "slot": "pick3",
+   "size": "key",
+   "accent": [
+    "at"
+   ],
+   "from": "at"
+  },
+  {
+   "write": "pc",
+   "line": 29,
+   "text": "Podcast A1-05",
+   "slot": "next",
+   "from": "podcast"
+  },
+  {
+   "draw": "ar",
+   "figure": "arrow",
+   "at": "29:there",
+   "slot": "nextarrow",
+   "dur": 0.6
+  }
+ ]
+}
