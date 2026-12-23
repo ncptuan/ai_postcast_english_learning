@@ -24,7 +24,7 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 | 1 | Kịch bản lesson A1-05 | Xong |
 | 2 | Audio A1-05 | Xong |
 | 3 | Bảng phấn và đoạn thử 20 giây | Xong |
-| 4 | Video lesson A1-05 hoàn chỉnh | Chưa làm |
+| 4 | Video lesson A1-05 hoàn chỉnh | Xong |
 | 5 | Thumbnail, mô tả và đăng A1-05 | Chưa làm |
 | 6 | Quy tắc lesson và script kiểm tra | Chưa làm |
 | 7 | Sửa bốn skill | Chưa làm |
@@ -64,12 +64,12 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 
 ## Bước 4. Video lesson A1-05 hoàn chỉnh
 
-- [ ] Render từng đoạn cho cả hai khung, rồi ghép.
-- [ ] Thêm tiếng phấn nhỏ dưới giọng.
-- [ ] Ẩn phụ đề ở những câu bảng đang viết. Phụ đề bản dọc kết thúc ở y = 1480.
-- [ ] Xuất phụ đề `.srt` tiếng Anh và bản dịch tiếng Việt.
-- [ ] Kiểm tra: thời lượng khớp audio, nét cuối vẽ xong, hai bản cùng nội dung.
-- [ ] Ghi lại thời gian render, để ước tính cho các ID sau.
+- [x] Render từng đoạn cho cả hai khung, rồi ghép.
+- [x] Thêm tiếng phấn nhỏ dưới giọng.
+- [x] Ẩn phụ đề ở những câu bảng đang viết. Phụ đề bản dọc kết thúc ở y = 1480.
+- [x] Xuất phụ đề `.srt` tiếng Anh và bản dịch tiếng Việt.
+- [x] Kiểm tra: thời lượng khớp audio, nét cuối vẽ xong, hai bản cùng nội dung.
+- [x] Ghi lại thời gian render, để ước tính cho các ID sau.
 
 Kết quả: `animation/A1-05-lesson/A1-05-lesson.vertical.mp4` và `A1-05-lesson.mp4`.
 
@@ -149,3 +149,5 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | 2026-12-23 | Narron hài lòng với đoạn thử, muốn bảng sáng hơn. Làm 3 màu mới để chọn |
 | 2026-12-23 | Narron chọn bảng xanh lá. Xuất lại đoạn thử và ảnh tĩnh hai khung. Bước 3 xong. Tiếp theo là bước 4 |
 | 2026-12-23 | Làm sớm tiếng phấn của bước 4 cho đoạn thử (`chalk/sfx.mjs`). Chờ Narron nghe |
+| 2026-12-23 | Narron duyệt tiếng phấn. Bước 4: xuất hai video đầy đủ 3:20, phụ đề đốt vào hình, `.srt` tiếng Anh và tiếng Việt. Chờ Narron xem |
+| 2026-12-23 | Narron duyệt cả hai video. Bước 4 xong. Tiếp theo là bước 5 |

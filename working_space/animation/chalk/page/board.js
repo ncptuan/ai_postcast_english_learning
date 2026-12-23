@@ -21,23 +21,23 @@ if (!theme) throw new Error('unknown theme ' + window.DATA.theme);
 // Slots [x, y, w, h]. Both formats use the same ops; only these rectangles differ.
 const LAYOUT = {
   vertical: {
-    key: [90, 190, 900, 230], text: [60, 460, 960, 420], fig: [250, 900, 580, 540], sub: [80, 1320, 920, 130],
+    key: [90, 190, 900, 230], text: [60, 460, 960, 420], fig: [280, 870, 520, 430], sub: [80, 1320, 920, 130],
     hook1: [90, 300, 900, 260], hook2: [90, 640, 900, 260], hook3: [90, 980, 900, 260],
     key1: [80, 230, 380, 300], fig1: [500, 230, 500, 300], key2: [80, 600, 380, 300], fig2: [500, 600, 500, 300],
     key3: [80, 970, 380, 300], fig3: [500, 970, 500, 300],
     title: [90, 210, 900, 180],
-    school: [290, 880, 500, 390], workpin: [90, 1290, 140, 140], work: [250, 1290, 750, 140],
-    look1: [90, 240, 430, 380], look2: [560, 240, 430, 380], paper: [350, 770, 380, 350],
+    school: [290, 850, 500, 320], workpin: [90, 1180, 120, 120], work: [230, 1180, 760, 120],
+    look1: [90, 240, 430, 380], look2: [560, 240, 430, 380], paper: [365, 740, 350, 320],
     ask: [90, 220, 900, 260], pick1: [90, 520, 300, 190], pick2: [390, 520, 300, 190], pick3: [690, 520, 300, 190],
-    next: [90, 1160, 900, 140], nextarrow: [390, 1250, 300, 220], q1: [60, 440, 960, 300], q2: [60, 780, 960, 300], q3: [60, 1120, 960, 300],
+    next: [90, 1120, 900, 90], nextarrow: [450, 1205, 180, 165], q1: [60, 420, 960, 280], q2: [60, 720, 960, 280], q3: [60, 1020, 960, 280],
   },
   landscape: {
-    key: [660, 100, 600, 180], text: [90, 310, 1740, 210], fig: [610, 540, 700, 420], sub: [1340, 610, 500, 180],
+    key: [660, 100, 600, 180], text: [90, 310, 1740, 210], fig: [640, 530, 640, 390], sub: [1340, 610, 500, 180],
     hook1: [150, 340, 500, 300], hook2: [710, 340, 500, 300], hook3: [1270, 340, 500, 300],
     key1: [100, 150, 520, 230], fig1: [100, 430, 520, 400], key2: [700, 150, 520, 230], fig2: [700, 430, 520, 400],
     key3: [1300, 150, 520, 230], fig3: [1300, 430, 520, 400],
     title: [660, 70, 600, 170],
-    school: [300, 560, 600, 400], workpin: [1020, 640, 220, 260], work: [1250, 660, 580, 220],
+    school: [310, 540, 580, 380], workpin: [1020, 640, 220, 260], work: [1250, 660, 580, 220],
     look1: [170, 280, 480, 440], look2: [730, 280, 480, 440], paper: [1360, 280, 420, 440],
     ask: [130, 100, 1180, 220], pick1: [170, 390, 340, 230], pick2: [550, 390, 340, 230], pick3: [930, 390, 340, 230],
     next: [130, 700, 1180, 180], nextarrow: [1400, 690, 320, 260], q1: [160, 290, 1600, 180], q2: [160, 500, 1600, 180], q3: [160, 710, 1600, 180],
@@ -136,7 +136,7 @@ for (const op of board.ops) {
       el.words.push({ ...p, strokes });
       el.strokes.push(...strokes);
     });
-    el.t0 = el.strokes[0].t0; el.t1 = prevEnd;
+    el.t0 = el.strokes[0].t0; el.t1 = prevEnd; el.key = big;
   } else if (op.draw) {
     const start = anchor(op.at).t0 + (op.delay || 0), [x, y, w, h] = LAYOUT[op.slot];
     const size = Math.min(w, h), ox = x + (w - size) / 2, oy = y + (h - size) / 2;
@@ -175,6 +175,64 @@ for (const op of board.ops) {
       group.box = group.box ? [Math.min(group.box[0], b[0]), Math.min(group.box[1], b[1]), Math.max(group.box[2], b[2]), Math.max(group.box[3], b[3])] : b;
     }
   }
+}
+
+// ───── burned-in English subtitles: only for what the board is not writing
+const SUB = format === 'vertical' ? { px: 52, maxW: 860, rows: 2, bottom: 1480 } : { px: 40, maxW: 1600, rows: 1, bottom: 1040 };
+SUB.lh = SUB.px * 1.3; SUB.font = `bold ${SUB.px}px Arial, sans-serif`;
+const measure = new OffscreenCanvas(8, 8).getContext('2d'); measure.font = SUB.font;
+function rows(list) {
+  const out = [''];
+  for (const w of list) {
+    const next = out.at(-1) ? out.at(-1) + ' ' + w.w : w.w;
+    if (out.at(-1) && measure.measureText(next).width > SUB.maxW) out.push(w.w); else out[out.length - 1] = next;
+  }
+  return out;
+}
+function cut(list) {                       // too long for the box: split at the comma nearest the middle
+  if (rows(list).length <= SUB.rows) return [list];
+  const mid = list.length / 2, commas = list.map((w, i) => w.w.endsWith(',') ? i + 1 : 0).filter(i => i > 1 && i < list.length - 1);
+  const at = commas.sort((a, b) => Math.abs(a - mid) - Math.abs(b - mid))[0] ?? Math.ceil(mid);
+  return [...cut(list.slice(0, at)), ...cut(list.slice(at))];
+}
+const sentences = [[]];
+words.forEach((w, i) => {
+  sentences.at(-1).push(w);
+  if (/[.?!]$/.test(w.w) || words[i + 1]?.line !== w.line) sentences.push([]);
+});
+sentences.pop();
+function onBoard(list) {                   // more than 60 % of the sentence is chalk on the board right then
+  const t0 = list[0].t0, t1 = list.at(-1).t1;
+  const seen = new Set([...elements.values()].filter(e => !e.key && e.t0 < t1 && (!e.erase || e.erase.at > t0))
+    .flatMap(e => e.words.map(p => p.w === '___' ? 'blank' : norm(p.w))));
+  return list.filter(w => seen.has(norm(w.w))).length / list.length > .6;
+}
+const cues = sentences.flatMap(list => {
+  const hidden = onBoard(list);
+  return (hidden ? [list] : cut(list)).map(part => ({ line: part[0].line, t0: part[0].t0, t1: part.at(-1).t1, text: part.map(w => w.w).join(' '), rows: rows(part), hidden }));
+});
+cues.forEach((c, i) => { const next = cues[i + 1]?.t0 ?? c.t1 + TAIL; c.end = next - c.t1 < .6 ? next : c.t1 + .4; });
+
+// chalk under a subtitle box, checked for every cue that is shown
+const overlaps = [];
+for (const c of cues.filter(c => !c.hidden)) {
+  c.box = (() => {
+    const w = Math.max(...c.rows.map(r => measure.measureText(r).width)) + 56, h = c.rows.length * SUB.lh + 28;
+    return [(W - w) / 2, SUB.bottom - h, w, h];
+  })();
+  const [x, y, w, h] = c.box;
+  for (const e of elements.values()) {
+    if (!(e.t0 < c.end && (!e.erase || e.erase.at > c.t0))) continue;
+    if (e.strokes.some(s => { const p = s.sprite; return p.x0 < x + w && p.x0 + p.W / p.R > x && p.y0 < y + h && p.y0 + p.H / p.R > y; })) overlaps.push([+c.t0.toFixed(1), e.id, c.text]);
+  }
+}
+function drawSubtitle(t) {
+  const c = cues.find(c => !c.hidden && t >= c.t0 && t < c.end);
+  if (!c) return;
+  const [x, y, w, h] = c.box;
+  ctx.fillStyle = 'rgba(8,24,16,.62)'; ctx.beginPath(); ctx.roundRect(x, y, w, h, 18); ctx.fill();
+  ctx.font = SUB.font; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  c.rows.forEach((r, i) => ctx.fillText(r, W / 2, y + 14 + SUB.lh * (i + .5)));
 }
 
 // ───── the board itself, baked once
@@ -217,6 +275,7 @@ window.render = t => {
     lx.globalCompositeOperation = 'source-over';
     ctx.drawImage(layer, 0, 0);
   }
+  drawSubtitle(t);
 };
 window.DUR = words.at(-1).t1 + TAIL;
 // what the chalk does and when, for the sound track (sfx.mjs)
@@ -226,4 +285,6 @@ window.SFX = {
   erases: [...new Set([...elements.values()].map(e => e.erase).filter(Boolean))].map(g => ({ t0: g.at, t1: g.at + ERASE })),
 };
 window.REPORT = report;
+window.CUES = cues.map(({ line, t0, end, text, hidden }) => ({ line, t0, end, text, hidden }));
+window.OVERLAPS = overlaps;
 window.READY = true;

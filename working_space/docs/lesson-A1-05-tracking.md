@@ -218,7 +218,7 @@ Kết quả nằm ở `animation/A1-05-lesson/out/`, không theo git.
 - Kiểm: `early 0`, trễ nhiều nhất 0,33 giây; đoạn thử 1080×1920, hình và tiếng đều 21,3 giây. Xem hai tờ ảnh và 8 khung lấy từ đoạn thử: chữ đọc được, nét gạch và lau `on` còn thấy rõ.
 - Chưa kiểm: xem bản màu mới trên điện thoại.
 
-### 3.8. Thêm tiếng phấn (2026-12-23) — chờ Narron nghe
+### 3.8. Thêm tiếng phấn (2026-12-23) — Narron duyệt
 
 - Narron muốn nghe tiếng sột soạt nhỏ khi viết bảng.
 - `animation/chalk/sfx/`: hai bản ghi phấn thật, CC0, từ Wikimedia Commons (`CREDITS.md`).
@@ -226,6 +226,52 @@ Kết quả nằm ở `animation/A1-05-lesson/out/`, không theo git.
 - `render.mjs clip` tự tạo `out/A1-05-lesson.chalk.wav` và trộn dưới giọng. Chỉnh độ to bằng `CHALK_DB` (mặc định -36).
 - Kiểm: tiếng phấn đỉnh -17 dB, giọng trung bình -18 dB; đoạn thử đỉnh -1,8 dB (không vỡ tiếng), hình và tiếng đều 21,3 giây.
 - Chưa kiểm: nghe bằng tai (độ to, có giống phấn không).
+
+## Bước 4. Video lesson hoàn chỉnh (2026-12-23) — xong
+
+### 4.1. Đã làm
+
+| Phần | File |
+| --- | --- |
+| Video dọc (bản chính) | `animation/A1-05-lesson/A1-05-lesson.vertical.mp4` |
+| Video ngang | `animation/A1-05-lesson/A1-05-lesson.mp4` |
+| Phụ đề 76 câu | `A1-05-lesson.en.srt`, `A1-05-lesson.vi.srt` |
+| Bản dịch để sửa | `subs.vi.json` (mỗi câu một cặp Anh, Việt) |
+
+- Phụ đề tiếng Anh vẽ ngay trong `page/board.js`. Câu nào hơn 60% số từ đang có trên bảng thì ẩn. Bản dọc kết thúc ở y = 1480.
+- Hình và chữ phấn dời lên trên vùng phụ đề, một số hình nhỏ hơn trước.
+- `render.mjs` thêm `full` (4 đoạn chạy song song rồi ghép) và `srt`.
+
+### 4.2. Lệnh (từ `working_space/`)
+
+```bash
+node animation/chalk/render.mjs animation/A1-05-lesson full vertical
+node animation/chalk/render.mjs animation/A1-05-lesson full landscape
+node animation/chalk/render.mjs animation/A1-05-lesson srt
+```
+
+### 4.3. Kiểm tra
+
+| Kiểm tra | Kết quả |
+| --- | --- |
+| Thời lượng | audio 199,98 giây, hai video 200,00 giây |
+| Nét cuối | xong ở 199,54 giây |
+| Phấn so với lời | `early 0`, trễ nhiều nhất 0,33 giây |
+| Phụ đề đè chữ phấn | không có, ở cả hai khung (render tự kiểm) |
+| Hai bản cùng nội dung | cùng `board.json`; xem ảnh mỗi 5 giây của cả hai |
+| Thời gian render | khoảng 95–100 giây mỗi khung, 4 luồng |
+
+Chưa kiểm: xem và nghe trọn video, xem trên điện thoại, người học A1 xem thử.
+
+### 4.4. Lỗi gặp và đã sửa
+
+- Phụ đề đè lên hình ở khoảng 20 cảnh. Dời và thu hình.
+- Sau khi dời, tờ giấy chạm chữ `Podcast A1-05` ở cảnh cuối khung dọc. Kiểm phụ đề không bắt được lỗi này, phải xem ảnh.
+
+### 4.5. Narron duyệt (2026-12-23)
+
+- Narron thấy ổn, không yêu cầu sửa video, phụ đề hay bản dịch.
+- Chưa có người học A1 xem thử và làm ba câu hỏi (plan khuyên, không bắt buộc).
 
 ## Bài học cho workflow
 
@@ -248,3 +294,7 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Bước 3 | Cảnh nhiều thành phần (cuối bài, hai câu một lúc) cần vị trí riêng cho từng khung | `narron-video` |
 | Bước 3 | Màu bảng gần đen bị thấy u ám. Chọn màu bảng bằng ảnh so sánh ngay ở lần xuất ảnh tĩnh đầu tiên | `narron-video` |
 | Bước 3 | Narron muốn có tiếng phấn ngay từ đoạn thử. Đoạn thử đầu tiên nên có cả tiếng phấn | `narron-video` |
+| Bước 4 | Chừa vùng phụ đề ngay khi đặt bố cục ở bước 3, để khỏi phải dời hình về sau | `narron-video` |
+| Bước 4 | Kiểm phụ đề đè chữ bằng máy. Phấn chồng phấn vẫn phải xem ảnh cả bài | `narron-video` |
+| Bước 4 | Mỗi ID cần thêm `subs.vi.json`; lệnh `srt` báo lỗi nếu lệch câu | `narron-video` |
+| Bước 4 | Narron duyệt ngay lượt đầu: phụ đề tiếng Anh chỉ ở câu bảng không viết, tiếng Việt để trong `.srt` riêng. Giữ cách này cho các ID sau | `narron-video` |
