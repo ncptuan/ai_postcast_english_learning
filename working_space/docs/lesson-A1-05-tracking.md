@@ -317,6 +317,67 @@ Skill viết cho podcast, nên lesson làm khác ở các điểm:
 
 - Narron duyệt thumbnail và phần chữ ngay lượt đầu, không yêu cầu sửa.
 
+## Bước 6. Quy tắc lesson và script kiểm tra (2026-12-23) — xong, đã duyệt
+
+### 6.1. Đã làm
+
+| Phần | File |
+| --- | --- |
+| Hợp đồng lesson, gồm khung NS | `_bmad-output/specs/spec-lesson-video/SPEC.md` |
+| Trạng thái hai bên, kiểm liên kết | `working_space/lesson/pair_status.py` |
+| Test (10) | `working_space/lesson/test_pair_status.py` |
+| Mã băm đầu vào của lesson A1-05 | `working_space/lesson/beginning_to_c2/A1-05/stamps.json` |
+| Câu kết "today's episode" | SPEC podcast và `rules/narron.md` |
+| Lệnh và đường dẫn mới | `AGENTS.md` |
+
+### 6.2. Kiểm tra
+
+- `python3 -m unittest working_space/lesson/test_pair_status.py`: 10/10 qua.
+- `pair_status.py --all`: so trạng thái podcast của 19 ID với một vòng lặp shell đếm file riêng, khớp cả 19. Lesson chỉ A1-05 có, đúng với file thật.
+- A1-05: đủ bốn khâu hai bên, liên kết đạt.
+
+### 6.3. Giới hạn
+
+- Script không kiểm được "hai bên không dạy trái nhau" và "lesson không kể kết chuyện". Hai việc này thuộc review.
+- "Đã cũ" chỉ phát hiện ở khâu đã `record`. Podcast làm trước đây không có mã băm nên coi là "có".
+- Lesson đăng dùng `wide.jpg`, khác bảng ở thiết kế ghi `wide.png`.
+- Khung NS trong SPEC chưa được làm thử.
+
+### 6.4. Review (2026-12-23) — đã sửa hết, xem 6.5
+
+Đã kiểm: đọc hết phần thay đổi, chạy lại 10 test (đạt), chạy `--all` (19 ID), rồi thử thêm các tình huống test chưa có trên cây thư mục giả. Bảng dưới là kết quả trước khi sửa.
+
+| # | Mức | Tình huống đã thử | Script báo | Nên là |
+| --- | --- | --- | --- | --- |
+| 1 | Cần sửa | Đáp án trong `pair.md` thiếu dấu `"…"`, lesson nói lộ đáp án | `liên kết đạt` | Báo lỗi: chưa kiểm được lộ đáp án |
+| 2 | Cần sửa | `words.json` đổi sau khi render, hoặc bị mất | video `có`, audio `có` | video `đã cũ`; audio `làm dở` khi thiếu file |
+| 3 | Cần sửa | Gọi `A1-05 B9-99`, một ID sai | Không in ID nào, chỉ báo lỗi | Vẫn in A1-05, báo lỗi riêng cho B9-99 |
+| 4 | Cần sửa | A1-05 chưa có `link.md` ở cả hai bên | `đăng có`, không nhắc link (chỉ có trong `--json`) | Thêm một dòng link YouTube của từng bên |
+| 5 | Nhỏ | File mp3 rỗng | audio `có` | Coi như thiếu |
+| 6 | Nhỏ | Ba dòng `[pause 3]` dồn ở cuối file | `đạt` | Ít nhất không để dòng nghỉ liền nhau hoặc ở cuối |
+
+Phần chữ:
+
+- SPEC lesson chưa ghi thứ tự viết (file cặp, podcast, lesson), và chưa ghi trường hợp lesson có trước thì podcast mới phải chứa câu chung và chi tiết đã giao nghe. Cả hai mới chỉ có ở tài liệu thiết kế mục 3.2 và 4.
+- `AGENTS.md` ghi `[pause 3]` ở dòng nói về podcast. Nên chuyển sang dòng nói về lesson.
+- Không còn chỗ nào trong skill hay rules dạy nói "today's lesson".
+
+### 6.5. Sửa sau review và duyệt (2026-12-23)
+
+Narron đồng ý sửa hết rồi đánh dấu xong.
+
+| # | Đã sửa |
+| --- | --- |
+| 1 | Đáp án thiếu dấu `"…"` thì liên kết báo lỗi |
+| 2 | Khâu audio của lesson cần cả mp3 và `words.json`. `words.json` là đầu vào của video. Đã `record` lại video A1-05 (`words.json` có trước hai video) |
+| 3 | ID sai báo lỗi riêng, các ID khác vẫn in. Mã thoát là 2 khi có ID lỗi |
+| 4 | Thêm dòng `link YouTube podcast … · lesson …` |
+| 5 | File rỗng tính là thiếu |
+| 6 | `[pause]` chỉ được đếm khi nằm giữa hai lượt nói |
+| Chữ | SPEC lesson thêm thứ tự viết và hai trường hợp một bên có trước. `[pause 3]` trong `AGENTS.md` chuyển sang dòng lesson |
+
+Kiểm tra: 17/17 test đạt (thêm 7). `--all` vẫn đủ 19 ID, không ID nào lỗi, làm dở hay đã cũ. A1-05 đủ bốn khâu, liên kết đạt, link YouTube cả hai bên chưa có.
+
 ## Bài học cho workflow
 
 Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm vào đây.
@@ -344,3 +405,6 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Bước 4 | Narron duyệt ngay lượt đầu: phụ đề tiếng Anh chỉ ở câu bảng không viết, tiếng Việt để trong `.srt` riêng. Giữ cách này cho các ID sau | `narron-video` |
 | Bước 5 | Lesson cần thư mục, kiểu ảnh và stamp tiêu đề riêng. Đưa vào `references/lesson.md` của skill | `narron-thumbnail` |
 | Bước 5 | Narron duyệt: ảnh bảng phấn có nhãn LESSON, tiêu đề kết bằng `Narron English Lesson`, không ghi A1. Giữ cho các ID sau | `narron-thumbnail` |
+| Bước 6 | Mọi skill hỏi trạng thái bằng `pair_status.py` và `record` sau mỗi khâu | Cả bốn skill |
+| Bước 6 | Script kiểm tra không được báo "đạt" khi nó chưa kiểm được. Thiếu dữ liệu để kiểm thì phải báo lỗi | `pair_status.py`, cả bốn skill |
+| Bước 6 | Chạy một danh sách ID thì một ID lỗi không được làm dừng các ID khác | `pair_status.py`, cả bốn skill |

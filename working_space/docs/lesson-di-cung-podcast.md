@@ -55,7 +55,7 @@ Xét từng khâu riêng. Có kịch bản không có nghĩa là có video.
 | Khâu | Podcast đã có khi đủ | Lesson đã có khi đủ |
 |---|---|---|
 | Viết | `lesson_plan/{course}/conversations/{ID}/scenario.md`, `guest_into.md`, `dialogue/episodes/{ID}.txt` | `lesson/{course}/{ID}/lesson.md`, `dialogue/episodes/{ID}-lesson.txt` |
-| Audio | `dialogue/out/{ID}.mp3` | `dialogue/out/{ID}-lesson.mp3` |
+| Audio | `dialogue/out/{ID}.mp3` | `dialogue/out/{ID}-lesson.mp3` và `animation/{ID}-lesson/words.json` |
 | Video | `animation/{ID}/{ID}.mp4` và `{ID}.vertical.mp4` | `animation/{ID}-lesson/{ID}-lesson.vertical.mp4` và `{ID}-lesson.mp4` |
 | Đăng | `chanel_management/youtube/{ID}/`: `wide.png`, `short.png`, `upload.md`; thêm bài TikTok và Facebook | `chanel_management/youtube/{ID}-lesson/`: `wide.png`, `short.png`, `upload.md`; thêm bài TikTok và Facebook |
 
