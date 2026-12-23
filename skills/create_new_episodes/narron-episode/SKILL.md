@@ -16,7 +16,7 @@ One ID is two scripts: the **podcast** (the rest of this file) and the **lesson 
 1. Run `python3 {project-root}/working_space/lesson/pair_status.py plan {ID} write`. Add `--only podcast` or `--only lesson` when the user asked for one side, `--redo <side>` when they asked to redo or correct one.
 2. Say its first line to the user before writing anything.
 3. Run `... pair_status.py snapshot {ID} <temp file>`.
-4. Make only the sides marked to write, finish, or redo: pair file, then podcast, then lesson (`references/lesson.md`). A skipped side is read-only. When the lesson came first, the new story says every shared sentence word for word and contains the detail the lesson sends the viewer to hear. A `đã cũ` side is reported, not rewritten. When both are skipped, write nothing and report the link check.
+4. Make only the sides marked to write, finish, or redo: pair file, then podcast, then lesson (`references/lesson.md`). A skipped side is read-only, and the reading and setup steps that belong only to it (older episodes, guest voice) are skipped too. When the lesson came first, the new story says every shared sentence word for word and contains the detail the lesson sends the viewer to hear. A `đã cũ` side is reported, not rewritten. When both are skipped, write nothing and report the link check.
 5. After each side you wrote: `... pair_status.py record {ID} podcast write` or `... lesson write`.
 6. `... pair_status.py verify {ID} <temp file>` must list nothing outside a side you redid. Anything else it lists, put back and tell the user.
 7. Report each side on its own line (made, already there, or could not and why), then the link result, then the recording command from `AGENTS.md` for each side that has no audio.
@@ -72,5 +72,7 @@ A stop uses the words the story just used. It names one mix-up and one way to sa
 The episode ID, the guest's name, and the YouTube lines from the spec, filled in, go only in the scenario. They do not go in the episode file.
 
 Before finishing, if the guest's speaker key is absent from `{project-root}/working_space/dialogue/voices.json`, add it with the value `""`. Leave every other key as it is. Do not invent an id. An empty value stops `render_dialogue.py` until Narron pastes a real one.
+
+Kokoro voices are American (`am_`, `af_`) or British (`bm_`, `bf_`), never the guest's own accent. When the episode will be recorded with Voicebox, the Giọng thu row and both titles name the Kokoro accent, while Quốc tịch and Quê stay the person's country.
 
 Then give the guest a Voicebox voice in `{project-root}/working_space/dialogue/voicebox_voices.json`, from the Gender and Age rows of `guest_into.md`. Nationality and accent do not select it. If the speaker key is already there, keep its voice, so a returning guest sounds the same; if that voice is in the other gender's list, say so to Narron and change nothing. Otherwise add `"Name": {"kokoro": "voice_id"}`, with an id from the guest's gender list in `{project-root}/working_space/dialogue/kokoro_pool.json`. Take the id that the fewest speakers in `voicebox_voices.json` already use, and the first in the list on a tie. The lists hold adult voices and carry no age labels, so if the guest is under 25 or over 45, tell Narron to listen to the voice before recording. Leave every other key as it is. Finish by telling Narron the voice id you chose.

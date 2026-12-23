@@ -1,0 +1,38 @@
+Narron: [clear] I love swim. I don't like wait. I hate be late. In all three, something is missing.
+Narron: [steady] They are small mistakes. In each one, a word needs an ing ending.
+Narron: [warmly] Hi, I'm Narron. Today you will learn to say what you like and what you hate.
+Narron: [steady] Here is the big idea. After like, love, or hate, put the verb with ing.
+Narron: [steady] You may also hear to after these words. That is for another day. Today we use ing.
+Narron: [steady] Swim, swimming. The ing word names the thing you do.
+Narron: [steady] Look at this sentence. I love swimming.
+Narron: [steady] First love, then swimming. Swimming is what I love.
+Narron: [steady] Love is a strong word. I love swimming means I like it very much.
+Narron: [steady] Like works the same way. I like reading.
+Narron: [steady] Reading is the thing I like. I am not talking about one book. I am talking about any book, on any day.
+Narron: [steady] It can be longer. I like sitting in the sun and doing nothing. Sitting and doing both end in ing.
+Narron: [steady] Now hate. I hate being late.
+Narron: [steady] Hate is the strong word on the other side. The thing I hate is being late.
+Narron: [clear] Be careful. We don't say, I hate be late. The verb be needs ing too. I hate being late.
+Narron: [steady] What if you don't like something? Put don't before like.
+Narron: [steady] I don't like waiting for buses.
+Narron: [steady] Think of a cold morning at the stop. You look down the road, and you wait. That is waiting.
+Narron: [clear] Look at the second verb. It's waiting, with ing on the end. We don't say, I don't like wait.
+Narron: [steady] Now ask a friend. Do you like dancing?
+Narron: [steady] Do goes first. Then you, then like, then dancing.
+Narron: [steady] Dancing keeps its ing in the question too.
+Narron: [steady] You can ask a new friend this question, and then listen to the answer.
+Narron: [warmly] Your turn. I'll say a sentence with one word missing. You say the word.
+Narron: [steady] Number one. The word is be. I hate, blank, late.
+[pause 3]
+Narron: [steady] Being. I hate being late.
+Narron: [steady] Number two. The word is wait. I don't like, blank, for buses.
+[pause 3]
+Narron: [steady] Waiting. I don't like waiting for buses.
+Narron: [steady] Number three. The word is dance. Do you like, blank?
+[pause 3]
+Narron: [steady] Dancing. Do you like dancing?
+Narron: [steady] So: like, love, or hate, then a verb with ing. When you do not like something, say don't like. To ask, say Do you like.
+Narron: [steady] I love swimming. I don't like waiting for buses. I hate being late.
+Narron: [warmly] In our podcast, Priya works at the front desk of a dance studio. She has a problem with her bus.
+Narron: [steady] Listen for my question to Priya. Do you like dancing? What does Priya say?
+Narron: [warmly] The podcast is next. See you there.

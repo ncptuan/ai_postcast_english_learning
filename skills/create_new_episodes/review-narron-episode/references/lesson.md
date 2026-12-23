@@ -17,6 +17,10 @@ Read `lesson/{course}/{ID}/pair.md`, `lesson.md`, `dialogue/episodes/{ID}-lesson
 8. The listening task asks only what the lesson taught or what the podcast says aloud. The script does not tell how the story ends.
 9. The two sides do not teach opposite things. Compare each rule with the podcast's glosses.
 
+The **link** verdict is item 1's shared sentences and answer, plus items 8 and 9. A `liên kết đạt` line with a conflict found by 9 is a failed link.
+
+For an NS lesson done at the same time as the speaker, the pause is time to get ready, not time to copy.
+
 The script check cannot do items 2 to 9. A `liên kết đạt` line is not a passing review.
 
 ## Report
@@ -25,4 +29,4 @@ In Vietnamese. A verdict of its own for the lesson (đạt or chưa đạt), the
 
 ## Applying the fixes
 
-Only when Narron asks. Change the same row in `lesson.md` and in the txt. If the lesson audio already exists, say which lines must be recorded again; a changed txt makes that audio `đã cũ`. Then run `pair_status.py {ID}` again: the link must still say `liên kết đạt`.
+Only when Narron asks. Change the same row in `lesson.md` and in the txt, run the script check again, then `python3 working_space/lesson/pair_status.py record {ID} lesson write`. If the lesson audio already exists, say which lines must be recorded again; a changed txt makes that audio `đã cũ`. Then run `pair_status.py {ID}` again: the link must still say `liên kết đạt`.

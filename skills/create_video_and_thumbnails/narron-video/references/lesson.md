@@ -33,16 +33,20 @@ Model: `animation/A1-05-lesson/board.json`. It is `{"id": "{ID}", "ops": [...]}`
 - A wrong sentence is written, struck, then the word erased and the right one written `over` it.
 - Figure names are the keys in `chalk/page/figures.js`. Slot names are the keys of `LAYOUT` in `chalk/page/board.js`. A missing figure is added to `figures.js`; a new slot needs a rectangle for both formats. Both files are shared by every lesson: only add, never change a figure or a slot that is there. Text and figures stay above the subtitle area.
 - No Narron on screen.
+- The board writes only words spoken on that line. When the Bảng column of `lesson.md` asks for other words, the spoken words win; report the difference. There is no op for underlines or dots.
+- `"line:word:2"` works only when the word is said twice in that line. A bad anchor fails the whole render.
+- Read `LAYOUT` in `board.js` before choosing slots: rectangles differ per format and some overlap. A figure is a square sized by the slot's shorter side, so pick the biggest free slot; small figures on an empty board look unfinished. Figures meant to overlay (bed and sleeper, two rows of beats) use the same slot.
+- After an erase, start the next write or drawing within about two seconds.
 
 ## 3. Check, then ask Narron
 
 1. Stills every 5 seconds, both formats (change 198 to the audio length):
    `node animation/chalk/render.mjs animation/{ID}-lesson stills vertical "$(seq 2 5 198 | paste -sd, -)"`, then the same with `landscape`.
 2. The render must print `early 0`, no words over 0.35 s late, and `subtitles over chalk: none`. The only unspoken board words are numbering and the podcast label.
-3. Look at every still in both formats. Fix overlapping chalk, chalk on the frame, and a board left empty while Narron talks about a thing. The automatic check does not see chalk on chalk.
+3. Look at every still in both formats. A contact sheet: `ffmpeg -v error -y -pattern_type glob -i 'animation/{ID}-lesson/out/vertical_*.jpg' -vf "scale=216:-1,tile=8x6" -frames:v 1 animation/{ID}-lesson/out/sheet-vertical.jpg`, then the same for `landscape_` with `scale=384:-1,tile=5x9`. Fix overlapping chalk, chalk on the frame, and a board left empty while Narron talks about a thing. The automatic check does not see chalk on chalk.
 4. Cut a clip of about 20 seconds with a write, a drawing, and a strike:
    `node animation/chalk/render.mjs animation/{ID}-lesson clip vertical T0 T1`
-5. Stop. Give Narron the stills and the clip. Render the full video only after approval. The board is green (the default); do not change the colour.
+5. Stop. Give Narron the stills and the clip. Render the full video only after approval, unless Narron already said to finish without stopping. The board is green (the default); do not change the colour.
 
 ## 4. Full videos and subtitles
 

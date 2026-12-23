@@ -1,0 +1,7 @@
+# Digest, round 1 (inline run, accessed 2026-12-23)
+- CI = EAQUALS/British Council Core Inventory 2011: "I'm going to see John on Saturday (already decided)"; "I'll tell him about the party (deciding as you speak)"; "No you won't. I'll help you."; "Are you going to study this weekend?"; "I'll meet you outside Mary's house."; prediction will/going to at B1.
+- LE = British Council LearnEnglish(+Teens): future forms B1-B2 (will at moment of speaking; going to decided before; "I'm going to phone Mum after dinner"); Talking about the future ("I'm going to drive to work today", "What are you going to do next year?"); will-would (won't, 'll, "Will you carry this for me, please?"); questions-negatives ("They won't be working hard", "Will they be working hard?"); Teens future forms ("We're not going to do the race!", "What are you going to watch?"); Transport announcements A2 (platform, delayed 8 minutes, gate, flight).
+- CD blog (Woodford 2014): will for spontaneous decisions and offers, not for plans; "Don't worry - I'll do the shopping"; "I'm going to call Louisa tonight"; "What are you going to get for Sophie's birthday?"; "In that case I think I'll drive there."
+- CEFR coe.int 403. Cambridge Grammar 403. Cambridge Dictionary entries 403.
+- Outside the five: Cambridge English A2 Key list 2025 has delay, delayed, flight, platform, gate, ticket; EF pages for "He is not going to jog", "Is he going to jog?", "Will she ask?".
+- Not found: short answers.

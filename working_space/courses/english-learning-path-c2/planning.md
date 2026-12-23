@@ -49,29 +49,29 @@ Mua sắm nằm ở tập A2-08 Hơn với than và tập A2-09 Nhất trong nh�
 
 ### Tập bậc A2
 
-| ID | Tập | Trục | Chất liệu trong cùng lần dừng | Chủ đề từ, mỗi tập 2–3 từ | Nghe hoặc viết trong chuyện | Đã tạo research chưa |
-| --- | --- | --- | --- | --- | --- | --- |
-| A2-01 | Sắp xếp ngày mai | Hiện tại tiếp diễn cho tương lai |  | Đi lại và dịch vụ | Lịch | Reviewed |
-| A2-02 | Sẽ hay định | will và going to | | Đi lại và dịch vụ, lát khác | Thông báo ngắn | Chưa |
-| A2-03 | Đã từng | Hiện tại hoàn thành (present perfect) | Chưa đối chiếu với quá khứ đơn. Việc đó là tập B1 | Giải trí, lát khác | | Chưa |
-| A2-04 | Đang thì xảy ra | Quá khứ tiếp diễn (past continuous) | Câu hỏi wh ở quá khứ. Kể việc đã qua là tình huống | Tính từ tính cách, mô tả, cảm xúc: 2–3 từ cảm xúc | | Chưa |
-| A2-05 | Phải làm | have to | Nói nghĩa vụ | Công việc | | Chưa |
-| A2-06 | Nên thế | should | Lời khuyên, không gộp với gợi ý | Học tập | | Chưa |
-| A2-07 | Nếu thì sẽ | Câu điều kiện loại 0 và loại 1 | Loại 0 một ví dụ. Trọng tâm là loại 1 | Tính từ tính cách, mô tả, cảm xúc: 2–3 từ mô tả | | Chưa |
-| A2-08 | Hơn với than | So sánh hơn với than và the | Chưa dạy so sánh nhất | Mua sắm | Quảng cáo | Chưa |
-| A2-09 | Nhất trong nhóm | So sánh nhất với the | | Mua sắm, lát khác | Thực đơn | Chưa |
-| A2-10 | Đếm được | Mạo từ với danh từ đếm được và không đếm được | much / many, cùng một lần dừng về lượng | Đồ ăn và thức uống, lát khác | | Chưa |
-| A2-11 | -ing hay to | like / want / would like + -ing hoặc to | Động từ thêm -ing (gerunds). Nói thích và không thích | Sở thích, lát khác | | Chưa |
-| A2-12 | Cụm động từ hay gặp | Cụm động từ thông dụng (phrasal verbs) | Chỉ 2–3 cụm, không duyệt danh sách | 2–3 cụm của bài | | Chưa |
-| A2-13 | Đi và vào | Cụm giới từ: nơi chốn và chuyển động | Phần thời gian là tập A2-14 Lúc nào | Đi lại và dịch vụ, lát khác | | Chưa |
-| A2-14 | Lúc nào | Cụm giới từ: thời gian | | Học tập, lát khác | | Chưa |
-| A2-15 | Trật tự từ | Cụm trạng từ chỉ thời gian, nơi chốn, tần suất, và trật tự từ | Lần dừng là trật tự từ. Cụm trạng từ là ví dụ | Công việc, lát khác | | Chưa |
-| A2-16 | Người ấy | Mô tả người, nơi, vật | Sở hữu ’s và s’. Nơi và vật một ví dụ, cùng mẫu | Tính từ tính cách, mô tả, cảm xúc: 2–3 từ tính cách | | Chưa |
-| A2-17 | Nhờ một việc | Yêu cầu (requests) | | Đi lại và dịch vụ, lát dịch vụ | | Chưa |
-| A2-18 | Mình đề xuất | Gợi ý (suggestions) | | Giải trí, lát khác | | Chưa |
-| A2-19 | Cảm ơn, xin lỗi | Chào, cảm ơn, mời, xin lỗi | | 2–3 câu của bài | | Chưa |
-| A2-20 | Tin nhắn ngắn | Tin nhắn, email, thiệp | Khung tin nhắn. Không dạy lại yêu cầu | Sở thích, lát khác | Ý chính của tin nhắn và thông báo ngắn. Thư cá nhân ngắn | Chưa |
-| A2-21 | Chuyện ngắn | Câu chuyện đơn giản | Từ nối thứ tự khi kể quá khứ | Giải trí, lát khác | | Chưa |
+| ID | Tập | Trục | Chất liệu trong cùng lần dừng | Chủ đề từ, mỗi tập 2–3 từ | Nghe hoặc viết trong chuyện | Đã tạo research chưa | Chi tiết |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| A2-01 | Sắp xếp ngày mai | Hiện tại tiếp diễn cho tương lai |  | Đi lại và dịch vụ | Lịch | Reviewed |  |
+| A2-02 | Sẽ hay định | will và going to |  | Đi lại và dịch vụ, lát khác | Thông báo ngắn | Reviewed | [A2-02](../../lesson_plan/beginning_to_c2/A2-02.md) |
+| A2-03 | Đã từng | Hiện tại hoàn thành (present perfect) | Chưa đối chiếu với quá khứ đơn. Việc đó là tập B1 | Giải trí, lát khác |  | Chưa |  |
+| A2-04 | Đang thì xảy ra | Quá khứ tiếp diễn (past continuous) | Câu hỏi wh ở quá khứ. Kể việc đã qua là tình huống | Tính từ tính cách, mô tả, cảm xúc: 2–3 từ cảm xúc |  | Chưa |  |
+| A2-05 | Phải làm | have to | Nói nghĩa vụ | Công việc |  | Chưa |  |
+| A2-06 | Nên thế | should | Lời khuyên, không gộp với gợi ý | Học tập |  | Chưa |  |
+| A2-07 | Nếu thì sẽ | Câu điều kiện loại 0 và loại 1 | Loại 0 một ví dụ. Trọng tâm là loại 1 | Tính từ tính cách, mô tả, cảm xúc: 2–3 từ mô tả |  | Chưa |  |
+| A2-08 | Hơn với than | So sánh hơn với than và the | Chưa dạy so sánh nhất | Mua sắm | Quảng cáo | Chưa |  |
+| A2-09 | Nhất trong nhóm | So sánh nhất với the |  | Mua sắm, lát khác | Thực đơn | Chưa |  |
+| A2-10 | Đếm được | Mạo từ với danh từ đếm được và không đếm được | much / many, cùng một lần dừng về lượng | Đồ ăn và thức uống, lát khác |  | Chưa |  |
+| A2-11 | -ing hay to | like / want / would like + -ing hoặc to | Động từ thêm -ing (gerunds). Nói thích và không thích | Sở thích, lát khác |  | Chưa |  |
+| A2-12 | Cụm động từ hay gặp | Cụm động từ thông dụng (phrasal verbs) | Chỉ 2–3 cụm, không duyệt danh sách | 2–3 cụm của bài |  | Chưa |  |
+| A2-13 | Đi và vào | Cụm giới từ: nơi chốn và chuyển động | Phần thời gian là tập A2-14 Lúc nào | Đi lại và dịch vụ, lát khác |  | Chưa |  |
+| A2-14 | Lúc nào | Cụm giới từ: thời gian |  | Học tập, lát khác |  | Chưa |  |
+| A2-15 | Trật tự từ | Cụm trạng từ chỉ thời gian, nơi chốn, tần suất, và trật tự từ | Lần dừng là trật tự từ. Cụm trạng từ là ví dụ | Công việc, lát khác |  | Chưa |  |
+| A2-16 | Người ấy | Mô tả người, nơi, vật | Sở hữu ’s và s’. Nơi và vật một ví dụ, cùng mẫu | Tính từ tính cách, mô tả, cảm xúc: 2–3 từ tính cách |  | Chưa |  |
+| A2-17 | Nhờ một việc | Yêu cầu (requests) |  | Đi lại và dịch vụ, lát dịch vụ |  | Chưa |  |
+| A2-18 | Mình đề xuất | Gợi ý (suggestions) |  | Giải trí, lát khác |  | Chưa |  |
+| A2-19 | Cảm ơn, xin lỗi | Chào, cảm ơn, mời, xin lỗi |  | 2–3 câu của bài |  | Chưa |  |
+| A2-20 | Tin nhắn ngắn | Tin nhắn, email, thiệp | Khung tin nhắn. Không dạy lại yêu cầu | Sở thích, lát khác | Ý chính của tin nhắn và thông báo ngắn. Thư cá nhân ngắn | Chưa |  |
+| A2-21 | Chuyện ngắn | Câu chuyện đơn giản | Từ nối thứ tự khi kể quá khứ | Giải trí, lát khác |  | Chưa |  |
 
 Chuẩn của bậc, không thành tập: Hội thoại ngắn, Bài nói rất ngắn đã chuẩn bị. Hội thoại ngắn luyện trong tập A2-19 Cảm ơn, xin lỗi và tập A2-17 Nhờ một việc. Bài nói rất ngắn luyện trong tập A2-21 Chuyện ngắn.
 

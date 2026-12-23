@@ -1,0 +1,35 @@
+Narron: [clear] Someone says, shadowing will make your English speaking better. Do you just believe it?
+Narron: [warmly] Hi, I'm Narron. Today we look at one report, and we say only what it shows.
+Narron: [steady] In this report, shadowing means you repeat the audio right after you hear it.
+Narron: [steady] Forty-eight first-year students in Japan joined. They made two groups.
+Narron: [steady] One group did shadowing. The other group heard a whole sentence, waited three seconds, and said it.
+Narron: [steady] They practiced once a week, for twelve class sessions.
+Narron: [steady] Before and after, they answered five questions on a computer. Each answer was forty-five seconds.
+Narron: [steady] They had no time to get ready. They had to think and speak at once.
+Narron: [steady] Point one. In this report, fluency got better in both groups.
+Narron: [steady] The report measured fluency in two ways. First, how many syllables you say each second.
+Narron: [steady] A syllable is one beat in a word. The word table has two beats.
+Narron: [steady] Second, how much of the time you are really making sound, not waiting.
+Narron: [steady] In the same 45 seconds, both groups said more.
+Narron: [steady] For fluency, the report did not find a clear difference between the two groups.
+Narron: [steady] But accuracy stayed about the same. Accuracy is about mistakes.
+Narron: [steady] Point two. The English summary says the sentences got longer.
+Narron: [steady] A summary is a short piece that tells the main points of a report.
+Narron: [steady] But the numbers in the report do not show a clear change in sentence length.
+Narron: [steady] The table does not show longer sentences.
+Narron: [clear] Be careful. Saying more is not the same as making longer sentences.
+Narron: [steady] You can say more short sentences.
+Narron: [steady] Point three. Every student in the report practiced. There was no group that did nothing.
+Narron: [steady] They also answered the same five questions two times. The second time may be easier. That is my point, not the report's.
+Narron: [steady] So we cannot say how much came from the practice. And this is only one report.
+Narron: [steady] It may help. I don't know how much.
+Narron: [warmly] Your turn. You can talk about a report in a careful way. Listen, then say it after me.
+Narron: [steady] The table does not show longer sentences.
+[pause 4]
+Narron: [warmly] Good. Now one more. Listen until I stop, then say it.
+Narron: [steady] It may help. I don't know how much.
+[pause 4]
+Narron: [steady] So remember. In this report, fluency went up. The table does not show longer sentences. We do not know how much came from the practice.
+Narron: [warmly] Now hear it in a story. In our podcast, Ren has a speaking test on Monday, with forty-five seconds to answer.
+Narron: [steady] Ren reads the report. Listen. How many words are usually in one of the students' sentences?
+Narron: [warmly] The podcast is next. See you there.

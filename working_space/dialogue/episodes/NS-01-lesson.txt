@@ -1,0 +1,32 @@
+Narron: [clear] You hear an English message. You copy it right away. But you do not know what it means.
+Narron: [warmly] Hi, I'm Narron. Today we practice shadowing, after you understand.
+Narron: [steady] The steps come from one writer's post. It is one person's way.
+Narron: [steady] Today we use three steps from that post. Take notes. Check the script. Then copy the voice.
+Narron: [steady] Step one. First, play the audio and take notes on what you notice, words you could hear, and parts you couldn't hear.
+Narron: [steady] For example, you notice the speaker sounds fast. You write that down.
+Narron: [steady] You hear the word coffee. Write coffee. You miss the end. Write, the end.
+Narron: [steady] These are different notes. Keep them on different lines.
+Narron: [steady] Step two. The script is the written words. Listen to the audio again while checking it against the script.
+Narron: [steady] Thoroughly understand the content in your head.
+Narron: [steady] Always take notes on unknown words and sounds you couldn't hear.
+Narron: [steady] An unknown word is a word you do not know. A missed sound is something you could not catch.
+Narron: [clear] Be careful. You can read the words and understand them, but still not follow the voice.
+Narron: [steady] Step three. Now you know the meaning. Now you can copy the voice.
+Narron: [steady] The writer says shadowing something whose meaning you do not understand has a thin effect.
+Narron: [steady] A thin effect means you do not get much from it. So the meaning comes first.
+Narron: [steady] Shadowing is a simple practice method where you just imitate and pronounce the English you hear exactly as it is. Say it at the same speed.
+Narron: [warmly] Now listen to me. Do not speak yet. Just listen, and notice. What can you hear?
+Narron: [steady] Can we meet at the station after work?
+Narron: [steady] Here is the script. Can we meet at the station after work?
+Narron: [steady] It is a question. One person asks another to meet, at the station, after work.
+Narron: [warmly] Your turn. Now you know the meaning. Listen, then say it like me.
+Narron: [steady] Can we meet at the station after work?
+[pause 4]
+Narron: [warmly] Good. One more time. Copy the sound, and keep the same speed.
+Narron: [steady] Can we meet at the station after work?
+[pause 4]
+Narron: [steady] With your own audio, take your time on the first two steps. Then copy.
+Narron: [steady] So remember. Take notes. Check the script until you understand the content. Then copy the voice.
+Narron: [warmly] Now hear it in a story. In our podcast, Leila gets a voice message from her mother. Leila wants to say it well.
+Narron: [steady] Leila talks about the notes for that message. Listen. Which two words could Leila hear?
+Narron: [warmly] The podcast is next. See you there.

@@ -1,0 +1,31 @@
+Narron: [clear] Maybe you play a long video to practice speaking. There is a lot to hear, but you can practice only a few sentences.
+Narron: [warmly] Hi, I'm Narron. Today we practice repeating one short piece.
+Narron: [steady] I will tell you what some people do. These are their own ways, not one rule.
+Narron: [steady] There are three steps. Pick a short piece. Repeat it. Come back to it.
+Narron: [steady] Step one. Pick a short piece. A piece you can hear again and again.
+Narron: [steady] One person cut a podcast into pieces of thirty seconds. That person worked on one piece at a time.
+Narron: [steady] Another person watched videos of ten to fifteen minutes, and could practice only a few sentences.
+Narron: [steady] The other choice was to stop after every sentence. That person called it a bit of a hassle, something annoying to do.
+Narron: [steady] Step two. Repeat it. One writer listens to one piece of audio and practices it at least ten times.
+Narron: [steady] The writer keeps practicing until their own voice can naturally go on top of the audio.
+Narron: [steady] The same writer also says to use short audio. Two to three minutes, five times.
+Narron: [steady] The writer says this is more effective than thirty minutes, one time.
+Narron: [steady] Step three. Come back to it. The writer also says to repeat the same material for several days.
+Narron: [steady] The writer says the same text for three days in a row is better than once a day.
+Narron: [clear] Be careful. Ten times, five times, thirty seconds. These numbers do not make one rule.
+Narron: [steady] Do not add them together. You do not need all of them. Start with one short piece.
+Narron: [warmly] Now listen to me. Do not speak yet. Here is one short piece.
+Narron: [steady] Your hat is dry, so please stay home till I get there.
+Narron: [steady] Listen one more time. Hear the two parts.
+Narron: [steady] Your hat is dry, so please stay home till I get there.
+Narron: [warmly] Your turn. This time, say it with me, at the same time. Get ready.
+[pause 2]
+Narron: [steady] Your hat is dry, so please stay home till I get there.
+Narron: [warmly] Good. Now the same piece again. Say it with me. Get ready.
+[pause 2]
+Narron: [steady] Your hat is dry, so please stay home till I get there.
+Narron: [steady] That was two times. If you get stuck, say the sentence again. With your own piece, keep repeating it, and come back to it tomorrow.
+Narron: [steady] So remember. Pick a short piece. Repeat it. Come back to it.
+Narron: [warmly] Now hear it in a story. In our podcast, Marta has that sentence about a hat to say on the phone.
+Narron: [steady] Marta watches a long video, and then tries the hat sentence. Listen. How far does Marta get?
+Narron: [warmly] The podcast is next. See you there.

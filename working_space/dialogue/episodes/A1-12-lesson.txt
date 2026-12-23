@@ -1,0 +1,34 @@
+Narron: [clear] Tall, taller, the tallest. Or very tall. They look close, but they do different jobs.
+Narron: [warmly] Hi, I'm Narron. Today you will learn how to compare people and things.
+Narron: [steady] Here is the big idea. Taller than compares two. The tallest looks at a whole group. Very tall does not compare.
+Narron: [steady] Look at Anna and Tom. Anna is taller than Tom.
+Narron: [steady] Tall is a short word. We add e r, and we get taller.
+Narron: [steady] Then comes the word than. It joins the two sides, Anna and Tom.
+Narron: [steady] Small works the same way. Tom is smaller than Anna.
+Narron: [steady] You can compare things too. My room is smaller than your room.
+Narron: [steady] To ask, put is first. Is Tom taller than Anna? No, he isn't.
+Narron: [steady] Now look at the whole class. Anna is the tallest in the class.
+Narron: [steady] We are not comparing Anna with one child. We are comparing her with everybody.
+Narron: [steady] With a short word like tall or small, add e s t, and put the before it. The tallest. The smallest.
+Narron: [steady] So we can say, Tom is the smallest in the class.
+Narron: [clear] Good is different. Good, better, the best. We don't say, gooder or goodest.
+Narron: [steady] Better compares two sides. I am better at writing. The best is for the whole group. Anna is the best in the class.
+Narron: [steady] Now very. He is a very good friend.
+Narron: [steady] Very goes before the word, and it makes the word stronger. Very tall. Very small. Very good.
+Narron: [steady] My room is very small. I am not talking about your room.
+Narron: [clear] Be careful. Very does not compare. To compare two, we say, smaller than.
+Narron: [warmly] Your turn. I'll say a sentence with something missing. You say the missing part.
+Narron: [steady] Number one. The word is tall. Anna is, blank, than Tom.
+[pause 3]
+Narron: [steady] Taller. Anna is taller than Tom.
+Narron: [steady] Number two. The word is small. Tom is the, blank, in the class.
+[pause 3]
+Narron: [steady] Smallest. Tom is the smallest in the class.
+Narron: [steady] Number three. The word is good. Anna is the, blank, in the class.
+[pause 3]
+Narron: [steady] Best. Anna is the best in the class.
+Narron: [steady] So: taller than, for two. The tallest, for a group. Very makes a word strong, and it does not compare.
+Narron: [steady] Anna is taller than Tom. Anna is the tallest in the class. He is a very good friend.
+Narron: [warmly] In our podcast, Ada is a teacher. Tomorrow is the class photo, and Ada needs to tell Tom where to stand.
+Narron: [steady] Listen to Ada. Where is the best place for Tom?
+Narron: [warmly] The podcast is next. See you there.

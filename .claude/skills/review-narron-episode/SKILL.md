@@ -14,7 +14,7 @@ The consumer is Narron, editing the talk without this chat in the room. The bar:
 1. Run `python3 {project-root}/working_space/lesson/pair_status.py {ID}`.
 2. Review every side whose script exists, unless the user named one. The podcast is judged by the rest of this file, the lesson video by `references/lesson.md`.
 3. A podcast that already has audio is not graded again unless the user asks for the podcast. Read it only to check the lesson and the link.
-4. Answer with three verdicts: podcast, lesson, link. One side can pass while the other fails. A side with no script is reported as not written.
+4. Answer with three verdicts: podcast, lesson, link. One side can pass while the other fails. A side with no script is reported as not written, and a recorded podcast that you did not grade as `không chấm (đã thu)`; `review {ID}` alone does not ask for it. The report shape under "The report" below is the podcast's; when only the lesson is graded, use the one in `references/lesson.md`.
 
 ## Resolution rules
 
