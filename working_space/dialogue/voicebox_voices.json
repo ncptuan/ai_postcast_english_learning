@@ -1,5 +1,6 @@
 {
   "Narron":  {"profile": "Narron", "engine": "chatterbox_turbo", "tempo": 1.0},
+  "Kelvin":  {"kokoro": "am_echo"},
   "Emilia":  {"kokoro": "af_bella"},
   "Mateo":   {"kokoro": "am_michael"},
   "Yara":    {"kokoro": "af_sarah"},
