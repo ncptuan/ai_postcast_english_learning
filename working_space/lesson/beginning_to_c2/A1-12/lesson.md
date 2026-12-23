@@ -31,7 +31,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | --- | --- | --- |
 | 4 | Look at Anna and Tom. Anna is taller than Tom. | Lau hết. Vẽ Anna cao và Tom thấp. Viết `Anna is taller than Tom.` |
 | 5 | Tall is a short word. We add e r, and we get taller. | Viết `tall → taller`, **er** phấn màu |
-| 6 | Then comes the word than. It joins the two sides, Anna and Tom. | Khoanh **than**, nối mũi tên sang hai người |
+| 6 | Then we say than. This word joins the two sides, Anna and Tom. | Khoanh **than**, nối mũi tên sang hai người |
 | 7 | Small works the same way. Tom is smaller than Anna. | Viết `small → smaller`, rồi `Tom is smaller than Anna.` |
 | 8 | You can compare things too. My room is smaller than your room. | Lau hết. Vẽ một phòng nhỏ và một phòng to. Viết `My room is smaller than your room.` |
 | 9 | To ask, put is first. Is Tom taller than Anna? No, he isn't. | Lau hết. Viết `Is Tom taller than Anna?`, rồi `No, he isn't.` |
