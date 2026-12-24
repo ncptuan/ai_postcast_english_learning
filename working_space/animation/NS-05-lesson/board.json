@@ -1,0 +1,1305 @@
+{
+ "id": "NS-05",
+ "ops": [
+  {
+   "write": "l1a",
+   "line": 1,
+   "text": "read again and again",
+   "slot": "ns05_h",
+   "from": "read",
+   "accent": [
+    "read"
+   ]
+  },
+  {
+   "draw": "l1p",
+   "figure": "paper",
+   "at": "1:English",
+   "slot": "ns05_mid",
+   "dur": 1.4
+  },
+  {
+   "erase": "all",
+   "at": "1:So"
+  },
+  {
+   "write": "l1b",
+   "line": 1,
+   "text": "talk well?",
+   "slot": "ns05_h",
+   "from": "talk",
+   "accent": [
+    "talk"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "l1s",
+   "figure": "ns05_speak",
+   "at": "1:talk",
+   "slot": "ns05_mid",
+   "dur": 1.0,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "2:Narron"
+  },
+  {
+   "draw": "l2f",
+   "figure": "ns05_study",
+   "at": "2:Today",
+   "slot": "ns05_study",
+   "dur": 1.8
+  },
+  {
+   "write": "l2a",
+   "line": 2,
+   "text": "researchers measured",
+   "slot": "ns05_h",
+   "from": "researchers",
+   "accent": [
+    "measured"
+   ]
+  },
+  {
+   "write": "l2b",
+   "line": 2,
+   "text": "after shadowing",
+   "slot": "ns05_foot",
+   "from": "after",
+   "accent": [
+    "shadowing"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "3:^"
+  },
+  {
+   "draw": "l3p",
+   "figure": "phone",
+   "at": "3:review",
+   "slot": "ns05_l3l",
+   "dur": 1.0
+  },
+  {
+   "write": "l3k",
+   "line": 3,
+   "text": "shadowing",
+   "slot": "ns05_h",
+   "from": "shadowing",
+   "accent": [
+    "shadowing"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "l3s",
+   "figure": "ns05_speak",
+   "at": "3:repeating",
+   "slot": "ns05_l3r",
+   "dur": 1.0,
+   "color": "yellow"
+  },
+  {
+   "write": "l3a",
+   "line": 3,
+   "text": "almost at the same time",
+   "slot": "ns05_same",
+   "from": "almost",
+   "accent": [
+    "same",
+    "time"
+   ]
+  },
+  {
+   "write": "l3b",
+   "line": 3,
+   "text": "no script",
+   "slot": "ns05_noscript",
+   "from": "no",
+   "accent": [
+    "no",
+    "script"
+   ]
+  },
+  {
+   "draw": "l3d",
+   "figure": "paper",
+   "at": "3:with",
+   "slot": "ns05_nopaper",
+   "dur": 0.7
+  },
+  {
+   "draw": "l3x",
+   "figure": "cross",
+   "at": "3:script",
+   "slot": "ns05_nopaper",
+   "dur": 0.4,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "4:^"
+  },
+  {
+   "write": "l4a",
+   "line": 4,
+   "text": "what did studies find?",
+   "slot": "ns05_key",
+   "from": "what",
+   "accent": [
+    "find"
+   ]
+  },
+  {
+   "write": "l4b",
+   "line": 4,
+   "text": "one point at a time",
+   "slot": "ns05_foot",
+   "from": "one",
+   "accent": [
+    "one"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "5:^"
+  },
+  {
+   "write": "l5a",
+   "line": 5,
+   "text": "one review",
+   "slot": "ns05_h1",
+   "from": "One",
+   "accent": [
+    "review"
+   ]
+  },
+  {
+   "draw": "l5m",
+   "figure": "ns05_many",
+   "at": "5:included",
+   "slot": "ns05_many",
+   "dur": 1.6
+  },
+  {
+   "write": "l5b",
+   "line": 5,
+   "text": "forty-four studies",
+   "slot": "ns05_h2",
+   "from": "forty-four",
+   "accent": [
+    "fortyfour"
+   ]
+  },
+  {
+   "draw": "l5f",
+   "figure": "ns05_funnel",
+   "at": "5:review:2",
+   "slot": "ns05_many",
+   "dur": 0.9,
+   "color": "yellow"
+  },
+  {
+   "draw": "l5o",
+   "figure": "ns05_one",
+   "at": "5:study",
+   "slot": "ns05_many",
+   "dur": 0.9,
+   "color": "yellow"
+  },
+  {
+   "write": "l5c",
+   "line": 5,
+   "text": "reads many studies",
+   "slot": "ns05_foot",
+   "from": "reads",
+   "accent": [
+    "many"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "6:^"
+  },
+  {
+   "write": "l6a",
+   "line": 6,
+   "text": "point one",
+   "slot": "ns05_h",
+   "from": "Point"
+  },
+  {
+   "draw": "l6f",
+   "figure": "a109_up",
+   "at": "6:suggests",
+   "slot": "ns05_mid",
+   "dur": 1.0,
+   "color": "yellow"
+  },
+  {
+   "erase": [
+    "l6f"
+   ],
+   "at": "6:can"
+  },
+  {
+   "write": "l6b",
+   "line": 6,
+   "text": "can help",
+   "slot": "ns05_key",
+   "from": "can",
+   "accent": [
+    "help"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "l6s",
+   "figure": "ns05_speak",
+   "at": "6:some",
+   "slot": "ns05_gl",
+   "dur": 0.5
+  },
+  {
+   "draw": "l6e",
+   "figure": "ns02_ear",
+   "at": "6:things",
+   "slot": "ns05_gr",
+   "dur": 0.4
+  },
+  {
+   "erase": "all",
+   "at": "7:^"
+  },
+  {
+   "write": "c7",
+   "line": 7,
+   "text": "comprehensibility",
+   "slot": "ns05_word",
+   "accent": [
+    "comprehensibility"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "sp",
+   "figure": "ns05_speak",
+   "at": "7:is",
+   "slot": "ns05_gl",
+   "dur": 0.9
+  },
+  {
+   "draw": "ea",
+   "figure": "ns02_ear",
+   "at": "7:how",
+   "slot": "ns05_gr",
+   "dur": 0.9
+  },
+  {
+   "write": "m7",
+   "line": 7,
+   "text": "easy to follow",
+   "slot": "ns05_mean",
+   "from": "easy",
+   "accent": [
+    "easy",
+    "follow"
+   ]
+  },
+  {
+   "draw": "ar",
+   "figure": "arrow",
+   "at": "7:follow",
+   "slot": "ns05_gc",
+   "dur": 0.5,
+   "color": "yellow"
+  },
+  {
+   "erase": [
+    "c7",
+    "m7",
+    "ar"
+   ],
+   "at": "8:^"
+  },
+  {
+   "write": "c8",
+   "line": 8,
+   "text": "intelligibility",
+   "slot": "ns05_word",
+   "accent": [
+    "intelligibility"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "m8",
+   "line": 8,
+   "text": "how much people understand",
+   "slot": "ns05_mean",
+   "from": "how",
+   "accent": [
+    "understand"
+   ]
+  },
+  {
+   "draw": "lt",
+   "figure": "ns05_letter",
+   "at": "8:message",
+   "slot": "ns05_gc",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "erase": [
+    "c8",
+    "m8",
+    "lt"
+   ],
+   "at": "9:^"
+  },
+  {
+   "write": "c9",
+   "line": 9,
+   "text": "accentedness",
+   "slot": "ns05_word",
+   "accent": [
+    "accentedness"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "m9",
+   "line": 9,
+   "text": "how noticeable your accent sounds",
+   "slot": "ns05_mean",
+   "from": "how",
+   "accent": [
+    "noticeable",
+    "accent"
+   ]
+  },
+  {
+   "erase": [
+    "m9"
+   ],
+   "at": "9:Here"
+  },
+  {
+   "write": "m9b",
+   "line": 9,
+   "text": "less noticeable accent",
+   "slot": "ns05_mean",
+   "from": "less",
+   "accent": [
+    "less"
+   ]
+  },
+  {
+   "draw": "dn",
+   "figure": "a109_down",
+   "at": "9:less",
+   "slot": "ns05_gc",
+   "dur": 0.7,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "10:^"
+  },
+  {
+   "write": "f10a",
+   "line": 10,
+   "text": "also help",
+   "slot": "ns05_flu_t",
+   "from": "also"
+  },
+  {
+   "write": "f10k",
+   "line": 10,
+   "text": "fluency",
+   "slot": "ns05_flu",
+   "from": "fluency",
+   "accent": [
+    "fluency"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "ck",
+   "figure": "clock",
+   "at": "10:Some",
+   "slot": "ns05_clock",
+   "dur": 1.6
+  },
+  {
+   "write": "f10b",
+   "line": 10,
+   "text": "how many words",
+   "slot": "ns05_many_words",
+   "from": "how",
+   "accent": [
+    "words"
+   ]
+  },
+  {
+   "write": "f10c",
+   "line": 10,
+   "text": "in a minute",
+   "slot": "ns05_minute",
+   "from": "in",
+   "accent": [
+    "minute"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "11:may"
+  },
+  {
+   "write": "r0",
+   "line": 11,
+   "text": "may help rhythm",
+   "slot": "ns05_h",
+   "from": "may",
+   "accent": [
+    "rhythm"
+   ]
+  },
+  {
+   "draw": "bt",
+   "figure": "beats_top",
+   "at": "11:rhythm",
+   "slot": "ns05_beats",
+   "dur": 1.0
+  },
+  {
+   "write": "r1",
+   "line": 11,
+   "text": "up and down",
+   "slot": "ns05_updown_t",
+   "from": "up",
+   "accent": [
+    "up",
+    "down"
+   ]
+  },
+  {
+   "draw": "vd",
+   "figure": "voice_updown",
+   "at": "11:voice",
+   "slot": "ns05_voice",
+   "dur": 1.6,
+   "color": "yellow"
+  },
+  {
+   "write": "r2",
+   "line": 11,
+   "text": "less sure",
+   "slot": "ns05_sure",
+   "from": "less",
+   "accent": [
+    "sure"
+   ]
+  },
+  {
+   "draw": "rq",
+   "figure": "a201_qmark",
+   "at": "11:sure",
+   "slot": "ns05_sureq",
+   "dur": 0.5,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "12:^"
+  },
+  {
+   "write": "p2",
+   "line": 12,
+   "text": "point two",
+   "slot": "ns05_h",
+   "from": "Point"
+  },
+  {
+   "write": "ss",
+   "line": 12,
+   "text": "single sounds",
+   "slot": "ns05_key",
+   "from": "single",
+   "accent": [
+    "single",
+    "sounds"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "nc",
+   "line": 12,
+   "text": "not clear",
+   "slot": "ns05_foot",
+   "from": "not",
+   "accent": [
+    "not",
+    "clear"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "13:^"
+  },
+  {
+   "write": "s13",
+   "line": 13,
+   "text": "single sound",
+   "slot": "ns05_h",
+   "from": "single",
+   "accent": [
+    "single",
+    "sound"
+   ]
+  },
+  {
+   "write": "a13",
+   "line": 13,
+   "text": "one small sound",
+   "slot": "ns05_small",
+   "from": "one",
+   "accent": [
+    "small"
+   ]
+  },
+  {
+   "write": "b13",
+   "line": 13,
+   "text": "the first sound",
+   "slot": "ns05_first",
+   "from": "the",
+   "accent": [
+    "first"
+   ]
+  },
+  {
+   "write": "sit",
+   "line": 13,
+   "text": "sit",
+   "slot": "ns05_sit",
+   "from": "sit",
+   "size": "key"
+  },
+  {
+   "draw": "mk",
+   "figure": "a109_up",
+   "at": "13:sit",
+   "slot": "ns05_sitmark",
+   "dur": 0.3,
+   "color": "yellow"
+  },
+  {
+   "erase": [
+    "a13",
+    "b13",
+    "sit",
+    "mk"
+   ],
+   "at": "14:^"
+  },
+  {
+   "write": "nc14",
+   "line": 14,
+   "text": "not clear",
+   "slot": "ns05_nc",
+   "from": "Not",
+   "accent": [
+    "not",
+    "clear"
+   ]
+  },
+  {
+   "draw": "bq",
+   "figure": "a201_qmark",
+   "at": "14:mean",
+   "slot": "ns05_bigq",
+   "dur": 0.9,
+   "color": "yellow"
+  },
+  {
+   "write": "h14",
+   "line": 14,
+   "text": "helps?",
+   "slot": "ns05_helps",
+   "from": "helps"
+  },
+  {
+   "write": "f14",
+   "line": 14,
+   "text": "fails?",
+   "slot": "ns05_fails",
+   "from": "fails"
+  },
+  {
+   "erase": "all",
+   "at": "15:thing"
+  },
+  {
+   "write": "o15",
+   "line": 15,
+   "text": "learners",
+   "slot": "ns05_h",
+   "from": "learners"
+  },
+  {
+   "draw": "sm",
+   "figure": "ns05_smile",
+   "at": "15:find",
+   "slot": "ns05_face",
+   "dur": 1.0
+  },
+  {
+   "write": "i1",
+   "line": 15,
+   "text": "interesting",
+   "slot": "ns05_w1",
+   "from": "interesting",
+   "accent": [
+    "interesting"
+   ]
+  },
+  {
+   "write": "i2",
+   "line": 15,
+   "text": "enjoyable",
+   "slot": "ns05_w2",
+   "from": "enjoyable",
+   "accent": [
+    "enjoyable"
+   ]
+  },
+  {
+   "write": "i3",
+   "line": 15,
+   "text": "effective",
+   "slot": "ns05_w3",
+   "from": "effective",
+   "accent": [
+    "effective"
+   ]
+  },
+  {
+   "write": "tv",
+   "line": 15,
+   "text": "their view",
+   "slot": "ns05_view",
+   "from": "their",
+   "accent": [
+    "their",
+    "view"
+   ]
+  },
+  {
+   "write": "ns",
+   "line": 15,
+   "text": "not a speaking score",
+   "slot": "ns05_score",
+   "from": "not",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "16:^"
+  },
+  {
+   "write": "p3",
+   "line": 16,
+   "text": "point three",
+   "slot": "ns05_p3",
+   "from": "Point"
+  },
+  {
+   "write": "ch",
+   "line": 16,
+   "text": "controlled speaking",
+   "slot": "ns05_ch",
+   "from": "controlled",
+   "accent": [
+    "controlled"
+   ]
+  },
+  {
+   "write": "ak",
+   "line": 16,
+   "text": "already know the words",
+   "slot": "ns05_ak",
+   "from": "already",
+   "accent": [
+    "already",
+    "know"
+   ]
+  },
+  {
+   "erase": [
+    "p3",
+    "ak"
+   ],
+   "at": "17:^"
+  },
+  {
+   "draw": "pp",
+   "figure": "paper",
+   "at": "17:example",
+   "slot": "ns05_cp",
+   "dur": 1.0
+  },
+  {
+   "write": "ra",
+   "line": 17,
+   "text": "read aloud",
+   "slot": "ns05_ra",
+   "from": "read"
+  },
+  {
+   "write": "bh",
+   "line": 17,
+   "text": "by heart",
+   "slot": "ns05_bh",
+   "from": "by"
+  },
+  {
+   "write": "ft",
+   "line": 18,
+   "text": "free talk",
+   "slot": "ns05_ft",
+   "from": "Free",
+   "accent": [
+    "free",
+    "talk"
+   ]
+  },
+  {
+   "draw": "fr",
+   "figure": "ns05_friends",
+   "at": "18:different",
+   "slot": "ns05_fr",
+   "dur": 1.3,
+   "color": "yellow"
+  },
+  {
+   "write": "ch18",
+   "line": 18,
+   "text": "you choose the words",
+   "slot": "ns05_fb",
+   "from": "You",
+   "accent": [
+    "choose"
+   ]
+  },
+  {
+   "erase": [
+    "ch18"
+   ],
+   "at": "19:friend"
+  },
+  {
+   "write": "fy",
+   "line": 19,
+   "text": "nobody gives you the words",
+   "slot": "ns05_fb",
+   "from": "nobody",
+   "accent": [
+    "nobody"
+   ]
+  },
+  {
+   "erase": [
+    "fy"
+   ],
+   "at": "19:You:3"
+  },
+  {
+   "write": "fy2",
+   "line": 19,
+   "text": "find them yourself",
+   "slot": "ns05_fb",
+   "from": "find",
+   "accent": [
+    "yourself"
+   ]
+  },
+  {
+   "draw": "ul",
+   "figure": "ns05_uline",
+   "at": "20:controlled",
+   "slot": "ns05_ul",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "21:^"
+  },
+  {
+   "write": "bc",
+   "line": 21,
+   "text": "Be careful",
+   "slot": "ns05_h",
+   "from": "Be",
+   "accent": [
+    "careful"
+   ]
+  },
+  {
+   "draw": "l21p",
+   "figure": "paper",
+   "at": "21:Reading",
+   "slot": "ns05_pl",
+   "dur": 0.7
+  },
+  {
+   "write": "se",
+   "line": 21,
+   "text": "Reading better may not mean talking better.",
+   "slot": "ns05_sen",
+   "from": "Reading",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "draw": "l21q",
+   "figure": "a201_qmark",
+   "at": "21:not",
+   "slot": "ns05_pc",
+   "dur": 0.6,
+   "color": "yellow"
+  },
+  {
+   "draw": "l21s",
+   "figure": "ns05_speak",
+   "at": "21:talking",
+   "slot": "ns05_pr",
+   "dur": 0.8
+  },
+  {
+   "erase": "all",
+   "at": "22:^"
+  },
+  {
+   "write": "so",
+   "line": 22,
+   "text": "some studies did use free talk",
+   "slot": "ns05_some",
+   "from": "Some",
+   "accent": [
+    "free",
+    "talk"
+   ]
+  },
+  {
+   "draw": "f22",
+   "figure": "ns05_friends",
+   "at": "22:use",
+   "slot": "ns05_friends",
+   "dur": 1.4
+  },
+  {
+   "write": "nh",
+   "line": 22,
+   "text": "never helps",
+   "slot": "ns05_never",
+   "from": "never"
+  },
+  {
+   "strike": "nh.0",
+   "id": "x1",
+   "at": "22:helps"
+  },
+  {
+   "strike": "nh.1",
+   "id": "x2",
+   "at": "22:helps"
+  },
+  {
+   "write": "jc",
+   "line": 22,
+   "text": "be careful",
+   "slot": "ns05_jc",
+   "from": "be",
+   "accent": [
+    "careful"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "23:^"
+  },
+  {
+   "write": "lm",
+   "line": 23,
+   "text": "listen to me",
+   "slot": "ns05_h",
+   "from": "listen",
+   "accent": [
+    "listen"
+   ]
+  },
+  {
+   "draw": "e23",
+   "figure": "ns02_ear",
+   "at": "23:listen",
+   "slot": "ns05_mid",
+   "dur": 1.2
+  },
+  {
+   "erase": [
+    "lm",
+    "e23"
+   ],
+   "at": "23:First"
+  },
+  {
+   "write": "cl",
+   "line": 23,
+   "text": "a controlled line",
+   "slot": "ns05_h",
+   "from": "a",
+   "accent": [
+    "controlled"
+   ]
+  },
+  {
+   "draw": "p23",
+   "figure": "paper",
+   "at": "23:controlled",
+   "slot": "ns05_study",
+   "dur": 1.4
+  },
+  {
+   "write": "wh",
+   "line": 23,
+   "text": "words I already have",
+   "slot": "ns05_foot",
+   "from": "words",
+   "accent": [
+    "already"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "24:^"
+  },
+  {
+   "write": "h24",
+   "line": 24,
+   "text": "I get up early and have a cup of tea.",
+   "slot": "ns05_sent",
+   "from": "I"
+  },
+  {
+   "draw": "cup",
+   "figure": "cup",
+   "at": "24:early",
+   "slot": "ns05_cup",
+   "dur": 1.4
+  },
+  {
+   "write": "yt",
+   "line": 25,
+   "text": "Your turn",
+   "slot": "ns05_turn",
+   "from": "Your",
+   "accent": [
+    "your",
+    "turn"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "nsh",
+   "line": 25,
+   "text": "not shadowing",
+   "slot": "ns05_notsh",
+   "from": "not",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "erase": [
+    "cup"
+   ],
+   "at": "25:Read"
+  },
+  {
+   "write": "ra25",
+   "line": 25,
+   "text": "Read aloud",
+   "slot": "ns05_aloud",
+   "from": "Read",
+   "accent": [
+    "read",
+    "aloud"
+   ],
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "26:Good"
+  },
+  {
+   "write": "ftk",
+   "line": 26,
+   "text": "free talk",
+   "slot": "ns05_h",
+   "from": "free",
+   "accent": [
+    "free",
+    "talk"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "dr",
+   "line": 26,
+   "text": "do not read",
+   "slot": "ns05_morning_a",
+   "from": "Do",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "draw": "sun",
+   "figure": "sun",
+   "at": "26:Say",
+   "slot": "ns05_sun",
+   "dur": 1.3,
+   "color": "yellow"
+  },
+  {
+   "write": "ym",
+   "line": 26,
+   "text": "your own morning?",
+   "slot": "ns05_morning",
+   "from": "your",
+   "accent": [
+    "your",
+    "morning"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "27:^"
+  },
+  {
+   "write": "he",
+   "line": 27,
+   "text": "harder or easier?",
+   "slot": "ns05_h",
+   "from": "harder"
+  },
+  {
+   "draw": "kl",
+   "figure": "paper",
+   "at": "27:Either",
+   "slot": "ns05_kl",
+   "dur": 0.9
+  },
+  {
+   "draw": "kr",
+   "figure": "ns05_speak",
+   "at": "27:these",
+   "slot": "ns05_kr",
+   "dur": 0.9,
+   "color": "yellow"
+  },
+  {
+   "write": "tk",
+   "line": 27,
+   "text": "two kinds of speaking",
+   "slot": "ns05_kinds",
+   "from": "two",
+   "accent": [
+    "two",
+    "kinds"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "28:^"
+  },
+  {
+   "write": "rm",
+   "line": 28,
+   "text": "remember",
+   "slot": "ns05_h",
+   "from": "remember",
+   "size": "key"
+  },
+  {
+   "write": "r28a",
+   "line": 28,
+   "text": "can help some things",
+   "slot": "ns05_a",
+   "from": "can",
+   "accent": [
+    "help"
+   ]
+  },
+  {
+   "write": "r28b",
+   "line": 28,
+   "text": "single sounds: not clear",
+   "slot": "ns05_b",
+   "from": "Single",
+   "accent": [
+    "not",
+    "clear"
+   ]
+  },
+  {
+   "write": "r28c",
+   "line": 28,
+   "text": "what kind of speaking was measured?",
+   "slot": "ns05_c",
+   "from": "what",
+   "accent": [
+    "kind",
+    "speaking"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "29:Now"
+  },
+  {
+   "write": "st",
+   "line": 29,
+   "text": "in a story",
+   "slot": "ns05_h",
+   "from": "in"
+  },
+  {
+   "draw": "as",
+   "figure": "woman",
+   "at": "29:Asha",
+   "slot": "ns05_asha",
+   "dur": 0.8
+  },
+  {
+   "write": "asn",
+   "line": 29,
+   "text": "Asha",
+   "slot": "ns05_asha_n",
+   "from": "Asha",
+   "accent": [
+    "asha"
+   ]
+  },
+  {
+   "draw": "cd",
+   "figure": "paper",
+   "at": "29:card",
+   "slot": "ns05_card",
+   "dur": 0.9
+  },
+  {
+   "write": "rd",
+   "line": 29,
+   "text": "read aloud",
+   "slot": "ns05_read",
+   "from": "read",
+   "accent": [
+    "read",
+    "aloud"
+   ]
+  },
+  {
+   "draw": "id",
+   "figure": "person",
+   "at": "29:friend",
+   "slot": "ns05_idris",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "write": "idn",
+   "line": 29,
+   "text": "Idris",
+   "slot": "ns05_idris_n",
+   "from": "Idris",
+   "accent": [
+    "idris"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "30:^"
+  },
+  {
+   "write": "ih",
+   "line": 30,
+   "text": "Idris hears the recording",
+   "slot": "ns05_hears",
+   "from": "Idris"
+  },
+  {
+   "draw": "ph",
+   "figure": "phone",
+   "at": "30:hears",
+   "slot": "ns05_phone",
+   "dur": 1.3
+  },
+  {
+   "write": "q30",
+   "line": 30,
+   "text": "What does Idris say he can do?",
+   "slot": "ns05_ask",
+   "from": "What",
+   "accent": [
+    "can",
+    "do"
+   ]
+  },
+  {
+   "write": "w30",
+   "line": 30,
+   "text": "which of our words fits?",
+   "slot": "ns05_which",
+   "from": "which",
+   "accent": [
+    "words"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "31:^"
+  },
+  {
+   "write": "pn",
+   "line": 31,
+   "text": "Podcast NS-05",
+   "slot": "ns05_h",
+   "from": "podcast"
+  },
+  {
+   "draw": "ph31",
+   "figure": "phone",
+   "at": "31:podcast",
+   "slot": "ns05_mid",
+   "dur": 1.0
+  },
+  {
+   "draw": "ar31",
+   "figure": "arrow",
+   "at": "31:See",
+   "slot": "ns05_next",
+   "dur": 0.7,
+   "color": "yellow"
+  }
+ ]
+}

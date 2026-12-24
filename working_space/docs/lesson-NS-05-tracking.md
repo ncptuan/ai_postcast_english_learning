@@ -67,3 +67,5 @@ Còn mở: khung không khớp CAP-4 (không có cách luyện); ba từ compreh
 | NS-05 | Câu hỏi nghe phải chỉ có một đáp án trong podcast | `narron-episode` |
 
 **Narron quyết định (2026-12-24): tạm hoãn lesson này.**
+
+**Narron bỏ lệnh hoãn (2026-12-24):** đã dựng video hai khung và phụ đề tiếng Anh. Chi tiết ở `lesson-A1-05-tracking.md`, mục "dựng 15 video lesson còn lại".

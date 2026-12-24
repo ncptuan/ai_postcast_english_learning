@@ -576,6 +576,13 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Mẫu A1-02 | Đáp án dài hơn ba chữ hoa thì dính chữ bên cạnh. Dùng `____` thay `___` | `narron-video` |
 | Mẫu A1-02 | Sửa một chữ thành chữ dài hơn thì lau cả câu rồi viết lại, không dùng `over` | `narron-video` |
 | Mẫu A1-02 | Lau bảng ngay trước câu có chữ mới, không lau ở đầu lượt, nếu câu đầu của lượt không có gì để viết | `narron-video` |
+| Dựng 15 bài | Dấu phẩy ở cuối dòng trên bảng trông như chữ thừa. Bỏ dấu phẩy cuối dòng, giữ dấu chấm và dấu hỏi | `narron-video` |
+| Dựng 15 bài | Mỗi ID dùng slot và hình có tiền tố riêng (`ns05_`...). NS-02 mượn slot của A1-06 nên bị lệch khung ngang | `narron-video` |
+| Dựng 15 bài | Chữ vàng cỡ lớn có đuôi (f, g, y) dễ chạm dòng trên hoặc hình bên dưới. Phải phóng to từng khung, ảnh tổng không thấy rõ | `narron-video` |
+| Dựng 15 bài | Khung ngang: tiêu đề đặt quá cao thì chạm khung gỗ. Kiểm riêng dòng đầu của mỗi cảnh | `narron-video` |
+| Dựng 15 bài | Câu sai phải viết đủ cả câu rồi mới gạch. Viết thiếu "I" thì người học không biết sai ở đâu | `narron-video` |
+| Dựng 15 bài | Duyệt ảnh tĩnh trước rồi mới xuất video đầy đủ, và xuất từng bài một, hai khung song song | `narron-video` |
+| Dựng 15 bài | Từ dài 0 giây trong `words.json` có thể bị ghi giờ trễ. NS-05 "read aloud" trễ khoảng 1 giây mà phần kiểm chữ trễ không báo, vì nó so với chính mốc sai đó. Phải so khoảng trống giữa hai từ với sóng âm | `align_words.py`, `narron-video` |
 
 ## 2026-12-24: video mẫu A1-02
 
@@ -612,3 +619,56 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 - Còn một chữ viết trễ quá 0,35 giây: "o'clock." câu 11 (0,36).
 - Khác cột Bảng vì bảng chỉ viết chữ được nói: không có "1", "2+", mũi tên, gạch dưới, nhãn `bank` và `red`; câu 8 viết thêm "a thing is in a place"; câu 14 viết "is" rồi câu hỏi. Câu 9, 10 giữ câu sai đã gạch cạnh câu đúng.
 - Narron chưa nghe audio và chưa duyệt video. Chưa ghi `lesson audio`.
+
+## 2026-12-24: dựng 15 video lesson còn lại
+
+Narron yêu cầu dựng hết không dừng chờ duyệt, dựng lại NS-02, và bỏ lệnh hoãn NS-05, NS-06. Agent Sonnet làm bảng, Opus xem ảnh, sửa, xuất video và kiểm.
+
+**Đã xong:** NS-01 đến NS-06, A1-06 đến A1-12, A2-01, A2-02. Mỗi bài có video dọc, ngang và `.en.srt`, đã `record lesson video`. Cùng A1-01 đến A1-05 đã dựng trước, đủ 20 lesson có video.
+
+**Đã kiểm ở cả 15 bài:** không viết sớm, phụ đề không đè chữ, video dài bằng audio, âm lượng trung bình khoảng -18,5 dB, đỉnh dưới -1 dB. Xem ảnh hai khung. Phần dùng chung `board.js`, `figures.js` chỉ thêm, không đổi slot hay hình cũ.
+
+**Đã sửa khi duyệt:**
+
+| Bài | Sửa |
+| --- | --- |
+| NS-02 | Khung ngang: chữ chạm khung trên. Cho slot riêng thay vì mượn của A1-06 |
+| NS-01 | Chữ vàng chạm dòng trên: thu nhỏ, dời xuống |
+| NS-03 | Khung ngang: hàng nhịp chạm chữ "you" |
+| A1-11 | Câu sai thiếu "I": viết đủ "I love swim.", "I don't like wait.", "I hate be late." rồi gạch |
+| A1-07 đến A1-12, A2-01, A2-02, NS-04 | Bỏ dấu phẩy cuối dòng hoặc giữa chữ trên bảng |
+| NS-05 | Thu lại lượt 16, 17. Sửa mốc "read aloud" ở lượt 29 (sớm lên khoảng 1 giây). "also help", đồng hồ và "free talk" không còn chạm khung, chữ, trang giấy |
+
+**Chữ viết trễ hơn mức 0,35 giây:**
+
+| Bài | Chữ |
+| --- | --- |
+| A1-06 | please. 0,36 |
+| A1-08 | yesterday? 0,39; yesterday. 0,41 |
+| A1-09 | different. 0,37; yesterday. 0,43; They 0,40 |
+| A1-10 | dinner? 0,37; pizza. 0,41 |
+| A1-11 | swimming. 0,36; dancing 0,60 |
+| A1-12 | better 0,38; best 0,38 |
+| A2-01 | chỗ trống 0,38 |
+| A2-02 | shopping. 0,44 |
+
+A1-07 và sáu bài NS không có. Ngoài ra, ở vài bài có từ đầu câu bị ghi giờ trễ tới khoảng 0,4 giây trong `words.json` (đo bằng sóng âm), chưa sửa.
+
+**Bảng trống từ 3 giây:** NS-01 6,5–10; NS-06 6–9; NS-03 khung dọc 8–11; A1-10 14,5–17,5; A1-11 8–11.
+
+**Khác cột Bảng:** chủ yếu vì bảng chỉ viết chữ được nói.
+
+**Cần Narron nghe hoặc quyết định:**
+
+| Bài, lượt | Điểm |
+| --- | --- |
+| NS-05, 16 (khoảng 1:44) | "used controlled" máy vẫn nghe thành "use". Các từ khó comprehensibility, intelligibility, accentedness |
+| A1-04, khoảng 1:51 | "there's" |
+| NS-01, 22 | "turn" |
+| A1-10, 12 | "It is go, and then a place." nghe hơi lạ |
+| A1-12, 15 | "He" chưa được giới thiệu là ai |
+| A2-02, 19–21 | Đáp án "I'm going to" không khớp chỗ trống "I, blank, see John" |
+| NS-03 | "one second" bị gạch bỏ, trong khi lời nói là người ta chưa thống nhất |
+| A1-06, A1-08 | Kim đồng hồ 9:45 gần trùng nhau; người và bánh ở khung ngang hơi nhỏ |
+
+Chưa ai nghe audio hay xem video chạy, chỉ xem ảnh. Chưa ghi `lesson audio`.

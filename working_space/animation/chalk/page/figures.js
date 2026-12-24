@@ -25,6 +25,12 @@ const room = (x, y, w, h) => [rect(x, y, w, h), rect(x + w * .22, y + h * .18, w
 const door = (x, w) => [P([x, 92], [x, 10], [x + w, 10], [x + w, 92]), rect(x + 5, 18, w - 10, 30), C(x + w - 8, 58, 2.5)];
 
 export const FIGURES = {
+  a109_down: [P([50, 10], [50, 88]), P([30, 66], [50, 90], [70, 66])],
+  // A2-02: a long time line with a small head
+  a202_timeline: [P([3, 50], [97, 50]), P([93, 47.5], [97, 50], [93, 52.5])],
+  a109_up: [P([50, 90], [50, 12]), P([30, 34], [50, 10], [70, 34])],
+  // A2-01: a question mark
+  a201_qmark: [P([32, 30], [34, 18], [42, 11], [53, 10], [64, 15], [69, 25], [66, 36], [56, 45], [50, 54], [50, 66]), C(50, 82, 3.5)],
   ring: [ [[48.6, 4.0], [56.2, 4.4], [63.8, 5.9], [71.0, 8.4], [77.6, 12.0], [83.6, 16.5], [88.8, 21.9], [93.0, 27.9], [96.1, 34.5], [98.2, 41.5], [99.0, 48.7], [98.6, 55.9], [97.0, 62.9], [94.3, 69.7], [90.5, 75.9], [85.6, 81.6], [79.9, 86.4], [73.5, 90.4], [66.5, 93.3], [59.1, 95.2], [51.4, 96.0], [43.8, 95.6], [36.2, 94.1], [29.0, 91.6], [22.4, 88.0], [16.4, 83.5], [11.2, 78.1], [7.0, 72.1], [3.9, 65.5], [1.8, 58.5], [1.0, 51.3], [1.4, 44.1], [3.0, 37.1], [5.7, 30.3], [9.5, 24.1], [14.4, 18.4], [20.1, 13.6], [26.5, 9.6], [33.5, 6.7], [40.9, 4.8], [48.6, 4.0], [56.2, 4.4]] ],
   // an open box seen from the front and a little above
   box: [rect(12, 34, 62, 58), P([12, 34], [28, 14], [90, 14], [74, 34]), P([90, 14], [90, 72], [74, 92])],
@@ -172,9 +178,92 @@ export const FIGURES = {
   bar_cuts: [18, 31, 47, 60, 72, 85].map(x => P([x + 3, 49], [x - 3, 81])),
   // three days, the same page in each
   three_days: [3, 36, 69].flatMap(x => [rect(x, 30, 28, 40), P([x + 7, 36], [x + 17, 36], [x + 21, 40], [x + 21, 64], [x + 7, 64], [x + 7, 36]), P([x + 10, 47], [x + 18, 47]), P([x + 10, 55], [x + 18, 55])]),
+  // NS-01 / NS-03 / NS-04 lessons
+  ns01_question: [P([30, 32], [33, 20], [42, 12], [55, 11], [66, 17], [71, 28], [68, 39], [58, 47], [50, 55], [50, 68]), C(50, 84, 3.5)],
+  // equals sign with a stroke through it
+  ns01_neq: [P([16, 38], [84, 38]), P([16, 62], [84, 62]), P([68, 14], [32, 86])],
+  // a long ruled line; runs far outside its small square slot on purpose
+  ns01_rule: [P([-1050, 50], [1150, 50])],
+  // the other voice on top of the speaker's `beats_top`
+  ns03_beats_over: beats(19, 44, [28, 14, 14, 28, 14, 22], 14),
+  // pitch of the recorded "Can you close the door, please?": up, level, then down
+  ns03_voice: [P([4, 37], [10, 41], [14, 36], [20, 30], [25, 28], [30, 30], [35, 41], [40, 45], [48, 41], [54, 43], [58, 36], [64, 38], [68, 51], [72, 63], [76, 72], [80, 77], [88, 76], [96, 81])],
+  ns04_plus: [P([50, 16], [50, 84]), P([16, 50], [84, 50])],
+  // NS-03 wide beats: drawn far outside a small slot, so (50, 50) is the slot centre and a unit is slot/100 px
+  ns03_first: beats(-350, 20, [180, 90, 140, 90], 90),
+  ns03_after: beats(130, 200, [180, 90, 140, 90], 90),
+  ns03_spk: beats(-280, -20, [180, 90, 90, 180, 90, 140], 110),
+  ns03_on: beats(-252, -20, [180, 90, 90, 180, 90, 140], 110),
+  ns03_late: beats(-170, 200, [180, 90, 90, 180, 90, 140], 110),
+  // NS-04: your voice lined up under `ns03_spk`, same slot
+  ns04_you: beats(-280, 200, [180, 90, 90, 180, 90, 140], 110),
+  // NS-04: one stroke through `ns04_plus`
+  ns04_slash: [P([20, 80], [80, 20])],
   // ── marks
   three_dashes: [P([28, 30], [72, 30]), P([28, 50], [72, 50]), P([28, 70], [72, 70])],
   blank: [rect(30, 30, 40, 40)],
   // over another figure, to say no
   cross: [P([14, 14], [86, 86]), P([86, 14], [14, 86])],
+  // A1-12: a class shrunk to fit inside `ring`; the tallest and the smallest drawn apart so they can be yellow
+  a112_class_base: [...man(16, 40, 90), ...man(38, 30, 90), P([3, 90], [97, 90])].map(p => p.map(([x, y]) => [50 + (x - 50) * .72, 50 + (y - 50) * .72])),
+  a112_class_tall: man(63, 8, 90).map(p => p.map(([x, y]) => [50 + (x - 50) * .72, 50 + (y - 50) * .72])),
+  a112_class_small: man(86, 46, 90).map(p => p.map(([x, y]) => [50 + (x - 50) * .72, 50 + (y - 50) * .72])),
+  // A1-12: a flat oval to circle one big word, and two arrows from it down to two people
+  a112_oval: [C(50, 50, 48, 27)],
+  a112_fork: [P([42, 22], [22, 78]), P([21, 64], [22, 78], [34, 72]), P([58, 22], [78, 78]), P([66, 72], [78, 78], [79, 64])],
 };
+
+// A1-06: a house, and two women side by side
+FIGURES.a106_house = [P([10, 48], [50, 14], [90, 48]), P([19, 41], [19, 92], [81, 92], [81, 41]), rect(41, 62, 18, 30), rect(26, 54, 11, 11), rect(63, 54, 11, 11)];
+FIGURES.a106_sisters = [-23, 23].flatMap(d => FIGURES.woman.map(poly => poly.map(([x, y]) => [x + d, y])));
+
+// NS-02: talking people, a mouth, an ear, music notes, a stressed face
+const ns02_talker = x => [C(x, 26, 9), P([x, 35], [x, 66]), P([x - 13, 58], [x, 43], [x + 13, 58]), P([x - 11, 92], [x, 66], [x + 11, 92])];
+const ns02_say = x => [C(x + 9, 26, 7, 8, -Math.PI * .3, Math.PI * .3), C(x + 9, 26, 14, 16, -Math.PI * .3, Math.PI * .3)];
+FIGURES.ns02_talk_l = [...ns02_talker(24), ...ns02_say(27)];
+FIGURES.ns02_talk_r = [...ns02_talker(66), ...ns02_say(69)];
+FIGURES.ns02_mouth = [P([8, 50], [28, 34], [41, 31], [50, 37], [59, 31], [72, 34], [92, 50], [74, 68], [50, 75], [26, 68], [8, 50]), P([8, 50], [30, 50], [50, 54], [70, 50], [92, 50])];
+FIGURES.ns02_notes = [C(22, 76, 11, 8), P([33, 76], [33, 24], [75, 14], [75, 66]), P([33, 36], [75, 26]), C(64, 66, 11, 8)];
+FIGURES.ns02_ear = [P([34, 72], [30, 60], [24, 50], [23, 34], [30, 19], [45, 11], [61, 14], [72, 26], [73, 42], [65, 54], [58, 64], [55, 80], [46, 89], [36, 86], [34, 78]),
+  P([36, 36], [41, 26], [52, 24], [61, 32], [59, 43], [50, 48], [50, 57], [43, 60])];
+FIGURES.ns02_face = [C(50, 50, 40), P([28, 34], [42, 40]), P([72, 34], [58, 40]), C(37, 48, 3), C(63, 48, 3), P([32, 72], [40, 66], [48, 72], [56, 66], [64, 72], [70, 68])];
+FIGURES.ns02_beats_late = beats(23, 84, [28, 14, 14, 28, 14, 22], 14);
+// A1-06: `shop`, drawn larger in its box
+FIGURES.a106_shop = FIGURES.shop.map(poly => poly.map(([x, y]) => [50 + (x - 50) * 1.7, 52 + (y - 56) * 1.7]));
+// A1-07: arrow to the left; a swimmer's head and arm in `pool`
+FIGURES.a107_left = FIGURES.arrow.map(poly => poly.map(([x, y]) => [100 - x, y]));
+FIGURES.a107_brother = [C(76, 67, 6), P([70, 74], [65, 62], [70, 54]), P([82, 74], [92, 68])];
+// A1-08: a folded birthday card with a heart, standing on `table` (top at y 48)
+FIGURES.a108_card = [rect(34, 20, 32, 28), P([50, 41], [43, 34], [43, 29], [47, 28], [50, 31], [53, 28], [57, 29], [57, 34], [50, 41])];
+
+// NS-06: a speaker, a group of three, a laptop, marks, beat dots, bars, a table of numbers
+FIGURES.ns06_talker = [C(36, 24, 11), P([36, 35], [36, 66]), P([20, 58], [36, 43], [52, 58]), P([24, 92], [36, 66], [48, 92]),
+  C(47, 24, 9, 10, -Math.PI * .3, Math.PI * .3), C(47, 24, 19, 21, -Math.PI * .3, Math.PI * .3), C(47, 24, 29, 32, -Math.PI * .3, Math.PI * .3)];
+FIGURES.ns06_group = [...man(18, 26, 86), ...man(50, 18, 90), ...man(82, 26, 86)];
+FIGURES.ns06_laptop = [rect(22, 18, 56, 42), P([22, 60], [8, 78], [92, 78], [78, 60]), P([30, 68], [70, 68]), P([32, 32], [68, 32]), P([32, 45], [56, 45])];
+FIGURES.ns06_slash = [P([12, 88], [88, 12])];
+FIGURES.ns06_up = [P([50, 92], [50, 10]), P([28, 34], [50, 8], [72, 34])];
+FIGURES.ns06_dot = [C(50, 50, 30), C(50, 50, 14)];
+FIGURES.ns06_eq = [P([16, 38], [84, 38]), P([16, 62], [84, 62])];
+FIGURES.ns06_bar_long = [rect(4, 24, 92, 14)];
+FIGURES.ns06_bar_three = [rect(4, 60, 24, 14), rect(38, 60, 24, 14), rect(72, 60, 24, 14)];
+FIGURES.ns06_table = [rect(8, 14, 84, 72), P([8, 34], [92, 34]), P([8, 60], [92, 60]), P([50, 14], [50, 86]),
+  P([18, 47], [38, 47]), P([62, 47], [82, 47]), P([18, 73], [38, 73]), P([62, 73], [82, 73])];
+FIGURES.ns06_uline = [P([-700, 50], [800, 50])];
+
+// NS-05: speakers, many papers into one, a study under a lens, a smile, a letter, a straight line
+const ns05_man = [C(50, 26, 10), P([50, 36], [50, 66]), P([36, 58], [50, 43], [64, 58]), P([38, 92], [50, 66], [62, 92])];
+const ns05_say = [C(60, 26, 8, 9, -Math.PI * .3, Math.PI * .3), C(60, 26, 17, 19, -Math.PI * .3, Math.PI * .3), C(60, 26, 26, 29, -Math.PI * .3, Math.PI * .3)];
+const ns05_flip = polys => polys.map(poly => poly.map(([x, y]) => [100 - x, y]));
+const ns05_move = (polys, dx) => polys.map(poly => poly.map(([x, y]) => [x + dx, y]));
+const ns05_sheet = (x, y, w, h) => [P([x, y], [x + w * .7, y], [x + w, y + h * .22], [x + w, y + h], [x, y + h], [x, y]),
+  P([x + w * .2, y + h * .42], [x + w * .8, y + h * .42]), P([x + w * .2, y + h * .68], [x + w * .8, y + h * .68])];
+FIGURES.ns05_speak = [...ns05_man, ...ns05_say];
+FIGURES.ns05_friends = [...ns05_move([...ns05_man, ...ns05_say], -38), ...ns05_move(ns05_flip([...ns05_man, ...ns05_say]), 38)];
+FIGURES.ns05_many = [0, 24].flatMap(y => [1, 21.5, 42, 62.5, 83].flatMap(x => ns05_sheet(x, y, 15, 19)));
+FIGURES.ns05_funnel = [P([10, 46], [42, 61]), P([50, 46], [50, 61]), P([90, 46], [58, 61]), P([44, 56], [50, 63], [56, 56])];
+FIGURES.ns05_one = ns05_sheet(35, 67, 30, 33);
+FIGURES.ns05_study = [...ns05_sheet(16, 8, 52, 72), C(66, 62, 19), P([80, 76], [95, 93])];
+FIGURES.ns05_smile = [C(50, 50, 40), C(37, 40, 3), C(63, 40, 3), C(50, 52, 23, 21, Math.PI * .15, Math.PI * .85)];
+FIGURES.ns05_letter = [rect(12, 28, 76, 46), P([12, 28], [50, 56], [88, 28])];
+FIGURES.ns05_uline = [P([0, 50], [100, 50])];

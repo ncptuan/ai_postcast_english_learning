@@ -1,0 +1,696 @@
+{
+ "id": "NS-03",
+ "ops": [
+  {
+   "write": "rp",
+   "line": 1,
+   "text": "repeat",
+   "slot": "top",
+   "from": "repeat",
+   "accent": [
+    "repeat"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "p1",
+   "figure": "phone",
+   "at": "1:audio",
+   "slot": "low",
+   "dur": 1.2
+  },
+  {
+   "erase": [
+    "p1"
+   ],
+   "at": "1:and"
+  },
+  {
+   "draw": "bt",
+   "figure": "ns03_spk",
+   "at": "1:and",
+   "slot": "ns03_wide",
+   "dur": 0.9
+  },
+  {
+   "draw": "bo",
+   "figure": "ns03_on",
+   "at": "1:on",
+   "slot": "ns03_wide",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "2:^"
+  },
+  {
+   "write": "ow",
+   "line": 2,
+   "text": "one simple way",
+   "slot": "ns01_c1",
+   "from": "one"
+  },
+  {
+   "write": "wt",
+   "line": 2,
+   "text": "wait",
+   "slot": "pair1",
+   "from": "wait",
+   "accent": [
+    "wait"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "rt",
+   "line": 2,
+   "text": "repeat",
+   "slot": "pair2",
+   "from": "repeat",
+   "accent": [
+    "repeat"
+   ],
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "3:^"
+  },
+  {
+   "write": "op",
+   "line": 3,
+   "text": "one person on a language forum",
+   "slot": "ns01_c1",
+   "from": "one",
+   "accent": [
+    "one",
+    "person"
+   ]
+  },
+  {
+   "draw": "pe",
+   "figure": "person",
+   "at": "3:person",
+   "slot": "low",
+   "dur": 1.0
+  },
+  {
+   "erase": "all",
+   "at": "4:^"
+  },
+  {
+   "write": "t4",
+   "line": 4,
+   "text": "three steps",
+   "slot": "ns03_t",
+   "from": "three",
+   "size": "key"
+  },
+  {
+   "write": "s1",
+   "line": 4,
+   "text": "1. let the speaker finish",
+   "slot": "ns03_p1",
+   "from": "Let"
+  },
+  {
+   "write": "s2",
+   "line": 4,
+   "text": "2. try to mimic",
+   "slot": "ns03_p2",
+   "from": "Try"
+  },
+  {
+   "write": "s3",
+   "line": 4,
+   "text": "3. only your voice",
+   "slot": "ns03_p3",
+   "from": "only"
+  },
+  {
+   "erase": "all",
+   "at": "5:^"
+  },
+  {
+   "write": "t5",
+   "line": 5,
+   "text": "Step one",
+   "slot": "key",
+   "from": "Step",
+   "size": "key"
+  },
+  {
+   "write": "r5",
+   "line": 5,
+   "text": "Repeat after the speaker stops.",
+   "slot": "ns03_s",
+   "from": "Repeat",
+   "accent": [
+    "stops"
+   ]
+  },
+  {
+   "draw": "bf",
+   "figure": "ns03_first",
+   "at": "6:play",
+   "slot": "ns03_wide",
+   "dur": 1.2
+  },
+  {
+   "draw": "ba",
+   "figure": "ns03_after",
+   "at": "7:Now",
+   "slot": "ns03_wide",
+   "dur": 0.9,
+   "color": "yellow"
+  },
+  {
+   "erase": [
+    "r5"
+   ],
+   "at": "8:First"
+  },
+  {
+   "write": "f8",
+   "line": 8,
+   "text": "First you listen. Then you speak.",
+   "slot": "ns03_s",
+   "from": "First",
+   "accent": [
+    "listen",
+    "speak"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "9:^"
+  },
+  {
+   "write": "t9",
+   "line": 9,
+   "text": "Step two",
+   "slot": "key",
+   "from": "Step",
+   "size": "key"
+  },
+  {
+   "write": "m9",
+   "line": 9,
+   "text": "Try to mimic the way the line was said.",
+   "slot": "text",
+   "from": "Try",
+   "accent": [
+    "mimic"
+   ]
+  },
+  {
+   "write": "s10",
+   "line": 10,
+   "text": "say them the same way",
+   "slot": "under",
+   "from": "say",
+   "accent": [
+    "same",
+    "way"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "11:^"
+  },
+  {
+   "write": "t11",
+   "line": 11,
+   "text": "Step three",
+   "slot": "key",
+   "from": "Step",
+   "size": "key"
+  },
+  {
+   "write": "o11",
+   "line": 11,
+   "text": "Then it is only your voice.",
+   "slot": "text",
+   "from": "Then",
+   "accent": [
+    "only",
+    "your",
+    "voice"
+   ]
+  },
+  {
+   "draw": "p11",
+   "figure": "phone",
+   "at": "11:only",
+   "slot": "fig",
+   "dur": 1.0
+  },
+  {
+   "draw": "x12",
+   "figure": "cross",
+   "at": "12:No",
+   "slot": "fig",
+   "dur": 0.5,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "13:^"
+  },
+  {
+   "write": "sg",
+   "line": 13,
+   "text": "still going",
+   "slot": "ns03_t",
+   "from": "still",
+   "size": "key"
+  },
+  {
+   "draw": "p13",
+   "figure": "phone",
+   "at": "13:audio",
+   "slot": "low",
+   "dur": 1.0
+  },
+  {
+   "draw": "x13",
+   "figure": "cross",
+   "at": "13:not",
+   "slot": "low",
+   "dur": 0.5,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "14:^"
+  },
+  {
+   "write": "dl",
+   "line": 14,
+   "text": "delay",
+   "slot": "top",
+   "from": "delay",
+   "accent": [
+    "delay"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "dt",
+   "figure": "ns03_spk",
+   "at": "14:how",
+   "slot": "ns03_wide",
+   "dur": 0.8
+  },
+  {
+   "draw": "do",
+   "figure": "ns03_late",
+   "at": "14:behind",
+   "slot": "ns03_wide",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "15:^"
+  },
+  {
+   "write": "na",
+   "line": 15,
+   "text": "do not agree",
+   "slot": "ns01_c1",
+   "from": "do"
+  },
+  {
+   "write": "os",
+   "line": 15,
+   "text": "one second",
+   "slot": "ns01_c3",
+   "from": "one:2"
+  },
+  {
+   "write": "mk",
+   "line": 15,
+   "text": "makes no sense",
+   "slot": "ns03_c5",
+   "from": "makes"
+  },
+  {
+   "strike": "os.0",
+   "id": "k1",
+   "at": "15:that"
+  },
+  {
+   "strike": "os.1",
+   "id": "k2",
+   "at": "15:makes"
+  },
+  {
+   "erase": "all",
+   "at": "16:Today"
+  },
+  {
+   "write": "w16",
+   "line": 16,
+   "text": "wait for the speaker to stop",
+   "slot": "top",
+   "from": "wait",
+   "accent": [
+    "wait"
+   ]
+  },
+  {
+   "draw": "wf",
+   "figure": "ns03_first",
+   "at": "16:for",
+   "slot": "ns03_wide",
+   "dur": 0.9
+  },
+  {
+   "draw": "wa",
+   "figure": "ns03_after",
+   "at": "16:stop",
+   "slot": "ns03_wide",
+   "dur": 0.5,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "17:^"
+  },
+  {
+   "write": "li",
+   "line": 17,
+   "text": "Listen",
+   "slot": "key",
+   "from": "Listen",
+   "size": "key"
+  },
+  {
+   "draw": "p17",
+   "figure": "phone",
+   "at": "17:to",
+   "slot": "low",
+   "dur": 1.2
+  },
+  {
+   "erase": [
+    "p17"
+   ],
+   "at": "18:^"
+  },
+  {
+   "write": "s18",
+   "line": 18,
+   "text": "Can you close the door, please?",
+   "slot": "ns01_say",
+   "from": "Can"
+  },
+  {
+   "draw": "dr",
+   "figure": "door",
+   "at": "18:door",
+   "slot": "fig",
+   "dur": 0.8
+  },
+  {
+   "erase": [
+    "dr"
+   ],
+   "at": "19:^"
+  },
+  {
+   "draw": "vo",
+   "figure": "ns03_voice",
+   "at": "19:how",
+   "slot": "fig",
+   "dur": 1.2,
+   "color": "yellow"
+  },
+  {
+   "write": "mm",
+   "line": 19,
+   "text": "mimic that",
+   "slot": "ns01_c4",
+   "from": "mimic",
+   "accent": [
+    "mimic"
+   ]
+  },
+  {
+   "erase": [
+    "li",
+    "vo",
+    "mm"
+   ],
+   "at": "20:^"
+  },
+  {
+   "write": "yt",
+   "line": 20,
+   "text": "Your turn",
+   "slot": "key",
+   "from": "Your",
+   "size": "key"
+  },
+  {
+   "write": "lw",
+   "line": 20,
+   "text": "listen, wait, repeat",
+   "slot": "ns01_c4",
+   "from": "Listen",
+   "accent": [
+    "wait"
+   ]
+  },
+  {
+   "erase": [
+    "s18"
+   ],
+   "at": "20:stop"
+  },
+  {
+   "write": "s21",
+   "line": 21,
+   "text": "Can you close the door, please?",
+   "slot": "ns01_say"
+  },
+  {
+   "erase": [
+    "lw"
+   ],
+   "at": "22:^"
+  },
+  {
+   "write": "ov",
+   "line": 22,
+   "text": "wait for the end, only your voice",
+   "slot": "under",
+   "from": "wait",
+   "accent": [
+    "only",
+    "your",
+    "voice"
+   ]
+  },
+  {
+   "erase": [
+    "s21",
+    "ov"
+   ],
+   "at": "23:^"
+  },
+  {
+   "write": "s23",
+   "line": 23,
+   "text": "Can you close the door, please?",
+   "slot": "ns01_say"
+  },
+  {
+   "write": "ol",
+   "line": 24,
+   "text": "One last time",
+   "slot": "ns01_c4",
+   "from": "One"
+  },
+  {
+   "erase": [
+    "s23",
+    "ol"
+   ],
+   "at": "25:^"
+  },
+  {
+   "write": "s25",
+   "line": 25,
+   "text": "Can you close the door, please?",
+   "slot": "ns01_say"
+  },
+  {
+   "erase": "all",
+   "at": "26:^"
+  },
+  {
+   "write": "a26",
+   "line": 26,
+   "text": "wait for the end of the line",
+   "slot": "ns01_c1",
+   "from": "wait",
+   "accent": [
+    "wait",
+    "end"
+   ]
+  },
+  {
+   "write": "b26",
+   "line": 26,
+   "text": "say what you heard",
+   "slot": "ns01_c3",
+   "from": "say"
+  },
+  {
+   "write": "c26",
+   "line": 26,
+   "text": "with only your voice",
+   "slot": "ns01_c4",
+   "from": "with",
+   "accent": [
+    "only",
+    "your",
+    "voice"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "27:^"
+  },
+  {
+   "write": "t27",
+   "line": 27,
+   "text": "remember",
+   "slot": "ns03_t",
+   "from": "remember",
+   "size": "key"
+  },
+  {
+   "write": "x1",
+   "line": 27,
+   "text": "1. let the speaker finish",
+   "slot": "ns03_p1",
+   "from": "Let"
+  },
+  {
+   "write": "x2",
+   "line": 27,
+   "text": "2. try to mimic",
+   "slot": "ns03_p2",
+   "from": "Try"
+  },
+  {
+   "write": "x3",
+   "line": 27,
+   "text": "3. use only your voice",
+   "slot": "ns03_p3",
+   "from": "Use"
+  },
+  {
+   "erase": "all",
+   "at": "28:^"
+  },
+  {
+   "write": "st",
+   "line": 28,
+   "text": "a story",
+   "slot": "key",
+   "from": "a",
+   "size": "key"
+  },
+  {
+   "erase": [
+    "st"
+   ],
+   "at": "28:Callum"
+  },
+  {
+   "write": "cl",
+   "line": 28,
+   "text": "Callum practices a line for Biscuit",
+   "slot": "top",
+   "from": "Callum",
+   "accent": [
+    "Biscuit"
+   ]
+  },
+  {
+   "draw": "bw",
+   "figure": "bowl",
+   "at": "28:dog",
+   "slot": "low",
+   "dur": 1.2
+  },
+  {
+   "erase": [
+    "cl"
+   ],
+   "at": "29:^"
+  },
+  {
+   "write": "cw",
+   "line": 29,
+   "text": "Callum waits",
+   "slot": "ns01_c1",
+   "from": "Callum"
+  },
+  {
+   "erase": [
+    "cw"
+   ],
+   "at": "29:But"
+  },
+  {
+   "write": "bs",
+   "line": 29,
+   "text": "before the word sit",
+   "slot": "ns01_c1",
+   "from": "before",
+   "accent": [
+    "sit"
+   ]
+  },
+  {
+   "erase": [
+    "bs"
+   ],
+   "at": "30:^"
+  },
+  {
+   "write": "q30",
+   "line": 30,
+   "text": "What slips out before sit?",
+   "slot": "top",
+   "from": "What",
+   "accent": [
+    "sit"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "31:^"
+  },
+  {
+   "write": "pc",
+   "line": 31,
+   "text": "Podcast NS-03",
+   "slot": "next",
+   "from": "podcast"
+  },
+  {
+   "draw": "ar",
+   "figure": "arrow",
+   "at": "31:there",
+   "slot": "nextarrow",
+   "dur": 0.3
+  }
+ ]
+}

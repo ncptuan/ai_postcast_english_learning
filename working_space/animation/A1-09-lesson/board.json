@@ -1,0 +1,857 @@
+{
+ "id": "A1-09",
+ "ops": [
+  {
+   "write": "h1",
+   "line": 1,
+   "text": "We went.",
+   "slot": "a109_o2",
+   "accent": [
+    "went"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "h2",
+   "line": 1,
+   "text": "We didn't go.",
+   "slot": "a109_o3",
+   "from": "We:2",
+   "accent": [
+    "go"
+   ],
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "3:^"
+  },
+  {
+   "write": "a3",
+   "line": 3,
+   "text": "big idea",
+   "slot": "a109_r2",
+   "from": "big",
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "3:To"
+  },
+  {
+   "write": "a4",
+   "line": 3,
+   "text": "what happened",
+   "slot": "a109_r1",
+   "from": "what"
+  },
+  {
+   "write": "b3",
+   "line": 3,
+   "text": "past form",
+   "slot": "a109_r2",
+   "from": "past",
+   "accent": [
+    "past",
+    "form"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "c3",
+   "line": 3,
+   "text": "no, ask",
+   "slot": "a109_r3",
+   "from": "no"
+  },
+  {
+   "write": "d3",
+   "line": 3,
+   "text": "did and the simple verb.",
+   "slot": "a109_o4",
+   "from": "did",
+   "accent": [
+    "did"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "4:^"
+  },
+  {
+   "write": "s4",
+   "line": 4,
+   "text": "I had dinner and watched TV for a couple of hours.",
+   "slot": "top",
+   "from": "I",
+   "accent": [
+    "had",
+    "watched"
+   ]
+  },
+  {
+   "draw": "tb",
+   "figure": "table",
+   "at": "4:dinner",
+   "slot": "two1",
+   "dur": 0.6
+  },
+  {
+   "draw": "dn",
+   "figure": "dinner",
+   "at": "4:dinner",
+   "slot": "two1",
+   "dur": 0.8,
+   "delay": 0.6
+  },
+  {
+   "draw": "tv",
+   "figure": "tv",
+   "at": "4:TV",
+   "slot": "two2",
+   "dur": 1.0
+  },
+  {
+   "erase": "all",
+   "at": "5:^"
+  },
+  {
+   "write": "h5",
+   "line": 5,
+   "text": "add E D",
+   "slot": "a109_r1",
+   "from": "add",
+   "accent": [
+    "e",
+    "d"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "w5",
+   "line": 5,
+   "text": "watch becomes watched.",
+   "slot": "a109_o2",
+   "from": "Watch",
+   "accent": [
+    "watched"
+   ]
+  },
+  {
+   "write": "l5",
+   "line": 5,
+   "text": "live becomes lived.",
+   "slot": "a109_o3",
+   "from": "Live",
+   "accent": [
+    "lived"
+   ]
+  },
+  {
+   "write": "p5",
+   "line": 5,
+   "text": "I lived in Paris for six months.",
+   "slot": "a109_r4",
+   "from": "I",
+   "accent": [
+    "lived"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "6:^"
+  },
+  {
+   "write": "e6",
+   "line": 6,
+   "text": "don't use E D",
+   "slot": "a109_r1",
+   "from": "don't",
+   "accent": [
+    "e",
+    "d"
+   ]
+  },
+  {
+   "write": "h6",
+   "line": 6,
+   "text": "their own past form",
+   "slot": "a109_o2",
+   "from": "their",
+   "accent": [
+    "own"
+   ]
+  },
+  {
+   "write": "g6",
+   "line": 6,
+   "text": "go becomes went.",
+   "slot": "a109_r3",
+   "from": "Go",
+   "accent": [
+    "went"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "s6",
+   "line": 6,
+   "text": "After the meal we went to a club.",
+   "slot": "a109_r4",
+   "from": "After",
+   "accent": [
+    "went"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "7:^"
+  },
+  {
+   "write": "v1",
+   "line": 7,
+   "text": "have becomes had.",
+   "slot": "a109_o1",
+   "accent": [
+    "had"
+   ]
+  },
+  {
+   "write": "v2",
+   "line": 7,
+   "text": "take becomes took.",
+   "slot": "a109_o2",
+   "from": "Take",
+   "accent": [
+    "took"
+   ]
+  },
+  {
+   "write": "v3",
+   "line": 7,
+   "text": "fall becomes fell",
+   "slot": "a109_r3",
+   "from": "Fall",
+   "accent": [
+    "fell"
+   ]
+  },
+  {
+   "write": "v4",
+   "line": 7,
+   "text": "break becomes broke.",
+   "slot": "a109_o4",
+   "from": "break",
+   "accent": [
+    "broke"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "8:^"
+  },
+  {
+   "write": "s8",
+   "line": 8,
+   "text": "She fell and broke her leg.",
+   "slot": "top",
+   "accent": [
+    "fell",
+    "broke"
+   ]
+  },
+  {
+   "draw": "leg",
+   "figure": "cast_leg",
+   "at": "8:broke",
+   "slot": "low",
+   "dur": 0.7
+  },
+  {
+   "erase": "all",
+   "at": "8:I"
+  },
+  {
+   "write": "s9",
+   "line": 8,
+   "text": "I took Lena and Olek to see a film.",
+   "slot": "a109_top1",
+   "from": "I",
+   "accent": [
+    "took",
+    "see"
+   ]
+  },
+  {
+   "write": "ts",
+   "line": 9,
+   "text": "to see",
+   "slot": "a109_r3",
+   "from": "to",
+   "accent": [
+    "see"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "saw",
+   "line": 9,
+   "text": "to saw.",
+   "slot": "a109_r4",
+   "from": "to:3",
+   "size": "key"
+  },
+  {
+   "strike": "saw.1",
+   "id": "k9",
+   "at": "9:saw"
+  },
+  {
+   "erase": [
+    "s9"
+   ],
+   "at": "10:To"
+  },
+  {
+   "write": "h10",
+   "line": 10,
+   "text": "To read is different.",
+   "slot": "a109_o1",
+   "accent": [
+    "read"
+   ]
+  },
+  {
+   "erase": [
+    "ts",
+    "saw",
+    "k9"
+   ],
+   "at": "10:In"
+  },
+  {
+   "write": "r10",
+   "line": 10,
+   "text": "past sounds like red",
+   "slot": "a109_o2",
+   "from": "past",
+   "accent": [
+    "red"
+   ]
+  },
+  {
+   "write": "s10",
+   "line": 10,
+   "text": "I read that book last year.",
+   "slot": "a109_r3",
+   "from": "I",
+   "accent": [
+    "read"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "11:^"
+  },
+  {
+   "write": "pf11",
+   "line": 11,
+   "text": "past form",
+   "slot": "a109_r1",
+   "from": "past",
+   "accent": [
+    "past",
+    "form"
+   ],
+   "size": "key"
+  },
+  {
+   "erase": [
+    "pf11"
+   ],
+   "at": "11:I"
+  },
+  {
+   "write": "p11",
+   "line": 11,
+   "text": "I you she he we they",
+   "slot": "a109_o1",
+   "from": "I"
+  },
+  {
+   "write": "i11",
+   "line": 11,
+   "text": "I went.",
+   "slot": "a109_r2",
+   "from": "I:2",
+   "accent": [
+    "went"
+   ]
+  },
+  {
+   "write": "sh11",
+   "line": 11,
+   "text": "She went.",
+   "slot": "a109_r3",
+   "from": "She:2",
+   "accent": [
+    "went"
+   ]
+  },
+  {
+   "write": "th11",
+   "line": 11,
+   "text": "They went.",
+   "slot": "a109_r4",
+   "from": "They:2",
+   "accent": [
+    "went"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "12:^"
+  },
+  {
+   "write": "d12",
+   "line": 12,
+   "text": "did not or didn't.",
+   "slot": "a109_r1",
+   "from": "did",
+   "accent": [
+    "didnt"
+   ]
+  },
+  {
+   "write": "v12",
+   "line": 12,
+   "text": "the simple verb.",
+   "slot": "a109_r2",
+   "from": "the"
+  },
+  {
+   "write": "s12",
+   "line": 12,
+   "text": "They didn't go to Spain this year.",
+   "slot": "a109_r3",
+   "from": "They",
+   "accent": [
+    "didnt",
+    "go"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "13:^"
+  },
+  {
+   "write": "h13",
+   "line": 13,
+   "text": "Did already shows the past.",
+   "slot": "a109_r1",
+   "accent": [
+    "did",
+    "past"
+   ]
+  },
+  {
+   "write": "x13",
+   "line": 13,
+   "text": "they didn't went.",
+   "slot": "a109_r2",
+   "from": "they",
+   "size": "key"
+  },
+  {
+   "strike": "x13.2",
+   "id": "k13",
+   "at": "13:went"
+  },
+  {
+   "write": "r13",
+   "line": 13,
+   "text": "didn't go.",
+   "slot": "a109_r3",
+   "from": "didn't:2",
+   "accent": [
+    "didnt",
+    "go"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "14:^"
+  },
+  {
+   "write": "s14",
+   "line": 14,
+   "text": "I didn't see you yesterday.",
+   "slot": "a109_top1",
+   "from": "I",
+   "accent": [
+    "didnt",
+    "see"
+   ]
+  },
+  {
+   "write": "t14",
+   "line": 14,
+   "text": "We didn't go straight back to Basia's house.",
+   "slot": "a109_long",
+   "from": "We",
+   "accent": [
+    "didnt",
+    "go"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "15:^"
+  },
+  {
+   "write": "d15",
+   "line": 15,
+   "text": "did",
+   "slot": "a109_r1",
+   "from": "did",
+   "accent": [
+    "did"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "p15",
+   "line": 15,
+   "text": "the person",
+   "slot": "a109_r2",
+   "from": "the"
+  },
+  {
+   "write": "v15",
+   "line": 15,
+   "text": "the simple verb.",
+   "slot": "a109_r3",
+   "from": "the:2"
+  },
+  {
+   "write": "q15",
+   "line": 15,
+   "text": "Did you watch that film yesterday?",
+   "slot": "a109_r4",
+   "from": "Did",
+   "accent": [
+    "did",
+    "watch"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "16:^"
+  },
+  {
+   "write": "x16",
+   "line": 16,
+   "text": "did you watched.",
+   "slot": "a109_r2",
+   "from": "did",
+   "size": "key"
+  },
+  {
+   "strike": "x16.2",
+   "id": "k16",
+   "at": "16:watched"
+  },
+  {
+   "write": "r16",
+   "line": 16,
+   "text": "did you watch.",
+   "slot": "a109_r3",
+   "from": "did:2",
+   "accent": [
+    "did",
+    "watch"
+   ],
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "17:another"
+  },
+  {
+   "write": "a17",
+   "line": 17,
+   "text": "They worked hard.",
+   "slot": "a109_o2",
+   "from": "They",
+   "accent": [
+    "worked"
+   ]
+  },
+  {
+   "write": "b17",
+   "line": 17,
+   "text": "Did they work hard?",
+   "slot": "a109_o3",
+   "from": "Did",
+   "accent": [
+    "did",
+    "work"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "18:^"
+  },
+  {
+   "write": "h18",
+   "line": 18,
+   "text": "when before did",
+   "slot": "a109_r1",
+   "from": "when",
+   "accent": [
+    "when"
+   ]
+  },
+  {
+   "write": "s18",
+   "line": 18,
+   "text": "When did you arrive?",
+   "slot": "a109_o3",
+   "from": "When:2",
+   "accent": [
+    "when",
+    "did"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "19:^"
+  },
+  {
+   "write": "yt",
+   "line": 19,
+   "text": "Your turn",
+   "slot": "title",
+   "from": "your",
+   "size": "key"
+  },
+  {
+   "write": "p20",
+   "line": 20,
+   "text": "past",
+   "slot": "a109_r4",
+   "from": "past",
+   "accent": [
+    "past"
+   ]
+  },
+  {
+   "write": "q20",
+   "line": 20,
+   "text": "1. We go to a club.",
+   "slot": "a109_o2",
+   "from": "We"
+  },
+  {
+   "write": "a21",
+   "line": 21,
+   "text": "We went to a club.",
+   "slot": "a109_o3",
+   "accent": [
+    "went"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "22:^",
+   "keep": [
+    "yt"
+   ]
+  },
+  {
+   "write": "q22",
+   "line": 22,
+   "text": "2. They didn't ___ to Spain this year.",
+   "slot": "a109_r2",
+   "from": "They"
+  },
+  {
+   "write": "o22",
+   "line": 22,
+   "text": "go or went?",
+   "slot": "a109_r3",
+   "from": "Go",
+   "size": "key"
+  },
+  {
+   "write": "go",
+   "line": 23,
+   "text": "go",
+   "slot": "q1",
+   "accent": [
+    "go"
+   ],
+   "over": "q22.3"
+  },
+  {
+   "strike": "o22.2",
+   "id": "k22",
+   "at": "23:Go"
+  },
+  {
+   "write": "v23",
+   "line": 23,
+   "text": "use the simple verb.",
+   "slot": "a109_o4",
+   "from": "use",
+   "accent": [
+    "simple",
+    "verb"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "24:^",
+   "keep": [
+    "yt"
+   ]
+  },
+  {
+   "write": "q24",
+   "line": 24,
+   "text": "3. They worked hard.",
+   "slot": "a109_o2",
+   "from": "They"
+  },
+  {
+   "write": "m24",
+   "line": 24,
+   "text": "question",
+   "slot": "a109_r4",
+   "from": "question",
+   "size": "key"
+  },
+  {
+   "write": "a25",
+   "line": 25,
+   "text": "Did they work hard?",
+   "slot": "a109_o3",
+   "accent": [
+    "work"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "26:^"
+  },
+  {
+   "write": "pf",
+   "line": 26,
+   "text": "past form",
+   "slot": "a109_r1",
+   "from": "past",
+   "accent": [
+    "past",
+    "form"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "wh",
+   "line": 26,
+   "text": "what happened",
+   "slot": "a109_r2",
+   "from": "what"
+  },
+  {
+   "write": "dd",
+   "line": 26,
+   "text": "did and didn't",
+   "slot": "a109_r3",
+   "from": "did",
+   "accent": [
+    "did",
+    "didnt"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "sv",
+   "line": 26,
+   "text": "simple verb.",
+   "slot": "a109_r4",
+   "from": "simple"
+  },
+  {
+   "erase": "all",
+   "at": "27:^"
+  },
+  {
+   "write": "rl",
+   "line": 27,
+   "text": "real life",
+   "slot": "top",
+   "from": "real",
+   "size": "key"
+  },
+  {
+   "draw": "ft",
+   "figure": "film_trip",
+   "at": "27:Ewa",
+   "slot": "low",
+   "dur": 1.8
+  },
+  {
+   "erase": "all",
+   "at": "28:^"
+  },
+  {
+   "write": "dr",
+   "line": 28,
+   "text": "a doctor.",
+   "slot": "a109_r1",
+   "from": "a"
+  },
+  {
+   "write": "ol",
+   "line": 28,
+   "text": "Olek holds something.",
+   "slot": "a109_o2",
+   "from": "Olek"
+  },
+  {
+   "write": "wi",
+   "line": 28,
+   "text": "What is it?",
+   "slot": "a109_r3",
+   "from": "What",
+   "size": "key"
+  },
+  {
+   "write": "he",
+   "line": 28,
+   "text": "He held ___",
+   "slot": "a109_r4",
+   "from": "He",
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "29:^"
+  },
+  {
+   "write": "pc",
+   "line": 29,
+   "text": "Podcast A1-09",
+   "slot": "next",
+   "from": "podcast"
+  },
+  {
+   "draw": "ar",
+   "figure": "arrow",
+   "at": "29:there",
+   "slot": "nextarrow",
+   "dur": 0.6
+  }
+ ]
+}

@@ -1,0 +1,1205 @@
+{
+ "id": "NS-06",
+ "ops": [
+  {
+   "write": "w1",
+   "line": 1,
+   "text": "shadowing",
+   "slot": "ns06_h",
+   "from": "shadowing",
+   "accent": [
+    "shadowing"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "ph1",
+   "figure": "phone",
+   "at": "1:shadowing",
+   "slot": "ns06_fig",
+   "dur": 1.4
+  },
+  {
+   "erase": [
+    "ph1"
+   ],
+   "at": "1:better"
+  },
+  {
+   "write": "be",
+   "line": 1,
+   "text": "better?",
+   "slot": "ns06_a",
+   "from": "better",
+   "accent": [
+    "better"
+   ],
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "2:^"
+  },
+  {
+   "write": "or",
+   "line": 2,
+   "text": "one report",
+   "slot": "ns06_h",
+   "from": "one",
+   "accent": [
+    "report"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "pa2",
+   "figure": "paper",
+   "at": "2:report",
+   "slot": "ns06_fig",
+   "dur": 1.4
+  },
+  {
+   "write": "ow",
+   "line": 2,
+   "text": "only what it shows",
+   "slot": "ns06_foot",
+   "from": "only",
+   "accent": [
+    "only"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "3:^"
+  },
+  {
+   "write": "s3",
+   "line": 3,
+   "text": "shadowing",
+   "slot": "ns06_h",
+   "from": "shadowing",
+   "accent": [
+    "shadowing"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "ph3",
+   "figure": "phone",
+   "at": "3:shadowing",
+   "slot": "ns06_tl",
+   "dur": 1.2
+  },
+  {
+   "draw": "tk3",
+   "figure": "ns06_talker",
+   "at": "3:repeat",
+   "slot": "ns06_tr",
+   "dur": 1.2,
+   "color": "yellow"
+  },
+  {
+   "write": "ra",
+   "line": 3,
+   "text": "right after you hear it",
+   "slot": "ns06_foot",
+   "from": "right",
+   "accent": [
+    "right",
+    "after"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "4:^"
+  },
+  {
+   "write": "st",
+   "line": 4,
+   "text": "forty-eight students",
+   "slot": "ns06_h1",
+   "from": "Forty-eight"
+  },
+  {
+   "write": "jp",
+   "line": 4,
+   "text": "in Japan",
+   "slot": "ns06_jp",
+   "from": "in"
+  },
+  {
+   "draw": "g1",
+   "figure": "ns06_group",
+   "at": "4:two",
+   "slot": "ns06_gl",
+   "dur": 0.8
+  },
+  {
+   "draw": "g2",
+   "figure": "ns06_group",
+   "at": "4:groups",
+   "slot": "ns06_gr",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "erase": [
+    "st",
+    "jp"
+   ],
+   "at": "5:^"
+  },
+  {
+   "write": "sh5",
+   "line": 5,
+   "text": "shadowing",
+   "slot": "ns06_ll",
+   "from": "shadowing",
+   "accent": [
+    "shadowing"
+   ]
+  },
+  {
+   "draw": "ck5",
+   "figure": "clock",
+   "at": "5:waited",
+   "slot": "ns06_clk",
+   "dur": 1.0,
+   "color": "yellow"
+  },
+  {
+   "write": "wt",
+   "line": 5,
+   "text": "waited",
+   "slot": "ns06_lr",
+   "from": "waited"
+  },
+  {
+   "write": "wt2",
+   "line": 5,
+   "text": "three seconds",
+   "slot": "ns06_lr2",
+   "from": "three",
+   "accent": [
+    "three",
+    "seconds"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "6:^"
+  },
+  {
+   "write": "ow6",
+   "line": 6,
+   "text": "once a week",
+   "slot": "ns06_h",
+   "from": "once",
+   "accent": [
+    "once"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "cal",
+   "figure": "calendar",
+   "at": "6:week",
+   "slot": "ns06_fig",
+   "dur": 1.2
+  },
+  {
+   "write": "ts",
+   "line": 6,
+   "text": "twelve sessions",
+   "slot": "ns06_foot",
+   "from": "twelve",
+   "accent": [
+    "twelve"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "7:^"
+  },
+  {
+   "write": "bf",
+   "line": 7,
+   "text": "before",
+   "slot": "ns06_ll",
+   "from": "Before",
+   "accent": [
+    "before"
+   ]
+  },
+  {
+   "write": "af",
+   "line": 7,
+   "text": "after",
+   "slot": "ns06_af",
+   "from": "after",
+   "accent": [
+    "after"
+   ]
+  },
+  {
+   "draw": "lp",
+   "figure": "ns06_laptop",
+   "at": "7:answered",
+   "slot": "ns06_fig",
+   "dur": 1.4
+  },
+  {
+   "write": "fq",
+   "line": 7,
+   "text": "five questions",
+   "slot": "ns06_h",
+   "from": "five"
+  },
+  {
+   "erase": [
+    "bf",
+    "af",
+    "lp",
+    "fq"
+   ],
+   "at": "7:Each"
+  },
+  {
+   "draw": "ck7",
+   "figure": "clock",
+   "at": "7:answer",
+   "slot": "ns06_fig",
+   "dur": 1.0
+  },
+  {
+   "write": "ff",
+   "line": 7,
+   "text": "forty-five seconds",
+   "slot": "ns06_h",
+   "from": "forty-five",
+   "accent": [
+    "fortyfive",
+    "seconds"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "8:^"
+  },
+  {
+   "write": "nt",
+   "line": 8,
+   "text": "no time to get ready",
+   "slot": "ns06_h1",
+   "from": "no",
+   "accent": [
+    "no"
+   ]
+  },
+  {
+   "draw": "ck8",
+   "figure": "clock",
+   "at": "8:no",
+   "slot": "ns06_fig",
+   "dur": 1.0
+  },
+  {
+   "draw": "sl8",
+   "figure": "ns06_slash",
+   "at": "8:ready",
+   "slot": "ns06_fig",
+   "dur": 0.4,
+   "color": "yellow"
+  },
+  {
+   "write": "ts8",
+   "line": 8,
+   "text": "think and speak at once",
+   "slot": "ns06_foot",
+   "from": "think"
+  },
+  {
+   "erase": "all",
+   "at": "9:^"
+  },
+  {
+   "write": "p1",
+   "line": 9,
+   "text": "Point one",
+   "slot": "ns06_h",
+   "from": "Point"
+  },
+  {
+   "write": "fl",
+   "line": 9,
+   "text": "fluency",
+   "slot": "ns06_h2",
+   "from": "fluency",
+   "accent": [
+    "fluency"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "up",
+   "figure": "ns06_up",
+   "at": "9:better",
+   "slot": "ns06_mid",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "write": "bg",
+   "line": 9,
+   "text": "both groups",
+   "slot": "ns06_foot",
+   "from": "both"
+  },
+  {
+   "erase": "all",
+   "at": "10:report"
+  },
+  {
+   "write": "tw",
+   "line": 10,
+   "text": "two ways",
+   "slot": "ns06_h",
+   "from": "two"
+  },
+  {
+   "write": "sy",
+   "line": 10,
+   "text": "syllables",
+   "slot": "ns06_h2",
+   "from": "syllables",
+   "accent": [
+    "syllables"
+   ]
+  },
+  {
+   "draw": "ck10",
+   "figure": "clock",
+   "at": "10:syllables",
+   "slot": "ns06_mid",
+   "dur": 1.2
+  },
+  {
+   "write": "es",
+   "line": 10,
+   "text": "each second",
+   "slot": "ns06_foot",
+   "from": "each",
+   "accent": [
+    "second"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "11:^"
+  },
+  {
+   "write": "sb",
+   "line": 11,
+   "text": "syllable",
+   "slot": "ns06_h",
+   "from": "syllable",
+   "accent": [
+    "syllable"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "ob",
+   "line": 11,
+   "text": "one beat",
+   "slot": "ns06_h2",
+   "from": "one",
+   "accent": [
+    "beat"
+   ]
+  },
+  {
+   "write": "ta",
+   "line": 11,
+   "text": "ta",
+   "slot": "ns06_sl",
+   "from": "table"
+  },
+  {
+   "draw": "sc",
+   "figure": "ns06_slash",
+   "at": "11:table",
+   "slot": "ns06_sc",
+   "dur": 0.3,
+   "color": "yellow"
+  },
+  {
+   "write": "ble",
+   "line": 11,
+   "text": "ble",
+   "slot": "ns06_sr",
+   "from": "has"
+  },
+  {
+   "draw": "d1",
+   "figure": "ns06_dot",
+   "at": "11:two",
+   "slot": "ns06_dl",
+   "dur": 0.4,
+   "color": "yellow"
+  },
+  {
+   "draw": "d2",
+   "figure": "ns06_dot",
+   "at": "11:beats",
+   "slot": "ns06_dr",
+   "dur": 0.4,
+   "color": "yellow"
+  },
+  {
+   "write": "tb",
+   "line": 11,
+   "text": "two beats",
+   "slot": "ns06_foot",
+   "from": "two",
+   "accent": [
+    "two"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "12:^"
+  },
+  {
+   "write": "hm",
+   "line": 12,
+   "text": "how much of the time",
+   "slot": "ns06_h1",
+   "from": "how"
+  },
+  {
+   "write": "rm",
+   "line": 12,
+   "text": "really making sound",
+   "slot": "ns06_h2",
+   "from": "really",
+   "accent": [
+    "sound"
+   ]
+  },
+  {
+   "draw": "vw",
+   "figure": "voice_updown",
+   "at": "12:making",
+   "slot": "ns06_mid",
+   "dur": 1.2,
+   "color": "yellow"
+  },
+  {
+   "write": "nw",
+   "line": 12,
+   "text": "not waiting",
+   "slot": "ns06_foot",
+   "from": "not",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "13:^"
+  },
+  {
+   "write": "s13",
+   "line": 13,
+   "text": "In the same 45 seconds, both groups said more.",
+   "slot": "ns06_sent",
+   "accent": [
+    "more"
+   ]
+  },
+  {
+   "draw": "q1",
+   "figure": "ns06_group",
+   "at": "13:both",
+   "slot": "ns06_ql",
+   "dur": 0.6
+  },
+  {
+   "draw": "q2",
+   "figure": "ns06_group",
+   "at": "13:groups",
+   "slot": "ns06_qr",
+   "dur": 0.6,
+   "color": "yellow"
+  },
+  {
+   "erase": [
+    "s13"
+   ],
+   "at": "14:^"
+  },
+  {
+   "write": "ff14",
+   "line": 14,
+   "text": "for fluency",
+   "slot": "ns06_h",
+   "from": "For",
+   "accent": [
+    "fluency"
+   ]
+  },
+  {
+   "write": "nd",
+   "line": 14,
+   "text": "did not find a clear difference",
+   "slot": "ns06_s2",
+   "from": "did",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "15:^"
+  },
+  {
+   "write": "ac",
+   "line": 15,
+   "text": "accuracy",
+   "slot": "ns06_h",
+   "from": "accuracy",
+   "accent": [
+    "accuracy"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "sm",
+   "line": 15,
+   "text": "stayed about the same",
+   "slot": "ns06_h2",
+   "from": "stayed",
+   "accent": [
+    "same"
+   ]
+  },
+  {
+   "draw": "fa",
+   "figure": "arrow",
+   "at": "15:about",
+   "slot": "ns06_mid",
+   "dur": 0.8
+  },
+  {
+   "erase": [
+    "fa"
+   ],
+   "at": "15:is"
+  },
+  {
+   "draw": "cx",
+   "figure": "cross",
+   "at": "15:is",
+   "slot": "ns06_mid",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "write": "mi",
+   "line": 15,
+   "text": "about mistakes",
+   "slot": "ns06_foot",
+   "from": "about:2",
+   "accent": [
+    "mistakes"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "16:^"
+  },
+  {
+   "write": "p2",
+   "line": 16,
+   "text": "Point two",
+   "slot": "ns06_h",
+   "from": "Point"
+  },
+  {
+   "draw": "pa",
+   "figure": "paper",
+   "at": "16:summary",
+   "slot": "ns06_mid",
+   "dur": 1.2
+  },
+  {
+   "write": "cl",
+   "line": 16,
+   "text": "sentences got longer",
+   "slot": "ns06_foot",
+   "from": "sentences"
+  },
+  {
+   "erase": [
+    "p2"
+   ],
+   "at": "17:^"
+  },
+  {
+   "write": "su",
+   "line": 17,
+   "text": "summary",
+   "slot": "ns06_h",
+   "from": "summary",
+   "accent": [
+    "summary"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "ul",
+   "figure": "ns06_uline",
+   "at": "17:is",
+   "slot": "ns06_ul",
+   "dur": 0.4,
+   "color": "yellow"
+  },
+  {
+   "write": "mp",
+   "line": 17,
+   "text": "the main points",
+   "slot": "ns06_mp",
+   "from": "the",
+   "accent": [
+    "main"
+   ]
+  },
+  {
+   "erase": [
+    "su",
+    "ul",
+    "mp",
+    "pa"
+   ],
+   "at": "18:^"
+  },
+  {
+   "write": "nu",
+   "line": 18,
+   "text": "the numbers",
+   "slot": "ns06_h",
+   "from": "the",
+   "accent": [
+    "numbers"
+   ]
+  },
+  {
+   "draw": "tb18",
+   "figure": "ns06_table",
+   "at": "18:report",
+   "slot": "ns06_mid",
+   "dur": 1.2
+  },
+  {
+   "write": "nc",
+   "line": 18,
+   "text": "do not show a clear change",
+   "slot": "ns06_h2",
+   "from": "do",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "strike": "cl.0",
+   "id": "x0",
+   "at": "18:not"
+  },
+  {
+   "strike": "cl.1",
+   "id": "x1",
+   "at": "18:show"
+  },
+  {
+   "strike": "cl.2",
+   "id": "x2",
+   "at": "18:clear"
+  },
+  {
+   "erase": "all",
+   "at": "19:^"
+  },
+  {
+   "write": "tna",
+   "line": 19,
+   "text": "The table",
+   "slot": "ns06_say1",
+   "from": "The"
+  },
+  {
+   "write": "tnb",
+   "line": 19,
+   "text": "does not show",
+   "slot": "ns06_say2",
+   "from": "does",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "write": "tnc",
+   "line": 19,
+   "text": "longer sentences.",
+   "slot": "ns06_say3",
+   "from": "longer"
+  },
+  {
+   "draw": "tb19",
+   "figure": "ns06_table",
+   "at": "19:table",
+   "slot": "ns06_tbl",
+   "dur": 1.2
+  },
+  {
+   "erase": "all",
+   "at": "20:^"
+  },
+  {
+   "write": "bc",
+   "line": 20,
+   "text": "be careful",
+   "slot": "ns06_h",
+   "from": "Be"
+  },
+  {
+   "write": "mo",
+   "line": 20,
+   "text": "more",
+   "slot": "ns06_ml",
+   "from": "more",
+   "accent": [
+    "more"
+   ],
+   "size": "key"
+  },
+  {
+   "draw": "eq",
+   "figure": "ns06_eq",
+   "at": "20:not",
+   "slot": "ns06_eq",
+   "dur": 0.5
+  },
+  {
+   "draw": "es20",
+   "figure": "ns06_slash",
+   "at": "20:same",
+   "slot": "ns06_eq",
+   "dur": 0.4,
+   "color": "yellow"
+  },
+  {
+   "write": "lg",
+   "line": 20,
+   "text": "longer",
+   "slot": "ns06_mr",
+   "from": "longer",
+   "accent": [
+    "longer"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "se",
+   "line": 20,
+   "text": "sentences",
+   "slot": "ns06_foot",
+   "from": "sentences"
+  },
+  {
+   "erase": "all",
+   "at": "21:^"
+  },
+  {
+   "draw": "lb",
+   "figure": "ns06_bar_long",
+   "at": "21:You",
+   "slot": "ns06_fig",
+   "dur": 0.8
+  },
+  {
+   "draw": "tb3",
+   "figure": "ns06_bar_three",
+   "at": "21:more",
+   "slot": "ns06_fig",
+   "dur": 1.0,
+   "color": "yellow"
+  },
+  {
+   "write": "ms",
+   "line": 21,
+   "text": "more short sentences",
+   "slot": "ns06_h1",
+   "from": "more",
+   "accent": [
+    "short"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "22:^"
+  },
+  {
+   "write": "p3",
+   "line": 22,
+   "text": "Point three",
+   "slot": "ns06_h",
+   "from": "Point"
+  },
+  {
+   "write": "ev",
+   "line": 22,
+   "text": "every student practiced",
+   "slot": "ns06_h2",
+   "from": "Every",
+   "accent": [
+    "practiced"
+   ]
+  },
+  {
+   "draw": "g22",
+   "figure": "ns06_group",
+   "at": "22:student",
+   "slot": "ns06_mid",
+   "dur": 1.0
+  },
+  {
+   "write": "ng",
+   "line": 22,
+   "text": "no group that did nothing",
+   "slot": "ns06_foot",
+   "from": "no",
+   "accent": [
+    "no"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "23:^"
+  },
+  {
+   "write": "sq",
+   "line": 23,
+   "text": "same five questions",
+   "slot": "ns06_h1",
+   "from": "same",
+   "accent": [
+    "same"
+   ]
+  },
+  {
+   "write": "tt",
+   "line": 23,
+   "text": "two times",
+   "slot": "ns06_h2",
+   "from": "two",
+   "accent": [
+    "two"
+   ]
+  },
+  {
+   "draw": "pl",
+   "figure": "paper",
+   "at": "23:two",
+   "slot": "ns06_pl",
+   "dur": 0.8
+  },
+  {
+   "draw": "pr",
+   "figure": "paper",
+   "at": "23:times",
+   "slot": "ns06_pr",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "write": "me",
+   "line": 23,
+   "text": "may be easier",
+   "slot": "ns06_foot",
+   "from": "may",
+   "accent": [
+    "easier"
+   ]
+  },
+  {
+   "erase": [
+    "me"
+   ],
+   "at": "23:That"
+  },
+  {
+   "write": "mp23",
+   "line": 23,
+   "text": "my point, not the report's",
+   "slot": "ns06_foot",
+   "from": "my",
+   "accent": [
+    "my"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "24:^"
+  },
+  {
+   "write": "hw",
+   "line": 24,
+   "text": "how much?",
+   "slot": "ns06_h",
+   "from": "how",
+   "accent": [
+    "how",
+    "much"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "fp",
+   "line": 24,
+   "text": "from the practice",
+   "slot": "ns06_h2",
+   "from": "from"
+  },
+  {
+   "draw": "p24",
+   "figure": "paper",
+   "at": "24:And",
+   "slot": "ns06_mid",
+   "dur": 1.2
+  },
+  {
+   "write": "or24",
+   "line": 24,
+   "text": "only one report",
+   "slot": "ns06_foot",
+   "from": "only",
+   "accent": [
+    "one"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "25:^"
+  },
+  {
+   "write": "s25",
+   "line": 25,
+   "text": "It may help. I don't know how much.",
+   "slot": "ns06_sent",
+   "accent": [
+    "may"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "26:^"
+  },
+  {
+   "write": "yt",
+   "line": 26,
+   "text": "Your turn",
+   "slot": "ns06_h",
+   "from": "Your",
+   "size": "key"
+  },
+  {
+   "draw": "tk",
+   "figure": "ns06_talker",
+   "at": "26:You",
+   "slot": "ns06_fig",
+   "dur": 1.4
+  },
+  {
+   "write": "am",
+   "line": 26,
+   "text": "after me",
+   "slot": "ns06_foot",
+   "from": "after",
+   "accent": [
+    "after",
+    "me"
+   ]
+  },
+  {
+   "erase": [
+    "tk",
+    "am"
+   ],
+   "at": "27:^"
+  },
+  {
+   "write": "s27a",
+   "line": 27,
+   "text": "The table",
+   "slot": "ns06_say1",
+   "from": "The"
+  },
+  {
+   "write": "s27b",
+   "line": 27,
+   "text": "does not show",
+   "slot": "ns06_say2",
+   "from": "does",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "write": "s27c",
+   "line": 27,
+   "text": "longer sentences.",
+   "slot": "ns06_say3",
+   "from": "longer"
+  },
+  {
+   "erase": [
+    "s27a",
+    "s27b",
+    "s27c"
+   ],
+   "at": "28:Listen"
+  },
+  {
+   "write": "s29",
+   "line": 29,
+   "text": "It may help. I don't know how much.",
+   "slot": "ns06_sent",
+   "accent": [
+    "may"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "30:^"
+  },
+  {
+   "write": "re",
+   "line": 30,
+   "text": "remember",
+   "slot": "ns06_h",
+   "from": "remember",
+   "size": "key"
+  },
+  {
+   "write": "r1",
+   "line": 30,
+   "text": "fluency went up",
+   "slot": "ns06_h2",
+   "from": "fluency",
+   "accent": [
+    "up"
+   ]
+  },
+  {
+   "write": "r2",
+   "line": 30,
+   "text": "not show longer sentences",
+   "slot": "ns06_a",
+   "from": "not",
+   "accent": [
+    "not"
+   ]
+  },
+  {
+   "write": "r3",
+   "line": 30,
+   "text": "how much?",
+   "slot": "ns06_b",
+   "from": "how",
+   "accent": [
+    "how",
+    "much"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "31:^"
+  },
+  {
+   "write": "is",
+   "line": 31,
+   "text": "in a story",
+   "slot": "ns06_h",
+   "from": "in"
+  },
+  {
+   "draw": "ck31",
+   "figure": "clock",
+   "at": "31:story",
+   "slot": "ns06_mid",
+   "dur": 1.4
+  },
+  {
+   "write": "mt",
+   "line": 31,
+   "text": "speaking test",
+   "slot": "ns06_h2",
+   "from": "speaking",
+   "accent": [
+    "test"
+   ]
+  },
+  {
+   "write": "f31",
+   "line": 31,
+   "text": "forty-five seconds",
+   "slot": "ns06_foot",
+   "from": "forty-five",
+   "accent": [
+    "fortyfive",
+    "seconds"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "32:^"
+  },
+  {
+   "draw": "p32",
+   "figure": "paper",
+   "at": "32:reads",
+   "slot": "ns06_low",
+   "dur": 1.2
+  },
+  {
+   "write": "hq",
+   "line": 32,
+   "text": "How many words are usually in one of the students' sentences?",
+   "slot": "ns06_sent",
+   "from": "How",
+   "accent": [
+    "words"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "33:^"
+  },
+  {
+   "write": "pc",
+   "line": 33,
+   "text": "Podcast NS-06",
+   "slot": "ns06_h",
+   "from": "podcast"
+  },
+  {
+   "draw": "ar",
+   "figure": "arrow",
+   "at": "33:next",
+   "slot": "ns06_fig",
+   "dur": 0.6,
+   "color": "yellow"
+  }
+ ]
+}

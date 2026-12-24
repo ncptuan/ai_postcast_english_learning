@@ -1,4 +1,9 @@
 {
+  "lesson.video": {
+    "animation/NS-05-lesson/board.json": "0c11413890f0e18900cf41054eabe0240b5b25421715d8c7e125319de5a603b1",
+    "animation/NS-05-lesson/words.json": "151fbf859f937388278513342e5ca2072396105b223ec70cbb9f3c5b4a96774e",
+    "dialogue/out/NS-05-lesson.mp3": "4261e0a4f8b9c70c604e093179ef3068a240bbfd88d36e785894b0e6244a3f87"
+  },
   "lesson.write": {
     "lesson_plan/english-listening-speaking-practice/NS-05.md": "0db4392bca4a8b303630def8357758a5dfc88c57d7eebbbfb7cab6615332d93d"
   }
