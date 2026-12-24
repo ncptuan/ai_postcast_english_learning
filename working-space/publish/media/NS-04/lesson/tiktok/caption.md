@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/NS-04-lesson/NS-04-lesson.vertical.mp4`. Ảnh bìa: `youtube/NS-04-lesson/short.jpg`.
+Video: `episodes/scenario/NS-04/video/NS-04-lesson/NS-04-lesson.vertical.mp4`. Ảnh bìa: `publish/media/NS-04/lesson/youtube/short.jpg`.
 
 ```text
 English repetition practice: one short piece.

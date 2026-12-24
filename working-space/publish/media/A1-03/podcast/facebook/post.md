@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Một ô. Video chưa có `youtube/A1-03/link.md`, nên khối dán chưa có URL. Khi file đó có link, thêm đúng URL đó thành một dòng riêng. Không bịa link, không thêm mốc thời gian. Bài này chia sẻ video ngang trên YouTube, không phải Reel và không phải video dọc.
+Dán vào ô Tạo bài viết. Một ô. Video chưa có `publish/media/A1-03/podcast/youtube/link.md`, nên khối dán chưa có URL. Khi file đó có link, thêm đúng URL đó thành một dòng riêng. Không bịa link, không thêm mốc thời gian. Bài này chia sẻ video ngang trên YouTube, không phải Reel và không phải video dọc.
 
 ```text
 Say what is happening in English.

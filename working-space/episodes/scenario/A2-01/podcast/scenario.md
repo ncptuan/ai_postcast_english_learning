@@ -1,6 +1,6 @@
 # A2-01 — Kịch bản
 
-Lời thu: `working_space/dialogue/episodes/A2-01.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
+Lời thu: `working-space/episodes/scenario/A2-01/script/A2-01.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
 
 **Cảnh báo nguồn.** File bài A2-01 ghi «CHƯA XONG: thiếu nguồn». Ba từ chưa được khóa. Tập dùng ba ứng viên mà file bài nêu, flight, ticket, platform, và nhãn bậc của chúng chưa kiểm. Cần khóa ba từ này trước khi thu. Phủ định, câu trả lời ngắn, động từ không dùng ở tiếp diễn: không dạy, không có trong thoại (chỉ có `isn't` ở một câu không thuộc bài).
 

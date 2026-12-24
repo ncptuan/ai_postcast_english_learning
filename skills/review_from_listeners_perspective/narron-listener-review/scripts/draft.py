@@ -5,7 +5,7 @@
 """Keep the reviewed script and a trial copy of its fixes beside the review.
 
 start <episode.txt>   save base.txt (what was heard) and draft.txt (to edit) in
-                      evaluations/{ID}/draft/, then print the numbered script and
+                      episodes/scenario/{ID}/reviews/draft/, then print the numbered script and
                       every line that says a number, a time or a day.
 show <episode.txt>    print the numbered draft.
 diff <episode.txt>    print every line that differs between base and draft.
@@ -25,9 +25,8 @@ from pathlib import Path
 
 # narron_paths is found from the repo root, so this works from every skill copy.
 for _folder in Path(__file__).resolve().parents:
-    for _space in ("working_space", "working-space"):
-        if (_folder / _space / "tools" / "narron_paths.py").is_file():
-            sys.path.insert(0, str(_folder / _space / "tools"))
+    if (_folder / "working-space" / "tools" / "narron_paths.py").is_file():
+        sys.path.insert(0, str(_folder / "working-space" / "tools"))
 import narron_paths as P  # noqa: E402
 
 EPISODE_ID = re.compile(r"(?:NS|[A-C][12])-\d{2,}")

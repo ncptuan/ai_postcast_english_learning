@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Bài này chia sẻ video lesson ngang trên YouTube. Chưa có `youtube/A1-05-lesson/link.md` nên khối dán chưa có URL. Có link rồi thì thêm đúng URL đó thành một dòng riêng.
+Dán vào ô Tạo bài viết. Bài này chia sẻ video lesson ngang trên YouTube. Chưa có `publish/media/A1-05/lesson/youtube/link.md` nên khối dán chưa có URL. Có link rồi thì thêm đúng URL đó thành một dòng riêng.
 
 ```text
 In, on, at: which one do you say?

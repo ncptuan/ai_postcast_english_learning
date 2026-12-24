@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A2-01-lesson/A2-01-lesson.vertical.mp4`. Ảnh bìa: `youtube/A2-01-lesson/short.jpg`.
+Video: `episodes/scenario/A2-01/video/A2-01-lesson/A2-01-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A2-01/lesson/youtube/short.jpg`.
 
 ```text
 Present continuous for plans: I'm meeting.

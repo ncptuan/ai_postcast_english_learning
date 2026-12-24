@@ -1,5 +1,5 @@
 // Four-view sheet for one person in a lesson.
-//   node animation/common/render_sheet.mjs animation/A1-01 Emilia
+//   node tools/render/podcast/render_sheet.mjs episodes/scenario/A1-01/video/A1-01 Emilia
 import { readFileSync, writeFileSync } from 'fs';
 import path from 'path';
 import { pathToFileURL } from 'url';

@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A1-10-lesson/A1-10-lesson.vertical.mp4`. Ảnh bìa: `youtube/A1-10-lesson/short.jpg`.
+Video: `episodes/scenario/A1-10/video/A1-10-lesson/A1-10-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A1-10/lesson/youtube/short.jpg`.
 
 ```text
 Am, is, are going to.

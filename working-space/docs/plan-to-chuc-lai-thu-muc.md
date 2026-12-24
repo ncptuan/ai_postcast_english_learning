@@ -1,6 +1,6 @@
 # Kế hoạch tổ chức lại thư mục
 
-Ngày lập: 2026-12-24. Trạng thái: **xong giai đoạn 1–3** (nhánh `chore/restructure`).
+Ngày lập: 2026-12-24. Trạng thái: **xong giai đoạn 1–5, đang chờ giai đoạn 6** (chưa merge vào `main`) (nhánh `chore/restructure`).
 Mẫu tham chiếu: `/Users/tuanngo/Documents/Work/github/ai-historical-video/working-space`.
 
 Mục tiêu: thư mục gọn theo mẫu, không mất file, không làm hỏng skill và render.
@@ -142,28 +142,28 @@ Mốc test ngày 2026-12-24 (chạy theo từng thư mục, `python3 -m pytest`)
 
 ### Giai đoạn 4: Chuyển thật
 
-- [ ] Trước tiên: viết luật ignore cho vị trí mới (`.env`, `voices.json`, audio, `out/`, `node_modules`, `.tools`).
-- [ ] Đếm file và dung lượng trước khi chuyển.
-- [ ] Chạy script cho `tools/`, commit. Rồi chạy cho dữ liệu, commit.
-- [ ] Đếm lại. `git status` không được hiện `.env`, `voices.json`, audio.
-- [ ] Commit riêng phần di chuyển, không trộn sửa nội dung, để git nhận ra rename.
+- [x] Trước tiên: viết luật ignore cho vị trí mới (`.env`, `voices.json`, audio, `out/`, `node_modules`, `.tools`).
+- [x] Đếm file và dung lượng trước khi chuyển.
+- [x] Chạy script cho `tools/`, commit. Rồi chạy cho dữ liệu, commit.
+- [x] Đếm lại. `git status` không được hiện `.env`, `voices.json`, audio.
+- [x] Commit riêng phần di chuyển, không trộn sửa nội dung, để git nhận ra rename.
 
 ### Giai đoạn 5: Sửa đường dẫn trong chữ
 
-- [ ] Skill: sửa trong `skills/<nhóm>/<tên>/` rồi copy sang `.claude/skills/` và `.agents/skills/`.
-- [ ] Fixture trong test của skill, `test_pair_status.py`.
-- [ ] `AGENTS.md`, `skills/readme.md`, các readme trong tools.
-- [ ] Ba file `_bmad-output/specs/*/SPEC.md` (gồm cả link `sources` ở đầu file).
-- [ ] `planning.md` của các course nếu có link file.
-- [ ] **Không sửa** tài liệu lịch sử (tracking, review cũ, `_bmad-output/planning-artifacts`, `.memlog.md`). Ghi một dòng trong `docs/` rằng đường dẫn cũ theo cấu trúc trước ngày chuyển.
+- [x] Skill: sửa trong `skills/<nhóm>/<tên>/` rồi copy sang `.claude/skills/` và `.agents/skills/`.
+- [x] Fixture trong test của skill, `test_pair_status.py`.
+- [x] `AGENTS.md`, `skills/readme.md`, các readme trong tools.
+- [x] Ba file `_bmad-output/specs/*/SPEC.md` (gồm cả link `sources` ở đầu file).
+- [x] `planning.md` của các course nếu có link file.
+- [x] **Không sửa** tài liệu lịch sử (tracking, review cũ, `_bmad-output/planning-artifacts`, `.memlog.md`). Ghi một dòng trong `docs/` rằng đường dẫn cũ theo cấu trúc trước ngày chuyển.
 
 **Xong khi:** `git grep -nE 'working_space|lesson_plan|chanel_management'` chỉ còn ra tài liệu lịch sử.
 
 ### Giai đoạn 6: Kiểm tra
 
-- [ ] Mọi test đạt (số lượng như mốc).
-- [ ] `pair_status --all` giống mốc từng dòng.
-- [ ] `stills` và thumbnail giống mốc.
+- [x] Mọi test đạt (số lượng như mốc).
+- [x] `pair_status --all` giống mốc từng dòng.
+- [x] `stills` và thumbnail giống mốc.
 - [ ] Render audio một file lesson bằng Voicebox (miễn phí), align lại, render `clip` ngắn.
 - [ ] Chạy thử các skill trên một ID bằng Sonnet 5.6 medium: đặc tả, viết tập, review, video, thumbnail. Trên nhánh riêng, không giữ kết quả.
 - [ ] Mở một phiên Claude mới để chắc skill nạp đúng.
@@ -188,3 +188,7 @@ Xoá media khỏi lịch sử git (`git filter-repo`) phải viết lại lịch
 | 2026-12-24 | 1 | Ignore rác; bỏ theo dõi pyc; Q5 (gộp `views_golden`, `faces_png`, `sheets_png` vào V1.1 rồi xoá 2 bản kia); Q6 (`pydeps` sang `animation/common/`); đồng bộ `.memlog.md`. Đưa đoạn riêng của `how-to-judge.md` bản `.agents` vào `skills/` và `.claude/`; Q4 (ignore và bỏ theo dõi media) | `pair_status --all` giống mốc; test `common`, `dialogue`, `lesson`, `narron-video` (chạy từ gốc) đạt |
 | 2026-12-24 | 2 | `working_space/tools/narron_paths.py` và `.mjs`; `pair_status`, `render_dialogue`, `chalk/render`, `chalk/thumb` và 5 script skill dùng module. Giai đoạn 3 còn phải đổi: module, `lesson.json`, import `*.mjs`, fixture test | Test đạt; `pair_status --all` giống mốc; stills, thumbnail giống mốc; script cũ và mới ra cùng kết quả |
 | 2026-12-24 | 3 | `_migration/restructure.py` (`--apply`, `--reverse`) và `code.patch`. Khác plan: đổi tên file rồi `git add` thay cho `git mv`; self-review vào `reviews/self-review/` (tránh trùng tên); `align_*` và `.tools` sang `tools/align/`; bỏ test "hai lesson cùng ID"; lúc apply xoá `__pycache__`, `.pytest_cache`, `.DS_Store` (reverse không trả lại) | Bản copy: 6843 file chuyển, tracked và ignored khớp; test đạt; `pair_status --all`, stills, thumbnail giống mốc; Voicebox và align chạy được; reverse khớp từng byte. **Chưa:** chạy thử skill, phiên Claude mới |
+| 2026-12-24 | 4 | Chạy `restructure.py --apply` trên repo thật; commit riêng phần chuyển (`edce03f`) và phần code (`5467461`). Khác plan: chuyển một lần cho cả `tools/` và dữ liệu. Bản chụp trước khi chuyển: `../ai_postcast_english_learning.before-move-2026-12-24` | 8359 file → 6844 (bỏ 1515 file cache, thêm `tools/align/.gitignore`); `.env`, `voices.json`, audio vẫn được ignore |
+| 2026-12-24 | 5 | Sửa đường dẫn trong skill (3 bản), `AGENTS.md`, hai SPEC, readme, rules, comment code, link trong `lesson.md`/`pair.md`, ghi chú đăng bài. Đồng bộ thêm `narron-naturalness` (giai đoạn 1 bỏ sót). Stamp của NS được cập nhật vì `spec.md` chỉ đổi đường dẫn | Test đạt; `pair_status --all`, stills, thumbnail lesson giống mốc; không link tương đối nào gãy trong tài liệu đang dùng |
+
+Đường dẫn trong tài liệu lịch sử (`docs/tracking/`, review cũ, `_bmad-output/planning-artifacts`, `.memlog.md`) theo cấu trúc trước ngày 2026-12-24. Bảng chuyển ở mục 2 và `_migration/restructure.py` cho biết file cũ giờ ở đâu.

@@ -1,6 +1,6 @@
 # A1-12 — File cặp
 
-Đặc tả: [A1-12.md](../../../lesson_plan/beginning_to_c2/A1-12.md). Podcast đã có, chỉ đọc: [A1-12.txt](../../../dialogue/episodes/A1-12.txt). Lesson: [lesson.md](lesson.md).
+Đặc tả: [spec.md](spec.md). Podcast đã có, chỉ đọc: [A1-12.txt](script/A1-12.txt). Lesson: [lesson.md](lesson.md).
 
 ## Ý chính
 

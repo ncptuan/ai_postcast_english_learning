@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A1-09-lesson/A1-09-lesson.vertical.mp4`. Ảnh bìa: `youtube/A1-09-lesson/short.jpg`.
+Video: `episodes/scenario/A1-09/video/A1-09-lesson/A1-09-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A1-09/lesson/youtube/short.jpg`.
 
 ```text
 Go, went, didn't go.

@@ -2,7 +2,7 @@
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại và trong `voices.json`: **Callum**. Key chưa có trong `working_space/dialogue/voices.json`. Thêm `Callum` cạnh `Narron`.
+Speaker key trong thoại và trong `voices.json`: **Callum**. Key chưa có trong `working-space/tools/voice/voices.json`. Thêm `Callum` cạnh `Narron`.
 
 | Mục | Giá trị |
 | --- | --- |

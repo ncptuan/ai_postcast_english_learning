@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A2-01-lesson/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A2-01/lesson/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Present continuous for plans: I'm meeting.

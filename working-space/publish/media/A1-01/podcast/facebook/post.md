@@ -13,4 +13,4 @@ https://youtu.be/Lch1a4w6OsY
 #Narron #OneClearLine
 ```
 
-Câu đầu là việc tập dạy: giới thiệu bản thân bằng tiếng Anh. Câu sau là nước Pháp, giọng Pháp, và chuyện ô country ghi Lyon. Link lấy từ youtube/A1-01/link.md.
+Câu đầu là việc tập dạy: giới thiệu bản thân bằng tiếng Anh. Câu sau là nước Pháp, giọng Pháp, và chuyện ô country ghi Lyon. Link lấy từ publish/media/A1-01/podcast/youtube/link.md.

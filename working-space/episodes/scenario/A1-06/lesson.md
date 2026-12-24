@@ -1,6 +1,6 @@
 # A1-06 — Lesson: I'd like, how much, how many
 
-Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-06-lesson.txt](../../../dialogue/episodes/A1-06-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-06-lesson.txt](script/A1-06-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 

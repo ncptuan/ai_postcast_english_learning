@@ -298,7 +298,7 @@ def main(argv=None):
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--only", choices=SIDES, help="plan: the user asked for one side")
     parser.add_argument("--redo", choices=SIDES, action="append", default=[], help="plan: the user asked to redo a side")
-    parser.add_argument("--root", type=Path, default=P.WORKSPACE, help="the working_space folder")
+    parser.add_argument("--root", type=Path, default=P.WORKSPACE, help="the working-space folder")
     opts = parser.parse_args(argv)
     try:
         if opts.args[:1] == ["record"]:

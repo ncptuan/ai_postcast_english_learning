@@ -1,8 +1,8 @@
 // Draw a lesson's chalkboard.
-//   node animation/chalk/render.mjs animation/A1-05-lesson stills vertical 4,12.5,30
-//   node animation/chalk/render.mjs animation/A1-05-lesson clip vertical 34.9 56.2
-//   node animation/chalk/render.mjs animation/A1-05-lesson full vertical|landscape
-//   node animation/chalk/render.mjs animation/A1-05-lesson srt
+//   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson stills vertical 4,12.5,30
+//   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson clip vertical 34.9 56.2
+//   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson full vertical|landscape
+//   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson srt
 // The lesson folder holds board.json and words.json. Output goes to <lesson folder>/out/.
 import { spawn, execFileSync } from 'child_process';
 import { once } from 'events';

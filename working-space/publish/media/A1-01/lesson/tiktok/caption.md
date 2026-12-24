@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A1-01-lesson/A1-01-lesson.vertical.mp4`. Ảnh bìa: `youtube/A1-01-lesson/short.jpg`.
+Video: `episodes/scenario/A1-01/video/A1-01-lesson/A1-01-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A1-01/lesson/youtube/short.jpg`.
 
 ```text
 Am, is, are: questions and negatives.

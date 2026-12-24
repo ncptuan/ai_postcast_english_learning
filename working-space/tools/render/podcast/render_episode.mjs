@@ -1,5 +1,5 @@
 // Shared episode renderer. A lesson folder only supplies lesson.json and the guest.
-//   node animation/common/render_episode.mjs animation/A1-01 [both|landscape|portrait]
+//   node tools/render/podcast/render_episode.mjs episodes/scenario/A1-01/video/A1-01 [both|landscape|portrait]
 // Default is both: 1920x1080 for YouTube, and 1080x1920 cutting to the speaker.
 import { mkdirSync, readFileSync, writeFileSync } from 'fs';
 import path from 'path';

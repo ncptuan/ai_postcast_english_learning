@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A1-07-lesson/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A1-07/lesson/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Can, can't, could, couldn't.

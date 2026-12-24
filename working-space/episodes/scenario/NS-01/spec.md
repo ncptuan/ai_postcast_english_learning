@@ -6,7 +6,7 @@ Giọng: thoải mái
 
 Trục: **một đoạn mà người học nghe theo được, theo nghĩa đã hiểu nội dung, rồi mới nhại.** Cùng lần đó chỉ có thứ tự của bài ngày 15/8/2025: nghe và ghi, đối chiếu script để hiểu, rồi mới nhại. Bài đó là lời một người. Phiếu này không có ô chủ đề từ, nên tập không khóa từ mới.
 
-Hàng nằm ở `working_space/courses/english-listening-speaking-practice/planning.md`. Bài note.com và hộ chiếu ngôn ngữ đã mở lại ngày 2026-11-18. Nghị quyết [3] không mở lại được. Chỗ trang không in, trang không mở lại được, hoặc hai lớp chữ không khớp, file ghi là việc còn mở, không điền bằng trí nhớ.
+Hàng nằm ở `working-space/channel_planning/courses/english-listening-speaking-practice/planning.md`. Bài note.com và hộ chiếu ngôn ngữ đã mở lại ngày 2026-11-18. Nghị quyết [3] không mở lại được. Chỗ trang không in, trang không mở lại được, hoặc hai lớp chữ không khớp, file ghi là việc còn mở, không điền bằng trí nhớ.
 
 ## Không khóa từ
 
@@ -133,9 +133,9 @@ What's your name? trong bài này là ví dụ nối âm [1]. Poster Core Invent
 
 [4] Council of Europe. European Language Portfolio, Language Passport, Self-assessment grid, © 2011. Ô Understanding bậc A2 dán câu nghe rồi câu đọc trong cùng một ô. Ô Writing bậc A2 không có cụm «relating to matters in areas of immediate needs». Đọc 2026-11-18. https://rm.coe.int/CoERMPublicCommonSearchServices/DisplayDCTMContent?documentId=090000168045967e
 
-[5] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-01 đến NS-09. Đọc 2026-11-18. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/planning.md`
+[5] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-01 đến NS-09. Đọc 2026-11-18. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/planning.md`
 
-[6] Curriculum của cùng phiếu. Đọc 2026-11-18. File này cho biết phiếu không thêm danh sách từ, bậc A2 là mốc shadowing, và điểm tự khai không thành đích. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/curriculum.md`
+[6] Curriculum của cùng phiếu. Đọc 2026-11-18. File này cho biết phiếu không thêm danh sách từ, bậc A2 là mốc shadowing, và điểm tự khai không thành đích. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/curriculum.md`
 
 [7] Council of Europe. Structured overview of all CEFR scales, mục 1.2 Self-assessment grid. Nghe A2 in «local geography». Tương tác viết A2 in «immediate need», số ít. Sản sinh viết là ô riêng. Năm không in trên trang. Đọc 2026-11-18. https://rm.coe.int/168045b15e
 

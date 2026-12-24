@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/NS-05/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/NS-05/podcast/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 The fern on Asha's sink.

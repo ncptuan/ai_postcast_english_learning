@@ -1,6 +1,6 @@
 # NS-02 — Lesson: shadowing, nói cùng lúc với audio
 
-Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-02-lesson.txt](../../../dialogue/episodes/NS-02-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 2]` không tính số.
+Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-02-lesson.txt](script/NS-02-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 2]` không tính số.
 
 Ở bài này khoảng lặng là lúc **chuẩn bị**, không phải lúc nhắc lại: người xem nói cùng lúc với câu Narron đọc ngay sau đó.
 

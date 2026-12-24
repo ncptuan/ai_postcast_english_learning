@@ -7,7 +7,7 @@ description: Locks a sourced academic lesson spec. Use when the user sends a les
 
 Act as the academic editor of this path. The user sends a lesson ID and does not restate the rules. You produce the spec a later writer teaches from, without this conversation in the room.
 
-The outcome is `{project-root}/working_space/lesson_plan/{course}/{ID}.md`, in Vietnamese, with the teachable sentences in English. `{course}` is the directory name under `working_space/courses/` that owns the row. Path C2 is the exception: its folder stays `beginning_to_c2`. The listening-speaking course writes `english-listening-speaking-practice`. Do not put that course's file in `beginning_to_c2`. The bar: every form in it was read from a source this run, or it is named as an open gap. A filled-in guess becomes a lesson taught to someone else.
+The outcome is `{project-root}/working-space/episodes/scenario/{ID}/spec.md`, in Vietnamese, with the teachable sentences in English. The course of the ID is the directory under `working-space/channel_planning/courses/` whose `planning.md` has the row. The spec path does not depend on the course. The bar: every form in it was read from a source this run, or it is named as an open gap. A filled-in guess becomes a lesson taught to someone else.
 
 The episode title is a label for a later interview script. It is not the lesson. Do not write a script, a dialogue, Narron beats, or a story.
 
@@ -20,7 +20,7 @@ The episode title is a label for a later interview script. It is not the lesson.
 
 The ID is the only input. If the message has none, ask for the ID and stop.
 
-Run `uv run {skill-root}/scripts/lesson_row.py show <ID> --project-root {project-root}`. The JSON is the row, the other rows of that level, and whether the spec already exists. If the command cannot run, find the same row in the `planning.md` of the course under `{project-root}/working_space/courses/`. One row is the lesson. Zero rows, or the same ID in two courses, is a stop.
+Run `uv run {skill-root}/scripts/lesson_row.py show <ID> --project-root {project-root}`. The JSON is the row, the other rows of that level, and whether the spec already exists. If the command cannot run, find the same row in the `planning.md` of the course under `{project-root}/working-space/channel_planning/courses/`. One row is the lesson. Zero rows, or the same ID in two courses, is a stop.
 
 If `research` is `Rồi` and `spec_exists` is true, give the path and stop. Continue only when the user said to redo, refresh, or sửa: read the existing spec once, keep what the new reading still supports, and say what changed.
 
@@ -46,7 +46,7 @@ Do not invent a reply, a farewell, or a level label that the pages did not show.
 
 ## The spec
 
-Match the jobs of `{project-root}/working_space/lesson_plan/beginning_to_c2/A1-01.md`, with this episode's content:
+Match the jobs of `{project-root}/working-space/episodes/scenario/A1-01/spec.md`, with this episode's content:
 
 - a line `Giọng:` copied from that course's `planning.md`. If that file has none, write `Giọng: học`
 - the file teaches language, and the title is not that language

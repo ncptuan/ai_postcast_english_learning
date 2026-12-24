@@ -1,6 +1,6 @@
 # A1-01 — Kịch bản
 
-Lời thu: `working_space/dialogue/episodes/A1-01.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
+Lời thu: `working-space/episodes/scenario/A1-01/script/A1-01.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
 
 ## Hàng
 

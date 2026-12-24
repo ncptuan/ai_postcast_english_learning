@@ -1,10 +1,10 @@
 # Writing the lesson side
 
-The contract is `{project-root}/_bmad-output/specs/spec-lesson-video/SPEC.md`. Read it first. If this file and that spec disagree, the spec wins. The finished example is A1-05: `working_space/lesson/beginning_to_c2/A1-05/pair.md` and `lesson.md`. Copy their shape, not their sentences.
+The contract is `{project-root}/_bmad-output/specs/spec-lesson-video/SPEC.md`. Read it first. If this file and that spec disagree, the spec wins. The finished example is A1-05: `working-space/episodes/scenario/A1-05/pair.md` and `lesson.md`. Copy their shape, not their sentences.
 
-Paths below are under `{project-root}/working_space/`.
+Paths below are under `{project-root}/working-space/`.
 
-## 1. Pair file: `lesson/{course}/{ID}/pair.md`
+## 1. Pair file: `episodes/scenario/{ID}/pair.md`
 
 Write it before either script. It has these headings, as in the A1-05 file:
 
@@ -25,9 +25,9 @@ Order in one run: pair file, podcast, lesson, link check.
 
 ## 2. Lesson script
 
-Write `lesson/{course}/{ID}/lesson.md`: a table `| # | Lời Narron | Bảng |`, numbered from 1 through the whole file, in the parts below. The Bảng cell says what the board does: viết, vẽ, gạch, lau, để trống.
+Write `episodes/scenario/{ID}/lesson.md`: a table `| # | Lời Narron | Bảng |`, numbered from 1 through the whole file, in the parts below. The Bảng cell says what the board does: viết, vẽ, gạch, lau, để trống.
 
-Then write `dialogue/episodes/{ID}-lesson.txt` from the Lời column: one `Narron: [tag] words` line per row, same words, same order, with delivery tags as in `A1-05-lesson.txt`. A `[pause 3]` line goes right after each question and before its answer.
+Then write `episodes/scenario/{ID}/script/{ID}-lesson.txt` from the Lời column: one `Narron: [tag] words` line per row, same words, same order, with delivery tags as in `A1-05-lesson.txt`. A `[pause 3]` line goes right after each question and before its answer.
 
 Rules:
 
@@ -50,11 +50,11 @@ Grammar lesson (A1 to C2):
 
 NS lesson (a way of practising, not grammar): (1) where learners go wrong, (2) the method in two or three steps, on the board, (3) Narron models one short sentence, (4) the viewer does it twice **the way that NS lesson file describes**, (5) one thing to listen for. A method done after the speaker (repeat after a pause) puts the `[pause …]` after the model sentence. A method done at the same time as the speaker (shadowing) puts the `[pause …]` before it, to get ready, and the viewer speaks together with the next turn. Say clearly which one. An NS title opens with the practice words a learner types, such as "Shadowing English". Keep the strength of claim the NS lesson file has; one learner's report is not a general rule. Coaching and linking lines are allowed, but add no claim the file does not support. Tell Narron if the frame does not fit the method.
 
-The figures the board can already draw are in `animation/chalk/page/figures.js`. Use those first. They are shared: a new one is added, an existing one is not changed. Name any new figure the script needs when you report.
+The figures the board can already draw are in `tools/render/chalk/page/figures.js`. Use those first. They are shared: a new one is added, an existing one is not changed. Name any new figure the script needs when you report.
 
 ## 3. Check against the lesson file, item by item
 
-Write `docs/lesson-{ID}-tracking.md` (model: `docs/lesson-A1-05-tracking.md`). Go through the lesson file one item at a time, not from memory, and fill two tables:
+Write `docs/tracking/lesson-{ID}-tracking.md` (model: `docs/tracking/lesson-A1-05-tracking.md`). Go through the lesson file one item at a time, not from memory, and fill two tables:
 
 - missing or wrong: what the file says, what the script lacked, the fix;
 - left out on purpose: the item and why.
@@ -63,4 +63,4 @@ Also record the files read, the steps taken, the word count, what was not checke
 
 ## 4. Gate
 
-Run `python3 working_space/lesson/pair_status.py {ID}`. Run it whichever side you wrote. Continue only when it says `liên kết đạt`; with only one script written it cannot check the link, so say that. Each problem it lists is fixed in the side you wrote in this run. A problem in a side that already existed goes to Narron with a proposed fix; do not edit that side. Then stop for Narron to approve the script.
+Run `python3 working-space/tools/status/pair_status.py {ID}`. Run it whichever side you wrote. Continue only when it says `liên kết đạt`; with only one script written it cannot check the link, so say that. Each problem it lists is fixed in the side you wrote in this run. A problem in a side that already existed goes to Narron with a proposed fix; do not edit that side. Then stop for Narron to approve the script.

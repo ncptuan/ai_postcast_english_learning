@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/NS-06-lesson/NS-06-lesson.vertical.mp4`. Ảnh bìa: `youtube/NS-06-lesson/short.jpg`.
+Video: `episodes/scenario/NS-06/video/NS-06-lesson/NS-06-lesson.vertical.mp4`. Ảnh bìa: `publish/media/NS-06/lesson/youtube/short.jpg`.
 
 ```text
 Shadowing English: does it help you speak?

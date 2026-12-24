@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/NS-03-lesson/NS-03-lesson.vertical.mp4`. Ảnh bìa: `youtube/NS-03-lesson/short.jpg`.
+Video: `episodes/scenario/NS-03/video/NS-03-lesson/NS-03-lesson.vertical.mp4`. Ảnh bìa: `publish/media/NS-03/lesson/youtube/short.jpg`.
 
 ```text
 English repeating practice: after the speaker stops.

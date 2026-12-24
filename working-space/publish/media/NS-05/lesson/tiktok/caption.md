@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/NS-05-lesson/NS-05-lesson.vertical.mp4`. Ảnh bìa: `youtube/NS-05-lesson/short.jpg`.
+Video: `episodes/scenario/NS-05/video/NS-05-lesson/NS-05-lesson.vertical.mp4`. Ảnh bìa: `publish/media/NS-05/lesson/youtube/short.jpg`.
 
 ```text
 Shadowing English: what did studies measure?

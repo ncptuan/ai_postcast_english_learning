@@ -1,6 +1,6 @@
 # A1-06 — Kịch bản
 
-Lời thu: `working_space/dialogue/episodes/A1-06.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
+Lời thu: `working-space/episodes/scenario/A1-06/script/A1-06.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
 
 Khách mới. Không dùng quán cà phê của Emilia, bếp của Mateo, bàn cửa sổ của Yara, túi của Saskia, hay đường đi của Linnea.
 

@@ -1,6 +1,6 @@
 # NS-06 — File cặp
 
-Đặc tả: [NS-06.md](../../../lesson_plan/english-listening-speaking-practice/NS-06.md). Podcast đã có, chỉ đọc: [NS-06.txt](../../../dialogue/episodes/NS-06.txt). Lesson: [lesson.md](lesson.md).
+Đặc tả: [spec.md](spec.md). Podcast đã có, chỉ đọc: [NS-06.txt](script/NS-06.txt). Lesson: [lesson.md](lesson.md).
 
 ## Ý chính
 

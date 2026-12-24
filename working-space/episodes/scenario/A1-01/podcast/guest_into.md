@@ -2,7 +2,7 @@
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại: **Emilia**. Thêm key này cạnh `Narron` trong `working_space/dialogue/voices.json`. Chưa có trong file đó.
+Speaker key trong thoại: **Emilia**. Thêm key này cạnh `Narron` trong `working-space/tools/voice/voices.json`. Chưa có trong file đó.
 
 | Mục | Giá trị |
 | --- | --- |

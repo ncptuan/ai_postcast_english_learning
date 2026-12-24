@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/NS-06/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/NS-06/podcast/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Ren has forty-five seconds.

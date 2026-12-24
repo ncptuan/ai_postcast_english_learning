@@ -5,7 +5,7 @@
 """Resolve a self-review file to its Narron episode.
 
 The episode id is the name of the folder that contains the review, for both
-evaluations/{ID}/self-review.md and evaluations/self-review/{ID}/self-review.md.
+episodes/scenario/{ID}/reviews/self-review.md and .../reviews/self-review/self-review.md.
 Stdout is one JSON object. Diagnostics go to stderr.
 Exit 0 when the spoken episode exists, 1 when the id or episode does not, 2 on usage errors.
 """
@@ -20,9 +20,8 @@ from pathlib import Path
 
 # narron_paths is found from the repo root, so this works from every skill copy.
 for _folder in Path(__file__).resolve().parents:
-    for _space in ("working_space", "working-space"):
-        if (_folder / _space / "tools" / "narron_paths.py").is_file():
-            sys.path.insert(0, str(_folder / _space / "tools"))
+    if (_folder / "working-space" / "tools" / "narron_paths.py").is_file():
+        sys.path.insert(0, str(_folder / "working-space" / "tools"))
 import narron_paths as P  # noqa: E402
 
 EPISODE_ID = re.compile(r"^(?:NS|[A-C][12])-\d{2,}$")

@@ -1,6 +1,6 @@
 # NS-04 — File cặp
 
-Đặc tả: [NS-04.md](../../../lesson_plan/english-listening-speaking-practice/NS-04.md). Podcast đã có, chỉ đọc: [NS-04.txt](../../../dialogue/episodes/NS-04.txt). Lesson: [lesson.md](lesson.md).
+Đặc tả: [spec.md](spec.md). Podcast đã có, chỉ đọc: [NS-04.txt](script/NS-04.txt). Lesson: [lesson.md](lesson.md).
 
 ## Ý chính
 

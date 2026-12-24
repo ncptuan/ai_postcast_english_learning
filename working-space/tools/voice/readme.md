@@ -1,6 +1,6 @@
 # Tạo audio cho một tập
 
-Có hai cách. Cả hai đọc `episodes/{ID}.txt` và ghi ra `out/{ID}.mp3`, nên bước làm video không đổi.
+Có hai cách. Cả hai đọc `episodes/scenario/{ID}/script/{ID}.txt` và ghi ra `episodes/scenario/{ID}/audio/{ID}.mp3`, nên bước làm video không đổi.
 
 | Cách | Chi phí | Giọng gán ở |
 |---|---|---|
@@ -13,26 +13,26 @@ Các lệnh ở mục A chạy từ **gốc repo**.
 
 ### Cài một lần
 
-1. Cài Voicebox theo `working_space/docs/voicebox-huong-dan.md`, mục 5.
+1. Cài Voicebox theo `working-space/docs/voicebox-huong-dan.md`, mục 5.
 2. Cài ffmpeg: `brew install ffmpeg`.
 3. Trong app, tải hai model **Kokoro** và **Chatterbox Turbo**. Tải lần lượt, xong model này mới tải model kia.
-4. Bấm **Import Voice**, chọn `working_space/dialogue/profile-narron.voicebox.zip`. Giọng phải có tên đúng là `Narron`. Máy đã có giọng này thì bỏ qua.
+4. Bấm **Import Voice**, chọn `working-space/tools/voice/profile-narron.voicebox.zip`. Giọng phải có tên đúng là `Narron`. Máy đã có giọng này thì bỏ qua.
 
 ### Chạy thử
 
 Mở app Voicebox, rồi chạy:
 
 ```bash
-python3 working_space/dialogue/render_dialogue.py working_space/dialogue/episodes/episode.example.txt \
-  --engine voicebox --out working_space/dialogue/out/voicebox-test/example.mp3
+python3 working-space/tools/voice/render_dialogue.py working-space/tools/voice/episode.example.txt \
+  --engine voicebox --out working-space/tools/voice/out/voicebox-test/example.mp3
 
-afplay working_space/dialogue/out/voicebox-test/example.mp3
+afplay working-space/tools/voice/out/voicebox-test/example.mp3
 ```
 
 ### Chạy một tập
 
 ```bash
-python3 working_space/dialogue/render_dialogue.py working_space/dialogue/episodes/{ID}.txt --engine voicebox
+python3 working-space/tools/voice/render_dialogue.py working-space/episodes/scenario/{ID}/script/{ID}.txt --engine voicebox
 ```
 
 Thay `{ID}` bằng mã tập, ví dụ `A2-02`. Nhớ có `--engine voicebox`, nếu không script sẽ gọi ElevenLabs và tính phí.
@@ -56,7 +56,7 @@ Một dòng riêng `[pause 3]` chèn 3 giây lặng sau lượt ngay trên nó. 
 
 ### Sửa một câu
 
-Chạy lại chỉ sinh những câu đã đổi lời hoặc đổi giọng, các câu khác lấy từ `out/{ID}-voicebox-parts/`. Muốn đọc lại một câu mà không đổi lời, xoá file của câu đó trong thư mục này rồi chạy lại kèm `--force`.
+Chạy lại chỉ sinh những câu đã đổi lời hoặc đổi giọng, các câu khác lấy từ `audio/{ID}-voicebox-parts/` trong thư mục của tập. Muốn đọc lại một câu mà không đổi lời, xoá file của câu đó trong thư mục này rồi chạy lại kèm `--force`.
 
 ### Khi bị lỗi
 
@@ -79,7 +79,7 @@ Vào Voices trên sidebar. Mở Roger và Jack John. Voice ID nằm trong U
 
 3. Điền vào hai file
 Trong terminal:
-cd /Users/tuanngo/Documents/Work/github/ai_postcast_english_learning/working_space/dialogue
+cd /Users/tuanngo/Documents/Work/github/ai_postcast_english_learning/working-space/tools/voice
 cp .env.example .env
 cp voices.example.json voices.json
 Sửa .env:
@@ -92,11 +92,11 @@ Sửa voices.json:
 Tên Narron và Kelvin phải trùng với tên ở đầu mỗi dòng trong kịch bản.
 
 4. Chạy thử
-python3 render_dialogue.py episodes/episode.example.txt
+python3 render_dialogue.py episode.example.txt
 
-File ra tại working_space/dialogue/out/episode.example.mp3. Mở file đó và nghe. Bốn câu mẫu này là một request, nên chưa cần ffmpeg.
+File ra tại working-space/tools/voice/out/episode.example.mp3. Mở file đó và nghe. Bốn câu mẫu này là một request, nên chưa cần ffmpeg.
 Kịch bản riêng thì copy episode.example.txt thành file mới, viết thêm dòng Narron: / Kelvin:, rồi chạy:
-python3 render_dialogue.py episodes/ten-tap.txt
+python3 render_dialogue.py ten-tap.txt
 Tập dài bị cắt thành nhiều phần. Máy chưa có ffmpeg, nên ghép mp3 sẽ kém sạch. Cài một lần:
 brew install ffmpeg
 Sau đó chạy lại lệnh trên.

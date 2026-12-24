@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Bài này chia sẻ video lesson ngang trên YouTube. Chưa có `youtube/A1-01-lesson/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Bài này chia sẻ video lesson ngang trên YouTube. Chưa có `publish/media/A1-01/lesson/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Am, is, are: questions and negatives.

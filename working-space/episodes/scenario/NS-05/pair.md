@@ -1,6 +1,6 @@
 # NS-05 — File cặp
 
-Đặc tả: [NS-05.md](../../../lesson_plan/english-listening-speaking-practice/NS-05.md). Podcast đã có, chỉ đọc: [NS-05.txt](../../../dialogue/episodes/NS-05.txt). Lesson: [lesson.md](lesson.md).
+Đặc tả: [spec.md](spec.md). Podcast đã có, chỉ đọc: [NS-05.txt](script/NS-05.txt). Lesson: [lesson.md](lesson.md).
 
 ## Ý chính
 

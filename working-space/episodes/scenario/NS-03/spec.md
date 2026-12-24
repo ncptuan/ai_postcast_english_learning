@@ -204,9 +204,9 @@ Trong tập này không nói:
 
 [15] British Council và EAQUALS. *British Council – EAQUALS Core Inventory for General English.* ISBN 978-086355-653-1. Metadata PDF in ngày tạo 2010-11-03. Trang cuối in © British Council/EAQUALS 2010. Đọc 2026-12-06, bản PDF đã tải và rút chữ. Không có chuỗi shadow, after the speaker, 0.5, hay 1 second. Mục 2 và đoạn ánh xạ modal in hai câu mục đích đã dẫn. Kịch bản A1 in «Ask someone to repeat what they said more slowly» nguyên chữ. Trang kịch bản xuống dòng sau «what». Không có token «slowl». Kịch bản A2 in câu can-do đã dẫn, khác câu Europass. https://www.eaquals.org/wp-content/uploads/EAQUALS_British_Council_Core_Curriculum_April2011.pdf
 
-[16] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-03. Đọc 2026-12-06. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/planning.md`
+[16] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-03. Đọc 2026-12-06. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/planning.md`
 
-[17] Curriculum của cùng phiếu. Đọc 2026-12-06. File này cho biết phiếu không thêm danh sách từ, và giao cho tập này thread LingQ cùng bài note.com. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/curriculum.md`
+[17] Curriculum của cùng phiếu. Đọc 2026-12-06. File này cho biết phiếu không thêm danh sách từ, và giao cho tập này thread LingQ cùng bài note.com. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/curriculum.md`
 
 [18] British Council LearnEnglish. «Checking understanding», Speaking A1. Ana in «Listen to me and then repeat.» Hội thoại in «Could you repeat that more slowly, please?» Danh sách luyện in «Can you repeat that more slowly, please?» Đọc 2026-12-06. Không có only your voice, không có số giây. https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding
 

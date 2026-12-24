@@ -2,7 +2,7 @@
 
 Bộ này của video **lesson**. Bộ của podcast ở `../A1-05/`.
 
-File: `animation/A1-05-lesson/A1-05-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `A1-05-lesson.en.srt` (tiếng Anh, đủ cả bài).
+File: `episodes/scenario/A1-05/video/A1-05-lesson/A1-05-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `A1-05-lesson.en.srt` (tiếng Anh, đủ cả bài).
 
 ## Tiêu đề
 
@@ -80,7 +80,7 @@ Apple Podcast: https://podcasts.apple.com/us/podcast/narron-english-podcast/id68
 
 Chưa có link nên khối mô tả chưa có. Sau khi tải cả hai video ở chế độ riêng tư:
 
-1. Lưu link lesson vào `youtube/A1-05-lesson/link.md`, link podcast vào `youtube/A1-05/link.md`.
+1. Lưu link lesson vào `publish/media/A1-05/lesson/youtube/link.md`, link podcast vào `publish/media/A1-05/podcast/youtube/link.md`.
 2. Thêm vào mô tả lesson một dòng `Listen to the story: ` kèm link podcast, ngay sau đoạn "Then listen to the podcast".
 3. Thêm vào mô tả podcast một dòng `Watch the lesson: ` kèm link lesson.
 4. Chuyển cả hai sang công khai.

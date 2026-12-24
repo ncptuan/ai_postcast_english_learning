@@ -1,6 +1,6 @@
 # A1-10 — Lesson: be going to
 
-Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-10-lesson.txt](../../../dialogue/episodes/A1-10-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-10-lesson.txt](script/A1-10-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Cách đọc cột Bảng
 

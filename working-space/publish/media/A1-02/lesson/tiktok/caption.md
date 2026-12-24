@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A1-02-lesson/A1-02-lesson.vertical.mp4`. Ảnh bìa: `youtube/A1-02-lesson/short.jpg`.
+Video: `episodes/scenario/A1-02/video/A1-02-lesson/A1-02-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A1-02/lesson/youtube/short.jpg`.
 
 ```text
 Present simple: I play, she plays.

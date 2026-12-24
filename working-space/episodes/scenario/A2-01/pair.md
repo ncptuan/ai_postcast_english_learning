@@ -1,6 +1,6 @@
 # A2-01 — File cặp
 
-Đặc tả: [A2-01.md](../../../lesson_plan/beginning_to_c2/A2-01.md) (còn ghi "CHƯA XONG: thiếu nguồn"). Podcast đã có, chỉ đọc: [A2-01.txt](../../../dialogue/episodes/A2-01.txt). Lesson: [lesson.md](lesson.md).
+Đặc tả: [spec.md](spec.md) (còn ghi "CHƯA XONG: thiếu nguồn"). Podcast đã có, chỉ đọc: [A2-01.txt](script/A2-01.txt). Lesson: [lesson.md](lesson.md).
 
 ## Ý chính
 

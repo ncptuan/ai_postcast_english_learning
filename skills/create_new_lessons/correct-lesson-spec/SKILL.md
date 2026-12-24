@@ -63,4 +63,4 @@ When the review is finished and `research.md` exists, mark that lesson and no ot
 
 Run `uv run {skill-root}/scripts/mark_reviewed.py --spec <path> --project-root {project-root}`.
 
-The script writes `Reviewed` in cột `Đã tạo research chưa` of the one row whose ID cell equals the spec filename. The file's first heading must contain that same ID. If the filename is not an ID, the heading differs, or the ID is missing or repeated, the script writes nothing. Report its JSON. Do not repair a refusal by editing the table.
+The script writes `Reviewed` in cột `Đã tạo research chưa` of the one row whose ID cell equals the spec's ID, which is the name of the folder that holds `spec.md`. The file's first heading must contain that same ID. If the folder name is not an ID, the heading differs, or the ID is missing or repeated, the script writes nothing. Report its JSON. Do not repair a refusal by editing the table.

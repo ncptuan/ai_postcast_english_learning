@@ -2,7 +2,7 @@
 
 Bộ này của video **lesson**. Bộ của podcast ở `../NS-02/`.
 
-File: `animation/NS-02-lesson/NS-02-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `NS-02-lesson.en.srt`.
+File: `episodes/scenario/NS-02/video/NS-02-lesson/NS-02-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `NS-02-lesson.en.srt`.
 
 ## Tiêu đề
 

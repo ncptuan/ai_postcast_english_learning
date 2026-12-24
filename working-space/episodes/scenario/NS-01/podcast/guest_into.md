@@ -2,7 +2,7 @@
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại và trong `voices.json`: **Leila**. Key chưa có trong `working_space/dialogue/voices.json`. Thêm `Leila` cạnh `Narron`.
+Speaker key trong thoại và trong `voices.json`: **Leila**. Key chưa có trong `working-space/tools/voice/voices.json`. Thêm `Leila` cạnh `Narron`.
 
 | Mục | Giá trị |
 | --- | --- |

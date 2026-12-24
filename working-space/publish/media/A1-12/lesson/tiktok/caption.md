@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A1-12-lesson/A1-12-lesson.vertical.mp4`. Ảnh bìa: `youtube/A1-12-lesson/short.jpg`.
+Video: `episodes/scenario/A1-12/video/A1-12-lesson/A1-12-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A1-12/lesson/youtube/short.jpg`.
 
 ```text
 Taller, the tallest, very: compare people.

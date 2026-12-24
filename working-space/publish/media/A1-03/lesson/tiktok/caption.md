@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A1-03-lesson/A1-03-lesson.vertical.mp4`. Ảnh bìa: `youtube/A1-03-lesson/short.jpg`.
+Video: `episodes/scenario/A1-03/video/A1-03-lesson/A1-03-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A1-03/lesson/youtube/short.jpg`.
 
 ```text
 Present continuous: I'm studying, it's raining.
