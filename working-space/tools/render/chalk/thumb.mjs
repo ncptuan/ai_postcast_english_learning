@@ -37,11 +37,11 @@ await new Promise(r => server.listen(0, '127.0.0.1', r));
 const browser = await chromium.launch();
 for (const [name, width, height] of [['wide', 1920, 1080], ['short', 1080, 1920]]) {
   const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: 2 });
-  const errors = [];
-  page.on('pageerror', e => errors.push(e.message));
-  await page.addInitScript(d => { window.DATA = d; }, { ...data, side, ...(story && { line: story }) });
+  const failed = new Promise((_, reject) => page.on('pageerror', reject));   // stop at once, not after the timeout
+  failed.catch(() => {});
+  await page.addInitScript(d => { window.DATA = d; }, { ...data, side, ident, ...(story && { line: story }) });
   await page.goto(`http://127.0.0.1:${server.address().port}/page/thumb.html`);
-  await page.waitForFunction(() => window.READY === true, null, { timeout: 90000 }).catch(() => { throw new Error('page not ready: ' + errors.join(' | ')); });
+  await Promise.race([failed, page.waitForFunction(() => window.READY === true, null, { timeout: 90000 })]);
   const out = publishDir(ident, side, name === 'wide' ? 'long' : 'short');
   mkdirSync(out, { recursive: true });
   const file = path.join(out, `${name}.jpg`);

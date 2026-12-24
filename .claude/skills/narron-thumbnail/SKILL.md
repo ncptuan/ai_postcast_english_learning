@@ -34,7 +34,7 @@ Both sides of one ID are the same chalkboard, so a viewer sees at a glance that 
 
 - The words and figures come from `{project-root}/working-space/episodes/scenario/{ID}/video/{ID}-lesson/thumb.json`, one file for both sides. Its shape is in section 1 of `references/lesson.md`. If it exists, use it as it is. If it does not, write it, even when only the podcast is being made. The words are the lesson file's Trục, not words from the dialogue.
 - The podcast's `--story` is one English line, six words at most, that summarizes the whole `## Chuyện` section of the scenario. One incident from that section is not the summary.
-- No Narron figure, no channel name, no A1, A2, or B1, no episode number. The bottom-right of the wide picture stays empty for the duration clock.
+- Both pictures carry the ID, such as `A1-02`, top left on the wide one and above the tabs on the vertical one; `thumb.mjs` writes it from the folder name. No Narron figure, no channel name, and no other level or number. The bottom-right of the wide picture stays empty for the duration clock.
 - Upload pickers and profile grids crop the vertical cover to its middle 3:4, cutting 240 of its 1920 pixels of height (at 1080 wide) from the top and from the bottom. `thumb.mjs` keeps the tall layout inside that area and fails the render if anything falls outside; shorten the line or the words, do not loosen the check.
 
 From `{project-root}/working-space` (first time: `npm install` in `tools/render/chalk`):
