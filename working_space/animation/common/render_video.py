@@ -23,7 +23,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "demo" / "pydeps"))
+sys.path.insert(0, str(Path(__file__).resolve().parent / "pydeps"))
 from PIL import Image, ImageDraw, ImageFont
 
 # Output is Full HD. Cast x and the room are authored on a 1280x720 layout.

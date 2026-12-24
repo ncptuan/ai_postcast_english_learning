@@ -1,6 +1,6 @@
 # Kế hoạch tổ chức lại thư mục
 
-Ngày lập: 2026-12-24. Trạng thái: **chưa làm**.
+Ngày lập: 2026-12-24. Trạng thái: **đang làm giai đoạn 1** (nhánh `chore/restructure`).
 Mẫu tham chiếu: `/Users/tuanngo/Documents/Work/github/ai-historical-video/working-space`.
 
 Mục tiêu: thư mục gọn theo mẫu, không mất file, không làm hỏng skill và render.
@@ -102,9 +102,9 @@ Mỗi giai đoạn một commit (hoặc vài commit nhỏ). Chưa qua mục "Xon
 
 - [ ] Chốt Q1–Q6.
 - [ ] Commit hết việc đang dở (lúc lập plan còn khoảng 17 thay đổi chưa commit).
-- [ ] Sao lưu **nguyên thư mục** (gồm file bị ignore) ra ngoài repo.
-- [ ] Tạo nhánh `chore/restructure`. Ba nhánh `feature/a7-review`, `A8-review`, `A8-review-2`: merge hoặc bỏ.
-- [ ] Lưu mốc ra ngoài repo: kết quả test, `python3 working_space/lesson/pair_status.py --all`, ảnh `stills` của 1 podcast và 1 lesson, 1 thumbnail.
+- [x] Sao lưu **nguyên thư mục** (gồm file bị ignore) ra ngoài repo.
+- [x] Tạo nhánh `chore/restructure`. Ba nhánh `feature/a7-review`, `A8-review`, `A8-review-2`: merge hoặc bỏ.
+- [x] Lưu mốc ra ngoài repo: kết quả test, `python3 working_space/lesson/pair_status.py --all`, ảnh `stills` của 1 podcast và 1 lesson, 1 thumbnail.
 
 Mốc test ngày 2026-12-24 (chạy theo từng thư mục, `python3 -m pytest`): 71 test đều đạt. Chạy gộp một lệnh từ gốc thì lỗi import, đây là lỗi có sẵn.
 
@@ -112,9 +112,9 @@ Mốc test ngày 2026-12-24 (chạy theo từng thư mục, `python3 -m pytest`)
 
 ### Giai đoạn 1: Dọn rác, chưa đổi cấu trúc
 
-- [ ] Bỏ theo dõi `__pycache__`, `*.pyc`. Thêm `.gitignore` ở gốc.
+- [x] Bỏ theo dõi `__pycache__`, `*.pyc`. Thêm `.gitignore` ở gốc.
 - [ ] Đồng bộ 3 bản skill (lấy `skills/` làm gốc, xem khác biệt trước khi ghi đè).
-- [ ] Xử lý Q5, Q6 (chuyển `demo/pydeps` và sửa `render_video.py` trước khi xoá `demo/`).
+- [x] Xử lý Q5, Q6 (chuyển `demo/pydeps` và sửa `render_video.py` trước khi xoá `demo/`).
 - [ ] Theo Q4: thêm luật ignore media, `git rm --cached` (file vẫn còn trên máy). Lưu ý: khi merge hoặc checkout ở máy/bản khác, các file này sẽ bị xoá ở đó.
 
 **Xong khi:** test và `pair_status --all` giống mốc.
@@ -184,4 +184,5 @@ Xoá media khỏi lịch sử git (`git filter-repo`) phải viết lại lịch
 
 | Ngày | Giai đoạn | Đã làm | Kết quả kiểm tra |
 |---|---|---|---|
-| | | | |
+| 2026-12-24 | 0 | Sao lưu `../ai_postcast_english_learning.backup-2026-12-24`, mốc `../ai_postcast_english_learning.baseline-2026-12-24`, tạo nhánh. Chưa lấy ảnh stills/thumbnail; chưa xử lý 3 nhánh feature | Số file bản sao khớp |
+| 2026-12-24 | 1 | Ignore rác; bỏ theo dõi pyc; Q5 (gộp `views_golden`, `faces_png`, `sheets_png` vào V1.1 rồi xoá 2 bản kia); Q6 (`pydeps` sang `animation/common/`); đồng bộ `.memlog.md`. **Còn:** `how-to-judge.md` bản `.agents`, Q4 | `pair_status --all` giống mốc; test `common`, `dialogue`, `lesson`, `narron-video` (chạy từ gốc) đạt |
