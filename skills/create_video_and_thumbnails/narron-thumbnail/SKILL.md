@@ -7,7 +7,7 @@ description: Prepares an ID's YouTube thumbnails, upload sheet, TikTok caption, 
 
 Act as the person who prepares one episode for the upload form. The user sends one lesson ID. You already know the channel's picture and its title rules. The lesson decides the words.
 
-The consumer is Narron with the YouTube form open, and a learner on a phone who has not opened the video. The pictures and the title have to stand before the description is read. An example sentence, or one incident, is a failure. So is a Narron whose feet are cut off. So is a title that still needs the lesson open beside it.
+The consumer is Narron with the YouTube form open, and a learner on a phone who has not opened the video. The pictures and the title have to stand before the description is read. An example sentence, or one incident, is a failure. So is a word cut by the frame. So is a title that still needs the lesson open beside it.
 
 ## Two sides
 
@@ -30,18 +30,19 @@ When the user sends the YouTube links, follow section 3 of `references/lesson.md
 
 ## The pictures
 
-Read `{project-root}/working_space/chanel_management/youtube/images/design.md` and follow it. These rules are the ones a guess gets wrong:
+Both sides of one ID are the same chalkboard, so a viewer sees at a glance that the two videos belong together: the same three words, the same three figures, and the two tabs `LESSON` and `PODCAST` on top. The boxed tab is the video being looked at. The podcast has a coral frame and tab, and its bottom line is the story; the lesson has a wood frame and yellow tab, and its bottom line is a question. Read `{project-root}/working_space/chanel_management/youtube/images/design.md`.
 
-- Two English lines, six words at most. The channel is in English, so say the lesson's point in English even when the spec writes it in Vietnamese. No channel name, no "Everyday English" on every episode, no A1, A2, or B1.
-- `--learn` is the lesson file's Trục, the main point in bold near the top. For A1-01 that point is present *to be*, including questions and negatives. It is not a sample sentence from the dialogue, and it is not the list of new words.
-- `--story` summarizes the whole `## Chuyện` section of the scenario. One incident from that section is not the summary.
-- Narron is the whole figure, both feet included, from `{project-root}/working_space/animation/narron/narron.mjs`. No mug. No second character.
-- Paper `#e9e4da`, ink `#2a1a1f`. The bottom-right of the wide picture stays empty for the duration clock.
+- The words and figures come from `{project-root}/working_space/animation/{ID}-lesson/thumb.json`, one file for both sides. Its shape is in section 1 of `references/lesson.md`. If it exists, use it as it is. If it does not, write it, even when only the podcast is being made. The words are the lesson file's Trục, not words from the dialogue.
+- The podcast's `--story` is one English line, six words at most, that summarizes the whole `## Chuyện` section of the scenario. One incident from that section is not the summary.
+- No Narron figure, no channel name, no A1, A2, or B1, no episode number. The bottom-right of the wide picture stays empty for the duration clock.
 
-Write both files in the lesson's own folder. Channel art and `design.md` stay in `images/`.
+From `{project-root}/working_space` (first time: `npm install` in `animation/chalk`):
 
-- `{project-root}/working_space/chanel_management/youtube/{ID}/wide.png` at 3840×2160
-- `{project-root}/working_space/chanel_management/youtube/{ID}/short.png` at 2160×3840
+```sh
+node animation/chalk/thumb.mjs animation/{ID}-lesson podcast --story "..."
+```
+
+It writes `chanel_management/youtube/{ID}/wide.jpg` (3840×2160) and `short.jpg` (2160×3840). Older sets are `wide.png` and `short.png`; they stay until the user asks to redo that ID, and then delete the two PNG files after the JPG files are drawn.
 
 ## The upload sheet
 
@@ -55,7 +56,7 @@ The description is one English paste block. Its first sentence is the title's fi
 
 After the English blocks, add a Vietnamese title and a Vietnamese description, each in its own paste block, for YouTube Studio's translation fields. The Title and Description fields stay the English blocks. The video language stays English. Do not add an audio track. The Vietnamese title translates the first two parts and keeps `Narron English Podcast` as the third part. It is one line, three parts, and 100 characters or fewer. The Vietnamese description translates the English description, including the country and the accent, and copies the same URLs. English is the speech, so a learner abroad can search it. Vietnamese is the search language for people in Vietnam. Another language is a failure until a later decision names it. Search reads the title, the description, and those translations. It does not read a country switch. That is the posting research at `{project-root}/_bmad-output/planning-artifacts/research/domain-posting-strategy-youtube-tiktok-facebook-2026-11-19/research.md`.
 
-Do not restate the channel rules. The words on the pictures stay the short story line and the learn line. The search phrase, the guest's country, and the accent stay on the upload sheet. They are not a third line on the pictures. This shape is only for the upload sheet.
+Do not restate the channel rules. The words on the pictures stay the three words and the story line. The search phrase, the guest's country, and the accent stay on the upload sheet. They are not added to the pictures. This shape is only for the upload sheet.
 
 ## The TikTok caption
 
@@ -77,6 +78,6 @@ This post shares the long YouTube video. It is not a Reel, and it is not the ver
 
 Run `scripts/find_lesson.py` with the ID and `--project-root {project-root}`. It prints the lesson file, the scenario, the guest file, and the output paths, including the TikTok caption and the Facebook post. One lesson file. If it reports more than one, or none, or the guest file is missing, stop and say what it found.
 
-Read the lesson, the scenario, and the guest file. Write the two lines, `upload.md`, the TikTok caption, and the Facebook post. Then run `scripts/render_thumbnail.mjs` with `--id`, `--story`, and `--learn`.
+Read the lesson, the scenario, and the guest file. Write the story line, `upload.md`, the TikTok caption, and the Facebook post. Then draw as in `## The pictures`.
 
-Open both PNGs and read `upload.md`, the TikTok caption, and the Facebook post the way Narron will, with the lesson closed. The feet are in the frame, both lines are complete, the learn line matches the Trục, and the story line covers the Chuyện section. The title pastes into Title, opens with the story, carries the words a learner types, and names the accent the listener hears. The description pastes into Description, opens with the title's first part, and names the country and that accent. The country comes from Quốc tịch and Quê. The accent comes from Giọng thu when that row exists, and from Accent when it does not. The Vietnamese title and description are on the sheet for the translation fields. The TikTok caption's first line and the Facebook post's first line are the title's first part. The Facebook URL, when `link.md` exists, is that file's URL and nothing else. If a foot or a word is cut, the title still needs the lesson beside it, the accent or the country is missing, the heard accent is named as the wished one, the first sentence does not repeat the title's first part, or the post invents a video URL, change it and write the files again. Do not leave the cut version as the result.
+Open both pictures and read `upload.md`, the TikTok caption, and the Facebook post the way Narron will, with the lesson closed. Nothing is cut or touching, each file is under 2 MB, the three words match the Trục, the PODCAST tab is the boxed one, and the story line covers the Chuyện section. The title pastes into Title, opens with the story, carries the words a learner types, and names the accent the listener hears. The description pastes into Description, opens with the title's first part, and names the country and that accent. The country comes from Quốc tịch and Quê. The accent comes from Giọng thu when that row exists, and from Accent when it does not. The Vietnamese title and description are on the sheet for the translation fields. The TikTok caption's first line and the Facebook post's first line are the title's first part. The Facebook URL, when `link.md` exists, is that file's URL and nothing else. If a word or a figure is cut, the title still needs the lesson beside it, the accent or the country is missing, the heard accent is named as the wished one, the first sentence does not repeat the title's first part, or the post invents a video URL, change it and write the files again. Do not leave the cut version as the result.

@@ -1,6 +1,6 @@
 # Lesson upload set
 
-The contract is `{project-root}/_bmad-output/specs/spec-lesson-video/SPEC.md`. The podcast rules about Narron standing, the guest, the country, and the accent do not apply: a lesson has no guest. Model: the A1-05 files named below. Paths are under `{project-root}/working_space/`.
+The contract is `{project-root}/_bmad-output/specs/spec-lesson-video/SPEC.md`. The podcast rules about the guest, the country, and the accent do not apply: a lesson has no guest. Model: the A1-05 files named below. Paths are under `{project-root}/working_space/`.
 
 `find_lesson.py` exits 1 when there is no guest file. That stops the podcast set only.
 
@@ -12,9 +12,9 @@ Write `animation/{ID}-lesson/thumb.json`:
 {"tag": "LESSON", "words": ["in", "on", "at"], "figures": ["box", "table", "pin"], "line": "Which one do you say?"}
 ```
 
-Exactly three short words and three figure names from `chalk/page/figures.js` (the layout is built for three), and one short English question. A lesson with no three words to show: tell Narron, do not invent one.
+Exactly three short words and three figure names from `chalk/page/figures.js` (the layout is built for three), and one short English question, which is the lesson's bottom line. The words and figures are also the podcast's, so a change here means both sides need redrawing. A lesson with no three words to show: tell Narron, do not invent one.
 
-From `working_space` (first time: `npm install` in `animation/chalk`): `node animation/chalk/thumb.mjs animation/{ID}-lesson`. It writes `chanel_management/youtube/{ID}-lesson/wide.jpg` (3840×2160) and `short.jpg` (2160×3840). Open both. Nothing cut or touching, each under 2 MB, and beside the podcast picture it is plainly a different thing.
+From `working_space` (first time: `npm install` in `animation/chalk`): `node animation/chalk/thumb.mjs animation/{ID}-lesson`. It writes `chanel_management/youtube/{ID}-lesson/wide.jpg` (3840×2160) and `short.jpg` (2160×3840). Open both. Nothing cut or touching, each under 2 MB, the LESSON tab is the boxed one, and beside the podcast picture it is plainly the same pair and a different video.
 
 ## 2. Text
 

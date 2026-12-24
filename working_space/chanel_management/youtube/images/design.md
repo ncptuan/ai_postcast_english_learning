@@ -18,7 +18,7 @@ Chữ đậm, cùng họ chữ với nhãn trên tờ nhân vật. Nền phẳng
 
 Dùng cả người Narron, mặt trước, từ đỉnh tóc đến hai bàn chân. Tai nghe nằm trọn trong khung, chừa một khoảng giấy quanh tai nghe và quanh chân. Mặt giữ nét đang nghe. Không cốc.
 
-Ba ảnh dưới đây dùng cùng một kiểu cắt này.
+Hai ảnh trên dùng cùng một kiểu cắt này. Thumbnail không có Narron đứng.
 
 ## `avatar.png`
 
@@ -42,17 +42,15 @@ Không dòng thứ hai. Không viết lại tên kênh. Không bóng, không vi�
 
 ## Thumbnail
 
-Mỗi tập một thư mục `{ID}/`. Trong đó `wide.png` là 3840×2160, `short.png` là 2160×3840.
+Mỗi ID có hai bộ: `{ID}/` cho podcast và `{ID}-lesson/` cho lesson. Trong mỗi thư mục, `wide.jpg` là 3840×2160, `short.jpg` là 2160×3840. Cả hai vẽ bằng `animation/chalk/thumb.mjs` từ một file `animation/{ID}-lesson/thumb.json`.
 
-Hai dòng tiếng Anh, mỗi dòng tối đa sáu từ. Dòng trên tóm cả mục `## Chuyện` trong kịch bản. Dòng dưới là trục của file bài học, viết bằng tiếng Anh. Một tình tiết trong chuyện, hoặc một câu thoại, chưa phải hai dòng đó.
+Hai bộ phải nhìn phát là biết cùng một cặp:
 
-Narron bên trái trên ảnh ngang, cả người. Hai dòng bên phải, dòng học to hơn dòng chuyện. Trên ảnh dọc, Narron ở trên, hai dòng ở dưới. Góc dưới bên phải ảnh ngang để trống cho đồng hồ thời lượng.
+| | Lesson | Podcast |
+| --- | --- | --- |
+| Nền bảng phấn, 3 từ, 3 hình | giống nhau | giống nhau |
+| Tab trên cùng `LESSON · PODCAST` | đóng khung `LESSON`, vàng | đóng khung `PODCAST`, san hô |
+| Viền | gỗ | san hô `#e25b3a`, màu áo Narron |
+| Dòng dưới | một câu hỏi | câu chuyện, tối đa sáu từ |
 
-Không viết tên kênh. Không viết “Everyday English” lên mọi tập. Không gắn A1, A2, B1. Không thêm khách. Không dùng file 16:9 cho video dọc.
-
-Ví dụ A1-01. Trục bài là to be ở hiện tại, kể cả câu hỏi và phủ định. Mục Chuyện là Emilia rời Lyon sang làm cùng quán.
-
-```text
-Emilia leaves Lyon for the café
-Present to be, questions and negatives
-```
+Không viết tên kênh. Không gắn A1, A2, B1 hay số tập. Góc dưới bên phải ảnh ngang để trống cho đồng hồ thời lượng.

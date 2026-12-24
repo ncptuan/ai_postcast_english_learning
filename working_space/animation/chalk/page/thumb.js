@@ -1,11 +1,14 @@
-// The lesson thumbnail: the same board, chalk and figures as the video, all finished. window.DATA = thumb.json.
+// Thumbnail of one side of a pair: same board, words and figures for both, so a viewer sees they belong together.
+// Only the lit tab, the frame colour and the bottom line differ. window.DATA = thumb.json plus side.
 import { Stroke, bake, drawStroke } from '/lemo/chalk.js';
 import { loadSvgFont, writeLatin, latinWidth } from '/lemo/latin.js';
 import { installDeposit, grainTile } from '/lemo/grain.js';
 import { FIGURES } from '/page/figures.js';
 
 const W = innerWidth, H = innerHeight, tall = H > W;
-const { tag, words, figures, line } = window.DATA;
+const { side, words, figures, line } = window.DATA;
+const podcast = side === 'podcast';
+const accent = podcast ? 'red' : 'yellow';   // chalk colour of the lit tab
 await loadSvgFont('/fonts/EMSDelight.svg');
 installDeposit();
 
@@ -18,24 +21,39 @@ function figure(name, cx, cy, size) {
   for (const p of FIGURES[name]) strokes.push(new Stroke(p.map(([x, y]) => [cx + (x - 50) * size / 100, cy + (y - 53) * size / 100]),
     { w: size * .018, color: 'white', wob: size * .0035, wav: size * .3, taper: .15 }));
 }
-function box(x0, y0, x1, y1) {
+function box(x0, y0, x1, y1, color) {
   for (const p of [[[x0, y0], [x1, y0 - 4]], [[x1, y0 - 4], [x1 + 3, y1]], [[x1 + 3, y1], [x0 - 2, y1 + 3]], [[x0 - 2, y1 + 3], [x0, y0]]])
-    strokes.push(new Stroke(p, { w: 7, color: 'yellow', wob: 1.5, press: 1 }));
+    strokes.push(new Stroke(p, { w: 9, color, wob: 1.5, press: 1 }));
 }
-function label(cx, by, cap) {
-  text(tag, cx, by, cap, 'yellow', .11);
-  const half = latinWidth(tag, cap) / 2 + cap * .55;
-  box(cx - half, by - cap * 1.45, cx + half, by + cap * .5);
+// Both tabs are on both pictures; the boxed one is this video, the other says a partner exists.
+function tabs(by, cap, gap) {
+  const names = ['LESSON', 'PODCAST'];
+  const need = names.reduce((sum, n) => sum + latinWidth(n, cap) + cap * .9, gap);
+  cap *= Math.min(1, (W - 160) / need);          // both tabs stay inside the frame
+  const pad = cap * .45;
+  const widths = names.map(n => latinWidth(n, cap) + 2 * pad);
+  let x = (W - widths[0] - widths[1] - gap) / 2;
+  names.forEach((name, i) => {
+    const lit = (name === 'PODCAST') === podcast;
+    text(name, x + widths[i] / 2, by, cap, lit ? accent : 'white', lit ? .12 : .055);
+    if (lit) box(x, by - cap * 1.45, x + widths[i], by + cap * .5, accent);
+    x += widths[i] + gap;
+  });
+}
+// The break that makes the longer of two lines shortest.
+function halves(str) {
+  const w = str.split(' ');
+  if (w.length < 2) return [str];
+  return w.slice(1).map((_, i) => [w.slice(0, i + 1).join(' '), w.slice(i + 1).join(' ')])
+    .sort((a, b) => Math.max(a[0].length, a[1].length) - Math.max(b[0].length, b[1].length))[0];
 }
 
 if (tall) {
-  label(W / 2, 330, 90);
+  tabs(330, 62, 44);
   words.forEach((w, i) => { const y = 740 + i * 280; text(w, 340, y, 200, 'yellow', .11); figure(figures[i], 760, y - 75, 240); });
-  const parts = line.split(' ');
-  text(parts.slice(0, 2).join(' '), W / 2, 1520, 100, 'white', .1, 860);
-  text(parts.slice(2).join(' '), W / 2, 1680, 100, 'white', .1, 860);
+  halves(line).forEach((part, i) => text(part, W / 2, 1520 + i * 160, 100, 'white', .1, 860));
 } else {
-  label(W / 2, 175, 80);
+  tabs(150, 64, 90);
   words.forEach((w, i) => { const x = 400 + i * 560; text(w, x, 520, 240, 'yellow', .11); figure(figures[i], x, 700, 240); });
   text(line, W / 2, 970, 100, 'white', .1, 1300);      // the bottom-right corner stays free for the duration clock
 }
@@ -49,7 +67,7 @@ ctx.fillStyle = '#2e6b4f'; ctx.fillRect(0, 0, W, H);
 ctx.globalAlpha = .16; ctx.globalCompositeOperation = 'soft-light';
 ctx.fillStyle = ctx.createPattern(grainTile(), 'repeat'); ctx.fillRect(0, 0, W, H);
 ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
-ctx.lineWidth = F * 2; ctx.strokeStyle = '#c8955a'; ctx.strokeRect(0, 0, W, H);
-ctx.lineWidth = 4; ctx.strokeStyle = '#8c5f31'; ctx.strokeRect(F, F, W - 2 * F, H - 2 * F);
+ctx.lineWidth = F * 2; ctx.strokeStyle = podcast ? '#e25b3a' : '#c8955a'; ctx.strokeRect(0, 0, W, H);
+ctx.lineWidth = 4; ctx.strokeStyle = podcast ? '#9c3a24' : '#8c5f31'; ctx.strokeRect(F, F, W - 2 * F, H - 2 * F);
 for (const s of strokes) { s.t0 = 0; s.t1 = .001; bake(s, 2.5); drawStroke(ctx, s, 1); }
 window.READY = true;
