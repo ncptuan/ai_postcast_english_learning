@@ -1,0 +1,147 @@
+{
+ "id": "A1-12",
+ "ops": [
+  {"write": "h1", "line": 1, "text": "tall taller", "slot": "hook1", "size": "key"},
+  {"write": "h2", "line": 1, "text": "the tallest", "slot": "hook2", "from": "the", "size": "key"},
+  {"write": "h3", "line": 1, "text": "very tall", "slot": "hook3", "from": "very", "size": "key", "accent": ["very"]},
+
+  {"erase": "all", "at": "3:idea"},
+  {"write": "k1", "line": 3, "text": "Taller than", "slot": "key1", "from": "Taller", "accent": ["than"]},
+  {"draw": "f1", "figure": "tall_short", "at": "3:compares", "slot": "fig1", "dur": 0.9},
+  {"write": "k2", "line": 3, "text": "The tallest", "slot": "key2", "from": "The:2", "accent": ["tallest"]},
+  {"draw": "f2", "figure": "group", "at": "3:looks", "slot": "fig2", "dur": 1.2},
+  {"write": "k3", "line": 3, "text": "Very tall", "slot": "key3", "from": "Very", "accent": ["very"]},
+  {"draw": "f3", "figure": "person", "at": "3:does", "slot": "fig3", "dur": 0.8},
+
+  {"erase": "all", "at": "4:^"},
+  {"draw": "d4", "figure": "tall_short", "at": "4:at", "slot": "a112_duo", "dur": 1.2},
+  {"write": "n4a", "line": 4, "text": "Anna", "slot": "a112_left", "from": "Anna"},
+  {"write": "n4t", "line": 4, "text": "Tom", "slot": "a112_right", "from": "Tom"},
+  {"write": "s4", "line": 4, "text": "Anna is taller than Tom.", "slot": "top", "from": "Anna:2", "accent": ["taller"]},
+
+  {"erase": "all", "at": "5:^"},
+  {"write": "a5", "line": 5, "text": "Tall", "slot": "hook1", "size": "key"},
+  {"write": "b5", "line": 5, "text": "e r", "slot": "hook2", "from": "e", "size": "key", "accent": ["e", "r"]},
+  {"write": "c5", "line": 5, "text": "taller.", "slot": "hook3", "from": "taller", "size": "key", "accent": ["taller"]},
+
+  {"erase": "all", "at": "6:^"},
+  {"write": "t6", "line": 6, "text": "than.", "slot": "a112_than", "from": "than", "size": "key", "accent": ["than"]},
+  {"draw": "o6", "figure": "a112_oval", "at": "6:This", "slot": "a112_oval", "dur": 0.8, "color": "yellow"},
+  {"draw": "fk", "figure": "a112_fork", "at": "6:joins", "slot": "a112_fork", "dur": 0.8},
+  {"draw": "d6", "figure": "tall_short", "at": "6:two", "slot": "a112_duo2", "dur": 1.0},
+  {"write": "n6a", "line": 6, "text": "Anna", "slot": "a112_left2", "from": "Anna"},
+  {"write": "n6t", "line": 6, "text": "Tom", "slot": "a112_right2", "from": "Tom"},
+
+  {"erase": "all", "at": "7:^"},
+  {"write": "a7", "line": 7, "text": "Small", "slot": "key", "size": "key"},
+  {"draw": "d7", "figure": "tall_short", "at": "7:same", "slot": "fig", "dur": 1.2},
+  {"write": "s7", "line": 7, "text": "Tom is smaller than Anna.", "slot": "text", "from": "Tom", "accent": ["smaller"]},
+
+  {"erase": "all", "at": "8:^"},
+  {"draw": "rm", "figure": "rooms", "at": "8:things", "slot": "low", "dur": 1.4},
+  {"write": "s8", "line": 8, "text": "My room is smaller than your room.", "slot": "a112_top1", "from": "My", "accent": ["smaller"]},
+
+  {"erase": "all", "at": "9:ask"},
+  {"write": "a9", "line": 9, "text": "is", "slot": "head", "from": "is", "size": "key", "accent": ["is"]},
+  {"write": "q9", "line": 9, "text": "Is Tom taller than Anna?", "slot": "pair1", "from": "Is:2", "accent": ["is"]},
+  {"write": "r9", "line": 9, "text": "No, he isn't.", "slot": "pair2", "from": "No", "accent": ["isnt"]},
+
+  {"erase": "all", "at": "10:^"},
+  {"draw": "cb", "figure": "a112_class_base", "at": "10:at", "slot": "low", "dur": 1.0},
+  {"draw": "ct", "figure": "a112_class_tall", "at": "10:whole", "delay": 0.4, "slot": "low", "dur": 0.5, "color": "yellow"},
+  {"draw": "cs", "figure": "a112_class_small", "at": "10:class", "slot": "low", "dur": 0.5},
+  {"write": "s10", "line": 10, "text": "Anna is the tallest in the class.", "slot": "top", "from": "Anna", "accent": ["tallest"]},
+  {"draw": "rg", "figure": "ring", "at": "11:comparing:2", "slot": "low", "dur": 1.4, "color": "yellow"},
+
+  {"erase": "all", "at": "12:^"},
+  {"write": "a12", "line": 12, "text": "tall or small", "slot": "a112_r1", "from": "tall"},
+  {"write": "b12", "line": 12, "text": "e s t", "slot": "a112_r2", "from": "e", "size": "key", "accent": ["e", "s", "t"]},
+  {"write": "c12", "line": 12, "text": "The tallest.", "slot": "a112_r3", "from": "The", "accent": ["tallest"]},
+  {"write": "d12", "line": 12, "text": "The smallest.", "slot": "a112_r4", "from": "The:2", "accent": ["smallest"]},
+
+  {"erase": "all", "at": "13:So"},
+  {"write": "s13", "line": 13, "text": "Tom is the smallest in the class.", "slot": "top", "from": "Tom", "accent": ["smallest"]},
+  {"draw": "cb3", "figure": "a112_class_base", "at": "13:we", "slot": "low", "dur": 0.7},
+  {"draw": "ct3", "figure": "a112_class_tall", "at": "13:say", "slot": "low", "dur": 0.4},
+  {"draw": "cs3", "figure": "a112_class_small", "at": "13:Tom", "slot": "low", "dur": 0.5, "color": "yellow"},
+
+  {"erase": "all", "at": "14:^"},
+  {"write": "a14", "line": 14, "text": "Good", "slot": "a112_r1", "size": "key"},
+  {"write": "b14", "line": 14, "text": "good, better, the best.", "slot": "a112_r2", "from": "Good:2", "accent": ["better", "best"]},
+  {"write": "x14", "line": 14, "text": "gooder", "slot": "a112_r3", "from": "gooder"},
+  {"strike": "x14.0", "id": "k14", "at": "14:gooder"},
+  {"write": "y14", "line": 14, "text": "goodest", "slot": "a112_r4", "from": "goodest"},
+  {"strike": "y14.0", "id": "j14", "at": "14:goodest"},
+
+  {"erase": "all", "at": "15:compares"},
+  {"draw": "tp", "figure": "two_people", "at": "15:two", "slot": "a112_fig", "dur": 1.0},
+  {"write": "s15", "line": 15, "text": "He is a better player than Ronaldo.", "slot": "a112_top1", "from": "He", "accent": ["better"]},
+  {"erase": ["tp"], "at": "15:best"},
+  {"draw": "cb5", "figure": "a112_class_base", "at": "15:for", "slot": "a112_fig", "dur": 0.6},
+  {"draw": "cs5", "figure": "a112_class_small", "at": "15:whole", "slot": "a112_fig", "dur": 0.3},
+  {"draw": "ct5", "figure": "a112_class_tall", "at": "15:group", "slot": "a112_fig", "dur": 0.5, "color": "yellow"},
+  {"write": "t15", "line": 15, "text": "Anna is the best in the class.", "slot": "a112_sent2", "from": "Anna", "accent": ["best"]},
+
+  {"erase": "all", "at": "16:^"},
+  {"write": "a16", "line": 16, "text": "very.", "slot": "key", "from": "very", "size": "key", "accent": ["very"]},
+  {"write": "s16", "line": 16, "text": "He is a very good friend.", "slot": "text", "from": "He", "accent": ["very"]},
+  {"draw": "fr", "figure": "two_people", "at": "16:good", "slot": "fig", "dur": 1.0},
+
+  {"erase": "all", "at": "17:Very"},
+  {"write": "a17", "line": 17, "text": "Very goes before the word", "slot": "a112_r1", "from": "Very", "accent": ["very"]},
+  {"write": "b17", "line": 17, "text": "Very tall.", "slot": "a112_r2", "from": "Very:2", "accent": ["very"]},
+  {"write": "c17", "line": 17, "text": "Very small.", "slot": "a112_r3", "from": "Very:3", "accent": ["very"]},
+  {"write": "d17", "line": 17, "text": "Very good.", "slot": "a112_r4", "from": "Very:4", "accent": ["very"]},
+
+  {"erase": "all", "at": "18:^"},
+  {"write": "s18", "line": 18, "text": "My room is very small.", "slot": "top", "from": "My", "accent": ["very"]},
+  {"draw": "sm", "figure": "room_small", "at": "18:is", "slot": "low", "dur": 1.0},
+
+  {"erase": "all", "at": "19:^"},
+  {"write": "a19", "line": 19, "text": "Very does not compare.", "slot": "head", "from": "Very", "accent": ["not"]},
+  {"draw": "d19", "figure": "tall_short", "at": "19:two", "slot": "fig", "dur": 0.9},
+  {"write": "b19", "line": 19, "text": "smaller than", "slot": "text", "from": "smaller", "size": "key", "accent": ["smaller", "than"]},
+
+  {"erase": "all", "at": "20:^"},
+  {"write": "yt", "line": 20, "text": "Your turn.", "slot": "title", "from": "Your"},
+
+  {"write": "w1", "line": 21, "text": "tall", "slot": "q2", "from": "tall"},
+  {"write": "q1", "line": 21, "text": "1. Anna is ______ than Tom.", "slot": "a112_q", "from": "Anna"},
+  {"write": "v1", "line": 22, "text": "taller", "slot": "a112_q", "over": "q1.3", "accent": ["taller"]},
+
+  {"erase": ["q1", "v1", "w1"], "at": "23:^"},
+  {"write": "w2", "line": 23, "text": "small", "slot": "q2", "from": "small"},
+  {"write": "q2", "line": 23, "text": "2. Tom is the ________ in the class.", "slot": "a112_q", "from": "Tom"},
+  {"write": "v2", "line": 24, "text": "smallest", "slot": "a112_q", "over": "q2.4", "accent": ["smallest"]},
+
+  {"erase": ["q2", "v2", "w2"], "at": "25:^"},
+  {"write": "w3", "line": 25, "text": "good", "slot": "q2", "from": "good"},
+  {"write": "q3", "line": 25, "text": "3. Anna is the ______ in the class.", "slot": "a112_q", "from": "Anna"},
+  {"write": "v3", "line": 26, "text": "best", "slot": "a112_q", "over": "q3.4", "accent": ["best"]},
+
+  {"erase": "all", "at": "27:^"},
+  {"write": "m1", "line": 27, "text": "taller than", "slot": "key1", "from": "taller", "accent": ["than"]},
+  {"draw": "g1", "figure": "tall_short", "at": "27:two", "slot": "fig1", "dur": 0.6},
+  {"write": "m2", "line": 27, "text": "The tallest", "slot": "key2", "from": "The", "accent": ["tallest"]},
+  {"draw": "g2", "figure": "group", "at": "27:group", "slot": "fig2", "dur": 0.6},
+  {"write": "m3", "line": 27, "text": "Very", "slot": "key3", "from": "Very", "accent": ["very"]},
+  {"draw": "g3", "figure": "person", "at": "27:word", "slot": "fig3", "dur": 0.6},
+
+  {"erase": "all", "at": "28:^"},
+  {"write": "z1", "line": 28, "text": "Anna is taller than Tom.", "slot": "q1", "from": "Anna", "accent": ["taller"]},
+  {"write": "z2", "line": 28, "text": "Anna is the tallest in the class.", "slot": "q2", "from": "Anna:2", "accent": ["tallest"]},
+  {"write": "z3", "line": 28, "text": "He is a very good friend.", "slot": "q3", "from": "He", "accent": ["very"]},
+
+  {"erase": "all", "at": "29:^"},
+  {"draw": "sc", "figure": "school", "at": "29:Ada", "slot": "a112_up", "dur": 1.4},
+  {"draw": "cm", "figure": "camera", "at": "29:photo", "slot": "a112_dn", "dur": 1.2},
+
+  {"erase": "all", "at": "30:^"},
+  {"write": "bp", "line": 30, "text": "the best place for Tom?", "slot": "text", "from": "the", "accent": ["best"]},
+  {"draw": "pn", "figure": "pin", "at": "30:place", "slot": "fig", "dur": 0.9},
+
+  {"erase": ["pn"], "at": "31:^"},
+  {"write": "pc", "line": 31, "text": "Podcast A1-12", "slot": "next", "from": "podcast"},
+  {"draw": "ar", "figure": "arrow", "at": "31:next", "slot": "nextarrow", "dur": 0.6}
+ ]
+}

@@ -60,3 +60,5 @@ File NS-06 khóa kết quả của một báo cáo, không khóa một cách luy
 Còn mở: podcast nói nhóm kia "stopped for a second", file bài in ba giây, lesson nói ba giây; khung không khớp CAP-4.
 
 **Narron quyết định (2026-12-24): tạm hoãn lesson này.**
+
+**Narron bỏ lệnh hoãn (2026-12-24):** đã dựng video hai khung và phụ đề tiếng Anh. Chi tiết ở `lesson-A1-05-tracking.md`, mục "dựng 15 video lesson còn lại".

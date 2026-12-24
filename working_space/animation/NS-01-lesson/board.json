@@ -1,0 +1,758 @@
+{
+ "id": "NS-01",
+ "ops": [
+  {
+   "draw": "p1",
+   "figure": "phone",
+   "at": "1:hear",
+   "slot": "low",
+   "dur": 1.2
+  },
+  {
+   "write": "c1",
+   "line": 1,
+   "text": "copy",
+   "slot": "top",
+   "from": "copy",
+   "size": "key"
+  },
+  {
+   "erase": [
+    "p1"
+   ],
+   "at": "1:But"
+  },
+  {
+   "draw": "qm",
+   "figure": "ns01_question",
+   "at": "1:know",
+   "slot": "low",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "2:^"
+  },
+  {
+   "write": "sh",
+   "line": 2,
+   "text": "shadowing",
+   "slot": "ask1",
+   "from": "shadowing",
+   "accent": [
+    "shadowing"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "au",
+   "line": 2,
+   "text": "after you understand",
+   "slot": "ask2",
+   "from": "after",
+   "accent": [
+    "understand"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "3:^"
+  },
+  {
+   "draw": "p3",
+   "figure": "paper",
+   "at": "3:steps",
+   "slot": "low",
+   "dur": 1.2
+  },
+  {
+   "write": "ow",
+   "line": 3,
+   "text": "one writer's post",
+   "slot": "ns01_c1",
+   "from": "one",
+   "accent": [
+    "one",
+    "writer"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "4:^"
+  },
+  {
+   "write": "t4",
+   "line": 4,
+   "text": "three steps",
+   "slot": "key",
+   "from": "three",
+   "size": "key"
+  },
+  {
+   "write": "s1",
+   "line": 4,
+   "text": "1. take notes",
+   "slot": "q1",
+   "from": "Take"
+  },
+  {
+   "write": "s2",
+   "line": 4,
+   "text": "2. check the script",
+   "slot": "q2",
+   "from": "Check"
+  },
+  {
+   "write": "s3",
+   "line": 4,
+   "text": "3. copy the voice",
+   "slot": "q3",
+   "from": "copy"
+  },
+  {
+   "erase": "all",
+   "at": "5:^"
+  },
+  {
+   "write": "t5",
+   "line": 5,
+   "text": "Step one",
+   "slot": "key",
+   "from": "Step",
+   "size": "key"
+  },
+  {
+   "write": "a1",
+   "line": 5,
+   "text": "what you notice",
+   "slot": "ns01_a1",
+   "from": "what"
+  },
+  {
+   "write": "a2",
+   "line": 5,
+   "text": "words you could hear",
+   "slot": "ns01_a2",
+   "from": "words"
+  },
+  {
+   "write": "a3",
+   "line": 5,
+   "text": "parts you couldn't hear",
+   "slot": "ns01_a3",
+   "from": "parts"
+  },
+  {
+   "write": "b1",
+   "line": 6,
+   "text": "fast",
+   "slot": "ns01_b1",
+   "from": "fast",
+   "accent": [
+    "fast"
+   ]
+  },
+  {
+   "write": "b2",
+   "line": 7,
+   "text": "coffee",
+   "slot": "ns01_b2",
+   "from": "coffee",
+   "accent": [
+    "coffee"
+   ]
+  },
+  {
+   "write": "b3",
+   "line": 7,
+   "text": "the end",
+   "slot": "ns01_b3",
+   "from": "the:3",
+   "accent": [
+    "the",
+    "end"
+   ]
+  },
+  {
+   "draw": "r1",
+   "figure": "ns01_rule",
+   "at": "8:different",
+   "slot": "ns01_rule1",
+   "dur": 0.5
+  },
+  {
+   "draw": "r2",
+   "figure": "ns01_rule",
+   "at": "8:Keep",
+   "slot": "ns01_rule2",
+   "dur": 0.5
+  },
+  {
+   "erase": "all",
+   "at": "9:^"
+  },
+  {
+   "write": "sc",
+   "line": 9,
+   "text": "script",
+   "slot": "key",
+   "from": "script",
+   "accent": [
+    "script"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "ww",
+   "line": 9,
+   "text": "the written words",
+   "slot": "ns01_w",
+   "from": "the:1"
+  },
+  {
+   "draw": "pa",
+   "figure": "paper",
+   "at": "9:written",
+   "slot": "ns01_fl",
+   "dur": 1.0
+  },
+  {
+   "draw": "ph",
+   "figure": "phone",
+   "at": "9:audio",
+   "slot": "ns01_fr",
+   "dur": 1.0
+  },
+  {
+   "erase": [
+    "ww"
+   ],
+   "at": "10:^"
+  },
+  {
+   "write": "uc",
+   "line": 10,
+   "text": "understand the content",
+   "slot": "ns01_w",
+   "from": "understand",
+   "accent": [
+    "understand"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "11:^"
+  },
+  {
+   "write": "u",
+   "line": 11,
+   "text": "unknown words",
+   "slot": "ns01_u",
+   "from": "unknown"
+  },
+  {
+   "write": "s",
+   "line": 11,
+   "text": "sounds you couldn't hear",
+   "slot": "ns01_s",
+   "from": "sounds",
+   "accent": [
+    "sounds"
+   ]
+  },
+  {
+   "write": "uy",
+   "line": 12,
+   "text": "unknown",
+   "from": "unknown",
+   "accent": [
+    "unknown"
+   ],
+   "over": "u.0"
+  },
+  {
+   "write": "ud",
+   "line": 12,
+   "text": "a word you do not know",
+   "slot": "ns01_ud",
+   "from": "a"
+  },
+  {
+   "write": "sd",
+   "line": 12,
+   "text": "something you could not catch",
+   "slot": "ns01_sd",
+   "from": "something"
+  },
+  {
+   "erase": "all",
+   "at": "13:^"
+  },
+  {
+   "write": "rd",
+   "line": 13,
+   "text": "read",
+   "slot": "ns01_r1",
+   "from": "read",
+   "size": "key"
+  },
+  {
+   "draw": "ne",
+   "figure": "ns01_neq",
+   "at": "13:but",
+   "slot": "ns01_neq",
+   "dur": 0.5,
+   "color": "yellow"
+  },
+  {
+   "write": "fo",
+   "line": 13,
+   "text": "follow",
+   "slot": "ns01_r2",
+   "from": "follow",
+   "accent": [
+    "follow"
+   ],
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "14:Now",
+   "keep": [
+    "t14"
+   ]
+  },
+  {
+   "write": "t14",
+   "line": 14,
+   "text": "Step three",
+   "slot": "key",
+   "from": "Step",
+   "size": "key"
+  },
+  {
+   "write": "k14",
+   "line": 14,
+   "text": "know the meaning",
+   "slot": "ns01_c2",
+   "from": "know"
+  },
+  {
+   "write": "cv",
+   "line": 14,
+   "text": "copy the voice",
+   "slot": "q2",
+   "from": "copy",
+   "accent": [
+    "copy",
+    "the",
+    "voice"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "15:^"
+  },
+  {
+   "write": "t15",
+   "line": 15,
+   "text": "shadowing",
+   "slot": "ns01_c1",
+   "from": "shadowing",
+   "size": "key"
+  },
+  {
+   "write": "wm",
+   "line": 15,
+   "text": "whose meaning you do not understand",
+   "slot": "ns01_c2",
+   "from": "whose",
+   "accent": [
+    "not",
+    "understand"
+   ]
+  },
+  {
+   "write": "te",
+   "line": 15,
+   "text": "thin effect",
+   "slot": "ns01_c3",
+   "from": "thin",
+   "accent": [
+    "thin",
+    "effect"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "gm",
+   "line": 16,
+   "text": "not get much",
+   "slot": "ns01_c4",
+   "from": "not"
+  },
+  {
+   "erase": "all",
+   "at": "16:So"
+  },
+  {
+   "write": "mc",
+   "line": 16,
+   "text": "meaning comes first",
+   "slot": "ask1",
+   "from": "meaning",
+   "accent": [
+    "first"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "17:^"
+  },
+  {
+   "write": "t17",
+   "line": 17,
+   "text": "shadowing",
+   "slot": "key",
+   "from": "Shadowing",
+   "size": "key"
+  },
+  {
+   "write": "im",
+   "line": 17,
+   "text": "imitate",
+   "slot": "q1",
+   "from": "imitate",
+   "accent": [
+    "imitate"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "ex",
+   "line": 17,
+   "text": "exactly as it is",
+   "slot": "ns01_c3",
+   "from": "exactly"
+  },
+  {
+   "write": "ss",
+   "line": 17,
+   "text": "same speed",
+   "slot": "q3",
+   "from": "same",
+   "accent": [
+    "same",
+    "speed"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "18:^"
+  },
+  {
+   "write": "li",
+   "line": 18,
+   "text": "Listen",
+   "slot": "key",
+   "from": "listen",
+   "size": "key"
+  },
+  {
+   "draw": "p18",
+   "figure": "phone",
+   "at": "18:to",
+   "slot": "low",
+   "dur": 1.2
+  },
+  {
+   "erase": [
+    "p18"
+   ],
+   "at": "20:^"
+  },
+  {
+   "draw": "pa20",
+   "figure": "paper",
+   "at": "20:script",
+   "slot": "ns01_fig",
+   "dur": 0.9
+  },
+  {
+   "write": "s20",
+   "line": 20,
+   "text": "Can we meet at the station after work?",
+   "slot": "ns01_say",
+   "from": "Can"
+  },
+  {
+   "erase": [
+    "pa20"
+   ],
+   "at": "21:person"
+  },
+  {
+   "draw": "tp",
+   "figure": "two_people",
+   "at": "21:person",
+   "slot": "ns01_fig",
+   "dur": 0.8
+  },
+  {
+   "write": "m21",
+   "line": 21,
+   "text": "meet",
+   "from": "meet",
+   "accent": [
+    "meet"
+   ],
+   "over": "s20.2"
+  },
+  {
+   "erase": [
+    "tp"
+   ],
+   "at": "21:at"
+  },
+  {
+   "draw": "tr",
+   "figure": "train",
+   "at": "21:station",
+   "slot": "ns01_fig",
+   "dur": 0.8
+  },
+  {
+   "write": "st21",
+   "line": 21,
+   "text": "station",
+   "from": "station",
+   "accent": [
+    "station"
+   ],
+   "over": "s20.5"
+  },
+  {
+   "write": "af21",
+   "line": 21,
+   "text": "after",
+   "from": "after",
+   "accent": [
+    "after"
+   ],
+   "over": "s20.6"
+  },
+  {
+   "write": "wk21",
+   "line": 21,
+   "text": "work?",
+   "from": "work",
+   "accent": [
+    "work"
+   ],
+   "over": "s20.7"
+  },
+  {
+   "erase": [
+    "li",
+    "tr"
+   ],
+   "at": "22:^"
+  },
+  {
+   "write": "yt",
+   "line": 22,
+   "text": "Your turn",
+   "slot": "key",
+   "from": "Your",
+   "size": "key"
+  },
+  {
+   "write": "sm",
+   "line": 22,
+   "text": "say it after me",
+   "slot": "under",
+   "from": "say"
+  },
+  {
+   "erase": [
+    "s20",
+    "m21",
+    "st21",
+    "af21",
+    "wk21",
+    "sm"
+   ],
+   "at": "23:^"
+  },
+  {
+   "write": "s23",
+   "line": 23,
+   "text": "Can we meet at the station after work?",
+   "slot": "ns01_say"
+  },
+  {
+   "write": "cs",
+   "line": 24,
+   "text": "copy the sound, same speed",
+   "slot": "under",
+   "from": "Copy",
+   "accent": [
+    "same",
+    "speed"
+   ]
+  },
+  {
+   "erase": [
+    "s23",
+    "cs"
+   ],
+   "at": "25:^"
+  },
+  {
+   "write": "s25",
+   "line": 25,
+   "text": "Can we meet at the station after work?",
+   "slot": "ns01_say"
+  },
+  {
+   "erase": "all",
+   "at": "26:^"
+  },
+  {
+   "write": "oa",
+   "line": 26,
+   "text": "your own audio",
+   "slot": "head",
+   "from": "your"
+  },
+  {
+   "write": "tt",
+   "line": 26,
+   "text": "the first two steps",
+   "slot": "ns01_c2",
+   "from": "the",
+   "accent": [
+    "first",
+    "two"
+   ]
+  },
+  {
+   "write": "tc",
+   "line": 26,
+   "text": "Then copy.",
+   "slot": "q2",
+   "from": "Then",
+   "accent": [
+    "copy"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "27:^"
+  },
+  {
+   "write": "x1",
+   "line": 27,
+   "text": "1. take notes",
+   "slot": "ns01_c1",
+   "from": "Take"
+  },
+  {
+   "write": "x2",
+   "line": 27,
+   "text": "2. check the script",
+   "slot": "ns01_c2",
+   "from": "Check"
+  },
+  {
+   "write": "x2b",
+   "line": 27,
+   "text": "until you understand the content",
+   "slot": "ns01_c3",
+   "from": "until",
+   "accent": [
+    "understand",
+    "the",
+    "content"
+   ]
+  },
+  {
+   "write": "x3",
+   "line": 27,
+   "text": "3. copy the voice",
+   "slot": "ns01_c4",
+   "from": "copy"
+  },
+  {
+   "erase": "all",
+   "at": "28:Now"
+  },
+  {
+   "draw": "p28",
+   "figure": "phone",
+   "at": "28:story",
+   "slot": "low",
+   "dur": 1.2
+  },
+  {
+   "write": "l28",
+   "line": 28,
+   "text": "Leila gets a voice message",
+   "slot": "top",
+   "from": "Leila",
+   "accent": [
+    "voice",
+    "message"
+   ]
+  },
+  {
+   "erase": [
+    "l28"
+   ],
+   "at": "29:^"
+  },
+  {
+   "write": "n29",
+   "line": 29,
+   "text": "notes for that message",
+   "slot": "top",
+   "from": "notes"
+  },
+  {
+   "erase": [
+    "n29"
+   ],
+   "at": "29:Listen"
+  },
+  {
+   "write": "q29",
+   "line": 29,
+   "text": "Which two words could Leila hear?",
+   "slot": "top",
+   "from": "Which",
+   "accent": [
+    "two",
+    "words"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "30:^"
+  },
+  {
+   "write": "pc",
+   "line": 30,
+   "text": "Podcast NS-01",
+   "slot": "next",
+   "from": "podcast"
+  },
+  {
+   "draw": "ar",
+   "figure": "arrow",
+   "at": "30:there",
+   "slot": "nextarrow",
+   "dur": 0.3
+  }
+ ]
+}
