@@ -8,3 +8,10 @@ __pycache__/
 *.wav
 *.m4a
 *.mov
+
+# restructure: rules that used to live in dialogue/ and animation/
+working-space/episodes/scenario/*/audio/
+working-space/episodes/scenario/*/video/*-lesson/out/
+working-space/**/.env
+working-space/**/voices.json
+_migration/manifest.json

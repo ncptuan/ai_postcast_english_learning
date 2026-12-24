@@ -1,0 +1,26 @@
+{
+  "audio": "../../audio/A1-03.mp3",
+  "script": "../../script/A1-03.txt",
+  "out": "A1-03.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "module": "../../../../../tools/render/narron/narron.mjs",
+      "export": "NARRONS",
+      "view": "34",
+      "dir": 1,
+      "x": 390,
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Yara",
+      "module": "./yara.mjs",
+      "export": "YARA",
+      "finish": "finishYara",
+      "view": "34",
+      "dir": -1,
+      "x": 890,
+      "color": [232, 196, 154]
+    }
+  ]
+}
