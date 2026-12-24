@@ -1,6 +1,6 @@
 # Kế hoạch tổ chức lại thư mục
 
-Ngày lập: 2026-12-24. Trạng thái: **đang làm giai đoạn 1** (nhánh `chore/restructure`).
+Ngày lập: 2026-12-24. Trạng thái: **xong giai đoạn 1** (nhánh `chore/restructure`).
 Mẫu tham chiếu: `/Users/tuanngo/Documents/Work/github/ai-historical-video/working-space`.
 
 Mục tiêu: thư mục gọn theo mẫu, không mất file, không làm hỏng skill và render.
@@ -88,9 +88,9 @@ Giữ nguyên ở gốc: `skills/`, `.claude/`, `.agents/`, `_bmad/`, `_bmad-out
 | Q1 | Đổi `working_space` thành `working-space` như mẫu? | Có, vì đằng nào cũng sửa mọi đường dẫn | ☐ |
 | Q2 | Bỏ tầng `{course}` dưới `episodes/`? | Bỏ. Tiền tố ID (A1, NS…) đã phân biệt; course tra trong `planning.md`. Kiểm không có ID trùng | ☐ |
 | Q3 | Sửa luôn tên sai chính tả (`chanel`, `trainning`, `guest_into`)? | `chanel`, `trainning` tự hết khi chuyển. Giữ `guest_into.md` để không sửa thêm | ☐ |
-| Q4 | Media có tiếp tục commit không? | Ignore mp4/mp3 như dự án mẫu, lưu ngoài git. **Phải có bản sao lưu trước** | ☐ |
-| Q5 | Xoá "V1.1 2" và "V1.1 3"? | So sánh nội dung trước, chỉ xoá khi chắc không có sửa đổi riêng | ☐ |
-| Q6 | `test_voice/`, `source/`, `animation/demo/` | Xoá sau khi giữ lại `demo/pydeps` ở chỗ khác | ☐ |
+| Q4 | Media có tiếp tục commit không? | Ignore mp4/mp3 như dự án mẫu, lưu ngoài git. **Phải có bản sao lưu trước** | ☑ |
+| Q5 | Xoá "V1.1 2" và "V1.1 3"? | So sánh nội dung trước, chỉ xoá khi chắc không có sửa đổi riêng | ☑ |
+| Q6 | `test_voice/`, `source/`, `animation/demo/` | Xoá sau khi giữ lại `demo/pydeps` ở chỗ khác | ☑ |
 
 Các giai đoạn dưới viết theo cột đề xuất.
 
@@ -113,9 +113,9 @@ Mốc test ngày 2026-12-24 (chạy theo từng thư mục, `python3 -m pytest`)
 ### Giai đoạn 1: Dọn rác, chưa đổi cấu trúc
 
 - [x] Bỏ theo dõi `__pycache__`, `*.pyc`. Thêm `.gitignore` ở gốc.
-- [ ] Đồng bộ 3 bản skill (lấy `skills/` làm gốc, xem khác biệt trước khi ghi đè).
+- [x] Đồng bộ 3 bản skill (lấy `skills/` làm gốc, xem khác biệt trước khi ghi đè).
 - [x] Xử lý Q5, Q6 (chuyển `demo/pydeps` và sửa `render_video.py` trước khi xoá `demo/`).
-- [ ] Theo Q4: thêm luật ignore media, `git rm --cached` (file vẫn còn trên máy). Lưu ý: khi merge hoặc checkout ở máy/bản khác, các file này sẽ bị xoá ở đó.
+- [x] Theo Q4: thêm luật ignore media, `git rm --cached` (file vẫn còn trên máy). Lưu ý: khi merge hoặc checkout ở máy/bản khác, các file này sẽ bị xoá ở đó. **Kể cả máy này:** merge nhánh vào `main` cũng xoá media khỏi thư mục làm việc, nên sau khi merge phải chép lại từ bản sao lưu.
 
 **Xong khi:** test và `pair_status --all` giống mốc.
 
@@ -185,4 +185,4 @@ Xoá media khỏi lịch sử git (`git filter-repo`) phải viết lại lịch
 | Ngày | Giai đoạn | Đã làm | Kết quả kiểm tra |
 |---|---|---|---|
 | 2026-12-24 | 0 | Sao lưu `../ai_postcast_english_learning.backup-2026-12-24`, mốc `../ai_postcast_english_learning.baseline-2026-12-24`, tạo nhánh. Chưa lấy ảnh stills/thumbnail; chưa xử lý 3 nhánh feature | Số file bản sao khớp |
-| 2026-12-24 | 1 | Ignore rác; bỏ theo dõi pyc; Q5 (gộp `views_golden`, `faces_png`, `sheets_png` vào V1.1 rồi xoá 2 bản kia); Q6 (`pydeps` sang `animation/common/`); đồng bộ `.memlog.md`. **Còn:** `how-to-judge.md` bản `.agents`, Q4 | `pair_status --all` giống mốc; test `common`, `dialogue`, `lesson`, `narron-video` (chạy từ gốc) đạt |
+| 2026-12-24 | 1 | Ignore rác; bỏ theo dõi pyc; Q5 (gộp `views_golden`, `faces_png`, `sheets_png` vào V1.1 rồi xoá 2 bản kia); Q6 (`pydeps` sang `animation/common/`); đồng bộ `.memlog.md`. Đưa đoạn riêng của `how-to-judge.md` bản `.agents` vào `skills/` và `.claude/`; Q4 (ignore và bỏ theo dõi media) | `pair_status --all` giống mốc; test `common`, `dialogue`, `lesson`, `narron-video` (chạy từ gốc) đạt |

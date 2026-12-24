@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .DS_Store
+# media is kept outside git
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.mov
