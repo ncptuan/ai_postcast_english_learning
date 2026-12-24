@@ -594,3 +594,12 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 - Còn ba chữ tính trễ quá 0,35 giây: "French." (câu 12) 0,41, "French?" (câu 14) 0,36, "France" (câu 20) 0,53. Chữ cuối là do mốc từ dài 0 giây.
 - Khác cột Bảng vì bảng chỉ viết chữ được nói: không vẽ mũi tên đổi câu (câu 8, 14), không gạch chân (câu 13, 17); câu 16 viết "am" thay cho "Yes, I am."; câu 26 viết "not", "yes or no question" thay cho "+ not", "Are you ...?"; câu 9 giữ câu sai đã gạch cạnh câu đúng.
 - Narron chưa nghe audio và chưa duyệt video. Chưa ghi `lesson audio`.
+
+## 2026-12-24: video lesson A1-03
+
+- Narron yêu cầu dựng tiếp A1-03. Đã xuất `animation/A1-03-lesson/A1-03-lesson.vertical.mp4`, `A1-03-lesson.mp4` và `A1-03-lesson.en.srt`.
+- `board.json` mới, không sửa phần dùng chung.
+- Kiểm: không viết sớm, phụ đề không đè chữ, xem ảnh hai khung mỗi 5 giây.
+- Còn bốn chữ viết trễ quá 0,35 giây: "listening." và "listening?" ở câu 16 (0,45), "listening?" hai lần ở câu 19 (0,41 và 0,42).
+- Khác cột Bảng vì bảng chỉ viết chữ được nói: không gạch dưới, không mũi tên đổi câu; câu 27 viết "verb ing", "yes or no" thay cho "verb-ing", "Are you ...?"; câu 29 viết "are you ____". Câu 9 và 19 giữ câu sai đã gạch cạnh câu đúng.
+- Narron chưa nghe audio và chưa duyệt video. Chưa ghi `lesson audio`.
