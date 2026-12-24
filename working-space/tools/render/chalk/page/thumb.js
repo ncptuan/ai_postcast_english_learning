@@ -51,11 +51,12 @@ function halves(str) {
 // One size for all three words, small enough that the widest stays in its column.
 const wordCap = (base, limit) => Math.min(...words.map(w => base * Math.min(1, limit / latinWidth(w, base))));
 
+// Upload pickers and profile grids crop a vertical cover to the middle 3:4 (y 240..1680), so everything sits inside it.
 if (tall) {
-  const wc = wordCap(180, 500);
-  tabs(330, 62, 44);
-  words.forEach((w, i) => { const y = 740 + i * 300; text(w, 340, y, wc, 'yellow', .11); figure(figures[i], 760, y - 75, 240); });
-  halves(line).forEach((part, i) => text(part, W / 2, 1550 + i * 160, 100, 'white', .1, 860));
+  const wc = wordCap(145, 400);
+  tabs(450, 54, 36);
+  words.forEach((w, i) => { const y = 720 + i * 235; text(w, 360, y, wc, 'yellow', .11); figure(figures[i], 730, y - 60, 190); });
+  halves(line).forEach((part, i) => text(part, W / 2, 1390 + i * 125, 82, 'white', .1, 800));
 } else {
   const wc = wordCap(240, 490);
   tabs(150, 64, 90);
@@ -75,4 +76,9 @@ ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
 ctx.lineWidth = F * 2; ctx.strokeStyle = podcast ? '#e25b3a' : '#c8955a'; ctx.strokeRect(0, 0, W, H);
 ctx.lineWidth = 4; ctx.strokeStyle = podcast ? '#9c3a24' : '#8c5f31'; ctx.strokeRect(F, F, W - 2 * F, H - 2 * F);
 for (const s of strokes) { s.t0 = 0; s.t1 = .001; bake(s, 2.5); drawStroke(ctx, s, 1); }
+if (tall) {                                     // fail the render instead of shipping a cover that gets cut
+  const ys = strokes.flatMap(s => s.pts.map(p => p[1]));
+  const top = Math.min(...ys), bottom = Math.max(...ys);
+  if (top < 280 || bottom > 1640) throw new Error(`short cover outside the safe area: y ${Math.round(top)}..${Math.round(bottom)}`);
+}
 window.READY = true;
