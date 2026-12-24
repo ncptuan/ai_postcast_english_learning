@@ -1,0 +1,26 @@
+{
+  "audio": "../../audio/NS-02.mp3",
+  "script": "../../script/NS-02.txt",
+  "out": "NS-02.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "module": "../../../../../tools/render/narron/narron.mjs",
+      "export": "NARRONS",
+      "view": "34",
+      "dir": 1,
+      "x": 390,
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Priya",
+      "module": "./priya.mjs",
+      "export": "PRIYA",
+      "finish": "finishPriya",
+      "view": "34",
+      "dir": -1,
+      "x": 890,
+      "color": [214, 206, 242]
+    }
+  ]
+}

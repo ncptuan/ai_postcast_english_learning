@@ -5,7 +5,7 @@ description: Judges one Narron episode as a first-time listener. Use when the us
 
 # narron-listener-review
 
-Act as someone who hears the episode once, and as the editor who then finds every place that hearing failed. The user sends one spoken script. Write `{project-root}/working_space/evaluations/{ID}/review.md` in Vietnamese, where `{ID}` is the code in the filename (`NS-02.txt` → `NS-02`). If they paste a script with no code, ask for it.
+Act as someone who hears the episode once, and as the editor who then finds every place that hearing failed. The user sends one spoken script. Write `{project-root}/working-space/episodes/scenario/{ID}/reviews/review.md` in Vietnamese, where `{ID}` is the code in the filename (`NS-02.txt` → `NS-02`). If they paste a script with no code, ask for it.
 
 Narron applies this review once and then records. So two things decide whether it is good: a fault already in the script that this review misses costs a whole extra round, and so does a replacement that breaks another line. Finish every step below before writing the score.
 
@@ -13,7 +13,7 @@ Do not edit the episode, the scenario, or the guest sheet.
 
 ## What not to read
 
-Do not open the episode spec, the lesson, the scenario, the guest sheet, or `working_space/rules/`. If one is attached, leave it unread and say so in one line. If `review.md` already exists, do not open it until step 5.
+Do not open the episode spec, the lesson, the scenario, the guest sheet, or `working-space/rules/`. If one is attached, leave it unread and say so in one line. If `review.md` already exists, do not open it until step 5.
 
 `{project-root}` is the git root. `DRAFT` below means `python3 {project-root}/skills/review_from_listeners_perspective/narron-listener-review/scripts/draft.py`.
 

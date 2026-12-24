@@ -1,0 +1,26 @@
+{
+  "audio": "../../audio/A1-02.mp3",
+  "script": "../../script/A1-02.txt",
+  "out": "A1-02.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "module": "../../../../../tools/render/narron/narron.mjs",
+      "export": "NARRONS",
+      "view": "34",
+      "dir": 1,
+      "x": 390,
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Mateo",
+      "module": "./mateo.mjs",
+      "export": "MATEO",
+      "finish": "finishMateo",
+      "view": "34",
+      "dir": -1,
+      "x": 890,
+      "color": [176, 206, 236]
+    }
+  ]
+}

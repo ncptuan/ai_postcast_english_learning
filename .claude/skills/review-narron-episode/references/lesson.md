@@ -2,11 +2,11 @@
 
 The contract is `{project-root}/_bmad-output/specs/spec-lesson-video/SPEC.md`. The story tests in this skill (life, two people, stops) do not apply to the lesson. It is a lecture.
 
-Read `lesson/{course}/{ID}/pair.md`, `lesson.md`, `dialogue/episodes/{ID}-lesson.txt`, the lesson file, and the podcast txt. Paths are under `{project-root}/working_space/`.
+Read `episodes/scenario/{ID}/pair.md`, `lesson.md`, `episodes/scenario/{ID}/script/{ID}-lesson.txt`, the lesson file, and the podcast txt. Paths are under `{project-root}/working-space/`.
 
 ## Checks, in order
 
-1. Run `python3 working_space/lesson/pair_status.py {ID}`. Report every problem it lists: table and txt differ, word count, pauses, a shared sentence missing, the answer said aloud. Do not count these by hand.
+1. Run `python3 working-space/tools/status/pair_status.py {ID}`. Report every problem it lists: table and txt differ, word count, pauses, a shared sentence missing, the answer said aloud. Do not count these by hand.
 2. Go through the lesson file item by item. Each rule and example in the script is in that file. List items the script should teach and does not.
 3. No sentence that is easy but wrong. No rule that forbids something the lesson file allows.
 4. With the sound off, the Bảng column alone still gives the main idea.
@@ -25,8 +25,8 @@ The script check cannot do items 2 to 9. A `liên kết đạt` line is not a pa
 
 ## Report
 
-In Vietnamese. A verdict of its own for the lesson (đạt or chưa đạt), then the changes, each with a row number and a replacement. Then add a `Review` section to `docs/lesson-{ID}-tracking.md`: what was checked, the results, and a row in `## Bài học cho workflow` for each mistake the workflow should have caught. Update it again after the fixes are applied.
+In Vietnamese. A verdict of its own for the lesson (đạt or chưa đạt), then the changes, each with a row number and a replacement. Then add a `Review` section to `docs/tracking/lesson-{ID}-tracking.md`: what was checked, the results, and a row in `## Bài học cho workflow` for each mistake the workflow should have caught. Update it again after the fixes are applied.
 
 ## Applying the fixes
 
-Only when Narron asks. Change the same row in `lesson.md` and in the txt, run the script check again, then `python3 working_space/lesson/pair_status.py record {ID} lesson write`. If the lesson audio already exists, say which lines must be recorded again; a changed txt makes that audio `đã cũ`. Then run `pair_status.py {ID}` again: the link must still say `liên kết đạt`.
+Only when Narron asks. Change the same row in `lesson.md` and in the txt, run the script check again, then `python3 working-space/tools/status/pair_status.py record {ID} lesson write`. If the lesson audio already exists, say which lines must be recorded again; a changed txt makes that audio `đã cũ`. Then run `pair_status.py {ID}` again: the link must still say `liên kết đạt`.

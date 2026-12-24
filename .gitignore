@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# media is kept outside git
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.mov
+
+# restructure: rules that used to live in dialogue/ and animation/
+working-space/episodes/scenario/*/audio/
+working-space/episodes/scenario/*/video/*-lesson/out/
+working-space/**/.env
+working-space/**/voices.json
+_migration/manifest.json

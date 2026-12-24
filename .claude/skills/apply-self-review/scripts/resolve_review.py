@@ -5,7 +5,7 @@
 """Resolve a self-review file to its Narron episode.
 
 The episode id is the name of the folder that contains the review, for both
-evaluations/{ID}/self-review.md and evaluations/self-review/{ID}/self-review.md.
+episodes/scenario/{ID}/reviews/self-review.md and .../reviews/self-review/self-review.md.
 Stdout is one JSON object. Diagnostics go to stderr.
 Exit 0 when the spoken episode exists, 1 when the id or episode does not, 2 on usage errors.
 """
@@ -18,15 +18,13 @@ import re
 import sys
 from pathlib import Path
 
+# narron_paths is found from the repo root, so this works from every skill copy.
+for _folder in Path(__file__).resolve().parents:
+    if (_folder / "working-space" / "tools" / "narron_paths.py").is_file():
+        sys.path.insert(0, str(_folder / "working-space" / "tools"))
+import narron_paths as P  # noqa: E402
+
 EPISODE_ID = re.compile(r"^(?:NS|[A-C][12])-\d{2,}$")
-
-
-def project_root(start: Path) -> Path | None:
-    for folder in (start, *start.parents):
-        episodes = folder / "working_space" / "dialogue" / "episodes"
-        if episodes.is_dir():
-            return folder
-    return None
 
 
 def one_match(paths: list[Path]) -> Path | None:
@@ -40,7 +38,7 @@ def resolve(review: Path) -> tuple[dict, int]:
     if not review.is_file():
         return {"error": "review file not found", "review": str(review)}, 1
 
-    episode_id = review.parent.name
+    episode_id = P.review_id(review)
     if not EPISODE_ID.match(episode_id):
         return {
             "error": "folder name is not an episode id",
@@ -48,7 +46,7 @@ def resolve(review: Path) -> tuple[dict, int]:
             "folder": episode_id,
         }, 1
 
-    root = project_root(review)
+    root = P.find_project_root(review)
     if root is None:
         return {
             "error": "project root not found from the review path",
@@ -56,10 +54,11 @@ def resolve(review: Path) -> tuple[dict, int]:
             "id": episode_id,
         }, 1
 
-    episode = root / "working_space" / "dialogue" / "episodes" / f"{episode_id}.txt"
-    plan = root / "working_space" / "lesson_plan"
-    scenarios = sorted(plan.glob(f"*/conversations/{episode_id}/scenario.md"))
-    guests = sorted(plan.glob(f"*/conversations/{episode_id}/guest_into.md"))
+    ws = P.workspace(root)
+    episode = P.script(ws, episode_id, "podcast")
+    talks = P.podcast_dirs(ws, episode_id)
+    scenarios = [t / "scenario.md" for t in talks if (t / "scenario.md").is_file()]
+    guests = [t / "guest_into.md" for t in talks if (t / "guest_into.md").is_file()]
     scenario = one_match(scenarios)
     guest = one_match(guests)
     missing = []

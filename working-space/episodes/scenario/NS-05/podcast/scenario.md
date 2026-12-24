@@ -1,0 +1,165 @@
+# NS-05 — Kịch bản
+
+Lời thu: `working-space/episodes/scenario/NS-05/script/NS-05.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng: `guest_into.md`.
+
+## Hàng
+
+| | |
+| --- | --- |
+| ID | NS-05 |
+| Tập | Bài nói có kiểm soát |
+| Bậc | A2 |
+| Trục | Thước phát âm trên bài nói có kiểm soát. Abstract: shadowing can help improve comprehensibility, intelligibility, and accentedness, rồi such as fluency and prosody. Segmental inconclusive. Over reliance, hai chữ. Kết luận tách fluency khỏi prosody, prosody kèm albeit more tentatively. Ba mươi mốt nghiên cứu có đo phát âm không phải bốn mươi tư sau sàng |
+| Từ mới | Không khóa. Hàng không có ô chủ đề từ |
+| Hướng | Asha xin lời khuyên. Cô hỏi trang review có được làm câu trả lời cho Idris không, để khỏi nói việc cô đã làm với cây dương xỉ. Cô không đến để học các bước nhại |
+| Chỗ ngồi | Bàn bếp nhà Narron, chiều thứ Bảy. Thẻ cô viết cho cây của Idris trong tay Asha. Trang review trên bàn đó, cạnh điện thoại của cô. Chậu dương xỉ nâu ở bồn rửa bếp nhà cô, không ở đây. Không số nhà, không tên đường, không tên chỗ làm |
+| Mở | Câu đầu: Asha tưới cây không phải của cô, chủ cây chưa biết tưới bao lâu một lần. Câu hai là việc người nghe làm được hôm nay: nghe vì sao một thẻ đọc tốt không phải là lời còn phải nói (`Today you'll hear why a card you read well is not the words you still have to say.`). Việc của Asha: thẻ dễ cho Idris theo, ông vẫn cần nghe cô đã làm gì với cây. Rồi chào kênh. Narron giới thiệu Asha, bàn bếp nhà Narron, chiều thứ Bảy, thẻ, trang review, chậu ở bồn rửa bếp nhà cô, tin nhắn một giờ trước (how is it? Just tell me), mười giờ sáng mai. Asha chào Hi và hỏi trang này có được làm câu trả lời không. Khoảng dưới một phút |
+
+Lời thoại 1403 từ. Ở khoảng 160 từ một phút, khoảng 8,8 phút. Dưới cửa sổ thường 12–15 phút.
+
+Giọng bài: thoải mái. Câu đùa nằm trong chuyện: Narron hỏi thẻ có nói gì cô làm ban đêm không, Asha đáp không, thẻ chỉ nói một tuần một lần, Idris theo được thẻ, lá vẫn nâu. Câu đùa không vào lời giải, không chế giễu người học, không thay lần dừng.
+
+Không gọi người nghe là Listener. Hai lần dừng, cho hai chỗ không thay được cho nhau: ba thước trên abstract, và bài nói có kiểm soát. Bình tưới gọi là the jug (không dùng can, vì trùng can động từ). `[clear]` hai lần: câu mở, và câu chốt của lần dừng hai. Lần dừng một không có `[clear]`. Không thêm `[clear]` cho đủ số.
+
+Bài không khóa từ. Không gloss kiểu `you know`. Tên năm thước giữ tiếng Anh của bài. Nghĩa trong lần dừng lấy gloss của bài cho comprehensibility và intelligibility, không lấy định nghĩa từ điển.
+
+Tuổi 34 chỉ ở `guest_into.md`, không nói trong thoại.
+
+## Chuyện
+
+Mục này là đời Asha. Thứ tự nói nằm ở file thoại.
+
+Asha người Kenya. Sống gần Narron. Chiều thứ Bảy ngồi ở bàn bếp nhà Narron. Trong tay là thẻ chăm cây. Trên bàn là một trang review. Chậu dương xỉ của Idris ở bồn rửa bếp nhà cô. Đất trong chậu ướt. Lá đã nâu và mềm. Sáng nay cô đặt ngón tay vào đất, còn ướt, rồi cất bình của Idris vào tủ. Một giờ trước ông nhắn lại how is he, chỉ nói cho ông. Mười giờ sáng mai ông đến bếp nhà cô.
+
+Hai tuần trước, thứ Bảy, ở cửa nhà cô. Lá còn xanh. Cô nói thuộc lòng dòng trên thẻ: Water once a week. Ông hiểu dòng đó, cười, đặt chậu và cái bình của ông vào tay cô rồi để lại, vì ông đi vắng hai tuần. Ở cửa cô không nói gì thêm. Cô mang chậu và bình về bồn rửa nhà cô. Mỗi đêm cô dùng bình tưới và không nói với ông. Cô cứ nói thẻ.
+
+Cô có một bản thu cô nói thẻ. Mỗi đêm cô bật bản thu và nói chữ trên thẻ cùng nó. Trang gọi việc đó là shadowing. Sau hình mặt trời của ông, cô muốn gửi ông một thứ tốt. Rồi cô gửi ông bản thu, vì thẻ là việc cô làm tốt được. Với cô đó là thẻ và bản thu, không phải một bài dạy độ trễ. Thứ Tư ông viết I can follow you, và viết cô nghe nhẹ hơn trên bản thu. Cô nghĩ có thể giọng Kenya của cô nhỏ lại. Narron nói đó là accentedness. Narron hỏi thẻ có nói gì cô làm ban đêm không, cô đáp không, thẻ chỉ nói một tuần một lần. Cô tập thẻ mỗi đêm, không đặt ngón tay vào đất. Sáng mai ông nhìn đất trong chậu. Ông không cần thẻ cho việc đó.
+
+Tối thứ Sáu, ở nhà. Cô suýt gửi một câu khen gộp ba thước cho ngày mai.
+
+Sáng thứ Bảy, ở bồn rửa, không có ai khác. Cô nói I watered you every night với cây. Ra chậm và bẹt. Thẻ có nhịp, câu đó thì không. Narron: cô nói thẻ nhiều lần, câu đó chỉ một lần, với cây.
+
+Cô muốn âm của chữ week được tính. Trang nói segmental inconclusive. Hai nghiên cứu báo âm khá hơn, và trang nói cách làm của hai nghiên cứu đó có vấn đề. Hai nghiên cứu inconclusive. Câu trang đứng là overall effect inconclusive. Cả bốn dùng bài nói có kiểm soát. Hai báo khá hơn không phải số không, và không nằm với câu can help. Âm của week ở lại trên thẻ. Chúng không phủ đất ướt trong chậu.
+
+Cô suýt gửi câu người học thấy interesting, enjoyable, and effective để khỏi nói bình tưới. Narron sửa trong chuyện. Cô giữ các đêm đó. Cô không gửi câu đó thay cho bình tưới.
+
+Rồi trang gọi chỗ dựa quá nhiều vào bài nói có kiểm soát. Thẻ đọc thành tiếng, bản thu, và câu thuộc lòng là ba việc của cô. Tin của ông là người nghe phán xét bản thu. Nhịp nhanh là một số đo. Trang không nói người nghe không thấy khác. Tin đó vẫn không phải đất trong chậu. Ba mươi mốt nghiên cứu đo phát âm: hai mươi chỉ bài có kiểm soát, bốn chỉ nói không đọc thẻ, bốn cả hai, bốn không rõ. Cô không được bảo trang không có nói tự do. Bốn mươi tư sau sàng không phải ba mươi mốt này. Đọc thẻ khá hơn có thể không hiện ra khi cô nói việc đã làm. Trang nói may not. Trang không in một kết quả đã đo rằng nói tự do đứng yên. Câu dành cho nghiên cứu sau là việc còn thiếu, không phải dòng cô nhắn tối nay.
+
+Cô cũng không bảo trang còn đang chờ. File phụ ghi submitted, under review, nộp 2 tháng 4 năm 2025. Nhãn đó là của file. Tạp chí nhận 7 tháng 8 năm 2025. Đăng online 1 tháng 9 năm 2025. Ngày in trên bản ghi Crossref là 3 tháng 7 năm 2025. Ngày 3 tháng 7 không phải ngày online. Các mốc đó không nói cô đã làm gì với bình tưới.
+
+Narron gợi ý cô tự nhắn: lá nâu, tôi dùng bình mỗi đêm, khi ông đến hãy nhìn đất (`You could just text him...`). Cô cảm ơn và từ chối, vì lần trước cô nhắn it's fine, lần này cô muốn nói (`Last time I texted, it's fine. This time I'll say it.`). Cô gọi từ bếp Narron. Cô nói cô không làm theo thẻ, cô tưới bằng bình của ông mỗi đêm, lá nâu và mềm, đất còn ướt. Khi ông đến hãy nhìn đất. Cô sẽ cất thẻ trước khi ông đến, cô không đọc. Ông nói sẽ nhìn đất, ngày mai không thẻ. Cô không gửi trang review. Trang ở lại trên bàn bếp Narron.
+
+## Gloss
+
+Không có từ mới. Không câu `you know`.
+
+Trong lần dừng một, Narron nói gloss của bài: comprehensibility is how easy the card was to follow, và intelligibility is whether he got the message. Không lấy nghĩa từ điển possible to understand cho cả hai. Accentedness là độ giọng nổi trên bản thu, không phải giọng Kenya như giọng một vùng.
+
+## Ba chỗ Asha nói vì chuyện cần
+
+Mỗi chỗ vài mốc khác nhau. Không đọc lại một câu cho đủ số.
+
+Ba thước comprehensibility, intelligibility, accentedness:
+
+1. Cửa nhà cô, hai tuần trước. Mới: ông hiểu Water once a week. Trang gọi đó là intelligibility.
+2. Tin thứ Tư. Mới: I can follow you. Cô nghe nhẹ hơn trên bản thu, cô nghĩ có thể giọng Kenya nhỏ lại, Narron nói đó là accentedness.
+3. Tối thứ Sáu. Mới: câu in general the evidence presented suggests that shadowing training can help improve learners' comprehensibility, intelligibility, and accentedness. Cô suýt gửi cả câu như một lời khen cho sáng mai.
+
+Bài nói có kiểm soát:
+
+1. Câu over reliance, hai chữ, và lack of connection. Mới: ba việc của cô là đọc thẻ, bản thu, câu thuộc lòng. Tin của ông phán xét bản thu. Nhịp nhanh là số đo. Trang không nói người nghe không thấy khác. Tin đó không phải đất trong chậu.
+2. Ba mươi mốt nghiên cứu đo phát âm. Mới: hai mươi chỉ bài có kiểm soát, bốn chỉ spontaneous, bốn cả hai, bốn không rõ. Không được nói trang không có nói tự do. Bốn mươi tư không phải ba mươi mốt.
+3. May not directly translate, và hai loại bài nói là hai việc khác nhau phải xét riêng. Mới: đọc thẻ khá hơn không có nghĩa buổi nói ở bồn rửa đã khá hơn, và trang không in kết quả nói tự do đứng yên.
+4. Câu future studies. Mới: việc đó còn phải làm. Không phải dòng cô nhắn tối nay về cây.
+
+Segmental nói trước khối bài có kiểm soát, trên chữ week, không thành lần dừng thứ tư. Xem mục dưới.
+
+## Một câu lệch, sửa trong chuyện, không thành lần dừng
+
+Cô suýt gửi dòng interesting, enjoyable, and effective để khỏi nói bình tưới. Narron nói đó là lời người học, không phải cây, không phải mọi người học. Kết luận thêm generally và vẫn là appear to view. Trang còn có boredom và lack of enjoyment. Abstract nói a predominance of survey-based research and teacher-collected data. Phần lớn phiếu và buổi hỏi nhiều khả năng do giáo viên thu, và trang nói điều đó có thể đẩy câu khen lên. Cô giữ các đêm với thẻ. Cô không gửi dòng đó thay bình tưới. Chuyện sang câu over reliance. Một lần sửa không khép chuyện.
+
+Chỗ segmental không phải một câu cô nói sai rồi được sửa. Cô nói đúng: hai nghiên cứu báo âm khá hơn, cách làm của hai nghiên cứu đó có vấn đề, hai nghiên cứu inconclusive, câu tổng là the overall effect of shadowing on segmental control can be considered inconclusive, cả bốn dùng bài có kiểm soát, hai báo khá hơn không phải số không, và không đứng với câu can help. Narron chỉ chốt âm của week ở trên thẻ, không phủ đất ướt. Không thêm `[clear]`. Lần dừng thứ tư sẽ thành `[clear]` thứ ba.
+
+## Hai lần dừng
+
+Asha không giảng. Narron không liệt kê các câu cô vừa nói.
+
+Lần một, sau câu cô suýt gửi ba thước như một lời khen. Câu đang nói:
+
+`It says, in general, the evidence presented suggests that shadowing training can help improve learners' comprehensibility, intelligibility, and accentedness. I was going to send him that as one compliment for tomorrow.`
+
+Narron:
+
+`That is three different things, and his text only covers the card. Comprehensibility is how easy you were to follow. That's his text: I can follow you. Intelligibility is whether he got what you said. At your door he did: water once a week. The jug was never part of it.`
+
+`Accentedness is the third thing. It is how noticeable an accent sounds to a listener, here on that recording of a card. Lighter on the card doesn't tell you how you'll sound saying what you did.`
+
+Lần dừng một không có `[clear]`; câu cuối của Narron là câu về accentedness. Quay lại: `Still Friday night. What else did the page say?` Cô nói trang dùng bài nói có kiểm soát.
+
+Lần hai, sau câu của Asha về trang. Câu đang nói:
+
+`No. It's about reading a card out loud. Nobody on that page watered a fern.`
+
+Narron:
+
+`A clear card is not the words you still have to say to him.`
+
+Câu `[clear]` là câu duy nhất Narron nói ở lần dừng này. Quay lại: `This morning, at your sink. Did you say out loud what you did to the fern?` Cô nói cô đã nói với cây.
+
+## Khép
+
+Narron gợi ý cô tự nhắn. Cô từ chối vì lần trước chính cô nhắn it's fine, lần này cô muốn nói ra. Cô gọi từ bàn này. Idris nói sẽ nhìn đất, ngày mai không thẻ. Cô không gửi trang. Narron chào để khép chuyện: `I'm glad, Asha.` Rồi Narron hỏi, Asha trả lời một lượt (không đọc lại ba định nghĩa):
+
+Narron: `So which of those three words covers the jug?`
+
+Asha: `None of them. They were all about the card.`
+
+Sau đó Narron mời người nghe một việc của chính họ:
+
+`Think of a card you can read clearly. What would you say without that card, to the person who needs to hear it?`
+
+Người nghe nói theo hoặc không. Sau lượt trả lời trên, Asha còn ngồi đến hết lời chào tạm biệt và không nói thêm. Sau lần dừng hai, bài không nói lại phán quyết về trang review (không có đoạn "So what is the page for?" thứ hai). Narron không gloss, không dừng, không dùng `[clear]`.
+
+`That's the end of today's episode.`
+
+`Please subscribe on YouTube or like this video.`
+
+`You can also follow us on Facebook and TikTok, or support the show with a donation. The links are in the description.`
+
+`See you in the next episode. Bye.`
+
+## Đã rút khỏi thoại sau review (A2)
+
+Không nói: segmental, câu interesting/enjoyable/effective, over reliance và lack of connection nguyên văn, 31 nghiên cứu (20/4/4/4), tám nghiên cứu fluency, một lớp có giáo viên, future studies, và các ngày của file phụ/Crossref. Không nói thêm sau review NS-05: 44 nghiên cứu, such as fluency and prosody, fluency, prosody, rhythm, intonation, weak forms, pitch, bản thu nhanh và giọng bẹt, Idris ở bàn bếp nhà ông, cái đĩa lấy đi, bình sits by the pot. Mốc thêm cho cùng chuyện: đêm thứ ba lá nâu đầu tiên, đĩa nước dưới chậu, tin một tuần sau "how is it?" và hình mặt trời, tưới hai lần sau tin thứ Tư, bình của Idris cất vào tủ, Idris hỏi về đĩa nước.
+
+## Để ngoài
+
+Nói rõ vì không có mốc trong đời này, hoặc vì nói ra sẽ trộn hai chỗ bài giữ riêng. Không phải lỗ của tập.
+
+Không dạy bước nhìn script, không dạy without a script như một quy tắc. Không dạy độ trễ, liều phút, nói cùng lúc như bài tập, listen-and-repeat, tám nghiên cứu nhắc trễ bị loại. Câu cô nói thẻ trong lúc audio chạy chỉ để bản thu là việc của cô, không phải bài độ trễ. Không dạy tốc độ 0,75 hay 0,5, không dạy ghi âm rồi nghe lại như mẹo, không dạy bài 45 giây, không dạy bảy ngày.
+
+Không biến can-do A2 thành kết quả. Không nói local area hay local geography.
+
+Không dạy nghĩa accent B1, giọng một vùng, như thể đó là accentedness. Không dạy fluency B2, easily, well, and quickly. Không dạy nghĩa từ điển của prosody, rhythm and intonation, thay cho bốn mục của kết luận. Ngữ điệu chỉ là một trong bốn. Không lấy possible to understand của từ điển làm gloss của bài.
+
+Không nói 6 hay 7/9. Không nói ten out of eleven hay seven out of nine. Không nói 34 hay 26, để khỏi gọi một trong bốn mẫu số là số của mọi thước. Bốn mươi tư là sau sàng. Ba mươi mốt là số có đo phát âm. Không nêu tên Hori, Foote, Wang, Yavari. Không nêu tên tác giả, vì một tên rồi biến mất. Không đọc tên tạp chí. Không nói meta-analysis, narrative synthesis, hay một effect size gộp.
+
+Không sửa over reliance thành overreliance. Abstract giữ hai chữ. Thân bài có chỗ viết một chữ. Tập không dạy đó là một quy tắc chính tả.
+
+Không gọi mọi kết quả fluency là bài nói có kiểm soát. Không gọi một nghiên cứu nói trong lớp là bằng chứng nói tự do của cả review. May not directly translate không phải một kết quả đã đo rằng nói tự do không đổi. Không nói người nghe không thấy khác. Lack of connection giữ nguyên chỗ đó.
+
+Không gộp 3 tháng 7 năm 2025 với 1 tháng 9 năm 2025. Ngày in là bản ghi Crossref. Ngày online là trang tạp chí. Không nói file under review nghĩa là bài chưa được nhận. Không nói ngày Received của tạp chí, để khỏi dính với ngày nộp file phụ. Không nói DOI, số trang, cỡ file.
+
+Không nói âm nối, elision, linking. The và to trong buổi sáng là weak forms trên kết luận. Không nói 64%, 73,1%, 85% sẽ tiếp tục shadowing. Không so shadowing với tracking.
+
+Câu định nghĩa kỹ thuật, without a script, simultaneity, short lag, khác listen-and-repeat, không nói. Cách làm thuộc các tập trước. Tập này giữ thước.
+
+## YouTube
+
+Chỉ ở file này.
+
+ID: NS-05. Khách: Asha.
+
+Narron talks with one guest about real life, in clear English. The title shows the level. Each episode teaches one lesson and two or three new words, then you can say the new sentences with them.
+
+[A2] Narron and Asha talk about Idris's fern, the care card she read to him, and the review page she almost sends instead of saying she watered it every night. This episode teaches the pronunciation measures on controlled speaking tasks: comprehensibility, intelligibility, and accentedness are not one compliment; a clear reading of the card may not be the talk she still has to give. This row locks no new words. Say one line about your own life if you want, then say the last sentences with us. Follow on Facebook: [link]. Follow on TikTok: [link]. Donate: [link].

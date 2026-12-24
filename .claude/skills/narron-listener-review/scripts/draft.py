@@ -5,7 +5,7 @@
 """Keep the reviewed script and a trial copy of its fixes beside the review.
 
 start <episode.txt>   save base.txt (what was heard) and draft.txt (to edit) in
-                      evaluations/{ID}/draft/, then print the numbered script and
+                      episodes/scenario/{ID}/reviews/draft/, then print the numbered script and
                       every line that says a number, a time or a day.
 show <episode.txt>    print the numbered draft.
 diff <episode.txt>    print every line that differs between base and draft.
@@ -22,6 +22,12 @@ import difflib
 import re
 import sys
 from pathlib import Path
+
+# narron_paths is found from the repo root, so this works from every skill copy.
+for _folder in Path(__file__).resolve().parents:
+    if (_folder / "working-space" / "tools" / "narron_paths.py").is_file():
+        sys.path.insert(0, str(_folder / "working-space" / "tools"))
+import narron_paths as P  # noqa: E402
 
 EPISODE_ID = re.compile(r"(?:NS|[A-C][12])-\d{2,}")
 FACT = re.compile(
@@ -41,11 +47,11 @@ def paths(episode: Path) -> tuple[Path, Path, Path]:
         raise FileNotFoundError(f"episode not found: {episode}")
     if not match:
         raise FileNotFoundError(f"no episode id in file name: {episode.name}")
-    for folder in episode.parents:
-        if (folder / "working_space" / "dialogue").is_dir():
-            home = folder / "working_space" / "evaluations" / match.group(0) / "draft"
-            return episode, home / "base.txt", home / "draft.txt"
-    raise FileNotFoundError("project root not found above the episode")
+    root = P.find_project_root(episode.parent)
+    if root is None:
+        raise FileNotFoundError("project root not found above the episode")
+    home = P.review_draft_dir(P.workspace(root), match.group(0))
+    return episode, home / "base.txt", home / "draft.txt"
 
 
 def lines(path: Path) -> list[str]:

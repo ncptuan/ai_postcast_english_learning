@@ -13,10 +13,7 @@ from pathlib import Path
 SCRIPT = Path(__file__).resolve().parents[1] / "resolve_review.py"
 REAL_REVIEW = (
     Path(__file__).resolve().parents[5]
-    / "working_space"
-    / "evaluations"
-    / "A1-07"
-    / "self-review.md"
+    / "working-space/episodes/scenario/A1-07/reviews/self-review.md"
 )
 
 
@@ -29,18 +26,15 @@ def run(review: Path) -> subprocess.CompletedProcess[str]:
     )
 
 
+def scenario(root: Path, episode_id: str) -> Path:
+    return root / "working-space" / "episodes" / "scenario" / episode_id
+
+
 def plant(root: Path, episode_id: str, review_parent: Path) -> Path:
-    episode = root / "working_space" / "dialogue" / "episodes"
-    episode.mkdir(parents=True)
-    (episode / f"{episode_id}.txt").write_text("Narron: [warmly] Hi.\n", encoding="utf-8")
-    conv = (
-        root
-        / "working_space"
-        / "lesson_plan"
-        / "beginning_to_c2"
-        / "conversations"
-        / episode_id
-    )
+    script = scenario(root, episode_id) / "script"
+    script.mkdir(parents=True)
+    (script / f"{episode_id}.txt").write_text("Narron: [warmly] Hi.\n", encoding="utf-8")
+    conv = scenario(root, episode_id) / "podcast"
     conv.mkdir(parents=True)
     (conv / "scenario.md").write_text("scenario", encoding="utf-8")
     (conv / "guest_into.md").write_text("guest", encoding="utf-8")
@@ -51,10 +45,10 @@ def plant(root: Path, episode_id: str, review_parent: Path) -> Path:
 
 
 class ResolveReviewTest(unittest.TestCase):
-    def test_id_folder_directly_under_evaluations(self) -> None:
+    def test_id_folder_directly_under_reviews(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            review = plant(root, "A1-07", root / "working_space" / "evaluations" / "A1-07")
+            review = plant(root, "A1-07", scenario(root, "A1-07") / "reviews")
             result = run(review)
             self.assertEqual(result.returncode, 0, result.stderr)
             payload = json.loads(result.stdout)
@@ -69,7 +63,7 @@ class ResolveReviewTest(unittest.TestCase):
             review = plant(
                 root,
                 "NS-03",
-                root / "working_space" / "evaluations" / "self-review" / "NS-03",
+                scenario(root, "NS-03") / "reviews" / "self-review",
             )
             numbered = review.parent / "self-review-2.md"
             numbered.write_text("later notes", encoding="utf-8")
@@ -82,8 +76,8 @@ class ResolveReviewTest(unittest.TestCase):
     def test_folder_name_is_not_an_episode_id(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / "working_space" / "dialogue" / "episodes").mkdir(parents=True)
-            folder = root / "working_space" / "evaluations" / "notes"
+            (root / "working-space" / "episodes" / "scenario").mkdir(parents=True)
+            folder = scenario(root, "notes") / "reviews"
             folder.mkdir(parents=True)
             review = folder / "self-review.md"
             review.write_text("notes", encoding="utf-8")
@@ -95,8 +89,8 @@ class ResolveReviewTest(unittest.TestCase):
     def test_missing_episode(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / "working_space" / "dialogue" / "episodes").mkdir(parents=True)
-            folder = root / "working_space" / "evaluations" / "A1-09"
+            (root / "working-space" / "episodes" / "scenario").mkdir(parents=True)
+            folder = scenario(root, "A1-09") / "reviews"
             folder.mkdir(parents=True)
             review = folder / "self-review.md"
             review.write_text("notes", encoding="utf-8")
