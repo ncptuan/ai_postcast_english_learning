@@ -1,0 +1,1640 @@
+diff --git a/.agents/skills/apply-self-review/scripts/tests/test_resolve_review.py b/.agents/skills/apply-self-review/scripts/tests/test_resolve_review.py
+index ae283d0..2ade9c9 100644
+--- a/.agents/skills/apply-self-review/scripts/tests/test_resolve_review.py
++++ b/.agents/skills/apply-self-review/scripts/tests/test_resolve_review.py
+@@ -13,10 +13,7 @@ from pathlib import Path
+ SCRIPT = Path(__file__).resolve().parents[1] / "resolve_review.py"
+ REAL_REVIEW = (
+     Path(__file__).resolve().parents[5]
+-    / "working_space"
+-    / "evaluations"
+-    / "A1-07"
+-    / "self-review.md"
++    / "working-space/episodes/scenario/A1-07/reviews/self-review.md"
+ )
+ 
+ 
+@@ -29,18 +26,15 @@ def run(review: Path) -> subprocess.CompletedProcess[str]:
+     )
+ 
+ 
++def scenario(root: Path, episode_id: str) -> Path:
++    return root / "working-space" / "episodes" / "scenario" / episode_id
++
++
+ def plant(root: Path, episode_id: str, review_parent: Path) -> Path:
+-    episode = root / "working_space" / "dialogue" / "episodes"
+-    episode.mkdir(parents=True)
+-    (episode / f"{episode_id}.txt").write_text("Narron: [warmly] Hi.\n", encoding="utf-8")
+-    conv = (
+-        root
+-        / "working_space"
+-        / "lesson_plan"
+-        / "beginning_to_c2"
+-        / "conversations"
+-        / episode_id
+-    )
++    script = scenario(root, episode_id) / "script"
++    script.mkdir(parents=True)
++    (script / f"{episode_id}.txt").write_text("Narron: [warmly] Hi.\n", encoding="utf-8")
++    conv = scenario(root, episode_id) / "podcast"
+     conv.mkdir(parents=True)
+     (conv / "scenario.md").write_text("scenario", encoding="utf-8")
+     (conv / "guest_into.md").write_text("guest", encoding="utf-8")
+@@ -51,10 +45,10 @@ def plant(root: Path, episode_id: str, review_parent: Path) -> Path:
+ 
+ 
+ class ResolveReviewTest(unittest.TestCase):
+-    def test_id_folder_directly_under_evaluations(self) -> None:
++    def test_id_folder_directly_under_reviews(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            review = plant(root, "A1-07", root / "working_space" / "evaluations" / "A1-07")
++            review = plant(root, "A1-07", scenario(root, "A1-07") / "reviews")
+             result = run(review)
+             self.assertEqual(result.returncode, 0, result.stderr)
+             payload = json.loads(result.stdout)
+@@ -69,7 +63,7 @@ class ResolveReviewTest(unittest.TestCase):
+             review = plant(
+                 root,
+                 "NS-03",
+-                root / "working_space" / "evaluations" / "self-review" / "NS-03",
++                scenario(root, "NS-03") / "reviews" / "self-review",
+             )
+             numbered = review.parent / "self-review-2.md"
+             numbered.write_text("later notes", encoding="utf-8")
+@@ -82,8 +76,8 @@ class ResolveReviewTest(unittest.TestCase):
+     def test_folder_name_is_not_an_episode_id(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            (root / "working_space" / "dialogue" / "episodes").mkdir(parents=True)
+-            folder = root / "working_space" / "evaluations" / "notes"
++            (root / "working-space" / "episodes" / "scenario").mkdir(parents=True)
++            folder = scenario(root, "notes") / "reviews"
+             folder.mkdir(parents=True)
+             review = folder / "self-review.md"
+             review.write_text("notes", encoding="utf-8")
+@@ -95,8 +89,8 @@ class ResolveReviewTest(unittest.TestCase):
+     def test_missing_episode(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            (root / "working_space" / "dialogue" / "episodes").mkdir(parents=True)
+-            folder = root / "working_space" / "evaluations" / "A1-09"
++            (root / "working-space" / "episodes" / "scenario").mkdir(parents=True)
++            folder = scenario(root, "A1-09") / "reviews"
+             folder.mkdir(parents=True)
+             review = folder / "self-review.md"
+             review.write_text("notes", encoding="utf-8")
+diff --git a/.agents/skills/correct-lesson-spec/scripts/tests/test_mark_reviewed.py b/.agents/skills/correct-lesson-spec/scripts/tests/test_mark_reviewed.py
+index 0c639c6..ad81648 100644
+--- a/.agents/skills/correct-lesson-spec/scripts/tests/test_mark_reviewed.py
++++ b/.agents/skills/correct-lesson-spec/scripts/tests/test_mark_reviewed.py
+@@ -28,11 +28,11 @@ PLAN = """# Planning
+ 
+ 
+ def write_spec(root: Path, lesson_id: str, heading: str) -> Path:
+-    spec_dir = root / "working_space" / "lesson_plan" / "beginning_to_c2"
++    spec_dir = root / "working-space" / "episodes" / "scenario" / lesson_id
+     spec_dir.mkdir(parents=True)
+-    spec = spec_dir / f"{lesson_id}.md"
++    spec = spec_dir / "spec.md"
+     spec.write_text(f"# {heading}\n\nNội dung.\n", encoding="utf-8")
+-    plan = root / "working_space" / "courses" / "sample-course"
++    plan = root / "working-space" / "channel_planning" / "courses" / "sample-course"
+     plan.mkdir(parents=True)
+     (plan / "planning.md").write_text(PLAN, encoding="utf-8")
+     return spec
+@@ -57,7 +57,7 @@ class MarkReviewedTests(unittest.TestCase):
+             payload = json.loads(result.stdout)
+             self.assertEqual(payload["id"], "A1-01")
+             self.assertEqual(payload["previous"], "Rồi")
+-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertIn("| A1-01 | Gặp một người | Reviewed | [A1-01](../lesson_plan/beginning_to_c2/A1-01.md) |", text)
+             self.assertIn("| A1-02 | Một ngày của tôi | Chưa |", text)
+             self.assertIn("| A2-01 | Sắp xếp ngày mai | Chưa |", text)
+@@ -66,17 +66,17 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "A1-01", "A1-02 — Nội dung học thuật")
+-            before = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            before = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             result = run(root, spec)
+             self.assertEqual(result.returncode, 1)
+-            after = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            after = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertEqual(before, after)
+ 
+     def test_duplicate_id_writes_nothing(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "A1-01", "A1-01 — Nội dung học thuật")
+-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
++            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
+             plan.write_text(PLAN + "| A1-01 | Bản trùng | Chưa |\n", encoding="utf-8")
+             before = plan.read_text(encoding="utf-8")
+             result = run(root, spec)
+@@ -87,7 +87,7 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "NS-01", "NS-01 — Đoạn nghe theo được")
+-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
++            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
+             plan.write_text(
+                 """# Planning
+ 
+@@ -111,11 +111,11 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "C2-08", "C2-08 — Nội dung học thuật")
+-            before = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            before = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             result = run(root, spec)
+             self.assertEqual(result.returncode, 1)
+             self.assertEqual(
+-                (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8"),
++                (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8"),
+                 before,
+             )
+ 
+@@ -123,9 +123,9 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "A1-01", "A1-01 — Nội dung học thuật")
+-            other = root / "working_space" / "courses" / "other-course"
++            other = root / "working-space" / "channel_planning" / "courses" / "other-course"
+             other.mkdir(parents=True)
+-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
++            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
+             other_plan = other / "planning.md"
+             other_plan.write_text(plan.read_text(encoding="utf-8"), encoding="utf-8")
+             before = plan.read_text(encoding="utf-8")
+diff --git a/.agents/skills/lesson-academic-spec/scripts/tests/test_lesson_row.py b/.agents/skills/lesson-academic-spec/scripts/tests/test_lesson_row.py
+index ef07a01..e236134 100644
+--- a/.agents/skills/lesson-academic-spec/scripts/tests/test_lesson_row.py
++++ b/.agents/skills/lesson-academic-spec/scripts/tests/test_lesson_row.py
+@@ -32,7 +32,7 @@ def run(root: Path, *args: str) -> subprocess.CompletedProcess[str]:
+ 
+ 
+ def write_project(root: Path, planning: str, course: str = "sample-course") -> Path:
+-    plan = root / "working_space" / "courses" / course
++    plan = root / "working-space" / "channel_planning" / "courses" / course
+     plan.mkdir(parents=True)
+     (plan / "planning.md").write_text(planning, encoding="utf-8")
+     return plan
+@@ -45,7 +45,7 @@ class ShowTests(unittest.TestCase):
+         payload = json.loads(result.stdout)
+         self.assertEqual(payload["row"]["Trục"], "to be, câu hỏi và phủ định")
+         self.assertEqual(payload["research"], "Reviewed")
+-        self.assertIn("A1-01.md", payload["detail"])
++        self.assertIn("A1-01/spec.md", payload["detail"])
+         self.assertTrue(payload["spec_exists"])
+         ids = [item["id"] for item in payload["level_rows"]]
+         self.assertIn("A1-02", ids)
+@@ -66,30 +66,30 @@ class MarkTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             write_project(root, SAMPLE)
+-            spec_dir = root / "working_space" / "lesson_plan" / "sample-course"
++            spec_dir = root / "working-space" / "episodes" / "scenario" / "A2-01"
+             spec_dir.mkdir(parents=True)
+-            (spec_dir / "A2-01.md").write_text("# A2-01\n", encoding="utf-8")
++            (spec_dir / "spec.md").write_text("# A2-01\n", encoding="utf-8")
+ 
+             missing = run(root, "mark", "A2-02")
+             self.assertEqual(missing.returncode, 1)
+ 
+             dry = run(root, "mark", "A2-01", "--dry-run")
+             self.assertEqual(dry.returncode, 0, dry.stderr)
+-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertNotIn("Chi tiết", text)
+ 
+             marked = run(root, "mark", "A2-01")
+             self.assertEqual(marked.returncode, 0, marked.stderr)
+-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertIn("| Chi tiết |", text)
+-            self.assertIn("[A2-01](../../lesson_plan/sample-course/A2-01.md)", text)
++            self.assertIn("[A2-01](../../../episodes/scenario/A2-01/spec.md)", text)
+             a2_02 = next(line for line in text.splitlines() if line.startswith("| A2-02 |"))
+             self.assertTrue(a2_02.rstrip().endswith("| Chưa |  |"))
+             self.assertNotIn("[A2-02]", text)
+ 
+             again = run(root, "mark", "A2-01")
+             self.assertEqual(again.returncode, 0, again.stderr)
+-            again_text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            again_text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertEqual(text, again_text)
+             payload = json.loads(again.stdout)
+             self.assertFalse(payload["added_detail_column"])
+@@ -106,35 +106,34 @@ class MarkTests(unittest.TestCase):
+             self.assertEqual(first.joinpath("planning.md").read_text(encoding="utf-8"), before)
+             self.assertEqual(second.joinpath("planning.md").read_text(encoding="utf-8"), before)
+ 
+-    def test_path_c2_keeps_its_folder(self) -> None:
++    def test_spec_folder_ignores_the_course(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             write_project(root, SAMPLE, "english-learning-path-c2")
+-            spec_dir = root / "working_space" / "lesson_plan" / "beginning_to_c2"
++            spec_dir = root / "working-space" / "episodes" / "scenario" / "A2-01"
+             spec_dir.mkdir(parents=True)
+-            (spec_dir / "A2-01.md").write_text("# A2-01\n", encoding="utf-8")
++            (spec_dir / "spec.md").write_text("# A2-01\n", encoding="utf-8")
+             marked = run(root, "mark", "A2-01")
+             self.assertEqual(marked.returncode, 0, marked.stderr)
+-            text = (root / "working_space" / "courses" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
+-            self.assertIn("[A2-01](../../lesson_plan/beginning_to_c2/A2-01.md)", text)
++            text = (root / "working-space" / "channel_planning" / "courses" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
++            self.assertIn("[A2-01](../../../episodes/scenario/A2-01/spec.md)", text)
+ 
+-    def test_listening_course_uses_its_own_folder(self) -> None:
++    def test_listening_course_uses_the_same_layout(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             planning = SAMPLE.replace("A2-01", "NS-01").replace("A2-02", "NS-02")
+             write_project(root, planning, "english-listening-speaking-practice")
+-            spec_dir = root / "working_space" / "lesson_plan" / "english-listening-speaking-practice"
++            spec_dir = root / "working-space" / "episodes" / "scenario" / "NS-01"
+             spec_dir.mkdir(parents=True)
+-            (spec_dir / "NS-01.md").write_text("# NS-01\n", encoding="utf-8")
++            (spec_dir / "spec.md").write_text("# NS-01\n", encoding="utf-8")
+             shown = run(root, "show", "NS-01")
+             self.assertEqual(shown.returncode, 0, shown.stderr)
+             payload = json.loads(shown.stdout)
+-            self.assertTrue(payload["spec_path"].endswith("lesson_plan/english-listening-speaking-practice/NS-01.md"))
+-            self.assertNotIn("beginning_to_c2", payload["spec_path"])
++            self.assertTrue(payload["spec_path"].endswith("episodes/scenario/NS-01/spec.md"))
+             marked = run(root, "mark", "NS-01")
+             self.assertEqual(marked.returncode, 0, marked.stderr)
+-            text = (root / "working_space" / "courses" / "english-listening-speaking-practice" / "planning.md").read_text(encoding="utf-8")
+-            self.assertIn("[NS-01](../../lesson_plan/english-listening-speaking-practice/NS-01.md)", text)
++            text = (root / "working-space" / "channel_planning" / "courses" / "english-listening-speaking-practice" / "planning.md").read_text(encoding="utf-8")
++            self.assertIn("[NS-01](../../../episodes/scenario/NS-01/spec.md)", text)
+ 
+ 
+ if __name__ == "__main__":
+diff --git a/.agents/skills/narron-listener-review/scripts/tests/test_draft.py b/.agents/skills/narron-listener-review/scripts/tests/test_draft.py
+index dead88f..edac36b 100644
+--- a/.agents/skills/narron-listener-review/scripts/tests/test_draft.py
++++ b/.agents/skills/narron-listener-review/scripts/tests/test_draft.py
+@@ -6,7 +6,7 @@ import draft
+ 
+ 
+ def episode(tmp_path):
+-    folder = tmp_path / "working_space" / "dialogue" / "episodes"
++    folder = tmp_path / "working-space" / "episodes" / "scenario" / "A2-01" / "script"
+     folder.mkdir(parents=True)
+     path = folder / "A2-01.txt"
+     path.write_text("Narron: [warmly] Hi.\nAda: [sad] The bus came at ten.\n", encoding="utf-8")
+@@ -23,7 +23,7 @@ def test_cycle(tmp_path, capsys):
+     code, out = run(capsys, "start", path)
+     assert code == 0 and "   2 Ada" in out and "   2 ten" in out
+     assert run(capsys, "status", path)[1].strip() == "base"
+-    trial = tmp_path / "working_space/evaluations/A2-01/draft/draft.txt"
++    trial = tmp_path / "working-space/episodes/scenario/A2-01/reviews/draft/draft.txt"
+     trial.write_text(trial.read_text().replace("ten", "nine"))
+     assert "+    2 Ada: [sad] The bus came at nine." in run(capsys, "diff", path)[1]
+     assert run(capsys, "since", path)[1].strip() == "no difference"
+diff --git a/.agents/skills/narron-thumbnail/scripts/tests/test_find_lesson.py b/.agents/skills/narron-thumbnail/scripts/tests/test_find_lesson.py
+index 3584d3b..6309287 100644
+--- a/.agents/skills/narron-thumbnail/scripts/tests/test_find_lesson.py
++++ b/.agents/skills/narron-thumbnail/scripts/tests/test_find_lesson.py
+@@ -22,11 +22,13 @@ def run(root: Path, lesson_id: str) -> subprocess.CompletedProcess[str]:
+ 
+ 
+ def plant(root: Path, course: str, lesson_id: str) -> None:
+-    lesson = root / "working_space" / "lesson_plan" / course
+-    lesson.mkdir(parents=True, exist_ok=True)
+-    (lesson / f"{lesson_id}.md").write_text("lesson", encoding="utf-8")
+-    conv = lesson / "conversations" / lesson_id
++    plan = root / "working-space" / "channel_planning" / "courses" / course
++    plan.mkdir(parents=True)
++    (plan / "planning.md").write_text(f"| ID |\n| --- |\n| {lesson_id} |\n", encoding="utf-8")
++    episode = root / "working-space" / "episodes" / "scenario" / lesson_id
++    conv = episode / "podcast"
+     conv.mkdir(parents=True)
++    (episode / "spec.md").write_text("lesson", encoding="utf-8")
+     (conv / "scenario.md").write_text("scenario", encoding="utf-8")
+     (conv / "guest_into.md").write_text("guest", encoding="utf-8")
+ 
+@@ -37,19 +39,19 @@ class FindLessonTest(unittest.TestCase):
+ 
+         with tempfile.TemporaryDirectory() as tmp:
+             base = Path(tmp)
+-            plant(base, "beginning_to_c2", "A1-01")
++            plant(base, "english-learning-path-c2", "A1-01")
+             result = run(base, "A1-01")
+         self.assertEqual(result.returncode, 0, result.stderr)
+         found = json.loads(result.stdout)
+         self.assertEqual(found["course"], "beginning_to_c2")
+-        self.assertTrue(found["lesson"].endswith("beginning_to_c2/A1-01.md"))
+-        self.assertTrue(found["scenario"].endswith("conversations/A1-01/scenario.md"))
+-        self.assertTrue(found["guest"].endswith("conversations/A1-01/guest_into.md"))
+-        self.assertTrue(found["thumbnail"].endswith("youtube/A1-01/wide.jpg"))
+-        self.assertTrue(found["thumbnail_short"].endswith("youtube/A1-01/short.jpg"))
+-        self.assertTrue(found["upload"].endswith("youtube/A1-01/upload.md"))
+-        self.assertTrue(found["tiktok"].endswith("tiktok/A1-01/caption.md"))
+-        self.assertTrue(found["facebook"].endswith("facebook/A1-01/post.md"))
++        self.assertTrue(found["lesson"].endswith("episodes/scenario/A1-01/spec.md"))
++        self.assertTrue(found["scenario"].endswith("A1-01/podcast/scenario.md"))
++        self.assertTrue(found["guest"].endswith("A1-01/podcast/guest_into.md"))
++        self.assertTrue(found["thumbnail"].endswith("media/A1-01/podcast/youtube/wide.jpg"))
++        self.assertTrue(found["thumbnail_short"].endswith("media/A1-01/podcast/youtube/short.jpg"))
++        self.assertTrue(found["upload"].endswith("media/A1-01/podcast/youtube/upload.md"))
++        self.assertTrue(found["tiktok"].endswith("media/A1-01/podcast/tiktok/caption.md"))
++        self.assertTrue(found["facebook"].endswith("media/A1-01/podcast/facebook/post.md"))
+ 
+     def test_missing_lesson(self) -> None:
+         import tempfile
+@@ -64,32 +66,13 @@ class FindLessonTest(unittest.TestCase):
+ 
+         with tempfile.TemporaryDirectory() as tmp:
+             base = Path(tmp)
+-            plant(base, "beginning_to_c2", "A1-01")
+-            guest = (
+-                base
+-                / "working_space"
+-                / "lesson_plan"
+-                / "beginning_to_c2"
+-                / "conversations"
+-                / "A1-01"
+-                / "guest_into.md"
+-            )
++            plant(base, "english-learning-path-c2", "A1-01")
++            guest = base / "working-space" / "episodes" / "scenario" / "A1-01" / "podcast" / "guest_into.md"
+             guest.unlink()
+             result = run(base, "A1-01")
+         self.assertEqual(result.returncode, 1, result.stderr)
+         self.assertIsNone(json.loads(result.stdout)["guest"])
+ 
+-    def test_two_lessons(self) -> None:
+-        import tempfile
+-
+-        with tempfile.TemporaryDirectory() as tmp:
+-            base = Path(tmp)
+-            plant(base, "beginning_to_c2", "A1-01")
+-            plant(base, "other_course", "A1-01")
+-            result = run(base, "A1-01")
+-        self.assertEqual(result.returncode, 1)
+-        self.assertEqual(len(json.loads(result.stdout)["found"]), 2)
+-
+ 
+ if __name__ == "__main__":
+     unittest.main()
+diff --git a/.agents/skills/narron-video/scripts/tests/test_check_cues.py b/.agents/skills/narron-video/scripts/tests/test_check_cues.py
+index e5f2be3..fcbd27d 100644
+--- a/.agents/skills/narron-video/scripts/tests/test_check_cues.py
++++ b/.agents/skills/narron-video/scripts/tests/test_check_cues.py
+@@ -13,7 +13,7 @@ SCRIPTS = Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(SCRIPTS))
+ from check_cues import flags_for  # noqa: E402
+ 
+-CUES = Path("working_space/animation/A1-01/cues.json")
++CUES = Path("working-space/episodes/scenario/A1-01/video/A1-01/cues.json")
+ SCRIPT = SCRIPTS / "check_cues.py"
+ 
+ 
+diff --git a/.claude/skills/apply-self-review/scripts/tests/test_resolve_review.py b/.claude/skills/apply-self-review/scripts/tests/test_resolve_review.py
+index ae283d0..2ade9c9 100644
+--- a/.claude/skills/apply-self-review/scripts/tests/test_resolve_review.py
++++ b/.claude/skills/apply-self-review/scripts/tests/test_resolve_review.py
+@@ -13,10 +13,7 @@ from pathlib import Path
+ SCRIPT = Path(__file__).resolve().parents[1] / "resolve_review.py"
+ REAL_REVIEW = (
+     Path(__file__).resolve().parents[5]
+-    / "working_space"
+-    / "evaluations"
+-    / "A1-07"
+-    / "self-review.md"
++    / "working-space/episodes/scenario/A1-07/reviews/self-review.md"
+ )
+ 
+ 
+@@ -29,18 +26,15 @@ def run(review: Path) -> subprocess.CompletedProcess[str]:
+     )
+ 
+ 
++def scenario(root: Path, episode_id: str) -> Path:
++    return root / "working-space" / "episodes" / "scenario" / episode_id
++
++
+ def plant(root: Path, episode_id: str, review_parent: Path) -> Path:
+-    episode = root / "working_space" / "dialogue" / "episodes"
+-    episode.mkdir(parents=True)
+-    (episode / f"{episode_id}.txt").write_text("Narron: [warmly] Hi.\n", encoding="utf-8")
+-    conv = (
+-        root
+-        / "working_space"
+-        / "lesson_plan"
+-        / "beginning_to_c2"
+-        / "conversations"
+-        / episode_id
+-    )
++    script = scenario(root, episode_id) / "script"
++    script.mkdir(parents=True)
++    (script / f"{episode_id}.txt").write_text("Narron: [warmly] Hi.\n", encoding="utf-8")
++    conv = scenario(root, episode_id) / "podcast"
+     conv.mkdir(parents=True)
+     (conv / "scenario.md").write_text("scenario", encoding="utf-8")
+     (conv / "guest_into.md").write_text("guest", encoding="utf-8")
+@@ -51,10 +45,10 @@ def plant(root: Path, episode_id: str, review_parent: Path) -> Path:
+ 
+ 
+ class ResolveReviewTest(unittest.TestCase):
+-    def test_id_folder_directly_under_evaluations(self) -> None:
++    def test_id_folder_directly_under_reviews(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            review = plant(root, "A1-07", root / "working_space" / "evaluations" / "A1-07")
++            review = plant(root, "A1-07", scenario(root, "A1-07") / "reviews")
+             result = run(review)
+             self.assertEqual(result.returncode, 0, result.stderr)
+             payload = json.loads(result.stdout)
+@@ -69,7 +63,7 @@ class ResolveReviewTest(unittest.TestCase):
+             review = plant(
+                 root,
+                 "NS-03",
+-                root / "working_space" / "evaluations" / "self-review" / "NS-03",
++                scenario(root, "NS-03") / "reviews" / "self-review",
+             )
+             numbered = review.parent / "self-review-2.md"
+             numbered.write_text("later notes", encoding="utf-8")
+@@ -82,8 +76,8 @@ class ResolveReviewTest(unittest.TestCase):
+     def test_folder_name_is_not_an_episode_id(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            (root / "working_space" / "dialogue" / "episodes").mkdir(parents=True)
+-            folder = root / "working_space" / "evaluations" / "notes"
++            (root / "working-space" / "episodes" / "scenario").mkdir(parents=True)
++            folder = scenario(root, "notes") / "reviews"
+             folder.mkdir(parents=True)
+             review = folder / "self-review.md"
+             review.write_text("notes", encoding="utf-8")
+@@ -95,8 +89,8 @@ class ResolveReviewTest(unittest.TestCase):
+     def test_missing_episode(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            (root / "working_space" / "dialogue" / "episodes").mkdir(parents=True)
+-            folder = root / "working_space" / "evaluations" / "A1-09"
++            (root / "working-space" / "episodes" / "scenario").mkdir(parents=True)
++            folder = scenario(root, "A1-09") / "reviews"
+             folder.mkdir(parents=True)
+             review = folder / "self-review.md"
+             review.write_text("notes", encoding="utf-8")
+diff --git a/.claude/skills/correct-lesson-spec/scripts/tests/test_mark_reviewed.py b/.claude/skills/correct-lesson-spec/scripts/tests/test_mark_reviewed.py
+index 0c639c6..ad81648 100644
+--- a/.claude/skills/correct-lesson-spec/scripts/tests/test_mark_reviewed.py
++++ b/.claude/skills/correct-lesson-spec/scripts/tests/test_mark_reviewed.py
+@@ -28,11 +28,11 @@ PLAN = """# Planning
+ 
+ 
+ def write_spec(root: Path, lesson_id: str, heading: str) -> Path:
+-    spec_dir = root / "working_space" / "lesson_plan" / "beginning_to_c2"
++    spec_dir = root / "working-space" / "episodes" / "scenario" / lesson_id
+     spec_dir.mkdir(parents=True)
+-    spec = spec_dir / f"{lesson_id}.md"
++    spec = spec_dir / "spec.md"
+     spec.write_text(f"# {heading}\n\nNội dung.\n", encoding="utf-8")
+-    plan = root / "working_space" / "courses" / "sample-course"
++    plan = root / "working-space" / "channel_planning" / "courses" / "sample-course"
+     plan.mkdir(parents=True)
+     (plan / "planning.md").write_text(PLAN, encoding="utf-8")
+     return spec
+@@ -57,7 +57,7 @@ class MarkReviewedTests(unittest.TestCase):
+             payload = json.loads(result.stdout)
+             self.assertEqual(payload["id"], "A1-01")
+             self.assertEqual(payload["previous"], "Rồi")
+-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertIn("| A1-01 | Gặp một người | Reviewed | [A1-01](../lesson_plan/beginning_to_c2/A1-01.md) |", text)
+             self.assertIn("| A1-02 | Một ngày của tôi | Chưa |", text)
+             self.assertIn("| A2-01 | Sắp xếp ngày mai | Chưa |", text)
+@@ -66,17 +66,17 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "A1-01", "A1-02 — Nội dung học thuật")
+-            before = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            before = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             result = run(root, spec)
+             self.assertEqual(result.returncode, 1)
+-            after = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            after = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertEqual(before, after)
+ 
+     def test_duplicate_id_writes_nothing(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "A1-01", "A1-01 — Nội dung học thuật")
+-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
++            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
+             plan.write_text(PLAN + "| A1-01 | Bản trùng | Chưa |\n", encoding="utf-8")
+             before = plan.read_text(encoding="utf-8")
+             result = run(root, spec)
+@@ -87,7 +87,7 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "NS-01", "NS-01 — Đoạn nghe theo được")
+-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
++            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
+             plan.write_text(
+                 """# Planning
+ 
+@@ -111,11 +111,11 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "C2-08", "C2-08 — Nội dung học thuật")
+-            before = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            before = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             result = run(root, spec)
+             self.assertEqual(result.returncode, 1)
+             self.assertEqual(
+-                (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8"),
++                (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8"),
+                 before,
+             )
+ 
+@@ -123,9 +123,9 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "A1-01", "A1-01 — Nội dung học thuật")
+-            other = root / "working_space" / "courses" / "other-course"
++            other = root / "working-space" / "channel_planning" / "courses" / "other-course"
+             other.mkdir(parents=True)
+-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
++            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
+             other_plan = other / "planning.md"
+             other_plan.write_text(plan.read_text(encoding="utf-8"), encoding="utf-8")
+             before = plan.read_text(encoding="utf-8")
+diff --git a/.claude/skills/lesson-academic-spec/scripts/tests/test_lesson_row.py b/.claude/skills/lesson-academic-spec/scripts/tests/test_lesson_row.py
+index ef07a01..e236134 100644
+--- a/.claude/skills/lesson-academic-spec/scripts/tests/test_lesson_row.py
++++ b/.claude/skills/lesson-academic-spec/scripts/tests/test_lesson_row.py
+@@ -32,7 +32,7 @@ def run(root: Path, *args: str) -> subprocess.CompletedProcess[str]:
+ 
+ 
+ def write_project(root: Path, planning: str, course: str = "sample-course") -> Path:
+-    plan = root / "working_space" / "courses" / course
++    plan = root / "working-space" / "channel_planning" / "courses" / course
+     plan.mkdir(parents=True)
+     (plan / "planning.md").write_text(planning, encoding="utf-8")
+     return plan
+@@ -45,7 +45,7 @@ class ShowTests(unittest.TestCase):
+         payload = json.loads(result.stdout)
+         self.assertEqual(payload["row"]["Trục"], "to be, câu hỏi và phủ định")
+         self.assertEqual(payload["research"], "Reviewed")
+-        self.assertIn("A1-01.md", payload["detail"])
++        self.assertIn("A1-01/spec.md", payload["detail"])
+         self.assertTrue(payload["spec_exists"])
+         ids = [item["id"] for item in payload["level_rows"]]
+         self.assertIn("A1-02", ids)
+@@ -66,30 +66,30 @@ class MarkTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             write_project(root, SAMPLE)
+-            spec_dir = root / "working_space" / "lesson_plan" / "sample-course"
++            spec_dir = root / "working-space" / "episodes" / "scenario" / "A2-01"
+             spec_dir.mkdir(parents=True)
+-            (spec_dir / "A2-01.md").write_text("# A2-01\n", encoding="utf-8")
++            (spec_dir / "spec.md").write_text("# A2-01\n", encoding="utf-8")
+ 
+             missing = run(root, "mark", "A2-02")
+             self.assertEqual(missing.returncode, 1)
+ 
+             dry = run(root, "mark", "A2-01", "--dry-run")
+             self.assertEqual(dry.returncode, 0, dry.stderr)
+-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertNotIn("Chi tiết", text)
+ 
+             marked = run(root, "mark", "A2-01")
+             self.assertEqual(marked.returncode, 0, marked.stderr)
+-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertIn("| Chi tiết |", text)
+-            self.assertIn("[A2-01](../../lesson_plan/sample-course/A2-01.md)", text)
++            self.assertIn("[A2-01](../../../episodes/scenario/A2-01/spec.md)", text)
+             a2_02 = next(line for line in text.splitlines() if line.startswith("| A2-02 |"))
+             self.assertTrue(a2_02.rstrip().endswith("| Chưa |  |"))
+             self.assertNotIn("[A2-02]", text)
+ 
+             again = run(root, "mark", "A2-01")
+             self.assertEqual(again.returncode, 0, again.stderr)
+-            again_text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            again_text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertEqual(text, again_text)
+             payload = json.loads(again.stdout)
+             self.assertFalse(payload["added_detail_column"])
+@@ -106,35 +106,34 @@ class MarkTests(unittest.TestCase):
+             self.assertEqual(first.joinpath("planning.md").read_text(encoding="utf-8"), before)
+             self.assertEqual(second.joinpath("planning.md").read_text(encoding="utf-8"), before)
+ 
+-    def test_path_c2_keeps_its_folder(self) -> None:
++    def test_spec_folder_ignores_the_course(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             write_project(root, SAMPLE, "english-learning-path-c2")
+-            spec_dir = root / "working_space" / "lesson_plan" / "beginning_to_c2"
++            spec_dir = root / "working-space" / "episodes" / "scenario" / "A2-01"
+             spec_dir.mkdir(parents=True)
+-            (spec_dir / "A2-01.md").write_text("# A2-01\n", encoding="utf-8")
++            (spec_dir / "spec.md").write_text("# A2-01\n", encoding="utf-8")
+             marked = run(root, "mark", "A2-01")
+             self.assertEqual(marked.returncode, 0, marked.stderr)
+-            text = (root / "working_space" / "courses" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
+-            self.assertIn("[A2-01](../../lesson_plan/beginning_to_c2/A2-01.md)", text)
++            text = (root / "working-space" / "channel_planning" / "courses" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
++            self.assertIn("[A2-01](../../../episodes/scenario/A2-01/spec.md)", text)
+ 
+-    def test_listening_course_uses_its_own_folder(self) -> None:
++    def test_listening_course_uses_the_same_layout(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             planning = SAMPLE.replace("A2-01", "NS-01").replace("A2-02", "NS-02")
+             write_project(root, planning, "english-listening-speaking-practice")
+-            spec_dir = root / "working_space" / "lesson_plan" / "english-listening-speaking-practice"
++            spec_dir = root / "working-space" / "episodes" / "scenario" / "NS-01"
+             spec_dir.mkdir(parents=True)
+-            (spec_dir / "NS-01.md").write_text("# NS-01\n", encoding="utf-8")
++            (spec_dir / "spec.md").write_text("# NS-01\n", encoding="utf-8")
+             shown = run(root, "show", "NS-01")
+             self.assertEqual(shown.returncode, 0, shown.stderr)
+             payload = json.loads(shown.stdout)
+-            self.assertTrue(payload["spec_path"].endswith("lesson_plan/english-listening-speaking-practice/NS-01.md"))
+-            self.assertNotIn("beginning_to_c2", payload["spec_path"])
++            self.assertTrue(payload["spec_path"].endswith("episodes/scenario/NS-01/spec.md"))
+             marked = run(root, "mark", "NS-01")
+             self.assertEqual(marked.returncode, 0, marked.stderr)
+-            text = (root / "working_space" / "courses" / "english-listening-speaking-practice" / "planning.md").read_text(encoding="utf-8")
+-            self.assertIn("[NS-01](../../lesson_plan/english-listening-speaking-practice/NS-01.md)", text)
++            text = (root / "working-space" / "channel_planning" / "courses" / "english-listening-speaking-practice" / "planning.md").read_text(encoding="utf-8")
++            self.assertIn("[NS-01](../../../episodes/scenario/NS-01/spec.md)", text)
+ 
+ 
+ if __name__ == "__main__":
+diff --git a/.claude/skills/narron-listener-review/scripts/tests/test_draft.py b/.claude/skills/narron-listener-review/scripts/tests/test_draft.py
+index dead88f..edac36b 100644
+--- a/.claude/skills/narron-listener-review/scripts/tests/test_draft.py
++++ b/.claude/skills/narron-listener-review/scripts/tests/test_draft.py
+@@ -6,7 +6,7 @@ import draft
+ 
+ 
+ def episode(tmp_path):
+-    folder = tmp_path / "working_space" / "dialogue" / "episodes"
++    folder = tmp_path / "working-space" / "episodes" / "scenario" / "A2-01" / "script"
+     folder.mkdir(parents=True)
+     path = folder / "A2-01.txt"
+     path.write_text("Narron: [warmly] Hi.\nAda: [sad] The bus came at ten.\n", encoding="utf-8")
+@@ -23,7 +23,7 @@ def test_cycle(tmp_path, capsys):
+     code, out = run(capsys, "start", path)
+     assert code == 0 and "   2 Ada" in out and "   2 ten" in out
+     assert run(capsys, "status", path)[1].strip() == "base"
+-    trial = tmp_path / "working_space/evaluations/A2-01/draft/draft.txt"
++    trial = tmp_path / "working-space/episodes/scenario/A2-01/reviews/draft/draft.txt"
+     trial.write_text(trial.read_text().replace("ten", "nine"))
+     assert "+    2 Ada: [sad] The bus came at nine." in run(capsys, "diff", path)[1]
+     assert run(capsys, "since", path)[1].strip() == "no difference"
+diff --git a/.claude/skills/narron-thumbnail/scripts/tests/test_find_lesson.py b/.claude/skills/narron-thumbnail/scripts/tests/test_find_lesson.py
+index 3584d3b..6309287 100644
+--- a/.claude/skills/narron-thumbnail/scripts/tests/test_find_lesson.py
++++ b/.claude/skills/narron-thumbnail/scripts/tests/test_find_lesson.py
+@@ -22,11 +22,13 @@ def run(root: Path, lesson_id: str) -> subprocess.CompletedProcess[str]:
+ 
+ 
+ def plant(root: Path, course: str, lesson_id: str) -> None:
+-    lesson = root / "working_space" / "lesson_plan" / course
+-    lesson.mkdir(parents=True, exist_ok=True)
+-    (lesson / f"{lesson_id}.md").write_text("lesson", encoding="utf-8")
+-    conv = lesson / "conversations" / lesson_id
++    plan = root / "working-space" / "channel_planning" / "courses" / course
++    plan.mkdir(parents=True)
++    (plan / "planning.md").write_text(f"| ID |\n| --- |\n| {lesson_id} |\n", encoding="utf-8")
++    episode = root / "working-space" / "episodes" / "scenario" / lesson_id
++    conv = episode / "podcast"
+     conv.mkdir(parents=True)
++    (episode / "spec.md").write_text("lesson", encoding="utf-8")
+     (conv / "scenario.md").write_text("scenario", encoding="utf-8")
+     (conv / "guest_into.md").write_text("guest", encoding="utf-8")
+ 
+@@ -37,19 +39,19 @@ class FindLessonTest(unittest.TestCase):
+ 
+         with tempfile.TemporaryDirectory() as tmp:
+             base = Path(tmp)
+-            plant(base, "beginning_to_c2", "A1-01")
++            plant(base, "english-learning-path-c2", "A1-01")
+             result = run(base, "A1-01")
+         self.assertEqual(result.returncode, 0, result.stderr)
+         found = json.loads(result.stdout)
+         self.assertEqual(found["course"], "beginning_to_c2")
+-        self.assertTrue(found["lesson"].endswith("beginning_to_c2/A1-01.md"))
+-        self.assertTrue(found["scenario"].endswith("conversations/A1-01/scenario.md"))
+-        self.assertTrue(found["guest"].endswith("conversations/A1-01/guest_into.md"))
+-        self.assertTrue(found["thumbnail"].endswith("youtube/A1-01/wide.jpg"))
+-        self.assertTrue(found["thumbnail_short"].endswith("youtube/A1-01/short.jpg"))
+-        self.assertTrue(found["upload"].endswith("youtube/A1-01/upload.md"))
+-        self.assertTrue(found["tiktok"].endswith("tiktok/A1-01/caption.md"))
+-        self.assertTrue(found["facebook"].endswith("facebook/A1-01/post.md"))
++        self.assertTrue(found["lesson"].endswith("episodes/scenario/A1-01/spec.md"))
++        self.assertTrue(found["scenario"].endswith("A1-01/podcast/scenario.md"))
++        self.assertTrue(found["guest"].endswith("A1-01/podcast/guest_into.md"))
++        self.assertTrue(found["thumbnail"].endswith("media/A1-01/podcast/youtube/wide.jpg"))
++        self.assertTrue(found["thumbnail_short"].endswith("media/A1-01/podcast/youtube/short.jpg"))
++        self.assertTrue(found["upload"].endswith("media/A1-01/podcast/youtube/upload.md"))
++        self.assertTrue(found["tiktok"].endswith("media/A1-01/podcast/tiktok/caption.md"))
++        self.assertTrue(found["facebook"].endswith("media/A1-01/podcast/facebook/post.md"))
+ 
+     def test_missing_lesson(self) -> None:
+         import tempfile
+@@ -64,32 +66,13 @@ class FindLessonTest(unittest.TestCase):
+ 
+         with tempfile.TemporaryDirectory() as tmp:
+             base = Path(tmp)
+-            plant(base, "beginning_to_c2", "A1-01")
+-            guest = (
+-                base
+-                / "working_space"
+-                / "lesson_plan"
+-                / "beginning_to_c2"
+-                / "conversations"
+-                / "A1-01"
+-                / "guest_into.md"
+-            )
++            plant(base, "english-learning-path-c2", "A1-01")
++            guest = base / "working-space" / "episodes" / "scenario" / "A1-01" / "podcast" / "guest_into.md"
+             guest.unlink()
+             result = run(base, "A1-01")
+         self.assertEqual(result.returncode, 1, result.stderr)
+         self.assertIsNone(json.loads(result.stdout)["guest"])
+ 
+-    def test_two_lessons(self) -> None:
+-        import tempfile
+-
+-        with tempfile.TemporaryDirectory() as tmp:
+-            base = Path(tmp)
+-            plant(base, "beginning_to_c2", "A1-01")
+-            plant(base, "other_course", "A1-01")
+-            result = run(base, "A1-01")
+-        self.assertEqual(result.returncode, 1)
+-        self.assertEqual(len(json.loads(result.stdout)["found"]), 2)
+-
+ 
+ if __name__ == "__main__":
+     unittest.main()
+diff --git a/.claude/skills/narron-video/scripts/tests/test_check_cues.py b/.claude/skills/narron-video/scripts/tests/test_check_cues.py
+index e5f2be3..fcbd27d 100644
+--- a/.claude/skills/narron-video/scripts/tests/test_check_cues.py
++++ b/.claude/skills/narron-video/scripts/tests/test_check_cues.py
+@@ -13,7 +13,7 @@ SCRIPTS = Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(SCRIPTS))
+ from check_cues import flags_for  # noqa: E402
+ 
+-CUES = Path("working_space/animation/A1-01/cues.json")
++CUES = Path("working-space/episodes/scenario/A1-01/video/A1-01/cues.json")
+ SCRIPT = SCRIPTS / "check_cues.py"
+ 
+ 
+diff --git a/skills/create_new_lessons/correct-lesson-spec/scripts/tests/test_mark_reviewed.py b/skills/create_new_lessons/correct-lesson-spec/scripts/tests/test_mark_reviewed.py
+index 0c639c6..ad81648 100644
+--- a/skills/create_new_lessons/correct-lesson-spec/scripts/tests/test_mark_reviewed.py
++++ b/skills/create_new_lessons/correct-lesson-spec/scripts/tests/test_mark_reviewed.py
+@@ -28,11 +28,11 @@ PLAN = """# Planning
+ 
+ 
+ def write_spec(root: Path, lesson_id: str, heading: str) -> Path:
+-    spec_dir = root / "working_space" / "lesson_plan" / "beginning_to_c2"
++    spec_dir = root / "working-space" / "episodes" / "scenario" / lesson_id
+     spec_dir.mkdir(parents=True)
+-    spec = spec_dir / f"{lesson_id}.md"
++    spec = spec_dir / "spec.md"
+     spec.write_text(f"# {heading}\n\nNội dung.\n", encoding="utf-8")
+-    plan = root / "working_space" / "courses" / "sample-course"
++    plan = root / "working-space" / "channel_planning" / "courses" / "sample-course"
+     plan.mkdir(parents=True)
+     (plan / "planning.md").write_text(PLAN, encoding="utf-8")
+     return spec
+@@ -57,7 +57,7 @@ class MarkReviewedTests(unittest.TestCase):
+             payload = json.loads(result.stdout)
+             self.assertEqual(payload["id"], "A1-01")
+             self.assertEqual(payload["previous"], "Rồi")
+-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertIn("| A1-01 | Gặp một người | Reviewed | [A1-01](../lesson_plan/beginning_to_c2/A1-01.md) |", text)
+             self.assertIn("| A1-02 | Một ngày của tôi | Chưa |", text)
+             self.assertIn("| A2-01 | Sắp xếp ngày mai | Chưa |", text)
+@@ -66,17 +66,17 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "A1-01", "A1-02 — Nội dung học thuật")
+-            before = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            before = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             result = run(root, spec)
+             self.assertEqual(result.returncode, 1)
+-            after = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            after = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertEqual(before, after)
+ 
+     def test_duplicate_id_writes_nothing(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "A1-01", "A1-01 — Nội dung học thuật")
+-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
++            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
+             plan.write_text(PLAN + "| A1-01 | Bản trùng | Chưa |\n", encoding="utf-8")
+             before = plan.read_text(encoding="utf-8")
+             result = run(root, spec)
+@@ -87,7 +87,7 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "NS-01", "NS-01 — Đoạn nghe theo được")
+-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
++            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
+             plan.write_text(
+                 """# Planning
+ 
+@@ -111,11 +111,11 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "C2-08", "C2-08 — Nội dung học thuật")
+-            before = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            before = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             result = run(root, spec)
+             self.assertEqual(result.returncode, 1)
+             self.assertEqual(
+-                (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8"),
++                (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8"),
+                 before,
+             )
+ 
+@@ -123,9 +123,9 @@ class MarkReviewedTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             spec = write_spec(root, "A1-01", "A1-01 — Nội dung học thuật")
+-            other = root / "working_space" / "courses" / "other-course"
++            other = root / "working-space" / "channel_planning" / "courses" / "other-course"
+             other.mkdir(parents=True)
+-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
++            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
+             other_plan = other / "planning.md"
+             other_plan.write_text(plan.read_text(encoding="utf-8"), encoding="utf-8")
+             before = plan.read_text(encoding="utf-8")
+diff --git a/skills/create_new_lessons/lesson-academic-spec/scripts/tests/test_lesson_row.py b/skills/create_new_lessons/lesson-academic-spec/scripts/tests/test_lesson_row.py
+index ef07a01..e236134 100644
+--- a/skills/create_new_lessons/lesson-academic-spec/scripts/tests/test_lesson_row.py
++++ b/skills/create_new_lessons/lesson-academic-spec/scripts/tests/test_lesson_row.py
+@@ -32,7 +32,7 @@ def run(root: Path, *args: str) -> subprocess.CompletedProcess[str]:
+ 
+ 
+ def write_project(root: Path, planning: str, course: str = "sample-course") -> Path:
+-    plan = root / "working_space" / "courses" / course
++    plan = root / "working-space" / "channel_planning" / "courses" / course
+     plan.mkdir(parents=True)
+     (plan / "planning.md").write_text(planning, encoding="utf-8")
+     return plan
+@@ -45,7 +45,7 @@ class ShowTests(unittest.TestCase):
+         payload = json.loads(result.stdout)
+         self.assertEqual(payload["row"]["Trục"], "to be, câu hỏi và phủ định")
+         self.assertEqual(payload["research"], "Reviewed")
+-        self.assertIn("A1-01.md", payload["detail"])
++        self.assertIn("A1-01/spec.md", payload["detail"])
+         self.assertTrue(payload["spec_exists"])
+         ids = [item["id"] for item in payload["level_rows"]]
+         self.assertIn("A1-02", ids)
+@@ -66,30 +66,30 @@ class MarkTests(unittest.TestCase):
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             write_project(root, SAMPLE)
+-            spec_dir = root / "working_space" / "lesson_plan" / "sample-course"
++            spec_dir = root / "working-space" / "episodes" / "scenario" / "A2-01"
+             spec_dir.mkdir(parents=True)
+-            (spec_dir / "A2-01.md").write_text("# A2-01\n", encoding="utf-8")
++            (spec_dir / "spec.md").write_text("# A2-01\n", encoding="utf-8")
+ 
+             missing = run(root, "mark", "A2-02")
+             self.assertEqual(missing.returncode, 1)
+ 
+             dry = run(root, "mark", "A2-01", "--dry-run")
+             self.assertEqual(dry.returncode, 0, dry.stderr)
+-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertNotIn("Chi tiết", text)
+ 
+             marked = run(root, "mark", "A2-01")
+             self.assertEqual(marked.returncode, 0, marked.stderr)
+-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertIn("| Chi tiết |", text)
+-            self.assertIn("[A2-01](../../lesson_plan/sample-course/A2-01.md)", text)
++            self.assertIn("[A2-01](../../../episodes/scenario/A2-01/spec.md)", text)
+             a2_02 = next(line for line in text.splitlines() if line.startswith("| A2-02 |"))
+             self.assertTrue(a2_02.rstrip().endswith("| Chưa |  |"))
+             self.assertNotIn("[A2-02]", text)
+ 
+             again = run(root, "mark", "A2-01")
+             self.assertEqual(again.returncode, 0, again.stderr)
+-            again_text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
++            again_text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+             self.assertEqual(text, again_text)
+             payload = json.loads(again.stdout)
+             self.assertFalse(payload["added_detail_column"])
+@@ -106,35 +106,34 @@ class MarkTests(unittest.TestCase):
+             self.assertEqual(first.joinpath("planning.md").read_text(encoding="utf-8"), before)
+             self.assertEqual(second.joinpath("planning.md").read_text(encoding="utf-8"), before)
+ 
+-    def test_path_c2_keeps_its_folder(self) -> None:
++    def test_spec_folder_ignores_the_course(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             write_project(root, SAMPLE, "english-learning-path-c2")
+-            spec_dir = root / "working_space" / "lesson_plan" / "beginning_to_c2"
++            spec_dir = root / "working-space" / "episodes" / "scenario" / "A2-01"
+             spec_dir.mkdir(parents=True)
+-            (spec_dir / "A2-01.md").write_text("# A2-01\n", encoding="utf-8")
++            (spec_dir / "spec.md").write_text("# A2-01\n", encoding="utf-8")
+             marked = run(root, "mark", "A2-01")
+             self.assertEqual(marked.returncode, 0, marked.stderr)
+-            text = (root / "working_space" / "courses" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
+-            self.assertIn("[A2-01](../../lesson_plan/beginning_to_c2/A2-01.md)", text)
++            text = (root / "working-space" / "channel_planning" / "courses" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
++            self.assertIn("[A2-01](../../../episodes/scenario/A2-01/spec.md)", text)
+ 
+-    def test_listening_course_uses_its_own_folder(self) -> None:
++    def test_listening_course_uses_the_same_layout(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+             planning = SAMPLE.replace("A2-01", "NS-01").replace("A2-02", "NS-02")
+             write_project(root, planning, "english-listening-speaking-practice")
+-            spec_dir = root / "working_space" / "lesson_plan" / "english-listening-speaking-practice"
++            spec_dir = root / "working-space" / "episodes" / "scenario" / "NS-01"
+             spec_dir.mkdir(parents=True)
+-            (spec_dir / "NS-01.md").write_text("# NS-01\n", encoding="utf-8")
++            (spec_dir / "spec.md").write_text("# NS-01\n", encoding="utf-8")
+             shown = run(root, "show", "NS-01")
+             self.assertEqual(shown.returncode, 0, shown.stderr)
+             payload = json.loads(shown.stdout)
+-            self.assertTrue(payload["spec_path"].endswith("lesson_plan/english-listening-speaking-practice/NS-01.md"))
+-            self.assertNotIn("beginning_to_c2", payload["spec_path"])
++            self.assertTrue(payload["spec_path"].endswith("episodes/scenario/NS-01/spec.md"))
+             marked = run(root, "mark", "NS-01")
+             self.assertEqual(marked.returncode, 0, marked.stderr)
+-            text = (root / "working_space" / "courses" / "english-listening-speaking-practice" / "planning.md").read_text(encoding="utf-8")
+-            self.assertIn("[NS-01](../../lesson_plan/english-listening-speaking-practice/NS-01.md)", text)
++            text = (root / "working-space" / "channel_planning" / "courses" / "english-listening-speaking-practice" / "planning.md").read_text(encoding="utf-8")
++            self.assertIn("[NS-01](../../../episodes/scenario/NS-01/spec.md)", text)
+ 
+ 
+ if __name__ == "__main__":
+diff --git a/skills/create_video_and_thumbnails/narron-thumbnail/scripts/tests/test_find_lesson.py b/skills/create_video_and_thumbnails/narron-thumbnail/scripts/tests/test_find_lesson.py
+index 3584d3b..6309287 100644
+--- a/skills/create_video_and_thumbnails/narron-thumbnail/scripts/tests/test_find_lesson.py
++++ b/skills/create_video_and_thumbnails/narron-thumbnail/scripts/tests/test_find_lesson.py
+@@ -22,11 +22,13 @@ def run(root: Path, lesson_id: str) -> subprocess.CompletedProcess[str]:
+ 
+ 
+ def plant(root: Path, course: str, lesson_id: str) -> None:
+-    lesson = root / "working_space" / "lesson_plan" / course
+-    lesson.mkdir(parents=True, exist_ok=True)
+-    (lesson / f"{lesson_id}.md").write_text("lesson", encoding="utf-8")
+-    conv = lesson / "conversations" / lesson_id
++    plan = root / "working-space" / "channel_planning" / "courses" / course
++    plan.mkdir(parents=True)
++    (plan / "planning.md").write_text(f"| ID |\n| --- |\n| {lesson_id} |\n", encoding="utf-8")
++    episode = root / "working-space" / "episodes" / "scenario" / lesson_id
++    conv = episode / "podcast"
+     conv.mkdir(parents=True)
++    (episode / "spec.md").write_text("lesson", encoding="utf-8")
+     (conv / "scenario.md").write_text("scenario", encoding="utf-8")
+     (conv / "guest_into.md").write_text("guest", encoding="utf-8")
+ 
+@@ -37,19 +39,19 @@ class FindLessonTest(unittest.TestCase):
+ 
+         with tempfile.TemporaryDirectory() as tmp:
+             base = Path(tmp)
+-            plant(base, "beginning_to_c2", "A1-01")
++            plant(base, "english-learning-path-c2", "A1-01")
+             result = run(base, "A1-01")
+         self.assertEqual(result.returncode, 0, result.stderr)
+         found = json.loads(result.stdout)
+         self.assertEqual(found["course"], "beginning_to_c2")
+-        self.assertTrue(found["lesson"].endswith("beginning_to_c2/A1-01.md"))
+-        self.assertTrue(found["scenario"].endswith("conversations/A1-01/scenario.md"))
+-        self.assertTrue(found["guest"].endswith("conversations/A1-01/guest_into.md"))
+-        self.assertTrue(found["thumbnail"].endswith("youtube/A1-01/wide.jpg"))
+-        self.assertTrue(found["thumbnail_short"].endswith("youtube/A1-01/short.jpg"))
+-        self.assertTrue(found["upload"].endswith("youtube/A1-01/upload.md"))
+-        self.assertTrue(found["tiktok"].endswith("tiktok/A1-01/caption.md"))
+-        self.assertTrue(found["facebook"].endswith("facebook/A1-01/post.md"))
++        self.assertTrue(found["lesson"].endswith("episodes/scenario/A1-01/spec.md"))
++        self.assertTrue(found["scenario"].endswith("A1-01/podcast/scenario.md"))
++        self.assertTrue(found["guest"].endswith("A1-01/podcast/guest_into.md"))
++        self.assertTrue(found["thumbnail"].endswith("media/A1-01/podcast/youtube/wide.jpg"))
++        self.assertTrue(found["thumbnail_short"].endswith("media/A1-01/podcast/youtube/short.jpg"))
++        self.assertTrue(found["upload"].endswith("media/A1-01/podcast/youtube/upload.md"))
++        self.assertTrue(found["tiktok"].endswith("media/A1-01/podcast/tiktok/caption.md"))
++        self.assertTrue(found["facebook"].endswith("media/A1-01/podcast/facebook/post.md"))
+ 
+     def test_missing_lesson(self) -> None:
+         import tempfile
+@@ -64,32 +66,13 @@ class FindLessonTest(unittest.TestCase):
+ 
+         with tempfile.TemporaryDirectory() as tmp:
+             base = Path(tmp)
+-            plant(base, "beginning_to_c2", "A1-01")
+-            guest = (
+-                base
+-                / "working_space"
+-                / "lesson_plan"
+-                / "beginning_to_c2"
+-                / "conversations"
+-                / "A1-01"
+-                / "guest_into.md"
+-            )
++            plant(base, "english-learning-path-c2", "A1-01")
++            guest = base / "working-space" / "episodes" / "scenario" / "A1-01" / "podcast" / "guest_into.md"
+             guest.unlink()
+             result = run(base, "A1-01")
+         self.assertEqual(result.returncode, 1, result.stderr)
+         self.assertIsNone(json.loads(result.stdout)["guest"])
+ 
+-    def test_two_lessons(self) -> None:
+-        import tempfile
+-
+-        with tempfile.TemporaryDirectory() as tmp:
+-            base = Path(tmp)
+-            plant(base, "beginning_to_c2", "A1-01")
+-            plant(base, "other_course", "A1-01")
+-            result = run(base, "A1-01")
+-        self.assertEqual(result.returncode, 1)
+-        self.assertEqual(len(json.loads(result.stdout)["found"]), 2)
+-
+ 
+ if __name__ == "__main__":
+     unittest.main()
+diff --git a/skills/create_video_and_thumbnails/narron-video/scripts/tests/test_check_cues.py b/skills/create_video_and_thumbnails/narron-video/scripts/tests/test_check_cues.py
+index e5f2be3..fcbd27d 100644
+--- a/skills/create_video_and_thumbnails/narron-video/scripts/tests/test_check_cues.py
++++ b/skills/create_video_and_thumbnails/narron-video/scripts/tests/test_check_cues.py
+@@ -13,7 +13,7 @@ SCRIPTS = Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(SCRIPTS))
+ from check_cues import flags_for  # noqa: E402
+ 
+-CUES = Path("working_space/animation/A1-01/cues.json")
++CUES = Path("working-space/episodes/scenario/A1-01/video/A1-01/cues.json")
+ SCRIPT = SCRIPTS / "check_cues.py"
+ 
+ 
+diff --git a/skills/review_from_listeners_perspective/apply-self-review/scripts/tests/test_resolve_review.py b/skills/review_from_listeners_perspective/apply-self-review/scripts/tests/test_resolve_review.py
+index ae283d0..2ade9c9 100644
+--- a/skills/review_from_listeners_perspective/apply-self-review/scripts/tests/test_resolve_review.py
++++ b/skills/review_from_listeners_perspective/apply-self-review/scripts/tests/test_resolve_review.py
+@@ -13,10 +13,7 @@ from pathlib import Path
+ SCRIPT = Path(__file__).resolve().parents[1] / "resolve_review.py"
+ REAL_REVIEW = (
+     Path(__file__).resolve().parents[5]
+-    / "working_space"
+-    / "evaluations"
+-    / "A1-07"
+-    / "self-review.md"
++    / "working-space/episodes/scenario/A1-07/reviews/self-review.md"
+ )
+ 
+ 
+@@ -29,18 +26,15 @@ def run(review: Path) -> subprocess.CompletedProcess[str]:
+     )
+ 
+ 
++def scenario(root: Path, episode_id: str) -> Path:
++    return root / "working-space" / "episodes" / "scenario" / episode_id
++
++
+ def plant(root: Path, episode_id: str, review_parent: Path) -> Path:
+-    episode = root / "working_space" / "dialogue" / "episodes"
+-    episode.mkdir(parents=True)
+-    (episode / f"{episode_id}.txt").write_text("Narron: [warmly] Hi.\n", encoding="utf-8")
+-    conv = (
+-        root
+-        / "working_space"
+-        / "lesson_plan"
+-        / "beginning_to_c2"
+-        / "conversations"
+-        / episode_id
+-    )
++    script = scenario(root, episode_id) / "script"
++    script.mkdir(parents=True)
++    (script / f"{episode_id}.txt").write_text("Narron: [warmly] Hi.\n", encoding="utf-8")
++    conv = scenario(root, episode_id) / "podcast"
+     conv.mkdir(parents=True)
+     (conv / "scenario.md").write_text("scenario", encoding="utf-8")
+     (conv / "guest_into.md").write_text("guest", encoding="utf-8")
+@@ -51,10 +45,10 @@ def plant(root: Path, episode_id: str, review_parent: Path) -> Path:
+ 
+ 
+ class ResolveReviewTest(unittest.TestCase):
+-    def test_id_folder_directly_under_evaluations(self) -> None:
++    def test_id_folder_directly_under_reviews(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            review = plant(root, "A1-07", root / "working_space" / "evaluations" / "A1-07")
++            review = plant(root, "A1-07", scenario(root, "A1-07") / "reviews")
+             result = run(review)
+             self.assertEqual(result.returncode, 0, result.stderr)
+             payload = json.loads(result.stdout)
+@@ -69,7 +63,7 @@ class ResolveReviewTest(unittest.TestCase):
+             review = plant(
+                 root,
+                 "NS-03",
+-                root / "working_space" / "evaluations" / "self-review" / "NS-03",
++                scenario(root, "NS-03") / "reviews" / "self-review",
+             )
+             numbered = review.parent / "self-review-2.md"
+             numbered.write_text("later notes", encoding="utf-8")
+@@ -82,8 +76,8 @@ class ResolveReviewTest(unittest.TestCase):
+     def test_folder_name_is_not_an_episode_id(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            (root / "working_space" / "dialogue" / "episodes").mkdir(parents=True)
+-            folder = root / "working_space" / "evaluations" / "notes"
++            (root / "working-space" / "episodes" / "scenario").mkdir(parents=True)
++            folder = scenario(root, "notes") / "reviews"
+             folder.mkdir(parents=True)
+             review = folder / "self-review.md"
+             review.write_text("notes", encoding="utf-8")
+@@ -95,8 +89,8 @@ class ResolveReviewTest(unittest.TestCase):
+     def test_missing_episode(self) -> None:
+         with tempfile.TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            (root / "working_space" / "dialogue" / "episodes").mkdir(parents=True)
+-            folder = root / "working_space" / "evaluations" / "A1-09"
++            (root / "working-space" / "episodes" / "scenario").mkdir(parents=True)
++            folder = scenario(root, "A1-09") / "reviews"
+             folder.mkdir(parents=True)
+             review = folder / "self-review.md"
+             review.write_text("notes", encoding="utf-8")
+diff --git a/skills/review_from_listeners_perspective/narron-listener-review/scripts/tests/test_draft.py b/skills/review_from_listeners_perspective/narron-listener-review/scripts/tests/test_draft.py
+index dead88f..edac36b 100644
+--- a/skills/review_from_listeners_perspective/narron-listener-review/scripts/tests/test_draft.py
++++ b/skills/review_from_listeners_perspective/narron-listener-review/scripts/tests/test_draft.py
+@@ -6,7 +6,7 @@ import draft
+ 
+ 
+ def episode(tmp_path):
+-    folder = tmp_path / "working_space" / "dialogue" / "episodes"
++    folder = tmp_path / "working-space" / "episodes" / "scenario" / "A2-01" / "script"
+     folder.mkdir(parents=True)
+     path = folder / "A2-01.txt"
+     path.write_text("Narron: [warmly] Hi.\nAda: [sad] The bus came at ten.\n", encoding="utf-8")
+@@ -23,7 +23,7 @@ def test_cycle(tmp_path, capsys):
+     code, out = run(capsys, "start", path)
+     assert code == 0 and "   2 Ada" in out and "   2 ten" in out
+     assert run(capsys, "status", path)[1].strip() == "base"
+-    trial = tmp_path / "working_space/evaluations/A2-01/draft/draft.txt"
++    trial = tmp_path / "working-space/episodes/scenario/A2-01/reviews/draft/draft.txt"
+     trial.write_text(trial.read_text().replace("ten", "nine"))
+     assert "+    2 Ada: [sad] The bus came at nine." in run(capsys, "diff", path)[1]
+     assert run(capsys, "since", path)[1].strip() == "no difference"
+diff --git a/working-space/tools/narron_paths.mjs b/working-space/tools/narron_paths.mjs
+index 46c489e..7baa317 100644
+--- a/working-space/tools/narron_paths.mjs
++++ b/working-space/tools/narron_paths.mjs
+@@ -7,5 +7,5 @@ export const WORKSPACE = path.resolve(path.dirname(fileURLToPath(import.meta.url
+ export const nameOf = (ident, side) => side === 'podcast' ? ident : `${ident}-lesson`;
+ // {ident, side} from a video folder or file stem: A1-05 or A1-05-lesson
+ export const episodeOf = stem => ({ ident: stem.replace(/-lesson$/, ''), side: stem.endsWith('-lesson') ? 'lesson' : 'podcast' });
+-export const audioFile = (ident, side, ws = WORKSPACE) => path.join(ws, 'dialogue', 'out', `${nameOf(ident, side)}.mp3`);
+-export const publishDir = (platform, ident, side, ws = WORKSPACE) => path.join(ws, 'chanel_management', platform, nameOf(ident, side));
++export const audioFile = (ident, side, ws = WORKSPACE) => path.join(ws, 'episodes', 'scenario', ident, 'audio', `${nameOf(ident, side)}.mp3`);
++export const publishDir = (platform, ident, side, ws = WORKSPACE) => path.join(ws, 'publish', 'media', ident, side, platform);
+diff --git a/working-space/tools/narron_paths.py b/working-space/tools/narron_paths.py
+index fe25538..197a38b 100644
+--- a/working-space/tools/narron_paths.py
++++ b/working-space/tools/narron_paths.py
+@@ -11,7 +11,7 @@ from pathlib import Path
+ 
+ WORKSPACE = Path(__file__).resolve().parents[1]
+ ID = re.compile(r"^[A-Z0-9]+-\d{2}$")
+-# A planning course whose specs are kept under another folder name.
++# The short course name shown for a planning course.
+ SPEC_DIR = {"english-learning-path-c2": "beginning_to_c2"}
+ 
+ 
+@@ -20,9 +20,9 @@ def workspace(project_root: Path) -> Path:
+ 
+ 
+ def find_project_root(start: Path) -> Path | None:
+-    """The nearest folder, `start` included, that holds a workspace with scripts."""
++    """The nearest folder, `start` included, that holds a workspace with episodes."""
+     for folder in (start, *start.parents):
+-        if (workspace(folder) / "dialogue" / "episodes").is_dir():
++        if _episodes(workspace(folder)).is_dir():
+             return folder
+     return None
+ 
+@@ -39,9 +39,17 @@ def episode_of(stem: str) -> tuple[str, str] | None:
+     return ident, "lesson" if ident != stem else "podcast"
+ 
+ 
++def _episodes(ws: Path) -> Path:
++    return ws / "episodes" / "scenario"
++
++
++def _episode(ws: Path, ident: str) -> Path:
++    return _episodes(ws) / ident
++
++
+ # planning and specs
+ def courses(ws: Path) -> Path:
+-    return ws / "courses"
++    return ws / "channel_planning" / "courses"
+ 
+ 
+ def plannings(ws: Path) -> list[Path]:
+@@ -49,71 +57,81 @@ def plannings(ws: Path) -> list[Path]:
+ 
+ 
+ def spec(ws: Path, course: str, ident: str) -> Path:
+-    return ws / "lesson_plan" / SPEC_DIR.get(course, course) / f"{ident}.md"
++    return _episode(ws, ident) / "spec.md"
+ 
+ 
+ def specs(ws: Path, ident: str) -> list[Path]:
+-    """Every spec file of one ID. A healthy repo has exactly one."""
+-    return sorted((ws / "lesson_plan").glob(f"*/{ident}.md"))
++    """The spec file of one ID, as a list that is empty when there is none."""
++    path = _episode(ws, ident) / "spec.md"
++    return [path] if path.is_file() else []
+ 
+ 
+ def spec_course(path: Path) -> str:
+-    return path.parent.name
++    """The course whose planning table has this spec's ID, or "" when none does."""
++    row = re.compile(rf"^\|\s*{re.escape(spec_id(path))}\s*\|", re.M)
++    for plan in plannings(path.parents[3]):
++        if row.search(plan.read_text(encoding="utf-8")):
++            return SPEC_DIR.get(plan.parent.name, plan.parent.name)
++    return ""
+ 
+ 
+ def spec_id(path: Path) -> str:
+-    """The ID a spec file is named for. Not checked."""
+-    return path.stem
++    """The ID a spec file belongs to. Not checked."""
++    return path.parent.name if path.name == "spec.md" else path.stem
+ 
+ 
+ # writing
+ def podcast_dir(ws: Path, course: str, ident: str) -> Path:
+     """scenario.md and guest_into.md."""
+-    return ws / "lesson_plan" / course / "conversations" / ident
++    return _episode(ws, ident) / "podcast"
+ 
+ 
+ def podcast_dirs(ws: Path, ident: str) -> list[Path]:
+     """Podcast folders of one ID, found even when its spec is missing."""
+-    return sorted((ws / "lesson_plan").glob(f"*/conversations/{ident}"))
++    folder = _episode(ws, ident) / "podcast"
++    return [folder] if folder.is_dir() else []
+ 
+ 
+ def lesson_dir(ws: Path, course: str, ident: str) -> Path:
+     """lesson.md, pair.md and stamps.json."""
+-    return ws / "lesson" / course / ident
++    return _episode(ws, ident)
+ 
+ 
+ def script(ws: Path, ident: str, side: str) -> Path:
+-    return ws / "dialogue" / "episodes" / f"{name(ident, side)}.txt"
++    return _episode(ws, ident) / "script" / f"{name(ident, side)}.txt"
+ 
+ 
+ def script_ids(ws: Path) -> list[str]:
+-    found = (episode_of(p.stem) for p in (ws / "dialogue" / "episodes").glob("*.txt"))
++    found = (episode_of(p.stem) for p in _episodes(ws).glob("*/script/*.txt"))
+     return sorted({hit[0] for hit in found if hit})
+ 
+ 
+ # audio and video
+ def audio(ws: Path, ident: str, side: str) -> Path:
+-    return ws / "dialogue" / "out" / f"{name(ident, side)}.mp3"
++    return _episode(ws, ident) / "audio" / f"{name(ident, side)}.mp3"
+ 
+ 
+ def video_dir(ws: Path, ident: str, side: str) -> Path:
+-    return ws / "animation" / name(ident, side)
++    return _episode(ws, ident) / "video" / name(ident, side)
+ 
+ 
+ # publishing and reviews
+ def publish_dir(ws: Path, platform: str, ident: str, side: str) -> Path:
+     """platform: youtube, tiktok or facebook."""
+-    return ws / "chanel_management" / platform / name(ident, side)
++    return ws / "publish" / "media" / ident / side / platform
+ 
+ 
+ def publish_dirs(ws: Path, ident: str, side: str) -> list[Path]:
+-    return sorted((ws / "chanel_management").glob(f"*/{name(ident, side)}"))
++    return sorted((ws / "publish" / "media" / ident / side).glob("*"))
+ 
+ 
+ def review_draft_dir(ws: Path, ident: str) -> Path:
+-    return ws / "evaluations" / ident / "draft"
++    return _episode(ws, ident) / "reviews" / "draft"
+ 
+ 
+ def review_id(review: Path) -> str:
+-    """The ID folder a review file sits in. Not checked."""
++    """The ID of the episode whose reviews/ folder holds this file. Not checked."""
++    for folder in review.parents:
++        if folder.name == "reviews":
++            return folder.parent.name
+     return review.parent.name
+diff --git a/working-space/tools/render/podcast/test_render_cuts.py b/working-space/tools/render/podcast/test_render_cuts.py
+index 2b341c7..94cc0ec 100644
+--- a/working-space/tools/render/podcast/test_render_cuts.py
++++ b/working-space/tools/render/podcast/test_render_cuts.py
+@@ -5,8 +5,10 @@ from pathlib import Path
+ 
+ sys.path.insert(0, str(Path(__file__).resolve().parent))
+ import render_video as rv
++sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
++import narron_paths as P
+ 
+-EPISODE = Path(__file__).resolve().parents[2] / "dialogue" / "episodes" / "A1-07.txt"
++EPISODE = P.script(P.WORKSPACE, "A1-07", "podcast")
+ CAST = [
+     {"name": "Narron", "cutaway": False},
+     {"name": "Dalia", "cutaway": False},
+diff --git a/working-space/tools/status/pair_status.py b/working-space/tools/status/pair_status.py
+index ccebe5e..f3da76d 100644
+--- a/working-space/tools/status/pair_status.py
++++ b/working-space/tools/status/pair_status.py
+@@ -1,12 +1,12 @@
+ #!/usr/bin/env python3
+ """Status of one ID's two products, the podcast and the lesson, read from the files themselves.
+ 
+-    python3 working_space/lesson/pair_status.py A1-05 [A1-06 ...]
+-    python3 working_space/lesson/pair_status.py --all [--json]
+-    python3 working_space/lesson/pair_status.py record A1-05 lesson audio
+-    python3 working_space/lesson/pair_status.py plan A1-05 write [--only lesson] [--redo lesson]
+-    python3 working_space/lesson/pair_status.py snapshot A1-05 /tmp/before.json
+-    python3 working_space/lesson/pair_status.py verify A1-05 /tmp/before.json
++    python3 working-space/tools/status/pair_status.py A1-05 [A1-06 ...]
++    python3 working-space/tools/status/pair_status.py --all [--json]
++    python3 working-space/tools/status/pair_status.py record A1-05 lesson audio
++    python3 working-space/tools/status/pair_status.py plan A1-05 write [--only lesson] [--redo lesson]
++    python3 working-space/tools/status/pair_status.py snapshot A1-05 /tmp/before.json
++    python3 working-space/tools/status/pair_status.py verify A1-05 /tmp/before.json
+ 
+ Stages: write, audio, video, publish. A stage is "co" (all its files), "chua" (none), "do" (some),
+ or "cu" (complete, but an input changed since `record` stored its hash; nothing is redone).
+@@ -23,7 +23,7 @@ import re
+ import sys
+ from pathlib import Path
+ 
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
++sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+ import narron_paths as P  # noqa: E402
+ 
+ SIDES = ("podcast", "lesson")
+@@ -38,7 +38,7 @@ PAUSES = {"NS": 2}          # NS lessons: two turns to follow; grammar lessons:
+ def course_of(root, ident):
+     hits = [P.spec_course(p) for p in P.specs(root, ident)]
+     if len(hits) != 1:
+-        raise ValueError(f"{ident}: cần đúng một file lesson_plan/*/{ident}.md, thấy {hits or 'không có'}")
++        raise ValueError(f"{ident}: thiếu file episodes/scenario/{ident}/spec.md")
+     return hits[0]
+ 
+ 
+diff --git a/working-space/tools/status/test_pair_status.py b/working-space/tools/status/test_pair_status.py
+index 7591e28..e667318 100644
+--- a/working-space/tools/status/test_pair_status.py
++++ b/working-space/tools/status/test_pair_status.py
+@@ -1,4 +1,4 @@
+-"""python3 -m unittest working_space/lesson/test_pair_status.py"""
++"""python3 -m unittest working-space/tools/status/test_pair_status.py"""
+ import contextlib
+ import io
+ import json
+@@ -19,7 +19,8 @@ class Tree(unittest.TestCase):
+     def setUp(self):
+         self.tmp = tempfile.TemporaryDirectory()
+         self.root = Path(self.tmp.name)
+-        self.put("lesson_plan/c/A1-05.md", "spec")
++        self.put("episodes/scenario/A1-05/spec.md", "spec")
++        self.put("channel_planning/courses/c/planning.md", "| ID |\n| --- |\n| A1-05 |\n")
+ 
+     def tearDown(self):
+         self.tmp.cleanup()
+@@ -31,16 +32,16 @@ class Tree(unittest.TestCase):
+         return path
+ 
+     def podcast(self, said=f'{SHARED} The hotel is in the left. I\'ll change it to "on the left".'):
+-        self.put("lesson_plan/c/conversations/A1-05/scenario.md")
+-        self.put("lesson_plan/c/conversations/A1-05/guest_into.md")
+-        self.put("dialogue/episodes/A1-05.txt", f"Linnea: [calm] {said}\n")
++        self.put("episodes/scenario/A1-05/podcast/scenario.md")
++        self.put("episodes/scenario/A1-05/podcast/guest_into.md")
++        self.put("episodes/scenario/A1-05/script/A1-05.txt", f"Linnea: [calm] {said}\n")
+ 
+     def lesson(self, lines=(SHARED, "One.", "Two.", FILLER), pauses=3, table=None):
+         text = "".join(f"Narron: [steady] {t}\n" + ("[pause 3]\n" if i < pauses else "") for i, t in enumerate(lines))
+-        self.put("dialogue/episodes/A1-05-lesson.txt", text)
++        self.put("episodes/scenario/A1-05/script/A1-05-lesson.txt", text)
+         rows = "".join(f"| {i} | {t} | x |\n" for i, t in enumerate(table or lines, 1))
+-        self.put("lesson/c/A1-05/lesson.md", "| # | Lời | Bảng |\n| --- | --- | --- |\n" + rows)
+-        self.put("lesson/c/A1-05/pair.md",
++        self.put("episodes/scenario/A1-05/lesson.md", "| # | Lời | Bảng |\n| --- | --- | --- |\n" + rows)
++        self.put("episodes/scenario/A1-05/pair.md",
+                  f'## Câu chung\n\n1. {SHARED}\n\n## Việc giao nghe\n\n'
+                  '**Đáp án, không đưa vào lesson:** `"The hotel is in the left."` Sửa: `I\'ll change it to "on the left"`.\n')
+ 
+@@ -60,15 +61,15 @@ class Tree(unittest.TestCase):
+                 self.assertEqual(self.states("lesson")["write"], "co" if has_lesson else "chua")
+ 
+     def test_half_done_names_the_missing_file(self):
+-        self.put("lesson_plan/c/conversations/A1-05/scenario.md")
++        self.put("episodes/scenario/A1-05/podcast/scenario.md")
+         info = ps.status(self.root, "A1-05")["podcast"]["write"]
+         self.assertEqual(info["state"], "do")
+-        self.assertIn("dialogue/episodes/A1-05.txt", info["missing"])
++        self.assertIn("episodes/scenario/A1-05/script/A1-05.txt", info["missing"])
+ 
+     def test_video_needs_both_files(self):
+-        self.put("animation/A1-05-lesson/A1-05-lesson.mp4")
++        self.put("episodes/scenario/A1-05/video/A1-05-lesson/A1-05-lesson.mp4")
+         self.assertEqual(self.states("lesson")["video"], "do")
+-        self.put("animation/A1-05-lesson/A1-05-lesson.vertical.mp4")
++        self.put("episodes/scenario/A1-05/video/A1-05-lesson/A1-05-lesson.vertical.mp4")
+         self.assertEqual(self.states("lesson")["video"], "co")
+         self.assertEqual(self.states("podcast")["video"], "chua")
+ 
+@@ -76,19 +77,20 @@ class Tree(unittest.TestCase):
+         for name in ("A1-05", "A1-05-lesson"):
+             for file in (f"youtube/{name}/wide.jpg", f"youtube/{name}/short.jpg", f"youtube/{name}/upload.md",
+                          f"tiktok/{name}/caption.md", f"facebook/{name}/post.md"):
+-                self.put("chanel_management/" + file)
++                platform, name, leaf = file.split("/")
++                self.put(f"publish/media/A1-05/{'lesson' if name.endswith('-lesson') else 'podcast'}/{platform}/{leaf}")
+         self.assertEqual(self.states("lesson")["publish"], "co")
+         self.assertEqual(self.states("podcast")["publish"], "co")
+ 
+     def test_stale_only_after_recorded_input_changes(self):
+         self.lesson()
+-        self.put("dialogue/out/A1-05-lesson.mp3")
+-        self.put("animation/A1-05-lesson/words.json")
+-        self.put("dialogue/episodes/A1-05-lesson.txt", "Narron: [steady] changed\n")
++        self.put("episodes/scenario/A1-05/audio/A1-05-lesson.mp3")
++        self.put("episodes/scenario/A1-05/video/A1-05-lesson/words.json")
++        self.put("episodes/scenario/A1-05/script/A1-05-lesson.txt", "Narron: [steady] changed\n")
+         self.assertEqual(self.states("lesson")["audio"], "co")        # never recorded
+         ps.record(self.root, "A1-05", "lesson", "audio")
+         self.assertEqual(self.states("lesson")["audio"], "co")
+-        self.put("dialogue/episodes/A1-05-lesson.txt", "Narron: [steady] changed again\n")
++        self.put("episodes/scenario/A1-05/script/A1-05-lesson.txt", "Narron: [steady] changed again\n")
+         self.assertEqual(self.states("lesson")["audio"], "cu")
+ 
+     def test_record_refuses_an_unfinished_stage(self):
+@@ -119,27 +121,27 @@ class Tree(unittest.TestCase):
+         self.assertIn("[pause]", problems)
+ 
+     def test_word_times_belong_to_the_lesson_audio_and_video(self):
+-        self.put("dialogue/out/A1-05-lesson.mp3")
++        self.put("episodes/scenario/A1-05/audio/A1-05-lesson.mp3")
+         self.assertEqual(self.states("lesson")["audio"], "do")
+         for name in ("words.json", "board.json", "A1-05-lesson.mp4", "A1-05-lesson.vertical.mp4"):
+-            self.put("animation/A1-05-lesson/" + name)
++            self.put("episodes/scenario/A1-05/video/A1-05-lesson/" + name)
+         self.assertEqual(self.states("lesson")["audio"], "co")
+         ps.record(self.root, "A1-05", "lesson", "video")
+-        self.put("animation/A1-05-lesson/words.json", "moved")
++        self.put("episodes/scenario/A1-05/video/A1-05-lesson/words.json", "moved")
+         self.assertEqual(self.states("lesson")["video"], "cu")
+ 
+     def test_podcast_audio_needs_no_word_times(self):
+-        self.put("dialogue/out/A1-05.mp3")
++        self.put("episodes/scenario/A1-05/audio/A1-05.mp3")
+         self.assertEqual(self.states("podcast")["audio"], "co")
+ 
+     def test_empty_file_is_missing(self):
+-        self.put("dialogue/out/A1-05.mp3", "")
++        self.put("episodes/scenario/A1-05/audio/A1-05.mp3", "")
+         self.assertEqual(self.states("podcast")["audio"], "chua")
+ 
+     def test_answer_without_quotes_cannot_pass(self):
+         self.podcast()
+         self.lesson()
+-        self.put("lesson/c/A1-05/pair.md", f"## Câu chung\n\n1. {SHARED}\n\n**Đáp án:** `I'll change it to on the left`.\n")
++        self.put("episodes/scenario/A1-05/pair.md", f"## Câu chung\n\n1. {SHARED}\n\n**Đáp án:** `I'll change it to on the left`.\n")
+         link = ps.status(self.root, "A1-05")["link"]
+         self.assertEqual(link["state"], "loi")
+         self.assertIn("chưa kiểm được", "\n".join(link["problems"]))
+@@ -147,7 +149,7 @@ class Tree(unittest.TestCase):
+     def test_pauses_piled_at_the_end_do_not_count(self):
+         self.podcast()
+         self.lesson(pauses=0)
+-        path = self.root / "dialogue/episodes/A1-05-lesson.txt"
++        path = self.root / "episodes/scenario/A1-05/script/A1-05-lesson.txt"
+         path.write_text(path.read_text() + "[pause 3]\n" * 3)
+         self.assertIn("lesson có 0 dòng [pause]", "\n".join(ps.status(self.root, "A1-05")["link"]["problems"]))
+ 
+@@ -167,7 +169,7 @@ class Tree(unittest.TestCase):
+         self.assertEqual(["error" in r for r in json.loads(text)], [True, False])
+ 
+     def test_report_names_missing_youtube_links(self):
+-        self.put("chanel_management/youtube/A1-05/link.md")
++        self.put("publish/media/A1-05/podcast/youtube/link.md")
+         self.assertIn("link YouTube podcast có · lesson chưa", self.run_main("A1-05")[1])
+ 
+     def test_id_without_one_spec_is_an_error(self):
+@@ -200,7 +202,7 @@ class Tree(unittest.TestCase):
+         self.assertEqual(self.actions(only="lesson"), {"podcast": "off", "lesson": "make"})
+         self.assertEqual(self.actions(redo=["podcast"])["podcast"], "redo")
+         self.assertEqual(self.actions("video"), {"podcast": "blocked", "lesson": "blocked"})
+-        self.put("lesson/c/A1-05/lesson.md")
++        self.put("episodes/scenario/A1-05/lesson.md")
+         self.assertEqual(self.actions()["lesson"], "finish")
+ 
+     def test_verify_fails_when_an_existing_file_changes(self):
+@@ -209,14 +211,14 @@ class Tree(unittest.TestCase):
+         self.assertEqual(self.run_main("snapshot", "A1-05", saved)[0], 0)
+         self.lesson()
+         self.assertEqual(self.run_main("verify", "A1-05", saved)[0], 0)
+-        self.put("dialogue/episodes/A1-05.txt", "Linnea: changed\n")
++        self.put("episodes/scenario/A1-05/script/A1-05.txt", "Linnea: changed\n")
+         code, text = self.run_main("verify", "A1-05", saved)
+         self.assertEqual(code, 1)
+-        self.assertIn("dialogue/episodes/A1-05.txt", text)
++        self.assertIn("episodes/scenario/A1-05/script/A1-05.txt", text)
+ 
+     def recorded_lesson(self):
+         self.lesson()
+-        self.put("dialogue/out/A1-05-lesson.mp3")
++        self.put("episodes/scenario/A1-05/audio/A1-05-lesson.mp3")
+ 
+     def test_plan_video_goes_on_when_only_the_word_times_are_missing(self):
+         self.recorded_lesson()
+@@ -226,28 +228,28 @@ class Tree(unittest.TestCase):
+ 
+     def test_plan_stops_on_a_stale_previous_stage(self):
+         self.recorded_lesson()
+-        self.put("animation/A1-05-lesson/words.json")
++        self.put("episodes/scenario/A1-05/video/A1-05-lesson/words.json")
+         ps.record(self.root, "A1-05", "lesson", "audio")
+         self.assertEqual(self.actions("video")["lesson"], "make")
+-        self.put("dialogue/episodes/A1-05-lesson.txt", "Narron: changed\n")
++        self.put("episodes/scenario/A1-05/script/A1-05-lesson.txt", "Narron: changed\n")
+         side = ps.plan(self.root, "A1-05", "video")["sides"]["lesson"]
+         self.assertEqual(side["action"], "blocked")
+         self.assertIn("audio đã cũ", side["text"])
+ 
+     def test_redo_needs_the_previous_stage(self):
+         for name in ("A1-05-lesson.mp4", "A1-05-lesson.vertical.mp4"):
+-            self.put(f"animation/A1-05-lesson/{name}")
++            self.put(f"episodes/scenario/A1-05/video/A1-05-lesson/{name}")
+         self.assertEqual(self.actions("video")["lesson"], "skip")
+         self.assertEqual(self.actions("video", redo=["lesson"])["lesson"], "blocked")
+ 
+     def test_verify_covers_the_data_files_and_the_right_id(self):
+-        names = ["lesson/c/A1-05/pair.md", "animation/A1-05-lesson/subs.vi.json", "animation/A1-05-lesson/thumb.json",
+-                 "animation/A1-05/cues.json", "chanel_management/youtube/A1-05/link.md"]
++        names = ["episodes/scenario/A1-05/pair.md", "episodes/scenario/A1-05/video/A1-05-lesson/subs.vi.json", "episodes/scenario/A1-05/video/A1-05-lesson/thumb.json",
++                 "episodes/scenario/A1-05/video/A1-05/cues.json", "publish/media/A1-05/podcast/youtube/link.md"]
+         for name in names:
+             self.put(name)
+         saved = str(self.root / "before.json")
+         self.run_main("snapshot", "A1-05", saved)
+-        self.put("lesson/c/A1-05/stamps.json", "{}")
++        self.put("episodes/scenario/A1-05/stamps.json", "{}")
+         self.assertEqual(self.run_main("verify", "A1-05", saved)[0], 0)
+         for name in names:
+             self.put(name, "changed")
+@@ -255,7 +257,7 @@ class Tree(unittest.TestCase):
+         self.assertEqual(code, 1)
+         for name in names:
+             self.assertIn(name, text)
+-        self.put("lesson_plan/c/A1-06.md")
++        self.put("episodes/scenario/A1-06/spec.md")
+         with contextlib.redirect_stderr(io.StringIO()):
+             self.assertEqual(self.run_main("verify", "A1-06", saved)[0], 2)
+ 
+diff --git a/working-space/tools/voice/render_dialogue.py b/working-space/tools/voice/render_dialogue.py
+index a91adba..7002f86 100644
+--- a/working-space/tools/voice/render_dialogue.py
++++ b/working-space/tools/voice/render_dialogue.py
+@@ -37,7 +37,7 @@ import voicebox_engine
+ 
+ API = "https://api.elevenlabs.io/v1/text-to-dialogue"
+ HERE = Path(__file__).resolve().parent
+-sys.path.insert(0, str(HERE.parent / "tools"))
++sys.path.insert(0, str(HERE.parent))
+ import narron_paths as P  # noqa: E402
+ CHAR_LIMIT = 1800
+ PAUSE_LINE = re.compile(r"\[pause (\d+(?:\.\d+)?)\]", re.IGNORECASE)
+@@ -232,7 +232,7 @@ def main() -> None:
+     load_env(HERE / ".env")
+     api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+     if not api_key:
+-        raise SystemExit("Set ELEVENLABS_API_KEY in working_space/dialogue/.env")
++        raise SystemExit("Set ELEVENLABS_API_KEY in working-space/tools/voice/.env")
+     if not args.voices.exists():
+         raise SystemExit(f"Missing {args.voices}. Copy voices.example.json to voices.json and paste voice IDs.")
+ 
