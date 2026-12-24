@@ -32,7 +32,7 @@ def run(root: Path, *args: str) -> subprocess.CompletedProcess[str]:
 
 
 def write_project(root: Path, planning: str, course: str = "sample-course") -> Path:
-    plan = root / "working_space" / "courses" / course
+    plan = root / "working-space" / "channel_planning" / "courses" / course
     plan.mkdir(parents=True)
     (plan / "planning.md").write_text(planning, encoding="utf-8")
     return plan
@@ -45,7 +45,7 @@ class ShowTests(unittest.TestCase):
         payload = json.loads(result.stdout)
         self.assertEqual(payload["row"]["Trục"], "to be, câu hỏi và phủ định")
         self.assertEqual(payload["research"], "Reviewed")
-        self.assertIn("A1-01.md", payload["detail"])
+        self.assertIn("A1-01/spec.md", payload["detail"])
         self.assertTrue(payload["spec_exists"])
         ids = [item["id"] for item in payload["level_rows"]]
         self.assertIn("A1-02", ids)
@@ -66,30 +66,30 @@ class MarkTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             write_project(root, SAMPLE)
-            spec_dir = root / "working_space" / "lesson_plan" / "sample-course"
+            spec_dir = root / "working-space" / "episodes" / "scenario" / "A2-01"
             spec_dir.mkdir(parents=True)
-            (spec_dir / "A2-01.md").write_text("# A2-01\n", encoding="utf-8")
+            (spec_dir / "spec.md").write_text("# A2-01\n", encoding="utf-8")
 
             missing = run(root, "mark", "A2-02")
             self.assertEqual(missing.returncode, 1)
 
             dry = run(root, "mark", "A2-01", "--dry-run")
             self.assertEqual(dry.returncode, 0, dry.stderr)
-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             self.assertNotIn("Chi tiết", text)
 
             marked = run(root, "mark", "A2-01")
             self.assertEqual(marked.returncode, 0, marked.stderr)
-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             self.assertIn("| Chi tiết |", text)
-            self.assertIn("[A2-01](../../lesson_plan/sample-course/A2-01.md)", text)
+            self.assertIn("[A2-01](../../../episodes/scenario/A2-01/spec.md)", text)
             a2_02 = next(line for line in text.splitlines() if line.startswith("| A2-02 |"))
             self.assertTrue(a2_02.rstrip().endswith("| Chưa |  |"))
             self.assertNotIn("[A2-02]", text)
 
             again = run(root, "mark", "A2-01")
             self.assertEqual(again.returncode, 0, again.stderr)
-            again_text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+            again_text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             self.assertEqual(text, again_text)
             payload = json.loads(again.stdout)
             self.assertFalse(payload["added_detail_column"])
@@ -106,35 +106,34 @@ class MarkTests(unittest.TestCase):
             self.assertEqual(first.joinpath("planning.md").read_text(encoding="utf-8"), before)
             self.assertEqual(second.joinpath("planning.md").read_text(encoding="utf-8"), before)
 
-    def test_path_c2_keeps_its_folder(self) -> None:
+    def test_spec_folder_ignores_the_course(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             write_project(root, SAMPLE, "english-learning-path-c2")
-            spec_dir = root / "working_space" / "lesson_plan" / "beginning_to_c2"
+            spec_dir = root / "working-space" / "episodes" / "scenario" / "A2-01"
             spec_dir.mkdir(parents=True)
-            (spec_dir / "A2-01.md").write_text("# A2-01\n", encoding="utf-8")
+            (spec_dir / "spec.md").write_text("# A2-01\n", encoding="utf-8")
             marked = run(root, "mark", "A2-01")
             self.assertEqual(marked.returncode, 0, marked.stderr)
-            text = (root / "working_space" / "courses" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
-            self.assertIn("[A2-01](../../lesson_plan/beginning_to_c2/A2-01.md)", text)
+            text = (root / "working-space" / "channel_planning" / "courses" / "english-learning-path-c2" / "planning.md").read_text(encoding="utf-8")
+            self.assertIn("[A2-01](../../../episodes/scenario/A2-01/spec.md)", text)
 
-    def test_listening_course_uses_its_own_folder(self) -> None:
+    def test_listening_course_uses_the_same_layout(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             planning = SAMPLE.replace("A2-01", "NS-01").replace("A2-02", "NS-02")
             write_project(root, planning, "english-listening-speaking-practice")
-            spec_dir = root / "working_space" / "lesson_plan" / "english-listening-speaking-practice"
+            spec_dir = root / "working-space" / "episodes" / "scenario" / "NS-01"
             spec_dir.mkdir(parents=True)
-            (spec_dir / "NS-01.md").write_text("# NS-01\n", encoding="utf-8")
+            (spec_dir / "spec.md").write_text("# NS-01\n", encoding="utf-8")
             shown = run(root, "show", "NS-01")
             self.assertEqual(shown.returncode, 0, shown.stderr)
             payload = json.loads(shown.stdout)
-            self.assertTrue(payload["spec_path"].endswith("lesson_plan/english-listening-speaking-practice/NS-01.md"))
-            self.assertNotIn("beginning_to_c2", payload["spec_path"])
+            self.assertTrue(payload["spec_path"].endswith("episodes/scenario/NS-01/spec.md"))
             marked = run(root, "mark", "NS-01")
             self.assertEqual(marked.returncode, 0, marked.stderr)
-            text = (root / "working_space" / "courses" / "english-listening-speaking-practice" / "planning.md").read_text(encoding="utf-8")
-            self.assertIn("[NS-01](../../lesson_plan/english-listening-speaking-practice/NS-01.md)", text)
+            text = (root / "working-space" / "channel_planning" / "courses" / "english-listening-speaking-practice" / "planning.md").read_text(encoding="utf-8")
+            self.assertIn("[NS-01](../../../episodes/scenario/NS-01/spec.md)", text)
 
 
 if __name__ == "__main__":

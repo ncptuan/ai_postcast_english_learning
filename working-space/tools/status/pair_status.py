@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Status of one ID's two products, the podcast and the lesson, read from the files themselves.
 
-    python3 working_space/lesson/pair_status.py A1-05 [A1-06 ...]
-    python3 working_space/lesson/pair_status.py --all [--json]
-    python3 working_space/lesson/pair_status.py record A1-05 lesson audio
-    python3 working_space/lesson/pair_status.py plan A1-05 write [--only lesson] [--redo lesson]
-    python3 working_space/lesson/pair_status.py snapshot A1-05 /tmp/before.json
-    python3 working_space/lesson/pair_status.py verify A1-05 /tmp/before.json
+    python3 working-space/tools/status/pair_status.py A1-05 [A1-06 ...]
+    python3 working-space/tools/status/pair_status.py --all [--json]
+    python3 working-space/tools/status/pair_status.py record A1-05 lesson audio
+    python3 working-space/tools/status/pair_status.py plan A1-05 write [--only lesson] [--redo lesson]
+    python3 working-space/tools/status/pair_status.py snapshot A1-05 /tmp/before.json
+    python3 working-space/tools/status/pair_status.py verify A1-05 /tmp/before.json
 
 Stages: write, audio, video, publish. A stage is "co" (all its files), "chua" (none), "do" (some),
 or "cu" (complete, but an input changed since `record` stored its hash; nothing is redone).
@@ -23,7 +23,7 @@ import re
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import narron_paths as P  # noqa: E402
 
 SIDES = ("podcast", "lesson")
@@ -38,7 +38,7 @@ PAUSES = {"NS": 2}          # NS lessons: two turns to follow; grammar lessons: 
 def course_of(root, ident):
     hits = [P.spec_course(p) for p in P.specs(root, ident)]
     if len(hits) != 1:
-        raise ValueError(f"{ident}: cần đúng một file lesson_plan/*/{ident}.md, thấy {hits or 'không có'}")
+        raise ValueError(f"{ident}: thiếu file episodes/scenario/{ident}/spec.md")
     return hits[0]
 
 

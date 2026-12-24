@@ -28,11 +28,11 @@ PLAN = """# Planning
 
 
 def write_spec(root: Path, lesson_id: str, heading: str) -> Path:
-    spec_dir = root / "working_space" / "lesson_plan" / "beginning_to_c2"
+    spec_dir = root / "working-space" / "episodes" / "scenario" / lesson_id
     spec_dir.mkdir(parents=True)
-    spec = spec_dir / f"{lesson_id}.md"
+    spec = spec_dir / "spec.md"
     spec.write_text(f"# {heading}\n\nNội dung.\n", encoding="utf-8")
-    plan = root / "working_space" / "courses" / "sample-course"
+    plan = root / "working-space" / "channel_planning" / "courses" / "sample-course"
     plan.mkdir(parents=True)
     (plan / "planning.md").write_text(PLAN, encoding="utf-8")
     return spec
@@ -57,7 +57,7 @@ class MarkReviewedTests(unittest.TestCase):
             payload = json.loads(result.stdout)
             self.assertEqual(payload["id"], "A1-01")
             self.assertEqual(payload["previous"], "Rồi")
-            text = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+            text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             self.assertIn("| A1-01 | Gặp một người | Reviewed | [A1-01](../lesson_plan/beginning_to_c2/A1-01.md) |", text)
             self.assertIn("| A1-02 | Một ngày của tôi | Chưa |", text)
             self.assertIn("| A2-01 | Sắp xếp ngày mai | Chưa |", text)
@@ -66,17 +66,17 @@ class MarkReviewedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             spec = write_spec(root, "A1-01", "A1-02 — Nội dung học thuật")
-            before = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+            before = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             result = run(root, spec)
             self.assertEqual(result.returncode, 1)
-            after = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+            after = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             self.assertEqual(before, after)
 
     def test_duplicate_id_writes_nothing(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             spec = write_spec(root, "A1-01", "A1-01 — Nội dung học thuật")
-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
+            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
             plan.write_text(PLAN + "| A1-01 | Bản trùng | Chưa |\n", encoding="utf-8")
             before = plan.read_text(encoding="utf-8")
             result = run(root, spec)
@@ -87,7 +87,7 @@ class MarkReviewedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             spec = write_spec(root, "NS-01", "NS-01 — Đoạn nghe theo được")
-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
+            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
             plan.write_text(
                 """# Planning
 
@@ -111,11 +111,11 @@ class MarkReviewedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             spec = write_spec(root, "C2-08", "C2-08 — Nội dung học thuật")
-            before = (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
+            before = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
             result = run(root, spec)
             self.assertEqual(result.returncode, 1)
             self.assertEqual(
-                (root / "working_space" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8"),
+                (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8"),
                 before,
             )
 
@@ -123,9 +123,9 @@ class MarkReviewedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             spec = write_spec(root, "A1-01", "A1-01 — Nội dung học thuật")
-            other = root / "working_space" / "courses" / "other-course"
+            other = root / "working-space" / "channel_planning" / "courses" / "other-course"
             other.mkdir(parents=True)
-            plan = root / "working_space" / "courses" / "sample-course" / "planning.md"
+            plan = root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md"
             other_plan = other / "planning.md"
             other_plan.write_text(plan.read_text(encoding="utf-8"), encoding="utf-8")
             before = plan.read_text(encoding="utf-8")

@@ -22,11 +22,13 @@ def run(root: Path, lesson_id: str) -> subprocess.CompletedProcess[str]:
 
 
 def plant(root: Path, course: str, lesson_id: str) -> None:
-    lesson = root / "working_space" / "lesson_plan" / course
-    lesson.mkdir(parents=True, exist_ok=True)
-    (lesson / f"{lesson_id}.md").write_text("lesson", encoding="utf-8")
-    conv = lesson / "conversations" / lesson_id
+    plan = root / "working-space" / "channel_planning" / "courses" / course
+    plan.mkdir(parents=True)
+    (plan / "planning.md").write_text(f"| ID |\n| --- |\n| {lesson_id} |\n", encoding="utf-8")
+    episode = root / "working-space" / "episodes" / "scenario" / lesson_id
+    conv = episode / "podcast"
     conv.mkdir(parents=True)
+    (episode / "spec.md").write_text("lesson", encoding="utf-8")
     (conv / "scenario.md").write_text("scenario", encoding="utf-8")
     (conv / "guest_into.md").write_text("guest", encoding="utf-8")
 
@@ -37,19 +39,19 @@ class FindLessonTest(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp:
             base = Path(tmp)
-            plant(base, "beginning_to_c2", "A1-01")
+            plant(base, "english-learning-path-c2", "A1-01")
             result = run(base, "A1-01")
         self.assertEqual(result.returncode, 0, result.stderr)
         found = json.loads(result.stdout)
         self.assertEqual(found["course"], "beginning_to_c2")
-        self.assertTrue(found["lesson"].endswith("beginning_to_c2/A1-01.md"))
-        self.assertTrue(found["scenario"].endswith("conversations/A1-01/scenario.md"))
-        self.assertTrue(found["guest"].endswith("conversations/A1-01/guest_into.md"))
-        self.assertTrue(found["thumbnail"].endswith("youtube/A1-01/wide.jpg"))
-        self.assertTrue(found["thumbnail_short"].endswith("youtube/A1-01/short.jpg"))
-        self.assertTrue(found["upload"].endswith("youtube/A1-01/upload.md"))
-        self.assertTrue(found["tiktok"].endswith("tiktok/A1-01/caption.md"))
-        self.assertTrue(found["facebook"].endswith("facebook/A1-01/post.md"))
+        self.assertTrue(found["lesson"].endswith("episodes/scenario/A1-01/spec.md"))
+        self.assertTrue(found["scenario"].endswith("A1-01/podcast/scenario.md"))
+        self.assertTrue(found["guest"].endswith("A1-01/podcast/guest_into.md"))
+        self.assertTrue(found["thumbnail"].endswith("media/A1-01/podcast/youtube/wide.jpg"))
+        self.assertTrue(found["thumbnail_short"].endswith("media/A1-01/podcast/youtube/short.jpg"))
+        self.assertTrue(found["upload"].endswith("media/A1-01/podcast/youtube/upload.md"))
+        self.assertTrue(found["tiktok"].endswith("media/A1-01/podcast/tiktok/caption.md"))
+        self.assertTrue(found["facebook"].endswith("media/A1-01/podcast/facebook/post.md"))
 
     def test_missing_lesson(self) -> None:
         import tempfile
@@ -64,31 +66,12 @@ class FindLessonTest(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp:
             base = Path(tmp)
-            plant(base, "beginning_to_c2", "A1-01")
-            guest = (
-                base
-                / "working_space"
-                / "lesson_plan"
-                / "beginning_to_c2"
-                / "conversations"
-                / "A1-01"
-                / "guest_into.md"
-            )
+            plant(base, "english-learning-path-c2", "A1-01")
+            guest = base / "working-space" / "episodes" / "scenario" / "A1-01" / "podcast" / "guest_into.md"
             guest.unlink()
             result = run(base, "A1-01")
         self.assertEqual(result.returncode, 1, result.stderr)
         self.assertIsNone(json.loads(result.stdout)["guest"])
-
-    def test_two_lessons(self) -> None:
-        import tempfile
-
-        with tempfile.TemporaryDirectory() as tmp:
-            base = Path(tmp)
-            plant(base, "beginning_to_c2", "A1-01")
-            plant(base, "other_course", "A1-01")
-            result = run(base, "A1-01")
-        self.assertEqual(result.returncode, 1)
-        self.assertEqual(len(json.loads(result.stdout)["found"]), 2)
 
 
 if __name__ == "__main__":

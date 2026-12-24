@@ -1,4 +1,4 @@
-"""python3 -m unittest working_space/lesson/test_pair_status.py"""
+"""python3 -m unittest working-space/tools/status/test_pair_status.py"""
 import contextlib
 import io
 import json
@@ -19,7 +19,8 @@ class Tree(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
-        self.put("lesson_plan/c/A1-05.md", "spec")
+        self.put("episodes/scenario/A1-05/spec.md", "spec")
+        self.put("channel_planning/courses/c/planning.md", "| ID |\n| --- |\n| A1-05 |\n")
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -31,16 +32,16 @@ class Tree(unittest.TestCase):
         return path
 
     def podcast(self, said=f'{SHARED} The hotel is in the left. I\'ll change it to "on the left".'):
-        self.put("lesson_plan/c/conversations/A1-05/scenario.md")
-        self.put("lesson_plan/c/conversations/A1-05/guest_into.md")
-        self.put("dialogue/episodes/A1-05.txt", f"Linnea: [calm] {said}\n")
+        self.put("episodes/scenario/A1-05/podcast/scenario.md")
+        self.put("episodes/scenario/A1-05/podcast/guest_into.md")
+        self.put("episodes/scenario/A1-05/script/A1-05.txt", f"Linnea: [calm] {said}\n")
 
     def lesson(self, lines=(SHARED, "One.", "Two.", FILLER), pauses=3, table=None):
         text = "".join(f"Narron: [steady] {t}\n" + ("[pause 3]\n" if i < pauses else "") for i, t in enumerate(lines))
-        self.put("dialogue/episodes/A1-05-lesson.txt", text)
+        self.put("episodes/scenario/A1-05/script/A1-05-lesson.txt", text)
         rows = "".join(f"| {i} | {t} | x |\n" for i, t in enumerate(table or lines, 1))
-        self.put("lesson/c/A1-05/lesson.md", "| # | Lời | Bảng |\n| --- | --- | --- |\n" + rows)
-        self.put("lesson/c/A1-05/pair.md",
+        self.put("episodes/scenario/A1-05/lesson.md", "| # | Lời | Bảng |\n| --- | --- | --- |\n" + rows)
+        self.put("episodes/scenario/A1-05/pair.md",
                  f'## Câu chung\n\n1. {SHARED}\n\n## Việc giao nghe\n\n'
                  '**Đáp án, không đưa vào lesson:** `"The hotel is in the left."` Sửa: `I\'ll change it to "on the left"`.\n')
 
@@ -60,15 +61,15 @@ class Tree(unittest.TestCase):
                 self.assertEqual(self.states("lesson")["write"], "co" if has_lesson else "chua")
 
     def test_half_done_names_the_missing_file(self):
-        self.put("lesson_plan/c/conversations/A1-05/scenario.md")
+        self.put("episodes/scenario/A1-05/podcast/scenario.md")
         info = ps.status(self.root, "A1-05")["podcast"]["write"]
         self.assertEqual(info["state"], "do")
-        self.assertIn("dialogue/episodes/A1-05.txt", info["missing"])
+        self.assertIn("episodes/scenario/A1-05/script/A1-05.txt", info["missing"])
 
     def test_video_needs_both_files(self):
-        self.put("animation/A1-05-lesson/A1-05-lesson.mp4")
+        self.put("episodes/scenario/A1-05/video/A1-05-lesson/A1-05-lesson.mp4")
         self.assertEqual(self.states("lesson")["video"], "do")
-        self.put("animation/A1-05-lesson/A1-05-lesson.vertical.mp4")
+        self.put("episodes/scenario/A1-05/video/A1-05-lesson/A1-05-lesson.vertical.mp4")
         self.assertEqual(self.states("lesson")["video"], "co")
         self.assertEqual(self.states("podcast")["video"], "chua")
 
@@ -76,19 +77,20 @@ class Tree(unittest.TestCase):
         for name in ("A1-05", "A1-05-lesson"):
             for file in (f"youtube/{name}/wide.jpg", f"youtube/{name}/short.jpg", f"youtube/{name}/upload.md",
                          f"tiktok/{name}/caption.md", f"facebook/{name}/post.md"):
-                self.put("chanel_management/" + file)
+                platform, name, leaf = file.split("/")
+                self.put(f"publish/media/A1-05/{'lesson' if name.endswith('-lesson') else 'podcast'}/{platform}/{leaf}")
         self.assertEqual(self.states("lesson")["publish"], "co")
         self.assertEqual(self.states("podcast")["publish"], "co")
 
     def test_stale_only_after_recorded_input_changes(self):
         self.lesson()
-        self.put("dialogue/out/A1-05-lesson.mp3")
-        self.put("animation/A1-05-lesson/words.json")
-        self.put("dialogue/episodes/A1-05-lesson.txt", "Narron: [steady] changed\n")
+        self.put("episodes/scenario/A1-05/audio/A1-05-lesson.mp3")
+        self.put("episodes/scenario/A1-05/video/A1-05-lesson/words.json")
+        self.put("episodes/scenario/A1-05/script/A1-05-lesson.txt", "Narron: [steady] changed\n")
         self.assertEqual(self.states("lesson")["audio"], "co")        # never recorded
         ps.record(self.root, "A1-05", "lesson", "audio")
         self.assertEqual(self.states("lesson")["audio"], "co")
-        self.put("dialogue/episodes/A1-05-lesson.txt", "Narron: [steady] changed again\n")
+        self.put("episodes/scenario/A1-05/script/A1-05-lesson.txt", "Narron: [steady] changed again\n")
         self.assertEqual(self.states("lesson")["audio"], "cu")
 
     def test_record_refuses_an_unfinished_stage(self):
@@ -119,27 +121,27 @@ class Tree(unittest.TestCase):
         self.assertIn("[pause]", problems)
 
     def test_word_times_belong_to_the_lesson_audio_and_video(self):
-        self.put("dialogue/out/A1-05-lesson.mp3")
+        self.put("episodes/scenario/A1-05/audio/A1-05-lesson.mp3")
         self.assertEqual(self.states("lesson")["audio"], "do")
         for name in ("words.json", "board.json", "A1-05-lesson.mp4", "A1-05-lesson.vertical.mp4"):
-            self.put("animation/A1-05-lesson/" + name)
+            self.put("episodes/scenario/A1-05/video/A1-05-lesson/" + name)
         self.assertEqual(self.states("lesson")["audio"], "co")
         ps.record(self.root, "A1-05", "lesson", "video")
-        self.put("animation/A1-05-lesson/words.json", "moved")
+        self.put("episodes/scenario/A1-05/video/A1-05-lesson/words.json", "moved")
         self.assertEqual(self.states("lesson")["video"], "cu")
 
     def test_podcast_audio_needs_no_word_times(self):
-        self.put("dialogue/out/A1-05.mp3")
+        self.put("episodes/scenario/A1-05/audio/A1-05.mp3")
         self.assertEqual(self.states("podcast")["audio"], "co")
 
     def test_empty_file_is_missing(self):
-        self.put("dialogue/out/A1-05.mp3", "")
+        self.put("episodes/scenario/A1-05/audio/A1-05.mp3", "")
         self.assertEqual(self.states("podcast")["audio"], "chua")
 
     def test_answer_without_quotes_cannot_pass(self):
         self.podcast()
         self.lesson()
-        self.put("lesson/c/A1-05/pair.md", f"## Câu chung\n\n1. {SHARED}\n\n**Đáp án:** `I'll change it to on the left`.\n")
+        self.put("episodes/scenario/A1-05/pair.md", f"## Câu chung\n\n1. {SHARED}\n\n**Đáp án:** `I'll change it to on the left`.\n")
         link = ps.status(self.root, "A1-05")["link"]
         self.assertEqual(link["state"], "loi")
         self.assertIn("chưa kiểm được", "\n".join(link["problems"]))
@@ -147,7 +149,7 @@ class Tree(unittest.TestCase):
     def test_pauses_piled_at_the_end_do_not_count(self):
         self.podcast()
         self.lesson(pauses=0)
-        path = self.root / "dialogue/episodes/A1-05-lesson.txt"
+        path = self.root / "episodes/scenario/A1-05/script/A1-05-lesson.txt"
         path.write_text(path.read_text() + "[pause 3]\n" * 3)
         self.assertIn("lesson có 0 dòng [pause]", "\n".join(ps.status(self.root, "A1-05")["link"]["problems"]))
 
@@ -167,7 +169,7 @@ class Tree(unittest.TestCase):
         self.assertEqual(["error" in r for r in json.loads(text)], [True, False])
 
     def test_report_names_missing_youtube_links(self):
-        self.put("chanel_management/youtube/A1-05/link.md")
+        self.put("publish/media/A1-05/podcast/youtube/link.md")
         self.assertIn("link YouTube podcast có · lesson chưa", self.run_main("A1-05")[1])
 
     def test_id_without_one_spec_is_an_error(self):
@@ -200,7 +202,7 @@ class Tree(unittest.TestCase):
         self.assertEqual(self.actions(only="lesson"), {"podcast": "off", "lesson": "make"})
         self.assertEqual(self.actions(redo=["podcast"])["podcast"], "redo")
         self.assertEqual(self.actions("video"), {"podcast": "blocked", "lesson": "blocked"})
-        self.put("lesson/c/A1-05/lesson.md")
+        self.put("episodes/scenario/A1-05/lesson.md")
         self.assertEqual(self.actions()["lesson"], "finish")
 
     def test_verify_fails_when_an_existing_file_changes(self):
@@ -209,14 +211,14 @@ class Tree(unittest.TestCase):
         self.assertEqual(self.run_main("snapshot", "A1-05", saved)[0], 0)
         self.lesson()
         self.assertEqual(self.run_main("verify", "A1-05", saved)[0], 0)
-        self.put("dialogue/episodes/A1-05.txt", "Linnea: changed\n")
+        self.put("episodes/scenario/A1-05/script/A1-05.txt", "Linnea: changed\n")
         code, text = self.run_main("verify", "A1-05", saved)
         self.assertEqual(code, 1)
-        self.assertIn("dialogue/episodes/A1-05.txt", text)
+        self.assertIn("episodes/scenario/A1-05/script/A1-05.txt", text)
 
     def recorded_lesson(self):
         self.lesson()
-        self.put("dialogue/out/A1-05-lesson.mp3")
+        self.put("episodes/scenario/A1-05/audio/A1-05-lesson.mp3")
 
     def test_plan_video_goes_on_when_only_the_word_times_are_missing(self):
         self.recorded_lesson()
@@ -226,28 +228,28 @@ class Tree(unittest.TestCase):
 
     def test_plan_stops_on_a_stale_previous_stage(self):
         self.recorded_lesson()
-        self.put("animation/A1-05-lesson/words.json")
+        self.put("episodes/scenario/A1-05/video/A1-05-lesson/words.json")
         ps.record(self.root, "A1-05", "lesson", "audio")
         self.assertEqual(self.actions("video")["lesson"], "make")
-        self.put("dialogue/episodes/A1-05-lesson.txt", "Narron: changed\n")
+        self.put("episodes/scenario/A1-05/script/A1-05-lesson.txt", "Narron: changed\n")
         side = ps.plan(self.root, "A1-05", "video")["sides"]["lesson"]
         self.assertEqual(side["action"], "blocked")
         self.assertIn("audio đã cũ", side["text"])
 
     def test_redo_needs_the_previous_stage(self):
         for name in ("A1-05-lesson.mp4", "A1-05-lesson.vertical.mp4"):
-            self.put(f"animation/A1-05-lesson/{name}")
+            self.put(f"episodes/scenario/A1-05/video/A1-05-lesson/{name}")
         self.assertEqual(self.actions("video")["lesson"], "skip")
         self.assertEqual(self.actions("video", redo=["lesson"])["lesson"], "blocked")
 
     def test_verify_covers_the_data_files_and_the_right_id(self):
-        names = ["lesson/c/A1-05/pair.md", "animation/A1-05-lesson/subs.vi.json", "animation/A1-05-lesson/thumb.json",
-                 "animation/A1-05/cues.json", "chanel_management/youtube/A1-05/link.md"]
+        names = ["episodes/scenario/A1-05/pair.md", "episodes/scenario/A1-05/video/A1-05-lesson/subs.vi.json", "episodes/scenario/A1-05/video/A1-05-lesson/thumb.json",
+                 "episodes/scenario/A1-05/video/A1-05/cues.json", "publish/media/A1-05/podcast/youtube/link.md"]
         for name in names:
             self.put(name)
         saved = str(self.root / "before.json")
         self.run_main("snapshot", "A1-05", saved)
-        self.put("lesson/c/A1-05/stamps.json", "{}")
+        self.put("episodes/scenario/A1-05/stamps.json", "{}")
         self.assertEqual(self.run_main("verify", "A1-05", saved)[0], 0)
         for name in names:
             self.put(name, "changed")
@@ -255,7 +257,7 @@ class Tree(unittest.TestCase):
         self.assertEqual(code, 1)
         for name in names:
             self.assertIn(name, text)
-        self.put("lesson_plan/c/A1-06.md")
+        self.put("episodes/scenario/A1-06/spec.md")
         with contextlib.redirect_stderr(io.StringIO()):
             self.assertEqual(self.run_main("verify", "A1-06", saved)[0], 2)
 

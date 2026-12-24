@@ -6,7 +6,7 @@ import draft
 
 
 def episode(tmp_path):
-    folder = tmp_path / "working_space" / "dialogue" / "episodes"
+    folder = tmp_path / "working-space" / "episodes" / "scenario" / "A2-01" / "script"
     folder.mkdir(parents=True)
     path = folder / "A2-01.txt"
     path.write_text("Narron: [warmly] Hi.\nAda: [sad] The bus came at ten.\n", encoding="utf-8")
@@ -23,7 +23,7 @@ def test_cycle(tmp_path, capsys):
     code, out = run(capsys, "start", path)
     assert code == 0 and "   2 Ada" in out and "   2 ten" in out
     assert run(capsys, "status", path)[1].strip() == "base"
-    trial = tmp_path / "working_space/evaluations/A2-01/draft/draft.txt"
+    trial = tmp_path / "working-space/episodes/scenario/A2-01/reviews/draft/draft.txt"
     trial.write_text(trial.read_text().replace("ten", "nine"))
     assert "+    2 Ada: [sad] The bus came at nine." in run(capsys, "diff", path)[1]
     assert run(capsys, "since", path)[1].strip() == "no difference"
