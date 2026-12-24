@@ -37,6 +37,8 @@ import voicebox_engine
 
 API = "https://api.elevenlabs.io/v1/text-to-dialogue"
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "tools"))
+import narron_paths as P  # noqa: E402
 CHAR_LIMIT = 1800
 PAUSE_LINE = re.compile(r"\[pause (\d+(?:\.\d+)?)\]", re.IGNORECASE)
 
@@ -194,11 +196,17 @@ def stitch(parts: list[Path], out: Path, pauses: list[float] | None = None) -> N
     print("ffmpeg not found; parts were joined by appending mp3 bytes. Speech was not slowed.", file=sys.stderr)
 
 
+def default_out(script: Path) -> Path:
+    """The episode's audio file; a script that is not an episode goes to out/ beside this file."""
+    hit = P.episode_of(script.stem)
+    return P.audio(P.WORKSPACE, *hit) if hit else HERE / "out" / f"{script.stem}.mp3"
+
+
 def render_voicebox(args: argparse.Namespace) -> None:
     voices_path = args.voices if args.voices != HERE / "voices.json" else HERE / "voicebox_voices.json"
     voices = json.loads(voices_path.read_text())
     turns = parse_script(args.script.read_text(), voices)
-    out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
+    out = args.out or default_out(args.script)
     if out.exists() and not args.force:
         raise SystemExit(f"{out} already exists. Use --force to replace it, or --out for another file.")
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -240,7 +248,7 @@ def main() -> None:
         chunks = chunk_turns(segment, voices)
         batches += chunks
         silence += [0.0] * (len(chunks) - 1) + [seconds]
-    out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
+    out = args.out or default_out(args.script)
     part_dir = out.parent / f"{out.stem}-parts"
     part_dir.mkdir(parents=True, exist_ok=True)
     out.parent.mkdir(parents=True, exist_ok=True)

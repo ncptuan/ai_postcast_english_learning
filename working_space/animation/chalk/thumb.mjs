@@ -7,6 +7,7 @@ import http from 'http';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { chromium } from 'playwright-core';
+import { episodeOf, publishDir } from '../../tools/narron_paths.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const usage = 'usage: thumb.mjs <lesson-folder> [podcast --story "six words at most"]';
@@ -20,7 +21,7 @@ if (side === 'podcast') {
 } else if (process.argv[3]) { console.error(usage); process.exit(2); }
 const dir = path.resolve(process.argv[2]), data = JSON.parse(readFileSync(path.join(dir, 'thumb.json')));
 const folder = path.basename(dir);                                                       // {ID}-lesson
-const out = path.resolve(here, '../../chanel_management/youtube', side === 'podcast' ? folder.replace(/-lesson$/, '') : folder);
+const out = publishDir('youtube', episodeOf(folder).ident, side);
 mkdirSync(out, { recursive: true });
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml' };

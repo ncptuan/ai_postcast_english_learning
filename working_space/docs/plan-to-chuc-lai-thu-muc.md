@@ -1,6 +1,6 @@
 # Kế hoạch tổ chức lại thư mục
 
-Ngày lập: 2026-12-24. Trạng thái: **xong giai đoạn 1** (nhánh `chore/restructure`).
+Ngày lập: 2026-12-24. Trạng thái: **xong giai đoạn 1–2** (nhánh `chore/restructure`).
 Mẫu tham chiếu: `/Users/tuanngo/Documents/Work/github/ai-historical-video/working-space`.
 
 Mục tiêu: thư mục gọn theo mẫu, không mất file, không làm hỏng skill và render.
@@ -123,9 +123,9 @@ Mốc test ngày 2026-12-24 (chạy theo từng thư mục, `python3 -m pytest`)
 
 Đây là bước làm cho việc chuyển sau này an toàn.
 
-- [ ] Tạo một module đường dẫn cho Python và một cho JS (ví dụ `paths.py`, `paths.mjs`): nhận ID, trả về spec, script, audio, video, publish, reviews.
-- [ ] Sửa code dùng module đó: `pair_status.py`, `render_dialogue.py`, `render_episode.mjs`, `chalk/render.mjs`, `chalk/thumb.mjs`, `render_thumbnail.mjs`, và các script trong skill (`lesson_row.py`, `mark_reviewed.py`, `find_lesson.py`, `resolve_review.py`, `draft.py`).
-- [ ] Skill phải chạy được từ cả `.claude/skills/` và `.agents/skills/`, nên script tìm module từ gốc project, không dựa vào vị trí của chính nó.
+- [x] Tạo một module đường dẫn cho Python và một cho JS (ví dụ `paths.py`, `paths.mjs`): nhận ID, trả về spec, script, audio, video, publish, reviews.
+- [x] Sửa code dùng module đó: `pair_status.py`, `render_dialogue.py`, `render_episode.mjs`, `chalk/render.mjs`, `chalk/thumb.mjs`, `render_thumbnail.mjs`, và các script trong skill (`lesson_row.py`, `mark_reviewed.py`, `find_lesson.py`, `resolve_review.py`, `draft.py`).
+- [x] Skill phải chạy được từ cả `.claude/skills/` và `.agents/skills/`, nên script tìm module từ gốc project, không dựa vào vị trí của chính nó.
 
 **Xong khi:** test đạt, `pair_status --all` giống mốc, `stills` giống mốc.
 
@@ -186,3 +186,4 @@ Xoá media khỏi lịch sử git (`git filter-repo`) phải viết lại lịch
 |---|---|---|---|
 | 2026-12-24 | 0 | Sao lưu `../ai_postcast_english_learning.backup-2026-12-24`, mốc `../ai_postcast_english_learning.baseline-2026-12-24`, tạo nhánh. Chưa lấy ảnh stills/thumbnail; chưa xử lý 3 nhánh feature | Số file bản sao khớp |
 | 2026-12-24 | 1 | Ignore rác; bỏ theo dõi pyc; Q5 (gộp `views_golden`, `faces_png`, `sheets_png` vào V1.1 rồi xoá 2 bản kia); Q6 (`pydeps` sang `animation/common/`); đồng bộ `.memlog.md`. Đưa đoạn riêng của `how-to-judge.md` bản `.agents` vào `skills/` và `.claude/`; Q4 (ignore và bỏ theo dõi media) | `pair_status --all` giống mốc; test `common`, `dialogue`, `lesson`, `narron-video` (chạy từ gốc) đạt |
+| 2026-12-24 | 2 | `working_space/tools/narron_paths.py` và `.mjs`; `pair_status`, `render_dialogue`, `chalk/render`, `chalk/thumb` và 5 script skill dùng module. Giai đoạn 3 còn phải đổi: module, `lesson.json`, import `*.mjs`, fixture test | Test đạt; `pair_status --all` giống mốc; stills, thumbnail giống mốc; script cũ và mới ra cùng kết quả |

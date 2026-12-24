@@ -21,14 +21,16 @@ import re
 import sys
 from pathlib import Path
 
+# narron_paths is found from the repo root, so this works from every skill copy.
+for _folder in Path(__file__).resolve().parents:
+    for _space in ("working_space", "working-space"):
+        if (_folder / _space / "tools" / "narron_paths.py").is_file():
+            sys.path.insert(0, str(_folder / _space / "tools"))
+import narron_paths as P  # noqa: E402
+
 ID_RE = re.compile(r"^(?:A1|A2|B1|B2|C1|C2|NS)-\d{2}$")
 RESEARCH = "Đã tạo research chưa"
 DETAIL = "Chi tiết"
-# Path C2 giữ tên thư mục cũ. Khoá khác dùng tên thư mục khoá, không ghi vào beginning_to_c2.
-SPEC_DIR = {
-    "english-learning-path-c2": "beginning_to_c2",
-}
-
 
 def cells(line: str) -> list[str]:
     parts = line.strip().split("|")
@@ -48,22 +50,15 @@ def is_separator(row: list[str]) -> bool:
 
 
 def courses_dir(project_root: Path) -> Path:
-    return project_root / "working_space" / "courses"
+    return P.courses(P.workspace(project_root))
 
 
 def planning_files(project_root: Path) -> list[Path]:
-    root = courses_dir(project_root)
-    if not root.is_dir():
-        return []
-    return sorted(path for path in root.glob("*/planning.md") if path.is_file())
-
-
-def spec_dir(course: str) -> str:
-    return SPEC_DIR.get(course, course)
+    return P.plannings(P.workspace(project_root))
 
 
 def spec_path(project_root: Path, lesson_id: str, course: str) -> Path:
-    return project_root / "working_space" / "lesson_plan" / spec_dir(course) / f"{lesson_id}.md"
+    return P.spec(P.workspace(project_root), course, lesson_id)
 
 
 def detail_href(plan: Path, project_root: Path, lesson_id: str) -> str:

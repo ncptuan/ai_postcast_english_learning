@@ -11,6 +11,13 @@ import json
 import sys
 from pathlib import Path
 
+# narron_paths is found from the repo root, so this works from every skill copy.
+for _folder in Path(__file__).resolve().parents:
+    for _space in ("working_space", "working-space"):
+        if (_folder / _space / "tools" / "narron_paths.py").is_file():
+            sys.path.insert(0, str(_folder / _space / "tools"))
+import narron_paths as P  # noqa: E402
+
 
 def main() -> int:
     parser = argparse.ArgumentParser()
@@ -18,19 +25,9 @@ def main() -> int:
     parser.add_argument("--project-root", required=True)
     args = parser.parse_args()
 
-    plan = Path(args.project_root) / "working_space" / "lesson_plan"
-    lessons = [
-        path
-        for path in plan.glob(f"*/{args.lesson_id}.md")
-        if path.parent.name != "conversations"
-    ]
-    episode = (
-        Path(args.project_root)
-        / "working_space"
-        / "chanel_management"
-        / "youtube"
-        / args.lesson_id
-    )
+    ws = P.workspace(Path(args.project_root))
+    lessons = P.specs(ws, args.lesson_id)
+    shop = P.publish_dir(ws, "youtube", args.lesson_id, "podcast")
     if len(lessons) != 1:
         sys.stdout.write(
             json.dumps(
@@ -43,34 +40,21 @@ def main() -> int:
         return 1
 
     lesson = lessons[0]
-    conv = lesson.parent / "conversations" / args.lesson_id
+    course = P.spec_course(lesson)
+    conv = P.podcast_dir(ws, course, args.lesson_id)
     scenario = conv / "scenario.md"
     guest = conv / "guest_into.md"
     payload = {
         "id": args.lesson_id,
-        "course": lesson.parent.name,
+        "course": course,
         "lesson": str(lesson),
         "scenario": str(scenario) if scenario.is_file() else None,
         "guest": str(guest) if guest.is_file() else None,
-        "thumbnail": str(episode / "wide.jpg"),
-        "thumbnail_short": str(episode / "short.jpg"),
-        "upload": str(episode / "upload.md"),
-        "tiktok": str(
-            Path(args.project_root)
-            / "working_space"
-            / "chanel_management"
-            / "tiktok"
-            / args.lesson_id
-            / "caption.md"
-        ),
-        "facebook": str(
-            Path(args.project_root)
-            / "working_space"
-            / "chanel_management"
-            / "facebook"
-            / args.lesson_id
-            / "post.md"
-        ),
+        "thumbnail": str(shop / "wide.jpg"),
+        "thumbnail_short": str(shop / "short.jpg"),
+        "upload": str(shop / "upload.md"),
+        "tiktok": str(P.publish_dir(ws, "tiktok", args.lesson_id, "podcast") / "caption.md"),
+        "facebook": str(P.publish_dir(ws, "facebook", args.lesson_id, "podcast") / "post.md"),
     }
     sys.stdout.write(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     if not guest.is_file():
