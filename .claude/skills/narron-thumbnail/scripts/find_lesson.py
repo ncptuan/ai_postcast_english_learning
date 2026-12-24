@@ -13,9 +13,8 @@ from pathlib import Path
 
 # narron_paths is found from the repo root, so this works from every skill copy.
 for _folder in Path(__file__).resolve().parents:
-    for _space in ("working_space", "working-space"):
-        if (_folder / _space / "tools" / "narron_paths.py").is_file():
-            sys.path.insert(0, str(_folder / _space / "tools"))
+    if (_folder / "working-space" / "tools" / "narron_paths.py").is_file():
+        sys.path.insert(0, str(_folder / "working-space" / "tools"))
 import narron_paths as P  # noqa: E402
 
 

@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A2-02/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A2-02/podcast/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 He missed his sister's big day once.

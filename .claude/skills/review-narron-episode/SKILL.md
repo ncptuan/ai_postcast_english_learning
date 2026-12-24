@@ -11,7 +11,7 @@ The consumer is Narron, editing the talk without this chat in the room. The bar:
 
 ## Two sides
 
-1. Run `python3 {project-root}/working_space/lesson/pair_status.py {ID}`.
+1. Run `python3 {project-root}/working-space/tools/status/pair_status.py {ID}`.
 2. Review every side whose script exists, unless the user named one. The podcast is judged by the rest of this file, the lesson video by `references/lesson.md`.
 3. A podcast that already has audio is not graded again unless the user asks for the podcast. Read it only to check the lesson and the link.
 4. Answer with three verdicts: podcast, lesson, link. One side can pass while the other fails. A side with no script is reported as not written, and a recorded podcast that you did not grade as `không chấm (đã thu)`; `review {ID}` alone does not ask for it. The report shape under "The report" below is the podcast's; when only the lesson is graded, use the one in `references/lesson.md`.
@@ -23,7 +23,7 @@ The consumer is Narron, editing the talk without this chat in the room. The bar:
 
 ## What to read
 
-Read the lesson and the scenario. From the scenario, read the episode file and the guest sheet it names. Read `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md` and follow it. That file is the episode contract: the opening, what gets a stop, vocabulary, length, how the lesson appears in the story, what the guest may teach, and the ending. Do not keep a second copy of those rules here. If this skill and the spec disagree, the spec wins. An open question in the spec is not a rule. `planning.md` does not override the spec. The files in `{project-root}/working_space/rules/` are the same contract written for a person. Read `{project-root}/working_space/rules/scenario_rule.md` on every review. It is how the listener follows one problem. The failures in `references/how-to-judge.md` are that file. When a rules file disagrees with the spec, the spec wins.
+Read the lesson and the scenario. From the scenario, read the episode file and the guest sheet it names. Read `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md` and follow it. That file is the episode contract: the opening, what gets a stop, vocabulary, length, how the lesson appears in the story, what the guest may teach, and the ending. Do not keep a second copy of those rules here. If this skill and the spec disagree, the spec wins. An open question in the spec is not a rule. `planning.md` does not override the spec. The files in `{project-root}/working-space/rules/` are the same contract written for a person. Read `{project-root}/working-space/rules/scenario_rule.md` on every review. It is how the listener follows one problem. The failures in `references/how-to-judge.md` are that file. When a rules file disagrees with the spec, the spec wins.
 
 Count spoken words with `uv run {skill-root}/scripts/spoken_count.py <episode>`. If it cannot run, strip the speaker names and the bracket tags and count yourself. The script reports minutes at 160 words a minute. Judge that number against the length window in the spec. The script does not know the window.
 

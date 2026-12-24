@@ -6,7 +6,7 @@ Giọng: thoải mái
 
 Trục: **fluency trên bài nói 45 giây không chuẩn bị.** Cùng lần dừng: một báo cáo đề tài KAKENHI của Kaneko, 12 buổi, hai nhóm tập khác nhau, sáu số đo, và chỗ tóm tắt lệch bảng số [1]. Các trả lời Reddit đã đọc không báo bài kiểm tra ngữ pháp [3].
 
-Chữ của báo cáo lấy từ file PDF 4 trang, do người dùng tải bằng trình duyệt và để ở `working_space/docs/NS-06/`. Hai file trong thư mục giống hệt nhau từng byte (`cmp`, 146841 byte). Curl trực tiếp tới cùng URL trả `403`, nên không có byte nào từ lần curl [1]. Chữ tiếng Nhật được trích nguyên bản. Chữ tiếng Việt quanh nó là lời của file này.
+Chữ của báo cáo lấy từ file PDF 4 trang, do người dùng tải bằng trình duyệt và để ở `working-space/docs/NS-06/`. Hai file trong thư mục giống hệt nhau từng byte (`cmp`, 146841 byte). Curl trực tiếp tới cùng URL trả `403`, nên không có byte nào từ lần curl [1]. Chữ tiếng Nhật được trích nguyên bản. Chữ tiếng Việt quanh nó là lời của file này.
 
 Chỗ báo cáo tự lệch, chỗ trang không in, và các trang Cambridge không mở được, file ghi là việc còn mở. Không điền bằng trí nhớ.
 
@@ -168,15 +168,15 @@ Can-do nói sản sinh A2 trên Europass: «I can use a series of phrases and se
 
 ## Nguồn
 
-[1] Kaneko Emiko (金子恵美子), Đại học Aizu. 科学研究費助成事業 研究成果報告書, 基盤研究(C)（一般）, kỳ 2013–2015, mã 25370637. Tiêu đề tiếng Nhật: シャドーイングと誘出模倣のL2自発発話に対する影響の比較. Tiêu đề tiếng Anh in: «Effects of shadwoing and elicited imitation on L2 spontaneous speech». Ngày in: 平成28年9月23日. PDF 4 trang, 146841 byte, do người dùng tải bằng trình duyệt, đặt ở `working_space/docs/NS-06/kaken.nii.ac.jp_25370637seika.pdf` (bản thứ hai `-2.pdf` giống hệt từng byte). Đọc 2026-12-17 bằng `pdftotext -layout`. Curl trực tiếp tới URL gốc trả `403`, nên không dùng. https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-25370637/25370637seika.pdf
+[1] Kaneko Emiko (金子恵美子), Đại học Aizu. 科学研究費助成事業 研究成果報告書, 基盤研究(C)（一般）, kỳ 2013–2015, mã 25370637. Tiêu đề tiếng Nhật: シャドーイングと誘出模倣のL2自発発話に対する影響の比較. Tiêu đề tiếng Anh in: «Effects of shadwoing and elicited imitation on L2 spontaneous speech». Ngày in: 平成28年9月23日. PDF 4 trang, 146841 byte, do người dùng tải bằng trình duyệt, đặt ở `working-space/docs/NS-06/kaken.nii.ac.jp_25370637seika.pdf` (bản thứ hai `-2.pdf` giống hệt từng byte). Đọc 2026-12-17 bằng `pdftotext -layout`. Curl trực tiếp tới URL gốc trả `403`, nên không dùng. https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-25370637/25370637seika.pdf
 
 [2] European Union, Europass. Self-assessment grids. Spoken Production A2: «I can use a series of phrases and sentences to describe in simple terms my family and other people, living conditions, my educational background and my present or most recent job.» Trang HTTP 200. Đọc 2026-12-17. Trang không in chữ nào về shadowing hay fluency của bài đo. https://europass.europa.eu/en/common-european-framework-reference-language-skills
 
 [3] PullPush, bản lưu bình luận Reddit của bài `t3_1wqlyor` (bài hỏi shadowing có giúp nói không). 15 mục, HTTP 200. Bình luận từ 2026-09-26 đến 2026-10-05, gồm `pddnv8v`, `pc6urnk`, `pc6l81b`, `pcaj31m`, `pcdrq9w`, và một mục `[removed]`. Đọc 2026-12-17. Không bình luận nào báo bài kiểm tra ngữ pháp. https://api.pullpush.io/reddit/search/comment/?link_id=t3_1wqlyor&size=15
 
-[4] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-06. Giọng của phiếu: thoải mái. Đọc 2026-12-17. Chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/planning.md`
+[4] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-06. Giọng của phiếu: thoải mái. Đọc 2026-12-17. Chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/planning.md`
 
-[5] Curriculum của cùng phiếu, bảng «Chỗ bài báo đo». Đọc 2026-12-17. Cho biết phiếu không thêm danh sách từ, A2 là mốc shadowing, và hàng Kaneko đang tranh cãi. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/curriculum.md`
+[5] Curriculum của cùng phiếu, bảng «Chỗ bài báo đo». Đọc 2026-12-17. Cho biết phiếu không thêm danh sách từ, A2 là mốc shadowing, và hàng Kaneko đang tranh cãi. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/curriculum.md`
 
 [6] Cambridge University Press, Cambridge Dictionary. Mở bằng Chrome 2026-12-19 các mục `fluency` (B2), `shadowing`, `spontaneous` (curl 2026-12-17 trả `403`). https://dictionary.cambridge.org/dictionary/english/fluency
 

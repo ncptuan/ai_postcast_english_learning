@@ -2,7 +2,7 @@
 
 Bộ này của video **lesson**. Bộ của podcast ở `../A1-09/`.
 
-File: `animation/A1-09-lesson/A1-09-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `A1-09-lesson.en.srt`.
+File: `episodes/scenario/A1-09/video/A1-09-lesson/A1-09-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `A1-09-lesson.en.srt`.
 
 ## Tiêu đề
 

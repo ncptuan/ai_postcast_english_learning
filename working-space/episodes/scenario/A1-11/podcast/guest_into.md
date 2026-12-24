@@ -2,7 +2,7 @@
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại: **Priya**. Key đã có trong `working_space/dialogue/voices.json` và đã dùng ở NS-02 với giọng Ấn. Không thêm giọng thu.
+Speaker key trong thoại: **Priya**. Key đã có trong `working-space/tools/voice/voices.json` và đã dùng ở NS-02 với giọng Ấn. Không thêm giọng thu.
 
 | Mục | Giá trị |
 | --- | --- |

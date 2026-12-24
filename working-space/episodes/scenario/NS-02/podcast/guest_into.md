@@ -2,7 +2,7 @@
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại và trong `voices.json`: **Priya**. Key đã có trong `working_space/dialogue/voices.json`.
+Speaker key trong thoại và trong `voices.json`: **Priya**. Key đã có trong `working-space/tools/voice/voices.json`.
 
 | Mục | Giá trị |
 | --- | --- |

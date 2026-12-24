@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A2-02-lesson/A2-02-lesson.vertical.mp4`. Ảnh bìa: `youtube/A2-02-lesson/short.jpg`.
+Video: `episodes/scenario/A2-02/video/A2-02-lesson/A2-02-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A2-02/lesson/youtube/short.jpg`.
 
 ```text
 Will or going to: which one do you say?

@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A1-02-lesson/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A1-02/lesson/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Present simple: I play, she plays.

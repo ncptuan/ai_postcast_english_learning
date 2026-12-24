@@ -1,6 +1,6 @@
 # A2-02 — Lesson: will or going to
 
-Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A2-02-lesson.txt](../../../dialogue/episodes/A2-02-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A2-02-lesson.txt](script/A2-02-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Cách đọc cột Bảng
 

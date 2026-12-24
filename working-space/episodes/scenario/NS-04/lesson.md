@@ -1,6 +1,6 @@
 # NS-04 — Lesson: lặp một khúc ngắn
 
-Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-04-lesson.txt](../../../dialogue/episodes/NS-04-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
+Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-04-lesson.txt](script/NS-04-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
 
 Ở bài này người xem nói **cùng lúc** với Narron, nên khoảng lặng là lúc chuẩn bị.
 

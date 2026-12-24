@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A1-05-lesson/A1-05-lesson.vertical.mp4`. Ảnh bìa: `youtube/A1-05-lesson/short.jpg`.
+Video: `episodes/scenario/A1-05/video/A1-05-lesson/A1-05-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A1-05/lesson/youtube/short.jpg`.
 
 ```text
 In, on, at: which one do you say?

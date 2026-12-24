@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A1-11-lesson/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A1-11/lesson/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Like, love, hate + ing: how to say it.

@@ -1,6 +1,6 @@
 # NS-04 — Kịch bản
 
-Lời thu: `working_space/dialogue/episodes/NS-04.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng: `guest_into.md`.
+Lời thu: `working-space/episodes/scenario/NS-04/script/NS-04.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng: `guest_into.md`.
 
 ## Hàng
 

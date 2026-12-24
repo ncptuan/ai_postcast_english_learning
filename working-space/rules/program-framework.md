@@ -17,7 +17,7 @@ File này chỉ quy định trình tự và cấu trúc của một tập. Các 
 
 ## 2. Trước khi viết
 
-1. Chọn khóa trong `working_space/courses/`.
+1. Chọn khóa trong `working-space/channel_planning/courses/`.
 2. Chọn một hàng trong bảng Tập của `planning.md`.
 3. Ghi đúng cấp độ và dòng `Giọng:` nếu có.
 4. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ.

@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/NS-01-lesson/NS-01-lesson.vertical.mp4`. Ảnh bìa: `youtube/NS-01-lesson/short.jpg`.
+Video: `episodes/scenario/NS-01/video/NS-01-lesson/NS-01-lesson.vertical.mp4`. Ảnh bìa: `publish/media/NS-01/lesson/youtube/short.jpg`.
 
 ```text
 Shadowing English: understand first.

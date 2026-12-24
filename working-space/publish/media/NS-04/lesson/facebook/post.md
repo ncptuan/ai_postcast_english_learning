@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/NS-04-lesson/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/NS-04/lesson/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 English repetition practice: one short piece.

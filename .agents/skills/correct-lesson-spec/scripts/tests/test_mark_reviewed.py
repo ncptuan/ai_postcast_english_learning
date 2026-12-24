@@ -16,7 +16,7 @@ PLAN = """# Planning
 
 | ID | Tập | Đã tạo research chưa | Chi tiết |
 | --- | --- | --- | --- |
-| A1-01 | Gặp một người | Rồi | [A1-01](../lesson_plan/beginning_to_c2/A1-01.md) |
+| A1-01 | Gặp một người | Rồi | [A1-01](../../../episodes/scenario/A1-01/spec.md) |
 | A1-02 | Một ngày của tôi | Chưa | |
 
 ### Tập bậc A2
@@ -58,7 +58,7 @@ class MarkReviewedTests(unittest.TestCase):
             self.assertEqual(payload["id"], "A1-01")
             self.assertEqual(payload["previous"], "Rồi")
             text = (root / "working-space" / "channel_planning" / "courses" / "sample-course" / "planning.md").read_text(encoding="utf-8")
-            self.assertIn("| A1-01 | Gặp một người | Reviewed | [A1-01](../lesson_plan/beginning_to_c2/A1-01.md) |", text)
+            self.assertIn("| A1-01 | Gặp một người | Reviewed | [A1-01](../../../episodes/scenario/A1-01/spec.md) |", text)
             self.assertIn("| A1-02 | Một ngày của tôi | Chưa |", text)
             self.assertIn("| A2-01 | Sắp xếp ngày mai | Chưa |", text)
 
@@ -93,7 +93,7 @@ class MarkReviewedTests(unittest.TestCase):
 
 | ID | Tập | Đã tạo research chưa | Chi tiết |
 | --- | --- | --- | --- |
-| NS-01 | Đoạn nghe theo được | Rồi | [NS-01](../lesson_plan/english-listening-speaking-practice/NS-01.md) |
+| NS-01 | Đoạn nghe theo được | Rồi | [NS-01](../../../episodes/scenario/NS-01/spec.md) |
 | NS-02 | Nhại cùng lúc | Chưa | |
 """,
                 encoding="utf-8",
@@ -102,7 +102,7 @@ class MarkReviewedTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stdout)
             text = plan.read_text(encoding="utf-8")
             self.assertIn(
-                "| NS-01 | Đoạn nghe theo được | Reviewed | [NS-01](../lesson_plan/english-listening-speaking-practice/NS-01.md) |",
+                "| NS-01 | Đoạn nghe theo được | Reviewed | [NS-01](../../../episodes/scenario/NS-01/spec.md) |",
                 text,
             )
             self.assertIn("| NS-02 | Nhại cùng lúc | Chưa |", text)

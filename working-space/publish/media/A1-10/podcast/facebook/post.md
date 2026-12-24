@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A1-10/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A1-10/podcast/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Hugo only said London.

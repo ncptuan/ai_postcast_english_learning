@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A1-03-lesson/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A1-03/lesson/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Present continuous: I'm studying, it's raining.

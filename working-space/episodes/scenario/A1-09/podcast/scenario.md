@@ -1,6 +1,6 @@
 # A1-09 — Kịch bản
 
-Lời thu: `working_space/dialogue/episodes/A1-09.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
+Lời thu: `working-space/episodes/scenario/A1-09/script/A1-09.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
 
 Khách mới. Không dùng quán của Emilia, bếp của Mateo, bàn cửa sổ của Yara, cửa bếp của Saskia, cửa hàng của Linnea, quầy của Noor, hay ghế hồ của Dalia.
 

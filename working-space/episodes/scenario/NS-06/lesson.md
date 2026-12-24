@@ -1,6 +1,6 @@
 # NS-06 — Lesson: một báo cáo về shadowing và nói trong 45 giây
 
-Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-06-lesson.txt](../../../dialogue/episodes/NS-06-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
+Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-06-lesson.txt](script/NS-06-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
 
 Khung NS không khớp bài này: file bài nói về kết quả đo của một báo cáo, không khóa một cách luyện. Người xem làm theo bằng cách nói lại hai câu nói thận trọng. Đó không phải phương pháp shadowing.
 

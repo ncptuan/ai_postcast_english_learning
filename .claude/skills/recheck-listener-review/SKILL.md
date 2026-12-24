@@ -11,7 +11,7 @@ The outcome is the next score file beside the review. Narron uses it to decide w
 
 ## What to read
 
-Read the review and the episode. Try each path as written, then under `{project-root}/` (the git root). If only the review is sent, the episode is `{project-root}/working_space/dialogue/episodes/{ID}.txt`, where `{ID}` is the review's folder. Do not open the lesson spec, `planning.md`, `working_space/rules/`, or `_bmad-output/specs/`.
+Read the review and the episode. Try each path as written, then under `{project-root}/` (the git root). If only the review is sent, the episode is `{project-root}/working-space/episodes/scenario/{ID}/script/{ID}.txt`, where `{ID}` is the review's folder. Do not open the lesson spec, `planning.md`, `working-space/rules/`, or `_bmad-output/specs/`.
 
 ## Step 1. The listed faults
 

@@ -1,6 +1,6 @@
 # A1-07 — File cặp
 
-Đặc tả: [A1-07.md](../../../lesson_plan/beginning_to_c2/A1-07.md). Podcast đã có, chỉ đọc: [A1-07.txt](../../../dialogue/episodes/A1-07.txt). Lesson: [lesson.md](lesson.md).
+Đặc tả: [spec.md](spec.md). Podcast đã có, chỉ đọc: [A1-07.txt](script/A1-07.txt). Lesson: [lesson.md](lesson.md).
 
 ## Ý chính
 

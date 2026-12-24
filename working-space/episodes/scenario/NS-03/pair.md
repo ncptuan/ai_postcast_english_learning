@@ -1,6 +1,6 @@
 # NS-03 — File cặp
 
-Đặc tả: [NS-03.md](../../../lesson_plan/english-listening-speaking-practice/NS-03.md). Podcast đã có, chỉ đọc: [NS-03.txt](../../../dialogue/episodes/NS-03.txt). Lesson: [lesson.md](lesson.md).
+Đặc tả: [spec.md](spec.md). Podcast đã có, chỉ đọc: [NS-03.txt](script/NS-03.txt). Lesson: [lesson.md](lesson.md).
 
 ## Ý chính
 

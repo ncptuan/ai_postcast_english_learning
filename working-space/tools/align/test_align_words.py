@@ -1,4 +1,4 @@
-"""Run: python3 animation/common/test_align_words.py (needs numpy)."""
+"""Run: python3 tools/align/test_align_words.py (needs numpy)."""
 
 import unittest
 

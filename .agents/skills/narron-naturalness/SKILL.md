@@ -12,7 +12,7 @@ The consumer is the next session that writes a Narron episode from the contract,
 ## Resolution rules
 
 - `{project-root}` → the Narron project root.
-- The episode contract is `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md`. When a file in `{project-root}/working_space/rules/` disagrees with it, the spec wins.
+- The episode contract is `{project-root}/_bmad-output/specs/spec-nguon-kich-ban/SPEC.md`. When a file in `{project-root}/working-space/rules/` disagrees with it, the spec wins.
 - Those rules files are the same contract written for a person. After the spec changes, they must not contradict it.
 
 ## On activation

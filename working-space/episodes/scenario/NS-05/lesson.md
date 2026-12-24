@@ -1,6 +1,6 @@
 # NS-05 — Lesson: shadowing đã được đo ở đâu
 
-Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-05-lesson.txt](../../../dialogue/episodes/NS-05-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
+Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-05-lesson.txt](script/NS-05-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
 
 Khung NS không khớp bài này: file bài nói về kết quả đo của một review, không khóa một cách luyện. Phần người xem làm là đọc một câu rồi nói tự do, để thấy hai loại bài nói khác nhau. Đó không phải phương pháp shadowing và không phải bài kiểm tra.
 

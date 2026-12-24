@@ -1,6 +1,6 @@
 // Both thumbnail sets of one ID from <lesson folder>/thumb.json: wide.jpg 3840×2160 and short.jpg 2160×3840.
-//   node animation/chalk/thumb.mjs animation/A1-05-lesson                                          → youtube/A1-05-lesson
-//   node animation/chalk/thumb.mjs animation/A1-05-lesson podcast --story "From the bus into the shop"  → youtube/A1-05
+//   node tools/render/chalk/thumb.mjs episodes/scenario/A1-05/video/A1-05-lesson                                          → publish/media/A1-05/lesson/youtube
+//   node tools/render/chalk/thumb.mjs episodes/scenario/A1-05/video/A1-05-lesson podcast --story "From the bus into the shop"  → publish/media/A1-05/podcast/youtube
 // The words and figures are read once for both sides, so the pair cannot drift apart.
 import { readFileSync, mkdirSync } from 'fs';
 import http from 'http';

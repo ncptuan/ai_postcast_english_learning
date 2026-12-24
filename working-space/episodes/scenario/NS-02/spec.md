@@ -223,9 +223,9 @@ Trong tập này không nói:
 
 [10] Cambridge University Press. Cambridge Grammar, «Pronunciation». Trọng âm, nhịp, ngữ điệu. Không định nghĩa shadowing. Đọc 2026-11-19. https://dictionary.cambridge.org/grammar/british-grammar/pronunciation
 
-[11] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-01 đến NS-09. Đọc 2026-11-19. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/planning.md`
+[11] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-01 đến NS-09. Đọc 2026-11-19. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/planning.md`
 
-[12] Curriculum của cùng phiếu. Đọc 2026-11-19. File này cho biết phiếu không thêm danh sách từ, và giao cho tập này thread LingQ cùng bản lưu PullPush. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/curriculum.md`
+[12] Curriculum của cùng phiếu. Đọc 2026-11-19. File này cho biết phiếu không thêm danh sách từ, và giao cho tập này thread LingQ cùng bản lưu PullPush. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/curriculum.md`
 
 [13] Council of Europe. PDF lưới tự đánh giá. Đọc 2026-11-19. Nghe A2 và nói tương tác A2 trùng từng chữ với Europass [4]. Nói sản sinh A2 trong bản rút in «phrases and live sentences». Cùng bản rút in nói sản sinh A1 «where I and people I know». Dòng cuối in «© Council of Europe / Conseil de l'Europe». Không in năm. Không có shadow, shadowing, chorusing, sing along, hay at the same time. https://rm.coe.int/CoERMPublicCommonSearchServices/DisplayDCTMContent?documentId=090000168045bb52
 

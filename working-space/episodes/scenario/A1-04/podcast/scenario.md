@@ -1,6 +1,6 @@
 # A1-04 — Kịch bản
 
-Lời thu: `working_space/dialogue/episodes/A1-04.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
+Lời thu: `working-space/episodes/scenario/A1-04/script/A1-04.txt` — chỉ câu nói. ID, tên khách và mô tả tập không nằm trong file đó. Giọng khách: `guest_into.md`. Giọng tập: học.
 
 Khách mới. Không dùng Mira, phòng sau, thư của bố, hay giường trước sáu giờ.
 

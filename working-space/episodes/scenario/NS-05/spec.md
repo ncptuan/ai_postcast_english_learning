@@ -256,9 +256,9 @@ Trong tập này không nói:
 
 [11] British Council và EAQUALS. *British Council – EAQUALS Core Inventory for General English.* ISBN 978-086355-653-1. Trang bản quyền in © British Council/EAQUALS. Đọc 2026-12-15 từ PDF trên URL này. Không có chuỗi shadow, comprehensibility, intelligibility, hay accentedness. File có comprehensibly. Mục 2 in «As will be explained in Section 7 the aim is not to tell teachers what to teach or to prescribe a particular teaching methodology». Kịch bản B2 START UP, hàng ACCURACY, in «Has a clear, natural, pronunciation and intonation.» https://www.eaquals.org/wp-content/uploads/EAQUALS_British_Council_Core_Curriculum_April2011.pdf
 
-[12] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-05. Giọng của phiếu: thoải mái. Đọc 2026-12-15. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/planning.md`
+[12] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-05. Giọng của phiếu: thoải mái. Đọc 2026-12-15. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/planning.md`
 
-[13] Curriculum của cùng phiếu. Đọc 2026-12-15. File này cho biết phiếu không thêm danh sách từ, bậc A2 là mốc shadowing, và giao cho tập này nguồn [8] và [18] của curriculum. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/curriculum.md`
+[13] Curriculum của cùng phiếu. Đọc 2026-12-15. File này cho biết phiếu không thêm danh sách từ, bậc A2 là mốc shadowing, và giao cho tập này nguồn [8] và [18] của curriculum. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/curriculum.md`
 
 [14] Council of Europe. PDF lưới tự đánh giá tiếng Anh, tiêu đề «Assessment grid - English», `documentId=090000168045bb52`. Ngày sửa trong file: 27 November 2013. Curl 2026-12-15 trả `403`. Trình duyệt mở được PDF. Nghe A2 in local area, có dấu chấm sau announcements. Nói sản sinh có dấu chấm sau job. Viết là một cột, immediate needs. Đọc 2026-12-15. https://rm.coe.int/CoERMPublicCommonSearchServices/DisplayDCTMContent?documentId=090000168045bb52
 

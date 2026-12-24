@@ -1,6 +1,6 @@
 ---
 name: apply-listener-review
-description: Applies a listener review's fixes to the episode and its scenario files. Use when the user sends a review.md or review-vN.md from evaluations/{ID}/ and says 'apply review này', 'sửa kịch bản theo review', 'áp review vào kịch bản'. Do not use for self-review.md, for writing a new review, or for rescoring.
+description: Applies a listener review's fixes to the episode and its scenario files. Use when the user sends a review.md or review-vN.md from episodes/scenario/{ID}/reviews/ and says 'apply review này', 'sửa kịch bản theo review', 'áp review vào kịch bản'. Do not use for self-review.md, for writing a new review, or for rescoring.
 ---
 
 # apply-listener-review
@@ -21,7 +21,7 @@ If a fix would change a stop, the ending invite, or a sentence the scenario lock
 
 Run `DRAFT status <episode>` and `DRAFT diff <episode>`.
 
-- **`base`, the review is `review.md`, and its replacements match the diff:** the draft is the tested version of these fixes. Copy `evaluations/{ID}/draft/draft.txt` over the episode.
+- **`base`, the review is `review.md`, and its replacements match the diff:** the draft is the tested version of these fixes. Copy `episodes/scenario/{ID}/reviews/draft/draft.txt` over the episode.
 - **Anything else** (the script changed since the review, there is no draft, the user edited the review or chose only some faults, or the file is `review-vN.md`): apply the replacements by hand. Find each target by the text the review quotes, not by its line number. Use the replacement as written, in the voice and tag already there. The review's text wins over the draft.
 
 Apply every numbered fix. Reword one only when it contradicts another line or the lesson.
@@ -38,7 +38,7 @@ Search `scenario.md` and `guest_into.md` for every old phrase replaced, includin
 
 ## Step 5. Check the link to the lesson video
 
-When `{project-root}/working_space/lesson/{course}/{ID}/pair.md` exists (`{course}` is the folder the scenario is in), run `python3 {project-root}/working_space/lesson/pair_status.py {ID}`. If a fix removed a shared sentence or the listening answer, put those words back in the podcast when the fix still works with them. Otherwise report it with a proposed change. Do not edit the lesson side. Report audio it calls `đã cũ`.
+When `{project-root}/working-space/episodes/scenario/{ID}/pair.md` exists, run `python3 {project-root}/working-space/tools/status/pair_status.py {ID}`. If a fix removed a shared sentence or the listening answer, put those words back in the podcast when the fix still works with them. Otherwise report it with a proposed change. Do not edit the lesson side. Report audio it calls `đã cũ`.
 
 ## Reply
 

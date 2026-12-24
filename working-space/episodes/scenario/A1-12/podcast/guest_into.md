@@ -2,7 +2,7 @@
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại: **Ada**. Key đã được thêm vào `working_space/dialogue/voices.json` với giá trị rỗng. Narron dán id giọng thật vào trước khi render.
+Speaker key trong thoại: **Ada**. Key đã được thêm vào `working-space/tools/voice/voices.json` với giá trị rỗng. Narron dán id giọng thật vào trước khi render.
 
 | Mục | Giá trị |
 | --- | --- |

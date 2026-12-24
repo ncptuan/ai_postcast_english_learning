@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/NS-02-lesson/NS-02-lesson.vertical.mp4`. Ảnh bìa: `youtube/NS-02-lesson/short.jpg`.
+Video: `episodes/scenario/NS-02/video/NS-02-lesson/NS-02-lesson.vertical.mp4`. Ảnh bìa: `publish/media/NS-02/lesson/youtube/short.jpg`.
 
 ```text
 Shadowing English: speak along with audio.

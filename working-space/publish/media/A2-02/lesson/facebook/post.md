@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A2-02-lesson/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A2-02/lesson/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Will or going to: which one do you say?

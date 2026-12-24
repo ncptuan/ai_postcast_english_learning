@@ -50,7 +50,7 @@ Không làm câu chuyện hoặc tiếng Anh kém tự nhiên chỉ để đủ 
 ## 4. Chọn bài và từ mới
 
 Trước khi viết:
-1. Chọn khóa trong `working_space/courses/`.
+1. Chọn khóa trong `working-space/channel_planning/courses/`.
 2. Chọn một hàng trong bảng Tập của `planning.md` thuộc khóa đó.
 3. Lấy 2 hoặc 3 từ mới từ cột chủ đề từ của hàng đã chọn.
 4. Đọc file lesson tương ứng và xác định chính xác nội dung được dạy, nội dung được phép dùng và nội dung phải để ngoài.

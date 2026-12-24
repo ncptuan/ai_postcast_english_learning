@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Một ô. Video chưa có `youtube/A1-02/link.md`, nên khối dán chưa có URL. Khi file đó có link, thêm đúng URL đó thành một dòng riêng. Không bịa link, không thêm mốc thời gian.
+Dán vào ô Tạo bài viết. Một ô. Video chưa có `publish/media/A1-02/podcast/youtube/link.md`, nên khối dán chưa có URL. Khi file đó có link, thêm đúng URL đó thành một dòng riêng. Không bịa link, không thêm mốc thời gian.
 
 ```text
 Say what you do in English.

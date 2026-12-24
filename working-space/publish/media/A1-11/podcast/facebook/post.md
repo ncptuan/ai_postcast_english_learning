@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A1-11/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A1-11/podcast/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 Late again, she only said sorry.

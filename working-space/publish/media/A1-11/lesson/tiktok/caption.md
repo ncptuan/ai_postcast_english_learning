@@ -2,7 +2,7 @@
 
 ## Caption
 
-Video: `animation/A1-11-lesson/A1-11-lesson.vertical.mp4`. Ảnh bìa: `youtube/A1-11-lesson/short.jpg`.
+Video: `episodes/scenario/A1-11/video/A1-11-lesson/A1-11-lesson.vertical.mp4`. Ảnh bìa: `publish/media/A1-11/lesson/youtube/short.jpg`.
 
 ```text
 Like, love, hate + ing: how to say it.

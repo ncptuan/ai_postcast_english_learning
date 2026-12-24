@@ -1,6 +1,6 @@
 # A1-05 — File cặp
 
-Đặc tả: [A1-05.md](../../../lesson_plan/beginning_to_c2/A1-05.md). Podcast đã thu, chỉ đọc: [A1-05.txt](../../../dialogue/episodes/A1-05.txt). Lesson: [lesson.md](lesson.md).
+Đặc tả: [spec.md](spec.md). Podcast đã thu, chỉ đọc: [A1-05.txt](script/A1-05.txt). Lesson: [lesson.md](lesson.md).
 
 ## Ý chính
 

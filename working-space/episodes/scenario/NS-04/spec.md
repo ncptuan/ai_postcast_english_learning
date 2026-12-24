@@ -239,9 +239,9 @@ Trong tập này không nói:
 
 [15] LingQ Language Forums. Thread «Who practices the method called shadowing?», JSON, 12 bài. lubrizy 2026-08-30. martin_romangette 2026-08-28. Đọc 2026-12-10. https://forum.lingq.com/t/who-practices-the-method-called-shadowing/2622250.json
 
-[16] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-04. Đọc 2026-12-10. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/planning.md`
+[16] Planning của phiếu luyện nghe nói, bảng Tập, hàng NS-04. Đọc 2026-12-10. File này chỉ để biết hàng nào giữ claim nào. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/planning.md`
 
-[17] Curriculum của cùng phiếu. Đọc 2026-12-10. File này cho biết phiếu không thêm danh sách từ, và giao cho tập này bài note.com, bình luận podcast, và bài video 10–15 phút. Không phải chứng cứ tiếng Anh. `working_space/courses/english-listening-speaking-practice/curriculum.md`
+[17] Curriculum của cùng phiếu. Đọc 2026-12-10. File này cho biết phiếu không thêm danh sách từ, và giao cho tập này bài note.com, bình luận podcast, và bài video 10–15 phút. Không phải chứng cứ tiếng Anh. `working-space/channel_planning/courses/english-listening-speaking-practice/curriculum.md`
 
 [18] Council of Europe. Table 2 (CEFR 3.3). Đọc 2026-12-10. Trang mở. Trang không in ô «I can». Trang in «It presents 34 scales of listening, reading, spoken interaction, spoken production and writing activities» và «Table 2 is a draft for a self-assessment orientation tool». https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid
 

@@ -2,7 +2,7 @@
 
 File này để chọn giọng. Không phải bài dạy.
 
-Speaker key trong thoại: **Minjun**. Đã thêm key này vào `working_space/dialogue/voices.json` với giá trị rỗng. Cần dán id giọng thật trước khi `render_dialogue.py` chạy.
+Speaker key trong thoại: **Minjun**. Đã thêm key này vào `working-space/tools/voice/voices.json` với giá trị rỗng. Cần dán id giọng thật trước khi `render_dialogue.py` chạy.
 
 | Mục | Giá trị |
 | --- | --- |

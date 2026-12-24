@@ -2,7 +2,7 @@
 
 ## Bài viết
 
-Dán vào ô Tạo bài viết. Chưa có `youtube/A2-01/link.md` nên khối dán chưa có URL.
+Dán vào ô Tạo bài viết. Chưa có `publish/media/A2-01/podcast/youtube/link.md` nên khối dán chưa có URL.
 
 ```text
 His father waited at the wrong door.

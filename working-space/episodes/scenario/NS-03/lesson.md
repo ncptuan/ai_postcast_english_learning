@@ -1,6 +1,6 @@
 # NS-03 — Lesson: nhắc lại sau khi người nói dừng
 
-Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-03-lesson.txt](../../../dialogue/episodes/NS-03-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
+Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-03-lesson.txt](script/NS-03-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
 
 ## Kịch bản
 

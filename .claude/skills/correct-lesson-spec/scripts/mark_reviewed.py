@@ -4,7 +4,7 @@
 # ///
 """Set one planning.md research cell to Reviewed.
 
-The lesson ID comes from the spec filename. The file's first heading must
+The lesson ID is the name of the folder that holds spec.md. The file's first heading must
 contain that same ID. Exactly one table row may have that ID in the ID
 column. Any other outcome writes nothing.
 
@@ -21,9 +21,8 @@ from pathlib import Path
 
 # narron_paths is found from the repo root, so this works from every skill copy.
 for _folder in Path(__file__).resolve().parents:
-    for _space in ("working_space", "working-space"):
-        if (_folder / _space / "tools" / "narron_paths.py").is_file():
-            sys.path.insert(0, str(_folder / _space / "tools"))
+    if (_folder / "working-space" / "tools" / "narron_paths.py").is_file():
+        sys.path.insert(0, str(_folder / "working-space" / "tools"))
 import narron_paths as P  # noqa: E402
 
 ID_RE = re.compile(r"^(?:A1|A2|B1|B2|C1|C2|NS)-\d{2}$")
