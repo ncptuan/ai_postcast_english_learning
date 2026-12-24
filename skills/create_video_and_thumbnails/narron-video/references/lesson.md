@@ -54,6 +54,6 @@ Model: `episodes/scenario/A1-05/video/A1-05-lesson/board.json`. It is `{"id": "{
 2. Run `node tools/render/chalk/render.mjs episodes/scenario/{ID}/video/{ID}-lesson srt`. It writes the English srt. Lesson subtitles are English only: no translated file.
 3. Check: video length equals audio length, the last stroke ends before the audio does, both formats printed no overlaps.
 4. `python3 working-space/tools/status/pair_status.py record {ID} lesson video` (from `{project-root}`).
-5. Tell Narron both mp4 paths and the srt path, and that watching with sound on a phone is still Narron's check.
+5. The renderer puts the finished files in `publish/media/{ID}/lesson/`: `long/{ID}-lesson.mp4`, `long/{ID}-lesson.en.srt`, `short/{ID}-lesson.vertical.mp4`. Stills and clips stay in the video folder's `out/`. Tell Narron both mp4 paths and the srt path, and that watching with sound on a phone is still Narron's check.
 
 The chalk sound is mixed under the voice by the renderer. Leave its level unless Narron asks (`CHALK_DB`, default -36).

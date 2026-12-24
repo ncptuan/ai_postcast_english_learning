@@ -14,20 +14,20 @@ Write `episodes/scenario/{ID}/video/{ID}-lesson/thumb.json`:
 
 Exactly three short words and three figure names from `chalk/page/figures.js` (the layout is built for three), and one short English question, which is the lesson's bottom line. The words and figures are also the podcast's, so a change here means both sides need redrawing. A lesson with no three words to show: tell Narron, do not invent one.
 
-From `working-space` (first time: `npm install` in `tools/render/chalk`): `node tools/render/chalk/thumb.mjs episodes/scenario/{ID}/video/{ID}-lesson`. It writes `publish/media/{ID}/lesson/youtube/wide.jpg` (3840×2160) and `short.jpg` (2160×3840). Open both. Nothing cut or touching, each under 2 MB, the LESSON tab is the boxed one, and beside the podcast picture it is plainly the same pair and a different video.
+From `working-space` (first time: `npm install` in `tools/render/chalk`): `node tools/render/chalk/thumb.mjs episodes/scenario/{ID}/video/{ID}-lesson`. It writes `publish/media/{ID}/lesson/long/wide.jpg` (3840×2160) and `publish/media/{ID}/lesson/short/short.jpg` (2160×3840). Open both. Nothing cut or touching, each under 2 MB, the LESSON tab is the boxed one, and beside the podcast picture it is plainly the same pair and a different video.
 
 ## 2. Text
 
 The title is the Lesson row of `## Tiêu đề` in `episodes/scenario/{ID}/pair.md` (without the table's `\`). Three parts, 100 characters or fewer, no level, no episode number.
 
-- `publish/media/{ID}/lesson/youtube/upload.md`: English title, English description, Vietnamese title, Vietnamese description, each in its own paste block. Shape as `publish/media/A1-05/lesson/youtube/upload.md`. The description opens with the title's first part, says what the viewer learns, and sends them to the podcast without saying the listening answer.
-- `publish/media/{ID}/lesson/tiktok/caption.md` and `publish/media/{ID}/lesson/facebook/post.md`: first line is the title's first part.
+- `publish/media/{ID}/lesson/long/upload.md`: English title, English description, Vietnamese title, Vietnamese description, each in its own paste block. Shape as `publish/media/A1-05/lesson/long/upload.md`. The description opens with the title's first part, says what the viewer learns, and sends them to the podcast without saying the listening answer.
+- `publish/media/{ID}/lesson/short/caption.md` and `publish/media/{ID}/lesson/long/post.md`: first line is the title's first part.
 - URLs are copied from `channel_planning/channel/social_link.md` and the `link.md` files. No link file, no URL line.
 
 Then `python3 working-space/tools/status/pair_status.py record {ID} lesson publish` (from `{project-root}`).
 
 ## 3. After both videos are uploaded
 
-Narron uploads as private whatever is not on YouTube yet and sends the links. Save each to `publish/media/{ID}/podcast/youtube/link.md` and `publish/media/{ID}/lesson/youtube/link.md`, and fill `## Link YouTube` in `pair.md`. With only one link, save it and say which one is still missing. Then add one line to each description, English and Vietnamese: `Watch the lesson: URL` on the podcast's, `Listen to the story: URL` on the lesson's, and the video's own URL in each Facebook post. This is the only edit allowed to a finished set. Narron makes the videos public after it.
+Narron uploads as private whatever is not on YouTube yet and sends the links. Save each to `publish/media/{ID}/podcast/long/link.md` and `publish/media/{ID}/lesson/long/link.md`, and fill `## Link YouTube` in `pair.md`. With only one link, save it and say which one is still missing. Then add one line to each description, English and Vietnamese: `Watch the lesson: URL` on the podcast's, `Listen to the story: URL` on the lesson's, and the video's own URL in each Facebook post. This is the only edit allowed to a finished set. Narron makes the videos public after it.
 
 A podcast that was already public, as with older IDs, stays public. Its `upload.md` changes here but YouTube does not: tell Narron to paste the new English and Vietnamese descriptions into that video in YouTube Studio once the lesson is public, and to add the link to the posts already up only if they want to.

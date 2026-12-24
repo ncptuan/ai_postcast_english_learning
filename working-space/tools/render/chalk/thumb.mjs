@@ -1,6 +1,6 @@
-// Both thumbnail sets of one ID from <lesson folder>/thumb.json: wide.jpg 3840×2160 and short.jpg 2160×3840.
-//   node tools/render/chalk/thumb.mjs episodes/scenario/A1-05/video/A1-05-lesson                                          → publish/media/A1-05/lesson/youtube
-//   node tools/render/chalk/thumb.mjs episodes/scenario/A1-05/video/A1-05-lesson podcast --story "From the bus into the shop"  → publish/media/A1-05/podcast/youtube
+// Both thumbnail sets of one ID from <lesson folder>/thumb.json: long/wide.jpg 3840×2160 and short/short.jpg 2160×3840.
+//   node tools/render/chalk/thumb.mjs episodes/scenario/A1-05/video/A1-05-lesson                                          → publish/media/A1-05/lesson/{long,short}
+//   node tools/render/chalk/thumb.mjs episodes/scenario/A1-05/video/A1-05-lesson podcast --story "From the bus into the shop"  → publish/media/A1-05/podcast/{long,short}
 // The words and figures are read once for both sides, so the pair cannot drift apart.
 import { readFileSync, mkdirSync } from 'fs';
 import http from 'http';
@@ -21,8 +21,7 @@ if (side === 'podcast') {
 } else if (process.argv[3]) { console.error(usage); process.exit(2); }
 const dir = path.resolve(process.argv[2]), data = JSON.parse(readFileSync(path.join(dir, 'thumb.json')));
 const folder = path.basename(dir);                                                       // {ID}-lesson
-const out = publishDir('youtube', episodeOf(folder).ident, side);
-mkdirSync(out, { recursive: true });
+const { ident } = episodeOf(folder);
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml' };
 const server = http.createServer((req, res) => {
@@ -43,6 +42,8 @@ for (const [name, width, height] of [['wide', 1920, 1080], ['short', 1080, 1920]
   await page.addInitScript(d => { window.DATA = d; }, { ...data, side, ...(story && { line: story }) });
   await page.goto(`http://127.0.0.1:${server.address().port}/page/thumb.html`);
   await page.waitForFunction(() => window.READY === true, null, { timeout: 90000 }).catch(() => { throw new Error('page not ready: ' + errors.join(' | ')); });
+  const out = publishDir(ident, side, name === 'wide' ? 'long' : 'short');
+  mkdirSync(out, { recursive: true });
   const file = path.join(out, `${name}.jpg`);
   await page.screenshot({ path: file, type: 'jpeg', quality: 86 });
   console.log(file);

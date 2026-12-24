@@ -47,11 +47,11 @@ class FindLessonTest(unittest.TestCase):
         self.assertTrue(found["lesson"].endswith("episodes/scenario/A1-01/spec.md"))
         self.assertTrue(found["scenario"].endswith("A1-01/podcast/scenario.md"))
         self.assertTrue(found["guest"].endswith("A1-01/podcast/guest_into.md"))
-        self.assertTrue(found["thumbnail"].endswith("media/A1-01/podcast/youtube/wide.jpg"))
-        self.assertTrue(found["thumbnail_short"].endswith("media/A1-01/podcast/youtube/short.jpg"))
-        self.assertTrue(found["upload"].endswith("media/A1-01/podcast/youtube/upload.md"))
-        self.assertTrue(found["tiktok"].endswith("media/A1-01/podcast/tiktok/caption.md"))
-        self.assertTrue(found["facebook"].endswith("media/A1-01/podcast/facebook/post.md"))
+        self.assertTrue(found["thumbnail"].endswith("media/A1-01/podcast/long/wide.jpg"))
+        self.assertTrue(found["thumbnail_short"].endswith("media/A1-01/podcast/short/short.jpg"))
+        self.assertTrue(found["upload"].endswith("media/A1-01/podcast/long/upload.md"))
+        self.assertTrue(found["tiktok"].endswith("media/A1-01/podcast/short/caption.md"))
+        self.assertTrue(found["facebook"].endswith("media/A1-01/podcast/long/post.md"))
 
     def test_missing_lesson(self) -> None:
         import tempfile
