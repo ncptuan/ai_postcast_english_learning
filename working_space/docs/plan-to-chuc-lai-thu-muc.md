@@ -1,6 +1,6 @@
 # Kế hoạch tổ chức lại thư mục
 
-Ngày lập: 2026-12-24. Trạng thái: **xong giai đoạn 1–2** (nhánh `chore/restructure`).
+Ngày lập: 2026-12-24. Trạng thái: **xong giai đoạn 1–3** (nhánh `chore/restructure`).
 Mẫu tham chiếu: `/Users/tuanngo/Documents/Work/github/ai-historical-video/working-space`.
 
 Mục tiêu: thư mục gọn theo mẫu, không mất file, không làm hỏng skill và render.
@@ -85,9 +85,9 @@ Giữ nguyên ở gốc: `skills/`, `.claude/`, `.agents/`, `_bmad/`, `_bmad-out
 
 | # | Câu hỏi | Đề xuất | Chốt |
 |---|---|---|---|
-| Q1 | Đổi `working_space` thành `working-space` như mẫu? | Có, vì đằng nào cũng sửa mọi đường dẫn | ☐ |
-| Q2 | Bỏ tầng `{course}` dưới `episodes/`? | Bỏ. Tiền tố ID (A1, NS…) đã phân biệt; course tra trong `planning.md`. Kiểm không có ID trùng | ☐ |
-| Q3 | Sửa luôn tên sai chính tả (`chanel`, `trainning`, `guest_into`)? | `chanel`, `trainning` tự hết khi chuyển. Giữ `guest_into.md` để không sửa thêm | ☐ |
+| Q1 | Đổi `working_space` thành `working-space` như mẫu? | Có, vì đằng nào cũng sửa mọi đường dẫn | ☑ |
+| Q2 | Bỏ tầng `{course}` dưới `episodes/`? | Bỏ. Tiền tố ID (A1, NS…) đã phân biệt; course tra trong `planning.md`. Kiểm không có ID trùng | ☑ |
+| Q3 | Sửa luôn tên sai chính tả (`chanel`, `trainning`, `guest_into`)? | `chanel`, `trainning` tự hết khi chuyển. Giữ `guest_into.md` để không sửa thêm | ☑ |
 | Q4 | Media có tiếp tục commit không? | Ignore mp4/mp3 như dự án mẫu, lưu ngoài git. **Phải có bản sao lưu trước** | ☑ |
 | Q5 | Xoá "V1.1 2" và "V1.1 3"? | So sánh nội dung trước, chỉ xoá khi chắc không có sửa đổi riêng | ☑ |
 | Q6 | `test_voice/`, `source/`, `animation/demo/` | Xoá sau khi giữ lại `demo/pydeps` ở chỗ khác | ☑ |
@@ -131,12 +131,12 @@ Mốc test ngày 2026-12-24 (chạy theo từng thư mục, `python3 -m pytest`)
 
 ### Giai đoạn 3: Viết script chuyển và chạy thử
 
-- [ ] Viết script đọc bảng chuyển ở mục 2, có 3 chế độ: `--dry-run` (in cũ → mới), chạy thật, `--reverse` (đưa về).
-- [ ] File được theo dõi dùng `git mv`; file bị ignore dùng `mv`. Không ghi đè: đích đã tồn tại thì dừng.
-- [ ] Script đổi key trong `stamps.json`, **giữ nguyên hash**. Không `record` lại, vì làm vậy sẽ che mất file đã cũ.
-- [ ] Đổi đường dẫn trong `lesson.json` và import trong `*.mjs`.
-- [ ] Đổi module đường dẫn sang cấu trúc mới.
-- [ ] Chạy thử trên **bản copy** của cả thư mục (không dùng `git worktree`, vì thiếu file bị ignore).
+- [x] Viết script đọc bảng chuyển ở mục 2, có 3 chế độ: `--dry-run` (in cũ → mới), chạy thật, `--reverse` (đưa về).
+- [x] File được theo dõi dùng `git mv`; file bị ignore dùng `mv`. Không ghi đè: đích đã tồn tại thì dừng.
+- [x] Script đổi key trong `stamps.json`, **giữ nguyên hash**. Không `record` lại, vì làm vậy sẽ che mất file đã cũ.
+- [x] Đổi đường dẫn trong `lesson.json` và import trong `*.mjs`.
+- [x] Đổi module đường dẫn sang cấu trúc mới.
+- [x] Chạy thử trên **bản copy** của cả thư mục (không dùng `git worktree`, vì thiếu file bị ignore).
 
 **Xong khi:** `--dry-run` liệt kê đủ mọi file, không file nào "không biết đi đâu"; bản copy qua được mục kiểm ở giai đoạn 6.
 
@@ -187,3 +187,4 @@ Xoá media khỏi lịch sử git (`git filter-repo`) phải viết lại lịch
 | 2026-12-24 | 0 | Sao lưu `../ai_postcast_english_learning.backup-2026-12-24`, mốc `../ai_postcast_english_learning.baseline-2026-12-24`, tạo nhánh. Chưa lấy ảnh stills/thumbnail; chưa xử lý 3 nhánh feature | Số file bản sao khớp |
 | 2026-12-24 | 1 | Ignore rác; bỏ theo dõi pyc; Q5 (gộp `views_golden`, `faces_png`, `sheets_png` vào V1.1 rồi xoá 2 bản kia); Q6 (`pydeps` sang `animation/common/`); đồng bộ `.memlog.md`. Đưa đoạn riêng của `how-to-judge.md` bản `.agents` vào `skills/` và `.claude/`; Q4 (ignore và bỏ theo dõi media) | `pair_status --all` giống mốc; test `common`, `dialogue`, `lesson`, `narron-video` (chạy từ gốc) đạt |
 | 2026-12-24 | 2 | `working_space/tools/narron_paths.py` và `.mjs`; `pair_status`, `render_dialogue`, `chalk/render`, `chalk/thumb` và 5 script skill dùng module. Giai đoạn 3 còn phải đổi: module, `lesson.json`, import `*.mjs`, fixture test | Test đạt; `pair_status --all` giống mốc; stills, thumbnail giống mốc; script cũ và mới ra cùng kết quả |
+| 2026-12-24 | 3 | `_migration/restructure.py` (`--apply`, `--reverse`) và `code.patch`. Khác plan: đổi tên file rồi `git add` thay cho `git mv`; self-review vào `reviews/self-review/` (tránh trùng tên); `align_*` và `.tools` sang `tools/align/`; bỏ test "hai lesson cùng ID"; lúc apply xoá `__pycache__`, `.pytest_cache`, `.DS_Store` (reverse không trả lại) | Bản copy: 6843 file chuyển, tracked và ignored khớp; test đạt; `pair_status --all`, stills, thumbnail giống mốc; Voicebox và align chạy được; reverse khớp từng byte. **Chưa:** chạy thử skill, phiên Claude mới |
