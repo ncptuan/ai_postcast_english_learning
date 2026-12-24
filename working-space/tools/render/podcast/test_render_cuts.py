@@ -5,8 +5,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render_video as rv
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+import narron_paths as P
 
-EPISODE = Path(__file__).resolve().parents[2] / "dialogue" / "episodes" / "A1-07.txt"
+EPISODE = P.script(P.WORKSPACE, "A1-07", "podcast")
 CAST = [
     {"name": "Narron", "cutaway": False},
     {"name": "Dalia", "cutaway": False},

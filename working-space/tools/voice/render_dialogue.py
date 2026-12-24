@@ -37,7 +37,7 @@ import voicebox_engine
 
 API = "https://api.elevenlabs.io/v1/text-to-dialogue"
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "tools"))
+sys.path.insert(0, str(HERE.parent))
 import narron_paths as P  # noqa: E402
 CHAR_LIMIT = 1800
 PAUSE_LINE = re.compile(r"\[pause (\d+(?:\.\d+)?)\]", re.IGNORECASE)
@@ -232,7 +232,7 @@ def main() -> None:
     load_env(HERE / ".env")
     api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
     if not api_key:
-        raise SystemExit("Set ELEVENLABS_API_KEY in working_space/dialogue/.env")
+        raise SystemExit("Set ELEVENLABS_API_KEY in working-space/tools/voice/.env")
     if not args.voices.exists():
         raise SystemExit(f"Missing {args.voices}. Copy voices.example.json to voices.json and paste voice IDs.")
 

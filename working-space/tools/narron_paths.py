@@ -11,7 +11,7 @@ from pathlib import Path
 
 WORKSPACE = Path(__file__).resolve().parents[1]
 ID = re.compile(r"^[A-Z0-9]+-\d{2}$")
-# A planning course whose specs are kept under another folder name.
+# The short course name shown for a planning course.
 SPEC_DIR = {"english-learning-path-c2": "beginning_to_c2"}
 
 
@@ -20,9 +20,9 @@ def workspace(project_root: Path) -> Path:
 
 
 def find_project_root(start: Path) -> Path | None:
-    """The nearest folder, `start` included, that holds a workspace with scripts."""
+    """The nearest folder, `start` included, that holds a workspace with episodes."""
     for folder in (start, *start.parents):
-        if (workspace(folder) / "dialogue" / "episodes").is_dir():
+        if _episodes(workspace(folder)).is_dir():
             return folder
     return None
 
@@ -39,9 +39,17 @@ def episode_of(stem: str) -> tuple[str, str] | None:
     return ident, "lesson" if ident != stem else "podcast"
 
 
+def _episodes(ws: Path) -> Path:
+    return ws / "episodes" / "scenario"
+
+
+def _episode(ws: Path, ident: str) -> Path:
+    return _episodes(ws) / ident
+
+
 # planning and specs
 def courses(ws: Path) -> Path:
-    return ws / "courses"
+    return ws / "channel_planning" / "courses"
 
 
 def plannings(ws: Path) -> list[Path]:
@@ -49,71 +57,81 @@ def plannings(ws: Path) -> list[Path]:
 
 
 def spec(ws: Path, course: str, ident: str) -> Path:
-    return ws / "lesson_plan" / SPEC_DIR.get(course, course) / f"{ident}.md"
+    return _episode(ws, ident) / "spec.md"
 
 
 def specs(ws: Path, ident: str) -> list[Path]:
-    """Every spec file of one ID. A healthy repo has exactly one."""
-    return sorted((ws / "lesson_plan").glob(f"*/{ident}.md"))
+    """The spec file of one ID, as a list that is empty when there is none."""
+    path = _episode(ws, ident) / "spec.md"
+    return [path] if path.is_file() else []
 
 
 def spec_course(path: Path) -> str:
-    return path.parent.name
+    """The course whose planning table has this spec's ID, or "" when none does."""
+    row = re.compile(rf"^\|\s*{re.escape(spec_id(path))}\s*\|", re.M)
+    for plan in plannings(path.parents[3]):
+        if row.search(plan.read_text(encoding="utf-8")):
+            return SPEC_DIR.get(plan.parent.name, plan.parent.name)
+    return ""
 
 
 def spec_id(path: Path) -> str:
-    """The ID a spec file is named for. Not checked."""
-    return path.stem
+    """The ID a spec file belongs to. Not checked."""
+    return path.parent.name if path.name == "spec.md" else path.stem
 
 
 # writing
 def podcast_dir(ws: Path, course: str, ident: str) -> Path:
     """scenario.md and guest_into.md."""
-    return ws / "lesson_plan" / course / "conversations" / ident
+    return _episode(ws, ident) / "podcast"
 
 
 def podcast_dirs(ws: Path, ident: str) -> list[Path]:
     """Podcast folders of one ID, found even when its spec is missing."""
-    return sorted((ws / "lesson_plan").glob(f"*/conversations/{ident}"))
+    folder = _episode(ws, ident) / "podcast"
+    return [folder] if folder.is_dir() else []
 
 
 def lesson_dir(ws: Path, course: str, ident: str) -> Path:
     """lesson.md, pair.md and stamps.json."""
-    return ws / "lesson" / course / ident
+    return _episode(ws, ident)
 
 
 def script(ws: Path, ident: str, side: str) -> Path:
-    return ws / "dialogue" / "episodes" / f"{name(ident, side)}.txt"
+    return _episode(ws, ident) / "script" / f"{name(ident, side)}.txt"
 
 
 def script_ids(ws: Path) -> list[str]:
-    found = (episode_of(p.stem) for p in (ws / "dialogue" / "episodes").glob("*.txt"))
+    found = (episode_of(p.stem) for p in _episodes(ws).glob("*/script/*.txt"))
     return sorted({hit[0] for hit in found if hit})
 
 
 # audio and video
 def audio(ws: Path, ident: str, side: str) -> Path:
-    return ws / "dialogue" / "out" / f"{name(ident, side)}.mp3"
+    return _episode(ws, ident) / "audio" / f"{name(ident, side)}.mp3"
 
 
 def video_dir(ws: Path, ident: str, side: str) -> Path:
-    return ws / "animation" / name(ident, side)
+    return _episode(ws, ident) / "video" / name(ident, side)
 
 
 # publishing and reviews
 def publish_dir(ws: Path, platform: str, ident: str, side: str) -> Path:
     """platform: youtube, tiktok or facebook."""
-    return ws / "chanel_management" / platform / name(ident, side)
+    return ws / "publish" / "media" / ident / side / platform
 
 
 def publish_dirs(ws: Path, ident: str, side: str) -> list[Path]:
-    return sorted((ws / "chanel_management").glob(f"*/{name(ident, side)}"))
+    return sorted((ws / "publish" / "media" / ident / side).glob("*"))
 
 
 def review_draft_dir(ws: Path, ident: str) -> Path:
-    return ws / "evaluations" / ident / "draft"
+    return _episode(ws, ident) / "reviews" / "draft"
 
 
 def review_id(review: Path) -> str:
-    """The ID folder a review file sits in. Not checked."""
+    """The ID of the episode whose reviews/ folder holds this file. Not checked."""
+    for folder in review.parents:
+        if folder.name == "reviews":
+            return folder.parent.name
     return review.parent.name
