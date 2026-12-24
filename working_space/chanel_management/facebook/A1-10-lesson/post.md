@@ -1,0 +1,12 @@
+# A1-10 — Lesson
+
+## Bài viết
+
+Dán vào ô Tạo bài viết. Chưa có `youtube/A1-10-lesson/link.md` nên khối dán chưa có URL.
+
+```text
+Am, is, are going to.
+A short chalkboard lesson in easy English. We are going to make a pizza. Are you going to study?
+
+#Narron #GoingTo
+```

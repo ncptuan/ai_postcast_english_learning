@@ -1,0 +1,12 @@
+# A2-01 — Lesson
+
+## Bài viết
+
+Dán vào ô Tạo bài viết. Chưa có `youtube/A2-01-lesson/link.md` nên khối dán chưa có URL.
+
+```text
+Present continuous for plans: I'm meeting.
+A short chalkboard lesson in easy English. I'm meeting Jane on Saturday. What are you doing tonight?
+
+#Narron #PresentContinuousForFuture
+```

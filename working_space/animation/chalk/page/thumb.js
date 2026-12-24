@@ -48,13 +48,18 @@ function halves(str) {
     .sort((a, b) => Math.max(a[0].length, a[1].length) - Math.max(b[0].length, b[1].length))[0];
 }
 
+// One size for all three words, small enough that the widest stays in its column.
+const wordCap = (base, limit) => Math.min(...words.map(w => base * Math.min(1, limit / latinWidth(w, base))));
+
 if (tall) {
+  const wc = wordCap(180, 500);
   tabs(330, 62, 44);
-  words.forEach((w, i) => { const y = 740 + i * 300; text(w, 340, y, 180, 'yellow', .11); figure(figures[i], 760, y - 75, 240); });
+  words.forEach((w, i) => { const y = 740 + i * 300; text(w, 340, y, wc, 'yellow', .11); figure(figures[i], 760, y - 75, 240); });
   halves(line).forEach((part, i) => text(part, W / 2, 1550 + i * 160, 100, 'white', .1, 860));
 } else {
+  const wc = wordCap(240, 490);
   tabs(150, 64, 90);
-  words.forEach((w, i) => { const x = 400 + i * 560; text(w, x, 520, 240, 'yellow', .11); figure(figures[i], x, 700, 240); });
+  words.forEach((w, i) => { const x = 400 + i * 560; text(w, x, 520, wc, 'yellow', .11); figure(figures[i], x, 700, 240); });
   text(line, W / 2, 970, 100, 'white', .1, 1300);      // the bottom-right corner stays free for the duration clock
 }
 

@@ -31,7 +31,7 @@ Asha gửi Idris bản ghi đọc tấm thẻ. Idris viết lại câu gì, và 
 | Bên | Tiêu đề |
 | --- | --- |
 | Lesson | Shadowing English: what did studies measure? \| Reading aloud and free talk \| Narron English Lesson |
-| Podcast | Chưa có `upload.md`. Phải viết ở bước đăng podcast, mở bằng chuyện cây dương xỉ, nêu giọng Kenya theo `guest_into.md` |
+| Podcast | The fern on Asha's sink \| What shadowing measures, American accent \| Narron English Podcast |
 
 ## Link YouTube
 
