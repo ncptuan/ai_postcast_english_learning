@@ -50,8 +50,8 @@ function halves(str) {
 
 if (tall) {
   tabs(330, 62, 44);
-  words.forEach((w, i) => { const y = 740 + i * 280; text(w, 340, y, 200, 'yellow', .11); figure(figures[i], 760, y - 75, 240); });
-  halves(line).forEach((part, i) => text(part, W / 2, 1520 + i * 160, 100, 'white', .1, 860));
+  words.forEach((w, i) => { const y = 740 + i * 300; text(w, 340, y, 180, 'yellow', .11); figure(figures[i], 760, y - 75, 240); });
+  halves(line).forEach((part, i) => text(part, W / 2, 1550 + i * 160, 100, 'white', .1, 860));
 } else {
   tabs(150, 64, 90);
   words.forEach((w, i) => { const x = 400 + i * 560; text(w, x, 520, 240, 'yellow', .11); figure(figures[i], x, 700, 240); });
