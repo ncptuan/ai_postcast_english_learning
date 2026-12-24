@@ -603,3 +603,12 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 - Còn bốn chữ viết trễ quá 0,35 giây: "listening." và "listening?" ở câu 16 (0,45), "listening?" hai lần ở câu 19 (0,41 và 0,42).
 - Khác cột Bảng vì bảng chỉ viết chữ được nói: không gạch dưới, không mũi tên đổi câu; câu 27 viết "verb ing", "yes or no" thay cho "verb-ing", "Are you ...?"; câu 29 viết "are you ____". Câu 9 và 19 giữ câu sai đã gạch cạnh câu đúng.
 - Narron chưa nghe audio và chưa duyệt video. Chưa ghi `lesson audio`.
+
+## 2026-12-24: video lesson A1-04
+
+- Narron yêu cầu dựng tiếp A1-04. Đã xuất `animation/A1-04-lesson/A1-04-lesson.vertical.mp4`, `A1-04-lesson.mp4` và `A1-04-lesson.en.srt`.
+- `board.json` mới, không sửa phần dùng chung.
+- Kiểm: không viết sớm, phụ đề không đè chữ, xem ảnh hai khung mỗi 5 giây. Đã sửa chữ đè ở câu 5 và hình quá nhỏ ở câu 4, 20.
+- Còn một chữ viết trễ quá 0,35 giây: "o'clock." câu 11 (0,36).
+- Khác cột Bảng vì bảng chỉ viết chữ được nói: không có "1", "2+", mũi tên, gạch dưới, nhãn `bank` và `red`; câu 8 viết thêm "a thing is in a place"; câu 14 viết "is" rồi câu hỏi. Câu 9, 10 giữ câu sai đã gạch cạnh câu đúng.
+- Narron chưa nghe audio và chưa duyệt video. Chưa ghi `lesson audio`.
