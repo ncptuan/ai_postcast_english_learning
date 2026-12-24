@@ -72,13 +72,13 @@ class Tree(unittest.TestCase):
         self.assertEqual(self.states("lesson")["video"], "co")
         self.assertEqual(self.states("podcast")["video"], "chua")
 
-    def test_lesson_thumbnail_may_be_jpg_and_podcast_may_not(self):
+    def test_thumbnail_may_be_jpg_on_both_sides(self):
         for name in ("A1-05", "A1-05-lesson"):
             for file in (f"youtube/{name}/wide.jpg", f"youtube/{name}/short.jpg", f"youtube/{name}/upload.md",
                          f"tiktok/{name}/caption.md", f"facebook/{name}/post.md"):
                 self.put("chanel_management/" + file)
         self.assertEqual(self.states("lesson")["publish"], "co")
-        self.assertEqual(self.states("podcast")["publish"], "do")
+        self.assertEqual(self.states("podcast")["publish"], "co")
 
     def test_stale_only_after_recorded_input_changes(self):
         self.lesson()

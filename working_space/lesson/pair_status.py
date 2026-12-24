@@ -46,7 +46,7 @@ def there(path):
 
 
 def picture(folder, name):
-    """A thumbnail may be png or jpg; report the png name when neither exists."""
+    """A thumbnail may be png or jpg; older podcast sets are png."""
     jpg = folder / f"{name}.jpg"
     return jpg if jpg.exists() else folder / f"{name}.png"
 
@@ -68,7 +68,7 @@ def stage_files(root, course, ident, side, stage):
         return [folder / f"{name}.mp4", folder / f"{name}.vertical.mp4"]
     channel = root / "chanel_management"
     shop = channel / "youtube" / name
-    pictures = [picture(shop, "wide"), picture(shop, "short")] if side == "lesson" else [shop / "wide.png", shop / "short.png"]
+    pictures = [picture(shop, "wide"), picture(shop, "short")]
     return pictures + [shop / "upload.md", channel / "tiktok" / name / "caption.md", channel / "facebook" / name / "post.md"]
 
 

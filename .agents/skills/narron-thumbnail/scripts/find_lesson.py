@@ -52,8 +52,8 @@ def main() -> int:
         "lesson": str(lesson),
         "scenario": str(scenario) if scenario.is_file() else None,
         "guest": str(guest) if guest.is_file() else None,
-        "thumbnail": str(episode / "wide.png"),
-        "thumbnail_short": str(episode / "short.png"),
+        "thumbnail": str(episode / "wide.jpg"),
+        "thumbnail_short": str(episode / "short.jpg"),
         "upload": str(episode / "upload.md"),
         "tiktok": str(
             Path(args.project_root)
