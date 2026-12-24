@@ -12,6 +12,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { chromium } from 'playwright-core';
 import { chalkTrack } from './sfx.mjs';
+import { audioFile, episodeOf } from '../../tools/narron_paths.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const [dirArg, mode, format, ...rest] = process.argv.slice(2);
@@ -61,7 +62,7 @@ const overlaps = await page.evaluate(() => window.OVERLAPS);
 console.log('subtitles over chalk:', overlaps.length ? JSON.stringify(overlaps) : 'none');
 
 const shot = async (t, p = page) => { await p.evaluate(x => window.render(x), t); return p.screenshot({ type: 'jpeg', quality: 93 }); };
-const fps = 30, audio = path.resolve(here, '../../dialogue/out', `${id}.mp3`), chalk = path.join(out, `${id}.chalk.wav`);
+const fps = 30, { ident, side } = episodeOf(id), audio = audioFile(ident, side), chalk = path.join(out, `${id}.chalk.wav`);
 const ffmpeg = args => execFileSync('ffmpeg', ['-v', 'error', '-y', ...args], { stdio: ['ignore', 'inherit', 'inherit'] });
 const probe = file => Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]));
 async function chalkSound() {

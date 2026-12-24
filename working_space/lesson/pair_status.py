@@ -23,6 +23,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import narron_paths as P  # noqa: E402
+
 SIDES = ("podcast", "lesson")
 STAGES = ("write", "audio", "video", "publish")
 STAGE_NAMES = {"write": "viết", "audio": "audio", "video": "video", "publish": "đăng"}
@@ -30,11 +33,10 @@ NEEDS = {"audio": "write", "video": "audio", "publish": "write"}
 STATE_NAMES = {"co": "có", "chua": "chưa", "do": "làm dở", "cu": "đã cũ"}
 WORDS = (400, 550)          # spoken words of one lesson
 PAUSES = {"NS": 2}          # NS lessons: two turns to follow; grammar lessons: three questions
-ID = re.compile(r"^[A-Z0-9]+-\d{2}$")
 
 
 def course_of(root, ident):
-    hits = sorted(p.parent.name for p in (root / "lesson_plan").glob(f"*/{ident}.md"))
+    hits = [P.spec_course(p) for p in P.specs(root, ident)]
     if len(hits) != 1:
         raise ValueError(f"{ident}: cần đúng một file lesson_plan/*/{ident}.md, thấy {hits or 'không có'}")
     return hits[0]
@@ -52,37 +54,33 @@ def picture(folder, name):
 
 
 def stage_files(root, course, ident, side, stage):
-    tail = "" if side == "podcast" else "-lesson"
-    name = ident + tail
-    talk = root / "lesson_plan" / course / "conversations" / ident
-    txt = root / "dialogue/episodes" / f"{name}.txt"
+    name = P.name(ident, side)
+    txt = P.script(root, ident, side)
     if stage == "write":
         if side == "podcast":
+            talk = P.podcast_dir(root, course, ident)
             return [talk / "scenario.md", talk / "guest_into.md", txt]
-        return [root / "lesson" / course / ident / "lesson.md", txt]
+        return [P.lesson_dir(root, course, ident) / "lesson.md", txt]
+    folder = P.video_dir(root, ident, side)
     if stage == "audio":
-        words = [root / "animation" / name / "words.json"] if side == "lesson" else []
-        return [root / "dialogue/out" / f"{name}.mp3"] + words
+        words = [folder / "words.json"] if side == "lesson" else []
+        return [P.audio(root, ident, side)] + words
     if stage == "video":
-        folder = root / "animation" / name
         return [folder / f"{name}.mp4", folder / f"{name}.vertical.mp4"]
-    channel = root / "chanel_management"
-    shop = channel / "youtube" / name
+    shop = P.publish_dir(root, "youtube", ident, side)
     pictures = [picture(shop, "wide"), picture(shop, "short")]
-    return pictures + [shop / "upload.md", channel / "tiktok" / name / "caption.md", channel / "facebook" / name / "post.md"]
+    return pictures + [shop / "upload.md", P.publish_dir(root, "tiktok", ident, side) / "caption.md",
+                       P.publish_dir(root, "facebook", ident, side) / "post.md"]
 
 
 def stage_inputs(root, course, ident, side, stage):
     """The files a stage was made from. Their hashes decide "cu"."""
-    tail = "" if side == "podcast" else "-lesson"
-    name = ident + tail
-    txt = root / "dialogue/episodes" / f"{name}.txt"
     if stage == "write":
-        return [root / "lesson_plan" / course / f"{ident}.md"]
+        return [P.spec(root, course, ident)]
     if stage == "video":
         drawing = ["lesson.json"] if side == "podcast" else ["board.json", "words.json"]
-        return [root / "dialogue/out" / f"{name}.mp3"] + [root / "animation" / name / d for d in drawing]
-    return [txt]
+        return [P.audio(root, ident, side)] + [P.video_dir(root, ident, side) / d for d in drawing]
+    return [P.script(root, ident, side)]
 
 
 def digest(path):
@@ -90,7 +88,7 @@ def digest(path):
 
 
 def stamps_path(root, course, ident):
-    return root / "lesson" / course / ident / "stamps.json"
+    return P.lesson_dir(root, course, ident) / "stamps.json"
 
 
 def read_stamps(root, course, ident):
@@ -140,8 +138,8 @@ def useful_pauses(path):
 
 def check_lesson(root, course, ident):
     """The lesson script against its own table, its length and its pauses."""
-    txt = root / "dialogue/episodes" / f"{ident}-lesson.txt"
-    md = root / "lesson" / course / ident / "lesson.md"
+    txt = P.script(root, ident, "lesson")
+    md = P.lesson_dir(root, course, ident) / "lesson.md"
     if not (txt.is_file() and md.is_file()):
         return []
     problems, spoken = [], turns(txt)
@@ -161,8 +159,8 @@ def check_lesson(root, course, ident):
 
 def check_link(root, course, ident):
     """What pair.md says both sides must share. Returns (state, problems)."""
-    pair = root / "lesson" / course / ident / "pair.md"
-    scripts = {side: root / "dialogue/episodes" / f"{ident}{'' if side == 'podcast' else '-lesson'}.txt" for side in SIDES}
+    pair = P.lesson_dir(root, course, ident) / "pair.md"
+    scripts = {side: P.script(root, ident, side) for side in SIDES}
     problems = check_lesson(root, course, ident)
     if not scripts["lesson"].is_file():
         return "chua", problems
@@ -243,9 +241,9 @@ def outputs(root, ident):
     """Hash of every file the two sides own. stamps.json is left out: `record` is meant to change it."""
     course = course_of(root, ident)
     files = {p for side in SIDES for stage in STAGES for p in stage_files(root, course, ident, side, stage)}
-    files.add(root / "lesson" / course / ident / "pair.md")
-    for name in (ident, f"{ident}-lesson"):
-        for folder in (root / "animation" / name, *(root / "chanel_management").glob(f"*/{name}")):
+    files.add(P.lesson_dir(root, course, ident) / "pair.md")
+    for side in SIDES:
+        for folder in (P.video_dir(root, ident, side), *P.publish_dirs(root, ident, side)):
             files.update(folder.glob("*"))
     return {str(p.relative_to(root)): digest(p) for p in sorted(files) if there(p) and p.name != ".DS_Store"}
 
@@ -263,8 +261,7 @@ def status(root, ident):
         result[side] = {stage: stage_status(root, course, ident, side, stage, stamps) for stage in STAGES}
     state, problems = check_link(root, course, ident)
     result["link"] = {"state": state, "problems": problems}
-    youtube = root / "chanel_management/youtube"
-    result["video_links"] = {side: (youtube / (ident + ("" if side == "podcast" else "-lesson")) / "link.md").is_file() for side in SIDES}
+    result["video_links"] = {side: (P.publish_dir(root, "youtube", ident, side) / "link.md").is_file() for side in SIDES}
     return result
 
 
@@ -294,11 +291,6 @@ def report(result):
     return "\n".join(lines + notes)
 
 
-def all_ids(root):
-    names = [p.stem.removesuffix("-lesson") for p in (root / "dialogue/episodes").glob("*.txt")]
-    return sorted({n for n in names if ID.match(n)})
-
-
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("args", nargs="*", help="IDs, or: record ID podcast|lesson write|audio|video|publish")
@@ -306,7 +298,7 @@ def main(argv=None):
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--only", choices=SIDES, help="plan: the user asked for one side")
     parser.add_argument("--redo", choices=SIDES, action="append", default=[], help="plan: the user asked to redo a side")
-    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent.parent, help="the working_space folder")
+    parser.add_argument("--root", type=Path, default=P.WORKSPACE, help="the working_space folder")
     opts = parser.parse_args(argv)
     try:
         if opts.args[:1] == ["record"]:
@@ -338,7 +330,7 @@ def main(argv=None):
             changed = changed_since(opts.root, ident, before)
             print("\n".join(["đã đổi file có từ trước:"] + changed) if changed else f"{len(before)} file có từ trước không đổi")
             return 1 if changed else 0
-        idents = all_ids(opts.root) if opts.all else opts.args
+        idents = P.script_ids(opts.root) if opts.all else opts.args
         if not idents:
             parser.error("cần ít nhất một ID, hoặc --all")
         results = []

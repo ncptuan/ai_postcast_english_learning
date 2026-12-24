@@ -19,6 +19,13 @@ import re
 import sys
 from pathlib import Path
 
+# narron_paths is found from the repo root, so this works from every skill copy.
+for _folder in Path(__file__).resolve().parents:
+    for _space in ("working_space", "working-space"):
+        if (_folder / _space / "tools" / "narron_paths.py").is_file():
+            sys.path.insert(0, str(_folder / _space / "tools"))
+import narron_paths as P  # noqa: E402
+
 ID_RE = re.compile(r"^(?:A1|A2|B1|B2|C1|C2|NS)-\d{2}$")
 ID_TOKEN = re.compile(r"(?:A1|A2|B1|B2|C1|C2|NS)-\d{2}")
 RESEARCH = "Đã tạo research chưa"
@@ -69,7 +76,7 @@ def tables(lines: list[str]) -> list[dict]:
 
 
 def lesson_id_from_spec(spec: Path) -> tuple[str, str]:
-    lesson_id = spec.stem
+    lesson_id = P.spec_id(spec)
     if not ID_RE.fullmatch(lesson_id):
         return "", f"Tên file không phải ID bài: {spec.name}"
     text = spec.read_text(encoding="utf-8")
@@ -101,14 +108,11 @@ def matching_rows(lines: list[str], lesson_id: str) -> list[tuple[dict, int, lis
 
 
 def courses_dir(project_root: Path) -> Path:
-    return project_root / "working_space" / "courses"
+    return P.courses(P.workspace(project_root))
 
 
 def planning_files(project_root: Path) -> list[Path]:
-    root = courses_dir(project_root)
-    if not root.is_dir():
-        return []
-    return sorted(path for path in root.glob("*/planning.md") if path.is_file())
+    return P.plannings(P.workspace(project_root))
 
 
 def mark(project_root: Path, spec: Path, dry_run: bool) -> dict:
