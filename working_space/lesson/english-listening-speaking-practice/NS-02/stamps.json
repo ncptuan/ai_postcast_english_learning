@@ -1,4 +1,7 @@
 {
+  "lesson.publish": {
+    "dialogue/episodes/NS-02-lesson.txt": "3fb952500ee3d5823b630825031de48b4a44ad060cedeb6330b9f28450705e1d"
+  },
   "lesson.video": {
     "animation/NS-02-lesson/board.json": "b67f7e10889868a349750d5dde27bc6fcb98daaf3ae16faa095462eb2a157364",
     "animation/NS-02-lesson/words.json": "3b447ca168833a709e1c7aa1d6207f8df27e45887796d8ebfb713bffddeda64d",
@@ -6,5 +9,8 @@
   },
   "lesson.write": {
     "lesson_plan/english-listening-speaking-practice/NS-02.md": "c3a8f08a727879ff3bcd6c4eda940406e8dae1a34d910f9e107358b7b5b62679"
+  },
+  "podcast.publish": {
+    "dialogue/episodes/NS-02.txt": "86e29cb04859a571086695163a13b8e54bbecc331d9ac8860aa87fb72b569522"
   }
 }

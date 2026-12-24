@@ -32,7 +32,7 @@ Ren đọc trong báo cáo: một câu trung bình của sinh viên có mấy t�
 | Bên | Tiêu đề |
 | --- | --- |
 | Lesson | Shadowing English: does it help you speak? \| What one report found \| Narron English Lesson |
-| Podcast | Chưa có `upload.md`. Viết ở bước đăng podcast, mở bằng chuyện của Ren, nêu giọng Nhật theo `guest_into.md` |
+| Podcast | Ren has forty-five seconds \| Shadowing and fluency, Japanese accent \| Narron English Podcast |
 
 ## Link YouTube
 

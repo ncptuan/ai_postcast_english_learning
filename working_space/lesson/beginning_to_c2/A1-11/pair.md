@@ -32,7 +32,7 @@ Narron hỏi Priya: Do you like dancing? Priya trả lời thế nào?
 | Bên | Tiêu đề |
 | --- | --- |
 | Lesson | Like, love, hate + ing: how to say it \| Verbs with -ing in English \| Narron English Lesson |
-| Podcast | Late again, and she only said sorry \| Like and hate with -ing, Indian accent \| Narron English Podcast |
+| Podcast | Late again, she only said sorry \| Like and hate with -ing, Indian accent \| Narron English Podcast |
 
 ## Link YouTube
 

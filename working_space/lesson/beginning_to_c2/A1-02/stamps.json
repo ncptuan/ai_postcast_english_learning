@@ -1,4 +1,7 @@
 {
+  "lesson.publish": {
+    "dialogue/episodes/A1-02-lesson.txt": "4ff5d8e343f7b024f48bde7db82f7cce82e3203a5fe7cb1940fa819936cbbe1f"
+  },
   "lesson.video": {
     "animation/A1-02-lesson/board.json": "5e54dbf549174dbe89fc469d2465deeee46203316de1ed571885a99197051e83",
     "animation/A1-02-lesson/words.json": "8196556ee95a020d4709ae7e5d062323be9346510ad51ec6f8de0727a3c517a0",
@@ -6,5 +9,8 @@
   },
   "lesson.write": {
     "lesson_plan/beginning_to_c2/A1-02.md": "4c44a86bb7cc6f61e47dffa266f3574094840fdfd4cd878688866538409a9587"
+  },
+  "podcast.publish": {
+    "dialogue/episodes/A1-02.txt": "5c4b723ec5a78f56fcdfd0d869a469db8d993c1ac6507ed63c3dc7e996d9a7a7"
   }
 }
