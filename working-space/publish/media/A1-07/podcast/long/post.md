@@ -5,7 +5,7 @@
 Dán vào ô Tạo bài viết. Một ô. Bài này chia sẻ video ngang trên YouTube, không phải Reel và không phải video dọc. Video chưa có `publish/media/A1-07/podcast/long/link.md`, nên khối dán chưa có URL. Khi file đó có link, thêm đúng URL đó thành một dòng riêng. Không bịa link, không thêm mốc thời gian.
 
 ```text
-Can, can't, could, and couldn't.
+A1-07 | Podcast | Can, can't, could, and couldn't.
 Dalia is from Morocco, and in this recording she speaks English with an American accent. Karim stays in the pool.
 
 #Narron #StaysInThePool

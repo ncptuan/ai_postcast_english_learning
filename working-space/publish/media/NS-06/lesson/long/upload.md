@@ -9,7 +9,7 @@ File: `publish/media/NS-06/lesson/long/NS-06-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Shadowing English: does it help you speak? | What one report found | Narron English Lesson
+NS-06 | Lesson | Shadowing English: does it help you speak? | What one report found
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Shadowing tiếng Anh: có giúp bạn nói không? | Một báo cáo thấy gì | Narron English Lesson
+NS-06 | Lesson | Shadowing tiếng Anh: có giúp bạn nói không? | Một báo cáo thấy gì
 ```
 
 ### Mô tả

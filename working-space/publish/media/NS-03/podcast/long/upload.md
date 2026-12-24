@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Repeat after the speaker stops | Biscuit finally sits, Australian accent | Narron English Podcast
+NS-03 | Podcast | Repeat after the speaker stops | Biscuit finally sits, Australian accent
 ```
 
 Tiêu đề chỉ bài nhắc lại sau khi người nói dừng, chuyện Biscuit cuối cùng cũng ngồi, và giọng Úc của Callum.
@@ -52,7 +52,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Nhắc lại sau khi người nói dừng | Biscuit cuối cùng cũng ngồi, giọng Úc | Narron English Podcast
+NS-03 | Podcast | Nhắc lại sau khi người nói dừng | Biscuit cuối cùng cũng ngồi, giọng Úc
 ```
 
 ### Mô tả

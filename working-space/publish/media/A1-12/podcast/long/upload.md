@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-A sign hid his face in the photo | Taller than and very, Nigerian accent | Narron English Podcast
+A1-12 | Podcast | A sign hid his face in the photo | Taller than and very, Nigerian accent
 ```
 
 Tiêu đề chỉ tập A1-12: chuyện tấm biển che mặt Tom, giọng Nigeria.
@@ -40,7 +40,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Tấm biển che mặt cậu trong ảnh | Taller than và very, giọng Nigeria | Narron English Podcast
+A1-12 | Podcast | Tấm biển che mặt cậu trong ảnh | Taller than và very, giọng Nigeria
 ```
 
 ### Mô tả

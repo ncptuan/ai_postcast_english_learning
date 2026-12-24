@@ -9,7 +9,7 @@ File: `publish/media/A1-01/lesson/long/A1-01-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Am, is, are: questions and negatives | Verb to be, English lesson | Narron English Lesson
+A1-01 | Lesson | Am, is, are: questions and negatives | Verb to be, English lesson
 ```
 
 ## Mô tả
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Am, is, are: câu hỏi và phủ định | Động từ to be, bài học tiếng Anh | Narron English Lesson
+A1-01 | Lesson | Am, is, are: câu hỏi và phủ định | Động từ to be, bài học tiếng Anh
 ```
 
 ### Mô tả

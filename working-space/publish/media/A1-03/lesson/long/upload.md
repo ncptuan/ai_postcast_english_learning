@@ -9,7 +9,7 @@ File: `publish/media/A1-03/lesson/long/A1-03-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Present continuous: I'm studying, it's raining | Am, is, are + -ing | Narron English Lesson
+A1-03 | Lesson | Present continuous: I'm studying, it's raining | Am, is, are + -ing
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Hiện tại tiếp diễn: I'm studying, it's raining | Am, is, are + -ing | Narron English Lesson
+A1-03 | Lesson | Hiện tại tiếp diễn: I'm studying, it's raining | Am, is, are + -ing
 ```
 
 ### Mô tả

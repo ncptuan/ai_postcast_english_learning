@@ -5,7 +5,7 @@
 Video: `publish/media/NS-05/lesson/short/NS-05-lesson.vertical.mp4`. Ảnh bìa: `publish/media/NS-05/lesson/short/short.jpg`.
 
 ```text
-Shadowing English: what did studies measure?
+NS-05 | Lesson | Shadowing English: what did studies measure?
 A short chalkboard lesson in easy English. Reading better may not mean talking better.
 
 #Narron #Shadowing

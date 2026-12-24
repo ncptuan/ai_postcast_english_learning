@@ -5,7 +5,7 @@
 Dán vào ô caption của TikTok. Một ô, tiếng Anh. Không có ô dịch.
 
 ```text
-I'd like in English.
+A1-06 | Podcast | I'd like in English.
 Noor is from Jordan, and in this recording she speaks English with an American accent. Samir keeps the dark bread.
 
 #Narron #TheDarkBread

@@ -9,7 +9,7 @@ File: `publish/media/A1-08/lesson/long/A1-08-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Was or were? | The past of to be, English lesson | Narron English Lesson
+A1-08 | Lesson | Was or were? | The past of to be, English lesson
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Was hay were? | Quá khứ của to be, bài học tiếng Anh | Narron English Lesson
+A1-08 | Lesson | Was hay were? | Quá khứ của to be, bài học tiếng Anh
 ```
 
 ### Mô tả

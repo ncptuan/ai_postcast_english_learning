@@ -5,7 +5,7 @@
 Dán vào ô Tạo bài viết. Một ô. Bài này chia sẻ video ngang trên YouTube, không phải Reel và không phải video dọc. Video chưa có `publish/media/A1-08/podcast/long/link.md`, nên khối dán chưa có URL. Khi file đó có link, thêm đúng URL đó thành một dòng riêng. Không bịa link, không thêm mốc thời gian.
 
 ```text
-Was and were in English.
+A1-08 | Podcast | Was and were in English.
 Elif is from Turkey, and in this recording she speaks English with an American accent. Elif tells Selin where she was.
 
 #Narron #WhereSheWas

@@ -9,7 +9,7 @@ File: `publish/media/A1-10/lesson/long/A1-10-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Am, is, are going to | Talk about plans, English lesson | Narron English Lesson
+A1-10 | Lesson | Am, is, are going to | Talk about plans, English lesson
 ```
 
 ## Mô tả
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Am, is, are going to | Nói về kế hoạch, bài học tiếng Anh | Narron English Lesson
+A1-10 | Lesson | Am, is, are going to | Nói về kế hoạch, bài học tiếng Anh
 ```
 
 ### Mô tả

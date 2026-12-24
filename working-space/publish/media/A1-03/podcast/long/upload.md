@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Say what is happening in English | Last page before home, American accent | Narron English Podcast
+A1-03 | Podcast | Say what is happening in English | Last page before home, American accent
 ```
 
 Tiêu đề chỉ bài nói việc đang xảy ra, chuyện trang cuối trước khi về nhà, và giọng Mỹ của bản thu.
@@ -42,7 +42,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Nói việc đang xảy ra bằng tiếng Anh | Trang cuối trước khi về, giọng Mỹ | Narron English Podcast
+A1-03 | Podcast | Nói việc đang xảy ra bằng tiếng Anh | Trang cuối trước khi về, giọng Mỹ
 ```
 
 ### Mô tả

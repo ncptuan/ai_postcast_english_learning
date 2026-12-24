@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Can, can't, could, and couldn't | Karim stays in the pool, American accent | Narron English Podcast
+A1-07 | Podcast | Can, can't, could, and couldn't | Karim stays in the pool, American accent
 ```
 
 Tiêu đề chỉ bài nói can, can't, could, và couldn't, chuyện Karim ở lại trong hồ bơi, và giọng Mỹ của bản thu.
@@ -44,7 +44,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Can, can't, could, và couldn't | Karim ở lại trong hồ bơi, giọng Mỹ | Narron English Podcast
+A1-07 | Podcast | Can, can't, could, và couldn't | Karim ở lại trong hồ bơi, giọng Mỹ
 ```
 
 ### Mô tả

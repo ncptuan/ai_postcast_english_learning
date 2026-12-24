@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-He missed his sister's big day once | Will and going to, American accent | Narron English Podcast
+A2-02 | Podcast | He missed his sister's big day once | Will and going to, American accent
 ```
 
 Tiêu đề chỉ tập A2-02: chuyện Bruno từng lỡ ngày của em gái, giọng Mỹ của bản thu.
@@ -40,7 +40,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Anh từng lỡ ngày trọng đại của em | Will và going to, giọng Mỹ | Narron English Podcast
+A2-02 | Podcast | Anh từng lỡ ngày trọng đại của em | Will và going to, giọng Mỹ
 ```
 
 ### Mô tả

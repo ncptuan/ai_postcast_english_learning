@@ -9,7 +9,7 @@ File: `publish/media/NS-02/lesson/long/NS-02-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Shadowing English: speak along with audio | Speaking practice in three steps | Narron English Lesson
+NS-02 | Lesson | Shadowing English: speak along with audio | Speaking practice in three steps
 ```
 
 ## Mô tả
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Shadowing tiếng Anh: nói cùng audio | Luyện nói theo ba bước | Narron English Lesson
+NS-02 | Lesson | Shadowing tiếng Anh: nói cùng audio | Luyện nói theo ba bước
 ```
 
 ### Mô tả

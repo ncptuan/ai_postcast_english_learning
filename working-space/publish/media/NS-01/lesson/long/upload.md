@@ -9,7 +9,7 @@ File: `publish/media/NS-01/lesson/long/NS-01-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Shadowing English: understand first | Listening practice in three steps | Narron English Lesson
+NS-01 | Lesson | Shadowing English: understand first | Listening practice in three steps
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Shadowing tiếng Anh: hiểu trước đã | Luyện nghe theo ba bước | Narron English Lesson
+NS-01 | Lesson | Shadowing tiếng Anh: hiểu trước đã | Luyện nghe theo ba bước
 ```
 
 ### Mô tả

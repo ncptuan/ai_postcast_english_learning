@@ -9,7 +9,7 @@ File: `publish/media/NS-05/lesson/long/NS-05-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Shadowing English: what did studies measure? | Reading aloud and free talk | Narron English Lesson
+NS-05 | Lesson | Shadowing English: what did studies measure? | Reading aloud and free talk
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Shadowing tiếng Anh: nghiên cứu đo gì? | Đọc thành tiếng và nói tự do | Narron English Lesson
+NS-05 | Lesson | Shadowing tiếng Anh: nghiên cứu đo gì? | Đọc thành tiếng và nói tự do
 ```
 
 ### Mô tả

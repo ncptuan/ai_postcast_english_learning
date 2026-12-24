@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-The fern on Asha's sink | What shadowing measures, American accent | Narron English Podcast
+NS-05 | Podcast | The fern on Asha's sink | What shadowing measures, American accent
 ```
 
 Tiêu đề chỉ tập NS-05: chuyện cây dương xỉ, giọng Mỹ của bản thu.
@@ -40,7 +40,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Cây dương xỉ ở bồn rửa của Asha | Shadowing đo gì, giọng Mỹ | Narron English Podcast
+NS-05 | Podcast | Cây dương xỉ ở bồn rửa của Asha | Shadowing đo gì, giọng Mỹ
 ```
 
 ### Mô tả

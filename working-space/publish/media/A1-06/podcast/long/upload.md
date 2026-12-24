@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-I'd like in English | Samir keeps the dark bread, American accent | Narron English Podcast
+A1-06 | Podcast | I'd like in English | Samir keeps the dark bread, American accent
 ```
 
 Tiêu đề chỉ bài nói I'd like, chuyện bánh đen Samir giữ, và giọng Mỹ của bản thu.
@@ -52,7 +52,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-I'd like bằng tiếng Anh | Samir giữ bánh đen, giọng Mỹ | Narron English Podcast
+A1-06 | Podcast | I'd like bằng tiếng Anh | Samir giữ bánh đen, giọng Mỹ
 ```
 
 ### Mô tả

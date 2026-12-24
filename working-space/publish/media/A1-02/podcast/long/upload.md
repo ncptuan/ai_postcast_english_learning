@@ -5,10 +5,10 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Say what you do in English | His week at the table, Mexican accent | Narron English Podcast
+A1-02 | Podcast | Say what you do in English | His week at the table, Mexican accent
 ```
 
-Vế đầu là câu người học gõ: nói mình làm gì bằng tiếng Anh. Việc tập dạy là nói mình làm gì, làm thường đến mức nào, và vì sao. Vế giữa là chuyện Mateo kể cả tuần ở bàn, và giọng tiếng Anh Mexico của anh. Vế cuối là dấu ấn của kênh.
+Vế đầu là câu người học gõ: nói mình làm gì bằng tiếng Anh. Việc tập dạy là nói mình làm gì, làm thường đến mức nào, và vì sao. Vế giữa là chuyện Mateo kể cả tuần ở bàn, và giọng tiếng Anh Mexico của anh.
 
 ## Mô tả
 
@@ -38,7 +38,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Nói mình làm gì bằng tiếng Anh | Cả tuần ở bàn, giọng Mexico | Narron English Podcast
+A1-02 | Podcast | Nói mình làm gì bằng tiếng Anh | Cả tuần ở bàn, giọng Mexico
 ```
 
 ### Mô tả

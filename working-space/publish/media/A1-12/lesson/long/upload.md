@@ -9,7 +9,7 @@ File: `publish/media/A1-12/lesson/long/A1-12-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Taller, the tallest, very: compare people | Comparatives in English | Narron English Lesson
+A1-12 | Lesson | Taller, the tallest, very: compare people | Comparatives in English
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Taller, the tallest, very: so sánh người | So sánh trong tiếng Anh | Narron English Lesson
+A1-12 | Lesson | Taller, the tallest, very: so sánh người | So sánh trong tiếng Anh
 ```
 
 ### Mô tả

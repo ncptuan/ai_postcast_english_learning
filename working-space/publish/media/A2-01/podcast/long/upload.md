@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-His father waited at the wrong door | Plans with -ing, Korean accent | Narron English Podcast
+A2-01 | Podcast | His father waited at the wrong door | Plans with -ing, Korean accent
 ```
 
 Tiêu đề chỉ tập A2-01: chuyện bố đợi nhầm cửa, giọng Hàn.
@@ -40,7 +40,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Bố đợi nhầm cửa | Kế hoạch với -ing, giọng Hàn | Narron English Podcast
+A2-01 | Podcast | Bố đợi nhầm cửa | Kế hoạch với -ing, giọng Hàn
 ```
 
 ### Mô tả

@@ -5,7 +5,7 @@
 Dán vào ô caption của TikTok. Một ô, tiếng Anh. Không có ô dịch.
 
 ```text
-Past simple in English.
+A1-09 | Podcast | Past simple in English.
 Ewa is from Poland, and in this recording she speaks English with an American accent. Ewa tells Basia which film.
 
 #Narron #TellsBasiaWhichFilm

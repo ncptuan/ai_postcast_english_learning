@@ -9,7 +9,7 @@ File: `publish/media/A1-02/lesson/long/A1-02-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Present simple: I play, she plays | don't, doesn't, do, does | Narron English Lesson
+A1-02 | Lesson | Present simple: I play, she plays | don't, doesn't, do, does
 ```
 
 ## Mô tả
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Hiện tại đơn: I play, she plays | don't, doesn't, do, does | Narron English Lesson
+A1-02 | Lesson | Hiện tại đơn: I play, she plays | don't, doesn't, do, does
 ```
 
 ### Mô tả

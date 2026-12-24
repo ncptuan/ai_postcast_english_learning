@@ -5,7 +5,7 @@
 Dán vào ô Tạo bài viết. Một ô. Video chưa có `publish/media/A1-02/podcast/long/link.md`, nên khối dán chưa có URL. Khi file đó có link, thêm đúng URL đó thành một dòng riêng. Không bịa link, không thêm mốc thời gian.
 
 ```text
-Say what you do in English.
+A1-02 | Podcast | Say what you do in English.
 Mateo is from Mexico, and in this recording he speaks English with an American accent. On Sunday he tells his week at the table.
 
 #Narron #AClearWeek
