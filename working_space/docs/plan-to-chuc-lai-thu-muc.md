@@ -1,0 +1,187 @@
+# Kế hoạch tổ chức lại thư mục
+
+Ngày lập: 2026-12-24. Trạng thái: **chưa làm**.
+Mẫu tham chiếu: `/Users/tuanngo/Documents/Work/github/ai-historical-video/working-space`.
+
+Mục tiêu: thư mục gọn theo mẫu, không mất file, không làm hỏng skill và render.
+
+## 1. Hiện trạng (khảo sát 2026-12-24)
+
+| Vấn đề | Chi tiết |
+|---|---|
+| Một tập nằm ở nhiều nơi | `lesson_plan/`, `lesson/`, `dialogue/`, `animation/`, `chanel_management/`, `evaluations/` |
+| Tool lẫn với dữ liệu | `animation/` chứa cả code dùng chung (`common`, `chalk`, `narron`, `demo`) và thư mục từng tập |
+| Đường dẫn cũ xuất hiện nhiều | Khoảng 265 file nhắc `working_space`, `lesson_plan` hoặc `chanel_management`, gồm cả bản copy skill và tài liệu lịch sử |
+| Skill có 3 bản | `skills/`, `.claude/skills/`, `.agents/skills/`. Đã lệch ở vài `.memlog.md` và `review-narron-episode/references/how-to-judge.md` (bản `.agents`) |
+| Repo nặng | `.git` khoảng 993 MB, có hơn 30 file mp4 đang được git theo dõi |
+| File rác bị theo dõi | `__pycache__/*.pyc` ở nhiều nơi |
+| Có thể trùng | `RicksClipsSkill/` có 3 bản (V1.1, "V1.1 2", "V1.1 3"), tổng 166 MB |
+
+### Các chỗ dễ hỏng khi di chuyển
+
+1. `dialogue/.gitignore` đang che `.env`, `voices.json`, `out/`, `voice-samples`. Chuyển file mà không chuyển luật ignore thì **khoá API có thể bị commit**.
+2. `lesson/{course}/{ID}/stamps.json` lưu **đường dẫn tương đối + hash**. Chuyển file thì phải đổi key, không thì trạng thái sai.
+3. `chalk/render.mjs` và `chalk/thumb.mjs` lấy ID từ **tên thư mục** (`{ID}-lesson`). Audio được tìm ở `../../dialogue/out/`.
+4. `animation/{ID}/lesson.json` và `{nhân vật}.mjs` dùng đường dẫn tương đối (`../../dialogue/...`, `../narron/...`, `../../RicksClipsSkill/...`).
+5. `common/render_video.py` nạp thư viện từ `animation/demo/pydeps`. **Không được xoá `demo/` trước khi xử lý chỗ này.**
+6. `render_thumbnail.mjs`, `draft.py`, `resolve_review.py` tìm gốc project bằng cách dò thư mục `working_space/...`.
+7. File bị ignore (audio 557 MB, `.env`, `voices.json`, `node_modules`, `.tools`) không đi theo `git mv`, và `git reset` không đưa chúng về chỗ cũ.
+
+## 2. Cấu trúc đề xuất
+
+```
+working-space/
+├── channel_planning/
+│   ├── courses/{course}/planning.md
+│   ├── channel/                      # social_link, youtube setup, tiktok bio
+│   ├── idea/
+│   └── reference/                    # trainning/
+├── episodes/
+│   └── scenario/{ID}/
+│       ├── spec.md                   # đặc tả bài
+│       ├── pair.md  lesson.md  stamps.json
+│       ├── podcast/                  # scenario.md, guest_into.md
+│       ├── script/                   # {ID}.txt, {ID}-lesson.txt
+│       ├── audio/                    # {ID}.mp3, {ID}-lesson.mp3 (ignore)
+│       ├── video/{ID}/               # cues, lesson.json, sprites, nhân vật, mp4
+│       ├── video/{ID}-lesson/        # board, words, srt, mp4
+│       └── reviews/                  # evaluations/
+├── publish/
+│   ├── media/{ID}/{podcast|lesson}/{youtube,tiktok,facebook}/
+│   └── module/channel/               # ảnh kênh
+├── rules/
+├── docs/
+│   └── tracking/                     # lesson-*-tracking.md
+└── tools/
+    ├── voice/                        # render_dialogue, voicebox, voices*.json, .env
+    ├── align/                        # align_words, align_cues, .tools
+    ├── render/{podcast,chalk,narron}/
+    ├── status/                       # pair_status.py
+    └── vendor/ricksclips/
+```
+
+Giữ nguyên ở gốc: `skills/`, `.claude/`, `.agents/`, `_bmad/`, `_bmad-output/`, `AGENTS.md`.
+
+### Bảng chuyển
+
+| Cũ (`working_space/`) | Mới (`working-space/`) |
+|---|---|
+| `lesson_plan/{course}/{ID}.md` | `episodes/scenario/{ID}/spec.md` |
+| `lesson_plan/{course}/conversations/{ID}/` | `episodes/scenario/{ID}/podcast/` |
+| `lesson/{course}/{ID}/` | `episodes/scenario/{ID}/` |
+| `dialogue/episodes/` | `episodes/scenario/{ID}/script/` |
+| `dialogue/out/` | `episodes/scenario/{ID}/audio/` (file phụ, file thử: xem trước khi chuyển) |
+| `animation/{ID}/`, `animation/{ID}-lesson/` | `episodes/scenario/{ID}/video/...` |
+| `evaluations/{ID}/`, `evaluations/self-review/{ID}/` | `episodes/scenario/{ID}/reviews/` |
+| `chanel_management/{nền tảng}/{ID}[-lesson]/` | `publish/media/{ID}/{podcast\|lesson}/{nền tảng}/` |
+| `courses/` | `channel_planning/courses/` |
+| `dialogue/*.py`, `*.json`, `.env` | `tools/voice/` |
+| `animation/common/` | `tools/render/podcast/` và `tools/align/` |
+| `animation/chalk/`, `animation/narron/` | `tools/render/chalk/`, `tools/render/narron/` |
+| `lesson/pair_status.py` | `tools/status/` |
+| `RicksClipsSkill/` | `tools/vendor/ricksclips/` |
+
+## 3. Quyết định cần chốt trước khi làm
+
+| # | Câu hỏi | Đề xuất | Chốt |
+|---|---|---|---|
+| Q1 | Đổi `working_space` thành `working-space` như mẫu? | Có, vì đằng nào cũng sửa mọi đường dẫn | ☐ |
+| Q2 | Bỏ tầng `{course}` dưới `episodes/`? | Bỏ. Tiền tố ID (A1, NS…) đã phân biệt; course tra trong `planning.md`. Kiểm không có ID trùng | ☐ |
+| Q3 | Sửa luôn tên sai chính tả (`chanel`, `trainning`, `guest_into`)? | `chanel`, `trainning` tự hết khi chuyển. Giữ `guest_into.md` để không sửa thêm | ☐ |
+| Q4 | Media có tiếp tục commit không? | Ignore mp4/mp3 như dự án mẫu, lưu ngoài git. **Phải có bản sao lưu trước** | ☐ |
+| Q5 | Xoá "V1.1 2" và "V1.1 3"? | So sánh nội dung trước, chỉ xoá khi chắc không có sửa đổi riêng | ☐ |
+| Q6 | `test_voice/`, `source/`, `animation/demo/` | Xoá sau khi giữ lại `demo/pydeps` ở chỗ khác | ☐ |
+
+Các giai đoạn dưới viết theo cột đề xuất.
+
+## 4. Các giai đoạn
+
+Mỗi giai đoạn một commit (hoặc vài commit nhỏ). Chưa qua mục "Xong khi" thì chưa làm giai đoạn sau. Không tạo tập mới trong lúc làm giai đoạn 3–5.
+
+### Giai đoạn 0: Chuẩn bị và lấy mốc
+
+- [ ] Chốt Q1–Q6.
+- [ ] Commit hết việc đang dở (lúc lập plan còn khoảng 17 thay đổi chưa commit).
+- [ ] Sao lưu **nguyên thư mục** (gồm file bị ignore) ra ngoài repo.
+- [ ] Tạo nhánh `chore/restructure`. Ba nhánh `feature/a7-review`, `A8-review`, `A8-review-2`: merge hoặc bỏ.
+- [ ] Lưu mốc ra ngoài repo: kết quả test, `python3 working_space/lesson/pair_status.py --all`, ảnh `stills` của 1 podcast và 1 lesson, 1 thumbnail.
+
+Mốc test ngày 2026-12-24 (chạy theo từng thư mục, `python3 -m pytest`): 71 test đều đạt. Chạy gộp một lệnh từ gốc thì lỗi import, đây là lỗi có sẵn.
+
+**Xong khi:** có bản sao lưu mở được, có file mốc.
+
+### Giai đoạn 1: Dọn rác, chưa đổi cấu trúc
+
+- [ ] Bỏ theo dõi `__pycache__`, `*.pyc`. Thêm `.gitignore` ở gốc.
+- [ ] Đồng bộ 3 bản skill (lấy `skills/` làm gốc, xem khác biệt trước khi ghi đè).
+- [ ] Xử lý Q5, Q6 (chuyển `demo/pydeps` và sửa `render_video.py` trước khi xoá `demo/`).
+- [ ] Theo Q4: thêm luật ignore media, `git rm --cached` (file vẫn còn trên máy). Lưu ý: khi merge hoặc checkout ở máy/bản khác, các file này sẽ bị xoá ở đó.
+
+**Xong khi:** test và `pair_status --all` giống mốc.
+
+### Giai đoạn 2: Gom đường dẫn về một chỗ, vẫn cấu trúc cũ
+
+Đây là bước làm cho việc chuyển sau này an toàn.
+
+- [ ] Tạo một module đường dẫn cho Python và một cho JS (ví dụ `paths.py`, `paths.mjs`): nhận ID, trả về spec, script, audio, video, publish, reviews.
+- [ ] Sửa code dùng module đó: `pair_status.py`, `render_dialogue.py`, `render_episode.mjs`, `chalk/render.mjs`, `chalk/thumb.mjs`, `render_thumbnail.mjs`, và các script trong skill (`lesson_row.py`, `mark_reviewed.py`, `find_lesson.py`, `resolve_review.py`, `draft.py`).
+- [ ] Skill phải chạy được từ cả `.claude/skills/` và `.agents/skills/`, nên script tìm module từ gốc project, không dựa vào vị trí của chính nó.
+
+**Xong khi:** test đạt, `pair_status --all` giống mốc, `stills` giống mốc.
+
+### Giai đoạn 3: Viết script chuyển và chạy thử
+
+- [ ] Viết script đọc bảng chuyển ở mục 2, có 3 chế độ: `--dry-run` (in cũ → mới), chạy thật, `--reverse` (đưa về).
+- [ ] File được theo dõi dùng `git mv`; file bị ignore dùng `mv`. Không ghi đè: đích đã tồn tại thì dừng.
+- [ ] Script đổi key trong `stamps.json`, **giữ nguyên hash**. Không `record` lại, vì làm vậy sẽ che mất file đã cũ.
+- [ ] Đổi đường dẫn trong `lesson.json` và import trong `*.mjs`.
+- [ ] Đổi module đường dẫn sang cấu trúc mới.
+- [ ] Chạy thử trên **bản copy** của cả thư mục (không dùng `git worktree`, vì thiếu file bị ignore).
+
+**Xong khi:** `--dry-run` liệt kê đủ mọi file, không file nào "không biết đi đâu"; bản copy qua được mục kiểm ở giai đoạn 6.
+
+### Giai đoạn 4: Chuyển thật
+
+- [ ] Trước tiên: viết luật ignore cho vị trí mới (`.env`, `voices.json`, audio, `out/`, `node_modules`, `.tools`).
+- [ ] Đếm file và dung lượng trước khi chuyển.
+- [ ] Chạy script cho `tools/`, commit. Rồi chạy cho dữ liệu, commit.
+- [ ] Đếm lại. `git status` không được hiện `.env`, `voices.json`, audio.
+- [ ] Commit riêng phần di chuyển, không trộn sửa nội dung, để git nhận ra rename.
+
+### Giai đoạn 5: Sửa đường dẫn trong chữ
+
+- [ ] Skill: sửa trong `skills/<nhóm>/<tên>/` rồi copy sang `.claude/skills/` và `.agents/skills/`.
+- [ ] Fixture trong test của skill, `test_pair_status.py`.
+- [ ] `AGENTS.md`, `skills/readme.md`, các readme trong tools.
+- [ ] Ba file `_bmad-output/specs/*/SPEC.md` (gồm cả link `sources` ở đầu file).
+- [ ] `planning.md` của các course nếu có link file.
+- [ ] **Không sửa** tài liệu lịch sử (tracking, review cũ, `_bmad-output/planning-artifacts`, `.memlog.md`). Ghi một dòng trong `docs/` rằng đường dẫn cũ theo cấu trúc trước ngày chuyển.
+
+**Xong khi:** `git grep -nE 'working_space|lesson_plan|chanel_management'` chỉ còn ra tài liệu lịch sử.
+
+### Giai đoạn 6: Kiểm tra
+
+- [ ] Mọi test đạt (số lượng như mốc).
+- [ ] `pair_status --all` giống mốc từng dòng.
+- [ ] `stills` và thumbnail giống mốc.
+- [ ] Render audio một file lesson bằng Voicebox (miễn phí), align lại, render `clip` ngắn.
+- [ ] Chạy thử các skill trên một ID bằng Sonnet 5.6 medium: đặc tả, viết tập, review, video, thumbnail. Trên nhánh riêng, không giữ kết quả.
+- [ ] Mở một phiên Claude mới để chắc skill nạp đúng.
+
+**Xong khi:** đạt hết, merge vào `main`.
+
+### Giai đoạn 7 (tuỳ chọn, làm riêng): Thu nhỏ repo
+
+Xoá media khỏi lịch sử git (`git filter-repo`) phải viết lại lịch sử và push đè, **không hoàn tác được** nếu không có bản sao `git clone --mirror`. Chỉ làm sau khi giai đoạn 1–6 ổn định vài ngày. Có thể thử `git gc` trước vì repo đang toàn object rời.
+
+## 5. Khi hỏng thì quay lại
+
+1. Chạy script `--reverse` (đưa cả file bị ignore về).
+2. Bỏ nhánh `chore/restructure`, quay về `main`.
+3. Nếu vẫn thiếu file: chép lại từ bản sao lưu ở giai đoạn 0.
+
+## 6. Nhật ký thực hiện
+
+| Ngày | Giai đoạn | Đã làm | Kết quả kiểm tra |
+|---|---|---|---|
+| | | | |

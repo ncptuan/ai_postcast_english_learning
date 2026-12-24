@@ -235,8 +235,7 @@ Kết quả nằm ở `animation/A1-05-lesson/out/`, không theo git.
 | --- | --- |
 | Video dọc (bản chính) | `animation/A1-05-lesson/A1-05-lesson.vertical.mp4` |
 | Video ngang | `animation/A1-05-lesson/A1-05-lesson.mp4` |
-| Phụ đề 76 câu | `A1-05-lesson.en.srt`, `A1-05-lesson.vi.srt` |
-| Bản dịch để sửa | `subs.vi.json` (mỗi câu một cặp Anh, Việt) |
+| Phụ đề 76 câu | `A1-05-lesson.en.srt` |
 
 - Phụ đề tiếng Anh vẽ ngay trong `page/board.js`. Câu nào hơn 60% số từ đang có trên bảng thì ẩn. Bản dọc kết thúc ở y = 1480.
 - Hình và chữ phấn dời lên trên vùng phụ đề, một số hình nhỏ hơn trước.
@@ -270,7 +269,7 @@ Chưa kiểm: xem và nghe trọn video, xem trên điện thoại, người h�
 
 ### 4.5. Narron duyệt (2026-12-23)
 
-- Narron thấy ổn, không yêu cầu sửa video, phụ đề hay bản dịch.
+- Narron thấy ổn, không yêu cầu sửa video hay phụ đề.
 - Chưa có người học A1 xem thử và làm ba câu hỏi (plan khuyên, không bắt buộc).
 
 ## Bước 5. Thumbnail và mô tả (2026-12-23) — đã duyệt, chờ đăng
@@ -558,8 +557,7 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Bước 3 | Narron muốn có tiếng phấn ngay từ đoạn thử. Đoạn thử đầu tiên nên có cả tiếng phấn | `narron-video` |
 | Bước 4 | Chừa vùng phụ đề ngay khi đặt bố cục ở bước 3, để khỏi phải dời hình về sau | `narron-video` |
 | Bước 4 | Kiểm phụ đề đè chữ bằng máy. Phấn chồng phấn vẫn phải xem ảnh cả bài | `narron-video` |
-| Bước 4 | Mỗi ID cần thêm `subs.vi.json`; lệnh `srt` báo lỗi nếu lệch câu | `narron-video` |
-| Bước 4 | Narron duyệt ngay lượt đầu: phụ đề tiếng Anh chỉ ở câu bảng không viết, tiếng Việt để trong `.srt` riêng. Giữ cách này cho các ID sau | `narron-video` |
+| Bước 4 | Narron duyệt ngay lượt đầu: phụ đề tiếng Anh chỉ ở câu bảng không viết. Chỉ dùng phụ đề tiếng Anh cho mọi ID | `narron-video` |
 | Bước 5 | Lesson cần thư mục, kiểu ảnh và stamp tiêu đề riêng. Đưa vào `references/lesson.md` của skill | `narron-thumbnail` |
 | Bước 5 | Narron duyệt: ảnh bảng phấn có nhãn LESSON, tiêu đề kết bằng `Narron English Lesson`, không ghi A1. Giữ cho các ID sau | `narron-thumbnail` |
 | Bước 6 | Mọi skill hỏi trạng thái bằng `pair_status.py` và `record` sau mỗi khâu | Cả bốn skill |
@@ -578,3 +576,12 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Mẫu A1-02 | Đáp án dài hơn ba chữ hoa thì dính chữ bên cạnh. Dùng `____` thay `___` | `narron-video` |
 | Mẫu A1-02 | Sửa một chữ thành chữ dài hơn thì lau cả câu rồi viết lại, không dùng `over` | `narron-video` |
 | Mẫu A1-02 | Lau bảng ngay trước câu có chữ mới, không lau ở đầu lượt, nếu câu đầu của lượt không có gì để viết | `narron-video` |
+
+## 2026-12-24: video mẫu A1-02
+
+- Đã xuất `animation/A1-02-lesson/A1-02-lesson.vertical.mp4` và `A1-02-lesson.mp4`, dài 252,9 giây, khớp audio. Phụ đề `A1-02-lesson.en.srt`, 87 câu.
+- Kiểm: không viết sớm, phụ đề không đè chữ, ảnh tĩnh hai khung không thấy chữ hay hình chồng nhau.
+- Còn hai chữ viết trễ hơn mức 0,35 giây: "football." (câu 15) 0,40 và "Saturdays?" (câu 19) 0,47. Cả hai là chữ cuối câu, chưa sửa.
+- Narron chưa nghe audio và chưa duyệt video. Chưa ghi `lesson audio` trong `stamps.json`.
+- Narron chốt: lesson chỉ có phụ đề tiếng Anh. Đã xoá `.vi.srt` và `subs.vi.json` của A1-05, NS-02; sửa lệnh `srt`, skill `narron-video`, spec, plan, thiết kế và phiếu đăng A1-05.
+- Chưa dựng các video lesson còn lại: chờ Narron duyệt mẫu này.

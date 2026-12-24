@@ -2,7 +2,7 @@
 
 Bộ này của video **lesson**. Bộ của podcast ở `../A1-05/`.
 
-File: `animation/A1-05-lesson/A1-05-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `A1-05-lesson.vi.srt` (tiếng Việt) và `A1-05-lesson.en.srt` (tiếng Anh, đủ cả bài).
+File: `animation/A1-05-lesson/A1-05-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `A1-05-lesson.en.srt` (tiếng Anh, đủ cả bài).
 
 ## Tiêu đề
 

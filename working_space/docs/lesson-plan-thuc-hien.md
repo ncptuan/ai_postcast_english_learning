@@ -67,7 +67,7 @@ Gọi flow với một ID, flow tự xem podcast và lesson bên nào còn thi�
 - [x] Render từng đoạn cho cả hai khung, rồi ghép.
 - [x] Thêm tiếng phấn nhỏ dưới giọng.
 - [x] Ẩn phụ đề ở những câu bảng đang viết. Phụ đề bản dọc kết thúc ở y = 1480.
-- [x] Xuất phụ đề `.srt` tiếng Anh và bản dịch tiếng Việt.
+- [x] Xuất phụ đề `.srt` tiếng Anh.
 - [x] Kiểm tra: thời lượng khớp audio, nét cuối vẽ xong, hai bản cùng nội dung.
 - [x] Ghi lại thời gian render, để ước tính cho các ID sau.
 
@@ -151,7 +151,7 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | 2026-12-23 | Narron hài lòng với đoạn thử, muốn bảng sáng hơn. Làm 3 màu mới để chọn |
 | 2026-12-23 | Narron chọn bảng xanh lá. Xuất lại đoạn thử và ảnh tĩnh hai khung. Bước 3 xong. Tiếp theo là bước 4 |
 | 2026-12-23 | Làm sớm tiếng phấn của bước 4 cho đoạn thử (`chalk/sfx.mjs`). Chờ Narron nghe |
-| 2026-12-23 | Narron duyệt tiếng phấn. Bước 4: xuất hai video đầy đủ 3:20, phụ đề đốt vào hình, `.srt` tiếng Anh và tiếng Việt. Chờ Narron xem |
+| 2026-12-23 | Narron duyệt tiếng phấn. Bước 4: xuất hai video đầy đủ 3:20, phụ đề đốt vào hình, `.srt` tiếng Anh. Chờ Narron xem |
 | 2026-12-23 | Narron duyệt cả hai video. Bước 4 xong. Tiếp theo là bước 5 |
 | 2026-12-23 | Bước 5: thumbnail bảng phấn, tiêu đề, mô tả, caption, bài Facebook cho lesson A1-05. Chờ Narron duyệt và đăng |
 | 2026-12-23 | Narron duyệt thumbnail và phần chữ của bước 5. Còn đăng video và gửi link |
@@ -164,3 +164,4 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | 2026-12-23 | Gộp bước 8 và 9 thành một lần chạy. Review giữa chừng: 19 kịch bản đã viết, 18 có audio, 1 video (đã cũ). 7 bài hoặc nhóm lượt cần sửa trước khi dựng tiếp (tracking mục 8.1) |
 | 2026-12-24 | Review sau khi chạy xong: 19 kịch bản, 18 audio, 1 video. Các lượt nêu ở 8.1 chưa sửa, 6 lượt audio nghi đọc sai (tracking mục 8.2). Bước 8 và 9 chưa xong |
 | 2026-12-24 | Narron hoãn NS-05 và NS-06. Sửa lời 10 bài, thu lại 15 lượt, lấy lại mốc từ. Dựng ảnh và đoạn thử A1-02 (tracking mục 8.3). Chờ Narron duyệt audio và bảng A1-02 |
+| 2026-12-24 | Xuất video mẫu lesson A1-02 (hai khung, `.srt` tiếng Anh). Chốt lại: lesson chỉ có phụ đề tiếng Anh. Chờ Narron xem mẫu trước khi dựng các bài còn lại |

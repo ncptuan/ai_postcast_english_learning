@@ -1,4 +1,9 @@
 {
+  "lesson.video": {
+    "animation/A1-02-lesson/board.json": "5e54dbf549174dbe89fc469d2465deeee46203316de1ed571885a99197051e83",
+    "animation/A1-02-lesson/words.json": "8196556ee95a020d4709ae7e5d062323be9346510ad51ec6f8de0727a3c517a0",
+    "dialogue/out/A1-02-lesson.mp3": "3b1e4ad05c10fe48eda1e55b6c096d865914ab5a4aed356e3579dfdc5c7b99bf"
+  },
   "lesson.write": {
     "lesson_plan/beginning_to_c2/A1-02.md": "4c44a86bb7cc6f61e47dffa266f3574094840fdfd4cd878688866538409a9587"
   }
