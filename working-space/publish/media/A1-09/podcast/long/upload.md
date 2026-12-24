@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Past simple in English | Ewa tells Basia which film, American accent | Narron English Podcast
+A1-09 | Podcast | Past simple in English | Ewa tells Basia which film, American accent
 ```
 
 Tiêu đề chỉ bài quá khứ đơn của động từ thường, chuyện Ewa nói với Basia các bé đã xem phim nào, và giọng Mỹ của bản thu.
@@ -44,7 +44,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Quá khứ đơn bằng tiếng Anh | Ewa nói với Basia phim nào, giọng Mỹ | Narron English Podcast
+A1-09 | Podcast | Quá khứ đơn bằng tiếng Anh | Ewa nói với Basia phim nào, giọng Mỹ
 ```
 
 ### Mô tả

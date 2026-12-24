@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Ren has forty-five seconds | Shadowing and fluency, Japanese accent | Narron English Podcast
+NS-06 | Podcast | Ren has forty-five seconds | Shadowing and fluency, Japanese accent
 ```
 
 Tiêu đề chỉ tập NS-06: chuyện Ren có 45 giây, giọng Nhật.
@@ -40,7 +40,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Ren có bốn mươi lăm giây | Shadowing và độ trôi chảy, giọng Nhật | Narron English Podcast
+NS-06 | Podcast | Ren có bốn mươi lăm giây | Shadowing và độ trôi chảy, giọng Nhật
 ```
 
 ### Mô tả

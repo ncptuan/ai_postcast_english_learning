@@ -9,7 +9,7 @@ File: `publish/media/A1-11/lesson/long/A1-11-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Like, love, hate + ing: how to say it | Verbs with -ing in English | Narron English Lesson
+A1-11 | Lesson | Like, love, hate + ing: how to say it | Verbs with -ing in English
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Like, love, hate + -ing: nói thế nào | Động từ thêm -ing trong tiếng Anh | Narron English Lesson
+A1-11 | Lesson | Like, love, hate + -ing: nói thế nào | Động từ thêm -ing trong tiếng Anh
 ```
 
 ### Mô tả

@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Repeat a short piece | Dad's hat waits for the call, American accent | Narron English Podcast
+NS-04 | Podcast | Repeat a short piece | Dad's hat waits for the call, American accent
 ```
 
 Tiêu đề chỉ bài lặp một khúc ngắn, chuyện mũ của bố đợi cuộc gọi, và giọng Mỹ của bản thu.
@@ -54,7 +54,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Lặp một khúc ngắn | Mũ của bố đợi cuộc gọi, giọng Mỹ | Narron English Podcast
+NS-04 | Podcast | Lặp một khúc ngắn | Mũ của bố đợi cuộc gọi, giọng Mỹ
 ```
 
 ### Mô tả

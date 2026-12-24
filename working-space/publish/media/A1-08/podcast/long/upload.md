@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Was and were in English | Elif tells Selin where she was, American accent | Narron English Podcast
+A1-08 | Podcast | Was and were in English | Elif tells Selin where she was, American accent
 ```
 
 Tiêu đề chỉ bài nói was và were, chuyện Elif nói với Selin cô đã ở đâu, và giọng Mỹ của bản thu.
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Was và were bằng tiếng Anh | Elif nói với Selin cô đã ở đâu, giọng Mỹ | Narron English Podcast
+A1-08 | Podcast | Was và were bằng tiếng Anh | Elif nói với Selin cô đã ở đâu, giọng Mỹ
 ```
 
 ### Mô tả

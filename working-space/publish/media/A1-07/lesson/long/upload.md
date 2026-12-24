@@ -9,7 +9,7 @@ File: `publish/media/A1-07/lesson/long/A1-07-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Can, can't, could, couldn't | Ability and asking, English lesson | Narron English Lesson
+A1-07 | Lesson | Can, can't, could, couldn't | Ability and asking, English lesson
 ```
 
 ## Mô tả
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Can, can't, could, couldn't | Khả năng và xin phép, bài học tiếng Anh | Narron English Lesson
+A1-07 | Lesson | Can, can't, could, couldn't | Khả năng và xin phép, bài học tiếng Anh
 ```
 
 ### Mô tả

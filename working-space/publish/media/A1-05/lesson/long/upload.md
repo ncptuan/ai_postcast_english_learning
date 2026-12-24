@@ -9,10 +9,10 @@ File: `publish/media/A1-05/lesson/long/A1-05-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-In, on, at: which one do you say? | Prepositions of place, English lesson | Narron English Lesson
+A1-05 | Lesson | In, on, at: which one do you say? | Prepositions of place, English lesson
 ```
 
-Tiêu đề mở bằng in, on, at và kết bằng `Narron English Lesson`, để khác podcast.
+Tiền tố `A1-05 | Lesson` cho biết tập và loại video; sau đó là in, on, at.
 
 ## Mô tả
 
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-In, on, at: bạn nói từ nào? | Giới từ chỉ nơi chốn, bài học tiếng Anh | Narron English Lesson
+A1-05 | Lesson | In, on, at: bạn nói từ nào? | Giới từ chỉ nơi chốn, bài học tiếng Anh
 ```
 
 ### Mô tả

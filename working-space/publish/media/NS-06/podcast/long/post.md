@@ -5,7 +5,7 @@
 Dán vào ô Tạo bài viết. Chưa có `publish/media/NS-06/podcast/long/link.md` nên khối dán chưa có URL.
 
 ```text
-Ren has forty-five seconds.
+NS-06 | Podcast | Ren has forty-five seconds.
 Ren is from Japan and speaks with a Japanese accent. He has a speaking test with forty-five seconds to answer.
 
 #Narron #Shadowing

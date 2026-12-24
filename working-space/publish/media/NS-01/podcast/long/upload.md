@@ -5,10 +5,10 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Understand, then say it in English | Wrong Sunday lamb, Lebanese accent | Narron English Podcast
+NS-01 | Podcast | Understand, then say it in English | Wrong Sunday lamb, Lebanese accent
 ```
 
-Vế đầu là câu người học gõ: hiểu rồi mới nói bằng tiếng Anh. Việc tập dạy là hiểu nội dung rồi mới nhại. Vế giữa là chuyện món cừu Chủ nhật mua nhầm, và giọng tiếng Anh Liban của Leila. Vế cuối là dấu ấn của kênh.
+Vế đầu là câu người học gõ: hiểu rồi mới nói bằng tiếng Anh. Việc tập dạy là hiểu nội dung rồi mới nhại. Vế giữa là chuyện món cừu Chủ nhật mua nhầm, và giọng tiếng Anh Liban của Leila.
 
 ## Mô tả
 
@@ -38,7 +38,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Hiểu rồi mới nói bằng tiếng Anh | Mua nhầm cừu Chủ nhật, giọng Liban | Narron English Podcast
+NS-01 | Podcast | Hiểu rồi mới nói bằng tiếng Anh | Mua nhầm cừu Chủ nhật, giọng Liban
 ```
 
 ### Mô tả

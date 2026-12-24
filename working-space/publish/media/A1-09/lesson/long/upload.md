@@ -9,7 +9,7 @@ File: `publish/media/A1-09/lesson/long/A1-09-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Go, went, didn't go | Past simple, English lesson | Narron English Lesson
+A1-09 | Lesson | Go, went, didn't go | Past simple, English lesson
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Go, went, didn't go | Quá khứ đơn, bài học tiếng Anh | Narron English Lesson
+A1-09 | Lesson | Go, went, didn't go | Quá khứ đơn, bài học tiếng Anh
 ```
 
 ### Mô tả

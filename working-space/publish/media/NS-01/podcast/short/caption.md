@@ -5,7 +5,7 @@
 Dán vào ô caption của TikTok. Một ô, tiếng Anh. Không có ô dịch.
 
 ```text
-Understand, then say it in English.
+NS-01 | Podcast | Understand, then say it in English.
 Leila is from Lebanon, and she speaks English with a Lebanese accent. She bought the small piece of Sunday lamb, then learned the shoulder before she said it.
 
 #Narron #SayItNext

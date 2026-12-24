@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-In, on, and at in English | The stop after the hotel, American accent | Narron English Podcast
+A1-05 | Podcast | In, on, and at in English | The stop after the hotel, American accent
 ```
 
 Tiêu đề chỉ bài nói in, on, at cho chỗ chốn, chuyện trạm sau khách sạn, và giọng Mỹ của bản thu.
@@ -46,7 +46,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-In, on, và at bằng tiếng Anh | Trạm sau khách sạn, giọng Mỹ | Narron English Podcast
+A1-05 | Podcast | In, on, và at bằng tiếng Anh | Trạm sau khách sạn, giọng Mỹ
 ```
 
 ### Mô tả

@@ -9,7 +9,7 @@ File: `publish/media/A1-04/lesson/long/A1-04-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-There is or there are? | There isn't, Is there, Lotte's: English lesson | Narron English Lesson
+A1-04 | Lesson | There is or there are? | There isn't, Is there, Lotte's: English lesson
 ```
 
 ## Mô tả
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-There is hay there are? | There isn't, Is there, Lotte's: bài học tiếng Anh | Narron English Lesson
+A1-04 | Lesson | There is hay there are? | There isn't, Is there, Lotte's: bài học tiếng Anh
 ```
 
 ### Mô tả

@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-There is and there are in English | Dad takes the red bag, American accent | Narron English Podcast
+A1-04 | Podcast | There is and there are in English | Dad takes the red bag, American accent
 ```
 
 Tiêu đề chỉ bài nói there is và there are, chuyện bố lấy túi đỏ, và giọng Mỹ của bản thu.
@@ -54,7 +54,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-There is và there are bằng tiếng Anh | Bố lấy túi đỏ, giọng Mỹ | Narron English Podcast
+A1-04 | Podcast | There is và there are bằng tiếng Anh | Bố lấy túi đỏ, giọng Mỹ
 ```
 
 ### Mô tả

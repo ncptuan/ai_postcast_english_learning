@@ -9,7 +9,7 @@ File: `publish/media/A2-02/lesson/long/A2-02-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Will or going to: which one do you say? | Future forms in English | Narron English Lesson
+A2-02 | Lesson | Will or going to: which one do you say? | Future forms in English
 ```
 
 ## Mô tả
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Will hay going to: bạn nói cái nào? | Thì tương lai trong tiếng Anh | Narron English Lesson
+A2-02 | Lesson | Will hay going to: bạn nói cái nào? | Thì tương lai trong tiếng Anh
 ```
 
 ### Mô tả

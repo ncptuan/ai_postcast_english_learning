@@ -9,7 +9,7 @@ File: `publish/media/NS-04/lesson/long/NS-04-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-English repetition practice: one short piece | Three ways people repeat | Narron English Lesson
+NS-04 | Lesson | English repetition practice: one short piece | Three ways people repeat
 ```
 
 ## Mô tả
@@ -48,7 +48,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Luyện lặp tiếng Anh: một khúc ngắn | Ba cách người ta lặp lại | Narron English Lesson
+NS-04 | Lesson | Luyện lặp tiếng Anh: một khúc ngắn | Ba cách người ta lặp lại
 ```
 
 ### Mô tả

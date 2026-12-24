@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Hugo only said London | Going to in English, American accent | Narron English Podcast
+A1-10 | Podcast | Hugo only said London | Going to in English, American accent
 ```
 
 Tiêu đề chỉ tập A1-10: chuyện Hugo chỉ nói London, giọng Mỹ của bản thu.
@@ -40,7 +40,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Hugo chỉ nói London | Going to trong tiếng Anh, giọng Mỹ | Narron English Podcast
+A1-10 | Podcast | Hugo chỉ nói London | Going to trong tiếng Anh, giọng Mỹ
 ```
 
 ### Mô tả

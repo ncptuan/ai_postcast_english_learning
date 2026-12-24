@@ -5,7 +5,7 @@
 Dán vào ô caption của TikTok. Một ô, tiếng Anh. Không có ô dịch.
 
 ```text
-Repeat after the speaker stops.
+NS-03 | Podcast | Repeat after the speaker stops.
 Callum is from Australia, and he speaks English with an Australian accent. He waits for Helen's clip to finish, and Biscuit sits by the bowl.
 
 #Narron #AfterTheSpeaker

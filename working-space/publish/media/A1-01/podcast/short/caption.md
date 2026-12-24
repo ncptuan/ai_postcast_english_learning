@@ -5,7 +5,7 @@
 Dán vào ô caption của TikTok. Một ô, tiếng Anh. Không có ô dịch.
 
 ```text
-Introduce yourself in English.
+A1-01 | Podcast | Introduce yourself in English.
 Emilia is from France, and she speaks English with a French accent. She left Lyon, and the country box on her paper still said Lyon.
 
 #Narron #OneClearLine

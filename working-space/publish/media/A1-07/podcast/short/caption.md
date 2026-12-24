@@ -5,7 +5,7 @@
 Dán vào ô caption của TikTok. Một ô, tiếng Anh. Không có ô dịch.
 
 ```text
-Can, can't, could, and couldn't.
+A1-07 | Podcast | Can, can't, could, and couldn't.
 Dalia is from Morocco, and in this recording she speaks English with an American accent. Karim stays in the pool.
 
 #Narron #StaysInThePool

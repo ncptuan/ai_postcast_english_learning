@@ -9,7 +9,7 @@ File: `publish/media/NS-03/lesson/long/NS-03-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-English repeating practice: after the speaker stops | Only your voice | Narron English Lesson
+NS-03 | Lesson | English repeating practice: after the speaker stops | Only your voice
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Luyện nhắc lại tiếng Anh: sau khi người nói dừng | Chỉ giọng của bạn | Narron English Lesson
+NS-03 | Lesson | Luyện nhắc lại tiếng Anh: sau khi người nói dừng | Chỉ giọng của bạn
 ```
 
 ### Mô tả

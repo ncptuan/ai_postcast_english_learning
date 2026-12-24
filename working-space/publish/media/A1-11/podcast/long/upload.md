@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Late again, she only said sorry | Like and hate with -ing, Indian accent | Narron English Podcast
+A1-11 | Podcast | Late again, she only said sorry | Like and hate with -ing, Indian accent
 ```
 
 Tiêu đề chỉ tập A1-11: chuyện Priya lại trễ, giọng Ấn.
@@ -40,7 +40,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Lại trễ, và cô chỉ xin lỗi | Like, hate với -ing, giọng Ấn | Narron English Podcast
+A1-11 | Podcast | Lại trễ, và cô chỉ xin lỗi | Like, hate với -ing, giọng Ấn
 ```
 
 ### Mô tả

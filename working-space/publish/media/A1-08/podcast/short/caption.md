@@ -5,7 +5,7 @@
 Dán vào ô caption của TikTok. Một ô, tiếng Anh. Không có ô dịch.
 
 ```text
-Was and were in English.
+A1-08 | Podcast | Was and were in English.
 Elif is from Turkey, and in this recording she speaks English with an American accent. Elif tells Selin where she was.
 
 #Narron #WhereSheWas

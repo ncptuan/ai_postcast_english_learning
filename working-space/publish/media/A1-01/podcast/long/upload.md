@@ -5,10 +5,10 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Introduce yourself in English | Country box says Lyon, French accent | Narron English Podcast
+A1-01 | Podcast | Introduce yourself in English | Country box says Lyon, French accent
 ```
 
-Vế đầu là câu người học gõ: giới thiệu bản thân bằng tiếng Anh. Việc tập dạy là nói mình là ai và mình từ đâu, to be kể cả câu hỏi và phủ định. Vế giữa là chuyện Emilia ghi Lyon vào ô country, và giọng tiếng Anh Pháp của cô. Vế cuối là dấu ấn của kênh.
+Vế đầu là câu người học gõ: giới thiệu bản thân bằng tiếng Anh. Việc tập dạy là nói mình là ai và mình từ đâu, to be kể cả câu hỏi và phủ định. Vế giữa là chuyện Emilia ghi Lyon vào ô country, và giọng tiếng Anh Pháp của cô.
 
 ## Mô tả
 
@@ -42,7 +42,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Giới thiệu bản thân bằng tiếng Anh | Ô country ghi Lyon, giọng Pháp | Narron English Podcast
+A1-01 | Podcast | Giới thiệu bản thân bằng tiếng Anh | Ô country ghi Lyon, giọng Pháp
 ```
 
 ### Mô tả

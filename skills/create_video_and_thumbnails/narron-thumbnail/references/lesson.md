@@ -18,10 +18,10 @@ From `working-space` (first time: `npm install` in `tools/render/chalk`): `node 
 
 ## 2. Text
 
-The title is the Lesson row of `## Tiêu đề` in `episodes/scenario/{ID}/pair.md` (without the table's `\`). Three parts, 100 characters or fewer, no level, no episode number.
+The title is `{ID} | Lesson | ` followed by the first two parts of the Lesson row of `## Tiêu đề` in `episodes/scenario/{ID}/pair.md` (without the table's `\`); the row's `Narron English Lesson` stamp is left out. 100 characters or fewer with the prefix, in English and in Vietnamese. The description still opens with the grammar words, without the prefix.
 
 - `publish/media/{ID}/lesson/long/upload.md`: English title, English description, Vietnamese title, Vietnamese description, each in its own paste block. Shape as `publish/media/A1-05/lesson/long/upload.md`. The description opens with the title's first part, says what the viewer learns, and sends them to the podcast without saying the listening answer.
-- `publish/media/{ID}/lesson/short/caption.md` and `publish/media/{ID}/lesson/long/post.md`: first line is the title's first part.
+- `publish/media/{ID}/lesson/short/caption.md` and `publish/media/{ID}/lesson/long/post.md`: first line is `{ID} | Lesson | ` and the title's grammar words.
 - URLs are copied from `channel_planning/channel/social_link.md` and the `link.md` files. No link file, no URL line.
 
 Then `python3 working-space/tools/status/pair_status.py record {ID} lesson publish` (from `{project-root}`).

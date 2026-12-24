@@ -9,7 +9,7 @@ File: `publish/media/A2-01/lesson/long/A2-01-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Present continuous for plans: I'm meeting | English for the future | Narron English Lesson
+A2-01 | Lesson | Present continuous for plans: I'm meeting | English for the future
 ```
 
 ## Mô tả
@@ -47,7 +47,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-Hiện tại tiếp diễn cho kế hoạch: I'm meeting | Nói về tương lai | Narron English Lesson
+A2-01 | Lesson | Hiện tại tiếp diễn cho kế hoạch: I'm meeting | Nói về tương lai
 ```
 
 ### Mô tả

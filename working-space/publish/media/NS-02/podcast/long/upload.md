@@ -5,7 +5,7 @@
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-Speak along with the audio | Priya's elephant thank-you, Indian accent | Narron English Podcast
+NS-02 | Podcast | Speak along with the audio | Priya's elephant thank-you, Indian accent
 ```
 
 Tiêu đề chỉ bài nói cùng lúc với audio, chuyện lời cảm ơn về con voi của Priya, và giọng Ấn của Priya.
@@ -44,7 +44,7 @@ Dán vào phần dịch của YouTube. Ô Title và Description giữ bản ti�
 ### Tiêu đề
 
 ```text
-Nói cùng lúc với audio | Lời cảm ơn con voi của Priya, giọng Ấn | Narron English Podcast
+NS-02 | Podcast | Nói cùng lúc với audio | Lời cảm ơn con voi của Priya, giọng Ấn
 ```
 
 ### Mô tả
