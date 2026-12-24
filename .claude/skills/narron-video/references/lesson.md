@@ -51,9 +51,9 @@ Model: `animation/A1-05-lesson/board.json`. It is `{"id": "{ID}", "ops": [...]}`
 ## 4. Full videos and subtitles
 
 1. `node animation/chalk/render.mjs animation/{ID}-lesson full vertical`, then `full landscape`; when only one is missing, only that one. About two minutes each.
-2. Write `animation/{ID}-lesson/subs.vi.json`: a list of `[English, Vietnamese]`, one per sentence. Run `... render.mjs animation/{ID}-lesson srt`; it writes the English srt first and stops with the first sentence that does not match, so build the list from that file.
+2. Run `node animation/chalk/render.mjs animation/{ID}-lesson srt`. It writes the English srt. Lesson subtitles are English only: no translated file.
 3. Check: video length equals audio length, the last stroke ends before the audio does, both formats printed no overlaps.
 4. `python3 working_space/lesson/pair_status.py record {ID} lesson video` (from `{project-root}`).
-5. Tell Narron both mp4 paths and both srt paths, and that watching with sound on a phone is still Narron's check.
+5. Tell Narron both mp4 paths and the srt path, and that watching with sound on a phone is still Narron's check.
 
 The chalk sound is mixed under the voice by the renderer. Leave its level unless Narron asks (`CHALK_DB`, default -36).

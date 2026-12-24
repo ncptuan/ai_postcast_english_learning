@@ -91,23 +91,16 @@ if (mode === 'stills') {
     console.log(file);
   }
 } else if (mode === 'srt') {
-  // every sentence, also the ones the video leaves to the chalk; Vietnamese comes from subs.vi.json, one entry per cue
+  // every sentence, also the ones the video leaves to the chalk; English only
   const cues = await page.evaluate(() => window.CUES);
   const sentences = [];
   for (const c of cues) {
     const last = sentences.at(-1);
     if (last && last.line === c.line && !/[.?!]$/.test(last.text)) { last.text += ' ' + c.text; last.end = c.end; } else sentences.push({ ...c });
   }
-  const write = (lang, texts) => {
-    const file = path.join(dir, `${id}.${lang}.srt`);
-    writeFileSync(file, sentences.map((c, i) => `${i + 1}\n${stamp(c.t0)} --> ${stamp(c.end)}\n${texts[i]}\n`).join('\n'));
-    console.log(file, sentences.length, 'cues');
-  };
-  write('en', sentences.map(c => c.text));
-  const vi = JSON.parse(readFileSync(path.join(dir, 'subs.vi.json')));
-  const wrong = sentences.filter((c, i) => vi[i]?.[0] !== c.text);
-  if (vi.length !== sentences.length || wrong.length) throw new Error(`subs.vi.json does not match: ${vi.length}/${sentences.length}, first ${wrong[0]?.text}`);
-  write('vi', vi.map(v => v[1]));
+  const file = path.join(dir, `${id}.en.srt`);
+  writeFileSync(file, sentences.map((c, i) => `${i + 1}\n${stamp(c.t0)} --> ${stamp(c.end)}\n${c.text}\n`).join('\n'));
+  console.log(file, sentences.length, 'cues');
 } else if (mode === 'clip') {
   const [t0, t1] = rest.map(Number), file = path.join(out, `${id}.${format}.clip.mp4`), silent = path.join(out, 'silent.mp4');
   await chalkSound();

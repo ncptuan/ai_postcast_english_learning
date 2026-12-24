@@ -14,7 +14,7 @@ Cập nhật: 2026-12-23. Trạng thái: **đã chốt thiết kế.** Tiến đ
 
 | Việc | Chốt |
 |---|---|
-| Ngôn ngữ lesson | Tiếng Anh dễ, có phụ đề dịch |
+| Ngôn ngữ lesson | Tiếng Anh dễ, chỉ phụ đề tiếng Anh |
 | Dạng đăng | Hai video riêng, dẫn link qua lại |
 | Nơi để kịch bản lesson | `working_space/lesson/` |
 | Câu kết podcast | Tập mới nói "today's episode" thay cho "today's lesson". Tập đã thu giữ nguyên |
@@ -287,7 +287,7 @@ Quy tắc để giữ được nhịp này:
 ```text
 {ID}-lesson.txt -> audio -> thời điểm từng từ -> kế hoạch hình -> ảnh tĩnh để duyệt
                                               -> render từng đoạn, hai khung -> trộn tiếng -> hai file mp4
-                -> phụ đề .srt tiếng Anh -> bản dịch tiếng Việt
+                -> phụ đề .srt tiếng Anh
 ```
 
 Những phần phải làm:
