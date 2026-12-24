@@ -43,7 +43,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
 | 13 | Step three. Come back to it. The writer also says to repeat the same material for several days. | Lau hết. Viết **several days** |
-| 14 | The writer says the same text for three days in a row is better than once a day. | Vẽ ba ô, cùng một tờ giấy trong mỗi ô |
+| 14 | The writer says to use the same text for three days in a row. | Vẽ ba ô, cùng một tờ giấy trong mỗi ô |
 | 15 | Be careful. Ten times, five times, thirty seconds. These numbers do not make one rule. | Lau hết. Viết `10 times`, `5 times`, `30 seconds` cách xa nhau |
 | 16 | Do not add them together. You do not need all of them. Start with one short piece. | Gạch chéo dấu cộng. Khoanh `short piece` |
 

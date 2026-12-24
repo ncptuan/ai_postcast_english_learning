@@ -59,7 +59,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 22 | Your turn. Now you know the meaning. Listen, then say it like me. | Viết `Your turn`. Câu mẫu vẫn trên bảng |
+| 22 | Your turn. Now you know the meaning. Here, you say it after me. Listen, then say it like me. | Viết `Your turn`. Câu mẫu vẫn trên bảng |
 | 23 | Can we meet at the station after work? | Chạm dấu phấn dưới từng từ theo lời. **Lặng 4 giây sau câu này** |
 | 24 | Good. One more time. Copy the sound, and keep the same speed. | Viết `same speed` |
 | 25 | Can we meet at the station after work? | Chạm dấu phấn dưới từng từ theo lời. **Lặng 4 giây sau câu này** |

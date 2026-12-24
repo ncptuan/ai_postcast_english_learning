@@ -15,7 +15,7 @@ Narron: [steady] To ask about one thing, move is to the front. Is there a superm
 Narron: [steady] One more thing. Whose is it? Put apostrophe s after a person's name. Lotte, Lotte's.
 Narron: [steady] Look at the bag. The red one is Lotte's. That means the red bag is her bag.
 Narron: [steady] We also have small words before a thing. My seat. Your pen. Her coat.
-Narron: [steady] So in the word there's, it means there is. In Lotte's bag, it shows that the bag belongs to Lotte.
+Narron: [steady] The word there's means there is. But in Lotte's bag, apostrophe s shows that the bag belongs to Lotte.
 Narron: [warmly] Now it's your turn. Three small questions. Say your answer out loud.
 Narron: [steady] Number one. Blank, two chairs in the room.
 [pause 3]

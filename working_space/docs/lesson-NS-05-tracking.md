@@ -65,3 +65,5 @@ Còn mở: khung không khớp CAP-4 (không có cách luyện); ba từ compreh
 | Từ | Bài học | Đưa vào |
 | --- | --- | --- |
 | NS-05 | Câu hỏi nghe phải chỉ có một đáp án trong podcast | `narron-episode` |
+
+**Narron quyết định (2026-12-24): tạm hoãn lesson này.**

@@ -45,7 +45,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 12 | With a short word like tall or small, add e s t, and put the before it. The tallest. The smallest. | Viết `the tall` + **est**, `the small` + **est** |
 | 13 | So we can say, Tom is the smallest in the class. | Viết `Tom is the smallest in the class.` |
 | 14 | Good is different. Good, better, the best. We don't say, gooder or goodest. | Lau hết. Viết `good → better → the best`. Viết `gooder`, `goodest`, gạch chéo nhẹ rồi lau |
-| 15 | Better compares two sides. I am better at writing. The best is for the whole group. Anna is the best in the class. | Viết `I am better at writing.`, **better** phấn màu, rồi `Anna is the best in the class.` |
+| 15 | Better compares two sides. He is a better player than Ronaldo. The best is for the whole group. Anna is the best in the class. | Viết `He is a better player than Ronaldo.`, **better** phấn màu, rồi `Anna is the best in the class.` |
 
 ### 5. Điểm ba: very
 

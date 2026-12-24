@@ -5,17 +5,15 @@ Narron: [steady] There are three steps. Let the speaker finish. Try to mimic. Us
 Narron: [steady] Step one. Repeat after the speaker stops.
 Narron: [steady] So play one line, and listen to all of it. Do not start yet.
 Narron: [steady] When the line is over, the speaker has stopped. Now it is your turn.
-Narron: [steady] You do not have to race. The speaker is finished, so you can take your turn.
+Narron: [steady] You do not have to race. The speaker is finished, so you can take your turn. First you listen. Then you speak.
 Narron: [steady] Step two. Try to mimic the way the line was said.
 Narron: [steady] Remember the words you just heard. Then try to say them the same way.
 Narron: [steady] Step three. Then it is only your voice.
 Narron: [steady] No audio under you. No second voice. You can hear yourself.
 Narron: [clear] Be careful. If the audio is still going, this is not the step we practice today.
 Narron: [steady] You may also hear about a delay. A delay is how far you are behind the speaker.
-Narron: [steady] One person on the forum says shadowing is repeating with a delay of one second.
-Narron: [steady] Another person thinks shadowing with a one second delay makes no sense. The audio may be on a different word.
-Narron: [steady] One writer chases the audio, about zero point five seconds behind. The audio is still playing there.
-Narron: [steady] These are their own words, not a rule. Today we do not count. We wait for the speaker to stop.
+Narron: [steady] People do not agree about it. One person says one second. Another person thinks that makes no sense.
+Narron: [steady] Today we do not count. We wait for the speaker to stop.
 Narron: [warmly] Now listen to me. Do not speak yet. Listen until I stop.
 Narron: [steady] Can you close the door, please?
 Narron: [steady] Did you hear how my voice moved? Try to mimic that.
@@ -23,6 +21,9 @@ Narron: [warmly] Your turn. Listen, wait until I stop, and then repeat.
 Narron: [steady] Can you close the door, please?
 [pause 4]
 Narron: [warmly] Good. Did you wait for the end? Try one more time, with only your voice.
+Narron: [steady] Can you close the door, please?
+[pause 4]
+Narron: [steady] One last time. Listen to the end, wait for me to stop, and then repeat.
 Narron: [steady] Can you close the door, please?
 [pause 4]
 Narron: [steady] When you practice alone, wait for the end of the line. Then say what you heard, with only your voice.

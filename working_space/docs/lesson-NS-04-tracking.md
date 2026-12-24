@@ -69,3 +69,7 @@ Còn mở: khoảng chuẩn bị 2 giây; "If you get stuck, say the sentence ag
 | --- | --- | --- |
 | NS-04 | Câu hỏi hoặc lời khuyên của nguồn không được kể thành việc người đó đã làm | `narron-episode` |
 | NS-04 | Đọc trọn file bài NS trước khi viết | `narron-episode` |
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 14, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

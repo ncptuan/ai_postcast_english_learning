@@ -55,7 +55,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 17 | With he, she, or it, we say doesn't. She doesn't have a lot of free time. | Lau hết. Viết **doesn't**. Viết `She doesn't have a lot of free time.` |
 | 18 | Look, the s is already in doesn't. So we don't say, she doesn't has. We say, she doesn't have. | Viết `She doesn't has`, gạch chéo nhẹ. Khi nói "We say": lau **has**, viết **have** vào đúng chỗ, xoá nét gạch |
 | 19 | Many questions use do or does too. Where do you live? Does she play football on Saturdays? No, she doesn't. | Lau hết. Viết `Where do you live?` rồi `Does she play football on Saturdays?` và `No, she doesn't.`, **do**, **Does** phấn màu |
-| 20 | The s is already in does, so we say play, not plays. | Lau hết. Viết **Does** rồi **play** cạnh nhau |
+| 20 | Does already has the s, so we say play, not plays. | Lau hết. Viết **Does** rồi **play** cạnh nhau |
 
 ### 6. Thử làm
 

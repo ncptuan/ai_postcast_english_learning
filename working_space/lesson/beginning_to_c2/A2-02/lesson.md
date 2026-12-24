@@ -29,7 +29,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 4 | First, going to. You have a plan. You made it before now. | Lau hết. Viết **going to**, rồi `plan` |
+| 4 | First, the words going to. You have a plan. You made it before now. | Lau hết. Viết **going to**, rồi `plan` |
 | 5 | Listen. I'm going to phone Mum after dinner. | Viết `I'm going to phone Mum after dinner.` |
 | 6 | You see the shape. Am, is, or are. Then going to. Then the action, like phone. | Viết `am / is / are + going to + phone` |
 | 7 | For no, put not after am, is, or are. We're not going to do the race! | Lau câu. Viết `We're not going to do the race!`, chữ **not** màu vàng |
@@ -64,7 +64,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 21 | Number two. You just saw it now. There's no milk. I, blank, buy some. | Viết `2. There's no milk. I ___ buy some.` **Lặng 3 giây sau câu này** |
 | 22 | Will. I'll buy some. You decided right then. | Viết **will** vào chỗ trống |
 | 23 | Number three. A friend has a problem. You offer help right now. I, blank, help you. | Viết `3. I ___ help you.` **Lặng 3 giây sau câu này** |
-| 24 | Will. I'll help you. | Viết **will** vào chỗ trống |
+| 24 | The word is will. I'll help you. | Viết **will** vào chỗ trống |
 
 ### 7. Tổng kết và nối sang podcast
 

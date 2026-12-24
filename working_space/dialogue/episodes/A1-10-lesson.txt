@@ -14,7 +14,7 @@ Narron: [steady] So if you want to say what you plan to do there, add the action
 Narron: [clear] The action stays in its simple form. Going to make. Going to see. Going to study.
 Narron: [steady] To say no, put not after am, is, or are. I'm not going to read that book.
 Narron: [steady] For a question, put am, is, or are first. You are going to study. Are you going to study this weekend?
-Narron: [steady] With she, start with is. Is she going to have pizza for dinner?
+Narron: [steady] To ask about her, start with is. Is she going to have pizza for dinner?
 Narron: [warmly] Now it's your turn. I'll ask three questions. Say your answer out loud.
 Narron: [steady] Number one. We, blank, going to make a pizza. Am, is, or are?
 [pause 3]

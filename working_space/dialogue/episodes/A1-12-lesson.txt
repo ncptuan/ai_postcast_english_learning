@@ -12,7 +12,7 @@ Narron: [steady] We are not comparing Anna with one child. We are comparing her 
 Narron: [steady] With a short word like tall or small, add e s t, and put the before it. The tallest. The smallest.
 Narron: [steady] So we can say, Tom is the smallest in the class.
 Narron: [clear] Good is different. Good, better, the best. We don't say, gooder or goodest.
-Narron: [steady] Better compares two sides. I am better at writing. The best is for the whole group. Anna is the best in the class.
+Narron: [steady] Better compares two sides. He is a better player than Ronaldo. The best is for the whole group. Anna is the best in the class.
 Narron: [steady] Now very. He is a very good friend.
 Narron: [steady] Very goes before the word, and it makes the word stronger. Very tall. Very small. Very good.
 Narron: [steady] My room is very small. I am not talking about your room.

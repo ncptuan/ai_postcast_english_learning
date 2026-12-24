@@ -58,3 +58,5 @@ File NS-06 khóa kết quả của một báo cáo, không khóa một cách luy
 | 32 | Hỏi số từ của "một câu", đáp án là trung bình | "usually" |
 
 Còn mở: podcast nói nhóm kia "stopped for a second", file bài in ba giây, lesson nói ba giây; khung không khớp CAP-4.
+
+**Narron quyết định (2026-12-24): tạm hoãn lesson này.**

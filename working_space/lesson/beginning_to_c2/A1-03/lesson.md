@@ -28,7 +28,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 8 | Look at study. The y stays. Just add ing. Study, studying. | Lau hình. Viết `study` → `studying`, chữ **y** màu |
 | 9 | Don't forget the little word. We don't say, he working now. We say, he is working now. | Lau hết. Viết `He working now.`, gạch chéo, chèn **is** |
 | 10 | It can be a longer time too, not just this second. Ibrahim is studying medicine at Bristol University. | Lau hết. Viết `Ibrahim is studying medicine at Bristol University.` Vẽ trường |
-| 11 | So one thing is happening, or many people are doing something. The form tells us it is happening. | Lau hết. Viết `is` + `-ing`, rồi `are` + `-ing` |
+| 11 | It can be one person or many people. We still use am, is, or are, and then ing. | Lau hết. Viết `am`, `is`, `are`, rồi `-ing` màu, mỗi phần khi nói tới |
 
 ### 4. Điểm hai: not
 

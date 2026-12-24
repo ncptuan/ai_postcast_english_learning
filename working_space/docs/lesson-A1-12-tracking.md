@@ -60,3 +60,7 @@ Sau khi sửa: lesson đạt, `liên kết đạt`. Còn chờ Narron duyệt; c
 | Từ | Bài học | Đưa vào |
 | --- | --- | --- |
 | Review | Mỗi dạng được nêu (better) cần một câu ví dụ | `narron-episode` references/lesson.md |
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 15, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

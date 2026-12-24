@@ -17,7 +17,7 @@ Narron: [steady] The word but turns the other way. Don't means do not. With I, y
 Narron: [steady] With he, she, or it, we say doesn't. She doesn't have a lot of free time.
 Narron: [clear] Look, the s is already in doesn't. So we don't say, she doesn't has. We say, she doesn't have.
 Narron: [steady] Many questions use do or does too. Where do you live? Does she play football on Saturdays? No, she doesn't.
-Narron: [steady] The s is already in does, so we say play, not plays.
+Narron: [steady] Does already has the s, so we say play, not plays.
 Narron: [warmly] Now it's your turn. I'll say a sentence with one word missing. You say the word.
 Narron: [steady] Number one. She never, blank, football. Play, or plays?
 [pause 3]

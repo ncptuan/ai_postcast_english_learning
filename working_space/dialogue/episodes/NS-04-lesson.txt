@@ -11,7 +11,7 @@ Narron: [steady] The writer keeps practicing until their own voice can naturally
 Narron: [steady] The same writer also says to use short audio. Two to three minutes, five times.
 Narron: [steady] The writer says this is more effective than thirty minutes, one time.
 Narron: [steady] Step three. Come back to it. The writer also says to repeat the same material for several days.
-Narron: [steady] The writer says the same text for three days in a row is better than once a day.
+Narron: [steady] The writer says to use the same text for three days in a row.
 Narron: [clear] Be careful. Ten times, five times, thirty seconds. These numbers do not make one rule.
 Narron: [steady] Do not add them together. You do not need all of them. Start with one short piece.
 Narron: [warmly] Now listen to me. Do not speak yet. Here is one short piece.
