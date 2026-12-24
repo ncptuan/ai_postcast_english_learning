@@ -54,3 +54,5 @@ Hai bộ phải nhìn phát là biết cùng một cặp:
 | Dòng dưới | một câu hỏi | câu chuyện, tối đa sáu từ |
 
 Không viết tên kênh. Không gắn A1, A2, B1 hay số tập. Góc dưới bên phải ảnh ngang để trống cho đồng hồ thời lượng.
+
+Ảnh dọc bị khung chọn ảnh bìa và lưới trang cá nhân cắt còn phần giữa 3:4. Ở cỡ 1080×1920, 240 px trên cùng và 240 px dưới cùng bị mất, nên mọi chữ và hình nằm giữa y 280 và 1640. `thumb.mjs` báo lỗi nếu có nét lọt ra ngoài.
