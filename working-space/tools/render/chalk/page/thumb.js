@@ -1,12 +1,13 @@
 // Thumbnail of one side of a pair: same board, words and figures for both, so a viewer sees they belong together.
-// Only the lit tab, the frame colour and the bottom line differ. window.DATA = thumb.json plus side.
+// Only the lit tab, the frame colour and the bottom line differ. window.DATA = thumb.json plus side and the ID,
+// which is written on both pictures.
 import { Stroke, bake, drawStroke } from '/lemo/chalk.js';
 import { loadSvgFont, writeLatin, latinWidth } from '/lemo/latin.js';
 import { installDeposit, grainTile } from '/lemo/grain.js';
 import { FIGURES } from '/page/figures.js';
 
 const W = innerWidth, H = innerHeight, tall = H > W;
-const { side, words, figures, line } = window.DATA;
+const { side, ident, words, figures, line } = window.DATA;
 const podcast = side === 'podcast';
 const accent = podcast ? 'red' : 'yellow';   // chalk colour of the lit tab
 await loadSvgFont('/fonts/EMSDelight.svg');
@@ -54,11 +55,13 @@ const wordCap = (base, limit) => Math.min(...words.map(w => base * Math.min(1, l
 // Upload pickers and profile grids crop a vertical cover to the middle 3:4 (y 240..1680), so everything sits inside it.
 if (tall) {
   const wc = wordCap(145, 400);
-  tabs(450, 54, 36);
+  text(ident, W / 2, 348, 46, 'white', .12);
+  tabs(468, 54, 36);
   words.forEach((w, i) => { const y = 720 + i * 235; text(w, 360, y, wc, 'yellow', .11); figure(figures[i], 730, y - 60, 190); });
   halves(line).forEach((part, i) => text(part, W / 2, 1390 + i * 125, 82, 'white', .1, 800));
 } else {
   const wc = wordCap(240, 490);
+  text(ident, 165, 150, 56, 'white', .12, 200);   // top left, clear of the tabs
   tabs(150, 64, 90);
   words.forEach((w, i) => { const x = 400 + i * 560; text(w, x, 520, wc, 'yellow', .11); figure(figures[i], x, 700, 240); });
   text(line, W / 2, 970, 100, 'white', .1, 1300);      // the bottom-right corner stays free for the duration clock
