@@ -1,0 +1,51 @@
+{
+  "audio": "../../audio/A1-07.mp3",
+  "script": "../../script/A1-07.txt",
+  "out": "A1-07.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "module": "../../../../../tools/render/narron/narron.mjs",
+      "export": "NARRONS",
+      "view": "34",
+      "dir": 1,
+      "x": 390,
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Dalia",
+      "module": "./dalia.mjs",
+      "export": "DALIA",
+      "finish": "finishDalia",
+      "view": "34",
+      "dir": -1,
+      "x": 890,
+      "color": [168, 214, 214]
+    },
+    {
+      "name": "Woman",
+      "module": "./woman.mjs",
+      "export": "WOMAN",
+      "finish": "finishWoman",
+      "view": "34",
+      "dir": -1,
+      "x": 660,
+      "cutaway": true,
+      "color": [214, 206, 186]
+    }
+  ],
+  "cuts": [
+    {
+      "start": 19,
+      "end": 22,
+      "mark": "counter",
+      "show": ["Woman"]
+    },
+    {
+      "start": 52,
+      "end": 53,
+      "mark": "counter",
+      "show": ["Woman", "Dalia"]
+    }
+  ]
+}

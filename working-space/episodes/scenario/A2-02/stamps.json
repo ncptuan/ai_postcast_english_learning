@@ -1,0 +1,22 @@
+{
+  "lesson.publish": {
+    "episodes/scenario/A2-02/script/A2-02-lesson.txt": "ab54bc6d0a09a8c334cfe37c3f7340ac31034450cca01e8b7293b268ddfbbfcf"
+  },
+  "lesson.video": {
+    "episodes/scenario/A2-02/audio/A2-02-lesson.mp3": "9de1222892381d752129f070c1270e2b947e9f7f2c71ba0069e8e258d5e04b75",
+    "episodes/scenario/A2-02/video/A2-02-lesson/board.json": "9bf9578375c936dd2b9cb07f97211dcd86ce523b6ee1a9c66c2af2cc61b3d744",
+    "episodes/scenario/A2-02/video/A2-02-lesson/words.json": "db985acdc6d9205e18bd9e9900b9bca6215b7db9dbe0f6adf035252c9f600dd3"
+  },
+  "lesson.write": {
+    "episodes/scenario/A2-02/spec.md": "bab6becdc845ffdb92f890c98df52967e504ed9bb0f8c043a7236a14d656e553"
+  },
+  "podcast.audio": {
+    "episodes/scenario/A2-02/script/A2-02.txt": "afb332eee03a2121f79efaab1738d3e3819ba59d7fa27498ac17bccbb7dc92f1"
+  },
+  "podcast.publish": {
+    "episodes/scenario/A2-02/script/A2-02.txt": "afb332eee03a2121f79efaab1738d3e3819ba59d7fa27498ac17bccbb7dc92f1"
+  },
+  "podcast.write": {
+    "episodes/scenario/A2-02/spec.md": "bab6becdc845ffdb92f890c98df52967e504ed9bb0f8c043a7236a14d656e553"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "audio": "../../audio/A1-05.mp3",
+  "script": "../../script/A1-05.txt",
+  "out": "A1-05.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "module": "../../../../../tools/render/narron/narron.mjs",
+      "export": "NARRONS",
+      "view": "34",
+      "dir": 1,
+      "x": 390,
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Linnea",
+      "module": "./linnea.mjs",
+      "export": "LINNEA",
+      "finish": "finishLinnea",
+      "view": "34",
+      "dir": -1,
+      "x": 890,
+      "color": [236, 186, 198]
+    }
+  ]
+}
