@@ -67,18 +67,17 @@ class Tree(unittest.TestCase):
         self.assertIn("episodes/scenario/A1-05/script/A1-05.txt", info["missing"])
 
     def test_video_needs_both_files(self):
-        self.put("episodes/scenario/A1-05/video/A1-05-lesson/A1-05-lesson.mp4")
+        self.put("publish/media/A1-05/lesson/long/A1-05-lesson.mp4")
         self.assertEqual(self.states("lesson")["video"], "do")
-        self.put("episodes/scenario/A1-05/video/A1-05-lesson/A1-05-lesson.vertical.mp4")
+        self.put("publish/media/A1-05/lesson/short/A1-05-lesson.vertical.mp4")
         self.assertEqual(self.states("lesson")["video"], "co")
         self.assertEqual(self.states("podcast")["video"], "chua")
 
     def test_thumbnail_may_be_jpg_on_both_sides(self):
         for name in ("A1-05", "A1-05-lesson"):
-            for file in (f"youtube/{name}/wide.jpg", f"youtube/{name}/short.jpg", f"youtube/{name}/upload.md",
-                         f"tiktok/{name}/caption.md", f"facebook/{name}/post.md"):
-                platform, name, leaf = file.split("/")
-                self.put(f"publish/media/A1-05/{'lesson' if name.endswith('-lesson') else 'podcast'}/{platform}/{leaf}")
+            side = "lesson" if name.endswith("-lesson") else "podcast"
+            for file in ("long/wide.jpg", "short/short.jpg", "long/upload.md", "short/caption.md", "long/post.md"):
+                self.put(f"publish/media/A1-05/{side}/{file}")
         self.assertEqual(self.states("lesson")["publish"], "co")
         self.assertEqual(self.states("podcast")["publish"], "co")
 
@@ -123,8 +122,10 @@ class Tree(unittest.TestCase):
     def test_word_times_belong_to_the_lesson_audio_and_video(self):
         self.put("episodes/scenario/A1-05/audio/A1-05-lesson.mp3")
         self.assertEqual(self.states("lesson")["audio"], "do")
-        for name in ("words.json", "board.json", "A1-05-lesson.mp4", "A1-05-lesson.vertical.mp4"):
+        for name in ("words.json", "board.json"):
             self.put("episodes/scenario/A1-05/video/A1-05-lesson/" + name)
+        self.put("publish/media/A1-05/lesson/long/A1-05-lesson.mp4")
+        self.put("publish/media/A1-05/lesson/short/A1-05-lesson.vertical.mp4")
         self.assertEqual(self.states("lesson")["audio"], "co")
         ps.record(self.root, "A1-05", "lesson", "video")
         self.put("episodes/scenario/A1-05/video/A1-05-lesson/words.json", "moved")
@@ -169,7 +170,7 @@ class Tree(unittest.TestCase):
         self.assertEqual(["error" in r for r in json.loads(text)], [True, False])
 
     def test_report_names_missing_youtube_links(self):
-        self.put("publish/media/A1-05/podcast/youtube/link.md")
+        self.put("publish/media/A1-05/podcast/long/link.md")
         self.assertIn("link YouTube podcast có · lesson chưa", self.run_main("A1-05")[1])
 
     def test_id_without_one_spec_is_an_error(self):
@@ -237,14 +238,14 @@ class Tree(unittest.TestCase):
         self.assertIn("audio đã cũ", side["text"])
 
     def test_redo_needs_the_previous_stage(self):
-        for name in ("A1-05-lesson.mp4", "A1-05-lesson.vertical.mp4"):
-            self.put(f"episodes/scenario/A1-05/video/A1-05-lesson/{name}")
+        self.put("publish/media/A1-05/lesson/long/A1-05-lesson.mp4")
+        self.put("publish/media/A1-05/lesson/short/A1-05-lesson.vertical.mp4")
         self.assertEqual(self.actions("video")["lesson"], "skip")
         self.assertEqual(self.actions("video", redo=["lesson"])["lesson"], "blocked")
 
     def test_verify_covers_the_data_files_and_the_right_id(self):
         names = ["episodes/scenario/A1-05/pair.md", "episodes/scenario/A1-05/video/A1-05-lesson/subs.vi.json", "episodes/scenario/A1-05/video/A1-05-lesson/thumb.json",
-                 "episodes/scenario/A1-05/video/A1-05/cues.json", "publish/media/A1-05/podcast/youtube/link.md"]
+                 "episodes/scenario/A1-05/video/A1-05/cues.json", "publish/media/A1-05/podcast/long/link.md"]
         for name in names:
             self.put(name)
         saved = str(self.root / "before.json")

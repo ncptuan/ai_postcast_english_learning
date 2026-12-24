@@ -35,7 +35,7 @@ The lesson ID looks like `A1-01` or `NS-01`. Read the script the user gave, or `
 
 The audio is `{project-root}/working-space/episodes/scenario/{ID}/audio/{ID}.mp3`. If that file is missing, do not render the podcast, and say the episode has not been recorded. Do not synthesize voices.
 
-`{project-root}/working-space/episodes/scenario/{ID}/video/{ID}/` is the working state. When `cues.json` and the mp4 files already exist and the user is correcting a line, change that cue and render both videos again. Do not rebuild the guest.
+`{project-root}/working-space/episodes/scenario/{ID}/video/{ID}/` is the working state: cues, `lesson.json`, the guest module, sprites. The finished videos are not kept there. They are `{project-root}/working-space/publish/media/{ID}/podcast/long/{ID}.mp4` and `{project-root}/working-space/publish/media/{ID}/podcast/short/{ID}.vertical.mp4`, and the renderer puts them there itself. When `cues.json` and the mp4 files already exist and the user is correcting a line, change that cue and render both videos again. Do not rebuild the guest.
 
 ## The picture
 
@@ -80,4 +80,4 @@ Each file's duration matches the mp3. Sample the opening, one guest line, one te
 
 When the user asks for a short review before the full files, cut the same 10 to 20 second window from both. The window contains both speakers and ends on a line boundary. The default is both full episodes.
 
-Tell Narron the path of both mp4 files.
+Tell Narron the path of both mp4 files under `publish/media/{ID}/podcast/`.

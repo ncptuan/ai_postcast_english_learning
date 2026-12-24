@@ -26,6 +26,21 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent / "pydeps"))
 from PIL import Image, ImageDraw, ImageFont
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+import narron_paths as P  # noqa: E402
+
+
+def finished(lesson_dir: Path, lesson: dict, form: str) -> Path:
+    """Where a full video goes: publish/ for an episode folder, else beside lesson.json."""
+    hit = P.episode_of(lesson_dir.name)
+    if hit and lesson_dir == P.video_dir(P.WORKSPACE, *hit):
+        out = P.video_file(P.WORKSPACE, *hit, form)
+    else:
+        stem = Path(lesson.get("out", "episode.mp4"))
+        out = lesson_dir / (stem.name if form == "long" else f"{stem.stem}.vertical{stem.suffix}")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    return out
+
 # Output is Full HD. Cast x and the room are authored on a 1280x720 layout.
 DESIGN_W = 1280
 W, H, FPS = 1920, 1080, 24
@@ -287,7 +302,7 @@ def load_lesson(lesson_dir):
 
 
 def render_landscape(lesson_dir, lesson, cues, audio, colors):
-    out = lesson_dir / lesson.get("out", "episode.mp4")
+    out = finished(lesson_dir, lesson, "long")
     duration = probe_duration(audio)
     frames = math.ceil(duration * FPS)
     measure = ImageDraw.Draw(Image.new("RGB", (8, 8)))
@@ -441,9 +456,9 @@ def render_portrait(lesson_dir, lesson, cues, audio, colors, t0=None, t1=None, s
             print(dest)
         return
 
-    stem = Path(lesson.get("out", "episode.mp4"))
-    suffix = "" if t0 is None else ".sample"
-    out = lesson_dir / f"{stem.stem}.vertical{suffix}{stem.suffix}"
+    out = finished(lesson_dir, lesson, "short")
+    if t0 is not None:  # a sample is a preview, it stays in the working folder
+        out = lesson_dir / f"{out.stem}.sample{out.suffix}"
     n0 = int(start * FPS)
     n1 = math.ceil(end * FPS)
     proc = open_ffmpeg(PW, PH, audio, out, audio_ss=start)

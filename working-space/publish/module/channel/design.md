@@ -42,7 +42,7 @@ Không dòng thứ hai. Không viết lại tên kênh. Không bóng, không vi�
 
 ## Thumbnail
 
-Mỗi ID có hai bộ: `{ID}/` cho podcast và `{ID}-lesson/` cho lesson. Trong mỗi thư mục, `wide.jpg` là 3840×2160, `short.jpg` là 2160×3840. Cả hai vẽ bằng `tools/render/chalk/thumb.mjs` từ một file `episodes/scenario/{ID}/video/{ID}-lesson/thumb.json`.
+Mỗi ID có hai bộ trong `publish/media/{ID}/`: `podcast/` và `lesson/`. Trong mỗi bộ, `long/wide.jpg` là 3840×2160, `short/short.jpg` là 2160×3840. Cả hai vẽ bằng `tools/render/chalk/thumb.mjs` từ một file `episodes/scenario/{ID}/video/{ID}-lesson/thumb.json`.
 
 Hai bộ phải nhìn phát là biết cùng một cặp:
 

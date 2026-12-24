@@ -54,7 +54,6 @@ def picture(folder, name):
 
 
 def stage_files(root, course, ident, side, stage):
-    name = P.name(ident, side)
     txt = P.script(root, ident, side)
     if stage == "write":
         if side == "podcast":
@@ -66,11 +65,9 @@ def stage_files(root, course, ident, side, stage):
         words = [folder / "words.json"] if side == "lesson" else []
         return [P.audio(root, ident, side)] + words
     if stage == "video":
-        return [folder / f"{name}.mp4", folder / f"{name}.vertical.mp4"]
-    shop = P.publish_dir(root, "youtube", ident, side)
-    pictures = [picture(shop, "wide"), picture(shop, "short")]
-    return pictures + [shop / "upload.md", P.publish_dir(root, "tiktok", ident, side) / "caption.md",
-                       P.publish_dir(root, "facebook", ident, side) / "post.md"]
+        return [P.video_file(root, ident, side, form) for form in P.FORMS]
+    long, short = P.publish_dirs(root, ident, side)
+    return [picture(long, "wide"), picture(short, "short"), long / "upload.md", short / "caption.md", long / "post.md"]
 
 
 def stage_inputs(root, course, ident, side, stage):
@@ -261,7 +258,7 @@ def status(root, ident):
         result[side] = {stage: stage_status(root, course, ident, side, stage, stamps) for stage in STAGES}
     state, problems = check_link(root, course, ident)
     result["link"] = {"state": state, "problems": problems}
-    result["video_links"] = {side: (P.publish_dir(root, "youtube", ident, side) / "link.md").is_file() for side in SIDES}
+    result["video_links"] = {side: (P.publish_dir(root, ident, side, "long") / "link.md").is_file() for side in SIDES}
     return result
 
 

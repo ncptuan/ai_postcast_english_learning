@@ -106,7 +106,7 @@ def script_ids(ws: Path) -> list[str]:
     return sorted({hit[0] for hit in found if hit})
 
 
-# audio and video
+# audio and video working files
 def audio(ws: Path, ident: str, side: str) -> Path:
     return _episode(ws, ident) / "audio" / f"{name(ident, side)}.mp3"
 
@@ -116,13 +116,21 @@ def video_dir(ws: Path, ident: str, side: str) -> Path:
 
 
 # publishing and reviews
-def publish_dir(ws: Path, platform: str, ident: str, side: str) -> Path:
-    """platform: youtube, tiktok or facebook."""
-    return ws / "publish" / "media" / ident / side / platform
+FORMS = ("long", "short")   # long: YouTube (horizontal). short: TikTok, Reels (vertical).
+
+
+def publish_dir(ws: Path, ident: str, side: str, form: str) -> Path:
+    """Everything uploaded for one video: the mp4, its thumbnail and its text."""
+    return ws / "publish" / "media" / ident / side / form
 
 
 def publish_dirs(ws: Path, ident: str, side: str) -> list[Path]:
-    return sorted((ws / "publish" / "media" / ident / side).glob("*"))
+    return [publish_dir(ws, ident, side, form) for form in FORMS]
+
+
+def video_file(ws: Path, ident: str, side: str, form: str) -> Path:
+    tail = ".mp4" if form == "long" else ".vertical.mp4"
+    return publish_dir(ws, ident, side, form) / (name(ident, side) + tail)
 
 
 def review_draft_dir(ws: Path, ident: str) -> Path:

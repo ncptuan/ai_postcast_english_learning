@@ -3,7 +3,8 @@
 //   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson clip vertical 34.9 56.2
 //   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson full vertical|landscape
 //   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson srt
-// The lesson folder holds board.json and words.json. Output goes to <lesson folder>/out/.
+// The lesson folder holds board.json and words.json. Previews go to <lesson folder>/out/;
+// the finished videos and the srt go to publish/media/<ID>/lesson/{long,short}/.
 import { spawn, execFileSync } from 'child_process';
 import { once } from 'events';
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'fs';
@@ -12,7 +13,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { chromium } from 'playwright-core';
 import { chalkTrack } from './sfx.mjs';
-import { audioFile, episodeOf } from '../../narron_paths.mjs';
+import { audioFile, episodeOf, publishDir, videoDir, videoFile } from '../../narron_paths.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const [dirArg, mode, format, ...rest] = process.argv.slice(2);
@@ -25,6 +26,13 @@ const dir = path.resolve(dirArg), id = path.basename(dir), out = path.join(dir, 
 const data = { board: JSON.parse(readFileSync(path.join(dir, 'board.json'))), words: JSON.parse(readFileSync(path.join(dir, 'words.json'))) };
 if (process.env.THEME) data.theme = process.env.THEME;   // try a colour without editing board.json
 mkdirSync(out, { recursive: true });
+// finished files go to publish/; a lesson folder outside the episode tree keeps them beside itself
+const { ident, side } = episodeOf(id), inTree = dir === videoDir(ident, side);
+const finished = (form, file) => {
+  const target = !inTree ? path.join(dir, file || path.basename(videoFile(ident, side, form))) : file ? path.join(publishDir(ident, side, form), file) : videoFile(ident, side, form);
+  mkdirSync(path.dirname(target), { recursive: true });
+  return target;
+};
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml' };
 const server = http.createServer((req, res) => {
@@ -62,7 +70,7 @@ const overlaps = await page.evaluate(() => window.OVERLAPS);
 console.log('subtitles over chalk:', overlaps.length ? JSON.stringify(overlaps) : 'none');
 
 const shot = async (t, p = page) => { await p.evaluate(x => window.render(x), t); return p.screenshot({ type: 'jpeg', quality: 93 }); };
-const fps = 30, { ident, side } = episodeOf(id), audio = audioFile(ident, side), chalk = path.join(out, `${id}.chalk.wav`);
+const fps = 30, audio = audioFile(ident, side), chalk = path.join(out, `${id}.chalk.wav`);
 const ffmpeg = args => execFileSync('ffmpeg', ['-v', 'error', '-y', ...args], { stdio: ['ignore', 'inherit', 'inherit'] });
 const probe = file => Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]));
 async function chalkSound() {
@@ -99,7 +107,7 @@ if (mode === 'stills') {
     const last = sentences.at(-1);
     if (last && last.line === c.line && !/[.?!]$/.test(last.text)) { last.text += ' ' + c.text; last.end = c.end; } else sentences.push({ ...c });
   }
-  const file = path.join(dir, `${id}.en.srt`);
+  const file = finished('long', `${id}.en.srt`);
   writeFileSync(file, sentences.map((c, i) => `${i + 1}\n${stamp(c.t0)} --> ${stamp(c.end)}\n${c.text}\n`).join('\n'));
   console.log(file, sentences.length, 'cues');
 } else if (mode === 'clip') {
@@ -119,7 +127,7 @@ if (mode === 'stills') {
   const list = path.join(out, `parts.${format}.txt`), silent = path.join(out, `silent.${format}.mp4`);
   writeFileSync(list, parts.map(p => `file '${p.file}'`).join('\n'));
   ffmpeg(['-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', silent]);
-  const file = path.join(dir, format === 'vertical' ? `${id}.vertical.mp4` : `${id}.mp4`);
+  const file = finished(format === 'vertical' ? 'short' : 'long');
   mux(silent, 0, dur, file);
   for (const f of [...parts.map(p => p.file), list, silent]) rmSync(f);
   console.log(file);

@@ -42,11 +42,11 @@ From `{project-root}/working-space` (first time: `npm install` in `tools/render/
 node tools/render/chalk/thumb.mjs episodes/scenario/{ID}/video/{ID}-lesson podcast --story "..."
 ```
 
-It writes `publish/media/{ID}/podcast/youtube/wide.jpg` (3840×2160) and `short.jpg` (2160×3840). Older sets are `wide.png` and `short.png`; they stay until the user asks to redo that ID, and then delete the two PNG files after the JPG files are drawn.
+It writes `publish/media/{ID}/podcast/long/wide.jpg` (3840×2160) and `publish/media/{ID}/podcast/short/short.jpg` (2160×3840). Older sets are `wide.png` and `short.png`; they stay until the user asks to redo that ID, and then delete the two PNG files after the JPG files are drawn.
 
 ## The upload sheet
 
-Write `{project-root}/working-space/publish/media/{ID}/podcast/youtube/upload.md` in that same folder. Narron pastes it with the lesson closed. The title shows the story, what the episode teaches, and the stamp a viewer can remember. Write the first two in this episode's words.
+Write `{project-root}/working-space/publish/media/{ID}/podcast/long/upload.md`, beside the wide picture. Narron pastes it with the lesson closed. The title shows the story, what the episode teaches, and the stamp a viewer can remember. Write the first two in this episode's words.
 
 Another channel's frame is a failure even with the names swapped: "Can't ...? ... in English Today", "Welcome to", "In this episode, you'll learn:", and "If you enjoy the episode, like the video, leave a comment, and subscribe so you don't miss the next one."
 
@@ -60,7 +60,7 @@ Do not restate the channel rules. The words on the pictures stay the three words
 
 ## The TikTok caption
 
-Write `{project-root}/working-space/publish/media/{ID}/podcast/tiktok/caption.md`. TikTok has one caption box. Paste the English block there. Do not paste the YouTube description, its URLs, or a translation block. The opened For You page names the caption, the sound, and the hashtags as information about the video. It does not print a caption length and it does not name a translation field.
+Write `{project-root}/working-space/publish/media/{ID}/podcast/short/caption.md`. TikTok has one caption box. Paste the English block there. Do not paste the YouTube description, its URLs, or a translation block. The opened For You page names the caption, the sound, and the hashtags as information about the video. It does not print a caption length and it does not name a translation field.
 
 The first line is the title's first part, the same words. The next sentence says the country and the accent the listener hears, then one concrete thing from the Chuyện section. The hashtag line follows the YouTube rule: it may name Narron, and it does not repeat a generic learn-English set. After the block, one Vietnamese sentence names the lesson, the country, and the accent the caption points at.
 
@@ -68,9 +68,9 @@ The opened TikTok page does not give a number of posts per day. For You usually 
 
 ## The Facebook post
 
-Write `{project-root}/working-space/publish/media/{ID}/podcast/facebook/post.md`. Narron pastes the block into Tạo bài viết, with the lesson closed. The learner scrolling the page has not opened the video. Facebook has one text box. The episode's YouTube URL in that box is what builds the preview card from the wide thumbnail. Do not paste the YouTube description, the channel URL list from `social_link.md`, or a translation block.
+Write `{project-root}/working-space/publish/media/{ID}/podcast/long/post.md`. Narron pastes the block into Tạo bài viết, with the lesson closed. The learner scrolling the page has not opened the video. Facebook has one text box. The episode's YouTube URL in that box is what builds the preview card from the wide thumbnail. Do not paste the YouTube description, the channel URL list from `social_link.md`, or a translation block.
 
-The first line is the title's first part, the same words. The next sentence says the country and the accent the listener hears, then one concrete thing from the Chuyện section. The hashtag line follows the YouTube rule. The YouTube URL is its own line, copied from `{project-root}/working-space/publish/media/{ID}/podcast/youtube/link.md`. A missing link file means the video is not up yet: leave that line out, and say so after the block. A URL you made up, a timestamp you added, or `[link]` is a failure. After the block, one Vietnamese sentence names the lesson, the country, and the accent the post points at.
+The first line is the title's first part, the same words. The next sentence says the country and the accent the listener hears, then one concrete thing from the Chuyện section. The hashtag line follows the YouTube rule. The YouTube URL is its own line, copied from `{project-root}/working-space/publish/media/{ID}/podcast/long/link.md`. A missing link file means the video is not up yet: leave that line out, and say so after the block. A URL you made up, a timestamp you added, or `[link]` is a failure. After the block, one Vietnamese sentence names the lesson, the country, and the accent the post points at.
 
 This post shares the long YouTube video. It is not a Reel, and it is not the vertical video.
 

@@ -26,7 +26,7 @@ def main() -> int:
 
     ws = P.workspace(Path(args.project_root))
     lessons = P.specs(ws, args.lesson_id)
-    shop = P.publish_dir(ws, "youtube", args.lesson_id, "podcast")
+    long, short = P.publish_dirs(ws, args.lesson_id, "podcast")
     if len(lessons) != 1:
         sys.stdout.write(
             json.dumps(
@@ -49,11 +49,11 @@ def main() -> int:
         "lesson": str(lesson),
         "scenario": str(scenario) if scenario.is_file() else None,
         "guest": str(guest) if guest.is_file() else None,
-        "thumbnail": str(shop / "wide.jpg"),
-        "thumbnail_short": str(shop / "short.jpg"),
-        "upload": str(shop / "upload.md"),
-        "tiktok": str(P.publish_dir(ws, "tiktok", args.lesson_id, "podcast") / "caption.md"),
-        "facebook": str(P.publish_dir(ws, "facebook", args.lesson_id, "podcast") / "post.md"),
+        "thumbnail": str(long / "wide.jpg"),
+        "thumbnail_short": str(short / "short.jpg"),
+        "upload": str(long / "upload.md"),
+        "tiktok": str(short / "caption.md"),
+        "facebook": str(long / "post.md"),
     }
     sys.stdout.write(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     if not guest.is_file():

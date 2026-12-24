@@ -19,12 +19,13 @@ class NarronPathsTest(unittest.TestCase):
         code = (
             f"import * as p from {json.dumps((HERE / 'narron_paths.mjs').as_uri())};"
             "const out = ['A1-05', 'A1-05-lesson'].map(s => { const {ident, side} = p.episodeOf(s);"
-            "return [p.audioFile(ident, side), p.publishDir('youtube', ident, side)]; });"
+            "return [p.audioFile(ident, side), p.videoDir(ident, side), p.videoFile(ident, side, 'long'), p.videoFile(ident, side, 'short')]; });"
             "console.log(JSON.stringify(out));"
         )
         got = json.loads(subprocess.check_output(["node", "--input-type=module", "-e", code], text=True))
-        want = [[str(P.audio(P.WORKSPACE, "A1-05", s)), str(P.publish_dir(P.WORKSPACE, "youtube", "A1-05", s))]
-                for s in ("podcast", "lesson")]
+        ws = P.WORKSPACE
+        want = [[str(P.audio(ws, "A1-05", s)), str(P.video_dir(ws, "A1-05", s)),
+                 *(str(P.video_file(ws, "A1-05", s, form)) for form in P.FORMS)] for s in ("podcast", "lesson")]
         self.assertEqual(got, want)
 
 
