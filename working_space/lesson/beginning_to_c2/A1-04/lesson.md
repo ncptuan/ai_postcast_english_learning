@@ -45,7 +45,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 15 | One more thing. Whose is it? Put apostrophe s after a person's name. Lotte, Lotte's. | Lau hết. Viết `Lotte` → `Lotte's`, **'s** màu |
 | 16 | Look at the bag. The red one is Lotte's. That means the red bag is her bag. | Vẽ một cái túi ghi nhãn `red` (phấn không có màu đỏ) và một người. Viết `The red one is Lotte's.` |
 | 17 | We also have small words before a thing. My seat. Your pen. Her coat. | Lau hết. Viết `my seat`, `your pen`, `her coat` |
-| 18 | So in the word there's, it means there is. In Lotte's bag, it shows that the bag belongs to Lotte. | Lau. Viết `there's = there is`, rồi `Lotte's bag` |
+| 18 | The word there's means there is. But in Lotte's bag, apostrophe s shows that the bag belongs to Lotte. | Lau. Viết `there's = there is`, rồi `Lotte's bag` |
 
 ### 6. Thử làm
 

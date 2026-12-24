@@ -86,3 +86,7 @@ Còn mở cho người duyệt:
 | Câu `[clear]` cấm một dạng mà không nguồn nào cấm | `narron-episode` |
 | Lời thoại quanh bài dùng going to cho việc vừa quyết, ngược với bài | `narron-episode`: soát từng will và going to |
 | Câu thử trong lesson lấy câu dự đoán từ mục đối chiếu | `lesson-academic-spec`: tách câu dự đoán khỏi danh sách được trích |
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 4 và 24, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

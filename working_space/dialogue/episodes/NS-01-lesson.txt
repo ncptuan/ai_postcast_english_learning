@@ -19,7 +19,7 @@ Narron: [warmly] Now listen to me. Do not speak yet. Just listen, and notice. Wh
 Narron: [steady] Can we meet at the station after work?
 Narron: [steady] Here is the script. Can we meet at the station after work?
 Narron: [steady] It is a question. One person asks another to meet, at the station, after work.
-Narron: [warmly] Your turn. Now you know the meaning. Listen, then say it like me.
+Narron: [warmly] Your turn. Now you know the meaning. Here, you say it after me. Listen, then say it like me.
 Narron: [steady] Can we meet at the station after work?
 [pause 4]
 Narron: [warmly] Good. One more time. Copy the sound, and keep the same speed.

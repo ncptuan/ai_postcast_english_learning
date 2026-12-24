@@ -58,3 +58,7 @@ Sau sửa: `liên kết đạt`, đã `record A1-04 lesson write`. Còn mở: au
 | --- | --- | --- |
 | Review | Không đưa quy tắc mẹo chưa thử với ví dụ của chính bài | `narron-episode` |
 | Review | Bảng phấn chỉ có trắng và vàng, không ghi "túi đỏ" như một màu vẽ được | `narron-episode` |
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 18, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

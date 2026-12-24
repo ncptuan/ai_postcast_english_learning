@@ -56,3 +56,7 @@ Còn để Narron: duyệt kịch bản; hai câu chỉ có một nguồn (trang
 | Từ | Bài học |
 | --- | --- |
 | Review | Đối chiếu cột Bảng với lời cùng lượt trước khi giao: câu hỏi nghe trên bảng phải đúng chữ được nói |
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 17, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

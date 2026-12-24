@@ -64,3 +64,7 @@ Còn mở: khoảng lặng nhại sau (lượt 22–25) là lựa chọn làm b�
 | Từ | Bài học | Đưa vào |
 | --- | --- | --- |
 | NS-01 | Bài NS phải nói một câu "phương pháp này là gì" trước hoặc khi làm mẫu; và không nói "có N bước" như thể nguồn chỉ có N | spec CAP-4 |
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 22, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

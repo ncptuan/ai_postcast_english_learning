@@ -51,3 +51,7 @@ Chưa thu audio, chưa dựng bảng, chưa có người học thử ba câu h�
 | Hình cần có | Ghi đường sóng ở lượt 28 | lượt 27 |
 
 Còn để Narron: duyệt kịch bản; nghe `can` / `can't` khi thu audio.
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 23 và 25, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

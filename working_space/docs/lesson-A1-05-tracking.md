@@ -486,6 +486,55 @@ Chưa kiểm: chưa có model nào chạy các skill, việc này ở bước 8.
 - `pair_status.py` báo audio "có" cho 7 bài có `words.json` lệch kịch bản, vì chưa `record` nên không biết là cũ. Nên so chữ trong `words.json` với file txt.
 - Lần chạy này làm cả 19 kịch bản và gần hết audio trước điểm duyệt đầu tiên.
 
+### 8.2. Review sau khi chạy xong (2026-12-24, commit `4d2d86c`)
+
+Đã kiểm: `pair_status.py --all`, 24/24 test, so `words.json` với kịch bản của 19 bài có audio, cho Whisper small nghe lại cả 19 mp3, cho Whisper lớn qua Voicebox nghe lại từng lượt nghi ngờ, so tiếng trong video NS-02 với mp3, xem video dọc NS-02 mỗi 8 giây, đọc hết podcast A2-02. Chưa kiểm: người nghe thật, audio podcast A2-02, đối chiếu từng mục của các bài với đặc tả.
+
+| Khâu | Kết quả |
+| --- | --- |
+| Kịch bản | Đủ 19 bài mới. Các lượt nêu ở mục 8.1 **chưa sửa lượt nào**. A1-12 chỉ đổi lượt 5 |
+| Audio | 18 bài mới có mp3, NS-05 chưa thu. `words.json` khớp chữ ở mọi bài (7 bài lệch ở 8.1 đã hết) |
+| Video | Chỉ NS-02. Audio đã trở về đúng bản dùng trong video, nên video không còn cũ. Lỗi bảng ở 8.1 vẫn còn |
+| Podcast A2-02 | Kịch bản đọc xuôi, giờ giấc khớp nhau. Audio 10:56, thu bằng Voicebox |
+
+**Lượt cả hai model đều nghe sai: cần người nghe, có thể phải thu lại**
+
+| Bài, lượt | Giây | Kịch bản | Máy nghe thành |
+| --- | --- | --- | --- |
+| A1-07, 23 | 2:40 | "Could." (đáp án) | mất chữ / "Good" |
+| A1-07, 25 | 2:51 | "Could I use your phone?" (đáp án) | "Would I use" |
+| A2-02, 24 | 2:52 | "Will." (đáp án) | "Well" |
+| A2-02, 4 | 0:26 | "First, going to." | "go into" |
+| A1-02, 20 | 2:38 | "The s is already in does" | "The yes" |
+| A1-10, 17 | 2:02 | "With she, start with is" | "Will she" / "Would she" |
+
+Nhẹ hơn: A1-03 lượt 24 (am), A1-04 lượt 23 (moves), A1-07 lượt 11 (tells), A1-09 lượt 13 (Did), A2-02 lượt 12 (gets). Tên riêng và chữ đồng âm (are/r, see/c, to/two) không tính là lỗi.
+
+### 8.3. Sửa sau review, và bài mẫu A1-02 (2026-12-24)
+
+Narron quyết định: tạm hoãn NS-05 và NS-06. Sửa lời, thu lại, dựng mẫu A1-02 rồi dừng chờ duyệt.
+
+**Lời đã sửa** (cả `lesson.md` và txt)
+
+| Bài, lượt | Câu mới |
+| --- | --- |
+| A1-02, 20 | Does already has the s, so we say play, not plays. |
+| A1-03, 11 | It can be one person or many people. We still use am, is, or are, and then ing. |
+| A1-04, 18 | The word there's means there is. But in Lotte's bag, apostrophe s shows that the bag belongs to Lotte. |
+| A1-07, 23 và 25 | Thêm "The word is could." trước câu đáp án |
+| A1-10, 17 | To ask about her, start with is. |
+| A1-12, 15 | He is a better player than Ronaldo. (thay "I am better at writing") |
+| A2-02, 4 và 24 | First, the words going to. / The word is will. |
+| NS-01, 22 | Thêm "Here, you say it after me." |
+| NS-03, 14–18 | Năm lượt về độ trễ còn ba. Thêm một lần làm theo (lượt 24, 25) và hai câu ngắn ở lượt 8 để đủ từ. Vẫn 31 lượt, 402 từ |
+| NS-04, 14 | The writer says to use the same text for three days in a row. |
+
+**Audio:** thu lại 15 lượt, các lượt khác dùng lại. Model lớn nghe đúng cả 15, trừ tên Lotte, Anna, chữ "there's" ở A1-04 lượt 18 và "turn" ở NS-01 lượt 22 (model nhỏ nghe đúng). `words.json` của 10 bài lấy lại, khớp chữ.
+
+**Bảng A1-02:** hai khung, ảnh mỗi 5 giây, đoạn thử dọc 100,8–123 giây. Không viết sớm, phụ đề không đè chữ. Hai chữ viết trễ hơn mức 0,35 giây: "football." 0,40 và "Saturdays?" 0,47. Bảng có thêm vài chữ ngoài cột Bảng để không bị trống (why, one thing, questions, real life), đều là chữ có trong lời. Chưa xuất video đầy đủ, chưa `record` audio: chờ Narron duyệt.
+
+**Phần dùng chung đã thêm:** các slot lớn hơn trong `board.js`, chỗ trống rộng hơn (`____`), hình `woman` và `weekend_marks`. Ảnh A1-05 và NS-02 vẽ lại giống hệt ảnh cũ.
+
 ## Bài học cho workflow
 
 Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm vào đây.
@@ -524,3 +573,8 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 | Review bước 8–9 | Làm hàng loạt thì phải dừng ở một bài mẫu cho mỗi khâu. Duyệt mẫu xong mới làm các bài còn lại | Cả bốn skill |
 | Review bước 8–9 | `words.json` phải khớp chữ với kịch bản. Không khớp thì audio chưa xong, kể cả khi chưa `record` | `pair_status.py` |
 | Review bước 8–9 | Câu so sánh dịch từ nguồn phải đọc lại như người học: hai vế có cùng loại không | `review-narron-episode` |
+| Review bước 8–9 | Đáp án chỉ có một chữ ("Could.", "Will.") dễ bị đọc sai. Viết thành câu ngắn, ví dụ "The answer is could." | `narron-episode` |
+| Review bước 8–9 | Nghe lại bằng model thứ hai, lớn hơn. Chỉ lượt cả hai cùng nghe sai mới đưa cho người nghe | `narron-video` |
+| Mẫu A1-02 | Đáp án dài hơn ba chữ hoa thì dính chữ bên cạnh. Dùng `____` thay `___` | `narron-video` |
+| Mẫu A1-02 | Sửa một chữ thành chữ dài hơn thì lau cả câu rồi viết lại, không dùng `over` | `narron-video` |
+| Mẫu A1-02 | Lau bảng ngay trước câu có chữ mới, không lau ở đầu lượt, nếu câu đầu của lượt không có gì để viết | `narron-video` |

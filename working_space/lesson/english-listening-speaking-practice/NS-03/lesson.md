@@ -25,7 +25,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 5 | Step one. Repeat after the speaker stops. | Lau hết. Viết `Repeat after the speaker stops.` |
 | 6 | So play one line, and listen to all of it. Do not start yet. | Vẽ hàng phách của người nói |
 | 7 | When the line is over, the speaker has stopped. Now it is your turn. | Vẽ hàng phách của bạn nằm sau hàng kia, không chồng |
-| 8 | You do not have to race. The speaker is finished, so you can take your turn. | Để trống |
+| 8 | You do not have to race. The speaker is finished, so you can take your turn. First you listen. Then you speak. | Để trống |
 
 ### Bước hai: bắt chước
 
@@ -42,31 +42,31 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 12 | No audio under you. No second voice. You can hear yourself. | Gạch chéo hình điện thoại khi nói “No audio” |
 | 13 | Be careful. If the audio is still going, this is not the step we practice today. | Viết `still going`, gạch chéo |
 
-### Một giây, nửa giây
+### Độ trễ
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
 | 14 | You may also hear about a delay. A delay is how far you are behind the speaker. | Lau hết. Viết `delay` |
-| 15 | One person on the forum says shadowing is repeating with a delay of one second. | Viết `1 second`, `one person` |
-| 16 | Another person thinks shadowing with a one second delay makes no sense. The audio may be on a different word. | Gạch ngang `1 second`. Viết `another person thinks` |
-| 17 | One writer chases the audio, about zero point five seconds behind. The audio is still playing there. | Viết `about 0.5 seconds`, rồi `still playing` |
-| 18 | These are their own words, not a rule. Today we do not count. We wait for the speaker to stop. | Lau các số. Viết `not a rule`, rồi `wait` |
+| 15 | People do not agree about it. One person says one second. Another person thinks that makes no sense. | Viết `one second`, rồi gạch ngang khi nói “no sense” |
+| 16 | Today we do not count. We wait for the speaker to stop. | Lau `one second`. Viết **wait** |
 
 ### 3. Narron làm mẫu
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 19 | Now listen to me. Do not speak yet. Listen until I stop. | Lau hết. Viết `Listen` |
-| 20 | Can you close the door, please? | Viết `Can you close the door, please?` theo nhịp nói |
-| 21 | Did you hear how my voice moved? Try to mimic that. | Vẽ đường giọng theo đúng bản thu |
+| 17 | Now listen to me. Do not speak yet. Listen until I stop. | Lau hết. Viết `Listen` |
+| 18 | Can you close the door, please? | Viết `Can you close the door, please?` theo nhịp nói |
+| 19 | Did you hear how my voice moved? Try to mimic that. | Vẽ đường giọng theo đúng bản thu |
 
 ### 4. Người xem làm theo
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 22 | Your turn. Listen, wait until I stop, and then repeat. | Viết `Your turn`. Câu mẫu vẫn trên bảng |
+| 20 | Your turn. Listen, wait until I stop, and then repeat. | Viết `Your turn`. Câu mẫu vẫn trên bảng |
+| 21 | Can you close the door, please? | Chạm dấu phấn dưới từng từ theo lời. **Lặng 4 giây sau câu này** |
+| 22 | Good. Did you wait for the end? Try one more time, with only your voice. | Viết `only your voice` |
 | 23 | Can you close the door, please? | Chạm dấu phấn dưới từng từ theo lời. **Lặng 4 giây sau câu này** |
-| 24 | Good. Did you wait for the end? Try one more time, with only your voice. | Viết `only your voice` |
+| 24 | One last time. Listen to the end, wait for me to stop, and then repeat. | Viết `One last time` |
 | 25 | Can you close the door, please? | Chạm dấu phấn dưới từng từ theo lời. **Lặng 4 giây sau câu này** |
 | 26 | When you practice alone, wait for the end of the line. Then say what you heard, with only your voice. | Viết `what you heard` |
 

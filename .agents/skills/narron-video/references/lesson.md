@@ -29,14 +29,14 @@ Model: `animation/A1-05-lesson/board.json`. It is `{"id": "{ID}", "ops": [...]}`
 | strike | `strike: "id.2"`, `id`, `at` |
 | erase | `erase: "all"` or a list of ids or `"id.2"`, `at`; optional `keep: [ids]` |
 
-- `___` in a text is a blank. The answer is a later write with `over`.
-- A wrong sentence is written, struck, then the word erased and the right one written `over` it.
+- `___` in a text is a blank. The answer is a later write with `over`. When the answer has four letters or more, use `____`, or it touches the words beside it.
+- A wrong sentence is written, struck, then the word erased and the right one written `over` it. When the right word is longer than the wrong one, erase the whole sentence and write it again.
 - Figure names are the keys in `chalk/page/figures.js`. Slot names are the keys of `LAYOUT` in `chalk/page/board.js`. A missing figure is added to `figures.js`; a new slot needs a rectangle for both formats. Both files are shared by every lesson: only add, never change a figure or a slot that is there. Text and figures stay above the subtitle area.
 - No Narron on screen.
 - The board writes only words spoken on that line. When the Bảng column of `lesson.md` asks for other words, the spoken words win; report the difference. There is no op for underlines or dots.
 - `"line:word:2"` works only when the word is said twice in that line. A bad anchor fails the whole render.
 - Read `LAYOUT` in `board.js` before choosing slots: rectangles differ per format and some overlap. A figure is a square sized by the slot's shorter side, so pick the biggest free slot; small figures on an empty board look unfinished. Figures meant to overlay (bed and sleeper, two rows of beats) use the same slot.
-- After an erase, start the next write or drawing within about two seconds.
+- After an erase, start the next write or drawing within about two seconds. When a line opens with nothing to write, erase at a later word of that line, not at `^`.
 
 ## 3. Check, then ask Narron
 

@@ -1,7 +1,7 @@
 Narron: [clear] There's no milk. Do you say, I will buy some, or, I am going to buy some? Both are about later.
 Narron: [warmly] Hi, I'm Narron. In this short lesson, you will learn how to choose.
 Narron: [steady] Here is the big idea. Ask one question. When did you decide? Before now, use going to. Right now, use will.
-Narron: [steady] First, going to. You have a plan. You made it before now.
+Narron: [steady] First, the words going to. You have a plan. You made it before now.
 Narron: [steady] Listen. I'm going to phone Mum after dinner.
 Narron: [steady] You see the shape. Am, is, or are. Then going to. Then the action, like phone.
 Narron: [steady] For no, put not after am, is, or are. We're not going to do the race!
@@ -24,7 +24,7 @@ Narron: [steady] Number two. You just saw it now. There's no milk. I, blank, buy
 Narron: [steady] Will. I'll buy some. You decided right then.
 Narron: [steady] Number three. A friend has a problem. You offer help right now. I, blank, help you.
 [pause 3]
-Narron: [steady] Will. I'll help you.
+Narron: [steady] The word is will. I'll help you.
 Narron: [steady] So, a plan from before, going to. A choice right now, will. Help for a friend right now, will. And news at a station can use will too.
 Narron: [warmly] Now hear them in real life. In our podcast, Bruno is waiting for a train, and tonight he can't be late.
 Narron: [steady] At the station there is a lady with a red suitcase. What does Bruno offer to do for her? Listen for I'll.

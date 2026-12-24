@@ -63,9 +63,9 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 20 | Number one. She can, blank, chess. Play, or plays? | Viết `1. She can ___ chess.` và `play / plays`. **Lặng 3 giây sau câu này** |
 | 21 | Play. She can play chess. After can, there is no s. | Viết **play** vào chỗ trống |
 | 22 | Number two. We are talking about the past. She, blank, speak several languages. Can, or could? | Lau hết. Viết `2. She ___ speak several languages.`, `past`, `can / could`. **Lặng 3 giây sau câu này** |
-| 23 | Could. She could speak several languages. | Viết **could** vào chỗ trống |
+| 23 | The word is could. She could speak several languages. | Viết **could** vào chỗ trống |
 | 24 | Number three. You need a phone. Ask for it in the more polite way. | Lau hết. Viết `3.` và `more polite`. **Lặng 3 giây sau câu này** |
-| 25 | Could I use your phone? That is a kind way to ask. | Viết `Could I use your phone?` |
+| 25 | The word is could. Could I use your phone? That is a kind way to ask. | Viết `Could I use your phone?` |
 
 ### 7. Tổng kết và nối sang podcast
 

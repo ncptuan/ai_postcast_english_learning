@@ -58,3 +58,7 @@ Sau sửa: `liên kết đạt`, đã `record A1-03 lesson write`. Còn mở: au
 | --- | --- | --- |
 | Review | Viết `ing`, không viết tách `i n g` | `narron-episode` |
 | Review | Việc nghe phải so với mô tả podcast đã đăng và với chính lời dẫn của lesson | `narron-episode` |
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 11, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

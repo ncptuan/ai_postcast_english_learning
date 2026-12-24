@@ -30,6 +30,13 @@ const LAYOUT = {
     look1: [90, 240, 430, 380], look2: [560, 240, 430, 380], paper: [365, 740, 350, 320],
     ask: [90, 220, 900, 260], pick1: [90, 520, 300, 190], pick2: [390, 520, 300, 190], pick3: [690, 520, 300, 190],
     next: [90, 1120, 900, 90], nextarrow: [450, 1205, 180, 165], q1: [60, 420, 960, 280], q2: [60, 720, 960, 280], q3: [60, 1020, 960, 280],
+    // larger areas: a sentence on top with a big figure or big words under it
+    head: [90, 190, 900, 230], ask1: [90, 300, 900, 300], ask2: [90, 690, 900, 300], top: [60, 170, 960, 420], low: [190, 620, 700, 660], pair1: [90, 420, 900, 300], pair2: [90, 800, 900, 300],
+    row2: [60, 630, 960, 180], row3: [60, 820, 960, 180], strip: [140, 740, 800, 800], strip_side: [140, 740, 800, 800], strip_mid: [140, 740, 800, 800],
+    figtop: [315, 610, 450, 420], list: [60, 900, 960, 390], mid: [60, 640, 960, 200], midfig: [290, 860, 500, 440], under: [60, 940, 960, 300],
+    big2: [60, 640, 960, 260], big3: [60, 960, 960, 300], b1: [60, 680, 440, 260], b2: [580, 680, 440, 260], b3: [60, 1000, 960, 260],
+    two1: [130, 900, 380, 390], two2: [570, 900, 380, 390], sum1: [60, 480, 640, 220], sum1s: [720, 480, 280, 220],
+    who1: [90, 470, 430, 500], who2: [560, 470, 430, 500],
   },
   landscape: {
     key: [660, 100, 600, 180], text: [90, 310, 1740, 210], fig: [640, 530, 640, 390], sub: [1340, 610, 500, 180],
@@ -41,9 +48,16 @@ const LAYOUT = {
     look1: [170, 280, 480, 440], look2: [730, 280, 480, 440], paper: [1360, 280, 420, 440],
     ask: [130, 100, 1180, 220], pick1: [170, 390, 340, 230], pick2: [550, 390, 340, 230], pick3: [930, 390, 340, 230],
     next: [130, 700, 1180, 180], nextarrow: [1400, 690, 320, 260], q1: [160, 290, 1600, 180], q2: [160, 500, 1600, 180], q3: [160, 710, 1600, 180],
+    head: [260, 100, 1400, 180], ask1: [160, 170, 1600, 200], ask2: [160, 430, 1600, 200], top: [90, 90, 1740, 210], low: [640, 330, 640, 590], pair1: [100, 340, 840, 320], pair2: [980, 340, 840, 320],
+    row2: [120, 350, 820, 180], row3: [980, 350, 820, 180], strip: [560, 350, 800, 800], strip_side: [900, 220, 800, 800], strip_mid: [720, 350, 480, 480],
+    figtop: [240, 360, 520, 520], list: [90, 560, 1740, 340], mid: [120, 430, 700, 300], midfig: [960, 350, 600, 570], under: [560, 580, 800, 320],
+    big2: [120, 380, 1040, 330], big3: [1260, 380, 500, 330], b1: [120, 460, 520, 260], b2: [700, 460, 520, 260], b3: [1280, 460, 520, 260],
+    two1: [400, 550, 400, 370], two2: [1120, 550, 400, 370], sum1: [160, 310, 1100, 180], sum1s: [1300, 310, 400, 180],
+    who1: [260, 320, 420, 560], who2: [1240, 320, 420, 560],
   },
 }[format];
 
+const isBlank = w => /^_{3,}$/.test(w);    // ___ is 3 caps wide; more underscores, wider
 const norm = s => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]/g, '');
 const lineWords = n => words.filter(w => w.line === n);
 function anchor(a) {                       // "line:word" or "line:word:nth" or "line:^" (first word)
@@ -72,7 +86,7 @@ function schedule(strokes, t0, dur) {
   for (const s of strokes) { const d = dur * cost(s) / total; s.t0 = t; s.t1 = t + d * .94; t += d; }
 }
 function wrap(tokens, cap, maxW) {
-  const space = cap * .62, width = w => w === '___' ? cap * 3 : latinWidth(w, cap);
+  const space = cap * .62, width = w => isBlank(w) ? cap * w.length : latinWidth(w, cap);
   const lines = [[]];
   let x = 0;
   for (const w of tokens) {
@@ -99,7 +113,7 @@ function place(tokens, [x, y, w, h], maxCap) {
 }
 function wordStrokes(p, color) {
   const lw = p.cap > 110 ? .085 : .092;
-  if (p.w === '___') return [new Stroke([[p.x, p.by + p.cap * .12], [p.x + p.wd, p.by + p.cap * .1]], { w: p.cap * lw, color, wob: 1.2 })];
+  if (isBlank(p.w)) return [new Stroke([[p.x, p.by + p.cap * .12], [p.x + p.wd, p.by + p.cap * .1]], { w: p.cap * lw, color, wob: 1.2 })];
   const s = writeLatin(p.w, p.x, p.by, p.cap, 0, { lw, color, slant: .06 });
   return [...s];
 }
@@ -111,14 +125,14 @@ for (const op of board.ops) {
     const over = op.over && (() => { const [id, i] = op.over.split('.'); return elements.get(id).words[+i]; })();
     const big = op.size === 'key';
     const placed = over
-      ? [{ w: tokens[0], cap: over.cap, by: over.by - (over.w === '___' ? over.cap * .1 : 0), x: over.x + (over.wd - latinWidth(tokens[0], over.cap)) / 2, wd: latinWidth(tokens[0], over.cap) }]
+      ? [{ w: tokens[0], cap: over.cap, by: over.by - (isBlank(over.w) ? over.cap * .1 : 0), x: over.x + (over.wd - latinWidth(tokens[0], over.cap)) / 2, wd: latinWidth(tokens[0], over.cap) }]
       : place(tokens, LAYOUT[op.slot], big ? (format === 'vertical' ? 180 : 140) : (format === 'vertical' ? 128 : 100));
     const spoken = lineWords(op.line);
     let k = op.from ? spoken.indexOf(anchor(`${op.line}:${op.from}`)) : 0;
     const el = add(op.write, [], 0, 0);
     let free = spoken[k].t0, prevEnd = 0;
     placed.forEach((p, i) => {
-      const want = p.w === '___' ? 'blank' : norm(p.w);
+      const want = isBlank(p.w) ? 'blank' : norm(p.w);
       const j = spoken.findIndex((s, n) => n >= k && norm(s.w) === want);
       const strokes = wordStrokes(p, (op.accent || []).includes(norm(p.w)) ? ACCENT : 'white');
       let t0, dur;
@@ -204,7 +218,7 @@ sentences.pop();
 function onBoard(list) {                   // more than 60 % of the sentence is chalk on the board right then
   const t0 = list[0].t0, t1 = list.at(-1).t1;
   const seen = new Set([...elements.values()].filter(e => !e.key && e.t0 < t1 && (!e.erase || e.erase.at > t0))
-    .flatMap(e => e.words.map(p => p.w === '___' ? 'blank' : norm(p.w))));
+    .flatMap(e => e.words.map(p => isBlank(p.w) ? 'blank' : norm(p.w))));
   return list.filter(w => seen.has(norm(w.w))).length / list.length > .6;
 }
 const cues = sentences.flatMap(list => {

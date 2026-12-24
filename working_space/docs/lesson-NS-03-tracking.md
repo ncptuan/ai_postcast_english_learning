@@ -61,3 +61,7 @@ Còn mở: nhịp khoảng lặng 4 giây; vẽ đường giọng phải theo b�
 | Từ | Bài học | Đưa vào |
 | --- | --- | --- |
 | NS-03 | Lời lesson không tả âm thanh (lên, xuống giọng) của bản thu chưa có | `narron-episode` |
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 8, 14–25, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

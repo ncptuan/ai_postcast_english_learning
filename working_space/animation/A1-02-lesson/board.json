@@ -1,0 +1,740 @@
+{
+ "id": "A1-02",
+ "ops": [
+  {
+   "write": "h1",
+   "line": 1,
+   "text": "I play.",
+   "slot": "pair1",
+   "size": "key"
+  },
+  {
+   "write": "h2",
+   "line": 1,
+   "text": "She plays.",
+   "slot": "pair2",
+   "from": "She",
+   "accent": [
+    "plays"
+   ],
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "3:^"
+  },
+  {
+   "write": "ps",
+   "line": 3,
+   "text": "present simple",
+   "slot": "top",
+   "from": "present",
+   "accent": [
+    "present",
+    "simple"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "g1",
+   "line": 3,
+   "text": "again and again",
+   "slot": "row2",
+   "from": "again"
+  },
+  {
+   "write": "g2",
+   "line": 3,
+   "text": "true now",
+   "slot": "row3",
+   "from": "true"
+  },
+  {
+   "draw": "g3",
+   "figure": "week",
+   "at": "3:your",
+   "slot": "strip",
+   "dur": 1.6
+  },
+  {
+   "erase": "all",
+   "at": "4:sentence"
+  },
+  {
+   "write": "s4",
+   "line": 4,
+   "text": "I play football every weekend.",
+   "slot": "top",
+   "from": "I",
+   "accent": [
+    "every",
+    "weekend"
+   ]
+  },
+  {
+   "draw": "w5",
+   "figure": "week",
+   "at": "5:weekend",
+   "slot": "strip_side",
+   "dur": 0.9
+  },
+  {
+   "draw": "b5",
+   "figure": "ball",
+   "at": "5:play",
+   "slot": "figtop",
+   "dur": 1.0
+  },
+  {
+   "draw": "m5",
+   "figure": "weekend_marks",
+   "at": "5:Football",
+   "slot": "strip_side",
+   "dur": 0.8,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "6:^"
+  },
+  {
+   "write": "h6",
+   "line": 6,
+   "text": "how often",
+   "slot": "key",
+   "from": "how",
+   "size": "key"
+  },
+  {
+   "write": "s6",
+   "line": 6,
+   "text": "I always go swimming on Tuesdays.",
+   "slot": "text",
+   "from": "I",
+   "accent": [
+    "always"
+   ]
+  },
+  {
+   "draw": "f6",
+   "figure": "swimmer",
+   "at": "6:swimming",
+   "slot": "fig",
+   "dur": 1.3
+  },
+  {
+   "erase": [
+    "f6"
+   ],
+   "at": "7:^"
+  },
+  {
+   "write": "l7",
+   "line": 7,
+   "text": "always usually often sometimes never",
+   "slot": "list",
+   "from": "Always",
+   "accent": [
+    "always"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "8:^"
+  },
+  {
+   "write": "n8",
+   "line": 8,
+   "text": "We don't usually start with always.",
+   "slot": "top",
+   "from": "We",
+   "accent": [
+    "always"
+   ]
+  },
+  {
+   "write": "x8",
+   "line": 8,
+   "text": "Always I go swimming.",
+   "slot": "big2",
+   "from": "always:2",
+   "accent": [
+    "always"
+   ]
+  },
+  {
+   "strike": "x8.0",
+   "id": "k8",
+   "at": "8:swimming"
+  },
+  {
+   "erase": [
+    "x8",
+    "k8"
+   ],
+   "at": "8:say:2"
+  },
+  {
+   "write": "r8",
+   "line": 8,
+   "text": "I always go swimming.",
+   "slot": "big3",
+   "from": "I:2",
+   "accent": [
+    "always"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "9:^"
+  },
+  {
+   "draw": "p9",
+   "figure": "woman",
+   "at": "9:person",
+   "slot": "low",
+   "dur": 1.0
+  },
+  {
+   "write": "s9",
+   "line": 9,
+   "text": "She never plays football.",
+   "slot": "top",
+   "from": "She",
+   "accent": [
+    "plays"
+   ]
+  },
+  {
+   "erase": [
+    "p9"
+   ],
+   "at": "10:With"
+  },
+  {
+   "write": "h10",
+   "line": 10,
+   "text": "he she it",
+   "slot": "big2",
+   "from": "he",
+   "size": "key"
+  },
+  {
+   "write": "z10",
+   "line": 10,
+   "text": "s",
+   "slot": "big3",
+   "from": "s:2",
+   "accent": [
+    "s"
+   ],
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "11:sentence"
+  },
+  {
+   "write": "s11",
+   "line": 11,
+   "text": "She lives in Switzerland and she goes skiing a lot.",
+   "slot": "top",
+   "from": "She",
+   "accent": [
+    "lives",
+    "goes"
+   ]
+  },
+  {
+   "write": "v12",
+   "line": 12,
+   "text": "lives",
+   "slot": "b1",
+   "from": "lives",
+   "accent": [
+    "lives"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "g12",
+   "line": 12,
+   "text": "goes",
+   "slot": "b2",
+   "from": "goes",
+   "accent": [
+    "goes"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "a12",
+   "line": 12,
+   "text": "and",
+   "slot": "b3",
+   "from": "and:2",
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "13:^"
+  },
+  {
+   "write": "y13",
+   "line": 13,
+   "text": "why",
+   "slot": "mid",
+   "from": "why",
+   "size": "key"
+  },
+  {
+   "write": "s13",
+   "line": 13,
+   "text": "I go to bed early because my job starts at seven.",
+   "slot": "top",
+   "from": "I",
+   "accent": [
+    "because"
+   ]
+  },
+  {
+   "draw": "b13",
+   "figure": "bed",
+   "at": "13:bed",
+   "slot": "midfig",
+   "dur": 1.2
+  },
+  {
+   "erase": "all",
+   "at": "14:^"
+  },
+  {
+   "write": "o14",
+   "line": 14,
+   "text": "My job is one thing",
+   "slot": "top",
+   "from": "My",
+   "accent": [
+    "one"
+   ]
+  },
+  {
+   "write": "s14",
+   "line": 14,
+   "text": "my job start.",
+   "slot": "big2",
+   "from": "my:2"
+  },
+  {
+   "strike": "s14.2",
+   "id": "k14",
+   "at": "14:start"
+  },
+  {
+   "erase": [
+    "s14",
+    "k14"
+   ],
+   "at": "14:say:2"
+  },
+  {
+   "write": "r14",
+   "line": 14,
+   "text": "my job starts.",
+   "slot": "big2",
+   "from": "my:3",
+   "accent": [
+    "starts"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "15:^"
+  },
+  {
+   "write": "t15",
+   "line": 15,
+   "text": "how to say no",
+   "slot": "head",
+   "from": "how"
+  },
+  {
+   "write": "s15",
+   "line": 15,
+   "text": "I like tennis but I don't like football.",
+   "slot": "text",
+   "from": "I",
+   "accent": [
+    "dont"
+   ]
+  },
+  {
+   "draw": "r15",
+   "figure": "racket",
+   "at": "15:tennis",
+   "slot": "two1",
+   "dur": 1.0
+  },
+  {
+   "draw": "b15",
+   "figure": "ball",
+   "at": "15:football",
+   "slot": "two2",
+   "dur": 0.7
+  },
+  {
+   "erase": "all",
+   "at": "16:word"
+  },
+  {
+   "write": "b16",
+   "line": 16,
+   "text": "but",
+   "slot": "key",
+   "from": "but",
+   "size": "key"
+  },
+  {
+   "write": "d16",
+   "line": 16,
+   "text": "don't",
+   "slot": "b1",
+   "from": "Don't",
+   "accent": [
+    "dont"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "n16",
+   "line": 16,
+   "text": "do not",
+   "slot": "b2",
+   "from": "do",
+   "size": "key"
+  },
+  {
+   "write": "i16",
+   "line": 16,
+   "text": "I you we they",
+   "slot": "b3",
+   "from": "I"
+  },
+  {
+   "erase": "all",
+   "at": "17:^"
+  },
+  {
+   "write": "h17",
+   "line": 17,
+   "text": "he she it",
+   "slot": "key",
+   "from": "he",
+   "size": "key"
+  },
+  {
+   "write": "s17",
+   "line": 17,
+   "text": "She doesn't have a lot of free time.",
+   "slot": "text",
+   "from": "She:2",
+   "accent": [
+    "doesnt"
+   ]
+  },
+  {
+   "erase": [
+    "s17"
+   ],
+   "at": "18:^"
+  },
+  {
+   "write": "d18",
+   "line": 18,
+   "text": "doesn't",
+   "slot": "under",
+   "from": "doesn't",
+   "accent": [
+    "doesnt"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "s18",
+   "line": 18,
+   "text": "she doesn't has.",
+   "slot": "text",
+   "from": "she"
+  },
+  {
+   "strike": "s18.2",
+   "id": "k18",
+   "at": "18:has"
+  },
+  {
+   "erase": [
+    "s18",
+    "k18"
+   ],
+   "at": "18:say:2"
+  },
+  {
+   "write": "r18",
+   "line": 18,
+   "text": "she doesn't have.",
+   "slot": "text",
+   "from": "she:2",
+   "accent": [
+    "have"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "19:^"
+  },
+  {
+   "write": "q19",
+   "line": 19,
+   "text": "questions",
+   "slot": "key",
+   "from": "questions",
+   "size": "key"
+  },
+  {
+   "write": "a19",
+   "line": 19,
+   "text": "Where do you live?",
+   "slot": "q1",
+   "from": "Where",
+   "accent": [
+    "do"
+   ]
+  },
+  {
+   "write": "b19",
+   "line": 19,
+   "text": "Does she play football on Saturdays?",
+   "slot": "q2",
+   "from": "Does:2",
+   "accent": [
+    "does"
+   ]
+  },
+  {
+   "write": "c19",
+   "line": 19,
+   "text": "No, she doesn't.",
+   "slot": "q3",
+   "from": "No",
+   "accent": [
+    "doesnt"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "20:^"
+  },
+  {
+   "write": "a20",
+   "line": 20,
+   "text": "Does",
+   "slot": "pair1",
+   "from": "Does",
+   "accent": [
+    "does"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "b20",
+   "line": 20,
+   "text": "play",
+   "slot": "pair2",
+   "from": "play",
+   "size": "key"
+  },
+  {
+   "erase": "all",
+   "at": "21:^"
+  },
+  {
+   "write": "yt",
+   "line": 21,
+   "text": "Your turn",
+   "slot": "title",
+   "from": "your"
+  },
+  {
+   "write": "q1",
+   "line": 22,
+   "text": "1. She never ____ football.",
+   "slot": "q1"
+  },
+  {
+   "write": "a1",
+   "line": 23,
+   "text": "plays",
+   "slot": "q1",
+   "accent": [
+    "plays"
+   ],
+   "over": "q1.3"
+  },
+  {
+   "write": "q2",
+   "line": 24,
+   "text": "2. I like tennis but I ____ like football.",
+   "slot": "q2"
+  },
+  {
+   "write": "a2",
+   "line": 25,
+   "text": "don't",
+   "slot": "q2",
+   "accent": [
+    "dont"
+   ],
+   "over": "q2.6"
+  },
+  {
+   "write": "q3",
+   "line": 26,
+   "text": "3. ____ she play football on Saturdays?",
+   "slot": "q3"
+  },
+  {
+   "write": "a3",
+   "line": 27,
+   "text": "Does",
+   "slot": "q3",
+   "accent": [
+    "does"
+   ],
+   "over": "q3.1"
+  },
+  {
+   "erase": "all",
+   "at": "28:^"
+  },
+  {
+   "write": "p28",
+   "line": 28,
+   "text": "present simple",
+   "slot": "head",
+   "from": "present",
+   "size": "key"
+  },
+  {
+   "write": "h28",
+   "line": 28,
+   "text": "he she it",
+   "slot": "sum1",
+   "from": "he"
+  },
+  {
+   "write": "s28",
+   "line": 28,
+   "text": "s",
+   "slot": "sum1s",
+   "from": "s",
+   "accent": [
+    "s"
+   ],
+   "size": "key"
+  },
+  {
+   "write": "n28",
+   "line": 28,
+   "text": "don't doesn't",
+   "slot": "q2",
+   "from": "don't",
+   "accent": [
+    "dont",
+    "doesnt"
+   ]
+  },
+  {
+   "write": "d28",
+   "line": 28,
+   "text": "do does",
+   "slot": "q3",
+   "from": "do",
+   "accent": [
+    "do",
+    "does"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "29:^"
+  },
+  {
+   "write": "r29",
+   "line": 29,
+   "text": "real life",
+   "slot": "key",
+   "from": "real",
+   "size": "key"
+  },
+  {
+   "draw": "m29",
+   "figure": "person",
+   "at": "29:Mateo",
+   "slot": "who1",
+   "dur": 1.0
+  },
+  {
+   "draw": "w29",
+   "figure": "week",
+   "at": "29:week",
+   "slot": "strip_mid",
+   "dur": 0.9
+  },
+  {
+   "draw": "s29",
+   "figure": "woman",
+   "at": "29:sister",
+   "slot": "who2",
+   "dur": 1.0,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "30:^"
+  },
+  {
+   "write": "a30",
+   "line": 30,
+   "text": "Which word is wrong?",
+   "slot": "ask1",
+   "from": "Which",
+   "accent": [
+    "wrong"
+   ]
+  },
+  {
+   "write": "b30",
+   "line": 30,
+   "text": "What is the right word?",
+   "slot": "ask2",
+   "from": "what",
+   "accent": [
+    "right"
+   ]
+  },
+  {
+   "write": "pc",
+   "line": 31,
+   "text": "Podcast A1-02",
+   "slot": "next",
+   "from": "podcast"
+  },
+  {
+   "draw": "ar",
+   "figure": "arrow",
+   "at": "31:there",
+   "slot": "nextarrow",
+   "dur": 0.6
+  }
+ ]
+}

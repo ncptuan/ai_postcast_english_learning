@@ -52,7 +52,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | --- | --- | --- |
 | 15 | To say no, put not after am, is, or are. I'm not going to read that book. | Lau hết. Viết `I'm not going to read that book.`, **not** màu. Vẽ quyển sách |
 | 16 | For a question, put am, is, or are first. You are going to study. Are you going to study this weekend? | Lau hết. Viết `You are going to study.` rồi `Are you going to study this weekend?`, vẽ mũi tên đưa **Are** lên đầu |
-| 17 | With she, start with is. Is she going to have pizza for dinner? | Viết `Is she going to have pizza for dinner?`, **Is** màu |
+| 17 | To ask about her, start with is. Is she going to have pizza for dinner? | Viết `Is she going to have pizza for dinner?`, **Is** màu |
 
 ### 6. Thử làm
 

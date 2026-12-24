@@ -162,3 +162,5 @@ A1-09 đến A1-12, A2-01 và NS-04 đến NS-06 cũng chưa có video podcast. 
 | 2026-12-23 | Review bước 7: 20 test đạt, còn 6 chỗ cần sửa và 5 chỗ nhỏ (tracking mục 7.5). Chưa sửa |
 | 2026-12-23 | Sửa hết 11 chỗ review nêu, thêm bước kiểm liên kết vào hai skill `apply-*` (24 test đạt). Bước 7 xong. Tiếp theo là bước 8. Bước 5 vẫn chờ Narron đăng và gửi link |
 | 2026-12-23 | Gộp bước 8 và 9 thành một lần chạy. Review giữa chừng: 19 kịch bản đã viết, 18 có audio, 1 video (đã cũ). 7 bài hoặc nhóm lượt cần sửa trước khi dựng tiếp (tracking mục 8.1) |
+| 2026-12-24 | Review sau khi chạy xong: 19 kịch bản, 18 audio, 1 video. Các lượt nêu ở 8.1 chưa sửa, 6 lượt audio nghi đọc sai (tracking mục 8.2). Bước 8 và 9 chưa xong |
+| 2026-12-24 | Narron hoãn NS-05 và NS-06. Sửa lời 10 bài, thu lại 15 lượt, lấy lại mốc từ. Dựng ảnh và đoạn thử A1-02 (tracking mục 8.3). Chờ Narron duyệt audio và bảng A1-02 |

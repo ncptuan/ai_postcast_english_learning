@@ -86,3 +86,7 @@ Sau khi sửa: 31 lượt khớp giữa `lesson.md` và txt, 516 từ, `pair_sta
 | Bước 1 | Câu rút gọn cho dễ nghe dễ thành quy tắc quá rộng ("the verb gets an s"). Soát riêng các chữ always, every, the verb | `narron-episode` |
 | Bước 1 | Podcast có trước thì tiêu đề giữ nguyên, kể cả khi trái `guest_into.md`; phải báo Narron | `references/lesson.md`, `narron-thumbnail` |
 | Review | Câu tóm quy tắc về câu hỏi ("questions use do or does") trái ngoại lệ who làm chủ ngữ mà podcast dạy. Soát câu tổng quát về câu hỏi và phủ định, rồi so với từng stop của podcast | `narron-episode` `references/lesson.md` |
+
+## Sửa sau review (2026-12-24)
+
+Đổi lời lượt 20, thu lại các lượt đó, lấy lại `words.json`. Câu mới và lý do: [tracking chung](lesson-A1-05-tracking.md) mục 8.1 đến 8.3. Narron chưa nghe duyệt.

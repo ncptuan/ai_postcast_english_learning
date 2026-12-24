@@ -22,10 +22,10 @@ Narron: [steady] Number one. She can, blank, chess. Play, or plays?
 Narron: [steady] Play. She can play chess. After can, there is no s.
 Narron: [steady] Number two. We are talking about the past. She, blank, speak several languages. Can, or could?
 [pause 3]
-Narron: [steady] Could. She could speak several languages.
+Narron: [steady] The word is could. She could speak several languages.
 Narron: [steady] Number three. You need a phone. Ask for it in the more polite way.
 [pause 3]
-Narron: [steady] Could I use your phone? That is a kind way to ask.
+Narron: [steady] The word is could. Could I use your phone? That is a kind way to ask.
 Narron: [steady] So, can for now. Could for the past, or for a polite question. Then the simple verb.
 Narron: [warmly] Now hear these words in real life. In our podcast, Dalia is sitting beside a pool. Her brother is in the water, and she has something to tell him.
 Narron: [steady] Dalia also remembers a day when she was little. She shouted in that pool. What did she shout? Listen for I can't, and the word after it.
