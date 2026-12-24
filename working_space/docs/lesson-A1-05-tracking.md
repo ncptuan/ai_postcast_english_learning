@@ -585,3 +585,12 @@ Dùng khi viết lại skill ở bước 6 và 7. Mỗi lần review thì thêm 
 - Narron chưa nghe audio và chưa duyệt video. Chưa ghi `lesson audio` trong `stamps.json`.
 - Narron chốt: lesson chỉ có phụ đề tiếng Anh. Đã xoá `.vi.srt` và `subs.vi.json` của A1-05, NS-02; sửa lệnh `srt`, skill `narron-video`, spec, plan, thiết kế và phiếu đăng A1-05.
 - Chưa dựng các video lesson còn lại: chờ Narron duyệt mẫu này.
+
+## 2026-12-24: video lesson A1-01
+
+- Narron yêu cầu dựng tiếp A1-01. Đã xuất `animation/A1-01-lesson/A1-01-lesson.vertical.mp4`, `A1-01-lesson.mp4` và `A1-01-lesson.en.srt`.
+- `board.json` mới. Phần dùng chung chỉ thêm: hình `ring`, các slot `tri1..3`, `land`, `town`.
+- Kiểm: không viết sớm, phụ đề không đè chữ, xem ảnh hai khung mỗi 5 giây và các mốc gạch chéo.
+- Còn ba chữ tính trễ quá 0,35 giây: "French." (câu 12) 0,41, "French?" (câu 14) 0,36, "France" (câu 20) 0,53. Chữ cuối là do mốc từ dài 0 giây.
+- Khác cột Bảng vì bảng chỉ viết chữ được nói: không vẽ mũi tên đổi câu (câu 8, 14), không gạch chân (câu 13, 17); câu 16 viết "am" thay cho "Yes, I am."; câu 26 viết "not", "yes or no question" thay cho "+ not", "Are you ...?"; câu 9 giữ câu sai đã gạch cạnh câu đúng.
+- Narron chưa nghe audio và chưa duyệt video. Chưa ghi `lesson audio`.
