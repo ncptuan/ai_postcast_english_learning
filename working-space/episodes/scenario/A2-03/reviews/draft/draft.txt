@@ -65,7 +65,7 @@ Narron: [warmly] Hey, Listener.
 Narron: [steady] Have you ever been to a festival? Lucía didn't ask about one day. She asked about her dad's whole life, up to that minute in the kitchen. Ever means at any time. Have goes first, then you, then ever, then been.
 Narron: [steady] The short answer uses have again. Yes, I have. Or no, I haven't.
 Narron: [clear] Don't say Did you ever been. Say Have you ever been.
-Narron: [gentle] So tonight you want to tell her that yes wasn't true. What's your plan when she comes out?
+Narron: [gentle] So tonight you want to tell her that your yes wasn't true. What's your plan when she comes out?
 Andrés: [unsure] I don't have a plan. If I start with the kitchen, and June, and the loud music, she goes back inside before I finish.
 Narron: [gentle] What's the one thing she needs to hear?
 Andrés: [steady] That I didn't stay home because of her songs.
@@ -88,7 +88,7 @@ Andrés: [soft] And last June, when you asked about the festival, I said yes. Th
 Andrés: [quiet] When I was young, I was always outside the gate, with your grandma and her corn. I heard everything. I never went in.
 Narron: [soft] She's very quiet.
 Andrés: [sad] She says, I looked for you for a long time, Dad. I looked at the park gate when I was singing.
-Andrés: [sad] Lucía, I'm sorry. I can't give you June again. Can I come in tonight?
+Andrés: [sad] Lucía, I'm sorry. I can't give you June back. Can I come in tonight?
 Narron: [gentle] She's holding out her hand for the ticket.
 Andrés: [unsure] She's reading the back. I have never. My writing is very bad.
 Andrés: [relieved] She says, row two has a free chair on the left. Sit there, so I can see you. And clap when the other people clap.

@@ -45,9 +45,21 @@
    "score": 8.0,
    "turns": 10,
    "secs": 32
+  },
+  "fresh-listen": {
+   "file": "review.md",
+   "gay": 0,
+   "cung": 2,
+   "score": 8.0,
+   "turns": 14,
+   "secs": 166
   }
  },
  "failed": {},
  "rounds": [],
- "gate": null
+ "gate": {
+  "passed": true,
+  "score": 8.0,
+  "by": "listen"
+ }
 }
