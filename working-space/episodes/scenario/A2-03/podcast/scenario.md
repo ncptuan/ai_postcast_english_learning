@@ -14,7 +14,7 @@ Lời thu: `working-space/episodes/scenario/A2-03/script/A2-03.txt` — chỉ c�
 | Hướng | Khách tâm sự và tự làm việc. Narron đề nghị nói hộ, Andrés từ chối |
 | Chỗ ngồi | Ghế trong vườn trước trường của con gái Andrés, tối thứ Sáu, sáu giờ. Hoà nhạc trong hội trường trường lúc bảy giờ |
 
-Lời thoại khoảng 2.000 từ, khoảng 12,5 phút ở 160 từ/phút. `[clear]` 4 lần: câu mở và ba lần dừng.
+Lời thoại 2.102 từ, khoảng 13,1 phút ở 160 từ/phút. `[clear]` 4 lần: câu mở và ba lần dừng.
 
 ## Chuyện
 
@@ -47,7 +47,7 @@ Lucía chỉ cho bố hàng ghế, nhìn về đó trước bài đầu, đeo v�
 Mốc: `I've never been to a concert`, `I've never been to a festival`, `she's never been to a concert`.
 
 > Hey, Listener.
-> I've never been to a concert. Andrés means all his life, from a little boy at that gate to this bench. Not one time. He doesn't need a day or a year for that. We say have, then never, then been. I have gets short, so you hear I've.
+> I've never been to a concert. Andrés means all his life, from the little boy at that gate to the man on this bench. Not one time. He doesn't need a day or a year for that. We say have, then never, then been. I have gets short, so you hear I've.
 > `[clear]` Don't say I never been. Say I've never been, with have.
 
 Quay lại: `So your mom's songs are from that gate. Does Lucía know about it?`
@@ -68,7 +68,7 @@ Quay lại: `So tonight you want to tell her that yes wasn't true. What's your p
 Mốc: `Narron. I've been to a concert`, tin nhắn cho mẹ, câu trả lời khi mẹ gọi.
 
 > Hey, Listener.
-> I've been to a concert. Andrés went into the hall, and now he's out here again. Been to means you went there and you came back. He doesn't say what time. His mom hears it, and she knows he did it.
+> I've been to a concert. Andrés went into the hall, and now he's out here again. Been to means you went there and you came back. He doesn't say when. His mom hears it, and she knows he did it.
 > `[clear]` When you're back from a place, say been to, not gone to.
 
 Quay lại: `Your mom wants the songs, and I think Lucía wants you too.`
