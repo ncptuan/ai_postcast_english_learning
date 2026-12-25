@@ -97,6 +97,10 @@
   "visuals": {
    "turns": 0,
    "secs": 0
+  },
+  "pack": {
+   "turns": 0,
+   "secs": 0
   }
  },
  "failed": {},
