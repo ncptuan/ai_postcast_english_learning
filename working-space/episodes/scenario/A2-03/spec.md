@@ -4,7 +4,7 @@ Giọng: học
 
 Đặc tả này khóa phần ngôn ngữ của tập A2-03 để soạn bài và dạy. File dạy tiếng Anh. Tên tập «Đã từng» chỉ là nhãn, không phải nội dung dạy. Không có kịch bản, không có hội thoại mẫu.
 
-Trục: **hiện tại hoàn thành (present perfect)**, lát **trải nghiệm tính đến bây giờ**, với ever và never. Không đối chiếu với quá khứ đơn: việc đó thuộc bậc B1. Core Inventory đặt «Present perfect» ở A2 và «Present perfect/past simple» ở B1 [1].
+Trục: **hiện tại hoàn thành (present perfect)**, lát **trải nghiệm tính đến bây giờ**, với ever và never. Không đối chiếu với quá khứ đơn: việc đó thuộc bậc B1. Core Inventory đặt «Present perfect» ở A2 và «Present perfect/past simple» ở B1 (lưới tr. 11; bảng tr. 40 tô thì này ở cả cột A1 và A2) [1].
 
 Việc làm được ở bậc này: «describe past activities and personal experiences», dòng CEFR mà Core Inventory trích ở dải A2+ [1].
 
@@ -19,7 +19,7 @@ Mọi dạng trong file có nguồn ở cuối, đọc ngày 2026-12-25. Chỗ c
 
 music trong «a music festival» [5] không tính là từ mới của tập.
 
-Từ cùng chủ đề đang chờ lát sau: **song** và **band**. Cả hai có trong danh sách A2 Key [8]. Lý do chờ: hỏi «đã từng đi» cần nơi hoặc sự kiện để đến, concert và festival làm được việc đó. song đã chờ từ tập A1-09 và vẫn chờ, cho A2-18 hoặc A2-21. film đã dùng ở A1-09, ở đây chỉ xuất hiện lại trong câu đối chiếu hình thái.
+Từ cùng chủ đề đang chờ lát sau: **song** và **band**. Cả hai có trong danh sách A2 Key [8]. Lý do chờ: hỏi «đã từng đi» cần nơi hoặc sự kiện để đến, concert và festival làm được việc đó. song đã chờ từ tập A1-09 và vẫn chờ, cho A2-18 hoặc A2-21. film đã dùng ở A1-09, ở đây chỉ xuất hiện lại trong hai câu in sẵn Has she seen this film before? và I've seen that film before.
 
 ## Cách dùng của tập
 
@@ -37,24 +37,27 @@ Hỏi:
 - Have you ever been to a festival? [5]
 - Have you ever been to a music festival? [5]
 - Have you ever been to Australia? [3]
+- Have you ever been to Greece? [1]
 - Have you ever met George? [2]
 - Has she seen this film before? [7]
+- Has she ever climbed the Eiffel Tower? [9]
 
 Nói:
 
 - I've never been to the stadium before. [6]
+- They haven't been to a concert. [9]
 - I've seen that film before. [2] [3]
 - Yes, but I've never met his wife. [2] (trả lời cho Have you ever met George?)
 - No, but I've been to Los Angeles. [2] (trả lời cho Have you ever been to San Francisco?)
 
 Trả lời ngắn, chỉ cho ngôi I:
 
-- Yes, I have. [6]
+- Yes, I have. [6] [9]
 - No, I haven't. [6]
 
 ### Câu ghép từ mẫu in sẵn và từ của tập
 
-Các câu này không in nguyên văn ở trang nào đã đọc. Chúng thay danh từ vào mẫu của [2], [5], [6].
+Các câu này không in nguyên văn ở trang nào đã đọc. Chúng thay danh từ vào mẫu của [2], [5], [6]. Ba câu ngôi he/she còn đổi chủ ngữ và dùng has theo bảng ở mục Hình thái.
 
 - Have you ever been to a concert?
 - I've been to a concert.
@@ -127,9 +130,18 @@ Câu hỏi trải nghiệm của tập dùng **been**, không dùng gone.
 
 **'s là has, không phải is.** He's been to a festival = He has been. Trong He's never won a gold medal, 's cũng là has [3].
 
-**Không gắn thời điểm đã xong.** British Council in câu sai «I have seen that film yesterday» và không dùng thì này với yesterday, last week, in 2017 [2]. Người soạn tránh các mốc đó trong câu hiện tại hoàn thành. Không sửa bằng cách dạy quá khứ đơn: phần đó thuộc B1. Câu trả lời của bài dừng ở Yes, I have. / No, I haven't., không kể tiếp lúc nào.
+**Không gắn thời điểm đã xong.** British Council in câu sai «I have seen that film yesterday» và không dùng thì này với yesterday, last week, in 2017 [2]. Người soạn tránh các mốc đó trong câu hiện tại hoàn thành. Không sửa bằng cách dạy quá khứ đơn: phần đó thuộc B1. Câu trả lời của bài là Yes, I have. / No, I haven't. hoặc hai câu đáp in sẵn ở trên (Yes, but I've never met his wife. / No, but I've been to Los Angeles.), không kể tiếp lúc nào.
 
 Câu của Core Inventory «Have they come back form the supermarket?» có lỗi in (form thay cho from). Không dùng câu đó.
+
+## Còn mở
+
+Đối chiếu ngày 2026-12-25. Cambridge Grammar, Cambridge Dictionary và trang CEFR của Council of Europe đều trả 403. Phần xác nhận hình thái vì thế dựa vào Core Inventory và British Council LearnEnglish, hai nguồn cùng có British Council, cộng các trích đoạn sách của Cambridge University Press. Chi tiết ở `auto/research/research.md`.
+
+- **Trả lời ngắn.** Yes, I have. có ở British Council [9] và một sách Cambridge [6]. No, I haven't. chỉ có ở sách Cambridge [6]. Vẫn dạy, nhưng chưa đủ hai nhà phát hành ngữ pháp.
+- **Trả lời ngắn ngôi he/she.** British Council in No, she hasn't. [9]. Chỉ một nguồn, tập không dạy. Không trang nào đã đọc in Yes, he has.
+- **Quy tắc been / gone.** Trong các trang đã đọc, chỉ British Council [2] nói thành quy tắc.
+- **Have you ever been to a concert?** Vẫn là câu ghép. Câu in sẵn gần nhất với concert là They haven't been to a concert. [9]
 
 ## Nguồn
 
@@ -148,3 +160,5 @@ Câu của Core Inventory «Have they come back form the supermarket?» có lỗ
 [7] Cambridge University Press. *All in One Grammar Answer Key*, trích đoạn, mục 3.1–3.3. https://assets.cambridge.org/97805217/16789/excerpt/9780521716789_excerpt.pdf
 
 [8] Cambridge English. *A2 Key and A2 Key for Schools Vocabulary List.* Tháng 8 năm 2025. https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf
+
+[9] British Council LearnEnglish Kids. «Present perfect - experiences». https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/present-perfect-experiences
