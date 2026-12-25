@@ -16,6 +16,26 @@
         "coat": "violet",
         "wear": ["cardigan"]
       }
+    },
+    {
+      "name": "Basia",
+      "color": [176, 206, 236],
+      "cutaway": true,
+      "look": {
+        "hair": "knot",
+        "hairColor": "amber",
+        "coat": "blue",
+        "wear": ["scarf"],
+        "wearColor": "kid"
+      }
+    }
+  ],
+  "cuts": [
+    {
+      "start": 68,
+      "end": 68,
+      "mark": "table",
+      "show": ["Basia", "Ewa"]
     }
   ]
 }
