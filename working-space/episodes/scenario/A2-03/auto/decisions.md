@@ -20,3 +20,6 @@
 - Dòng 15 đòi gạch dưới Have, you, ever, been mà bảng không có lệnh gạch dưới. Chọn viết lại «have you ever been» theo lời, ever màu vàng.
 - Dòng 13 bảng chỉ đòi «he's = he has». Viết «= he has» dưới câu He's, thêm «he is» bị gạch chéo. Vì lời đọc «It is not he is».
 - Dòng 30 giữ cổng, vé nhường chỗ cho hình người mẹ. Vì lời đang nói về mẹ.
+- Tiêu đề podcast trên upload.md lấy câu chuyện nào? Giữ «Her dad said he hates festivals» trong pair.md, thêm tiền tố `A2-03 | Podcast`. Vì skill lấy tiêu đề từ pair.md. Narron xem: thoại nói «I don't like them», nhẹ hơn «hates», và đây là một sự việc chứ không phải cả chuyện.
+- Dòng chuyện trên ảnh podcast? «Dad's first concert, and the truth». Vì tóm cả chuyện trong sáu từ.
+- «Bỏ dòng link» gồm cả link kênh không? Chỉ bỏ link video (Watch the lesson, Listen to the story, URL trong bài Facebook); giữ link kênh từ social_link.md. Vì các link kênh đã có thật. Không thêm dòng Donate vì social_link.md không có.
