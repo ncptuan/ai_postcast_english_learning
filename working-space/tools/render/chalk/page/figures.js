@@ -211,6 +211,11 @@ export const FIGURES = {
   // A1-12: a flat oval to circle one big word, and two arrows from it down to two people
   a112_oval: [C(50, 50, 48, 27)],
   a112_fork: [P([42, 22], [22, 78]), P([21, 64], [22, 78], [34, 72]), P([58, 22], [78, 78]), P([66, 72], [78, 78], [79, 64])],
+  // A2-03: life up to now, a sign that two forms are the same, and ways there and back
+  a203_timeline: [P([3, 50], [93, 50]), C(95, 50, 2), C(95, 50, .8)],
+  a203_equals: [P([16, 38], [84, 38]), P([16, 62], [84, 62])],
+  a203_arrow_back: [P([90, 50], [12, 50]), P([32, 32], [10, 50], [32, 68])],
+  a203_two_way: [P([10, 34], [88, 34]), P([70, 20], [90, 34], [70, 48]), P([90, 68], [12, 68]), P([30, 54], [10, 68], [30, 82])],
 };
 
 // A1-06: a house, and two women side by side

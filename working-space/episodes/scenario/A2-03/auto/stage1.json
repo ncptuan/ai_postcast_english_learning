@@ -93,6 +93,10 @@
    "changes": 0,
    "turns": 21,
    "secs": 47
+  },
+  "visuals": {
+   "turns": 82,
+   "secs": 363
   }
  },
  "failed": {},

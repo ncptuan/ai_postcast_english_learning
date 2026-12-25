@@ -15,3 +15,8 @@
 - File tracking lesson để đâu? `auto/lesson-tracking.md`, vì `working-space/docs/tracking/` ngoài vùng được ghi.
 - Có chờ duyệt kịch bản không? Không chờ; Narron duyệt trong pull request.
 - Sửa theo review: «His mum hears it» (dòng 114 podcast) không có trong bảng thay đổi, có đổi không? Đổi thành «mom», cả trong scenario.md. Vì review nêu tập ghi giọng Mỹ, và các chỗ «mum» khác đã đổi.
+- Andrés trông thế nào? Tóc ngắn sẫm, sơ mi trắng cổ xanh, không râu. Vì phiếu khách chỉ cho tuổi và thoại có «áo mới»; râu vẽ phấn trông như khẩu trang.
+- Podcast có cắt cảnh sang Lucía hay mẹ không? Không. Vì Lucía đi tới ghế và mẹ chỉ ở trong điện thoại; theo skill, người đi tới hay được nhắc thì vẫn giữ cảnh hai người.
+- Dòng 15 đòi gạch dưới Have, you, ever, been mà bảng không có lệnh gạch dưới. Chọn viết lại «have you ever been» theo lời, ever màu vàng.
+- Dòng 13 bảng chỉ đòi «he's = he has». Viết «= he has» dưới câu He's, thêm «he is» bị gạch chéo. Vì lời đọc «It is not he is».
+- Dòng 30 giữ cổng, vé nhường chỗ cho hình người mẹ. Vì lời đang nói về mẹ.
