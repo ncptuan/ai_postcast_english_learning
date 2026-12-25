@@ -57,6 +57,14 @@
   "fresh-apply": {
    "turns": 15,
    "secs": 28
+  },
+  "fresh-recheck": {
+   "file": "review-v2.md",
+   "gay": 0,
+   "cung": 0,
+   "score": 8.0,
+   "turns": 7,
+   "secs": 20
   }
  },
  "failed": {},
