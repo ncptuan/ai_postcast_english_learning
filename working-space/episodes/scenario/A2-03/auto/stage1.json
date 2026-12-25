@@ -25,6 +25,14 @@
   "review-fix": {
    "turns": 25,
    "secs": 62
+  },
+  "listen": {
+   "file": "review.md",
+   "gay": 0,
+   "cung": 8,
+   "score": 7.5,
+   "turns": 14,
+   "secs": 156
   }
  },
  "failed": {},
