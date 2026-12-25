@@ -53,6 +53,10 @@
    "score": 7.5,
    "turns": 0,
    "secs": 0
+  },
+  "fresh-apply": {
+   "turns": 0,
+   "secs": 0
   }
  },
  "failed": {},
