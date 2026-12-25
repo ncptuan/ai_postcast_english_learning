@@ -1,6 +1,7 @@
 """Write words.json: the time of every script word in a lesson's audio.
 
-Usage: python3 align_words.py <script.txt> <audio 16 kHz mono wav> <out words.json>
+Usage: python3 align_words.py <script.txt> <audio 16 kHz mono wav> <out words.json> [out heard.json]
+heard.json lists, for each line that differs, the script words not heard and the words heard instead.
 Needs faster-whisper on PYTHONPATH. Words are the script's words, never Whisper's.
 Whisper often starts a word inside the silence before it, so a word next to a
 silence is moved to where the voice really starts.
@@ -84,6 +85,26 @@ def fill(words, silences=()):
         i = j
 
 
+def differences(words, script_words, heard, links):
+    """{line: {"missed": [...], "extra": [...], "words": n}} for lines the listener did not hear as written."""
+    found, size = {}, {}
+    line_of = [words[i]["line"] for i, _ in script_words]
+    for line in line_of:
+        size[line] = size.get(line, 0) + 1
+    def at(line):
+        return found.setdefault(line, {"missed": [], "extra": [], "words": size[line]})
+    for src, (_, token) in enumerate(script_words):
+        if src not in links:
+            at(line_of[src])["missed"].append(token)
+    owner = {dst: line_of[src] for src, dst in links.items()}
+    line = line_of[0]
+    for dst, word in enumerate(heard):
+        line = owner.get(dst, line)
+        if dst not in owner:
+            at(line)["extra"].append(word["t"])
+    return dict(sorted(found.items()))
+
+
 def main():
     script, wav, out = sys.argv[1:4]
     lines = align_cues.spoken_lines(script)
@@ -115,6 +136,9 @@ def main():
         word["t0"], word["t1"] = round(float(word["t0"]), 3), round(float(word["t1"]), 3)
     Path(out).write_text(json.dumps(words, indent=1) + "\n")
 
+    if len(sys.argv) > 4:
+        found = differences(words, script_words, heard, links)
+        Path(sys.argv[4]).write_text(json.dumps(found, ensure_ascii=False, indent=1) + "\n")
     missed = [w for w in words if w.get("guessed")]
     print(f"words {len(words)}  matched {len(words) - len(missed)}  guessed {len(missed)}")
     for w in missed:

@@ -1,6 +1,6 @@
 # Plan: workflow tự động cho Narron
 
-Lập ngày 2026-12-24. Cập nhật 2026-12-25. Trạng thái: **Bước 0 và 0b xong, stage 1 chạy giả đạt trên GitHub; lần chạy Claude thật đầu tiên dừng ở `spec` vì máy thiếu `socat`, đã sửa, chưa chạy lại**.
+Lập ngày 2026-12-24. Cập nhật 2026-12-25. Trạng thái: **Bước 0 và 0b xong, stage 1 chạy giả đạt trên GitHub; A2-03 chạy thật tới `final`, đạt 8 điểm, còn `visuals` và `pack`. Stage 2 đã viết, chưa chạy trên GitHub**.
 Mẫu tham khảo: `ai-historical-video/.github` và `working-space/tools/auto`, `tools/ci` của repo đó.
 
 ## 1. Đích đến
@@ -298,7 +298,14 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 - [x] Chạy giả trên GitHub (`dry_run=true`), rồi đóng PR và xoá nhánh `dryrun/A2-03-script`.
 - [x] Lỗi gặp trên GitHub mà máy Mac không lộ: thiếu `numpy` (bước `visuals`); thiếu `socat` nên Claude không chạy được lệnh shell nào (bước `spec`, lần chạy thật 1).
 - [x] `probe_shell.py`: trước stage 1, chạy Claude Code thật với API giả trên localhost để thử các lệnh skill cần. Không tốn hạn mức, hỏng thì dừng ngay tại đó.
-- [ ] Stage 2: `stage-2-video.yml`, không gọi Claude, chạy sau khi PR 1 được merge.
+- [x] Stage 2: `.github/workflows/stage-2-video.yml` và `tools/auto/stage2.py`. Không gọi Claude, không cần khoá nào, kể cả R2.
+  - Tự chạy khi PR 1 được merge (khi `auto/stage1.json` trên `main` đổi). PR 1 dở dang thì từ chối.
+  - `prep` kiểm nội dung và chọn giọng cho khách mới: giọng Kokoro đúng giới tính, ít dùng nhất. `voice` thu, cho máy nghe lại, thu lại câu Narron đọc sai (tối đa 3 lượt, giữ lượt tốt nhất), căn từ. `render` ra 4 video ở 4 máy. `finish` kiểm khổ hình, độ dài, tiếng rồi mở PR 2.
+  - mp3 và mp4 nằm trong Artifacts của lần chạy, giữ 30 ngày. Lấy về Mac: `python3 working-space/tools/auto/stage2.py get {ID}`. Muốn cất lâu hơn trên R2 thì thêm sau.
+  - Câu chưa ưng: chạy tay với ô `redo_podcast` / `redo_lesson`. Giọng Kokoro của khách đọc lại y hệt, muốn khác phải sửa lời.
+- [x] Bảng phấn chịu được mốc giờ thật lệch chút ít: nét cuối được vẽ nhanh hơn (tối đa gấp đôi) nếu lệnh xoá tới sớm. Thử 20 lesson với mốc ước lượng: trước khi sửa 1 lesson không mở được, và A1-05 với giọng từ GitHub cũng vậy.
+- [x] Chạy trọn stage 2 trên Mac với A1-05: giọng lấy từ `env-test`, còn lại chạy thật, GitHub giả.
+- [x] Xoá `env-test.yml`, stage 2 đã thay nó.
 - [ ] Quét gitleaks trong workflow. Hiện dựa vào push protection của GitHub.
 
 ### Bước 2. Giai đoạn 1 thật

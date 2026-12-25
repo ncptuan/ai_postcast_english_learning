@@ -288,6 +288,15 @@ for (const op of board.ops) {
   }
 }
 // ───── erases
+// A recording can put an erase a moment before the chalk is down. Then the last word, or the drawing, is made faster,
+// from the moment it starts, up to twice as fast. More than that is a mistake in board.json.
+function hurry(e, at) {
+  const tail = e.words.length ? e.words.at(-1).strokes : e.strokes, from = tail[0].t0, rate = (at - from) / (e.t1 - from);
+  if (!(rate >= .5)) return false;
+  for (const s of tail) { s.t0 = from + (s.t0 - from) * rate; s.t1 = from + (s.t1 - from) * rate; }
+  e.t1 = at;
+  return true;
+}
 for (const op of board.ops) {
   if (!op.erase) continue;
   const at = op.at.endsWith(':^') ? anchor(op.at).t0 - LEAD : anchor(op.at).t0;
@@ -303,7 +312,7 @@ for (const op of board.ops) {
   });
   const group = { at, box: null };
   for (const e of targets) {
-    if (e.t1 > at + 1e-3) throw new Error(`erase at ${at.toFixed(2)} cuts ${e.id}, finished at ${e.t1.toFixed(2)}`);
+    if (e.t1 > at + 1e-3 && !hurry(e, at)) throw new Error(`erase at ${at.toFixed(2)} cuts ${e.id}, finished at ${e.t1.toFixed(2)}`);
     e.erase = group;
     for (const s of e.strokes) {
       const { x0, y0, W: sw, H: sh, R } = s.sprite, b = [x0, y0, x0 + sw / R, y0 + sh / R];

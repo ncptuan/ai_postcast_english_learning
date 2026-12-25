@@ -1,0 +1,148 @@
+# Stage 2: từ nội dung đã duyệt tới PR có giọng và 4 video. Không gọi Claude, không cần khoá nào.
+# Tự chạy khi PR của stage 1 được merge. Chạy tay để làm lại, hoặc cho ID viết tay.
+name: stage-2-video
+on:
+  push:
+    branches: [main]
+    paths: ["working-space/episodes/scenario/*/auto/stage1.json"]
+  workflow_dispatch:
+    inputs:
+      episode_id:
+        description: "ID, ví dụ A2-03"
+        required: true
+      redo_podcast:
+        description: "Podcast: số các câu cần đọc lại, ví dụ 14,33. Các câu khác giữ nguyên"
+        default: ""
+      redo_lesson:
+        description: "Lesson: số các câu cần đọc lại"
+        default: ""
+      again:
+        description: "Làm lại dù video đã được duyệt"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: stage-2
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+env:
+  STAGE2_OUT: ${{ github.workspace }}/.stage2-out
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      id: ${{ steps.prep.outputs.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, filter: "blob:none", persist-credentials: false }
+      - id: prep
+        env:
+          EPISODE: ${{ inputs.episode_id }}
+          SINCE: ${{ github.event.before }}
+          AGAIN: ${{ inputs.again && '--again' || '' }}
+        run: python3 -B working-space/tools/auto/stage2.py prep --episode "$EPISODE" --since "$SINCE" $AGAIN
+  voice:
+    needs: prep
+    if: needs.prep.outputs.id != ''
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [podcast, lesson]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      ID: ${{ needs.prep.outputs.id }}
+      SIDE: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/huggingface
+          key: hf-voice-749d1c1a-f3ff3571
+      # Từng câu đã thu của ID này. Lần chạy lại chỉ thu câu mới hoặc câu được yêu cầu.
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: working-space/episodes/scenario/${{ env.ID }}/audio
+          key: lines-${{ env.ID }}-${{ matrix.side }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: lines-${{ env.ID }}-${{ matrix.side }}-
+      - name: Cài công cụ
+        run: sh working-space/tools/ci/setup-env.sh system align voice
+      - name: Tạo giọng, nghe lại, căn từ
+        env:
+          REDO: ${{ matrix.side == 'podcast' && inputs.redo_podcast || matrix.side == 'lesson' && inputs.redo_lesson || '' }}
+          # Số khác cho cách đọc khác. Lần đầu luôn là 1 để chạy lại vẫn ra đúng giọng đó.
+          TAKE: ${{ (inputs.redo_podcast || inputs.redo_lesson) && github.run_number || '1' }}
+        run: python3 -B working-space/tools/auto/stage2.py voice "$ID" "$SIDE" --redo "$REDO" --take "$TAKE"
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: always()
+        with:
+          path: working-space/episodes/scenario/${{ env.ID }}/audio
+          key: lines-${{ env.ID }}-${{ matrix.side }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ env.ID }}-voice-${{ matrix.side }}
+          path: ${{ env.STAGE2_OUT }}
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+          overwrite: true
+  render:
+    needs: [prep, voice]
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [podcast, lesson]
+        form: [long, short]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      ID: ${{ needs.prep.outputs.id }}
+      SIDE: ${{ matrix.side }}
+      FORM: ${{ matrix.form }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: "22" }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: "${{ env.ID }}-voice-${{ matrix.side }}", path: working-space }
+      - name: Cài công cụ
+        run: sh working-space/tools/ci/setup-env.sh system chalk podcast
+      - name: Render
+        run: python3 -B working-space/tools/auto/stage2.py render "$ID" "$SIDE" "$FORM"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ env.ID }}-${{ matrix.side }}-${{ matrix.form }}
+          path: ${{ env.STAGE2_OUT }}
+          include-hidden-files: true
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
+          overwrite: true
+  finish:
+    needs: [prep, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: read
+    env:
+      ID: ${{ needs.prep.outputs.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { pattern: "${{ env.ID }}-*", path: working-space, merge-multiple: true }
+      - name: Cài công cụ
+        run: sh working-space/tools/ci/setup-env.sh system
+      - name: Kiểm và mở PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B working-space/tools/auto/stage2.py finish "$ID"

@@ -7,6 +7,7 @@ Requires faster-whisper on PYTHONPATH and a 16 kHz mono wav as the second argume
 import json
 import re
 import sys
+import unicodedata
 import wave
 from pathlib import Path
 
@@ -37,7 +38,8 @@ def spoken_lines(script_path):
 
 
 def tokens(text):
-    text = text.lower().replace("é", "e").replace("’", "'")
+    text = unicodedata.normalize("NFKD", text.lower())   # Lucía is heard as lucia
+    text = "".join(c for c in text if not unicodedata.combining(c)).replace("’", "'")
     text = text.replace("'", "")
     return re.findall(r"[a-z0-9]+", text)
 

@@ -65,6 +65,16 @@ def classify(text: str) -> str:
     return next((kind for kind, pattern in KINDS if pattern.search(text)), "other")
 
 
+def refused(denials: list[dict]) -> list[str]:
+    """Which tools and programs were not allowed. Only program names: the rest of a command stays private."""
+    names = set()
+    for d in denials:
+        tool, line = d.get("tool_name", "?"), str((d.get("tool_input") or {}).get("command", ""))
+        programs = [m[1] for part in re.split(r"&&|\|\||[;|\n]", line) if (m := re.match(r"\s*([a-z][a-z0-9_.-]{0,20})(?=\s|$)", part))]
+        names.add(f"{tool}({' '.join(dict.fromkeys(programs))[:60]})" if programs else tool)
+    return sorted(names)
+
+
 def outcome(stdout: str, stderr: str, code: int) -> dict:
     """Turns and seconds of a finished session. Raises StepFailed when it did not finish."""
     result = {}
@@ -80,7 +90,7 @@ def outcome(stdout: str, stderr: str, code: int) -> dict:
     if code or not result or result.get("is_error"):
         kind = classify(f"{result.get('result') or ''}\n{stderr}"[-3000:])
         raise StepFailed(kind, f"Claude dừng với mã {code}, loại lỗi {kind}")
-    return {"turns": result.get("num_turns", 0), "denied": sorted({d.get("tool_name", "?") for d in result.get("permission_denials") or []})}
+    return {"turns": result.get("num_turns", 0), "denied": refused(result.get("permission_denials") or [])}
 
 
 def environment() -> dict:
