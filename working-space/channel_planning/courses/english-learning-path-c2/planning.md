@@ -53,7 +53,7 @@ Mua sắm nằm ở tập A2-08 Hơn với than và tập A2-09 Nhất trong nh�
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A2-01 | Sắp xếp ngày mai | Hiện tại tiếp diễn cho tương lai |  | Đi lại và dịch vụ | Lịch | Reviewed |  |
 | A2-02 | Sẽ hay định | will và going to |  | Đi lại và dịch vụ, lát khác | Thông báo ngắn | Reviewed | [A2-02](../../../episodes/scenario/A2-02/spec.md) |
-| A2-03 | Đã từng | Hiện tại hoàn thành (present perfect) | Chưa đối chiếu với quá khứ đơn. Việc đó là tập B1 | Giải trí, lát khác |  | Chưa |  |
+| A2-03 | Đã từng | Hiện tại hoàn thành (present perfect) | Chưa đối chiếu với quá khứ đơn. Việc đó là tập B1 | Giải trí, lát khác |  | Rồi | [A2-03](../../../episodes/scenario/A2-03/spec.md) |
 | A2-04 | Đang thì xảy ra | Quá khứ tiếp diễn (past continuous) | Câu hỏi wh ở quá khứ. Kể việc đã qua là tình huống | Tính từ tính cách, mô tả, cảm xúc: 2–3 từ cảm xúc |  | Chưa |  |
 | A2-05 | Phải làm | have to | Nói nghĩa vụ | Công việc |  | Chưa |  |
 | A2-06 | Nên thế | should | Lời khuyên, không gộp với gợi ý | Học tập |  | Chưa |  |
