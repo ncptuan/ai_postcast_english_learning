@@ -14,7 +14,7 @@ Lời thu: `working-space/episodes/scenario/A2-03/script/A2-03.txt` — chỉ c�
 | Hướng | Khách tâm sự và tự làm việc. Narron đề nghị nói hộ, Andrés từ chối |
 | Chỗ ngồi | Ghế trong vườn trước trường của con gái Andrés, tối thứ Sáu, sáu giờ. Hoà nhạc trong hội trường trường lúc bảy giờ |
 
-Lời thoại 2.102 từ, khoảng 13,1 phút ở 160 từ/phút. `[clear]` 4 lần: câu mở và ba lần dừng.
+Lời thoại 2.103 từ, khoảng 13,1 phút ở 160 từ/phút. `[clear]` 4 lần: câu mở và ba lần dừng.
 
 ## Chuyện
 
@@ -61,7 +61,7 @@ Mốc: `Narron, have you ever been to a concert?`, `And have you ever been to a 
 > The short answer uses have again. Yes, I have. Or no, I haven't.
 > `[clear]` Don't say Did you ever been. Say Have you ever been.
 
-Quay lại: `So tonight you want to tell her that yes wasn't true. What's your plan when she comes out?`
+Quay lại: `So tonight you want to tell her that your yes wasn't true. What's your plan when she comes out?`
 
 ## Lần dừng 3 — I've been to
 
