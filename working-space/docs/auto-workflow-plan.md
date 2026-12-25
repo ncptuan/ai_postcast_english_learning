@@ -165,7 +165,12 @@ Mỗi bước xong mới sang bước sau.
 - [x] Khoá riêng cho bucket này: đã thử ghi, đọc, xoá được, và không vào được bucket của kênh kia (2026-12-24).
 - Quyết định 2026-12-24: **không tải media của 20 ID cũ lên R2**, giữ ở máy. R2 chỉ chứa file do workflow tạo cho ID mới. Trên máy có 947 file, khoảng 1,9 GB, khớp giữa hai thư mục sao lưu.
 - [x] Viết engine giọng chạy không cần app Voicebox (`render_dialogue.py --engine local`), cùng model và cùng mẫu giọng Narron. Thử 6 câu trên Mac, chỉ dùng CPU, giới hạn 2 luồng: khoảng 1 giây xử lý cho 1 giây tiếng, chưa tính lúc nạp model.
-- [x] Sửa renderer podcast cho Linux (font Liberation Sans, Pillow cài riêng), viết `tools/ci/setup-env.sh` và workflow tạm `env-test.yml`. **Chưa chạy trên runner.**
+- [x] Sửa renderer podcast cho Linux (font Liberation Sans, Pillow cài riêng), viết `tools/ci/setup-env.sh` và workflow tạm `env-test.yml`.
+- [x] Chạy `env-test` lần 1 (2026-12-25, repo private, runner 2 nhân / 7 GB RAM):
+  - Lesson A1-05: đạt. Tạo giọng 654 giây cho 206 giây âm thanh, căn từ 51 giây, khớp 449/454 từ.
+  - Podcast A1-05: tạo xong cả 133/133 câu trong khoảng 21 phút, rồi máy mất liên lạc ở bước ghép file. Nguyên nhân gần như chắc chắn là hết RAM: ghép 133 file cùng lúc tốn 2,4 GB (đo trên Mac) trong khi model giọng còn trong RAM.
+  - Đã sửa `voicebox_engine.py`: chỉnh từng câu rồi mới nối, tốn 0,08 GB, âm thanh ra giống hệt cách cũ.
+- [ ] Chạy lại `env-test` để có giọng podcast và thời gian render cả bốn video.
 - [ ] Thử giọng cách A trên runner: một lesson, rồi một podcast. Không đạt thì chuyển sang cách B, không kéo dài việc thử.
 - [ ] Render thử một podcast và một lesson trên runner, so ảnh với bản Mac.
 - [ ] Lấy mốc từ trên runner, so với `words.json` cũ.

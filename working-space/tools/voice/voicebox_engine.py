@@ -10,12 +10,15 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
+import tempfile
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 BASE = "http://127.0.0.1:17493"
@@ -85,20 +88,33 @@ def generate(profile_id: str, engine: str, text: str, out: Path) -> None:
 
 
 def stitch(parts: list[tuple[Path, float, float]], out: Path) -> None:
-    args, chains = [], []
-    for i, (path, tempo, pause) in enumerate(parts):
-        args += ["-i", str(path)]
-        chains.append(
-            f"[{i}:a]atempo={tempo},loudnorm=I=-18:TP=-1.5:LRA=11,"
-            f"aresample=44100,aformat=channel_layouts=mono,apad=pad_dur={pause}[a{i}]"
+    """Level each part on its own, then join them.
+
+    One ffmpeg holding every part needs over 2 GB for a podcast, which killed a 7 GB runner
+    that still had the voice models in memory.
+    """
+    with tempfile.TemporaryDirectory() as tmp:
+        def level(job: tuple[int, tuple[Path, float, float]]) -> Path:
+            i, (path, tempo, pause) = job
+            done = Path(tmp) / f"{i:04d}.wav"
+            subprocess.run(
+                ["ffmpeg", "-v", "error", "-y", "-i", str(path), "-af",
+                 f"atempo={tempo},loudnorm=I=-18:TP=-1.5:LRA=11,"
+                 f"aresample=44100,aformat=channel_layouts=mono,apad=pad_dur={pause}",
+                 "-c:a", "pcm_f32le", str(done)],
+                check=True,
+            )
+            return done
+
+        with ThreadPoolExecutor(min(4, os.cpu_count() or 1)) as pool:
+            levelled = list(pool.map(level, enumerate(parts)))
+        listing = Path(tmp) / "parts.txt"
+        listing.write_text("".join(f"file '{p.name}'\n" for p in levelled))
+        subprocess.run(
+            ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(listing),
+             "-c:a", "libmp3lame", "-b:a", "128k", str(out)],
+            check=True,
         )
-    joined = "".join(f"[a{i}]" for i in range(len(parts)))
-    graph = ";".join(chains) + f";{joined}concat=n={len(parts)}:v=0:a=1[out]"
-    subprocess.run(
-        ["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", graph, "-map", "[out]",
-         "-c:a", "libmp3lame", "-b:a", "128k", str(out)],
-        check=True,
-    )
 
 
 def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Path, tempo_override: float | None = None,
