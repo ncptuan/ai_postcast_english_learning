@@ -1,0 +1,98 @@
+# TẠM: thử giọng, căn từ và render trên runner Linux (Bước 0 của working-space/docs/auto-workflow-plan.md).
+# Không gọi Claude, không dùng khoá nào, không commit gì. Kết quả tải ở mục Artifacts, tự xoá sau 7 ngày.
+# Xoá file này khi đã chốt cách tạo giọng.
+name: env-test
+on:
+  push:
+    branches: [ci/env-test]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: env-test
+  cancel-in-progress: true
+env:
+  ID: A1-05
+  EP: working-space/episodes/scenario/A1-05
+defaults:
+  run:
+    shell: bash
+jobs:
+  voice:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { side: lesson, name: A1-05-lesson, args: "--tempo 0.85" }
+          - { side: podcast, name: A1-05, args: "" }
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-voice-749d1c1a-f3ff3571
+      - name: Cài công cụ
+        run: nproc; free -g | head -2; time sh working-space/tools/ci/setup-env.sh system align voice
+      - name: Tạo giọng
+        run: |
+          set -o pipefail
+          start=$(date +%s)
+          ~/.venvs/voice/bin/python -W ignore working-space/tools/voice/render_dialogue.py "$EP/script/${{ matrix.name }}.txt" --engine local ${{ matrix.args }}
+          secs=$(( $(date +%s) - start ))
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$EP/audio/${{ matrix.name }}.mp3")
+          echo "- ${{ matrix.side }}: tạo giọng ${secs}s cho ${dur}s âm thanh" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Căn từ
+        run: |
+          ffmpeg -v error -y -i "$EP/audio/${{ matrix.name }}.mp3" -ac 1 -ar 16000 /tmp/a.wav
+          mkdir -p out
+          start=$(date +%s)
+          # Cả hai bên: cho máy nghe lại từng từ để so với kịch bản
+          ~/.venvs/align/bin/python working-space/tools/align/align_words.py "$EP/script/${{ matrix.name }}.txt" /tmp/a.wav out/words.json | tee out/heard.txt
+          if [ "${{ matrix.side }}" = podcast ]; then
+            ~/.venvs/align/bin/python working-space/tools/align/align_cues.py "$EP/video/$ID" /tmp/a.wav | tee out/cues.txt
+            cp "$EP/video/$ID/cues.json" out/
+          fi
+          echo "- ${{ matrix.side }}: căn từ $(( $(date +%s) - start ))s" | tee -a "$GITHUB_STEP_SUMMARY"
+          cp "$EP/audio/${{ matrix.name }}.mp3" out/
+      - uses: actions/upload-artifact@v4
+        with: { name: "voice-${{ matrix.side }}", path: out, retention-days: 7 }
+  render:
+    needs: voice
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { side: lesson, form: vertical }
+          - { side: lesson, form: landscape }
+          - { side: podcast, form: portrait }
+          - { side: podcast, form: landscape }
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/download-artifact@v4
+        with: { name: "voice-${{ matrix.side }}", path: in }
+      - name: Cài công cụ
+        run: sh working-space/tools/ci/setup-env.sh system ${{ matrix.side == 'lesson' && 'chalk' || 'podcast' }}
+      - name: Render
+        run: |
+          mkdir -p "$EP/audio"; cp in/*.mp3 "$EP/audio/"
+          start=$(date +%s)
+          if [ "${{ matrix.side }}" = lesson ]; then
+            cp in/words.json "$EP/video/$ID-lesson/words.json"
+            WORKERS=$(nproc) node working-space/tools/render/chalk/render.mjs "$EP/video/$ID-lesson" full ${{ matrix.form }}
+          else
+            cp in/cues.json "$EP/video/$ID/cues.json"
+            python3 skills/create_video_and_thumbnails/narron-video/scripts/check_cues.py "$EP/video/$ID/cues.json" || echo "- cảnh báo: check_cues không đạt" >> "$GITHUB_STEP_SUMMARY"
+            node working-space/tools/render/podcast/render_episode.mjs "$EP/video/$ID" ${{ matrix.form }}
+          fi
+          echo "- render ${{ matrix.side }} ${{ matrix.form }}: $(( $(date +%s) - start ))s" | tee -a "$GITHUB_STEP_SUMMARY"
+          mkdir out; find working-space/publish/media/$ID -name '*.mp4' -exec cp {} out/ \;
+          ls -l out; test -n "$(ls out)"
+      - uses: actions/upload-artifact@v4
+        with: { name: "video-${{ matrix.side }}-${{ matrix.form }}", path: out, retention-days: 7 }

@@ -18,6 +18,7 @@ Usage:
 
 Local and free (open the Voicebox app first; voices are in voicebox_voices.json):
     python3 render_dialogue.py episodes/episode.example.txt --engine voicebox
+The same models without the app, on the CPU (Linux runner): --engine local
 """
 
 from __future__ import annotations
@@ -210,7 +211,11 @@ def render_voicebox(args: argparse.Namespace) -> None:
     if out.exists() and not args.force:
         raise SystemExit(f"{out} already exists. Use --force to replace it, or --out for another file.")
     out.parent.mkdir(parents=True, exist_ok=True)
-    voicebox_engine.render(turns, voices, out, args.tempo)
+    backend = None
+    if args.engine == "local":
+        from local_engine import LocalBackend
+        backend = LocalBackend()
+    voicebox_engine.render(turns, voices, out, args.tempo, backend)
     print(out)
 
 
@@ -220,12 +225,12 @@ def main() -> None:
     parser.add_argument("--voices", type=Path, default=HERE / "voices.json")
     parser.add_argument("--out", type=Path, default=None, help="Output mp3 (default: out/<script name>.mp3)")
     parser.add_argument("--model", default="eleven_v4", help="ElevenLabs model")
-    parser.add_argument("--engine", choices=["elevenlabs", "voicebox"], default="elevenlabs")
-    parser.add_argument("--tempo", type=float, default=None, help="voicebox: speech speed for this run, e.g. 0.85 (slower)")
-    parser.add_argument("--force", action="store_true", help="voicebox: overwrite an existing mp3")
+    parser.add_argument("--engine", choices=["elevenlabs", "voicebox", "local"], default="elevenlabs")
+    parser.add_argument("--tempo", type=float, default=None, help="voicebox, local: speech speed for this run, e.g. 0.85 (slower)")
+    parser.add_argument("--force", action="store_true", help="voicebox, local: overwrite an existing mp3")
     args = parser.parse_args()
 
-    if args.engine == "voicebox":
+    if args.engine != "elevenlabs":
         render_voicebox(args)
         return
 

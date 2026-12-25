@@ -23,7 +23,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / "pydeps"))
+if sys.platform == "darwin":   # pydeps holds the macOS build of Pillow; Linux installs its own
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "pydeps"))
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
@@ -55,6 +56,9 @@ FONT_CANDIDATES = [
     "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
     "/System/Library/Fonts/Supplemental/Arial.ttf",
     "/Library/Fonts/Arial Bold.ttf",
+    # Linux: drawn with the same letter widths as Arial, so lines wrap at the same words
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf",
 ]
 
 # 9:16. The channel name and the description cover the bottom of the phone
@@ -81,7 +85,7 @@ def font(size):
     for path in FONT_CANDIDATES:
         if Path(path).exists():
             return ImageFont.truetype(path, size)
-    return ImageFont.load_default()
+    raise SystemExit("No subtitle font. On Linux run: sh tools/ci/setup-env.sh system")
 
 
 FONT = font(px(34))

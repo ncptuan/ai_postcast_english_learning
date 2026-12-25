@@ -1,0 +1,5 @@
+# Word times (align_words.py, align_cues.py). av is pinned: another version breaks faster-whisper 1.2.1 on Linux.
+faster-whisper==1.2.1
+ctranslate2==4.9.3
+av==18.1.1
+numpy<3

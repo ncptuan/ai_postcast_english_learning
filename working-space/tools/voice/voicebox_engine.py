@@ -101,11 +101,13 @@ def stitch(parts: list[tuple[Path, float, float]], out: Path) -> None:
     )
 
 
-def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Path, tempo_override: float | None = None) -> None:
+def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Path, tempo_override: float | None = None,
+           backend=None) -> None:
+    """`backend` replaces the Voicebox app (see local_engine.py)."""
     if not shutil.which("ffmpeg"):
         raise SystemExit("The voicebox engine needs ffmpeg on PATH.")
-    profiles = {p["name"]: p["id"] for p in call("/profiles")}
-    part_dir = out.parent / f"{out.stem}-voicebox-parts"
+    profiles = {} if backend else {p["name"]: p["id"] for p in call("/profiles")}
+    part_dir = out.parent / f"{out.stem}-{backend.parts_suffix if backend else 'voicebox-parts'}"
     part_dir.mkdir(parents=True, exist_ok=True)
 
     parts: list[tuple[Path, float, float]] = []
@@ -119,7 +121,7 @@ def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Pa
             continue
         index += 1
         spec = voices[speaker]
-        profile_id, engine = resolve(speaker, spec, profiles)
+        profile_id, engine = backend.resolve(speaker, spec) if backend else resolve(speaker, spec, profiles)
         text = clean_text(raw, engine)
         if not text:
             continue
@@ -129,7 +131,7 @@ def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Pa
         state = "cached"
         if not part.exists():
             started = time.time()
-            generate(profile_id, engine, text, part)
+            (backend.generate if backend else generate)(profile_id, engine, text, part)
             state = f"{time.time() - started:.0f}s"
         print(f"{index}/{total} {speaker}: {state}", flush=True)
         parts.append((part, tempo_override or float(spec.get("tempo", DEFAULT_TEMPO)), PAUSE_SECONDS))
