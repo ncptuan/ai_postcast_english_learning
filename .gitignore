@@ -15,3 +15,11 @@ working-space/episodes/scenario/*/video/*-lesson/out/
 working-space/**/.env
 working-space/**/voices.json
 _migration/manifest.json
+
+# other people's documents and subtitles, kept on this machine only
+_bmad-output/**/imports/
+*DownSub.com*
+working-space/docs/NS-06/kaken*.pdf
+# RicksClips: its licence forbids publishing the files
+**/ricksclips/
+**/RicksClipsSkill/
