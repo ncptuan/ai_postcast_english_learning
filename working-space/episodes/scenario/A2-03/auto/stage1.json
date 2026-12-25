@@ -9,6 +9,10 @@
   "spec-review": {
    "turns": 0,
    "secs": 0
+  },
+  "write": {
+   "turns": 0,
+   "secs": 0
   }
  },
  "failed": {},
