@@ -1,0 +1,34 @@
+Narron: [clear] Someone asks you about a concert. You want to say, not one time in my life. Which words do you need?
+Narron: [warmly] Hi, I'm Narron. In this short lesson, you will learn three ways to talk about your life.
+Narron: [steady] Here is the big idea. We use have and been to talk about our life up to now. We don't say when.
+Narron: [steady] Start here. I've been to a concert.
+Narron: [steady] I went there, and I came back. It happened some time before now. I've is short for I have.
+Narron: [steady] We don't need the day or the year. The important thing is that it happened.
+Narron: [steady] With a film, we say it this way. I've seen that film before.
+Narron: [clear] Be careful with gone. She's gone to Paris for a week. She is not back. But with been, the person is back.
+Narron: [steady] Now, not one time. I've never been to a concert.
+Narron: [steady] Never goes after have, and before been. I've never been to the stadium before.
+Narron: [steady] You can use never for many places. I've never been to a festival.
+Narron: [steady] For she or he, we use has. She's never been to a concert. Here, she's means she has.
+Narron: [steady] He's been to a festival. That is, he has been. It is not he is.
+Narron: [steady] To ask, put have first. Have you ever been to a concert?
+Narron: [steady] First have, then you, then ever, then been.
+Narron: [steady] Ever means at any time in your life. Have you ever been to Australia?
+Narron: [steady] You can answer short. Yes, I have. Or, no, I haven't.
+Narron: [steady] Here is another good answer. Have you ever been to San Francisco? No, but I've been to Los Angeles.
+Narron: [steady] For he or she, start with has. Has he ever been to a concert?
+Narron: [clear] Be careful. Don't add yesterday or last week to these sentences. They are about life up to now.
+Narron: [warmly] Your turn. I'll say a sentence with one word missing. You say the word.
+Narron: [steady] Number one. Have you, blank, been to a festival?
+[pause 3]
+Narron: [steady] Ever. Have you ever been to a festival?
+Narron: [steady] Number two. Not one time. I've, blank, been to a festival.
+[pause 3]
+Narron: [steady] Never. I've never been to a festival.
+Narron: [steady] Number three. She, blank, never been to a concert.
+[pause 3]
+Narron: [steady] Has. She has never been to a concert. In talk, she's never been.
+Narron: [steady] So, I've been, I've never been, and have you ever been. Three ways to talk about your life up to now.
+Narron: [warmly] In our podcast, Andrés talks about music nights, and about something he needs to tell his daughter.
+Narron: [steady] Listen for his mother. She's never been to a concert. But she was at a festival gate. What did she do there?
+Narron: [warmly] The podcast is next. See you there.
