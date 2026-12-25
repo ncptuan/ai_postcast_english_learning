@@ -1,0 +1,21 @@
+{
+  "audio": "../../audio/A2-03.mp3",
+  "script": "../../script/A2-03.txt",
+  "out": "A2-03.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Linnea",
+      "color": [236, 186, 198],
+      "look": {
+        "hair": "knot",
+        "hairColor": "yellow",
+        "coat": "red",
+        "wear": ["cardigan"]
+      }
+    }
+  ]
+}

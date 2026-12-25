@@ -93,11 +93,13 @@
    "changes": 0,
    "turns": 0,
    "secs": 0
+  },
+  "visuals": {
+   "turns": 0,
+   "secs": 0
   }
  },
- "failed": {
-  "visuals": 1
- },
+ "failed": {},
  "rounds": [],
  "gate": {
   "passed": true,
