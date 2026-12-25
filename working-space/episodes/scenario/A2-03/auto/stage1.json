@@ -5,6 +5,10 @@
   "spec": {
    "turns": 0,
    "secs": 0
+  },
+  "spec-review": {
+   "turns": 0,
+   "secs": 0
   }
  },
  "failed": {},
