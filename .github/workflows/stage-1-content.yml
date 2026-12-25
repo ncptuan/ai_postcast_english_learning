@@ -1,0 +1,88 @@
+# Stage 1: từ một hàng planning tới PR có đủ nội dung (đặc tả, kịch bản, bảng phấn, thumbnail, caption).
+# Đây là stage duy nhất dùng Claude. Mặc định là chạy thử, không gọi Claude.
+# Lịch: 02:00 thứ 3 giờ Việt Nam, chỉ chạy khi biến repo AUTO_CRON = 1.
+name: stage-1-content
+on:
+  schedule:
+    - cron: "0 19 * * 1"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Chạy thử bằng dữ liệu giả, không gọi Claude"
+        type: boolean
+        default: true
+      episode_id:
+        description: "ID, ví dụ A2-03. Để trống = hàng Chưa kế tiếp. Chạy tiếp một ID dở dang thì điền ID đó"
+        default: ""
+      stop_after:
+        description: "Dừng sau bước này"
+        type: choice
+        default: "(chạy hết)"
+        options: ["(chạy hết)", spec, spec-review, write, review, listen, fresh, final, visuals, pack]
+      redo_step:
+        description: "Làm lại bước đã xong hoặc đã lỗi 2 lần, cách nhau bằng dấu phẩy"
+        default: ""
+      accept_below_8:
+        description: "Đi tiếp dù chưa đạt 8 điểm"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: stage-1
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  content:
+    if: ${{ github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.AUTO_CRON == '1') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false   # khoá đẩy code không nằm trong .git/config, nơi Claude đọc được
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: "22" }
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+      - name: Cài công cụ
+        run: sh working-space/tools/ci/setup-env.sh system chalk podcast rclone
+      - name: Cài Claude Code
+        if: ${{ !inputs.dry_run }}
+        run: npm install -g --no-audit --no-fund @anthropic-ai/claude-code@2.1.358
+      - name: Stage 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DRY: ${{ inputs.dry_run && '1' || '0' }}
+          EPISODE: ${{ inputs.episode_id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          REDO: ${{ inputs.redo_step }}
+          BELOW_8: ${{ inputs.accept_below_8 && '1' || '0' }}
+        run: |
+          args=(--episode "$EPISODE" --redo "$REDO")
+          if [ "$DRY" = 1 ]; then args+=(--dry-run)
+          elif [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then echo "Thiếu secret CLAUDE_CODE_OAUTH_TOKEN"; exit 1; fi
+          case "$STOP_AFTER" in ""|"(chạy hết)") ;; *) args+=(--stop-after "$STOP_AFTER") ;; esac
+          if [ "$BELOW_8" = 1 ]; then args+=(--accept-below-8); fi
+          python3 -B working-space/tools/auto/stage1.py "${args[@]}"
+      # Nhật ký đầy đủ của Claude không vào log công khai. Có khoá R2 thì cất ở đó, không có thì bỏ.
+      - name: Cất nhật ký lên R2
+        if: ${{ always() && !inputs.dry_run }}
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          [ -n "$R2_BUCKET" ] || { echo "Chưa có khoá R2, không cất nhật ký"; exit 0; }
+          for d in "$RUNNER_TEMP"/narron-*; do
+            [ -d "$d" ] || continue
+            sh working-space/tools/ci/r2.sh push "$d" "logs/${d##*/narron-}/$GITHUB_RUN_ID" >/dev/null 2>&1 && echo "Đã cất nhật ký" || echo "Không cất được nhật ký"
+          done

@@ -17,6 +17,45 @@
         "wear": ["stripes"],
         "wearColor": "blue"
       }
+    },
+    {
+      "name": "Lady",
+      "color": [214, 200, 244],
+      "cutaway": true,
+      "look": {
+        "hair": "bun",
+        "hairColor": "grey",
+        "coat": "violet",
+        "wear": ["scarf"],
+        "wearColor": "pink",
+        "face": ["glasses"]
+      }
+    }
+  ],
+  "cuts": [
+    {
+      "start": 94,
+      "end": 98,
+      "mark": "table",
+      "show": ["Lady", "Bruno"]
+    },
+    {
+      "start": 106,
+      "end": 108,
+      "mark": "table",
+      "show": ["Lady", "Bruno"]
+    },
+    {
+      "start": 118,
+      "end": 118,
+      "mark": "table",
+      "show": ["Lady", "Narron"]
+    },
+    {
+      "start": 136,
+      "end": 136,
+      "mark": "table",
+      "show": ["Lady", "Bruno"]
     }
   ]
 }

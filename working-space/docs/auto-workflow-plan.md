@@ -1,6 +1,6 @@
 # Plan: workflow tự động cho Narron
 
-Lập ngày 2026-12-24. Cập nhật 2026-12-25. Trạng thái: **đang ở Bước 0**.
+Lập ngày 2026-12-24. Cập nhật 2026-12-25. Trạng thái: **Bước 0 và 0b xong, stage 1 đã viết và chạy giả đạt trên Mac, chưa chạy trên GitHub**.
 Mẫu tham khảo: `ai-historical-video/.github` và `working-space/tools/auto`, `tools/ci` của repo đó.
 
 ## 1. Đích đến
@@ -8,6 +8,13 @@ Mẫu tham khảo: `ai-historical-video/.github` và `working-space/tools/auto`,
 Mỗi tuần, GitHub Actions tự lấy một ID kế tiếp (ví dụ A2-03) và làm cả podcast lẫn lesson, từ đặc tả tới 4 video và gói đăng. Bạn chỉ duyệt bằng cách merge Pull Request, rồi tự đăng video. Workflow không đăng gì lên YouTube, TikTok hay Facebook.
 
 ## 2. Luồng: 2 lần duyệt
+
+> **Đổi ngày 2026-12-25.** Stage 1 làm hết phần cần Claude, gồm cả bảng phấn, ngoại hình khách, thumbnail và chữ đăng. Stage 2 chỉ còn giọng, khớp chữ, render, và không gọi Claude. Phần này thắng các mục bên dưới nếu khác nhau.
+>
+> - Bảng phấn neo theo từ nên làm được trước khi có giọng. `tools/align/estimate_words.py` ước lượng mốc giờ để kiểm bố cục (lệch −8% đến +2% so với 20 lesson đã thu). Stage 2 thay bằng mốc thật và phải kiểm lại bảng.
+> - Tiến độ stage 1 nằm ở `auto/stage1.json` trong thư mục của ID, trên nhánh `auto/{ID}-script`, không nằm trên R2. Nhờ vậy stage 1 chỉ cần một khoá là token Claude. R2 cần cho stage 2; stage 1 chỉ dùng để cất nhật ký, không có thì bỏ qua.
+> - Mỗi bước xong là push ngay, máy hỏng giữa chừng không mất việc.
+> - Không đạt 8 điểm thì dừng trước phần hình và chữ, mở PR `[CHƯA ĐẠT 8]`.
 
 ```
 Lịch hàng tuần hoặc chạy tay
@@ -284,14 +291,13 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 - [ ] Avatar và banner kênh vẫn là hình Narron cũ; đổi hay không thì bạn quyết.
 
 ### Bước 1. Khung chạy, chưa gọi Claude
-- [ ] Chép và sửa các công cụ ở mục 3 vào `working-space/tools/auto/` và `tools/ci/`.
-- [ ] Viết `select_episode.py`, cấu hình thứ tự khoá học, và `preflight`.
-- [ ] Sửa `render_video.py` để chạy được trên Linux.
-- [ ] Thêm quy tắc chạy không giám sát vào `AGENTS.md`, tạo `CLAUDE.md`.
-- [ ] Nếu dùng cách B: viết lệnh tạo và đẩy giọng cho Mac, và mục kiểm "đã có audio" trên PR 1.
-- [ ] Chạy giả cả hai giai đoạn, gồm lỗi giả và chạy tiếp.
-
-**Đạt khi:** chạy giả mở được PR, và bộ test cũ vẫn xanh.
+- [x] Stage 1 ở `working-space/tools/auto/`: `stage1.py` (điều khiển), `run_step.py` (gọi Claude), `steps.json` (việc của từng bước), `checks.py` (máy kiểm), `gate.py` (tính điểm), `select_episode.py`, `fake_claude.py` (chạy thử), `test_auto.py`.
+- [x] Workflow `.github/workflows/stage-1-content.yml`. Lịch có sẵn nhưng tắt cho tới khi đặt `AUTO_CRON=1`.
+- [x] Thêm mục "Running unattended" vào `AGENTS.md`, tạo `CLAUDE.md`.
+- [x] Chạy giả trên Mac: đạt trọn, không đạt 8, hết hạn mức rồi chạy tiếp, bước hỏng rồi tự sửa, lỗi 2 lần thì khoá, đi tiếp dù dưới 8, `owner-review.md`, push và mở PR (GitHub giả).
+- [ ] Chạy giả trên GitHub (`dry_run=true`), rồi đóng PR và xoá nhánh `dryrun/A2-03-script`.
+- [ ] Stage 2: `stage-2-video.yml`, không gọi Claude, chạy sau khi PR 1 được merge.
+- [ ] Quét gitleaks trong workflow. Hiện dựa vào push protection của GitHub.
 
 ### Bước 2. Giai đoạn 1 thật
 - [ ] Chạy A2-03, dừng sau từng bước ở lần đầu.

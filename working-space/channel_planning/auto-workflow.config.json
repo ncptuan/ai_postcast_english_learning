@@ -1,0 +1,7 @@
+{
+  "_note": "Stage 1 takes the first row still marked Chưa, in this order. `ids` limits a course to IDs that start with it. NS-07 and later are run by hand with episode_id.",
+  "queue": [
+    {"course": "english-learning-path-c2", "ids": "A2-"}
+  ],
+  "claude": {"model": "claude-sonnet-5-6", "effort": "medium"}
+}
