@@ -1,4 +1,4 @@
-"""Stage 2: from approved content to a pull request with the recordings and four videos. No Claude, no key.
+"""Stage 2: from approved content to a pull request with the recordings and four videos. No Claude.
 
     stage2.py prep [--episode A2-03 | --since COMMIT] [--again]   may this ID be made? prints the ID
     stage2.py voice A2-03 podcast|lesson [--redo 14,33]           record, listen back, time the words
@@ -7,7 +7,8 @@
     stage2.py get A2-03                                           on the Mac: fetch the videos of the newest run
 
 The jobs run on different machines. Each leaves its files in $STAGE2_OUT, laid out like working-space/, and
-`finish` finds them all there. mp3 and mp4 never go into git: they stay with the run as artifacts for 30 days.
+`finish` finds them all there. mp3 and mp4 never go into git. The workflow
+carries them through the private R2 bucket as {ID}/{run}/{part}/, and `finish` names the good run in {ID}/latest.txt.
 """
 
 from __future__ import annotations
@@ -36,6 +37,8 @@ TAKES = 3
 VOICES = "tools/voice/voicebox_voices.json"
 FORM = {("podcast", "long"): "landscape", ("podcast", "short"): "portrait", ("lesson", "long"): "landscape", ("lesson", "short"): "vertical"}
 SIZE = {"long": (1920, 1080), "short": (1080, 1920)}
+R2 = HERE.parent / "ci/r2.sh"
+PARTS = [f"voice-{s}" for s in SIDES] + [f"{s}-{f}" for s in SIDES for f in P.FORMS]
 WHAT = {"podcast": "Podcast", "lesson": "Lesson", "long": "ngang (YouTube)", "short": "dọc (TikTok, Reels)"}
 
 
@@ -380,18 +383,17 @@ def problems(ident: str) -> list[str]:
     return found
 
 
-def body(ident: str, title: str, branch: str, links: dict[str, str]) -> tuple[str, bool]:
+def body(ident: str, title: str, branch: str) -> tuple[str, bool]:
     """The pull request's text, and whether something needs a careful look."""
     note = {n: json.loads(note_file(ident, n).read_text(encoding="utf-8")) for n in
             [f"voice-{s}" for s in SIDES] + [f"video-{s}-{f}" for s in SIDES for f in P.FORMS]}
     repo = os.environ.get("GITHUB_REPOSITORY", "")
-    out, look = [f"**{ident} — {title}**", "", "| Video | Dài | Nặng | Tải |", "|---|---|---|---|"], False
+    out, look = [f"**{ident} — {title}**", "", "| Video | Dài | Nặng |", "|---|---|---|"], False
     for side in SIDES:
         for form in P.FORMS:
             v = note[f"video-{side}-{form}"]
-            link = links.get(f"{ident}-{side}-{form}")
-            out.append(f"| {WHAT[side]} {WHAT[form]} | {clock(v['seconds'])} | {v['mb']} MB | {f'[tải]({link})' if link else 'trong Artifacts của lần chạy'} |")
-    out += ["", f"Link tải giữ 30 ngày. Lấy cả bốn về đúng thư mục trên Mac: `python3 working-space/tools/auto/stage2.py get {ident}`"]
+            out.append(f"| {WHAT[side]} {WHAT[form]} | {clock(v['seconds'])} | {v['mb']} MB |")
+    out += ["", f"Video nằm trong kho R2 riêng của kênh. Lấy cả bốn về đúng thư mục trên Mac: `python3 working-space/tools/auto/stage2.py get {ident}`"]
     warned = [f"- {WHAT[s]} {WHAT[f]}: {w}" for s in SIDES for f in P.FORMS for w in note[f"video-{s}-{f}"]["warnings"]]
     if warned:
         look = True
@@ -416,16 +418,6 @@ def body(ident: str, title: str, branch: str, links: dict[str, str]) -> tuple[st
     return "\n".join(out), look
 
 
-def artifact_links() -> dict[str, str]:
-    repo, this = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_RUN_ID")
-    if not (repo and this):
-        return {}
-    done = subprocess.run(["gh", "api", f"repos/{repo}/actions/runs/{this}/artifacts?per_page=100"], capture_output=True, text=True)
-    if done.returncode:
-        return {}
-    return {x["name"]: f"https://github.com/{repo}/actions/runs/{this}/artifacts/{x['id']}" for x in json.loads(done.stdout)["artifacts"]}
-
-
 def git(*args: str) -> str:
     done = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, env=git_env())
     if done.returncode:
@@ -443,7 +435,7 @@ def finish(a) -> int:
     for side in SIDES:   # these take effect when the pull request is merged, which is the approval
         for stage in ("audio", "video"):
             pair_status.record(WS, ident, side, stage)
-    text, look = body(ident, title, branch, artifact_links())
+    text, look = body(ident, title, branch)
     heading = f"{'[NGHE KỸ] ' if look else ''}{ident}: video ({title})"
     if a.no_remote:
         say(f"\n(không mở PR)\n{heading}\n\n{text}")
@@ -452,6 +444,9 @@ def finish(a) -> int:
     git("add", "-A", "--", *[f"working-space/{p}" for p in (f"episodes/scenario/{ident}", f"publish/media/{ident}", VOICES)])
     git("-c", f"user.name={BOT[0]}", "-c", f"user.email={BOT[1]}", "commit", "-q", "-m", f"{ident}: audio và video")
     git("push", "-q", "--force", "origin", f"HEAD:refs/heads/{branch}")
+    with tempfile.TemporaryDirectory() as t:   # from here on `get` brings this run
+        (Path(t) / "latest.txt").write_text(os.environ["GITHUB_RUN_ID"] + "\n", encoding="utf-8")
+        run("sh", R2, "put", Path(t) / "latest.txt", f"{ident}/latest.txt", show=False)
     def gh(*args):
         return subprocess.run(["gh", *args], cwd=ROOT, capture_output=True, text=True)
     there = gh("pr", "list", "--head", branch, "--state", "open", "--json", "url", "--jq", ".[0].url").stdout.strip()
@@ -468,18 +463,18 @@ def get(a) -> int:
     ident, waiting = a.id, []
     if not P.ID.fullmatch(ident):
         raise SystemExit(f"ID không đúng dạng: {ident!r}")
-    names = [f"{ident}-voice-{s}" for s in SIDES] + [f"{ident}-{s}-{f}" for s in SIDES for f in P.FORMS]
+    if subprocess.run(["sh", R2, "exists", f"{ident}/latest.txt"]).returncode:
+        raise SystemExit(f"Không thấy {ident} trên R2: stage 2 chưa chạy xong, hoặc máy này chưa có khoá R2.")
     with tempfile.TemporaryDirectory() as t:
-        for name in names:
-            query = '[.artifacts[] | select(.expired | not)] | sort_by(.created_at) | last | .workflow_run.id // empty'
-            at = run("gh", "api", f"repos/{{owner}}/{{repo}}/actions/artifacts?name={name}&per_page=100", "--jq", query, show=False).strip()
-            if not at:
-                raise SystemExit(f"Không thấy {name} trên GitHub (chưa chạy xong, hoặc đã quá 30 ngày).")
-            print(f"tải {name}", flush=True)
-            run("gh", "run", "download", at, "-n", name, "-D", Path(t) / name)
-            for f in (Path(t) / name).rglob("*"):
-                if f.suffix in (".mp3", ".mp4"):
-                    waiting.append((f, WS / f.relative_to(Path(t) / name)))
+        run("sh", R2, "get", f"{ident}/latest.txt", Path(t) / "latest.txt", show=False)
+        at = (Path(t) / "latest.txt").read_text(encoding="utf-8").strip()
+        for part in PARTS:
+            print(f"tải {part}", flush=True)
+            run("sh", R2, "pull", f"{ident}/{at}/{part}", Path(t) / part, show=False)
+            media = [f for f in sorted((Path(t) / part).rglob("*")) if f.suffix in (".mp3", ".mp4")]
+            if not media:   # rclone does not call a missing folder an error
+                raise SystemExit(f"Trên R2 thiếu {part} của {ident}, chưa chép gì.")
+            waiting += [(f, WS / f.relative_to(Path(t) / part)) for f in media]
         taken = [to for f, to in waiting if to.exists() and pair_status.digest(to) != pair_status.digest(f)]
         if taken and not a.force:
             raise SystemExit("Trên máy đang có file khác, chưa chép gì. Thêm --force để thay:\n" + "\n".join(f"  {p}" for p in taken))

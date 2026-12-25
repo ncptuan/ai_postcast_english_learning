@@ -298,10 +298,10 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 - [x] Chạy giả trên GitHub (`dry_run=true`), rồi đóng PR và xoá nhánh `dryrun/A2-03-script`.
 - [x] Lỗi gặp trên GitHub mà máy Mac không lộ: thiếu `numpy` (bước `visuals`); thiếu `socat` nên Claude không chạy được lệnh shell nào (bước `spec`, lần chạy thật 1).
 - [x] `probe_shell.py`: trước stage 1, chạy Claude Code thật với API giả trên localhost để thử các lệnh skill cần. Không tốn hạn mức, hỏng thì dừng ngay tại đó.
-- [x] Stage 2: `.github/workflows/stage-2-video.yml` và `tools/auto/stage2.py`. Không gọi Claude, không cần khoá nào, kể cả R2.
+- [x] Stage 2: `.github/workflows/stage-2-video.yml` và `tools/auto/stage2.py`. Không gọi Claude. Cần 4 khoá R2 trong GitHub Secrets.
   - Tự chạy khi PR 1 được merge (khi `auto/stage1.json` trên `main` đổi). PR 1 dở dang thì từ chối.
   - `prep` kiểm nội dung và chọn giọng cho khách mới: giọng Kokoro đúng giới tính, ít dùng nhất. `voice` thu, cho máy nghe lại, thu lại câu Narron đọc sai (tối đa 3 lượt, giữ lượt tốt nhất), căn từ. `render` ra 4 video ở 4 máy. `finish` kiểm khổ hình, độ dài, tiếng rồi mở PR 2.
-  - mp3 và mp4 nằm trong Artifacts của lần chạy, giữ 30 ngày. Lấy về Mac: `python3 working-space/tools/auto/stage2.py get {ID}`. Muốn cất lâu hơn trên R2 thì thêm sau.
+  - **Đổi 2026-12-25:** mp3 và mp4 nằm trên R2 theo `{ID}/{số lần chạy}/{phần}/`, không vào Artifacts, vì repo public thì ai cũng tải được Artifacts. `{ID}/latest.txt` ghi lần chạy đạt mới nhất. Thiếu hoặc sai khoá thì stage 2 dừng ngay ở bước đầu. Lấy về Mac: `python3 working-space/tools/auto/stage2.py get {ID}`.
   - Câu chưa ưng: chạy tay với ô `redo_podcast` / `redo_lesson`. Giọng Kokoro của khách đọc lại y hệt, muốn khác phải sửa lời.
 - [x] Bảng phấn chịu được mốc giờ thật lệch chút ít: nét cuối được vẽ nhanh hơn (tối đa gấp đôi) nếu lệnh xoá tới sớm. Thử 20 lesson với mốc ước lượng: trước khi sửa 1 lesson không mở được, và A1-05 với giọng từ GitHub cũng vậy.
 - [x] Chạy trọn stage 2 trên Mac với A1-05: giọng lấy từ `env-test`, còn lại chạy thật, GitHub giả.

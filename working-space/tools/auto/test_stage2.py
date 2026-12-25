@@ -39,6 +39,56 @@ class Listen(unittest.TestCase):
         self.assertTrue(stage2.misread({"missed": ["one", "two"], "extra": [], "words": 4}, self.names))
 
 
+class Get(unittest.TestCase):
+    """get with a folder in place of the R2 bucket."""
+
+    def setUp(self):
+        self.top = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.top)
+        self.ws, self.bucket = self.top / "ws", self.top / "bucket"
+        tool = self.top / "r2.sh"
+        tool.write_text(f'B="{self.bucket}"\ncase $1 in exists) [ -f "$B/$2" ];; get) cp "$B/$2" "$3";; pull) [ -d "$B/$2" ] && mkdir -p "$3" && cp -R "$B/$2/." "$3";; esac\n')
+        for part in stage2.PARTS:
+            for run in ("1", "2"):
+                d = self.bucket / "A2-99" / run / part / "publish"
+                d.mkdir(parents=True)
+                (d / f"{part}.mp4").write_text(run)
+                (d / "note.json").write_text("{}")
+        for name, value in (("WS", self.ws), ("R2", tool)):
+            p = mock.patch.object(stage2, name, value)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def get(self, force=False):
+        with mock.patch("builtins.print"):
+            return stage2.get(mock.Mock(id="A2-99", force=force))
+
+    def test_nothing_before_a_run_is_good(self):
+        with self.assertRaises(SystemExit):
+            self.get()
+
+    def test_brings_the_named_run_and_keeps_a_different_file(self):
+        (self.bucket / "A2-99/latest.txt").write_text("1\n")
+        self.assertEqual(self.get(), 0)
+        got = sorted((self.ws / "publish").iterdir())
+        self.assertEqual([f.name for f in got], sorted(f"{p}.mp4" for p in stage2.PARTS))
+        self.assertEqual({f.read_text() for f in got}, {"1"})
+        (self.bucket / "A2-99/latest.txt").write_text("2\n")
+        with self.assertRaises(SystemExit):
+            self.get()
+        self.assertEqual({f.read_text() for f in got}, {"1"})
+        self.get(force=True)
+        self.assertEqual({f.read_text() for f in got}, {"2"})
+
+    def test_a_missing_part_copies_nothing(self):
+        (self.bucket / "A2-99/latest.txt").write_text("1\n")
+        shutil.rmtree(self.bucket / "A2-99/1/lesson-short")
+        with self.assertRaises(SystemExit):
+            self.get()
+        self.assertFalse(self.ws.exists())
+
+
+
 class Takes(unittest.TestCase):
     """best_takes with a pretend voice and a pretend listener."""
 

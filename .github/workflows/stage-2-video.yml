@@ -1,4 +1,5 @@
-# Stage 2: từ nội dung đã duyệt tới PR có giọng và 4 video. Không gọi Claude, không cần khoá nào.
+# Stage 2: từ nội dung đã duyệt tới PR có giọng và 4 video. Không gọi Claude. Chỉ cần 4 khoá R2.
+# Giọng và video đi qua kho R2 riêng, không vào Artifacts, vì repo public thì ai cũng tải được Artifacts.
 # Tự chạy khi PR của stage 1 được merge. Chạy tay để làm lại, hoặc cho ID viết tay.
 name: stage-2-video
 on:
@@ -39,6 +40,16 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { fetch-depth: 0, filter: "blob:none", persist-credentials: false }
+      # Thử R2 trước tiên: thiếu hoặc sai khoá thì dừng ngay, không để tới lúc đã thu giọng xong.
+      - name: Thử kho R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          sh working-space/tools/ci/setup-env.sh rclone
+          sh working-space/tools/ci/r2.sh check
       - id: prep
         env:
           EPISODE: ${{ inputs.episode_id }}
@@ -72,7 +83,7 @@ jobs:
           key: lines-${{ env.ID }}-${{ matrix.side }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: lines-${{ env.ID }}-${{ matrix.side }}-
       - name: Cài công cụ
-        run: sh working-space/tools/ci/setup-env.sh system align voice
+        run: sh working-space/tools/ci/setup-env.sh system align voice rclone
       - name: Tạo giọng, nghe lại, căn từ
         env:
           REDO: ${{ matrix.side == 'podcast' && inputs.redo_podcast || matrix.side == 'lesson' && inputs.redo_lesson || '' }}
@@ -84,14 +95,13 @@ jobs:
         with:
           path: working-space/episodes/scenario/${{ env.ID }}/audio
           key: lines-${{ env.ID }}-${{ matrix.side }}-${{ github.run_id }}-${{ github.run_attempt }}
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: ${{ env.ID }}-voice-${{ matrix.side }}
-          path: ${{ env.STAGE2_OUT }}
-          include-hidden-files: true
-          if-no-files-found: error
-          retention-days: 30
-          overwrite: true
+      - name: Cất giọng lên R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "$ID/$GITHUB_RUN_ID/voice-$SIDE"
   render:
     needs: [prep, voice]
     strategy:
@@ -110,21 +120,24 @@ jobs:
         with: { persist-credentials: false }
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with: { node-version: "22" }
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with: { name: "${{ env.ID }}-voice-${{ matrix.side }}", path: working-space }
       - name: Cài công cụ
-        run: sh working-space/tools/ci/setup-env.sh system chalk podcast
+        run: sh working-space/tools/ci/setup-env.sh system chalk podcast rclone
+      - name: Lấy giọng từ R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: sh working-space/tools/ci/r2.sh pull "$ID/$GITHUB_RUN_ID/voice-$SIDE" working-space
       - name: Render
         run: python3 -B working-space/tools/auto/stage2.py render "$ID" "$SIDE" "$FORM"
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: ${{ env.ID }}-${{ matrix.side }}-${{ matrix.form }}
-          path: ${{ env.STAGE2_OUT }}
-          include-hidden-files: true
-          if-no-files-found: error
-          compression-level: 0
-          retention-days: 30
-          overwrite: true
+      - name: Cất video lên R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "$ID/$GITHUB_RUN_ID/$SIDE-$FORM"
   finish:
     needs: [prep, render]
     runs-on: ubuntu-latest
@@ -132,17 +145,28 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-      actions: read
     env:
       ID: ${{ needs.prep.outputs.id }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with: { pattern: "${{ env.ID }}-*", path: working-space, merge-multiple: true }
       - name: Cài công cụ
-        run: sh working-space/tools/ci/setup-env.sh system
+        run: sh working-space/tools/ci/setup-env.sh system rclone
+      - name: Lấy giọng và video từ R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          for part in voice-podcast voice-lesson podcast-long podcast-short lesson-long lesson-short; do
+            sh working-space/tools/ci/r2.sh pull "$ID/$GITHUB_RUN_ID/$part" working-space
+          done
       - name: Kiểm và mở PR
         env:
           GH_TOKEN: ${{ github.token }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: python3 -B working-space/tools/auto/stage2.py finish "$ID"
