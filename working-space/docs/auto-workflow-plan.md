@@ -170,8 +170,17 @@ Mỗi bước xong mới sang bước sau.
   - Lesson A1-05: đạt. Tạo giọng 654 giây cho 206 giây âm thanh, căn từ 51 giây, khớp 449/454 từ.
   - Podcast A1-05: tạo xong cả 133/133 câu trong khoảng 21 phút, rồi máy mất liên lạc ở bước ghép file. Nguyên nhân gần như chắc chắn là hết RAM: ghép 133 file cùng lúc tốn 2,4 GB (đo trên Mac) trong khi model giọng còn trong RAM.
   - Đã sửa `voicebox_engine.py`: chỉnh từng câu rồi mới nối, tốn 0,08 GB, âm thanh ra giống hệt cách cũ.
-- [ ] Chạy lại `env-test` để có giọng podcast và thời gian render cả bốn video.
-- [ ] Thử giọng cách A trên runner: một lesson, rồi một podcast. Không đạt thì chuyển sang cách B, không kéo dài việc thử.
+- [x] Chạy `env-test` lần 2 (2026-12-25): cả 6 job đạt, tổng 1 giờ 6 phút, cộng các job khoảng 129 phút máy.
+
+  | Việc (A1-05) | Lesson, 3 phút 26 giây | Podcast, 10 phút 39 giây |
+  |---|---|---|
+  | Tạo giọng | 554 giây | 1065 giây |
+  | Căn từ | 33 giây, khớp 446/454 | 240 giây, khớp 1765/1772 |
+  | Render ngang | 358 giây | 2421 giây |
+  | Render dọc | 332 giây | 2231 giây |
+
+  `check_cues` không báo lỗi. Video podcast nặng 367 MB (ngang) và 452 MB (dọc).
+- [x] Nghe giọng tạo trên runner: ổn. **Chốt cách A (2026-12-25)**, GitHub tự tạo giọng; cách B chỉ là dự phòng.
 - [ ] Render thử một podcast và một lesson trên runner, so ảnh với bản Mac.
 - [ ] Lấy mốc từ trên runner, so với `words.json` cũ.
 
@@ -191,7 +200,7 @@ Kết quả quét ngày 2026-12-25, gồm toàn bộ lịch sử git trên mọi
 
 - [x] **Không tìm thấy khoá thật nào.** gitleaks báo 10 chỗ, đã xem từng chỗ, đều là báo nhầm: mã băm trong `files-manifest.csv`, tên cache trong `env-test.yml`, mã công khai nằm trong trang web đã tải về.
 - [x] So trực tiếp giá trị khoá R2, ElevenLabs và các mã giọng trong `voices.json` trên máy với lịch sử git: không có giá trị nào từng được commit. `.env` chưa từng được commit.
-- [ ] **Bắt buộc:** quét lại đúng bản sắp public, ngay trước khi bấm public.
+- [x] Quét lại `main` ngày 2026-12-25, trước khi public: 6 chỗ báo nhầm cũ, không có khoá thật.
 - [ ] Thêm bước quét gitleaks vào `preflight`, kèm `.gitleaks.toml` bỏ qua các chỗ báo nhầm đã xem.
 
 gitleaks không đọc bên trong ảnh, video và file nén.
@@ -219,7 +228,7 @@ Xoá file ở commit mới không xoá nó khỏi lịch sử, và PR 1 vẫn gi
 - [x] Force push bản sạch lên `main` (2026-12-25, `07b18e0` → `d9d4c1f`, vẫn 171 commit). Nhánh `chore/restructure` trên GitHub đã xoá. Bản clone mới từ GitHub chạy test đạt.
 - Lịch sử cũ đầy đủ ở nhánh `before-clean-07b18e0` trong `ai_postcast_english_learning.before-clean-2026-12-25`. Không push từ bản đó hay từ nhánh cũ trên máy.
 - Còn sót: PR 1 vẫn trỏ tới commit cũ (`f4cd9b0`), trong đó có RicksClips và tài liệu của người khác. Bạn không tự xoá được chỗ này; có thể gửi yêu cầu cho GitHub Support, nhưng họ có thể từ chối.
-- [ ] Cài đặt như mục 4, rồi chuyển public.
+- [x] Đã chuyển public (2026-12-25).
 
 #### 4. Quyền và cài đặt trên GitHub
 
@@ -227,18 +236,18 @@ Hiện tại: chỉ có `ncptuan` là admin, không có lời mời, deploy key,
 
 Trước khi public:
 
-- [ ] Bật xác thực 2 lớp cho tài khoản GitHub (mình không xem được, bạn tự kiểm).
-- [ ] Không thêm người cộng tác. Người lạ chỉ đọc và fork được.
-- [ ] Quyền mặc định của token Actions để **chỉ đọc** (hiện đã đúng). Job nào cần ghi thì khai báo riêng trong workflow.
-- [ ] Bật "Allow GitHub Actions to create and approve pull requests" để workflow mở được PR (hiện đang tắt).
+- [x] Xác thực 2 lớp đã bật (bạn xác nhận 2026-12-25).
+- [x] Không có người cộng tác nào ngoài `ncptuan`. Người lạ chỉ đọc và fork được.
+- [x] Quyền mặc định của token Actions là **chỉ đọc**. Job nào cần ghi thì khai báo riêng trong workflow.
+- [x] Đã bật "Allow GitHub Actions to create and approve pull requests".
 - [ ] Tắt Issues nếu không dùng; Wiki và Discussions đang tắt sẵn.
 - [ ] Không thêm LICENSE, để người khác không được cấp quyền dùng lại nội dung.
 
 Ngay sau khi public (repo private gói Free chưa có các mục này):
 
-- [ ] PR từ fork: chọn "Require approval for all external contributors".
-- [ ] Ruleset cho `main`: phải qua PR, cấm xoá và force push; bạn được quyền bỏ qua.
-- [ ] Kiểm secret scanning và push protection đã bật.
+- [x] PR từ fork: "Require approval for all external contributors".
+- [x] Ruleset `Protect main`: cấm xoá và force push, admin được bỏ qua. Không bắt buộc qua PR, để bạn vẫn push thẳng được.
+- [x] Secret scanning và push protection đã bật (2026-12-25). Có 1 cảnh báo: khoá Telegram trong một trang web tải về (`digests/retry/austronesian-doi`). Đây là khoá của kẻ khác, nằm trong mã ăn cắp mật khẩu mà trang đó bị chèn; gitleaks đã bỏ sót. Đã bỏ cả thư mục `digests/retry` (14 file) khỏi repo, giữ ở máy. Commit cũ vẫn còn file này.
 - [ ] Sau đó mới tạo `CLAUDE_CODE_OAUTH_TOKEN` và 4 khoá R2 trong Secrets.
 
 #### 5. Luật khi viết workflow cho repo public
@@ -271,7 +280,7 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 - [x] Gỡ RicksClips, nhân vật Narron cũ, file vẽ khách cũ và ảnh sinh ra từ chúng khỏi thư mục làm việc. Sửa skill `narron-video`, `AGENTS.md`, `env-test.yml`, `setup-env.sh`.
 - [x] Gỡ khỏi lịch sử `main` trên GitHub (Bước 0b).
 - Quyết định 2026-12-25: **không render lại video của các ID cũ**, vì đã đăng rồi. Hình mới chỉ dùng cho ID mới, từ A2-03.
-- [ ] Đo thời gian render trên runner (`env-test`).
+- [x] Đo thời gian render trên runner (`env-test`, xem Bước 0).
 - [ ] Avatar và banner kênh vẫn là hình Narron cũ; đổi hay không thì bạn quyết.
 
 ### Bước 1. Khung chạy, chưa gọi Claude
@@ -322,7 +331,7 @@ Khoá cần tạo trong GitHub Secrets: `CLAUDE_CODE_OAUTH_TOKEN` và 4 khoá R2
 | # | Việc | Quyết định |
 |---|---|---|
 | 1 | Số lần duyệt | 2 |
-| 2 | Tạo giọng | Thử trên server trước. Không được thì bạn tạo trên Mac sau khi duyệt kịch bản và đẩy lên nhánh của PR 1 |
+| 2 | Tạo giọng | Cách A: GitHub tự tạo (chốt 2026-12-25, sau khi nghe thử A1-05). Cách B là dự phòng |
 | 3 | Mỗi lượt | Cả podcast và lesson |
 | 4 | Thứ tự khoá học | Hết A2 rồi mới tới NS. NS-07 trở đi chạy tay khi cần |
 | 5 | Lịch chạy | 02:00 thứ 3 giờ Việt Nam. Repo mẫu chạy 02:00 thứ 2, cách nhau 24 giờ |

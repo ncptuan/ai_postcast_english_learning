@@ -18,6 +18,7 @@ _migration/manifest.json
 
 # other people's documents and subtitles, kept on this machine only
 _bmad-output/**/imports/
+_bmad-output/**/digests/retry/
 *DownSub.com*
 working-space/docs/NS-06/kaken*.pdf
 # RicksClips: its licence forbids publishing the files

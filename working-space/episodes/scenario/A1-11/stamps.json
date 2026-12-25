@@ -12,5 +12,9 @@
   },
   "podcast.publish": {
     "episodes/scenario/A1-11/script/A1-11.txt": "5c9549183380937b5dbd6edb495c3e7ffa085196dfe2fd9930d5234adcd2cd5a"
+  },
+  "podcast.video": {
+    "episodes/scenario/A1-11/audio/A1-11.mp3": "a99d56d894ce925e238e9074526c24cdfd8e4446c079c019c156b08663b61d95",
+    "episodes/scenario/A1-11/video/A1-11/lesson.json": "7bf6bddda8b8dddc1ca9a5f000617541cee721cbc804bd2b97bf359eab64e434"
   }
 }
