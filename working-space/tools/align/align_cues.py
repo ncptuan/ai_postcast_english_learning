@@ -10,10 +10,10 @@ import sys
 import wave
 from pathlib import Path
 
-import numpy as np
-
 
 def decode_audio(input_file, sampling_rate=16000, split_stereo=False):
+    import numpy as np  # here, so estimate_words.py runs without it
+
     with wave.open(input_file) as handle:
         rate = handle.getframerate()
         raw = handle.readframes(handle.getnframes())
