@@ -1,6 +1,6 @@
 # Plan: workflow tự động cho Narron
 
-Lập ngày 2026-12-24. Cập nhật 2026-12-25. Trạng thái: **Bước 0 và 0b xong, stage 1 đã viết và chạy giả đạt trên Mac, chưa chạy trên GitHub**.
+Lập ngày 2026-12-24. Cập nhật 2026-12-25. Trạng thái: **Bước 0 và 0b xong, stage 1 chạy giả đạt trên GitHub; lần chạy Claude thật đầu tiên dừng ở `spec` vì máy thiếu `socat`, đã sửa, chưa chạy lại**.
 Mẫu tham khảo: `ai-historical-video/.github` và `working-space/tools/auto`, `tools/ci` của repo đó.
 
 ## 1. Đích đến
@@ -295,7 +295,9 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 - [x] Workflow `.github/workflows/stage-1-content.yml`. Lịch có sẵn nhưng tắt cho tới khi đặt `AUTO_CRON=1`.
 - [x] Thêm mục "Running unattended" vào `AGENTS.md`, tạo `CLAUDE.md`.
 - [x] Chạy giả trên Mac: đạt trọn, không đạt 8, hết hạn mức rồi chạy tiếp, bước hỏng rồi tự sửa, lỗi 2 lần thì khoá, đi tiếp dù dưới 8, `owner-review.md`, push và mở PR (GitHub giả).
-- [ ] Chạy giả trên GitHub (`dry_run=true`), rồi đóng PR và xoá nhánh `dryrun/A2-03-script`.
+- [x] Chạy giả trên GitHub (`dry_run=true`), rồi đóng PR và xoá nhánh `dryrun/A2-03-script`.
+- [x] Lỗi gặp trên GitHub mà máy Mac không lộ: thiếu `numpy` (bước `visuals`); thiếu `socat` nên Claude không chạy được lệnh shell nào (bước `spec`, lần chạy thật 1).
+- [x] `probe_shell.py`: trước stage 1, chạy Claude Code thật với API giả trên localhost để thử các lệnh skill cần. Không tốn hạn mức, hỏng thì dừng ngay tại đó.
 - [ ] Stage 2: `stage-2-video.yml`, không gọi Claude, chạy sau khi PR 1 được merge.
 - [ ] Quét gitleaks trong workflow. Hiện dựa vào push protection của GitHub.
 

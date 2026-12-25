@@ -83,12 +83,15 @@ def outcome(stdout: str, stderr: str, code: int) -> dict:
     return {"turns": result.get("num_turns", 0), "denied": sorted({d.get("tool_name", "?") for d in result.get("permission_denials") or []})}
 
 
-def run(root: Path, step: str, ident: str, claude: dict, transcript: Path, review: str = "", note: str = "") -> dict:
+def environment() -> dict:
     env = {k: v for k, v in os.environ.items() if KEEP_ENV.match(k)}
-    env |= {"AUTO_WORKFLOW": "1", "CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1"}   # the token stays out of Claude's own shell commands
+    return env | {"AUTO_WORKFLOW": "1", "CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1"}   # the token stays out of Claude's own shell commands
+
+
+def run(root: Path, step: str, ident: str, claude: dict, transcript: Path, review: str = "", note: str = "") -> dict:
     started = time.time()
     try:
-        done = subprocess.run(command(step, prompt(step, ident, review, note), claude), cwd=root, env=env,
+        done = subprocess.run(command(step, prompt(step, ident, review, note), claude), cwd=root, env=environment(),
                               capture_output=True, text=True, timeout=3600, stdin=subprocess.DEVNULL)
     except subprocess.TimeoutExpired as exc:
         raise StepFailed("transient", "quá 60 phút") from exc
