@@ -95,12 +95,20 @@
    "secs": 0
   }
  },
- "failed": {},
+ "failed": {
+  "visuals": 1
+ },
  "rounds": [],
  "gate": {
   "passed": true,
   "score": 8.0,
   "by": "fresh"
  },
- "before_final": "3836a3d60347b3d3"
+ "before_final": "3836a3d60347b3d3",
+ "final": {
+  "podcast": "pass",
+  "lesson": "pass",
+  "link": "pass",
+  "changes": 0
+ }
 }
