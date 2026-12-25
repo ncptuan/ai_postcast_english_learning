@@ -85,6 +85,14 @@
    "score": 8.0,
    "turns": 0,
    "secs": 0
+  },
+  "final-check-2": {
+   "podcast": "pass",
+   "lesson": "pass",
+   "link": "pass",
+   "changes": 0,
+   "turns": 0,
+   "secs": 0
   }
  },
  "failed": {},
