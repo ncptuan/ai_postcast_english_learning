@@ -209,8 +209,10 @@ Xoá file ở commit mới không xoá nó khỏi lịch sử, và PR 1 vẫn gi
 
 - [x] Sao lưu nguyên repo ở `ai_postcast_english_learning.before-clean-2026-12-25`, cạnh thư mục này.
 - [x] Dọn thử trên bản sao `ai_postcast_english_learning.clean-2026-12-25`: gỡ RicksClips, thư mục `imports/`, phụ đề của kênh khác, 2 PDF NS-06, mp4 và `.pyc` khỏi mọi commit của `main`. `.git` từ 1,9 GB còn 196 MB. Không còn đường dẫn nào thuộc các loại đó trong lịch sử.
-- [ ] Xong Bước 0c thì dọn lại từ `main` mới nhất, quét khoá và chạy test.
-- [ ] **Chờ chốt:** bạn xoá repo trên GitHub, rồi tạo lại đúng tên cũ, để private, đẩy bản sạch lên. Chỉ mất trang PR 1.
+- [x] Dọn lại từ `main` đã push (26fcfe4) ở `ai_postcast_english_learning.clean2-2026-12-25`, quét khoá và chạy test.
+- Đã chốt: làm trên repo hiện tại, **không xoá và không tạo lại repo**.
+- [ ] **Chờ chốt:** force push `main` bằng bản sạch, xoá nhánh `chore/restructure` trên GitHub.
+- Còn sót: PR 1 vẫn trỏ tới commit cũ (`f4cd9b0`), trong đó có RicksClips và tài liệu của người khác. Bạn không tự xoá được chỗ này; có thể gửi yêu cầu cho GitHub Support, nhưng họ có thể từ chối.
 - [ ] Cài đặt như mục 4, rồi chuyển public.
 
 #### 4. Quyền và cài đặt trên GitHub
@@ -261,7 +263,7 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 - [x] Hoàn thiện renderer `tools/render/podcast/render_video.py`: 14 kiểu tóc, 7 kiểu áo và phụ kiện, kính, râu, khuyên tai, cảnh có người thứ ba. Ngoại hình khách khai báo bằng `look` trong `lesson.json`.
 - [x] Khai báo ngoại hình cho khách của cả 20 ID, gồm 9 ID chưa có video podcast.
 - [x] Gỡ RicksClips, nhân vật Narron cũ, file vẽ khách cũ và ảnh sinh ra từ chúng khỏi thư mục làm việc. Sửa skill `narron-video`, `AGENTS.md`, `env-test.yml`, `setup-env.sh`.
-- [ ] Gỡ khỏi lịch sử git: làm ở lần dọn cuối của Bước 0b.
+- [ ] Gỡ khỏi lịch sử git trên GitHub: bước force push ở Bước 0b.
 - Quyết định 2026-12-25: **không render lại video của các ID cũ**, vì đã đăng rồi. Hình mới chỉ dùng cho ID mới, từ A2-03.
 - [ ] Đo thời gian render trên runner (`env-test`).
 - [ ] Avatar và banner kênh vẫn là hình Narron cũ; đổi hay không thì bạn quyết.
