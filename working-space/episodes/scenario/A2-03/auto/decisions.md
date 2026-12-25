@@ -14,3 +14,4 @@
 - Thêm giọng Andrés vào voicebox_voices.json và voices.json không? Không sửa, vì ngoài vùng được ghi. Đề nghị `"Andrés": {"kokoro": "am_adam"}` (giọng nam chưa ai dùng) trong voicebox_voices.json và `"Andrés": ""` trong voices.json trước khi thu.
 - File tracking lesson để đâu? `auto/lesson-tracking.md`, vì `working-space/docs/tracking/` ngoài vùng được ghi.
 - Có chờ duyệt kịch bản không? Không chờ; Narron duyệt trong pull request.
+- Sửa theo review: «His mum hears it» (dòng 114 podcast) không có trong bảng thay đổi, có đổi không? Đổi thành «mom», cả trong scenario.md. Vì review nêu tập ghi giọng Mỹ, và các chỗ «mum» khác đã đổi.

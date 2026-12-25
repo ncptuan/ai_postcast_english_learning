@@ -26,7 +26,7 @@ Khi còn nhỏ, anh đứng ngoài cổng lễ hội với mẹ. Mẹ bán ngô 
 
 Điểm yếu: gật quá nhanh. Quan điểm khác Narron: anh cho rằng bố thì phải biết; Narron cho rằng bố được phép không biết để con chỉ cho.
 
-Diễn biến: kể sự thật trên ghế, tập hỏi Narron, viết ba chữ sau vé, từ chối để Narron nói hộ, sáu rưỡi nói với Lucía, được chỉ chỗ ngồi và cách vỗ tay, xem diễn, nhắn mẹ, Lucía hỏi lại câu tháng Sáu và đeo vòng cho bố.
+Diễn biến: kể sự thật trên ghế, hỏi Narron điều Narron chưa biết, viết ba chữ sau vé, từ chối để Narron nói hộ, sáu rưỡi nói với Lucía, được chỉ chỗ ngồi và cách vỗ tay, xem diễn, nhắn mẹ, Lucía hỏi lại câu tháng Sáu và đeo vòng cho bố.
 
 ## Vật neo
 
@@ -50,7 +50,7 @@ Mốc: `I've never been to a concert`, `I've never been to a festival`, `she's n
 > I've never been to a concert. Andrés means all his life, from a little boy at that gate to this bench. Not one time. He doesn't need a day or a year for that. We say have, then never, then been. I have gets short, so you hear I've.
 > `[clear]` Don't say I never been. Say I've never been, with have.
 
-Quay lại: `So your mum's songs are from that gate. Does Lucía know about it?`
+Quay lại: `So your mom's songs are from that gate. Does Lucía know about it?`
 
 ## Lần dừng 2 — Have you ever (câu hỏi)
 
@@ -61,17 +61,17 @@ Mốc: `Narron, have you ever been to a concert?`, `And have you ever been to a 
 > The short answer uses have again. Yes, I have. Or no, I haven't.
 > `[clear]` Don't say Did you ever been. Say Have you ever been.
 
-Quay lại: `So tonight you want to take that yes back. What's your plan when she comes out?`
+Quay lại: `So tonight you want to tell her that yes wasn't true. What's your plan when she comes out?`
 
 ## Lần dừng 3 — I've been to
 
 Mốc: `Narron. I've been to a concert`, tin nhắn cho mẹ, câu trả lời khi mẹ gọi.
 
 > Hey, Listener.
-> I've been to a concert. Andrés went into the hall, and now he's out here again. Been to means you went there and you came back. He doesn't say what time. His mum hears it, and she knows he did it.
+> I've been to a concert. Andrés went into the hall, and now he's out here again. Been to means you went there and you came back. He doesn't say what time. His mom hears it, and she knows he did it.
 > `[clear]` When you're back from a place, say been to, not gone to.
 
-Quay lại: `Your mum wants the songs, and I think the singer wants you too.`
+Quay lại: `Your mom wants the songs, and I think Lucía wants you too.`
 
 ## Shadow
 

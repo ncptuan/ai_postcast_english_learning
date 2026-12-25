@@ -1,11 +1,11 @@
 Narron: [clear] Someone asks you about a concert. You want to say, not one time in my life. Which words do you need?
 Narron: [warmly] Hi, I'm Narron. In this short lesson, you will learn three ways to talk about your life.
-Narron: [steady] Here is the big idea. We use have and been to talk about our life up to now. We don't say when.
+Narron: [steady] Here is the big idea. We use have, and a word like been or seen, to talk about our life up to now. We don't say when.
 Narron: [steady] Start here. I've been to a concert.
 Narron: [steady] I went there, and I came back. It happened some time before now. I've is short for I have.
 Narron: [steady] We don't need the day or the year. The important thing is that it happened.
 Narron: [steady] With a film, we say it this way. I've seen that film before.
-Narron: [clear] Be careful with gone. She's gone to Paris for a week. She is not back. But with been, the person is back.
+Narron: [clear] Be careful with gone. She's gone to Paris for a week. That is, she has gone, and she is not back. But with been, the person is back.
 Narron: [steady] Now, not one time. I've never been to a concert.
 Narron: [steady] Never goes after have, and before been. I've never been to the stadium before.
 Narron: [steady] You can use never for many places. I've never been to a festival.

@@ -15,7 +15,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 3 | Here is the big idea. We use have and been to talk about our life up to now. We don't say when. | Lau hết. Vẽ một đường dài từ trái sang phải, chấm cuối ghi `now`. Viết **have** + **been** |
+| 3 | Here is the big idea. We use have, and a word like been or seen, to talk about our life up to now. We don't say when. | Lau hết. Vẽ một đường dài từ trái sang phải, chấm cuối ghi `now`. Viết **have** + **been / seen** |
 
 ### 3. Điểm một: I've been to
 
@@ -25,7 +25,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 5 | I went there, and I came back. It happened some time before now. I've is short for I have. | Viết `I've = I have`. Vẽ mũi tên đi tới một khung cửa và mũi tên quay về |
 | 6 | We don't need the day or the year. The important thing is that it happened. | Để trống |
 | 7 | With a film, we say it this way. I've seen that film before. | Viết `I've seen that film before.` |
-| 8 | Be careful with gone. She's gone to Paris for a week. She is not back. But with been, the person is back. | Lau hết. Viết `She's gone to Paris for a week.`, vẽ một mũi tên một chiều cho **gone**. Viết **been** cạnh mũi tên hai chiều |
+| 8 | Be careful with gone. She's gone to Paris for a week. That is, she has gone, and she is not back. But with been, the person is back. | Lau hết. Viết `She's gone to Paris for a week.`, vẽ một mũi tên một chiều cho **gone**. Viết **been** cạnh mũi tên hai chiều |
 
 ### 4. Điểm hai: never
 
@@ -68,7 +68,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 | 28 | So, I've been, I've never been, and have you ever been. Three ways to talk about your life up to now. | Lau hết. Viết ba dòng `I've been`, `I've never been`, `Have you ever been?` |
 | 29 | In our podcast, Andrés talks about music nights, and about something he needs to tell his daughter. | Lau hết. Vẽ cổng và một tấm vé |
 | 30 | Listen for his mother. She's never been to a concert. But she was at a festival gate. What did she do there? | Giữ cổng. Viết `What did she do there?` |
-| 31 | The podcast is next. See you there. | Viết `Podcast A2-03` và mũi tên |
+| 31 | The podcast is next. See you there. | Viết `Podcast` và mũi tên |
 
 ## Hình cần có
 

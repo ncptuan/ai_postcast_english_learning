@@ -18,6 +18,10 @@ Số từ lesson: khoảng 440 (không tính tên, tag, dòng pause). Podcast: k
 | --- | --- | --- |
 | been là đã đến và đã về | Nháp đầu viết nhầm «Been careful» ở cột lời | Sửa thành «Be careful» |
 
+## Sửa theo `auto/review.md`
+
+Đã làm đủ 20 thay đổi (lesson: lượt 3, lượt 8, bảng lượt 31). Đổi thêm «mum» thành «mom» ở dòng 114 của podcast. Đếm lại: lesson 451 từ, podcast 2.029 từ (khoảng 12,7 phút). `pair_status.py A2-03`: liên kết đạt.
+
 ## Cố ý bỏ
 
 | Mục | Lý do |
