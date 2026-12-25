@@ -33,6 +33,10 @@
    "score": 6.0,
    "turns": 0,
    "secs": 0
+  },
+  "apply-1": {
+   "turns": 0,
+   "secs": 0
   }
  },
  "failed": {},
