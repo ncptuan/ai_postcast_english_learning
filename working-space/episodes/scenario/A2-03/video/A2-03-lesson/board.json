@@ -1,0 +1,598 @@
+{
+ "id": "A2-03",
+ "ops": [
+  {
+   "write": "c",
+   "line": 1,
+   "text": "concert",
+   "slot": "key",
+   "size": "key",
+   "from": "concert"
+  },
+  {
+   "draw": "q",
+   "figure": "a201_qmark",
+   "at": "1:Which",
+   "slot": "a203_mid",
+   "dur": 1.1,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "3:^"
+  },
+  {
+   "draw": "tl",
+   "figure": "a203_timeline",
+   "at": "3:Here",
+   "slot": "a203_tl",
+   "dur": 1.8
+  },
+  {
+   "write": "have",
+   "line": 3,
+   "text": "have",
+   "slot": "a203_have",
+   "size": "key",
+   "accent": [
+    "have"
+   ],
+   "from": "have"
+  },
+  {
+   "draw": "plus",
+   "figure": "ns04_plus",
+   "at": "3:and",
+   "slot": "a203_plus",
+   "dur": 0.6
+  },
+  {
+   "write": "been",
+   "line": 3,
+   "text": "been or seen",
+   "slot": "a203_been",
+   "size": "key",
+   "from": "been"
+  },
+  {
+   "write": "now",
+   "line": 3,
+   "text": "now",
+   "slot": "a203_now",
+   "accent": [
+    "now"
+   ],
+   "from": "now"
+  },
+  {
+   "erase": "all",
+   "at": "4:here"
+  },
+  {
+   "write": "s4",
+   "line": 4,
+   "text": "I've been to a concert.",
+   "slot": "a203_r1",
+   "from": "Ive"
+  },
+  {
+   "draw": "door",
+   "figure": "door",
+   "at": "5:went",
+   "slot": "a203_door",
+   "dur": 1.2
+  },
+  {
+   "draw": "go",
+   "figure": "arrow",
+   "at": "5:there",
+   "slot": "a203_go",
+   "dur": 0.6
+  },
+  {
+   "draw": "back",
+   "figure": "a203_arrow_back",
+   "at": "5:back",
+   "slot": "a203_back",
+   "dur": 0.6,
+   "color": "yellow"
+  },
+  {
+   "write": "ive",
+   "line": 5,
+   "text": "I've",
+   "slot": "a203_ive",
+   "from": "Ive"
+  },
+  {
+   "draw": "eq",
+   "figure": "a203_equals",
+   "at": "5:short",
+   "slot": "a203_eq",
+   "dur": 0.6
+  },
+  {
+   "write": "full",
+   "line": 5,
+   "text": "I have",
+   "slot": "a203_full",
+   "accent": [
+    "have"
+   ],
+   "from": "I:3"
+  },
+  {
+   "erase": "all",
+   "at": "7:^"
+  },
+  {
+   "draw": "tv",
+   "figure": "tv",
+   "at": "7:film",
+   "slot": "a203_mid",
+   "dur": 1.2
+  },
+  {
+   "write": "s7",
+   "line": 7,
+   "text": "I've seen that film before.",
+   "slot": "a203_r1",
+   "from": "Ive"
+  },
+  {
+   "erase": "all",
+   "at": "8:with"
+  },
+  {
+   "write": "gone",
+   "line": 8,
+   "text": "gone",
+   "slot": "a203_gone",
+   "size": "key",
+   "accent": [
+    "gone"
+   ],
+   "from": "gone"
+  },
+  {
+   "draw": "one",
+   "figure": "arrow",
+   "at": "8:gone",
+   "slot": "a203_one",
+   "dur": 0.7,
+   "delay": 0.5
+  },
+  {
+   "write": "s8",
+   "line": 8,
+   "text": "She's gone to Paris for a week.",
+   "slot": "a203_r1",
+   "from": "Shes"
+  },
+  {
+   "write": "be",
+   "line": 8,
+   "text": "been",
+   "slot": "a203_be",
+   "size": "key",
+   "accent": [
+    "been"
+   ],
+   "from": "been"
+  },
+  {
+   "draw": "two",
+   "figure": "a203_two_way",
+   "at": "8:been",
+   "slot": "a203_two",
+   "dur": 1.0,
+   "delay": 0.4
+  },
+  {
+   "erase": "all",
+   "at": "9:^"
+  },
+  {
+   "write": "s9",
+   "line": 9,
+   "text": "I've never been to a concert.",
+   "slot": "a203_r1",
+   "accent": [
+    "never"
+   ],
+   "from": "Ive"
+  },
+  {
+   "write": "s10",
+   "line": 10,
+   "text": "I've never been to the stadium before.",
+   "slot": "a203_r2",
+   "accent": [
+    "never"
+   ],
+   "from": "Ive"
+  },
+  {
+   "write": "s11",
+   "line": 11,
+   "text": "I've never been to a festival.",
+   "slot": "a203_r3",
+   "accent": [
+    "never"
+   ],
+   "from": "Ive"
+  },
+  {
+   "erase": "all",
+   "at": "12:^"
+  },
+  {
+   "write": "s12",
+   "line": 12,
+   "text": "She's never been to a concert.",
+   "slot": "a203_r1",
+   "accent": [
+    "never"
+   ],
+   "from": "Shes"
+  },
+  {
+   "write": "sl",
+   "line": 12,
+   "text": "she's",
+   "slot": "a203_sl",
+   "from": "shes:2"
+  },
+  {
+   "draw": "se",
+   "figure": "a203_equals",
+   "at": "12:means",
+   "slot": "a203_se",
+   "dur": 0.5
+  },
+  {
+   "write": "sr",
+   "line": 12,
+   "text": "she has",
+   "slot": "a203_sr",
+   "accent": [
+    "has"
+   ],
+   "from": "she:2"
+  },
+  {
+   "write": "s13",
+   "line": 13,
+   "text": "He's been to a festival.",
+   "slot": "a203_s13",
+   "from": "Hes"
+  },
+  {
+   "draw": "he_eq",
+   "figure": "a203_equals",
+   "at": "13:That",
+   "slot": "a203_he_eq",
+   "dur": 0.5
+  },
+  {
+   "write": "he",
+   "line": 13,
+   "text": "he has",
+   "slot": "a203_he",
+   "accent": [
+    "has"
+   ],
+   "from": "he"
+  },
+  {
+   "write": "heis",
+   "line": 13,
+   "text": "he is",
+   "slot": "a203_heis",
+   "from": "he:2"
+  },
+  {
+   "strike": "heis.1",
+   "id": "x13",
+   "at": "13:is:2"
+  },
+  {
+   "erase": "all",
+   "at": "14:first"
+  },
+  {
+   "write": "s14",
+   "line": 14,
+   "text": "Have you ever been to a concert?",
+   "slot": "a203_r1",
+   "accent": [
+    "ever"
+   ],
+   "from": "Have:2"
+  },
+  {
+   "write": "order",
+   "line": 15,
+   "text": "have you ever been",
+   "slot": "a203_o2",
+   "accent": [
+    "ever"
+   ],
+   "from": "have"
+  },
+  {
+   "write": "s16",
+   "line": 16,
+   "text": "Have you ever been to Australia?",
+   "slot": "a203_r3",
+   "accent": [
+    "ever"
+   ],
+   "from": "Have"
+  },
+  {
+   "erase": [
+    "order",
+    "s16"
+   ],
+   "at": "17:You"
+  },
+  {
+   "write": "yes",
+   "line": 17,
+   "text": "Yes, I have.",
+   "slot": "a203_r2",
+   "from": "Yes"
+  },
+  {
+   "write": "no",
+   "line": 17,
+   "text": "No, I haven't.",
+   "slot": "a203_r3",
+   "from": "no"
+  },
+  {
+   "erase": "all",
+   "at": "18:answer"
+  },
+  {
+   "write": "s18",
+   "line": 18,
+   "text": "Have you ever been to San Francisco?",
+   "slot": "a203_r1",
+   "accent": [
+    "ever"
+   ],
+   "from": "Have"
+  },
+  {
+   "write": "a18",
+   "line": 18,
+   "text": "No, but I've been to Los Angeles.",
+   "slot": "a203_r2",
+   "from": "No"
+  },
+  {
+   "write": "s19",
+   "line": 19,
+   "text": "Has he ever been to a concert?",
+   "slot": "a203_r3",
+   "accent": [
+    "has"
+   ],
+   "from": "Has:2"
+  },
+  {
+   "erase": "all",
+   "at": "20:^"
+  },
+  {
+   "write": "yd",
+   "line": 20,
+   "text": "yesterday",
+   "slot": "a203_r1",
+   "from": "yesterday"
+  },
+  {
+   "strike": "yd.0",
+   "id": "x1",
+   "at": "20:yesterday"
+  },
+  {
+   "write": "lw",
+   "line": 20,
+   "text": "last week",
+   "slot": "a203_r2",
+   "from": "last"
+  },
+  {
+   "strike": "lw.0",
+   "id": "x2",
+   "at": "20:week"
+  },
+  {
+   "strike": "lw.1",
+   "id": "x3",
+   "at": "20:week"
+  },
+  {
+   "draw": "tl2",
+   "figure": "a203_timeline",
+   "at": "20:They",
+   "slot": "a203_tl",
+   "dur": 1.6
+  },
+  {
+   "write": "now2",
+   "line": 20,
+   "text": "now",
+   "slot": "a203_now",
+   "accent": [
+    "now"
+   ],
+   "from": "now"
+  },
+  {
+   "erase": "all",
+   "at": "21:^"
+  },
+  {
+   "write": "yt",
+   "line": 21,
+   "text": "Your turn",
+   "slot": "title",
+   "from": "Your"
+  },
+  {
+   "write": "one_w",
+   "line": 21,
+   "text": "one word",
+   "slot": "a203_word",
+   "size": "key",
+   "from": "one"
+  },
+  {
+   "erase": [
+    "one_w"
+   ],
+   "at": "22:^"
+  },
+  {
+   "write": "q1",
+   "line": 22,
+   "text": "1. Have you ____ been to a festival?",
+   "slot": "q1",
+   "from": "Have"
+  },
+  {
+   "write": "a1",
+   "line": 23,
+   "text": "ever",
+   "accent": [
+    "ever"
+   ],
+   "over": "q1.3"
+  },
+  {
+   "write": "q2",
+   "line": 24,
+   "text": "2. I've ____ been to a festival.",
+   "slot": "q2",
+   "from": "Ive"
+  },
+  {
+   "write": "a2",
+   "line": 25,
+   "text": "never",
+   "accent": [
+    "never"
+   ],
+   "over": "q2.2"
+  },
+  {
+   "write": "q3",
+   "line": 26,
+   "text": "3. She ___ never been to a concert.",
+   "slot": "q3",
+   "from": "She"
+  },
+  {
+   "write": "a3",
+   "line": 27,
+   "text": "has",
+   "accent": [
+    "has"
+   ],
+   "over": "q3.2"
+  },
+  {
+   "erase": "all",
+   "at": "28:^"
+  },
+  {
+   "write": "r1",
+   "line": 28,
+   "text": "I've been",
+   "slot": "a203_l1",
+   "from": "Ive"
+  },
+  {
+   "write": "r2",
+   "line": 28,
+   "text": "I've never been",
+   "slot": "a203_l2",
+   "accent": [
+    "never"
+   ],
+   "from": "Ive:2"
+  },
+  {
+   "write": "r3",
+   "line": 28,
+   "text": "Have you ever been?",
+   "slot": "a203_l3",
+   "accent": [
+    "ever"
+   ],
+   "from": "have"
+  },
+  {
+   "erase": "all",
+   "at": "29:^"
+  },
+  {
+   "draw": "gate",
+   "figure": "door",
+   "at": "29:podcast",
+   "slot": "a203_gate",
+   "dur": 1.6
+  },
+  {
+   "draw": "tick",
+   "figure": "ticket",
+   "at": "29:music",
+   "slot": "a203_tick",
+   "dur": 1.4,
+   "color": "yellow"
+  },
+  {
+   "erase": [
+    "tick"
+   ],
+   "at": "30:^"
+  },
+  {
+   "draw": "mum",
+   "figure": "woman",
+   "at": "30:mother",
+   "slot": "a203_tick",
+   "dur": 1.2
+  },
+  {
+   "write": "what",
+   "line": 30,
+   "text": "What did she do there?",
+   "slot": "a203_ask",
+   "from": "What"
+  },
+  {
+   "erase": "all",
+   "at": "31:^"
+  },
+  {
+   "write": "pod",
+   "line": 31,
+   "text": "Podcast",
+   "slot": "a203_pod",
+   "size": "key",
+   "from": "podcast"
+  },
+  {
+   "draw": "ar",
+   "figure": "arrow",
+   "at": "31:See",
+   "slot": "a203_arrow",
+   "dur": 0.6
+  }
+ ]
+}

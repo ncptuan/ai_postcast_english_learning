@@ -1,0 +1,120 @@
+{
+ "id": "A2-03",
+ "dry_run": false,
+ "done": {
+  "spec": {
+   "turns": 56,
+   "secs": 250
+  },
+  "spec-review": {
+   "turns": 57,
+   "secs": 191
+  },
+  "write": {
+   "turns": 37,
+   "secs": 237
+  },
+  "review": {
+   "podcast": "fail",
+   "lesson": "fail",
+   "link": "pass",
+   "changes": 20,
+   "turns": 21,
+   "secs": 108
+  },
+  "review-fix": {
+   "turns": 25,
+   "secs": 62
+  },
+  "listen": {
+   "file": "review.md",
+   "gay": 0,
+   "cung": 8,
+   "score": 7.5,
+   "turns": 14,
+   "secs": 156
+  },
+  "apply-1": {
+   "turns": 15,
+   "secs": 27
+  },
+  "recheck-1": {
+   "file": "review-v2.md",
+   "gay": 0,
+   "cung": 0,
+   "score": 8.0,
+   "turns": 10,
+   "secs": 32
+  },
+  "fresh-listen": {
+   "file": "review.md",
+   "gay": 0,
+   "cung": 2,
+   "score": 8.0,
+   "turns": 14,
+   "secs": 166
+  },
+  "fresh-apply": {
+   "turns": 15,
+   "secs": 28
+  },
+  "fresh-recheck": {
+   "file": "review-v2.md",
+   "gay": 0,
+   "cung": 0,
+   "score": 8.0,
+   "turns": 7,
+   "secs": 20
+  },
+  "final-check": {
+   "podcast": "pass",
+   "lesson": "pass",
+   "link": "pass",
+   "changes": 2,
+   "turns": 25,
+   "secs": 110
+  },
+  "final-fix": {
+   "turns": 13,
+   "secs": 24
+  },
+  "final-recheck": {
+   "file": "review-v3.md",
+   "gay": 0,
+   "cung": 0,
+   "score": 8.0,
+   "turns": 5,
+   "secs": 25
+  },
+  "final-check-2": {
+   "podcast": "pass",
+   "lesson": "pass",
+   "link": "pass",
+   "changes": 0,
+   "turns": 21,
+   "secs": 47
+  },
+  "visuals": {
+   "turns": 82,
+   "secs": 363
+  },
+  "pack": {
+   "turns": 39,
+   "secs": 89
+  }
+ },
+ "failed": {},
+ "rounds": [],
+ "gate": {
+  "passed": true,
+  "score": 8.0,
+  "by": "fresh"
+ },
+ "before_final": "d306a0ec48b90677",
+ "final": {
+  "podcast": "pass",
+  "lesson": "pass",
+  "link": "pass",
+  "changes": 0
+ }
+}
