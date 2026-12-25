@@ -65,6 +65,14 @@
    "score": 8.0,
    "turns": 7,
    "secs": 20
+  },
+  "final-check": {
+   "podcast": "pass",
+   "lesson": "pass",
+   "link": "pass",
+   "changes": 2,
+   "turns": 25,
+   "secs": 110
   }
  },
  "failed": {},
@@ -72,6 +80,6 @@
  "gate": {
   "passed": true,
   "score": 8.0,
-  "by": "listen"
+  "by": "fresh"
  }
 }
