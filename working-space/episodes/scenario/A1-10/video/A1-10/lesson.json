@@ -1,0 +1,22 @@
+{
+  "audio": "../../audio/A1-10.mp3",
+  "script": "../../script/A1-10.txt",
+  "out": "A1-10.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Hugo",
+      "color": [176, 206, 236],
+      "look": {
+        "hair": "swept",
+        "hairColor": "brown",
+        "coat": "blue",
+        "wear": ["collar"],
+        "face": ["beard"]
+      }
+    }
+  ]
+}

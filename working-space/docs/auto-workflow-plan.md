@@ -1,6 +1,6 @@
 # Plan: workflow tự động cho Narron
 
-Lập ngày 2026-12-24. Trạng thái: **đã chốt hướng, chưa triển khai gì**.
+Lập ngày 2026-12-24. Cập nhật 2026-12-25. Trạng thái: **đang ở Bước 0**.
 Mẫu tham khảo: `ai-historical-video/.github` và `working-space/tools/auto`, `tools/ci` của repo đó.
 
 ## 1. Đích đến
@@ -116,7 +116,7 @@ Các bài học đã trả giá ở repo mẫu, áp dụng ngay từ đầu:
 | 6 | Workflow mẫu kiểm mã tập bằng `[A-Z]+-[0-9]+`, sẽ từ chối `A1-05` | Dùng mẫu `ID` trong `narron_paths.py` |
 | 7 | Skill bảo hỏi hoặc chờ bạn ở vài chỗ | Thêm mục "Chạy không giám sát" (`AUTO_WORKFLOW=1`) vào `AGENTS.md`, và tạo `CLAUDE.md` trỏ tới nó. Chạy tay thì skill vẫn hỏi như cũ |
 | 8 | Cambridge và Oxford từng trả lỗi 403 khi làm đặc tả A2-02 | Không điền theo trí nhớ. Chỗ trống ghi vào `gaps.md` và hiện trong PR 1 |
-| 9 | `.git` nặng 1,9 GB vì mp4 cũ | Runner chỉ tải commit mới nhất (`fetch-depth: 1`). Chưa cần dọn lịch sử |
+| 9 | `.git` nặng 1,9 GB vì mp4 cũ | Runner chỉ tải commit mới nhất (`fetch-depth: 1`). Việc dọn lịch sử xem Bước 0b |
 
 ## 5. Tạo giọng ở đâu
 
@@ -124,7 +124,7 @@ Thử cách A trước. Không đạt thì dùng cách B.
 
 ### Cách A. Server tự tạo giọng
 
-Chạy thẳng Kokoro và Chatterbox Turbo trên runner Linux, không cần app Voicebox. Mẫu giọng clone của Narron đã có trong repo (`profile-narron.voicebox.zip`). Chưa biết tốc độ khi không có GPU. Đạt khi thoả cả ba:
+Chạy thẳng Kokoro và Chatterbox Turbo trên runner Linux, không cần app Voicebox. Mẫu giọng clone của Narron đã có trong repo (`profile-narron.voicebox.zip`) và giữ nguyên ở đó. Chưa biết tốc độ khi không có GPU. Đạt khi thoả cả ba:
 
 1. Bạn nghe cạnh bản Voicebox cũ và chấp nhận giọng Narron.
 2. Một podcast khoảng 12 phút tạo xong trong một job (dự kiến giới hạn 3 giờ).
@@ -152,9 +152,9 @@ ElevenLabs để dành cho tập cần đúng accent, vì tính phí theo ký t�
 ## 6. Chi phí và giới hạn
 
 - **Claude:** dùng token gói đăng ký như repo mẫu, chạy Sonnet 5.6 mức medium. Repo mẫu ghi nhận một tập tốn khoảng 80% một cửa sổ 5 giờ của gói Pro. Narron chưa đo. Hai kênh dùng chung gói, nên lịch phải khác ngày.
-- **Phút chạy GitHub:** repo mẫu là public nên miễn phí; repo này **private** nên có hạn mức. Theo một nguồn thứ ba, gói Free có 12 USD mỗi tháng và runner Linux giá 0,006 USD/phút, tức khoảng 2.000 phút. Cần xem trang Billing để chắc.
+- **Phút chạy GitHub:** repo public dùng runner thường thì miễn phí, không giới hạn phút. Repo private ở gói Free có 12 USD mỗi tháng; với giá 0,006 USD/phút (nguồn thứ ba) là khoảng 2.000 phút.
 - **Thời gian render:** trên Mac, lesson mất khoảng 95–100 giây mỗi khung. Repo mẫu đo Linux chậm hơn Mac 8,8 lần, nhưng đó là renderer khác. Phải đo lại.
-- **Đề xuất:** giữ private, đo một tập thật rồi mới xét. Chuyển public sẽ lộ toàn bộ kịch bản, mẫu giọng clone và lịch sử git.
+- **Quyết định 2026-12-25:** chuyển sang public để chạy miễn phí, sau khi xong Bước 0b.
 
 ## 7. Các bước làm
 
@@ -175,6 +175,96 @@ Mỗi bước xong mới sang bước sau.
   - Không đạt: xem lỗi còn lại thuộc loại nào rồi sửa đúng skill đó, trước khi viết workflow giai đoạn 1. Lỗi gãy chuyện lặp lại thì sửa từ `narron-episode`, vì sửa từng câu không cứu được cốt truyện.
 
 **Bạn duyệt:** nghe giọng, chọn A hay B; xem kết quả thử 3 skill.
+
+### Bước 0b. Kiểm tra trước khi public
+
+Repo chỉ được public khi mọi ô "bắt buộc" đã xong. Khoá thật chỉ tạo trong GitHub Secrets sau bước này.
+
+#### 1. Có đang lộ khoá không
+
+Kết quả quét ngày 2026-12-25, gồm toàn bộ lịch sử git trên mọi nhánh và thư mục hiện tại:
+
+- [x] **Không tìm thấy khoá thật nào.** gitleaks báo 10 chỗ, đã xem từng chỗ, đều là báo nhầm: mã băm trong `files-manifest.csv`, tên cache trong `env-test.yml`, mã công khai nằm trong trang web đã tải về.
+- [x] So trực tiếp giá trị khoá R2, ElevenLabs và các mã giọng trong `voices.json` trên máy với lịch sử git: không có giá trị nào từng được commit. `.env` chưa từng được commit.
+- [ ] **Bắt buộc:** quét lại đúng bản sắp public, ngay trước khi bấm public.
+- [ ] Thêm bước quét gitleaks vào `preflight`, kèm `.gitleaks.toml` bỏ qua các chỗ báo nhầm đã xem.
+
+gitleaks không đọc bên trong ảnh, video và file nén.
+
+#### 2. Thứ không phải khoá nhưng không nên public
+
+| Thứ | Vì sao | Cách xử lý |
+|---|---|---|
+| Bộ RicksClips, `tools/vendor/ricksclips` (165 MB) | Giấy phép cấm chia sẻ hay công bố file | **Đã chốt 2026-12-25:** bỏ hoàn toàn. Thay bằng cách vẽ ở Bước 0c |
+| Mẫu giọng Narron, `profile-narron.voicebox.zip` | Ai tải về cũng nhân bản được giọng của kênh | **Đã chốt 2026-12-25:** chấp nhận, giữ trong repo, không đưa lên R2 |
+| Phụ đề của kênh khác, `channel_planning/reference/walk_and_talk` (6 file), và tài liệu tải về trong các thư mục `imports/` (124 file, có 16 PDF) và `docs/NS-06` (2 PDF) | Nội dung của người khác, chưa có quyền đăng lại | **Bắt buộc.** Không đưa vào bản public; giữ ở máy. Ghi chú do mình viết và link nguồn thì giữ |
+| Email cá nhân | Nằm trong 168 commit cũ, nhưng đã công khai sẵn ở repo mẫu | Không cần dọn riêng |
+| 96 file mp4 cũ trong lịch sử (khoảng 1,7 GB) | Ai cũng tải được, và làm repo nặng | Gỡ khỏi lịch sử (đã chốt) |
+
+Kịch bản, đặc tả, kế hoạch kênh, skill và công cụ **sẽ công khai**, gồm cả tập chưa đăng.
+
+#### 3. Cách public: vẫn repo này, lịch sử sạch
+
+Xoá file ở commit mới không xoá nó khỏi lịch sử, và PR 1 vẫn giữ commit cũ. GitHub Support có thể từ chối gỡ thứ không phải dữ liệu nhạy cảm, nên không trông vào họ.
+
+- [x] Sao lưu nguyên repo ở `ai_postcast_english_learning.before-clean-2026-12-25`, cạnh thư mục này.
+- [x] Dọn thử trên bản sao `ai_postcast_english_learning.clean-2026-12-25`: gỡ RicksClips, thư mục `imports/`, phụ đề của kênh khác, 2 PDF NS-06, mp4 và `.pyc` khỏi mọi commit của `main`. `.git` từ 1,9 GB còn 196 MB. Không còn đường dẫn nào thuộc các loại đó trong lịch sử.
+- [ ] Xong Bước 0c thì dọn lại từ `main` mới nhất, quét khoá và chạy test.
+- [ ] **Chờ chốt:** bạn xoá repo trên GitHub, rồi tạo lại đúng tên cũ, để private, đẩy bản sạch lên. Chỉ mất trang PR 1.
+- [ ] Cài đặt như mục 4, rồi chuyển public.
+
+#### 4. Quyền và cài đặt trên GitHub
+
+Hiện tại: chỉ có `ncptuan` là admin, không có lời mời, deploy key, webhook, secret hay lượt chạy Actions nào.
+
+Trước khi public:
+
+- [ ] Bật xác thực 2 lớp cho tài khoản GitHub (mình không xem được, bạn tự kiểm).
+- [ ] Không thêm người cộng tác. Người lạ chỉ đọc và fork được.
+- [ ] Quyền mặc định của token Actions để **chỉ đọc** (hiện đã đúng). Job nào cần ghi thì khai báo riêng trong workflow.
+- [ ] Bật "Allow GitHub Actions to create and approve pull requests" để workflow mở được PR (hiện đang tắt).
+- [ ] Tắt Issues nếu không dùng; Wiki và Discussions đang tắt sẵn.
+- [ ] Không thêm LICENSE, để người khác không được cấp quyền dùng lại nội dung.
+
+Ngay sau khi public (repo private gói Free chưa có các mục này):
+
+- [ ] PR từ fork: chọn "Require approval for all external contributors".
+- [ ] Ruleset cho `main`: phải qua PR, cấm xoá và force push; bạn được quyền bỏ qua.
+- [ ] Kiểm secret scanning và push protection đã bật.
+- [ ] Sau đó mới tạo `CLAUDE_CODE_OAUTH_TOKEN` và 4 khoá R2 trong Secrets.
+
+#### 5. Luật khi viết workflow cho repo public
+
+- [ ] Không dùng `pull_request_target`. Chỉ chạy tiếp khi PR đã merge **và** nhánh thuộc chính repo này, như repo mẫu.
+- [ ] Không đưa nội dung issue, bình luận hay PR của người lạ vào lời nhắc cho Claude. Tên nhánh và tiêu đề PR chỉ truyền qua biến môi trường.
+- [ ] Khoá phiên bản action bằng mã commit trong mọi workflow có dùng khoá.
+- [ ] **Log và Artifacts của repo public ai cũng xem được.** Log của Claude, mp3, video nháp để trên R2; PR chỉ đưa link tạm có hạn. Không in biến môi trường ra log.
+- [ ] Repo public 60 ngày không có hoạt động thì GitHub tắt lịch chạy; `preflight` cần nhắc.
+
+**Bạn duyệt:** danh sách file sẽ public và kết quả quét cuối, rồi mới chuyển public.
+
+### Bước 0c. Thay RicksClips trong video podcast
+
+Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói), nên phần phải thay nhỏ.
+
+| Hướng | Giấy phép | Nhận xét |
+|---|---|---|
+| **Chalkboard của lemo-opuscar** (đề xuất) | Code MIT | Engine đã có trong repo và đang vẽ lesson, thumbnail. Podcast và lesson cùng một bảng phấn |
+| Mid-century Toon của lemo-opuscar | Code MIT | Có nhân vật hoạt hình màu, nhưng khác hẳn lesson; phải đưa thêm một engine vào repo |
+| Stick-figure của lemo-opuscar | Code MIT | Người que đơn giản, khó phân biệt khách mời |
+| `APROChanel/whatif-flat` | MIT | Con rối vẽ bằng canvas cho video dọc. Mới đọc mô tả, chưa thử |
+
+- [x] Vẽ thử Narron và Linnea bằng phấn, khung ngang và dọc: `working-space/docs/podcast-chalk/thu-1.png`. Nhân vật vẽ mới, không dùng code RicksClips.
+- [x] Duyệt phong cách phấn (2026-12-25). Phụ đề giữ khung nền tối và chữ thường như cũ, không viết bằng phấn.
+- [x] Bản đầu của renderer: `tools/render/podcast/chalk/`, 30 hình/giây, miệng theo độ to của tiếng. Render thử 20 giây A1-05 (ngang 23 giây, dọc 26 giây, chạy cùng lúc trên Mac).
+- [x] Duyệt chuyển động (2026-12-25).
+- [x] Hoàn thiện renderer `tools/render/podcast/render_video.py`: 14 kiểu tóc, 7 kiểu áo và phụ kiện, kính, râu, khuyên tai, cảnh có người thứ ba. Ngoại hình khách khai báo bằng `look` trong `lesson.json`.
+- [x] Khai báo ngoại hình cho khách của cả 20 ID, gồm 9 ID chưa có video podcast.
+- [x] Gỡ RicksClips, nhân vật Narron cũ, file vẽ khách cũ và ảnh sinh ra từ chúng khỏi thư mục làm việc. Sửa skill `narron-video`, `AGENTS.md`, `env-test.yml`, `setup-env.sh`.
+- [ ] Gỡ khỏi lịch sử git: làm ở lần dọn cuối của Bước 0b.
+- Quyết định 2026-12-25: **không render lại video của các ID cũ**, vì đã đăng rồi. Hình mới chỉ dùng cho ID mới, từ A2-03.
+- [ ] Đo thời gian render trên runner (`env-test`).
+- [ ] Avatar và banner kênh vẫn là hình Narron cũ; đổi hay không thì bạn quyết.
 
 ### Bước 1. Khung chạy, chưa gọi Claude
 - [ ] Chép và sửa các công cụ ở mục 3 vào `working-space/tools/auto/` và `tools/ci/`.
@@ -228,12 +318,13 @@ Khoá cần tạo trong GitHub Secrets: `CLAUDE_CODE_OAUTH_TOKEN` và 4 khoá R2
 | 3 | Mỗi lượt | Cả podcast và lesson |
 | 4 | Thứ tự khoá học | Hết A2 rồi mới tới NS. NS-07 trở đi chạy tay khi cần |
 | 5 | Lịch chạy | 02:00 thứ 3 giờ Việt Nam. Repo mẫu chạy 02:00 thứ 2, cách nhau 24 giờ |
-| 6 | Repo | Giữ private, đo rồi xét |
+| 6 | Repo | Public để chạy Actions miễn phí (đổi ngày 2026-12-25), chỉ sau khi xong Bước 0b |
 | 7 | Cổng 8 điểm | `recheck` đạt 8, thêm một lượt nghe mới rồi sửa và chấm lại lần cuối |
 
 ## Nguồn cho các con số bên ngoài
 
 - Giá và hạn mức GitHub Actions: [GitHub Docs](https://docs.github.com/en/billing/concepts/product-billing/github-actions), [bài tổng hợp trên dev.to](https://dev.to/kalemi/github-actions-pricing-changes-in-2026-4g0j) (nguồn thứ ba)
+- Public repo và Actions: [bảng giá 2026](https://resources.github.com/actions/2026-pricing-changes-for-github-actions/), [đổi chế độ hiển thị](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility), [dùng pull_request_target an toàn](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target), [cài đặt Actions](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository)
 - Voicebox trên Linux: [README của Voicebox](https://raw.githubusercontent.com/jamiepine/voicebox/main/README.md)
 - Chatterbox Turbo: [trang model](https://huggingface.co/ResembleAI/chatterbox-turbo). Không tìm thấy số đo tốc độ trên CPU
 - Số đo của repo mẫu: `ai-historical-video/working-space/docs/auto_workflow_planning/planning.md`

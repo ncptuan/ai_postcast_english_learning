@@ -5,30 +5,18 @@
   "cast": [
     {
       "name": "Narron",
-      "module": "../../../../../tools/render/narron/narron.mjs",
-      "export": "NARRONS",
-      "view": "34",
-      "dir": 1,
-      "x": 390,
-      "color": [
-        255,
-        196,
-        176
-      ]
+      "color": [255, 196, 176]
     },
     {
       "name": "Elif",
-      "module": "./elif.mjs",
-      "export": "ELIF",
-      "finish": "finishElif",
-      "view": "34",
-      "dir": -1,
-      "x": 890,
-      "color": [
-        240,
-        214,
-        160
-      ]
+      "color": [240, 214, 160],
+      "look": {
+        "hair": "bun",
+        "hairColor": "brown",
+        "coat": "yellow",
+        "wear": ["cardigan", "scarf"],
+        "wearColor": "green"
+      }
     }
   ]
 }

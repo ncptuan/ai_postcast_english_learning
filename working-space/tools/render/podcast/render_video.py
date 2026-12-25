@@ -1,34 +1,67 @@
-"""Paint a lesson video from cues.json and the sprites render_episode.mjs just wrote.
+"""Podcast video in chalk: the same board as the lesson, and the subtitle bar of every earlier episode.
 
-The room, the subtitle bar, and the mouth flap are the same for every lesson.
-lesson.json cuts replace the two-shot for the spoken lines they name: a shared
-counter or table block, and only the people in that cut. A mouth opens only
-when the cue's speaker is in the shot.
+  python3 render_video.py <video-folder> landscape|portrait|both [--from 36 --to 56 --out folder]
+  python3 render_video.py <video-folder> look --out folder      one picture of the whole cast
 
-landscape (default): 1920x1080, both people in one frame. YouTube.
-                     lesson.json x is still on a 1280-wide layout; it is scaled up.
-portrait:            1080x1920, hard cut to whoever is speaking. TikTok, Reels, Shorts.
-                     Subtitle text and timing stay on the same cues. The bar
-                     ends above the channel name and the description, and grows
-                     upward. The shot changes when the cue's speaker changes.
-                     A cut shows the same people as the landscape cut.
+landscape  1920x1080, Narron left and the guest right. YouTube.
+portrait   1080x1920, a hard cut to whoever is speaking. TikTok, Reels, Shorts. The subtitle bar ends
+           above the channel name and the description and grows upward.
 
-Usage:
-  python3 render_video.py <lesson-folder> [landscape|portrait|both|portrait-stills|portrait-sample]
+lesson.json names the audio, the script, the cast with each person's `look`, and `cuts`. A cut replaces the
+two-shot for the spoken lines it names, and both forms show the same people in it. people.js draws the parts
+once in a headless browser (the npm packages of ../chalk); this file moves them at 30 frames a second. The mouth
+follows the loudness of the recording and opens only for the cue's speaker.
 """
 
+import argparse
+import array
 import json
 import math
+import os
 import subprocess
 import sys
+import tempfile
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
+HERE = Path(__file__).resolve().parent
 if sys.platform == "darwin":   # pydeps holds the macOS build of Pillow; Linux installs its own
-    sys.path.insert(0, str(Path(__file__).resolve().parent / "pydeps"))
-from PIL import Image, ImageDraw, ImageFont
+    sys.path.insert(0, str(HERE / "pydeps"))
+from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+sys.path.insert(0, str(HERE.parents[1]))
 import narron_paths as P  # noqa: E402
+
+FPS = 30
+INK = (42, 26, 31)
+PAPER = (255, 250, 244)
+FONT_CANDIDATES = [
+    "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "/System/Library/Fonts/Supplemental/Arial.ttf",
+    "/Library/Fonts/Arial Bold.ttf",
+    # Linux: drawn with the same letter widths as Arial, so lines wrap at the same words
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf",
+]
+NARRON = {"hair": "short", "hairColor": "brown", "coat": "orange", "headphones": "orange"}
+TABLE_Y = 400          # person space, see people.js
+ELBOW = (172, 372)
+
+# The subtitle bar. `bottom` is its lower edge; it grows upward. In portrait it ends at 1480, because the channel
+# name and the description cover the bottom of the phone.
+BARS = {
+    "landscape": {"left": 105, "right": 1815, "bottom": 1053, "text": 144, "wrap": 1560, "top": 18, "gap": 42, "line": 63, "pad": 69, "font": 51, "name": 33, "radius": 27},
+    "portrait": {"left": 64, "right": 972, "bottom": 1480, "text": 92, "wrap": 852, "top": 16, "gap": 40, "line": 54, "pad": 56, "font": 44, "name": 28, "radius": 18},
+}
+SIZES = {"landscape": (1920, 1080), "portrait": (1080, 1920)}
+MICS = [{"kind": "mic", "x": 890, "dir": -1}, {"kind": "mic", "x": 1030, "dir": 1}, {"kind": "mug", "x": 150}]
+# How many people are in the frame decides their size and place: left to right, scale, table height.
+SPOTS = {
+    ("landscape", 1): {"x": (960,), "scale": 1.28, "table": 790},
+    ("landscape", 2): {"x": (440, 1480), "scale": 1.28, "table": 790},
+    ("portrait", 1): {"x": (410, 670), "scale": 1.95, "table": 1290},     # who looks right stands left, and back
+    ("portrait", 2): {"x": (235, 845), "scale": 0.96, "table": 1130},
+}
 
 
 def finished(lesson_dir: Path, lesson: dict, form: str) -> Path:
@@ -42,56 +75,12 @@ def finished(lesson_dir: Path, lesson: dict, form: str) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
     return out
 
-# Output is Full HD. Cast x and the room are authored on a 1280x720 layout.
-DESIGN_W = 1280
-W, H, FPS = 1920, 1080, 24
-LAND_SCALE = W / DESIGN_W
-INK = (42, 26, 31)
-WALL = (243, 236, 223)
-FLOOR = (214, 196, 174)
-BASEBOARD = (186, 166, 144)
-WEDGE = (232, 222, 206)
-PAPER = (255, 250, 244)
-FONT_CANDIDATES = [
-    "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
-    "/System/Library/Fonts/Supplemental/Arial.ttf",
-    "/Library/Fonts/Arial Bold.ttf",
-    # Linux: drawn with the same letter widths as Arial, so lines wrap at the same words
-    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
-    "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf",
-]
-
-# 9:16. The channel name and the description cover the bottom of the phone
-# on TikTok, Reels, and Shorts. The burned subtitle ends at P_SUB_BOTTOM and
-# grows upward, so a short line stays by the feet and off the mouth.
-# 1480 clears that band on a posted 1080x1920 frame. The speaker stays put.
-PW, PH = 1080, 1920
-P_FLOOR = 1340
-P_CHAR_H = 1120
-P_FEET = P_FLOOR + 16
-P_MARGIN_L = 64
-P_MARGIN_R = 108
-P_SUB_BOTTOM = 1480
-P_PAD_X = 28
-COUNTER = (168, 146, 122)
-COUNTER_TOP = (214, 196, 174)
-
-
-def px(n):
-    return int(round(n * LAND_SCALE))
-
 
 def font(size):
     for path in FONT_CANDIDATES:
         if Path(path).exists():
             return ImageFont.truetype(path, size)
     raise SystemExit("No subtitle font. On Linux run: sh tools/ci/setup-env.sh system")
-
-
-FONT = font(px(34))
-FONT_NAME = font(px(22))
-P_FONT = font(44)
-P_FONT_NAME = font(28)
 
 
 def wrap(draw, text, width, face):
@@ -110,20 +99,6 @@ def wrap(draw, text, width, face):
     return lines
 
 
-def load_sprites(lesson_dir, cast, height):
-    sprites = {}
-    for person in cast:
-        key = person["name"]
-        for pose in ("rest", "talk"):
-            im = Image.open(lesson_dir / "sprites" / f"{key.lower()}_{pose}.png").convert("RGBA")
-            im = im.crop(im.getbbox())
-            scale = height / im.height
-            sprites[(key, pose)] = im.resize(
-                (max(1, int(im.width * scale)), height), Image.Resampling.LANCZOS
-            )
-    return sprites
-
-
 def cue_at(cues, t):
     """Cue whose subtitle is on screen, matching the landscape hold-through-gap rule."""
     if not cues or t < cues[0]["start"]:
@@ -132,22 +107,6 @@ def cue_at(cues, t):
     while i + 1 < len(cues) and t >= cues[i + 1]["start"]:
         i += 1
     return cues[i], i
-
-
-def open_ffmpeg(width, height, audio, out, audio_ss=0.0):
-    cmd = ["ffmpeg", "-y", "-v", "error"]
-    cmd += ["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{width}x{height}", "-r", str(FPS), "-i", "-"]
-    if audio_ss:
-        cmd += ["-ss", f"{audio_ss:.3f}"]
-    cmd += [
-        "-i", str(audio),
-        "-map", "0:v", "-map", "1:a",
-        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
-        "-c:a", "aac", "-b:a", "160k",
-        "-movflags", "+faststart", "-shortest",
-        str(out),
-    ]
-    return subprocess.Popen(cmd, stdin=subprocess.PIPE)
 
 
 def draw_subtitle(img, lines, speaker, color, box, origin, name_font, body_font, line_h, name_gap, radius=18):
@@ -216,290 +175,312 @@ def cuts_for_cues(spoken, cues, cuts):
     return out
 
 
-def resolve_show(cast, cut):
-    by_name = {person["name"]: person for person in cast}
-    missing = [name for name in cut.get("show", []) if name not in by_name]
-    if missing:
-        print(f"cut show missing from cast: {missing}", file=sys.stderr)
-    return [by_name[name] for name in cut.get("show", []) if name in by_name]
+def shot(form, cast, cut, speaker):
+    """Who is in the frame: (room, [(name, dir, x)], spot). dir 1 looks right.
 
-
-def cut_plan(cast, cut, space):
-    """Draw ops for one cut. Landscape coords are on the 1280-wide layout. Portrait coords are pixels.
-
-    A counter draws the person who belongs there, then the block, then whoever came to them.
-    A table draws the block, then the people beside it. None means keep the two-shot.
+    No cut: both people, or in portrait only the speaker. A cut: `show` names one or two people; the first
+    belongs at that desk or table and is on the right, whoever came to them is on the left.
     """
-    if not cut:
-        return None
-    people = resolve_show(cast, cut)
-    if not people:
-        return None
-    portrait = space == "portrait"
-    if cut.get("mark") == "table":
-        block = (48, 1080, 360, 1350) if portrait else (36, 430, 280, 508)
-        feet = P_FEET if portrait else 512
-        xs = [520, 780, 960] if portrait else [400, 620, 840]
-        ops = [("block", block)]
-        for person, x in zip(people, xs):
-            ops.append(("person", person["name"], x, feet))
-        return ops
-    behind = [person for person in people if person.get("cutaway")]
-    front = [person for person in people if not person.get("cutaway")]
-    if not behind:
-        behind, front = people[:1], people[1:]
-    block = (280, 1000, 860, 1350) if portrait else (420, 368, 900, 508)
-    feet = P_FEET if portrait else 512
-    behind_x = [560, 760, 400] if portrait else [660, 820, 500]
-    front_x = [300, 860] if portrait else [300, 1020]
-    ops = [("person", person["name"], x, feet) for person, x in zip(behind, behind_x)]
-    ops.append(("block", block))
-    ops.extend(("person", person["name"], x, feet) for person, x in zip(front, front_x))
-    return ops
+    pair = [p["name"] for p in cast if not p.get("cutaway")]
+    if cut:
+        show, room = cut["show"], cut["mark"]
+        who = [(show[0], 1 if show[0] == pair[0] else -1)] if len(show) == 1 else [(show[1], 1), (show[0], -1)]
+    elif form == "landscape":
+        who, room = [(pair[0], 1), (pair[1], -1)], "talk"
+    else:
+        who, room = [(speaker, 1 if speaker == pair[0] else -1)], "talk"
+    spot = SPOTS[form, len(who)]
+    xs = spot["x"] if len(who) == len(spot["x"]) else (spot["x"][0 if who[0][1] > 0 else 1],)
+    return room, [(name, d, x) for (name, d), x in zip(who, xs)], spot
 
 
-def load_cut_map(lesson_dir, lesson, cues):
-    spoken = []
-    rel = lesson.get("script")
-    if rel:
-        path = (lesson_dir / rel).resolve()
-        if path.exists():
-            spoken = spoken_lines(path.read_text())
+def room_items(form, room):
+    if room == "counter":
+        return [{"kind": "counter", "x": 960 if form == "landscape" else 540}]
+    if room == "talk" and form == "landscape":
+        return MICS
+    return [{"kind": "mug", "x": 150}] if room == "table" and form == "landscape" else []
+
+
+def check_lesson(lesson, cues):
+    """Say what is wrong before drawing anything."""
+    names = [p["name"] for p in lesson["cast"]]
+    bad = []
+    if sum(not p.get("cutaway") for p in lesson["cast"]) != 2 or names[0] != "Narron":
+        bad.append("cast needs Narron first, one guest, and `cutaway` on anyone else")
+    bad += [f"{p['name']} has no look" for p in lesson["cast"] if p["name"] != "Narron" and not p.get("look")]
+    bad += [f"cue speaker {s} is not in the cast" for s in sorted({c["speaker"] for c in cues} - set(names))]
+    for cut in lesson.get("cuts") or []:
+        if cut.get("mark") not in ("counter", "table") or not 1 <= len(cut.get("show", [])) <= 2 or set(cut["show"]) - set(names):
+            bad.append(f"cut {cut}: mark is counter or table, show has one or two people of the cast")
+    if bad:
+        raise SystemExit("lesson.json: " + "; ".join(bad))
+
+
+def loudness(audio, frames):
+    """0..1 for every frame, against the loud parts of the whole recording."""
+    rate = 6000
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"],
+                         check=True, capture_output=True).stdout
+    pcm = array.array("h", raw[: len(raw) // 2 * 2])
+    hop = rate // FPS
+    rms = []
+    for n in range(frames):
+        part = pcm[n * hop:(n + 1) * hop]
+        rms.append(math.sqrt(sum(v * v for v in part) / len(part)) if part else 0.0)
+    top = sorted(rms)[int(len(rms) * 0.93)] or 1.0
+    return [min(1.0, v / top) for v in rms]
+
+
+def follow(values, up, down):
+    out, cur = [], 0.0
+    for v in values:
+        cur += (v - cur) * (up if v > cur else down)
+        out.append(cur)
+    return out
+
+
+def blink(t, seed):
+    """1 = open, close to 0 = shut. One blink every three to five seconds."""
+    at, i = 0.8 + seed, 0
+    while at < t - 0.3:
+        i += 1
+        at += 3 + 2 * abs(math.sin(i * 12.9898 + seed * 78.233))
+    d = abs(t - at)
+    return 1.0 if d > 0.11 else 0.08 + 0.92 * (d / 0.11) ** 2
+
+
+def tracks(cues, names, level, frames):
+    """Per person and frame: mouth, energy (slow loudness), and how much this person has the floor."""
+    out = {}
+    for name in names:
+        said = [0.0] * frames
+        floor = [0.0] * frames
+        for cue in cues:
+            if cue["speaker"] != name:
+                continue
+            for n in range(int(cue["start"] * FPS), min(frames, int(cue["end"] * FPS) + 1)):
+                said[n] = level[n]
+                floor[n] = 1.0
+        out[name] = {
+            "mouth": follow(said, 0.75, 0.45),
+            "energy": follow(follow(said, 0.12, 0.05), 0.2, 0.2),
+            "floor": follow(follow(floor, 0.12, 0.09), 0.2, 0.2),
+        }
+    return out
+
+
+class Person:
+    def __init__(self, folder, key, origins, scale, side, at, seed):
+        self.scale, self.dir, self.at, self.seed = scale, side, at, seed
+        self.part = {p: (Image.open(folder / f"{key}.{p}.png").convert("RGBA"), origins[f"{key}.{p}"])
+                     for p in ("body", "arm", "head", "eyes", "brows", "smile", "mouth")}
+        im, (ox, oy) = self.part["body"]                       # anchored on the table, so breathing lifts the shoulders
+        self.part["body"] = (im, (ox, oy + TABLE_Y * scale))
+        im, (ox, oy) = self.part["head"]                       # smaller picture, quicker to turn
+        box = im.getbbox()
+        self.part["head"] = (im.crop(box), (ox - box[0], oy - box[1]))
+
+    def stamp(self, img, part, x, y, turn=0.0, sy=1.0, pic=None):
+        """Put a part with its origin at x, y. Works between pixels, so slow moves do not step."""
+        im, (ox, oy) = self.part[part]
+        im = pic or im
+        reach = 0 if not turn else int(max(im.size) * 0.75) + 4
+        pad = 3 + reach
+        x0, y0 = math.floor(x - ox) - pad, math.floor(y - oy * sy) - pad
+        w, h = im.width + 2 * pad, im.height + 2 * pad
+        c, s = math.cos(turn), math.sin(turn)
+        fx, fy = x - x0, y - y0
+        moved = im.transform((w, h), Image.Transform.AFFINE,
+                             (c, s, ox - c * fx - s * fy, -s / sy, c / sy, oy + (s * fx - c * fy) / sy),
+                             Image.Resampling.BICUBIC)
+        box = moved.getbbox()
+        if box:
+            moved = moved.crop(box)
+            img.paste(moved, (x0 + box[0], y0 + box[1]), moved)
+
+    def face(self, mouth, open_eyes, brow):
+        head, (hx, hy) = self.part["head"]
+        pic = head.copy()
+
+        def put(name, cy, sy=1.0, dy=0.0):
+            im, (ox, oy) = self.part[name]
+            mid = cy * self.scale
+            h = max(2, round(im.height * sy))
+            if h != im.height:
+                im = im.resize((im.width, h), Image.Resampling.BICUBIC)
+            top = hy + mid - (mid + oy) * sy + dy
+            pic.alpha_composite(im, (round(hx - ox), round(top)))
+        put("eyes", 0, open_eyes)
+        put("brows", -30, 1.0, -brow * self.scale)
+        if mouth < 0.1:
+            put("smile", 66)
         else:
-            print(f"script missing, cuts skipped: {path}", file=sys.stderr)
-    return cuts_for_cues(spoken, cues, lesson.get("cuts") or [])
+            put("mouth", 62, 0.28 + 0.85 * mouth)
+        return pic
+
+    def draw(self, img, t, mouth, energy, floor):
+        s, d, k = self.scale, self.dir, self.seed
+        x, y = self.at
+        breath = math.sin(t * 1.55 + k * 2)
+        lean = d * floor * 7 * s + math.sin(t * 0.7 + k) * 2 * s
+        nod = energy * (4.5 + 3.5 * math.sin(t * 5.1 + k)) * s
+        listen = (1 - floor) * max(0.0, math.sin(t * 1.15 + k * 3)) ** 6 * 6 * s
+        turn = math.radians(math.sin(t * 0.9 + k) * 1.5 + energy * math.sin(t * 2.7 + k) * 3.2 + d * floor * 1.6)
+        self.stamp(img, "body", x + lean * 0.35, y + TABLE_Y * s, sy=1 + 0.008 * breath + 0.006 * floor)
+        lift = floor * (0.42 + 0.35 * math.sin(t * 1.9 + k)) * min(1.0, energy * 2.2)
+        self.stamp(img, "arm", x + lean * 0.35 + d * ELBOW[0] * s, y + ELBOW[1] * s, turn=-d * max(0.0, lift))
+        pic = self.face(mouth, blink(t, k), 7 * energy + 2 * floor)
+        self.stamp(img, "head", x + lean, y + nod + listen - breath * 1.6 * s, turn=turn, pic=pic)
 
 
-def paint_block(draw, box):
-    x0, y0, x1, y1 = box
-    draw.rectangle(box, fill=COUNTER)
-    top_h = max(6, (y1 - y0) // 8)
-    draw.rectangle((x0, y0, x1, y0 + top_h), fill=COUNTER_TOP)
+_S = {}
 
 
-def paste_person(img, sprites, name, x, feet, active, flap, n, phase, bob_on, bob_off):
-    sprite = sprites[(name, "talk" if active and flap else "rest")]
-    bob = math.sin(n / 10 + phase) * (bob_on if active else bob_off)
-    img.paste(sprite, (int(x - sprite.width // 2), int(feet - sprite.height + bob)), sprite)
+def part_key(form, name, d, spot):
+    return f"{form}.{name}.{'r' if d > 0 else 'l'}.{spot['scale']}"
 
 
-def paint_cut(img, sprites, ops, scale, talking, speaker, flap, n, bob_on, bob_off):
-    draw = ImageDraw.Draw(img)
-    for i, op in enumerate(ops):
-        if op[0] == "block":
-            paint_block(draw, tuple(scale(v) for v in op[1]))
-        else:
-            _, name, x, feet = op
-            paste_person(
-                img, sprites, name, scale(x), scale(feet),
-                bool(talking and speaker == name), flap, n, 0 if i == 0 else 1.3,
-                bob_on, bob_off,
-            )
+def start(state):
+    """One worker: load the pictures and fonts once."""
+    _S.update(state)
+    folder, form = Path(state["layers"]), state["form"]
+    origins = json.loads((folder / "origins.json").read_text())
+    order = [p["name"] for p in state["cast"]]
+    _S["rooms"] = {r: Image.open(folder / f"{form}.{r}.room.png").convert("RGB") for r in state["rooms"]}
+    _S["people"] = {key: Person(folder, key, origins, scale, d, None, 0.4 + 1.7 * order.index(name)) for key, name, d, scale in state["people"]}
+    _S["fonts"] = font(BARS[form]["name"]), font(BARS[form]["font"])
 
 
-def load_lesson(lesson_dir):
-    lesson = json.loads((lesson_dir / "lesson.json").read_text())
-    cues = json.loads((lesson_dir / "cues.json").read_text())
-    audio = (lesson_dir / lesson["audio"]).resolve()
-    colors = {person["name"]: tuple(person["color"]) for person in lesson["cast"]}
-    return lesson, cues, audio, colors
-
-
-def render_landscape(lesson_dir, lesson, cues, audio, colors):
-    out = finished(lesson_dir, lesson, "long")
-    duration = probe_duration(audio)
-    frames = math.ceil(duration * FPS)
-    measure = ImageDraw.Draw(Image.new("RGB", (8, 8)))
-    wrapped = [wrap(measure, cue["text"], px(1040), FONT) for cue in cues]
-    places = [(person["name"], px(person["x"])) for person in lesson["cast"] if not person.get("cutaway")]
-    sprites = load_sprites(lesson_dir, lesson["cast"], px(470))
-    feet = px(512)
-    cut_of = load_cut_map(lesson_dir, lesson, cues)
-
-    base = Image.new("RGB", (W, H), WALL)
-    draw = ImageDraw.Draw(base)
-    draw.rectangle((0, px(500), W, H), fill=FLOOR)
-    draw.rectangle((0, px(492), W, px(508)), fill=BASEBOARD)
-    draw.polygon([(0, 0), (px(220), 0), (0, px(500))], fill=WEDGE)
-
-    proc = open_ffmpeg(W, H, audio, out)
-    try:
-        for n in range(frames):
-            t = n / FPS
-            current, cue_i = cue_at(cues, t)
-            talking = bool(current and current["start"] <= t <= current["end"])
-            flap = (n % 4) != 3
-            img = base.copy()
-            cut = cut_of[cue_i] if current else None
-            ops = cut_plan(lesson["cast"], cut, "landscape") if cut else None
-            if ops:
-                paint_cut(
-                    img, sprites, ops, px, talking, current["speaker"], flap, n, px(5), px(2),
-                )
-            else:
-                for name, x in places:
-                    active = talking and current["speaker"] == name
-                    paste_person(img, sprites, name, x, feet, active, flap, n, 0 if name == places[0][0] else 1.3, px(5), px(2))
-            if current:
-                lines = wrapped[cue_i]
-                block_h = px(36) + len(lines) * px(42)
-                top = H - block_h - px(28)
-                draw_subtitle(
-                    img, lines, current["speaker"], colors[current["speaker"]],
-                    (px(70), top, W - px(70), H - px(18)), (px(96), top + px(12)),
-                    FONT_NAME, FONT, px(42), px(28), radius=px(18),
-                )
-            proc.stdin.write(img.tobytes())
-            if n % (FPS * 30) == 0:
-                print(f"landscape {t:.0f}s / {duration:.0f}s", flush=True)
-    finally:
-        proc.stdin.close()
-    code = proc.wait()
-    if code != 0:
-        sys.exit(code)
-    print(out)
-
-
-def plain_portrait_room():
-    room = Image.new("RGB", (PW, PH), WALL)
-    draw = ImageDraw.Draw(room)
-    draw.rectangle((0, P_FLOOR, PW, PH), fill=FLOOR)
-    draw.rectangle((0, P_FLOOR - 10, PW, P_FLOOR + 10), fill=BASEBOARD)
-    draw.polygon([(0, 0), (300, 0), (0, P_FLOOR)], fill=WEDGE)
-    return room
-
-
-def portrait_shots(lesson_dir, cast):
-    """One room and one standing spot per person. They face the partner who is off screen."""
-    sprites = load_sprites(lesson_dir, cast, P_CHAR_H)
-    shots = {}
-    for person in cast:
-        name = person["name"]
-        looks_right = person.get("dir", 1) >= 0
-        room = Image.new("RGB", (PW, PH), WALL)
-        draw = ImageDraw.Draw(room)
-        draw.rectangle((0, P_FLOOR, PW, PH), fill=FLOOR)
-        draw.rectangle((0, P_FLOOR - 10, PW, P_FLOOR + 10), fill=BASEBOARD)
-        if looks_right:
-            draw.polygon([(0, 0), (300, 0), (0, P_FLOOR)], fill=WEDGE)
-            cx = int(PW * 0.44)
-        else:
-            draw.polygon([(PW, 0), (PW - 300, 0), (PW, P_FLOOR)], fill=WEDGE)
-            cx = int(PW * 0.56)
-        shots[name] = {"room": room, "x": cx, "phase": 0 if looks_right else 1.3}
-    return sprites, shots
-
-
-def paint_portrait(sprites, shots, name, active, flap, n, lines, colors, cue):
-    shot = shots[name]
-    sprite = sprites[(name, "talk" if active and flap else "rest")]
-    bob = math.sin(n / 10 + shot["phase"]) * (6 if active else 2)
-    img = shot["room"].copy()
-    img.paste(sprite, (shot["x"] - sprite.width // 2, P_FEET - sprite.height + int(bob)), sprite)
+def paint(n):
+    """One finished frame."""
+    t, form = n / FPS, _S["form"]
+    cue, i = cue_at(_S["cues"], t)
+    speaker = cue["speaker"] if cue else _S["cast"][0]["name"]
+    room, who, spot = shot(form, _S["cast"], _S["cuts"][i] if cue else None, speaker)
+    img = _S["rooms"][f"{room}{len(who)}"].copy()
+    for name, d, x in who:
+        tr, person = _S["tracks"][name], _S["people"][part_key(form, name, d, spot)]
+        person.at = (x, spot["table"] - TABLE_Y * spot["scale"])
+        person.draw(img, t, tr["mouth"][n], tr["energy"][n], tr["floor"][n])
     if cue:
-        block_h = 20 + 36 + len(lines) * 54
-        top = P_SUB_BOTTOM - block_h
-        draw_subtitle(
-            img, lines, cue["speaker"], colors[cue["speaker"]],
-            (P_MARGIN_L, top, PW - P_MARGIN_R, P_SUB_BOTTOM),
-            (P_MARGIN_L + P_PAD_X, top + 16),
-            P_FONT_NAME, P_FONT, 54, 40,
-        )
+        bar, lines = BARS[form], _S["wrapped"][i]
+        top = bar["bottom"] - bar["pad"] - len(lines) * bar["line"]
+        draw_subtitle(img, lines, speaker, tuple(_S["colors"][speaker]), (bar["left"], top, bar["right"], bar["bottom"]),
+                      (bar["text"], top + bar["top"]), *_S["fonts"], bar["line"], bar["gap"], radius=bar["radius"])
     return img
 
 
-def speaker_on_screen(cues, cast, t):
-    """Who the camera is on. Holds the last speaker through the gap, then cuts at the next cue."""
-    current, cue_i = cue_at(cues, t)
-    if current:
-        return current["speaker"], current, cue_i
-    return cast[0]["name"], None, 0
+def frame(n):
+    return paint(n).tobytes()
 
 
-def render_portrait(lesson_dir, lesson, cues, audio, colors, t0=None, t1=None, stills=None):
-    duration = probe_duration(audio)
-    end = duration if t1 is None else min(t1, duration)
-    start = 0.0 if t0 is None else t0
-    measure = ImageDraw.Draw(Image.new("RGB", (8, 8)))
-    text_w = PW - P_MARGIN_L - P_MARGIN_R - 2 * P_PAD_X
-    wrapped = [wrap(measure, cue["text"], text_w, P_FONT) for cue in cues]
-    sprites, shots = portrait_shots(lesson_dir, lesson["cast"])
-    cut_of = load_cut_map(lesson_dir, lesson, cues)
-    cut_room = plain_portrait_room()
+def bake(folder, jobs):
+    plan = Path(folder) / "plan.json"
+    plan.write_text(json.dumps({"jobs": jobs}))
+    if subprocess.run(["node", str(HERE / "layers.mjs"), str(plan), str(folder)]).returncode:
+        raise SystemExit("The chalk pictures were not drawn; see the message above. First time: npm install in tools/render/chalk")
 
-    def frame(n):
-        t = n / FPS
-        name, current, cue_i = speaker_on_screen(cues, lesson["cast"], t)
-        talking = bool(current and current["start"] <= t <= current["end"] and current["speaker"] == name)
-        lines = wrapped[cue_i] if current else []
-        cut = cut_of[cue_i] if current else None
-        ops = cut_plan(lesson["cast"], cut, "portrait") if cut else None
-        if ops:
-            img = cut_room.copy()
-            paint_cut(img, sprites, ops, lambda v: v, talking, current["speaker"], (n % 4) != 3, n, 6, 2)
-            if current:
-                block_h = 20 + 36 + len(lines) * 54
-                top = P_SUB_BOTTOM - block_h
-                draw_subtitle(
-                    img, lines, current["speaker"], colors[current["speaker"]],
-                    (P_MARGIN_L, top, PW - P_MARGIN_R, P_SUB_BOTTOM),
-                    (P_MARGIN_L + P_PAD_X, top + 16),
-                    P_FONT_NAME, P_FONT, 54, 40,
-                )
-            return img
-        return paint_portrait(
-            sprites, shots, name, talking, (n % 4) != 3, n, lines, colors, current
-        )
 
-    if stills is not None:
-        stills.mkdir(parents=True, exist_ok=True)
-        for t in (2.0, 8.0, 31.6, 33.7, 36.2, 22.0):
-            img = frame(int(t * FPS))
-            dest = stills / f"t_{t:.1f}.png"
-            img.save(dest)
-            print(dest)
-        return
+def look_of(person):
+    return NARRON if person["name"] == "Narron" else person["look"]
 
-    out = finished(lesson_dir, lesson, "short")
-    if t0 is not None:  # a sample is a preview, it stays in the working folder
-        out = lesson_dir / f"{out.stem}.sample{out.suffix}"
-    n0 = int(start * FPS)
-    n1 = math.ceil(end * FPS)
-    proc = open_ffmpeg(PW, PH, audio, out, audio_ss=start)
-    try:
-        for n in range(n0, n1):
-            proc.stdin.write(frame(n).tobytes())
-            if (n - n0) % (FPS * 30) == 0:
-                print(f"portrait {n / FPS:.0f}s / {end:.0f}s", flush=True)
-    finally:
-        proc.stdin.close()
-    code = proc.wait()
-    if code != 0:
-        sys.exit(code)
+
+def prepare(form, lesson, cues, cuts, level, frames, tmp):
+    """Draw every part this form needs and return what a worker has to know."""
+    cast = lesson["cast"]
+    rooms, people = {}, {}
+    for cue, cut in [({"speaker": cast[0]["name"]}, None), *zip(cues, cuts)]:
+        room, who, spot = shot(form, cast, cut, cue["speaker"])
+        rooms[f"{room}{len(who)}"] = [*SIZES[form], spot["table"], room_items(form, room)]
+        for name, d, _ in who:
+            people[part_key(form, name, d, spot)] = (name, d, spot["scale"])
+    looks = {p["name"]: look_of(p) for p in cast}
+    bake(tmp, [{"name": f"{form}.{r}", "room": args} for r, args in rooms.items()]
+         + [{"name": k, "look": looks[n], "scale": s, "dir": d} for k, (n, d, s) in people.items()])
+    bar, pen = BARS[form], ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    face = font(bar["font"])
+    return {"form": form, "layers": str(tmp), "cast": cast, "cues": cues, "cuts": cuts, "rooms": list(rooms),
+            "people": [(k, *v) for k, v in people.items()], "tracks": tracks(cues, list(looks), level, frames),
+            "wrapped": [wrap(pen, c["text"], bar["wrap"], face) for c in cues], "colors": {p["name"]: p["color"] for p in cast}}
+
+
+def render(form, lesson, cues, cuts, audio, level, n0, n1, out, workers):
+    part = out.with_name(out.stem + ".part" + out.suffix)          # a stopped run leaves no half video under the real name
+    with tempfile.TemporaryDirectory() as tmp:
+        state = prepare(form, lesson, cues, cuts, level, len(level), tmp)
+        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "{}x{}".format(*SIZES[form]), "-r", str(FPS), "-i", "-",
+               "-ss", f"{n0 / FPS:.3f}", "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
+               "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", str(part)]
+        proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+        try:
+            with ProcessPoolExecutor(workers, initializer=start, initargs=(state,)) as pool:
+                for a in range(n0, n1, 240):                  # in blocks, so finished frames do not pile up in memory
+                    for data in pool.map(frame, range(a, min(n1, a + 240)), chunksize=6):
+                        proc.stdin.write(data)
+                    if (a - n0) % (240 * 10) == 0:
+                        print(f"{form} {a / FPS:.0f}s / {n1 / FPS:.0f}s", flush=True)
+        finally:
+            proc.stdin.close()
+            code = proc.wait()
+    if code:
+        raise SystemExit("ffmpeg failed")
+    os.replace(part, out)
+    print(out)
+
+
+def cast_picture(lesson, out):
+    """Everyone in the cast side by side, for a look before the full render."""
+    cast, scale, step = lesson["cast"], 1.0, 460
+    with tempfile.TemporaryDirectory() as tmp:
+        w = step * len(cast)
+        bake(tmp, [{"name": "cast", "room": [w, 700, 640, []]}]
+             + [{"name": p["name"], "look": look_of(p), "scale": scale, "dir": 1 if i == 0 else -1} for i, p in enumerate(cast)])
+        origins = json.loads((Path(tmp) / "origins.json").read_text())
+        img = Image.open(Path(tmp) / "cast.room.png").convert("RGB")
+        for i, p in enumerate(cast):
+            d = 1 if i == 0 else -1
+            Person(Path(tmp), p["name"], origins, scale, d, (step * i + step // 2 - d * 30, 640 - TABLE_Y * scale), 0.4 + i).draw(img, 2.0, 0.6 * (i % 2), 0.3 * (i % 2), i % 2)
+    img.save(out)
     print(out)
 
 
 def main():
-    if len(sys.argv) < 2:
-        print("Usage: python3 render_video.py <lesson-folder> [landscape|portrait|both|portrait-stills|portrait-sample]")
-        sys.exit(1)
-    lesson_dir = Path(sys.argv[1]).resolve()
-    mode = sys.argv[2] if len(sys.argv) > 2 else "landscape"
-    lesson, cues, audio, colors = load_lesson(lesson_dir)
-    if mode in ("landscape", "both"):
-        render_landscape(lesson_dir, lesson, cues, audio, colors)
-    if mode in ("portrait", "both"):
-        render_portrait(lesson_dir, lesson, cues, audio, colors)
-    elif mode == "portrait-stills":
-        render_portrait(
-            lesson_dir, lesson, cues, audio, colors,
-            stills=lesson_dir / "preview_vertical",
-        )
-    elif mode == "portrait-sample":
-        render_portrait(lesson_dir, lesson, cues, audio, colors, t0=28.0, t1=48.0)
-    elif mode != "landscape":
-        print(f"Unknown mode: {mode}")
-        sys.exit(1)
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("folder", type=Path)
+    ap.add_argument("form", choices=["landscape", "portrait", "both", "look"])
+    ap.add_argument("--from", dest="t0", type=float)
+    ap.add_argument("--to", dest="t1", type=float)
+    ap.add_argument("--audio", type=Path, help="another recording than the one lesson.json names")
+    ap.add_argument("--out", type=Path, help="folder for a sample; the published files are not touched")
+    ap.add_argument("--workers", type=int, default=min(6, os.cpu_count() or 1))
+    a = ap.parse_args()
+    folder = a.folder.resolve()
+    lesson = json.loads((folder / "lesson.json").read_text())
+    sample = a.t0 is not None or a.t1 is not None
+    if (sample or a.form == "look") and not a.out:
+        raise SystemExit("A sample or a look needs --out.")
+    if a.out:
+        a.out.mkdir(parents=True, exist_ok=True)
+    if a.form == "look":
+        check_lesson(lesson, [])
+        return cast_picture(lesson, a.out / f"{folder.name}.look.png")
+    cues = json.loads((folder / "cues.json").read_text())
+    check_lesson(lesson, cues)
+    cuts = [None] * len(cues)
+    if lesson.get("cuts"):
+        cuts = cuts_for_cues(spoken_lines((folder / lesson["script"]).resolve().read_text()), cues, lesson["cuts"])
+    audio = a.audio or (folder / lesson["audio"]).resolve()
+    if not audio.is_file():
+        raise SystemExit(f"No recording: {audio}")
+    total = math.ceil(probe_duration(audio) * FPS)
+    n0, n1 = int((a.t0 or 0) * FPS), min(total, math.ceil(a.t1 * FPS) if a.t1 else total)
+    if n0 >= n1:
+        raise SystemExit("--from is after the end")
+    level = loudness(audio, total)
+    for form in ("landscape", "portrait") if a.form == "both" else (a.form,):
+        out = a.out / f"{folder.name}.{form}{'.sample' if sample else ''}.mp4" if a.out else finished(folder, lesson, "long" if form == "landscape" else "short")
+        render(form, lesson, cues, cuts, audio, level, n0, n1, out, a.workers)
 
 
 if __name__ == "__main__":

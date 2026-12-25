@@ -5,22 +5,18 @@
   "cast": [
     {
       "name": "Narron",
-      "module": "../../../../../tools/render/narron/narron.mjs",
-      "export": "NARRONS",
-      "view": "34",
-      "dir": 1,
-      "x": 390,
       "color": [255, 196, 176]
     },
     {
       "name": "Noor",
-      "module": "./noor.mjs",
-      "export": "NOOR",
-      "finish": "finishNoor",
-      "view": "34",
-      "dir": -1,
-      "x": 890,
-      "color": [186, 214, 168]
+      "color": [186, 214, 168],
+      "look": {
+        "hair": "fringe",
+        "hairColor": "dark",
+        "coat": "green",
+        "wear": ["hood"],
+        "wearColor": "green"
+      }
     }
   ]
 }

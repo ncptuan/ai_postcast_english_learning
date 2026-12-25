@@ -5,7 +5,7 @@
 #
 # system   ffmpeg and the Liberation font (same letter widths as Arial)
 # chalk    lesson renderer: npm packages and the headless browser
-# podcast  podcast renderer: npm packages and Pillow
+# podcast  podcast renderer: Pillow (it also needs chalk)
 # align    faster-whisper, in ~/.venvs/align
 # voice    Kokoro and Chatterbox Turbo on the CPU, in ~/.venvs/voice (needs uv)
 # rclone   for tools/ci/r2.sh
@@ -22,8 +22,7 @@ for part in "$@"; do
     rclone)  apt rclone; rclone version | head -1 ;;
     chalk)   cd "$TOOLS/render/chalk"; npm ci --no-audit --no-fund --loglevel=error
              node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell >/dev/null ;;
-    podcast) cd "$TOOLS/render/podcast"; npm ci --no-audit --no-fund --loglevel=error
-             python3 -m pip install --quiet --break-system-packages --disable-pip-version-check pillow==13.0.0 ;;
+    podcast) python3 -m pip install --quiet --break-system-packages --disable-pip-version-check pillow==13.0.0 ;;
     align)   python3 -m venv "$HOME/.venvs/align"
              "$HOME/.venvs/align/bin/python" -m pip install --quiet --disable-pip-version-check -r "$HERE/requirements-align.txt" ;;
     voice)   uv venv --quiet --python 3.11 "$HOME/.venvs/voice"

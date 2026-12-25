@@ -1,0 +1,22 @@
+{
+  "audio": "../../audio/A2-02.mp3",
+  "script": "../../script/A2-02.txt",
+  "out": "A2-02.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Bruno",
+      "color": [244, 220, 150],
+      "look": {
+        "hair": "curls",
+        "hairColor": "dark",
+        "coat": "yellow",
+        "wear": ["stripes"],
+        "wearColor": "blue"
+      }
+    }
+  ]
+}

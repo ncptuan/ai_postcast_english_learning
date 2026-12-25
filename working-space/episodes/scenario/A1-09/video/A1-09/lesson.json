@@ -1,0 +1,21 @@
+{
+  "audio": "../../audio/A1-09.mp3",
+  "script": "../../script/A1-09.txt",
+  "out": "A1-09.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Ewa",
+      "color": [214, 200, 244],
+      "look": {
+        "hair": "bob",
+        "hairColor": "amber",
+        "coat": "violet",
+        "wear": ["cardigan"]
+      }
+    }
+  ]
+}

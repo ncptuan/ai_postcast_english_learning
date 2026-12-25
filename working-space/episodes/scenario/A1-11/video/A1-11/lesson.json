@@ -1,0 +1,21 @@
+{
+  "audio": "../../audio/A1-11.mp3",
+  "script": "../../script/A1-11.txt",
+  "out": "A1-11.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Priya",
+      "color": [246, 192, 210],
+      "look": {
+        "hair": "long",
+        "hairColor": "dark",
+        "coat": "pink",
+        "face": ["earrings"]
+      }
+    }
+  ]
+}

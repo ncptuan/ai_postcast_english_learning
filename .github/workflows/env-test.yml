@@ -78,7 +78,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { name: "voice-${{ matrix.side }}", path: in }
       - name: Cài công cụ
-        run: sh working-space/tools/ci/setup-env.sh system ${{ matrix.side == 'lesson' && 'chalk' || 'podcast' }}
+        run: sh working-space/tools/ci/setup-env.sh system chalk ${{ matrix.side == 'podcast' && 'podcast' || '' }}
       - name: Render
         run: |
           mkdir -p "$EP/audio"; cp in/*.mp3 "$EP/audio/"
@@ -89,7 +89,7 @@ jobs:
           else
             cp in/cues.json "$EP/video/$ID/cues.json"
             python3 skills/create_video_and_thumbnails/narron-video/scripts/check_cues.py "$EP/video/$ID/cues.json" || echo "- cảnh báo: check_cues không đạt" >> "$GITHUB_STEP_SUMMARY"
-            node working-space/tools/render/podcast/render_episode.mjs "$EP/video/$ID" ${{ matrix.form }}
+            python3 working-space/tools/render/podcast/render_video.py "$EP/video/$ID" ${{ matrix.form }}
           fi
           echo "- render ${{ matrix.side }} ${{ matrix.form }}: $(( $(date +%s) - start ))s" | tee -a "$GITHUB_STEP_SUMMARY"
           mkdir out; find working-space/publish/media/$ID -name '*.mp4' -exec cp {} out/ \;

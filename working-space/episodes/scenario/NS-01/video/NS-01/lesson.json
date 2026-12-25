@@ -5,22 +5,18 @@
   "cast": [
     {
       "name": "Narron",
-      "module": "../../../../../tools/render/narron/narron.mjs",
-      "export": "NARRONS",
-      "view": "34",
-      "dir": 1,
-      "x": 390,
       "color": [255, 196, 176]
     },
     {
       "name": "Leila",
-      "module": "./leila.mjs",
-      "export": "LEILA",
-      "finish": "finishLeila",
-      "view": "34",
-      "dir": -1,
-      "x": 890,
-      "color": [186, 220, 196]
+      "color": [186, 220, 196],
+      "look": {
+        "hair": "long",
+        "hairColor": "dark",
+        "coat": "green",
+        "wear": ["collar"],
+        "wearColor": "green"
+      }
     }
   ]
 }

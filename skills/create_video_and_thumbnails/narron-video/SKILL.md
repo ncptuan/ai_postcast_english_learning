@@ -35,25 +35,42 @@ The lesson ID looks like `A1-01` or `NS-01`. Read the script the user gave, or `
 
 The audio is `{project-root}/working-space/episodes/scenario/{ID}/audio/{ID}.mp3`. If that file is missing, do not render the podcast, and say the episode has not been recorded. Do not synthesize voices.
 
-`{project-root}/working-space/episodes/scenario/{ID}/video/{ID}/` is the working state: cues, `lesson.json`, the guest module, sprites. The finished videos are not kept there. They are `{project-root}/working-space/publish/media/{ID}/podcast/long/{ID}.mp4` and `{project-root}/working-space/publish/media/{ID}/podcast/short/{ID}.vertical.mp4`, and the renderer puts them there itself. When `cues.json` and the mp4 files already exist and the user is correcting a line, change that cue and render both videos again. Do not rebuild the guest.
+`{project-root}/working-space/episodes/scenario/{ID}/video/{ID}/` is the working state: `cues.json` and `lesson.json`. The finished videos are not kept there. They are `{project-root}/working-space/publish/media/{ID}/podcast/long/{ID}.mp4` and `{project-root}/working-space/publish/media/{ID}/podcast/short/{ID}.vertical.mp4`, and the renderer puts them there itself. When `cues.json` and the mp4 files already exist and the user is correcting a line, change that cue and render both videos again. Do not change the guest's look.
 
 ## The picture
 
-The renderer in `{project-root}/working-space/tools/render/podcast` is the picture. Do not draw a second one, and do not copy `node_modules` or a Python environment into the lesson folder.
+The renderer in `{project-root}/working-space/tools/render/podcast` is the picture: people in chalk at a table, on the same green board as the lesson video. Do not draw a second one. The subtitle is a dark bar with plain letters, never chalk. It uses the npm packages of `tools/render/chalk`; when they are missing, run `npm ci` in that folder.
 
-Narron is `{project-root}/working-space/tools/render/narron/narron.mjs`: headphones, coral coat, left side, view `34`, dir `1`. The guest is a new module in the lesson folder, on the same rig: `standard` form, `thin` size, `standard` face. Read the guest profile for age, gender, and work, and give one silhouette Narron does not have. No shop name, no logo, no words drawn on the face. The plain coat drops torso `details` on the back view unless the module sets `backDetails` to that same function.
+Narron is built in: headphones, orange coat, left side. The guest is a `look` in `lesson.json`, not a drawing file:
 
-`lesson.json` names the audio, the script, the output `{ID}.mp4`, the cast, and `cuts` when a line leaves the two-shot. Follow `{project-root}/working-space/episodes/scenario/A1-01/video/A1-01/lesson.json`. Narron is on the left. The guest is on the right, view `34`, dir `-1`. The vertical file is named from that output. Do not add a second output field.
+```json
+{ "name": "Hugo", "color": [176, 206, 236],
+  "look": { "hair": "swept", "hairColor": "brown", "coat": "blue", "wear": ["collar"], "wearColor": "white", "face": ["beard"] } }
+```
+
+- `hair`: short, swept, quiff, fringe, curls, afro, bob, long, bun, knot, ponytail, braid, sunhat, visor.
+- `wear` (may be empty): collar, cardigan, scarf, apron, hood, stripes, vest. One `wearColor` for all of them.
+- `face` (may be empty): glasses, beard, earrings.
+- Colours: white, kid (cream), blue, orange, red, amber, yellow, green, violet, cyan, brown, dark, grey, pink.
+- `color` is the name on the subtitle bar: a light tone near the coat.
+
+Read the guest profile for age, gender, and work, and pick a look Narron and the guests of the neighbouring IDs do not have. Orange coat and headphones belong to Narron. When the profile needs something the lists do not have, add it to `HAIR`, `WEAR`, or `FACE` in `people.js`; do not draw it for one ID only. No shop name, no logo, no words on a person.
+
+`lesson.json` names the audio, the script, the output `{ID}.mp4`, the cast (Narron first, then the guest), and `cuts` when a line leaves the two-shot. Follow `{project-root}/working-space/episodes/scenario/A1-07/video/A1-07/lesson.json`. Then look at the cast once before the full render:
+
+```
+python3 {project-root}/working-space/tools/render/podcast/render_video.py {project-root}/working-space/episodes/scenario/{ID}/video/{ID} look --out <temp folder>
+```
 
 ## The cut
 
 The two-shot is the episode. A cut replaces it while a line turns the viewer toward a person who is not Narron or the guest, and while one of those two has gone to that person. A mention stays in the words and the two-shot stays: someone in the water, someone walking over, a thing left on the table.
 
-The cut is the same room and the same standing rig. The person being shown stands. A desk or a counter uses the shared counter block: that person behind it, and Narron or the guest who went there in front. A table corner uses the shared table block. Both blocks are reused for every episode. The renderer paints the block.
+The cut is the same board and the same people. A desk or a counter is `counter`: the person who belongs there on the right, and Narron or the guest who went there on the left. A table corner is `table`. The renderer draws both.
 
 The cut holds through the lines that are still about seeing that person, and from the line that places Narron or the guest at that spot through the line before the one that places them back. That next line is the two-shot again.
 
-Each cut is an entry in `lesson.json` `cuts`. `start` and `end` are the 1-based line numbers of the first and last spoken lines of the cut in the episode txt. `mark` is `counter` or `table`. `show` names who is in the shot, the person who belongs at that spot first. An extra person is a cast entry with `"cutaway": true`, stays out of the two-shot, and follows the same rig rules as the guest. Give them a color.
+Each cut is an entry in `lesson.json` `cuts`. `start` and `end` are the 1-based line numbers of the first and last spoken lines of the cut in the episode txt. `mark` is `counter` or `table`. `show` names the one or two people in the shot, the person who belongs at that spot first. An extra person is a cast entry with `"cutaway": true`, stays out of the two-shot, and has a `look` and a `color` like the guest.
 
 During a cut the subtitle is still the speaker's line. A mouth opens only for a speaker who is in that shot. The vertical frame shows the cut, then returns to the named speaker.
 
@@ -68,16 +85,16 @@ Before rendering, run `scripts/check_cues.py` on `cues.json`. If it exits 1, do 
 ## Render
 
 ```
-node {project-root}/working-space/tools/render/podcast/render_episode.mjs {project-root}/working-space/episodes/scenario/{ID}/video/{ID} both
+python3 {project-root}/working-space/tools/render/podcast/render_video.py {project-root}/working-space/episodes/scenario/{ID}/video/{ID} both
 ```
 
-One run writes both files. When the plan says only one mp4 is missing, use `landscape` (`{ID}.mp4`) or `portrait` (`{ID}.vertical.mp4`) instead of `both`, so the finished one is not written over. Same audio, same cues, 24 fps, H.264, AAC. Leave those formats.
+One run writes both files. When the plan says only one mp4 is missing, use `landscape` (`{ID}.mp4`) or `portrait` (`{ID}.vertical.mp4`) instead of `both`, so the finished one is not written over. Same audio, same cues, 30 fps, H.264, AAC. Leave those formats.
 
-- `{ID}.mp4` is 1920×1080. The two-shot keeps Narron on the left and the guest on the right. A cut shows that cut's `show` list on the shared block. Cast `x` stays on the 1280-wide layout; the renderer scales it. YouTube.
-- `{ID}.vertical.mp4` is 1080×1920. The two-shot cuts to the person named on the cue and holds them until the next cue starts. A cut shows the same people as the horizontal cut, then the next two-shot cue returns to the named speaker. Subtitle text, speaker name, and timing match the horizontal file. The burned subtitle ends above the channel name and the description, because those cover the bottom of the phone, and the bar grows upward from there. A short line stays by the feet and off the mouth. The horizontal subtitle stays at the bottom of its frame. TikTok, Reels, and Shorts.
+- `{ID}.mp4` is 1920×1080. The two-shot keeps Narron on the left and the guest on the right. A cut shows that cut's `show` list. YouTube.
+- `{ID}.vertical.mp4` is 1080×1920. The two-shot cuts to the person named on the cue and holds them until the next cue starts. A cut shows the same people as the horizontal cut, then the next two-shot cue returns to the named speaker. Subtitle text, speaker name, and timing match the horizontal file. The burned subtitle ends above the channel name and the description, because those cover the bottom of the phone, and the bar grows upward from there. It covers part of the table, never a face. The horizontal subtitle stays at the bottom of its frame. TikTok, Reels, and Shorts.
 
 Each file's duration matches the mp3. Sample the opening, one guest line, one teaching line, the goodbye, and one cut when the episode has one. The subtitle is that script line. In a two-shot the named speaker's mouth is open, and a vertical two-shot holds only that speaker above the channel name and the description. In a cut the people match `show`, and a mouth is open only when the named speaker is among them.
 
-When the user asks for a short review before the full files, cut the same 10 to 20 second window from both. The window contains both speakers and ends on a line boundary. The default is both full episodes.
+When the user asks for a short review before the full files, render the same 10 to 20 second window of both with `both --from <s> --to <s> --out <temp folder>`. The window contains both speakers and ends on a line boundary. The default is both full episodes.
 
 Tell Narron the path of both mp4 files under `publish/media/{ID}/podcast/`.

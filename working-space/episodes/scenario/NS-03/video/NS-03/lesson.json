@@ -5,22 +5,16 @@
   "cast": [
     {
       "name": "Narron",
-      "module": "../../../../../tools/render/narron/narron.mjs",
-      "export": "NARRONS",
-      "view": "34",
-      "dir": 1,
-      "x": 390,
       "color": [255, 196, 176]
     },
     {
       "name": "Callum",
-      "module": "./callum.mjs",
-      "export": "CALLUM",
-      "finish": "finishCallum",
-      "view": "34",
-      "dir": -1,
-      "x": 890,
-      "color": [168, 210, 208]
+      "color": [168, 210, 208],
+      "look": {
+        "hair": "quiff",
+        "hairColor": "brown",
+        "coat": "cyan"
+      }
     }
   ]
 }

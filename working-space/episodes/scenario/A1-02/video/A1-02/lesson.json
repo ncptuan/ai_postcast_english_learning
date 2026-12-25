@@ -5,22 +5,17 @@
   "cast": [
     {
       "name": "Narron",
-      "module": "../../../../../tools/render/narron/narron.mjs",
-      "export": "NARRONS",
-      "view": "34",
-      "dir": 1,
-      "x": 390,
       "color": [255, 196, 176]
     },
     {
       "name": "Mateo",
-      "module": "./mateo.mjs",
-      "export": "MATEO",
-      "finish": "finishMateo",
-      "view": "34",
-      "dir": -1,
-      "x": 890,
-      "color": [176, 206, 236]
+      "color": [176, 206, 236],
+      "look": {
+        "hair": "swept",
+        "hairColor": "dark",
+        "coat": "blue",
+        "wear": ["collar"]
+      }
     }
   ]
 }

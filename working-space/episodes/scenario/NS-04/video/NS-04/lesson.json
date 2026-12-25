@@ -1,0 +1,22 @@
+{
+  "audio": "../../audio/NS-04.mp3",
+  "script": "../../script/NS-04.txt",
+  "out": "NS-04.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Marta",
+      "color": [168, 222, 226],
+      "look": {
+        "hair": "ponytail",
+        "hairColor": "brown",
+        "coat": "cyan",
+        "wear": ["scarf"],
+        "wearColor": "red"
+      }
+    }
+  ]
+}

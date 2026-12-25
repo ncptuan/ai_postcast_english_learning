@@ -14,6 +14,8 @@ Người xem gặp ảnh đại diện bằng móng tay, banner thành một d�
 
 Chữ đậm, cùng họ chữ với nhãn trên tờ nhân vật. Nền phẳng, đặc, không trong suốt.
 
+Hai ảnh hiện có vẽ theo hình Narron cũ (trước 2026-12-25). Script vẽ chúng đã gỡ cùng RicksClips; muốn đổi ảnh thì vẽ lại bằng nhân vật phấn trong `tools/render/podcast/people.js`.
+
 ## Cắt mặt
 
 Dùng cả người Narron, mặt trước, từ đỉnh tóc đến hai bàn chân. Tai nghe nằm trọn trong khung, chừa một khoảng giấy quanh tai nghe và quanh chân. Mặt giữ nét đang nghe. Không cốc.

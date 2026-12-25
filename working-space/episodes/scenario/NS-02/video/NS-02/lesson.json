@@ -5,22 +5,18 @@
   "cast": [
     {
       "name": "Narron",
-      "module": "../../../../../tools/render/narron/narron.mjs",
-      "export": "NARRONS",
-      "view": "34",
-      "dir": 1,
-      "x": 390,
       "color": [255, 196, 176]
     },
     {
       "name": "Priya",
-      "module": "./priya.mjs",
-      "export": "PRIYA",
-      "finish": "finishPriya",
-      "view": "34",
-      "dir": -1,
-      "x": 890,
-      "color": [214, 206, 242]
+      "color": [214, 206, 242],
+      "look": {
+        "hair": "braid",
+        "hairColor": "dark",
+        "coat": "violet",
+        "wear": ["scarf"],
+        "wearColor": "amber"
+      }
     }
   ]
 }

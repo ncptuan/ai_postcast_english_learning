@@ -1,0 +1,21 @@
+{
+  "audio": "../../audio/NS-06.mp3",
+  "script": "../../script/NS-06.txt",
+  "out": "NS-06.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Ren",
+      "color": [176, 206, 236],
+      "look": {
+        "hair": "short",
+        "hairColor": "dark",
+        "coat": "blue",
+        "wear": ["apron"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "audio": "../../audio/A1-12.mp3",
+  "script": "../../script/A1-12.txt",
+  "out": "A1-12.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Ada",
+      "color": [244, 220, 150],
+      "look": {
+        "hair": "afro",
+        "hairColor": "dark",
+        "coat": "yellow",
+        "wear": ["collar"],
+        "face": ["glasses"]
+      }
+    }
+  ]
+}

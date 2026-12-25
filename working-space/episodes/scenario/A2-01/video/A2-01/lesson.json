@@ -1,0 +1,23 @@
+{
+  "audio": "../../audio/A2-01.mp3",
+  "script": "../../script/A2-01.txt",
+  "out": "A2-01.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Minjun",
+      "color": [186, 220, 176],
+      "look": {
+        "hair": "fringe",
+        "hairColor": "dark",
+        "coat": "green",
+        "wear": ["hood"],
+        "wearColor": "green",
+        "face": ["glasses"]
+      }
+    }
+  ]
+}

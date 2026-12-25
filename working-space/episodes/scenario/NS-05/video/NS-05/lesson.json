@@ -1,0 +1,23 @@
+{
+  "audio": "../../audio/NS-05.mp3",
+  "script": "../../script/NS-05.txt",
+  "out": "NS-05.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Asha",
+      "color": [186, 220, 176],
+      "look": {
+        "hair": "bun",
+        "hairColor": "dark",
+        "coat": "green",
+        "wear": ["collar"],
+        "wearColor": "kid",
+        "face": ["earrings"]
+      }
+    }
+  ]
+}

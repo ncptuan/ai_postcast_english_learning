@@ -5,33 +5,28 @@
   "cast": [
     {
       "name": "Narron",
-      "module": "../../../../../tools/render/narron/narron.mjs",
-      "export": "NARRONS",
-      "view": "34",
-      "dir": 1,
-      "x": 390,
       "color": [255, 196, 176]
     },
     {
       "name": "Dalia",
-      "module": "./dalia.mjs",
-      "export": "DALIA",
-      "finish": "finishDalia",
-      "view": "34",
-      "dir": -1,
-      "x": 890,
-      "color": [168, 214, 214]
+      "color": [168, 214, 214],
+      "look": {
+        "hair": "sunhat",
+        "hairColor": "dark",
+        "coat": "cyan"
+      }
     },
     {
       "name": "Woman",
-      "module": "./woman.mjs",
-      "export": "WOMAN",
-      "finish": "finishWoman",
-      "view": "34",
-      "dir": -1,
-      "x": 660,
+      "color": [214, 206, 186],
       "cutaway": true,
-      "color": [214, 206, 186]
+      "look": {
+        "hair": "visor",
+        "hairColor": "brown",
+        "coat": "grey",
+        "wear": ["vest"],
+        "wearColor": "kid"
+      }
     }
   ],
   "cuts": [
