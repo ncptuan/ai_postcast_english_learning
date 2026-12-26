@@ -16,68 +16,120 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 1 | I was. You were. Why do we say was with one, and were with the other? | Viết `I was` rồi `You were`, **was** và **were** màu |
-| 2 | Hi, I'm Narron. In this short lesson, you will learn how to choose. | Để trống. Hai cụm vẫn trên bảng |
+| 1 | A friend asks you about last weekend. You know the words, home, happy, tired. But how do you say it? | Viết `last weekend`, `home`, `happy`, `tired` |
+| 2 | Hi, I'm Narron. Today you'll learn to talk about the past with was and were. | Lau hết. Viết **was**, **were** |
 
 ### 2. Ý chính
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 3 | Here is the big idea. Was and were are the past of be. They tell us about before now. | Lau hết. Viết **was**, **were**. Vẽ mũi tên, viết `past` và `before now` |
+| 3 | Here is the big idea. The words was and were are the past of be. We use them for times like yesterday or last week. | Vẽ mũi tên, viết `past of be`, `yesterday`, `last week` |
 
-### 3. Điểm một: was, were
-
-| # | Lời Narron | Bảng |
-| --- | --- | --- |
-| 4 | Look at this sentence. It was very good. | Lau hết. Viết `It was very good.` |
-| 5 | Use was with I, he, she, and it. I was. He was. She was. It was. | Viết cột **was**: `I`, `he`, `she`, `it` |
-| 6 | Now look at this one. We were happy there. | Viết `We were happy there.` |
-| 7 | With you, we, and they, we use were. You were. We were. They were. | Viết cột **were**: `you`, `we`, `they` |
-| 8 | Remember this about you. It takes were, even when you are talking to just one person. | Gạch chân `You` |
-| 9 | Here is one more. We were on holiday. Holiday means time away from work or school. | Lau hết. Viết `We were on holiday.` Vẽ khung thành phố |
-| 10 | Be careful here. We don't say, we were in holiday, or at holiday, or on holidays. We say, on holiday. | Viết `in holiday`, `at holiday`, `on holidays`, gạch chéo. Viết **on holiday** |
-
-### 4. Điểm hai: no
+### 3. Dạng
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 11 | To say no, put not after was or were. He was not sorry. | Lau hết. Viết `was not`, `were not`. Viết `He was not sorry.` |
-| 12 | When we speak, we often make it short. Was not becomes wasn't. Were not becomes weren't. | Viết `wasn't` cạnh `was not`, `weren't` cạnh `were not` |
-| 13 | I wasn't at your party. You weren't at my party. | Lau câu. Viết `I wasn't at your party.` và `You weren't at my party.` |
-| 14 | The choice stays the same. I, he, she, and it take wasn't. You, we, and they take weren't. | Lau câu. Viết hai cột `I, he, she, it → wasn't` và `you, we, they → weren't` |
-| 15 | Say them with me. I wasn't. He wasn't. It wasn't. You weren't. We weren't. They weren't. | Để trống, hai cột vẫn trên bảng |
+| 4 | First, what do they look like? Look at these. I was at home. She was at school. | Lau hết. Viết `I was at home.` và `She was at school.`, **was** màu. Vẽ nhà, trường |
+| 5 | Say was with I, he, she, and it. I was. He was. She was. It was. | Viết cột **was**: `I`, `he`, `she`, `it` |
+| 6 | Now look at these. You were late. We were happy there. | Lau hai câu. Viết `You were late.` và `We were happy there.`, **were** màu |
+| 7 | Say were with you, we, and they. You were. We were. They were. | Viết cột **were** cạnh cột was: `you`, `we`, `they`. Giữ cả hai cột |
+| 8 | The word you always takes were, even for one person. You were great, Tom. | Gạch chân `you`. Viết `You were great, Tom.` |
+| 9 | What about a name or a thing? My mum was at home. Mum is one person, like she. | Lau hết. Viết `My mum was at home.`, viết `she` bên dưới `My mum` |
+| 10 | My friends were there. Friends are more than one person, like they. So we say were. | Viết `My friends were there.`, viết `they` bên dưới |
 
-### 5. Điểm ba: questions
-
-| # | Lời Narron | Bảng |
-| --- | --- | --- |
-| 16 | For a question, was or were goes first. You were here. Were you here yesterday? | Lau hết. Viết `You were here.` rồi `Were you here yesterday?`, vẽ mũi tên từ **were** lên đầu |
-| 17 | We don't say, did you were here yesterday. The word were can do this job alone. | Viết `Did you were here yesterday?`, gạch chéo |
-| 18 | Here is another one. It was your birthday. Was it your birthday on Sunday? | Lau hết. Viết `It was your birthday.` rồi `Was it your birthday on Sunday?`, **Was** màu |
-| 19 | You can also start with where. Where were you? | Viết `Where were you?`, **were** màu |
-| 20 | Listen to the order. It was. Was it? They were. Were they? The two words change places. | Lau hết. Viết `It was. → Was it?` rồi `They were. → Were they?` |
-
-### 6. Thử làm
+### 4. Cách tạo
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 21 | Now it's your turn. I'll ask three questions. Say your answer out loud. | Lau hết. Viết `Your turn` |
-| 22 | Number one. We, blank, happy there. Was, or were? | Viết `1. We ___ happy there.` và `was / were`. **Lặng 3 giây sau câu này** |
-| 23 | Were. We were happy there. With we, use were. | Viết **were** vào chỗ trống |
-| 24 | Number two. Say it with not. I was at your party. | Lau hết. Viết `2. I was at your party.` và `not`. **Lặng 3 giây sau câu này** |
-| 25 | I wasn't at your party. You can also say, I was not. | Viết `I wasn't at your party.` Viết `I was not` |
-| 26 | Number three. Make a question. You were on holiday. | Lau hết. Viết `3. You were on holiday.` và `?`. **Lặng 3 giây sau câu này** |
-| 27 | Were you on holiday? Were goes first. | Viết `Were you on holiday?`, **Were** màu |
+| 11 | Next, how do we make it? The words am and is become was. The word are becomes were. | Lau hết. Viết `am, is → was` và `are → were` |
+| 12 | Now I am tired. Yesterday I was tired. Now they are busy. Last week they were busy. | Viết bốn câu thành hai cặp: `I am tired.` / `I was tired.`, `They are busy.` / `They were busy.` |
 
-### 7. Tổng kết và nối sang podcast
+### 5. Phủ định
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 28 | So, I, he, she, and it take was. You, we, and they take were. Add not to say no. Put was or were first to ask. | Lau hết. Viết hai cột **was** và **were** với ngôi. Viết `not`. Viết `Was…? Were…?` |
-| 29 | Now hear these words in real life. In our podcast, Elif missed her sister's birthday party last night. | Lau hết. Vẽ bàn. Vẽ tờ giấy làm tấm thiệp |
-| 30 | So where was Elif, and who was with her? Listen for I was. | Lau hết. Viết `Where was Elif?`, `Who was with her?`, `I was ___` |
-| 31 | The podcast is next. See you there. | Viết `Podcast A1-08` và mũi tên |
+| 13 | How do we say no? Put not after was or were. He was not at work. | Lau hết. Viết `He was not at work.`, **not** màu |
+| 14 | When we talk, we often make it short. We say wasn't and weren't. They weren't at home. | Viết `was not → wasn't`, `were not → weren't`. Viết `They weren't at home.` |
+| 15 | I wasn't at your party. We weren't cold. My brother wasn't happy. | Viết ba câu, **wasn't** và **weren't** màu |
+
+### 6. Câu hỏi và trả lời ngắn
+
+| # | Lời Narron | Bảng |
+| --- | --- | --- |
+| 16 | Now, how do we ask? You were at work. Were you at work? | Lau hết. Viết `You were at work.` rồi `Were you at work?`, mũi tên từ **Were** lên đầu |
+| 17 | In a yes or no question, was or were goes first. Was it cold? | Viết `Was it cold?`, **Was** màu |
+| 18 | The short answer uses was or were again. Were you at work? Yes, I was. No, I wasn't. | Lau `Was it cold?`. Viết `Yes, I was.` và `No, I wasn't.` dưới câu hỏi |
+| 19 | Here are the four together. I was at work. I wasn't at work. Were you at work? Yes, I was. | Lau hết. Viết bốn dòng thành một bảng: yes, no, question, short answer. Giữ đến hết lượt 21 |
+| 20 | Was your sister at home? Yes, she was. No, she wasn't. | Viết thêm dưới bảng: `Yes, she was.` `No, she wasn't.` |
+| 21 | Were they happy? Yes, they were. No, they weren't. | Viết thêm: `Yes, they were.` `No, they weren't.` |
+
+### 7. Câu hỏi có từ hỏi
+
+| # | Lời Narron | Bảng |
+| --- | --- | --- |
+| 22 | We can start with a question word. The question word goes before was or were. Where were you? I was at school. | Lau hết. Viết `Where were you?` và `I was at school.`, **Where** màu |
+| 23 | What was the weather like? It was sunny. How was your weekend? It was great. | Viết hai cặp hỏi đáp. Vẽ mặt trời |
+
+### 8. Dùng khi
+
+| # | Lời Narron | Bảng |
+| --- | --- | --- |
+| 24 | Now, when do we use it? For where someone was. We were at the beach. | Lau hết. Viết `We were at the beach.` Vẽ sóng và mặt trời |
+| 25 | Also for how you felt, or how something was. I was tired. The film? It was very good. | Viết `I was tired.` và `It was very good.` |
+| 26 | And for a job or an age in the past. My grandmother was a nurse. In this photo, I was ten. | Lau hết. Viết `My grandmother was a nurse.` và `I was ten.` Vẽ khung ảnh |
+| 27 | For your birth, say was born. I was born in London. Where were you born? | Lau hết. Viết `I was born in London.` và `Where were you born?`, **born** màu |
+| 28 | To say what was in a place, start with there. For one thing, say there was. There was a big cake on the table. | Lau hết. Viết `There was a big cake on the table.` Vẽ bàn và bánh |
+| 29 | For more than one, say there were. There were ten people in the room. | Viết `There were ten people in the room.`, **were** màu. Hai câu đứng cạnh nhau |
+
+### 9. Dấu hiệu
+
+| # | Lời Narron | Bảng |
+| --- | --- | --- |
+| 30 | Which words go with it? Yesterday. Last night. Last week. Last Sunday. | Lau hết. Viết cột: `yesterday`, `last night`, `last week`, `last Sunday` |
+| 31 | Put them at the start or at the end. Last night I was at home. I was at home last night. | Viết hai câu cạnh cột, tô màu `Last night` ở đầu và ở cuối |
+
+### 10. Khi không dùng
+
+| # | Lời Narron | Bảng |
+| --- | --- | --- |
+| 32 | When do we not use was or were? When we talk about now. Today I am at home. Yesterday I was at work. | Lau hết. Vẽ hai cột `today` và `yesterday`. Viết `I am at home.` và `I was at work.` |
+
+### 11. Lỗi hay gặp
+
+| # | Lời Narron | Bảng |
+| --- | --- | --- |
+| 33 | Be careful with questions. You don't need did. Don't say, did you were there. Say, were you there? | Lau hết. Viết `Did you were there?` rồi gạch chéo ngay. Viết `Were you there?` |
+| 34 | To tell what you did, don't put was before go. Don't say, I was go. The past of go is went. I went to school. | Lau hết. Viết `I was go` gạch chéo ngay. Viết `go → went`, `I went to school.` |
+| 35 | Last one. A holiday is time away from work or school. We were on holiday. Americans say, on vacation. | Lau hết. Viết `We were on holiday.`, dưới `holiday` viết `vacation`. Vẽ cái vali |
+| 36 | Don't say, in holiday, at holiday, or on holidays. Say, on holiday. | Viết `in holiday`, `at holiday`, `on holidays`, gạch chéo ngay. Viết **on holiday** |
+
+### 12. Thử làm
+
+| # | Lời Narron | Bảng |
+| --- | --- | --- |
+| 37 | Now it's your turn. I'll ask five questions. Say your answer out loud. | Lau hết. Viết `Your turn` |
+| 38 | Number one. My parents, blank, at work yesterday. Was, or were? | Viết `1. My parents ___ at work yesterday.` và `was / were`. **Lặng 3 giây sau câu này** |
+| 39 | Were. Parents are two people, like they. My parents were at work yesterday. | Điền **were** |
+| 40 | Number two. I am hungry. Now say it about last night. | Lau hết. Viết `2. I am hungry.` và `last night`. **Lặng 3 giây sau câu này** |
+| 41 | Was. Am becomes was. Last night I was hungry. | Viết `Last night I was hungry.` |
+| 42 | Number three. Was your brother at school? Say no, the short way. | Lau hết. Viết `3. Was your brother at school?` và `No, ___`. **Lặng 3 giây sau câu này** |
+| 43 | Use wasn't. A brother is one person, like he. No, he wasn't. | Viết `No, he wasn't.` |
+| 44 | Number four. You are at home now. Which is right? I was at home now, or, I am at home now? | Lau hết. Viết `4.`, `now`, `was / am`. **Lặng 3 giây sau câu này** |
+| 45 | Don't say, I was at home now. It is now, so use am. I am at home now. | Viết `I am at home now.`, **am** màu |
+| 46 | Number five. Ask your friend about the place. Start with where. The time is last Sunday. | Lau hết. Viết `5. Where ___ ?` và `last Sunday`. **Lặng 3 giây sau câu này** |
+| 47 | Where goes first, then were. Where were you last Sunday? | Viết `Where were you last Sunday?` |
+
+### 13. Tổng kết và nối sang podcast
+
+| # | Lời Narron | Bảng |
+| --- | --- | --- |
+| 48 | So, I, he, she, and it take was. You, we, and they take were. | Lau hết. Viết hai cột **was** và **were** với ngôi |
+| 49 | For no, say wasn't or weren't. For a yes or no question, put was or were first. Where goes before them. | Thêm `wasn't / weren't`, `Was…? Were…?`, `Where were…?` |
+| 50 | Keep one whole sentence in your head. I was at home last night. | Viết `I was at home last night.` thật to |
+| 51 | Now hear it in a story. In our podcast, a woman called Elif missed her sister's birthday party. Her sister wrote, Where were you? | Lau hết. Vẽ bàn, tờ giấy làm tấm thiệp, viết `Where were you?` |
+| 52 | So where was Elif last night, and who was with her? Listen for, I was. | Lau hết. Viết `Where was Elif?`, `Who was with her?`, `I was ___` |
+| 53 | The podcast is next. See you there. | Thẻ podcast A1-08 |
 
 ## Hình cần có
 
-Có sẵn: `arrow`, `city`, `table`, `paper`. **Cần thêm:** không bắt buộc. Nếu muốn: bánh sinh nhật cho lượt 29. Không vẽ xe buýt ở lượt 29–31 vì lộ đáp án.
+Có sẵn: `arrow`, `school`, `table`, `paper`, `cake`, `suitcase`, `sun`. Chưa thấy trong `figures.js`: ngôi nhà, sóng biển, khung ảnh (không thêm thì chỉ viết chữ, hoặc dùng `room` cho nhà). Không vẽ xe buýt ở lượt cuối vì lộ đáp án.

@@ -3,7 +3,7 @@
     "episodes/scenario/A1-05/script/A1-05-lesson.txt": "d119a6e13898dfa32d0409f1262c495f6a79536ef9b8cacf2c10256fcbdbb592"
   },
   "lesson.publish": {
-    "episodes/scenario/A1-05/script/A1-05-lesson.txt": "d119a6e13898dfa32d0409f1262c495f6a79536ef9b8cacf2c10256fcbdbb592"
+    "episodes/scenario/A1-05/script/A1-05-lesson.txt": "ec2f50d579897520657e423af96327198b4358c3e7daa158a8869081a8b28756"
   },
   "lesson.video": {
     "episodes/scenario/A1-05/audio/A1-05-lesson.mp3": "2381b30bae0b620ce1e8377fa0b88b680737d0b312a5107f41b763547d3acddb",
@@ -11,6 +11,6 @@
     "episodes/scenario/A1-05/video/A1-05-lesson/words.json": "70a413fec4633926838bb375eb52536caa861939b8771820903f00852ff992e7"
   },
   "lesson.write": {
-    "episodes/scenario/A1-05/spec.md": "7cc4054a659bcda2f03b1fd62f347aca1fdbbb471238c18eedce47e1d7b07c00"
+    "episodes/scenario/A1-05/spec.md": "33c05e7999343b422c9f610bca9076a50412278d7da93c5f3c6298fe0a61bf99"
   }
 }

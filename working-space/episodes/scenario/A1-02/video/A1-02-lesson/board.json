@@ -1,740 +1,254 @@
-{
- "id": "A1-02",
- "ops": [
-  {
-   "write": "h1",
-   "line": 1,
-   "text": "I play.",
-   "slot": "pair1",
-   "size": "key"
-  },
-  {
-   "write": "h2",
-   "line": 1,
-   "text": "She plays.",
-   "slot": "pair2",
-   "from": "She",
-   "accent": [
-    "plays"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "3:^"
-  },
-  {
-   "write": "ps",
-   "line": 3,
-   "text": "present simple",
-   "slot": "top",
-   "from": "present",
-   "accent": [
-    "present",
-    "simple"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "g1",
-   "line": 3,
-   "text": "again and again",
-   "slot": "row2",
-   "from": "again"
-  },
-  {
-   "write": "g2",
-   "line": 3,
-   "text": "true now",
-   "slot": "row3",
-   "from": "true"
-  },
-  {
-   "draw": "g3",
-   "figure": "week",
-   "at": "3:your",
-   "slot": "strip",
-   "dur": 1.6
-  },
-  {
-   "erase": "all",
-   "at": "4:sentence"
-  },
-  {
-   "write": "s4",
-   "line": 4,
-   "text": "I play football every weekend.",
-   "slot": "top",
-   "from": "I",
-   "accent": [
-    "every",
-    "weekend"
-   ]
-  },
-  {
-   "draw": "w5",
-   "figure": "week",
-   "at": "5:weekend",
-   "slot": "strip_side",
-   "dur": 0.9
-  },
-  {
-   "draw": "b5",
-   "figure": "ball",
-   "at": "5:play",
-   "slot": "figtop",
-   "dur": 1.0
-  },
-  {
-   "draw": "m5",
-   "figure": "weekend_marks",
-   "at": "5:Football",
-   "slot": "strip_side",
-   "dur": 0.8,
-   "color": "yellow"
-  },
-  {
-   "erase": "all",
-   "at": "6:^"
-  },
-  {
-   "write": "h6",
-   "line": 6,
-   "text": "how often",
-   "slot": "key",
-   "from": "how",
-   "size": "key"
-  },
-  {
-   "write": "s6",
-   "line": 6,
-   "text": "I always go swimming on Tuesdays.",
-   "slot": "text",
-   "from": "I",
-   "accent": [
-    "always"
-   ]
-  },
-  {
-   "draw": "f6",
-   "figure": "swimmer",
-   "at": "6:swimming",
-   "slot": "fig",
-   "dur": 1.3
-  },
-  {
-   "erase": [
-    "f6"
-   ],
-   "at": "7:^"
-  },
-  {
-   "write": "l7",
-   "line": 7,
-   "text": "always usually often sometimes never",
-   "slot": "list",
-   "from": "Always",
-   "accent": [
-    "always"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "8:^"
-  },
-  {
-   "write": "n8",
-   "line": 8,
-   "text": "We don't usually start with always.",
-   "slot": "top",
-   "from": "We",
-   "accent": [
-    "always"
-   ]
-  },
-  {
-   "write": "x8",
-   "line": 8,
-   "text": "Always I go swimming.",
-   "slot": "big2",
-   "from": "always:2",
-   "accent": [
-    "always"
-   ]
-  },
-  {
-   "strike": "x8.0",
-   "id": "k8",
-   "at": "8:swimming"
-  },
-  {
-   "erase": [
-    "x8",
-    "k8"
-   ],
-   "at": "8:say:2"
-  },
-  {
-   "write": "r8",
-   "line": 8,
-   "text": "I always go swimming.",
-   "slot": "big3",
-   "from": "I:2",
-   "accent": [
-    "always"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "9:^"
-  },
-  {
-   "draw": "p9",
-   "figure": "woman",
-   "at": "9:person",
-   "slot": "low",
-   "dur": 1.0
-  },
-  {
-   "write": "s9",
-   "line": 9,
-   "text": "She never plays football.",
-   "slot": "top",
-   "from": "She",
-   "accent": [
-    "plays"
-   ]
-  },
-  {
-   "erase": [
-    "p9"
-   ],
-   "at": "10:With"
-  },
-  {
-   "write": "h10",
-   "line": 10,
-   "text": "he she it",
-   "slot": "big2",
-   "from": "he",
-   "size": "key"
-  },
-  {
-   "write": "z10",
-   "line": 10,
-   "text": "s",
-   "slot": "big3",
-   "from": "s:2",
-   "accent": [
-    "s"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "11:sentence"
-  },
-  {
-   "write": "s11",
-   "line": 11,
-   "text": "She lives in Switzerland and she goes skiing a lot.",
-   "slot": "top",
-   "from": "She",
-   "accent": [
-    "lives",
-    "goes"
-   ]
-  },
-  {
-   "write": "v12",
-   "line": 12,
-   "text": "lives",
-   "slot": "b1",
-   "from": "lives",
-   "accent": [
-    "lives"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "g12",
-   "line": 12,
-   "text": "goes",
-   "slot": "b2",
-   "from": "goes",
-   "accent": [
-    "goes"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "a12",
-   "line": 12,
-   "text": "and",
-   "slot": "b3",
-   "from": "and:2",
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "13:^"
-  },
-  {
-   "write": "y13",
-   "line": 13,
-   "text": "why",
-   "slot": "mid",
-   "from": "why",
-   "size": "key"
-  },
-  {
-   "write": "s13",
-   "line": 13,
-   "text": "I go to bed early because my job starts at seven.",
-   "slot": "top",
-   "from": "I",
-   "accent": [
-    "because"
-   ]
-  },
-  {
-   "draw": "b13",
-   "figure": "bed",
-   "at": "13:bed",
-   "slot": "midfig",
-   "dur": 1.2
-  },
-  {
-   "erase": "all",
-   "at": "14:^"
-  },
-  {
-   "write": "o14",
-   "line": 14,
-   "text": "My job is one thing",
-   "slot": "top",
-   "from": "My",
-   "accent": [
-    "one"
-   ]
-  },
-  {
-   "write": "s14",
-   "line": 14,
-   "text": "my job start.",
-   "slot": "big2",
-   "from": "my:2"
-  },
-  {
-   "strike": "s14.2",
-   "id": "k14",
-   "at": "14:start"
-  },
-  {
-   "erase": [
-    "s14",
-    "k14"
-   ],
-   "at": "14:say:2"
-  },
-  {
-   "write": "r14",
-   "line": 14,
-   "text": "my job starts.",
-   "slot": "big2",
-   "from": "my:3",
-   "accent": [
-    "starts"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "15:^"
-  },
-  {
-   "write": "t15",
-   "line": 15,
-   "text": "how to say no",
-   "slot": "head",
-   "from": "how"
-  },
-  {
-   "write": "s15",
-   "line": 15,
-   "text": "I like tennis but I don't like football.",
-   "slot": "text",
-   "from": "I",
-   "accent": [
-    "dont"
-   ]
-  },
-  {
-   "draw": "r15",
-   "figure": "racket",
-   "at": "15:tennis",
-   "slot": "two1",
-   "dur": 1.0
-  },
-  {
-   "draw": "b15",
-   "figure": "ball",
-   "at": "15:football",
-   "slot": "two2",
-   "dur": 0.7
-  },
-  {
-   "erase": "all",
-   "at": "16:word"
-  },
-  {
-   "write": "b16",
-   "line": 16,
-   "text": "but",
-   "slot": "key",
-   "from": "but",
-   "size": "key"
-  },
-  {
-   "write": "d16",
-   "line": 16,
-   "text": "don't",
-   "slot": "b1",
-   "from": "Don't",
-   "accent": [
-    "dont"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "n16",
-   "line": 16,
-   "text": "do not",
-   "slot": "b2",
-   "from": "do",
-   "size": "key"
-  },
-  {
-   "write": "i16",
-   "line": 16,
-   "text": "I you we they",
-   "slot": "b3",
-   "from": "I"
-  },
-  {
-   "erase": "all",
-   "at": "17:^"
-  },
-  {
-   "write": "h17",
-   "line": 17,
-   "text": "he she it",
-   "slot": "key",
-   "from": "he",
-   "size": "key"
-  },
-  {
-   "write": "s17",
-   "line": 17,
-   "text": "She doesn't have a lot of free time.",
-   "slot": "text",
-   "from": "She:2",
-   "accent": [
-    "doesnt"
-   ]
-  },
-  {
-   "erase": [
-    "s17"
-   ],
-   "at": "18:^"
-  },
-  {
-   "write": "d18",
-   "line": 18,
-   "text": "doesn't",
-   "slot": "under",
-   "from": "doesn't",
-   "accent": [
-    "doesnt"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "s18",
-   "line": 18,
-   "text": "she doesn't has.",
-   "slot": "text",
-   "from": "she"
-  },
-  {
-   "strike": "s18.2",
-   "id": "k18",
-   "at": "18:has"
-  },
-  {
-   "erase": [
-    "s18",
-    "k18"
-   ],
-   "at": "18:say:2"
-  },
-  {
-   "write": "r18",
-   "line": 18,
-   "text": "she doesn't have.",
-   "slot": "text",
-   "from": "she:2",
-   "accent": [
-    "have"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "19:^"
-  },
-  {
-   "write": "q19",
-   "line": 19,
-   "text": "questions",
-   "slot": "key",
-   "from": "questions",
-   "size": "key"
-  },
-  {
-   "write": "a19",
-   "line": 19,
-   "text": "Where do you live?",
-   "slot": "q1",
-   "from": "Where",
-   "accent": [
-    "do"
-   ]
-  },
-  {
-   "write": "b19",
-   "line": 19,
-   "text": "Does she play football on Saturdays?",
-   "slot": "q2",
-   "from": "Does:2",
-   "accent": [
-    "does"
-   ]
-  },
-  {
-   "write": "c19",
-   "line": 19,
-   "text": "No, she doesn't.",
-   "slot": "q3",
-   "from": "No",
-   "accent": [
-    "doesnt"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "20:^"
-  },
-  {
-   "write": "a20",
-   "line": 20,
-   "text": "Does",
-   "slot": "pair1",
-   "from": "Does",
-   "accent": [
-    "does"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "b20",
-   "line": 20,
-   "text": "play",
-   "slot": "pair2",
-   "from": "play",
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "21:^"
-  },
-  {
-   "write": "yt",
-   "line": 21,
-   "text": "Your turn",
-   "slot": "title",
-   "from": "your"
-  },
-  {
-   "write": "q1",
-   "line": 22,
-   "text": "1. She never ____ football.",
-   "slot": "q1"
-  },
-  {
-   "write": "a1",
-   "line": 23,
-   "text": "plays",
-   "slot": "q1",
-   "accent": [
-    "plays"
-   ],
-   "over": "q1.3"
-  },
-  {
-   "write": "q2",
-   "line": 24,
-   "text": "2. I like tennis but I ____ like football.",
-   "slot": "q2"
-  },
-  {
-   "write": "a2",
-   "line": 25,
-   "text": "don't",
-   "slot": "q2",
-   "accent": [
-    "dont"
-   ],
-   "over": "q2.6"
-  },
-  {
-   "write": "q3",
-   "line": 26,
-   "text": "3. ____ she play football on Saturdays?",
-   "slot": "q3"
-  },
-  {
-   "write": "a3",
-   "line": 27,
-   "text": "Does",
-   "slot": "q3",
-   "accent": [
-    "does"
-   ],
-   "over": "q3.1"
-  },
-  {
-   "erase": "all",
-   "at": "28:^"
-  },
-  {
-   "write": "p28",
-   "line": 28,
-   "text": "present simple",
-   "slot": "head",
-   "from": "present",
-   "size": "key"
-  },
-  {
-   "write": "h28",
-   "line": 28,
-   "text": "he she it",
-   "slot": "sum1",
-   "from": "he"
-  },
-  {
-   "write": "s28",
-   "line": 28,
-   "text": "s",
-   "slot": "sum1s",
-   "from": "s",
-   "accent": [
-    "s"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "n28",
-   "line": 28,
-   "text": "don't doesn't",
-   "slot": "q2",
-   "from": "don't",
-   "accent": [
-    "dont",
-    "doesnt"
-   ]
-  },
-  {
-   "write": "d28",
-   "line": 28,
-   "text": "do does",
-   "slot": "q3",
-   "from": "do",
-   "accent": [
-    "do",
-    "does"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "29:^"
-  },
-  {
-   "write": "r29",
-   "line": 29,
-   "text": "real life",
-   "slot": "key",
-   "from": "real",
-   "size": "key"
-  },
-  {
-   "draw": "m29",
-   "figure": "person",
-   "at": "29:Mateo",
-   "slot": "who1",
-   "dur": 1.0
-  },
-  {
-   "draw": "w29",
-   "figure": "week",
-   "at": "29:week",
-   "slot": "strip_mid",
-   "dur": 0.9
-  },
-  {
-   "draw": "s29",
-   "figure": "woman",
-   "at": "29:sister",
-   "slot": "who2",
-   "dur": 1.0,
-   "color": "yellow"
-  },
-  {
-   "erase": "all",
-   "at": "30:^"
-  },
-  {
-   "write": "a30",
-   "line": 30,
-   "text": "Which word is wrong?",
-   "slot": "ask1",
-   "from": "Which",
-   "accent": [
-    "wrong"
-   ]
-  },
-  {
-   "write": "b30",
-   "line": 30,
-   "text": "What is the right word?",
-   "slot": "ask2",
-   "from": "what",
-   "accent": [
-    "right"
-   ]
-  },
-  {
-   "write": "pc",
-   "line": 31,
-   "text": "Podcast A1-02",
-   "slot": "next",
-   "from": "podcast"
-  },
-  {
-   "draw": "ar",
-   "figure": "arrow",
-   "at": "31:there",
-   "slot": "nextarrow",
-   "dur": 0.6
-  }
- ]
-}
+{"id": "A1-02", "ops": [
+{"write": "q1", "line": 1, "text": "what do you do every day?", "slot": "t_head", "size": "line", "from": "what"},
+{"draw": "p1", "figure": "two_people", "at": "1:friend", "slot": "pic_c", "dur": 1.4},
+{"erase": ["p1"], "at": "1:Work"},
+{"write": "w1", "line": 1, "text": "work", "slot": "pair_l2", "size": "line", "from": "Work"},
+{"write": "w2", "line": 1, "text": "bus", "slot": "pair_l3", "size": "line", "from": "bus"},
+{"draw": "bus1", "figure": "bus", "at": "1:bus", "slot": "pic_r", "dur": 0.9},
+{"write": "w3", "line": 1, "text": "cook", "slot": "pair_l4", "size": "line", "from": "cook"},
+{"erase": "all", "at": "2:present"},
+{"write": "ps", "line": 2, "text": "present simple", "slot": "pic_c", "size": "key", "from": "present", "accent": ["present", "simple"]},
+{"erase": "all", "at": "3:present"},
+{"write": "h3", "line": 3, "text": "present simple", "slot": "t_head", "size": "line", "from": "present", "accent": ["present", "simple"]},
+{"draw": "wk3", "figure": "week", "at": "3:happen", "slot": "pic_c", "dur": 1.3},
+{"write": "ag", "line": 3, "text": "again and again", "slot": "row_2", "size": "line", "from": "again"},
+{"write": "tr", "line": 3, "text": "true for a long time", "slot": "row_4", "size": "line", "from": "true"},
+{"erase": "all", "at": "4:how"},
+{"write": "h4", "line": 4, "text": "1. How do we make it?", "slot": "t_head", "size": "line", "from": "how"},
+{"write": "e4a", "line": 4, "text": "We go to the beach on Sundays.", "slot": "row_2", "size": "line", "from": "We:2", "accent": ["go"]},
+{"write": "e4b", "line": 4, "text": "They live near here.", "slot": "row_3", "size": "line", "from": "They", "accent": ["live"]},
+{"draw": "bch", "figure": "beach", "at": "4:near", "slot": "pic_low", "dur": 1},
+{"erase": ["e4a", "e4b", "bch"], "at": "5:^"},
+{"write": "p50", "line": 5, "text": "I", "slot": "pair_l2", "size": "line", "from": "I:1"},
+{"write": "p51", "line": 5, "text": "you", "slot": "pair_l3", "size": "line", "from": "you:1"},
+{"write": "p52", "line": 5, "text": "we", "slot": "pair_l4", "size": "line", "from": "we:1"},
+{"write": "p53", "line": 5, "text": "they", "slot": "pair_l5", "size": "line", "from": "they:1"},
+{"write": "v50", "line": 5, "text": "work", "slot": "pair_r2", "size": "line", "from": "work:1", "accent": ["work"]},
+{"write": "v51", "line": 5, "text": "work", "slot": "pair_r3", "size": "line", "from": "work:2", "accent": ["work"]},
+{"write": "v52", "line": 5, "text": "work", "slot": "pair_r4", "size": "line", "from": "work:3", "accent": ["work"]},
+{"write": "v53", "line": 5, "text": "work", "slot": "pair_r5", "size": "line", "from": "work:4", "accent": ["work"]},
+{"erase": "all", "at": "6:woman"},
+{"draw": "wom", "figure": "woman", "at": "6:woman", "slot": "pic_c", "dur": 1},
+{"write": "e6", "line": 6, "text": "She works in London.", "slot": "t_head", "size": "line", "from": "She", "accent": ["works"]},
+{"erase": ["wom"], "at": "6:Listen"},
+{"write": "big6", "line": 6, "text": "works", "slot": "row_3", "size": "key", "from": "Works:2", "accent": ["works"]},
+{"underline": "big6.0", "id": "u6", "at": "6:Works:2"},
+{"erase": ["big6", "u6"], "at": "7:she"},
+{"write": "h7", "line": 7, "text": "he she it", "slot": "pair_l2", "size": "line", "from": "he"},
+{"write": "s7", "line": 7, "text": "get an S", "slot": "pair_r2", "size": "line", "from": "get", "accent": ["s"]},
+{"write": "e7", "line": 7, "text": "She never plays football.", "slot": "row_4", "size": "line", "from": "She", "accent": ["plays"]},
+{"underline": "e7.2", "id": "u7", "at": "7:football"},
+{"erase": "all", "at": "8:dont"},
+{"write": "h8", "line": 8, "text": "don't or doesn't", "slot": "t_head", "size": "line", "from": "dont:1", "accent": ["dont", "doesnt"]},
+{"write": "e8", "line": 8, "text": "We don't eat meat.", "slot": "row_2", "size": "line", "from": "We", "accent": ["dont"]},
+{"underline": "e8.1", "id": "u8", "at": "8:meat"},
+{"write": "a9", "line": 9, "text": "I you we they", "slot": "pair_l3", "size": "line", "from": "I"},
+{"write": "a9d", "line": 9, "text": "don't", "slot": "pair_r3", "size": "line", "from": "dont", "accent": ["dont"]},
+{"write": "b9", "line": 9, "text": "he she it", "slot": "pair_l4", "size": "line", "from": "he"},
+{"write": "b9d", "line": 9, "text": "doesn't", "slot": "pair_r4", "size": "line", "from": "doesnt", "accent": ["doesnt"]},
+{"write": "e9", "line": 9, "text": "She doesn't drive to work.", "slot": "row_5", "size": "line", "from": "She", "accent": ["doesnt"]},
+{"erase": "all", "at": "10:do"},
+{"write": "h10", "line": 10, "text": "do or does, person, verb", "slot": "t_head", "size": "line", "from": "do", "accent": ["do", "does"]},
+{"write": "q10a", "line": 10, "text": "Do you work here?", "slot": "row_2", "size": "line", "from": "Do:2", "accent": ["do"]},
+{"write": "q10b", "line": 10, "text": "Does he work here?", "slot": "row_4", "size": "line", "from": "Does:2", "accent": ["does"]},
+{"write": "a11", "line": 11, "text": "I you we they", "slot": "pair_l3", "size": "line", "from": "I"},
+{"write": "a11d", "line": 11, "text": "do", "slot": "pair_r3", "size": "line", "from": "do", "accent": ["do"]},
+{"write": "b11", "line": 11, "text": "he she it", "slot": "pair_l5", "size": "line", "from": "he"},
+{"write": "b11d", "line": 11, "text": "does", "slot": "pair_r5", "size": "line", "from": "does", "accent": ["does"]},
+{"erase": "all", "at": "12:Do"},
+{"write": "q12", "line": 12, "text": "Do you work here?", "slot": "row_1", "size": "line", "from": "Do:2", "accent": ["do"]},
+{"write": "y12", "line": 12, "text": "Yes, I do. No, I don't.", "slot": "row_2", "size": "line", "from": "Yes", "accent": ["do", "dont"]},
+{"write": "q13", "line": 13, "text": "Does he work here?", "slot": "row_4", "size": "line", "from": "Does:1", "accent": ["does"]},
+{"write": "y13", "line": 13, "text": "Yes, he does. No, he doesn't.", "slot": "row_5", "size": "line", "from": "Yes", "accent": ["does", "doesnt"]},
+{"erase": "all", "at": "14:I"},
+{"write": "hi", "line": 14, "text": "I", "slot": "c2_hl", "size": "cell", "from": "I:1"},
+{"write": "t1", "line": 14, "text": "I work.", "slot": "c2_l1", "size": "cell", "from": "I:1"},
+{"write": "t2", "line": 14, "text": "I don't work.", "slot": "c2_l2", "size": "cell", "from": "I:2", "accent": ["dont"]},
+{"write": "t3", "line": 14, "text": "Do you work?", "slot": "c2_l3", "size": "cell", "from": "Do", "accent": ["do"]},
+{"write": "t4", "line": 14, "text": "Yes, I do.", "slot": "c2_l4", "size": "cell", "from": "Yes", "accent": ["do"]},
+{"write": "hs", "line": 15, "text": "she", "slot": "c2_hr", "size": "cell", "from": "She:1"},
+{"write": "s1", "line": 15, "text": "She works.", "slot": "c2_r1", "size": "cell", "from": "She:1", "accent": ["works"]},
+{"write": "s2", "line": 15, "text": "She doesn't work.", "slot": "c2_r2", "size": "cell", "from": "She:2", "accent": ["doesnt"]},
+{"write": "s3", "line": 15, "text": "Does she work?", "slot": "c2_r3", "size": "cell", "from": "Does", "accent": ["does"]},
+{"write": "s4", "line": 15, "text": "Yes, she does.", "slot": "c2_r4", "size": "cell", "from": "Yes", "accent": ["does"]},
+{"erase": "all", "at": "16:where"},
+{"write": "h16", "line": 16, "text": "where, or how often?", "slot": "t_head", "size": "line", "from": "where:1", "accent": ["where", "how", "often"]},
+{"write": "f16", "line": 16, "text": "first, before do or does", "slot": "row_2", "size": "line", "from": "first"},
+{"write": "e16", "line": 16, "text": "Where do you live?", "slot": "row_3", "size": "line", "from": "Where:2", "accent": ["where"]},
+{"draw": "pin", "figure": "pin", "at": "16:live", "slot": "pic_low", "dur": 1},
+{"erase": "all", "at": "17:^"},
+{"write": "h17", "line": 17, "text": "How often: number of times", "slot": "t_head", "size": "line", "from": "How:1", "accent": ["how", "often"]},
+{"write": "e17", "line": 17, "text": "How often do you cook?", "slot": "row_2", "size": "line", "from": "How:2", "accent": ["how", "often"]},
+{"write": "a17", "line": 17, "text": "Every day.", "slot": "row_3", "size": "line", "from": "Every"},
+{"draw": "wk17", "figure": "week", "at": "17:cook", "slot": "pic_low", "dur": 1},
+{"erase": "all", "at": "18:how"},
+{"write": "h18", "line": 18, "text": "2. How do we spell the S words?", "slot": "t_head", "size": "line", "from": "how", "accent": ["s"]},
+{"write": "go1", "line": 18, "text": "go", "slot": "pair_l2", "size": "line", "from": "Go"},
+{"write": "go2", "line": 18, "text": "goes", "slot": "pair_r2", "size": "line", "from": "goes", "accent": ["goes"]},
+{"write": "wa1", "line": 18, "text": "watch", "slot": "pair_l3", "size": "line", "from": "Watch"},
+{"write": "wa2", "line": 18, "text": "watches", "slot": "pair_r3", "size": "line", "from": "watches:1", "accent": ["watches"]},
+{"write": "e18", "line": 18, "text": "My dad watches the news.", "slot": "row_4", "size": "line", "from": "My", "accent": ["watches"]},
+{"erase": ["e18"], "at": "19:study"},
+{"write": "st1", "line": 19, "text": "study", "slot": "pair_l4", "size": "line", "from": "study:1"},
+{"write": "st2", "line": 19, "text": "studies", "slot": "pair_r4", "size": "line", "from": "Studies", "accent": ["studies"]},
+{"underline": "st2.0", "id": "u19a", "at": "19:Studies"},
+{"write": "pl1", "line": 19, "text": "play", "slot": "pair_l5", "size": "line", "from": "play"},
+{"write": "pl2", "line": 19, "text": "plays", "slot": "pair_r5", "size": "line", "from": "Plays", "accent": ["plays"]},
+{"underline": "pl2.0", "id": "u19b", "at": "19:Plays"},
+{"erase": "all", "at": "20:^"},
+{"write": "h20", "line": 20, "text": "Two verbs are special.", "slot": "t_head", "size": "line", "from": "Two"},
+{"write": "ha1", "line": 20, "text": "I have", "slot": "pair_l2", "size": "line", "from": "I:1"},
+{"write": "ha2", "line": 20, "text": "she has", "slot": "pair_r2", "size": "line", "from": "she", "accent": ["has"]},
+{"write": "do1", "line": 20, "text": "I do", "slot": "pair_l3", "size": "line", "from": "I:2"},
+{"write": "do2", "line": 20, "text": "he does", "slot": "pair_r3", "size": "line", "from": "he", "accent": ["does"]},
+{"erase": "all", "at": "21:join"},
+{"write": "h21", "line": 21, "text": "join two ideas", "slot": "t_head", "size": "line", "from": "join"},
+{"write": "e21a", "line": 21, "text": "My sister and I share the work.", "slot": "row_2", "size": "line", "from": "My", "accent": ["and"]},
+{"write": "e21b", "line": 21, "text": "I cook and she cleans.", "slot": "row_3", "size": "line", "from": "I:2", "accent": ["and"]},
+{"draw": "two21", "figure": "two_people", "at": "21:cook", "slot": "pic_low", "dur": 1},
+{"erase": "all", "at": "22:I"},
+{"write": "e22a", "line": 22, "text": "I like tennis", "slot": "row_1", "size": "line", "from": "I:1"},
+{"draw": "rk", "figure": "racket", "at": "22:tennis", "slot": "pic_l", "dur": 1},
+{"write": "e22b", "line": 22, "text": "but I don't like football.", "slot": "row_5", "size": "line", "from": "but:2", "accent": ["but"]},
+{"draw": "bl", "figure": "ball", "at": "22:football", "slot": "pic_r", "dur": 1},
+{"draw": "cx", "figure": "cross", "at": "22:football", "slot": "pic_r", "dur": 0.6, "color": "yellow"},
+{"erase": "all", "at": "23:I"},
+{"write": "e23a", "line": 23, "text": "I go to bed early", "slot": "row_1", "size": "line", "from": "I"},
+{"write": "e23b", "line": 23, "text": "because my job starts early.", "slot": "row_2", "size": "line", "from": "because:2", "accent": ["because"]},
+{"draw": "bed", "figure": "bed", "at": "23:job", "slot": "pic_c", "dur": 1.3},
+{"erase": "all", "at": "24:when"},
+{"write": "h24", "line": 24, "text": "3. When do we use it?", "slot": "t_head", "size": "line", "from": "when"},
+{"write": "hab", "line": 24, "text": "habits", "slot": "row_2", "size": "line", "from": "habits", "accent": ["habits"]},
+{"write": "e24", "line": 24, "text": "I get the bus every day.", "slot": "row_3", "size": "line", "from": "I", "accent": ["get"]},
+{"draw": "bus24", "figure": "bus", "at": "24:bus", "slot": "pic_low", "dur": 1},
+{"erase": ["hab", "e24", "bus24"], "at": "25:^"},
+{"write": "wl0", "line": 25, "text": "this", "slot": "t3_a1", "size": "cell", "from": "This"},
+{"draw": "b0", "figure": "ball", "at": "25:weekend:1", "slot": "t3_b1", "dur": 0.6},
+{"write": "wl1", "line": 25, "text": "next", "slot": "t3_a2", "size": "cell", "from": "next"},
+{"draw": "b1", "figure": "ball", "at": "25:weekend:2", "slot": "t3_b2", "dur": 0.6},
+{"write": "wl2", "line": 25, "text": "every", "slot": "t3_a3", "size": "cell", "from": "every:1"},
+{"draw": "b2", "figure": "ball", "at": "25:weekend:3", "slot": "t3_b3", "dur": 0.6},
+{"write": "e25", "line": 25, "text": "I play football every weekend.", "slot": "row_4", "size": "line", "from": "I", "accent": ["play"]},
+{"erase": "all", "at": "26:true"},
+{"write": "h26", "line": 26, "text": "true for a long time", "slot": "t_head", "size": "line", "from": "true", "accent": ["true", "long", "time"]},
+{"write": "e26a", "line": 26, "text": "I live in London.", "slot": "row_2", "size": "line", "from": "I", "accent": ["live"]},
+{"write": "e26b", "line": 26, "text": "My mum works in a hospital.", "slot": "row_3", "size": "line", "from": "My", "accent": ["works"]},
+{"draw": "city", "figure": "city", "at": "26:works", "slot": "pic_low", "dur": 1},
+{"erase": "all", "at": "27:which"},
+{"write": "h27", "line": 27, "text": "4. Which words go with it?", "slot": "t_head", "size": "line", "from": "which"},
+{"draw": "wk27", "figure": "week", "at": "27:Five", "slot": "pic_c", "dur": 1},
+{"erase": ["wk27"], "at": "28:^"},
+{"write": "f1", "line": 28, "text": "always", "slot": "c2_l1", "size": "cell", "from": "Always", "accent": ["always"]},
+{"write": "m1", "line": 28, "text": "every time", "slot": "c2_r1", "size": "cell", "from": "every"},
+{"write": "f2", "line": 28, "text": "usually", "slot": "c2_l2", "size": "cell", "from": "Usually", "accent": ["usually"]},
+{"write": "m2", "line": 28, "text": "most times", "slot": "c2_r2", "size": "cell", "from": "most"},
+{"write": "f3", "line": 29, "text": "often", "slot": "c2_l3", "size": "cell", "from": "Often", "accent": ["often"]},
+{"write": "m3", "line": 29, "text": "many times", "slot": "c2_r3", "size": "cell", "from": "many"},
+{"write": "f4", "line": 29, "text": "sometimes", "slot": "c2_l4", "size": "cell", "from": "Sometimes", "accent": ["sometimes"]},
+{"write": "m4", "line": 29, "text": "some days only", "slot": "c2_r4", "size": "cell", "from": "some"},
+{"write": "f5", "line": 29, "text": "never", "slot": "c2_l5", "size": "cell", "from": "Never", "accent": ["never"]},
+{"write": "m5", "line": 29, "text": "not one time", "slot": "c2_r5", "size": "cell", "from": "not"},
+{"erase": "all", "at": "30:Before"},
+{"write": "h30", "line": 30, "text": "Before the verb.", "slot": "t_head", "size": "line", "from": "Before"},
+{"write": "e30a", "line": 30, "text": "I always eat breakfast.", "slot": "row_2", "size": "line", "from": "I:1", "accent": ["always"]},
+{"write": "e30b", "line": 30, "text": "I usually walk to school.", "slot": "row_3", "size": "line", "from": "I:2", "accent": ["usually"]},
+{"write": "e31a", "line": 31, "text": "We often go shopping at the weekend.", "slot": "row_4", "size": "line", "from": "We", "accent": ["often"]},
+{"write": "e31b", "line": 31, "text": "I sometimes cook.", "slot": "row_5", "size": "line", "from": "I", "accent": ["sometimes"]},
+{"erase": "all", "at": "32:am"},
+{"write": "h32", "line": 32, "text": "am, is, are", "slot": "t_head", "size": "line", "from": "am", "accent": ["am", "is", "are"]},
+{"write": "f32", "line": 32, "text": "the word comes after", "slot": "row_2", "size": "line", "from": "the", "accent": ["after"]},
+{"write": "e32", "line": 32, "text": "She is always late.", "slot": "row_3", "size": "line", "from": "She", "accent": ["always"]},
+{"draw": "clk", "figure": "clock", "at": "32:late", "slot": "pic_low", "dur": 1},
+{"erase": "all", "at": "33:dont:2"},
+{"write": "x33", "line": 33, "text": "always I eat breakfast", "slot": "row_2", "size": "line", "from": "always:2"},
+{"strike": "x33.0-3", "id": "k33", "at": "33:breakfast:1"},
+{"write": "r33", "line": 33, "text": "I always eat breakfast.", "slot": "row_3", "size": "line", "from": "I:1", "accent": ["always"]},
+{"erase": "all", "at": "34:^"},
+{"write": "h34", "line": 34, "text": "Longer time words go at the end.", "slot": "t_head", "size": "line", "from": "Longer"},
+{"write": "e34a", "line": 34, "text": "I work on Mondays.", "slot": "row_2", "size": "line", "from": "I:1", "accent": ["on", "mondays"]},
+{"write": "e34b", "line": 34, "text": "I read every day.", "slot": "row_3", "size": "line", "from": "I:2", "accent": ["every", "day"]},
+{"write": "e34c", "line": 34, "text": "We rest at the weekend.", "slot": "row_4", "size": "line", "from": "We", "accent": ["at", "the", "weekend"]},
+{"erase": "all", "at": "35:when"},
+{"write": "h35", "line": 35, "text": "5. When do we not use it?", "slot": "t_head", "size": "line", "from": "when", "accent": ["not"]},
+{"write": "f35", "line": 35, "text": "am, is, or are, I N G", "slot": "row_2", "size": "line", "from": "am", "accent": ["i", "n", "g"]},
+{"write": "e35", "line": 35, "text": "Right now, I'm cooking.", "slot": "row_3", "size": "line", "from": "Right:2", "accent": ["im", "cooking"]},
+{"draw": "clk35", "figure": "clock", "at": "35:cooking", "slot": "pic_low", "dur": 1},
+{"erase": "all", "at": "36:am"},
+{"write": "h36", "line": 36, "text": "am, is, or are: don't use do", "slot": "t_head", "size": "line", "from": "am", "accent": ["dont"]},
+{"write": "ok36", "line": 36, "text": "Are you tired?", "slot": "row_3", "size": "line", "from": "Are:2", "accent": ["are"]},
+{"write": "x36", "line": 36, "text": "Do you tired?", "slot": "row_2", "size": "line", "from": "Do:2"},
+{"strike": "x36.0-2", "id": "k36", "at": "36:tired:2"},
+{"erase": "all", "at": "37:^"},
+{"write": "h37", "line": 37, "text": "which person? who", "slot": "t_head", "size": "line", "from": "which", "accent": ["who"]},
+{"write": "f37", "line": 37, "text": "don't add do", "slot": "row_2", "size": "line", "from": "dont"},
+{"write": "e37", "line": 37, "text": "Who lives in London?", "slot": "row_3", "size": "line", "from": "Who:2", "accent": ["who"]},
+{"draw": "per", "figure": "person", "at": "37:who:1", "slot": "pic_low", "dur": 0.9},
+{"erase": "all", "at": "38:^"},
+{"write": "h38", "line": 38, "text": "6. three mistakes", "slot": "t_head", "size": "line", "from": "three"},
+{"write": "x38", "line": 38, "text": "he have", "slot": "row_2", "size": "line", "from": "he:1"},
+{"strike": "x38.0-1", "id": "k38", "at": "38:have"},
+{"write": "r38", "line": 38, "text": "he has", "slot": "row_3", "size": "line", "from": "he:2", "accent": ["has"]},
+{"write": "e38", "line": 38, "text": "He has a flat.", "slot": "row_4", "size": "line", "from": "He:3", "accent": ["has"]},
+{"erase": ["x38", "k38", "r38", "e38"], "at": "39:^"},
+{"write": "x39", "line": 39, "text": "she doesn't has", "slot": "row_2", "size": "line", "from": "she:1"},
+{"strike": "x39.0-2", "id": "k39", "at": "39:has:2"},
+{"write": "r39", "line": 39, "text": "She doesn't have a car.", "slot": "row_3", "size": "line", "from": "She:2", "accent": ["have"]},
+{"write": "x40", "line": 40, "text": "does she plays?", "slot": "row_4", "size": "line", "from": "does:1"},
+{"strike": "x40.0-2", "id": "k40", "at": "40:plays"},
+{"write": "r40", "line": 40, "text": "does she play?", "slot": "row_5", "size": "line", "from": "does:2", "accent": ["play"]},
+{"erase": ["x39", "k39", "r39", "x40", "k40", "r40"], "at": "41:^"},
+{"write": "x41", "line": 41, "text": "Where you live?", "slot": "row_2", "size": "line", "from": "Where:1"},
+{"strike": "x41.0-2", "id": "k41", "at": "41:live:1"},
+{"write": "r41", "line": 41, "text": "Where do you live?", "slot": "row_3", "size": "line", "from": "Where:2", "accent": ["do"]},
+{"erase": "all", "at": "42:^"},
+{"write": "yt", "line": 42, "text": "your turn", "slot": "pic_c", "size": "key", "from": "your", "accent": ["your", "turn"]},
+{"erase": "all", "at": "43:^"},
+{"write": "q1a", "line": 43, "text": "1. He ___ TV every night.", "slot": "row_2", "size": "line", "from": "He"},
+{"write": "c1", "line": 43, "text": "Watch, or watches?", "slot": "row_3", "size": "line", "from": "Watch"},
+{"write": "a1", "line": 44, "text": "watches", "over": "q1a.2", "from": "Watches", "accent": ["watches"]},
+{"write": "r1", "line": 44, "text": "watch gets E S", "slot": "row_4", "size": "line", "from": "watch", "accent": ["e", "s"]},
+{"erase": "all", "at": "45:^"},
+{"write": "q2", "line": 45, "text": "2. ___ your brother like coffee?", "slot": "row_2", "size": "line", "from": "Blank"},
+{"write": "c2", "line": 45, "text": "Do, or does?", "slot": "row_3", "size": "line", "from": "Do"},
+{"draw": "cup", "figure": "cup", "at": "45:coffee", "slot": "pic_low", "dur": 0.9},
+{"write": "a2", "line": 46, "text": "Does", "over": "q2.1", "from": "Does:1", "accent": ["does"]},
+{"erase": "all", "at": "47:^"},
+{"write": "h47", "line": 47, "text": "3. Put it in order.", "slot": "t_head", "size": "line", "from": "Put"},
+{"write": "k1", "line": 47, "text": "my boss", "slot": "pair_l2", "size": "line", "from": "My"},
+{"write": "k2", "line": 47, "text": "late", "slot": "pair_r2", "size": "line", "from": "late"},
+{"write": "k3", "line": 47, "text": "is", "slot": "pair_l3", "size": "line", "from": "is"},
+{"write": "k4", "line": 47, "text": "always", "slot": "pair_r3", "size": "line", "from": "always"},
+{"write": "r3", "line": 48, "text": "My boss is always late.", "slot": "row_4", "size": "line", "from": "My", "accent": ["always"]},
+{"erase": "all", "at": "49:^"},
+{"draw": "ph", "figure": "phone", "at": "49:calls", "slot": "pic_l", "dur": 1},
+{"draw": "bk", "figure": "book_open", "at": "49:book", "slot": "pic_r", "dur": 1},
+{"write": "h49", "line": 49, "text": "4. What do you say?", "slot": "t_head", "size": "line", "from": "What"},
+{"write": "o49", "line": 49, "text": "I study, or I'm studying?", "slot": "row_5", "size": "line", "from": "I"},
+{"erase": ["ph", "bk", "o49"], "at": "50:Im"},
+{"write": "r4", "line": 50, "text": "I'm studying right now.", "slot": "row_3", "size": "line", "from": "Im", "accent": ["im", "studying"]},
+{"erase": "all", "at": "51:^"},
+{"write": "h51", "line": 51, "text": "5. one thing you do every morning", "slot": "t_head", "size": "line", "from": "one"},
+{"draw": "sun", "figure": "sun", "at": "51:morning", "slot": "pic_c", "dur": 1.2, "color": "yellow"},
+{"write": "i51", "line": 51, "text": "Start with I.", "slot": "row_5", "size": "line", "from": "Start"},
+{"erase": ["i51"], "at": "52:I"},
+{"write": "r5", "line": 52, "text": "I drink coffee every morning.", "slot": "row_5", "size": "line", "from": "I", "accent": ["drink"]},
+{"erase": "all", "at": "53:I"},
+{"write": "m53a", "line": 53, "text": "I work, she works.", "slot": "row_1", "size": "line", "from": "I", "accent": ["works"]},
+{"write": "m53b", "line": 53, "text": "Don't and doesn't say no.", "slot": "row_2", "size": "line", "from": "Dont", "accent": ["dont", "doesnt"]},
+{"write": "m53c", "line": 53, "text": "Do and does ask.", "slot": "row_3", "size": "line", "from": "Do", "accent": ["do", "does"]},
+{"write": "m53d", "line": 53, "text": "Always and never go before the verb.", "slot": "row_4", "size": "line", "from": "Always", "accent": ["always", "never"]},
+{"write": "m53e", "line": 53, "text": "She never plays football.", "slot": "row_5", "size": "line", "from": "She", "accent": ["never", "plays"]},
+{"erase": "all", "at": "54:^"},
+{"write": "h54", "line": 54, "text": "our podcast", "slot": "t_head", "size": "line", "from": "our"},
+{"draw": "man", "figure": "person", "at": "54:man", "slot": "pic_l", "dur": 1},
+{"write": "n1", "line": 54, "text": "Mateo", "slot": "c2_l5", "size": "cell", "from": "Mateo"},
+{"draw": "ana", "figure": "woman", "at": "54:sister", "slot": "pic_r", "dur": 1},
+{"write": "n2", "line": 54, "text": "Ana", "slot": "c2_r5", "size": "cell", "from": "Ana"},
+{"erase": "all", "at": "55:one:2"},
+{"write": "h55", "line": 55, "text": "one word is wrong", "slot": "t_head", "size": "line", "from": "one:2", "accent": ["wrong"]},
+{"write": "q55a", "line": 55, "text": "Which word is it,", "slot": "row_2", "size": "line", "from": "Which"},
+{"write": "q55b", "line": 55, "text": "and what is the right one?", "slot": "row_3", "size": "line", "from": "and:2"},
+{"draw": "qm", "figure": "a201_qmark", "at": "55:right", "slot": "pic_low", "dur": 0.8, "color": "yellow"},
+{"erase": "all", "at": "56:^"},
+{"card": "podcast", "at": "56:podcast"}
+]}

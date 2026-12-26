@@ -4,7 +4,7 @@
 
 ## Ý chính
 
-Một đoạn mà người học nghe theo được, theo nghĩa đã hiểu nội dung, rồi mới nhại. Thứ tự: nghe và ghi, đối chiếu script để hiểu, rồi mới nhại (lời một người viết).
+Một đoạn mà người học nghe theo được, theo nghĩa đã hiểu nội dung, rồi mới nhại. Thứ tự: nghe và ghi, đối chiếu script để hiểu, rồi mới nhại (lời một người viết). Bước ba của lesson là copy the voice; cách dễ là nghe hết câu, dừng audio rồi nói lại, đó là lời khuyên của Narron.
 
 ## Câu chung
 
@@ -18,7 +18,7 @@ Nguyên văn file bài, có sẵn trong podcast.
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | Ba bước trên bảng. Người xem làm thử ba bước với một câu ngắn |
+| Chỉ lesson dạy | Ba bước thành danh sách trên bảng, chọn đoạn nào, tìm nghĩa từ mới, đọc hiểu mà chưa theo được thì làm gì, làm từng câu. Narron làm mẫu một câu, người xem làm cả ba bước với câu thứ hai, rồi việc cho ngày mai và cách biết là được |
 | Chỉ podcast có | Chuyện Leila, tin nhắn thoại của mẹ, bữa trưa Chủ nhật, Samir, Rami |
 
 ## Việc giao nghe

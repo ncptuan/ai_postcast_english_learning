@@ -1,31 +1,50 @@
-Narron: [clear] There's no milk. Do you say, I will buy some, or, I am going to buy some? Both are about later.
-Narron: [warmly] Hi, I'm Narron. In this short lesson, you will learn how to choose.
-Narron: [steady] Here is the big idea. Ask one question. When did you decide? Before now, use going to. Right now, use will.
-Narron: [steady] First, the words going to. You have a plan. You made it before now.
-Narron: [steady] Listen. I'm going to phone Mum after dinner.
-Narron: [steady] You see the shape. Am, is, or are. Then going to. Then the action, like phone.
-Narron: [steady] For no, put not after am, is, or are. We're not going to do the race!
-Narron: [steady] For a question, am, is, or are comes first. Are you going to study this weekend?
-Narron: [clear] Be careful. I'm going to the shops is different. That is about a place. With going to, a plan needs an action word. I'm going to go to the supermarket after work.
-Narron: [steady] Now, will. Nobody planned it. You hear something, and you decide right then.
-Narron: [steady] You did not know this one minute ago. There's no milk. I'll buy some when I go to the shops.
-Narron: [steady] In talk, I will gets short. I'll. Then the action, with no to.
-Narron: [clear] Don't say, I'll to buy. Say, I'll buy.
-Narron: [steady] We also use will to offer help. A friend has a problem. You say, I'll help you.
-Narron: [steady] Don't worry, I'll do the shopping. You offer it now, so you say I'll.
-Narron: [steady] You also hear will at a station. The train will now depart from Platform 9.
-Narron: [steady] Depart means leave. Here, it is not your choice. It is news about your train. Platform means the place where you wait for the train.
-Narron: [warmly] Now it's your turn. I'll say a sentence with something missing. You say it.
-Narron: [steady] Number one. You decided last week. I, blank, see John on Saturday.
+Narron: [clear] You open the fridge, and there's no milk. You want to tell your friend that you can get some. What do you say?
+Narron: [warmly] I'll buy some. We often use will or going to when we talk about the future. I'm Narron, and today we'll learn them, part by part.
+Narron: [steady] Here is the big idea. When did you decide? Did you decide before now? Use going to for that plan. Did you decide right now? The word will is for that.
+Narron: [steady] First, what does it look like? We start with the plan form. Use am, is, or are, then going to, then a verb.
+Narron: [steady] I'm going to phone Mum after dinner. He's going to buy a car. They're going to watch a film.
+Narron: [steady] We say I am. We say he is, she is, and it is. We say you are, we are, and they are.
+Narron: [steady] To say no, put not after am, is, or are. We're not going to do the race! He isn't going to play football.
+Narron: [steady] To ask, move am, is, or are to the front. Are you going to study this weekend?
+Narron: [steady] The short answer uses am, is, or are again. Are you going to study? Yes, I am. Is she going to have pizza for dinner? No, she isn't.
+Narron: [steady] You can ask about a plan with the word what. What are you going to do tonight? I'm going to cook.
+Narron: [steady] Now the other form. Use the word will, then a verb. When we speak, I will becomes I'll. I'll help you.
+Narron: [steady] The word will is the same for every person. I'll help you. She'll help you. They'll help you.
+Narron: [steady] Use the word won't for no. It means will not. I won't be late.
+Narron: [steady] To ask, we start with the word will. Will you be at home tonight? Yes, I will. No, I won't.
+Narron: [steady] Next, how do we make it? After going to, the verb does not change. He's going to buy a car. Say buy, not buys.
+Narron: [steady] It's the same after the word will. She'll help you. Say help, not helps. Don't put the word to before that verb.
+Narron: [steady] Now, when do we use them? One, use going to for a plan from before now.
+Narron: [steady] You talked with your friend John last week, and you chose a day. I'm going to see John on Saturday.
+Narron: [steady] Two, a choice right now. You didn't know this one minute ago. There's no milk. I'll buy some.
+Narron: [steady] Three, an offer. You want to help, so you say it. I'll help you. Don't worry, I'll do the shopping.
+Narron: [steady] Four, a promise. You say it, and you really want to do it. I'll call you tomorrow. I won't forget.
+Narron: [steady] Five, news at a station. The train will now depart from Platform 9.
+Narron: [steady] Depart means leave. Here, nobody is choosing right now. It is information about your train.
+Narron: [steady] Which words go with them? Think of tonight, tomorrow, this weekend, and on Saturday. They tell when, and they usually stand at the end.
+Narron: [steady] These words don't choose the form for you. A friend looks at the dirty plates. You decide now and say, I'll do it after dinner.
+Narron: [steady] When do we not use the word will? For a plan from before. Yesterday you chose to phone your friend Louisa, so say, I'm going to call Louisa tonight.
+Narron: [steady] Last, three mistakes. One. Don't say, I going to phone. Say, I'm going to phone. The word am must be there.
+Narron: [steady] Two. Don't say, I'll to buy. Say, I'll buy.
+Narron: [steady] Three. I'm going to the shops. This sentence is fine, but it only tells the place you go to.
+Narron: [steady] For a plan, put a verb after going to, like this. I'm going to go to the supermarket after work.
+Narron: [warmly] Now it's your turn. Say your answer out loud.
+Narron: [steady] Number one. He, blank, going to buy a new phone. Am, is, or are?
 [pause 3]
-Narron: [steady] I'm going to. I'm going to see John on Saturday.
-Narron: [steady] Number two. You just saw it now. There's no milk. I, blank, buy some.
+Narron: [steady] We say he is, so the word is goes there. He's going to buy a new phone.
+Narron: [steady] Number two. Your friend is cold, and the window is open. You stand up to help. Do you say, I'm going to close it, or, I'll close it?
 [pause 3]
-Narron: [steady] Will. I'll buy some. You decided right then.
-Narron: [steady] Number three. A friend has a problem. You offer help right now. I, blank, help you.
+Narron: [steady] Say I'll, because you decide right now. I'll close the window.
+Narron: [steady] Number three. Last month, you chose to visit your grandma in May. Tell me your plan. Start with I.
 [pause 3]
-Narron: [steady] The word is will. I'll help you.
-Narron: [steady] So, a plan from before, going to. A choice right now, will. Help for a friend right now, will. And news at a station can use will too.
-Narron: [warmly] Now hear them in real life. In our podcast, Bruno is waiting for a train, and tonight he can't be late.
-Narron: [steady] At the station there is a lady with a red suitcase. What does Bruno offer to do for her? Listen for I'll.
+Narron: [steady] Use going to, because you chose it before. I'm going to visit my grandma in May.
+Narron: [steady] Number four. Is your mum going to work tonight? Say no.
+[pause 3]
+Narron: [steady] No, she isn't. The question has the word is, so answer with she isn't. She isn't going to work tonight.
+Narron: [steady] Number five. This sentence is wrong. I going to cook tonight. Which word is missing?
+[pause 3]
+Narron: [steady] The word am is missing. I'm going to cook tonight.
+Narron: [steady] So remember. Use going to for a plan from before. Use the word will for a new choice, help, or a promise. I'm going to phone Mum after dinner. I'll help you.
+Narron: [warmly] In our podcast, a man called Bruno is waiting for a train, and tonight he can't be late.
+Narron: [steady] At the station there is a lady with a red suitcase. What does Bruno offer to do for her? Listen for a sentence with I'll in it.
 Narron: [warmly] The podcast is next. See you there.

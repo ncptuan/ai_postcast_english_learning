@@ -1,24 +1,30 @@
 {
-  "_note": "One Claude session per step. {ID} is the episode; {EP} is its folder under working-space/episodes/scenario. `web` lets the step search and open pages. The checks after each step are in checks.py and are run by the workflow, not by Claude.",
+  "_note": "One Claude session per step. {ID} is the episode; {EP} is its folder under working-space/episodes/scenario. `web` lets the step search and open pages. The checks after each step are in checks.py and are run by the workflow, not by Claude. `lesson_only` is the task when only the lesson is made again (stage1.py --only lesson); a step without it is left out of such a run. {BOARD} is the text of `_board`. To read a task by hand: python3 working-space/tools/auto/run_step.py STEP ID [--only lesson].",
+  "_board": "{EP}/video/{ID}-lesson/words.json holds ESTIMATED times, made by the workflow so the board can be checked before the voice exists. Do not edit it. Real times come later, so anchor every op to a word, never to a guess in seconds.\nRun `render.mjs <lesson folder> check` after every change until it exits 0: it names every mistake a machine can see, in both formats. Then run `render.mjs <lesson folder> sheet`, open every picture it makes, and fix what the check cannot see: a picture that does not fit the words, chalk on the frame, tiny letters, a table wiped while the talk is still about it. Then `check` and `sheet` again.\nIf a figure or slot is missing, add it to page/figures.js or page/board.js; never change one that is there.",
   "spec": {
     "skill": "lesson-academic-spec", "web": true, "max_turns": 120,
-    "task": "Lock the lesson spec of {ID}. It covers the whole axis of the planning row at this level, not only what the title or the podcast's story needs: the section `## Bản đồ bài giảng` answers all six questions, and `pair_status.py map {ID}` ends with `bản đồ đủ sáu phần`. (An NS row has no map.) A source that cannot be opened is a named gap: never fill it from memory. Write each gap to {EP}/auto/gaps.md (what is missing, what was tried, why it matters)."
+    "task": "Lock the lesson spec of {ID}. It covers the whole axis of the planning row at this level, not only what the title or the podcast's story needs: the section `## Bản đồ bài giảng` answers all six questions, and `pair_status.py map {ID}` ends with `bản đồ đủ sáu phần`. (An NS row has no map; `## Lời hướng dẫn của Narron cho lesson` stands in its place.) A source that cannot be opened is a named gap: never fill it from memory. Write each gap to {EP}/auto/gaps.md (what is missing, what was tried, why it matters).",
+    "lesson_only": "The podcast of {ID} is finished; only its lesson is made again. Bring {EP}/spec.md up to date for it by the section `An older spec: adding the map` of the skill: the map answers all six questions for the whole axis of the planning row at this level, `## Câu cho lesson` has its sentences, and `pair_status.py map {ID}` ends with `bản đồ đủ sáu phần`. (An NS row has no map: add `## Lời hướng dẫn của Narron cho lesson` in its place, as the skill describes it.) What the podcast rests on stays word for word. A source that cannot be opened is a named gap: never fill it from memory. Write each gap to {EP}/auto/gaps.md (what is missing, what was tried, why it matters)."
   },
   "spec-review": {
     "skill": "correct-lesson-spec", "web": true, "max_turns": 120,
-    "task": "Correct {EP}/spec.md in place. Look for what the map leaves out as hard as for what is wrong: each use, signal word and common mistake two publishers give this axis at this level is in the map, or belongs to a row you can name. Then set the planning row to Reviewed with the skill's own script. Update {EP}/auto/gaps.md if a gap is closed or a new one is found."
+    "task": "Correct {EP}/spec.md in place. Look for what the map leaves out as hard as for what is wrong: each use, signal word and common mistake two publishers give this axis at this level is in the map, or belongs to a row you can name. Then set the planning row to Reviewed with the skill's own script. Update {EP}/auto/gaps.md if a gap is closed or a new one is found.",
+    "lesson_only": "Correct {EP}/spec.md in place, above all its new map. Look for what the map leaves out as hard as for what is wrong: each use, signal word and common mistake two publishers give this axis at this level is in the map, or belongs to a row you can name. The podcast of this ID is finished: its words and its locked sentences stay. Then set the planning row to Reviewed with the skill's own script. Update {EP}/auto/gaps.md if a gap is closed or a new one is found."
   },
   "write": {
     "skill": "narron-episode", "max_turns": 120,
-    "task": "Write both sides of {ID} from {EP}/spec.md: the pair file, the podcast, and the lesson. The podcast teaches the rows of the map marked `có`. The lesson teaches every row, with examples from many everyday situations, and is useful to someone who never hears the podcast."
+    "task": "Write both sides of {ID} from {EP}/spec.md: the pair file, the podcast, and the lesson. The podcast teaches the rows of the map marked `có`. The lesson teaches every row, with examples from many everyday situations, and is useful to someone who never hears the podcast.",
+    "lesson_only": "The user asks to redo the lesson of {ID} and nothing else: `--only lesson --redo lesson`. Follow the section `Redoing a lesson that exists` of references/lesson.md. The podcast is finished and read-only, and every shared sentence of pair.md stays word for word. The lesson teaches every row of the map, with examples from many everyday situations, and is useful to someone who never hears the podcast. (An NS lesson: the viewer can do it alone tomorrow.)"
   },
   "review": {
     "skill": "review-narron-episode", "max_turns": 60, "check_marker": true,
-    "task": "Review the podcast, the lesson and the link of {ID}. For the lesson, first ask whether it teaches the whole point; an incomplete lesson fails. Write the whole report to {EP}/auto/review.md. Edit no other file."
+    "task": "Review the podcast, the lesson and the link of {ID}. For the lesson, first ask whether it teaches the whole point; an incomplete lesson fails. Write the whole report to {EP}/auto/review.md. Edit no other file.",
+    "lesson_only": "Review the lesson of {ID} and its link with the podcast. The podcast is finished and is not graded: write podcast=pass. First ask whether the lesson teaches the whole point (an NS lesson: whether the viewer can do it alone tomorrow); a lesson that does not, fails. Write the whole report to {EP}/auto/review.md. Edit no other file."
   },
   "review-fix": {
     "skill": "narron-episode", "max_turns": 120,
-    "task": "The user asks to correct {ID}. {EP}/auto/review.md is the editor's report: carry out every change it names, on the side it names, and leave the rest alone. When it says the story is too short or cannot be retold, rewrite that part of the same story instead of patching lines. Keep the pair file, the scenario and both scripts in agreement."
+    "task": "The user asks to correct {ID}. {EP}/auto/review.md is the editor's report: carry out every change it names, on the side it names, and leave the rest alone. When it says the story is too short or cannot be retold, rewrite that part of the same story instead of patching lines. Keep the pair file, the scenario and both scripts in agreement.",
+    "lesson_only": "The user asks to correct the lesson of {ID}. {EP}/auto/review.md is the editor's report: carry out every change it names on the lesson side, and leave the rest alone. The podcast is read-only. Keep the pair file, lesson.md and the lesson script in agreement."
   },
   "listen": {
     "skill": "narron-listener-review", "max_turns": 90, "agent": true, "count_marker": true,
@@ -34,18 +40,22 @@
   },
   "final-check": {
     "skill": "review-narron-episode", "max_turns": 60, "check_marker": true,
-    "task": "The scripts of {ID} were edited after a listener review. Review the podcast, the lesson and the link again. Write the whole report to {EP}/auto/final-check.md. Edit no other file."
+    "task": "The scripts of {ID} were edited after a listener review. Review the podcast, the lesson and the link again. Write the whole report to {EP}/auto/final-check.md. Edit no other file.",
+    "lesson_only": "The lesson of {ID} was corrected after a review. Review the lesson and its link with the podcast again, as strictly as the first time. The podcast is not graded: write podcast=pass. Write the whole report to {EP}/auto/final-check.md. Edit no other file."
   },
   "final-fix": {
     "skill": "narron-episode", "max_turns": 90,
-    "task": "The user asks to correct {ID}. Carry out every change named in {EP}/auto/final-check.md with the smallest edit that does it, and leave every other line alone. Keep the pair file, the scenario and both scripts in agreement."
+    "task": "The user asks to correct {ID}. Carry out every change named in {EP}/auto/final-check.md with the smallest edit that does it, and leave every other line alone. Keep the pair file, the scenario and both scripts in agreement.",
+    "lesson_only": "The user asks to correct the lesson of {ID}. Carry out every change named in {EP}/auto/final-check.md with the smallest edit that does it, and leave every other line alone. The podcast is read-only. Keep the pair file, lesson.md and the lesson script in agreement."
   },
   "visuals": {
     "skill": "narron-video", "max_turns": 160, "chalk": true,
-    "task": "Prepare only the picture data of {ID}. No voice exists yet, so do not record, align, or render a full video, and do not write cues.json.\n1. Podcast: {EP}/video/{ID}/lesson.json, in the shape of A2-03's: a `look` for every person who is not Narron, taken from the guest sheet, and the strip at the top, `parts` and `clock`, line by line from the script.\n2. Lesson: {EP}/video/{ID}-lesson/board.json and thumb.json. Verb forms and signal words are tables. The last op is the podcast card.\n3. {EP}/video/{ID}-lesson/words.json holds ESTIMATED times, made by the workflow so the board can be checked before the voice exists. Do not edit it. Render stills in both formats, look at them, and fix the board until the render prints `chalk on chalk: none`, `render.mjs <lesson folder> speeds` prints `all 8 fit`, and nothing overlaps, touches the frame, or leaves the board empty while Narron talks about a thing. Real times come later, so anchor every op to a word, never to a guess in seconds.\nIf a figure or slot is missing, add it to page/figures.js or page/board.js; never change one that is there."
+    "task": "Prepare only the picture data of {ID}. No voice exists yet, so do not record, align, or render a full video, and do not write cues.json.\n1. Podcast: {EP}/video/{ID}/lesson.json, in the shape of A2-03's: a `look` for every person who is not Narron, taken from the guest sheet, and the strip at the top, `parts` and `clock`, line by line from the script.\n2. Lesson: {EP}/video/{ID}-lesson/board.json and thumb.json. Verb forms and signal words are tables. The last op is the podcast card.\n3. {BOARD}",
+    "lesson_only": "Prepare only the chalkboard of the lesson of {ID}: {EP}/video/{ID}-lesson/board.json. No voice exists yet, so do not record, align, or render a full video.\n1. A board.json that is there belongs to the old words. Write a new one from lesson.md; use an old op only where the words are the same. Verb forms and signal words are tables. The last op is the podcast card.\n2. thumb.json: keep it as it is when it exists, because the podcast's thumbnail shares its words and figures and may be posted. Write it only when it is missing.\n3. {BOARD}"
   },
   "pack": {
     "skill": "narron-thumbnail", "max_turns": 80, "chalk": true,
-    "task": "Make both upload sets of {ID}: pictures, upload sheets, captions and posts. The videos are not made yet and there are no YouTube links: leave link lines out."
+    "task": "Make both upload sets of {ID}: pictures, upload sheets, captions and posts. The videos are not made yet and there are no YouTube links: leave link lines out.",
+    "lesson_only": "The lesson of {ID} was made again. Make its upload set again, and only its: `--only lesson --redo lesson`. The titles, descriptions, caption and post tell what the new script teaches; take the title from `## Tiêu đề` in pair.md. Draw the two pictures again only when they are missing or thumb.json changed. The podcast's set is finished and read-only. The new video is not made yet and has no YouTube link: leave link lines out."
   }
 }

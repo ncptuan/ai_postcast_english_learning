@@ -37,7 +37,64 @@ Không dạy trong ba từ này, và để lát sau:
 
 supermarket không phải từ thứ tư. Cambridge gắn A1, «a large shop which sells most types of food and other goods needed in the home» [17]. Nó đứng trong câu chỉ đường Where is the supermarket? và trong They're at the supermarket [2] [4]. Đó là danh từ của câu nguồn, cùng kiểu bank trong tập A1-04. Không mở đồ ăn. Không mở các câu ví dụ khác trên trang từ điển.
 
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | Giới từ đứng trước danh từ [4] | `in the kitchen` `on the desk` `at school` | |
+| D2 | dạng | Hỏi nơi chốn bằng Where, đáp bằng It's [2] [3] | `Where is the bank?` `It's on the High Street.` | |
+| D3 | dạng | Hỏi có đúng chỗ đó không, và trả lời ngắn [4] [9] | `Are you at home?` `Yes, I am.` `No, I'm not.` | |
+| D4 | dạng | Mệnh lệnh khẳng định, có thể thêm please [2] [9] | `Open the door.` `Sit down, please.` | |
+| D5 | dạng | Mệnh lệnh phủ định: Don't rồi động từ [2] [8] | `Don't talk to the driver.` `Don't be late.` | |
+| C1 | cách tạo | Động từ nguyên mẫu đứng đầu, thường không có you [8] [9] | `Start with the verb.` `Don't say you.` | |
+| U1 | dùng khi | in: bên trong phòng, hộp, thành phố, nước [4] [6] | `I am in the kitchen.` `They live in Helsinki.` | có |
+| U2 | dùng khi | on: trên bề mặt, hoặc dọc một con phố [2] [4] | `The books are on the desk.` `Our shop is on the High Street.` | có |
+| U3 | dùng khi | on với xe buýt, tàu, máy bay [4] | `He's on the bus now.` `on a train` | |
+| U4 | dùng khi | at: một điểm, hoặc chỗ của một việc [4] [6] [7] | `Come and sit at the table.` `They're at the supermarket.` | có |
+| U5 | dùng khi | next to: ngay bên cạnh; near: gần [2] [5] [22] | `next to the shop` `near the station` | |
+| U6 | dùng khi | under, behind, in front of [5] | `under the table` `behind the house` `in front of the house` | |
+| U7 | dùng khi | Chỉ đường: straight ahead, go to the end of the street [2] [3] | `It's straight ahead.` `Go to the end of the street.` | |
+| U8 | dùng khi | Rẽ trái, rẽ phải; ở bên trái, bên phải [2] [22] [23] | `Turn left.` `Turn right.` `on the left` `on the right` | |
+| U9 | dùng khi | Lúc nào dùng mệnh lệnh: chỉ đường, biển báo, mời, nhờ [3] [8] [9] | `Play it again, please.` `Keep left.` | |
+| S1 | dấu hiệu | Cụm thuộc lòng với at, thường không có the [4] [7] | `at home` `at school` `at work` | |
+| N1 | không dùng khi | Ô tô, taxi: dùng in, không dùng on [4] | `in a car` `in a taxi` | |
+| L1 | lỗi hay gặp | Nói in the left hoặc at the left; đúng là on the left [2] [22] | `Don't say, at the left.` `Say on the left.` | |
+| L2 | lỗi hay gặp | Nói on Helsinki, at the High Street [2] [4] | `Don't say, on Helsinki.` `Don't say, at the High Street.` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ bậc A1 vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | I am in the kitchen. | nhà | in ở [4] |
+| 2 | They live in Helsinki. | nhà | in ở [4] |
+| 3 | The books are on the desk. | học | in ở [4] |
+| 4 | Our shop is on the High Street. | mua sắm | in ở [2] |
+| 5 | He's on the bus now. | đi lại | in ở [4] |
+| 6 | Dad is in a taxi. / We are in a car. | đi lại | ghép, in a car, a taxi [4] |
+| 7 | Come and sit at the table. | nhà, bạn bè | in ở [7] |
+| 8 | They're at the supermarket. | mua sắm | in ở [4] |
+| 9 | I'm at home. / I'm at work. / I'm at school. | nhà, công việc, trường | ghép I'm at home, mẫu I'm at work [4] |
+| 10 | Are you at home? Yes, I am. No, I'm not. | nhà | ghép, mẫu câu hỏi be [9] và at home [4] |
+| 11 | Where is the bank? It's on the High Street. | tiền, phố | ghép, mẫu Where is the supermarket? [2] |
+| 12 | Where is the supermarket? It's straight ahead. | chỉ đường | in ở [2] [3] |
+| 13 | The bank is next to the shop. / It's near the station. | phố | ghép, mẫu next to the table [5], near the station [2] |
+| 14 | The bag is under the table. | nhà | ghép, under trong bảng [5] |
+| 15 | The car is in front of the house. / The garden is behind the house. | nhà | ghép, mẫu in front of me, behind our house [5] |
+| 16 | Go to the end of the street and turn right. / Go to the end of the street and turn left. | chỉ đường | in ở [2]; turn left ghép [23] |
+| 17 | The hotel is on the left. / The library is on the right. | du lịch, trường | in ở [2]; on the right ghép, mẫu on the right [22] [23] |
+| 18 | Sit down, please. / Open the door. / Play it again, please. | nhà, bạn bè | [2] [9]; Open the door ghép, mẫu Open the window [8] |
+| 19 | Don't talk to the driver. / Don't be late. / Don't open the window, please. | đi lại, công việc | [2] [8]; câu window ghép [8] |
+| 20 | Keep left. | biển báo | [3] |
+
+Lời giải nghĩa đơn giản của next to, near, under, behind, in front of bằng hình là của Narron; trang [5] chỉ liệt kê và cho ví dụ. Câu «thường không có the với home, school, work» là nhận xét rút từ các ví dụ [4] [7], không phải quy tắc trang in. Xem `auto/gaps.md`.
+
 ## Câu tập này dùng
+
+Danh sách này, và các giới hạn «không dạy» ở các mục sau, là giới hạn của podcast. Lesson video đi theo «Bản đồ bài giảng» và «Câu cho lesson».
 
 Chỉ những câu dưới đây, và bảng ở các mục sau. Danh từ trong câu nguồn, như kitchen, desk, bus, supermarket, school, table, driver, book, shelf, không thành từ mới.
 
@@ -131,7 +188,7 @@ Một nhà in, còn mở:
 - at với trường, việc, nhà, trong các câu British Council: The children eat lunch at school. I'm at work. She's working at home today [4]. Cambridge in at school, và tách khỏi in class [7]. Câu của tập lấy The children are at school và I'm at work. She's working at home today dùng hiện tại tiếp diễn. Tập không lấy câu đó, và không bịa I'm at home.
 - Bình luận trên trang British Council: chơi bóng thì in the park hoặc at the park đều được [4]. park không phải từ của tập. Tập không cấm một trong hai cho park. Cùng trang, cùng phần bình luận: in a lake là ở trong nước. on a lake là trên mặt nước, hoặc vị trí bên hồ, cùng kiểu on a river [4]. Tập không lấy lake.
 
-Trang beginner «Adverbials of location» của British Council in một bảng dài: above, among, behind, below, beside, between, by, inside, near, next to, opposite, outside, over, through, under, và các cụm of như in front of, at the end of [5]. Trang Cambridge at, on and in đã mở không in bảng đó [6]. Inventory A1, mục giới từ nơi chốn, chỉ in on the High Street và in Reading [2]. Tập không dạy bảng dài. Việc còn mở: chưa mở trang ngữ pháp Cambridge cho behind, next to, under, opposite, in front of. near có trong There's a bank near the station và They live near Edinburgh [2], và trong She lives in a village near Glasgow [5]. near không vào bảng in, on, at của tập này.
+Trang beginner «Adverbials of location» của British Council in một bảng dài: above, among, behind, below, beside, between, by, inside, near, next to, opposite, outside, over, through, under, và các cụm of như in front of, at the end of [5]. Trang Cambridge at, on and in đã mở không in bảng đó [6]. Inventory A1, mục giới từ nơi chốn, chỉ in on the High Street và in Reading [2]. Podcast không dạy bảng dài. Lesson lấy next to, near, behind, in front of, under từ trang [5] (bản đồ U5, U6). Việc còn mở: chưa mở trang ngữ pháp Cambridge cho behind, next to, under, opposite, in front of. near có trong There's a bank near the station và They live near Edinburgh [2], và trong She lives in a village near Glasgow [5]. near không vào bảng in, on, at của tập này.
 
 ## Mệnh lệnh
 
@@ -179,7 +236,7 @@ Một nhà in, ghi riêng:
 - It's straight ahead là câu Inventory và poster [2] [3]. Hội thoại elementary nói «go straight on» [19]. Cùng phiếu, bài chọn mọi câu người ta có thể nói, nhận cả «go straight on» và «go straight ahead» [19]. Hai khung đó không phải một câu. Câu của tập là It's straight ahead. Tập không dạy go straight on, và không dạy go straight ahead.
 - Cùng bài chọn còn nhận «take a right» bên cạnh «turn right» [19]. Câu của tập là turn right [2]. Tập không dạy take a right. Không đánh dấu take a right là câu sai, vì phiếu đã nhận nó là câu người ta nói được [19].
 
-Mục Directions, A1, không in turn left, và không in on the right [2]. Sau đầu mục B1, trong ví dụ quá khứ tiếp diễn, file in «The driver wanted to turn left.» Đó không phải exponent chỉ đường. Tập không lấy câu đó, và không bịa turn left từ turn right.
+Mục Directions, A1, không in turn left, và không in on the right [2]. Lesson lấy hai cụm đó từ British Council: [22] in on the right, [23] in turn left, on the left, on the right (đọc 2026-12-26). Câu dưới đây vẫn là giới hạn của podcast. Sau đầu mục B1, trong ví dụ quá khứ tiếp diễn, file in «The driver wanted to turn left.» Đó không phải exponent chỉ đường. Tập không lấy câu đó, và không bịa turn left từ turn right.
 
 ## Biển báo, poster
 
@@ -240,7 +297,7 @@ on the bus là đang ở trên xe [4] [6]. by train trên trang Cambridge là c�
 
 It's straight ahead [2] [3]. go straight on là lời trong hội thoại elementary [19]. Không đổi câu Inventory thành Go straight on, và không đổi lời hội thoại đó thành It's straight ahead.
 
-Go to the end of the street and turn right [2]. The hotel is on the left [2]. right nằm trong turn right. left nằm trong on the left. Không viết turn left, và không viết on the right, như câu chỉ đường. Mục Directions A1 không in hai cụm đó. «The driver wanted to turn left» là ví dụ quá khứ tiếp diễn sau đầu mục B1, không phải câu chỉ đường [2].
+Go to the end of the street and turn right [2]. The hotel is on the left [2]. right nằm trong turn right. left nằm trong on the left. Podcast không dùng turn left và on the right, vì mục Directions A1 không in hai cụm đó. Lesson dạy cả hai theo [22] [23]. «The driver wanted to turn left» là ví dụ quá khứ tiếp diễn sau đầu mục B1, không phải câu chỉ đường [2].
 
 Don't talk to the driver [2]. Do not use the lift in the event of fire [8]. Không viết Do no talk, và không viết Do no use [11].
 
@@ -291,3 +348,9 @@ Where is the supermarket? hỏi chỗ của siêu thị [2]. Where are you from?
 [20] Cambridge University Press. Cambridge Grammar, «Clause types». Mục Imperatives with let in «Let’s go and eat» và «to make a suggestion». Trang không ghi ngày xuất bản. Đọc 2026-12-06. https://dictionary.cambridge.org/grammar/british-grammar/clause-types
 
 [21] Council of Europe. CEFR Descriptor Scheme (updated), file cefr-descriptors-2020. Đầu trang đã đọc không in năm 2018. Thang Sustained monologue: giving information, bậc A2, in turn right, go straight, first, then, next. Đọc 2026-12-06. https://rm.coe.int/cefr-descriptors-2020-/16809ed2c7
+
+[22] British Council LearnEnglish. «Listening: A1. Finding the library», transcript. © 2019. In «next to», «on the right». Đọc 2026-12-26. https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Listening-A1-Finding-the-library.pdf
+
+[23] British Council LearnEnglish Teens. «Giving directions – transcript». Tệp không ghi bậc và ngày. In «turn left», «on the left», «on the right», «next to». Đọc 2026-12-26. https://learnenglishteens.britishcouncil.org/sites/teens/files/giving_directions_-_transcript_4.pdf
+
+Trang [4] và [5] đọc lại ngày 2026-12-26.

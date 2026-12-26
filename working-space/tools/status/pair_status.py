@@ -35,7 +35,8 @@ STAGE_NAMES = {"write": "viết", "audio": "audio", "video": "video", "publish":
 NEEDS = {"audio": "write", "video": "audio", "publish": "write"}
 STATE_NAMES = {"co": "có", "chua": "chưa", "do": "làm dở", "cu": "đã cũ"}
 MAP_WORDS = (550, 950)      # spoken words of one lesson
-WORDS = (400, 550)          # NS lessons, and lessons from before the spec had a map
+NS_WORDS = (400, 650)       # a lesson that teaches a way of practising
+WORDS = (400, 550)          # lessons from before the spec had a map
 THEME_SHARE = 0.25          # at most this share of a lesson's lines may use the podcast's own words
 MAP_PARTS = ("dạng", "cách tạo", "dùng khi", "dấu hiệu", "không dùng khi", "lỗi hay gặp")
 PAUSES = {"NS": 2}          # NS lessons: two turns to follow; grammar lessons: three questions
@@ -139,6 +140,23 @@ def useful_pauses(path):
     return sum(1 for i in range(1, len(lines) - 1) if pause[i] and not pause[i - 1] and not pause[i + 1])
 
 
+def heard_answers(path):
+    """Questions with a pause: (how many, the answer turns that give back a sentence the lesson had already said)."""
+    lines = [line.strip() for line in path.read_text().splitlines() if line.strip() and not line.strip().startswith("#")]
+    said, asked, old = [], 0, []            # said: the spoken turns so far
+    for i, line in enumerate(lines):
+        if re.fullmatch(r"\[pause \d+(\.\d+)?\]", line, flags=re.I):
+            continue
+        words = re.sub(r"^[^\[\]:]+:\s*(?:\[[^\]]*\]\s*)*", "", line)
+        said.append(words)
+        if i > 1 and lines[i - 1].lower().startswith("[pause") and not lines[i - 2].lower().startswith("[pause"):
+            asked += 1
+            before, answer = flat(" ".join(said[:-2])), re.split(r"(?<=[.?!])\s+", words)      # before: without the question itself
+            if any(flat(s) in before for s in answer if len(s.split()) > 3 or s is answer[-1]):
+                old.append(len(said))
+    return asked, old
+
+
 def table(spec, heading):
     """Cells of the table under one `## heading` of the spec, without its first row. None when there is no such heading."""
     section = re.search(rf"^## {heading}[^\n]*\n(.*?)(?=^## |\Z)", spec.read_text(encoding="utf-8"), flags=re.M | re.S) if spec.is_file() else None
@@ -186,9 +204,9 @@ def check_lesson(root, course, ident):
     if rows != spoken:
         first = next((i + 1 for i, (a, b) in enumerate(zip(rows, spoken)) if a != b), min(len(rows), len(spoken)) + 1)
         problems.append(f"lesson.md và file txt khác nhau từ lượt {first} ({len(rows)} dòng bảng, {len(spoken)} lượt)")
-    words, spec = sum(len(t.split()) for t in spoken), P.spec(root, course, ident)
+    words, spec, practice = sum(len(t.split()) for t in spoken), P.spec(root, course, ident), ident.startswith("NS")
     chart = lesson_map(spec)
-    low, high = MAP_WORDS if chart else WORDS
+    low, high = MAP_WORDS if chart else NS_WORDS if practice else WORDS
     if not low <= words <= high:
         problems.append(f"lesson có {words} từ, ngoài khoảng {low}–{high}")
     if chart:
@@ -198,6 +216,12 @@ def check_lesson(root, course, ident):
         if len(near) > len(spoken) * THEME_SHARE:
             problems.append(f"{len(near)}/{len(spoken)} lượt của lesson dùng từ của podcast ({', '.join(theme)}), nhiều hơn một phần tư: "
                             f"lấy ví dụ từ chuyện đời thường khác ở các lượt {', '.join(map(str, near))}")
+        asked, old = heard_answers(txt)
+        if len(old) * 2 > asked:
+            problems.append(f"{len(old)}/{asked} câu hỏi có đáp án là câu bài đã nói rồi (lượt {', '.join(map(str, old))}): "
+                            "ít nhất một nửa phải hỏi bằng câu mới, để người xem áp dụng chứ không chỉ nhớ lại")
+    if practice and "tomorrow" not in flat(" ".join(spoken)).split():
+        problems.append("lesson NS chưa nói ngày mai (tomorrow) người xem tự làm gì: lấy đoạn nào, mấy bước, mấy lần")
     pauses = useful_pauses(txt)
     need = PAUSES.get(ident.split("-")[0], 3)
     if pauses < need:

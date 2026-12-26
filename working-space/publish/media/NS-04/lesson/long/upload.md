@@ -1,15 +1,15 @@
 # NS-04 — Lesson
 
-Bộ này của video **lesson**. Bộ của podcast ở `../NS-04/`.
+Bộ này của video **lesson**. Bộ của podcast ở `../../podcast/long/`.
 
-File: `publish/media/NS-04/lesson/long/NS-04-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `NS-04-lesson.en.srt`.
+File: `publish/media/NS-04/lesson/long/NS-04-lesson.mp4` (chưa render). Thumbnail: `wide.jpg`. Phụ đề: `NS-04-lesson.en.srt` (làm khi render).
 
 ## Tiêu đề
 
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-NS-04 | Lesson | English repetition practice: one short piece | Three ways people repeat
+NS-04 | Lesson | English repetition practice: one short piece | Pick, repeat, come back
 ```
 
 ## Mô tả
@@ -19,19 +19,21 @@ Dán vào ô Description.
 ```text
 English repetition practice: one short piece.
 
-A short chalkboard lesson in easy English. Narron writes each word on the board as you hear it.
+A chalkboard lesson in easy English. Narron writes on the board as you hear it.
 
-What some learners do, in three steps.
-Pick a short piece.
-Repeat it.
-Come back to it.
-Their numbers are their own, not one rule.
+The problem: you play a long video, but you say only a few sentences.
+Three steps: pick a short piece, repeat it, come back to it.
+Pick: start very small. One sentence is fine. Later, try thirty seconds, with written words.
+Repeat: say it with the speaker, at the same time. Try it five times. This is a start, not a rule.
+Come back: the next day, say the same piece again.
+How others do it: one writer practices a piece at least ten times, and keeps the same words for three days.
+Tomorrow: one sentence, five times a day, for three days.
 
-At the end, it's your turn to practise.
+It's your turn too: say "I'm running late, so please start without me." with Narron.
 
-Then listen to the podcast. Marta has a sentence about a hat to say on the phone. Marta watches a long video, and then tries the sentence. How far does Marta get?
+Then listen to the podcast NS-04. Marta needs to call her dad, but the sentence is hard for her. She plays a long video, and then she tries to say it. Which word does she stop at?
 
-Pick one short piece and repeat it.
+Which sentence will you practice tomorrow? Write it in one line.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
@@ -48,7 +50,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-NS-04 | Lesson | Luyện lặp tiếng Anh: một khúc ngắn | Ba cách người ta lặp lại
+NS-04 | Lesson | Luyện lặp tiếng Anh: một khúc ngắn | Chọn, lặp, quay lại
 ```
 
 ### Mô tả
@@ -56,19 +58,21 @@ NS-04 | Lesson | Luyện lặp tiếng Anh: một khúc ngắn | Ba cách ngư�
 ```text
 Luyện lặp tiếng Anh: một khúc ngắn.
 
-Bài học ngắn trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
+Bài học trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
 
-Cách một số người học làm, gồm ba bước.
-Chọn một khúc ngắn.
-Lặp lại nó.
-Quay lại với nó.
-Các con số là của riêng từng người, không phải quy tắc.
+Chỗ hay vướng: bạn mở một video dài, nhưng chỉ nói theo được vài câu.
+Ba bước: chọn một khúc ngắn, lặp lại, rồi quay lại với nó.
+Chọn: bắt đầu thật nhỏ. Một câu là đủ. Sau này thử ba mươi giây, có kèm chữ viết.
+Lặp: nói cùng lúc với người nói. Thử năm lần. Đây là mốc để bắt đầu, không phải quy tắc.
+Quay lại: hôm sau, nói lại đúng khúc đó.
+Người khác làm thế nào: một người viết luyện mỗi khúc ít nhất mười lần, và giữ cùng lời đó ba ngày.
+Ngày mai: một câu, năm lần một ngày, trong ba ngày.
 
-Cuối bài đến lượt bạn luyện.
+Cũng có lượt của bạn: nói câu "I'm running late, so please start without me." cùng Narron.
 
-Sau đó hãy nghe podcast. Marta có một câu về cái mũ cần nói qua điện thoại. Cô xem một video dài rồi thử nói. Cô nói được đến đâu?
+Sau đó hãy nghe podcast NS-04. Marta cần gọi cho bố, nhưng câu định nói lại khó. Cô xem một video dài rồi thử nói. Cô dừng ở từ nào?
 
-Hãy chọn một khúc ngắn và lặp lại.
+Ngày mai bạn sẽ luyện câu nào? Viết câu đó trong một dòng.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
@@ -80,4 +84,9 @@ Apple Podcast: https://podcasts.apple.com/us/podcast/narron-english-podcast/id68
 
 ## Link qua lại
 
-Tải cả hai video ở chế độ riêng tư rồi gửi link để điền `Listen to the story:` và `Watch the lesson:`.
+Chưa có link nên khối mô tả chưa có. Sau khi tải cả hai video ở chế độ riêng tư:
+
+1. Lưu link lesson vào `publish/media/NS-04/lesson/long/link.md`, link podcast vào `publish/media/NS-04/podcast/long/link.md`.
+2. Thêm vào mô tả lesson một dòng `Listen to the story: ` kèm link podcast, ngay sau đoạn "Then listen to the podcast".
+3. Thêm vào mô tả podcast một dòng `Watch the lesson: ` kèm link lesson.
+4. Chuyển cả hai sang công khai.

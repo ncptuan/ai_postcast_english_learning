@@ -1,857 +1,147 @@
 {
  "id": "NS-04",
  "ops": [
-  {
-   "write": "lv",
-   "line": 1,
-   "text": "long video",
-   "slot": "ns03_t",
-   "from": "long",
-   "accent": [
-    "long",
-    "video"
-   ],
-   "size": "key"
-  },
-  {
-   "draw": "p1",
-   "figure": "phone",
-   "at": "1:video",
-   "slot": "fig",
-   "dur": 1.2
-  },
-  {
-   "write": "of",
-   "line": 1,
-   "text": "only a few sentences",
-   "slot": "ns03_p1",
-   "from": "only"
-  },
-  {
-   "erase": "all",
-   "at": "2:^"
-  },
-  {
-   "write": "os",
-   "line": 2,
-   "text": "one short piece",
-   "slot": "ns03_t",
-   "from": "one",
-   "accent": [
-    "short",
-    "piece"
-   ],
-   "size": "key"
-  },
-  {
-   "draw": "lb2",
-   "figure": "long_bar",
-   "at": "2:practice",
-   "slot": "ns04_mid",
-   "dur": 0.8
-  },
-  {
-   "draw": "bp2",
-   "figure": "bar_piece",
-   "at": "2:short",
-   "slot": "ns04_mid",
-   "dur": 0.7,
-   "color": "yellow"
-  },
-  {
-   "erase": "all",
-   "at": "3:^"
-  },
-  {
-   "write": "sp",
-   "line": 3,
-   "text": "some people",
-   "slot": "key",
-   "from": "some",
-   "size": "key"
-  },
-  {
-   "draw": "tp",
-   "figure": "two_people",
-   "at": "3:people",
-   "slot": "fig",
-   "dur": 1.0
-  },
-  {
-   "write": "ow",
-   "line": 3,
-   "text": "their own ways, not one rule",
-   "slot": "ns01_say",
-   "from": "their",
-   "accent": [
-    "own"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "4:^"
-  },
-  {
-   "write": "t4",
-   "line": 4,
-   "text": "three steps",
-   "slot": "ns03_t",
-   "from": "three",
-   "size": "key"
-  },
-  {
-   "write": "s1",
-   "line": 4,
-   "text": "1. pick a short piece",
-   "slot": "ns03_p1",
-   "from": "Pick"
-  },
-  {
-   "write": "s2",
-   "line": 4,
-   "text": "2. repeat it",
-   "slot": "ns03_p2",
-   "from": "Repeat"
-  },
-  {
-   "write": "s3",
-   "line": 4,
-   "text": "3. come back to it",
-   "slot": "ns03_p3",
-   "from": "Come"
-  },
-  {
-   "erase": "all",
-   "at": "5:^"
-  },
-  {
-   "write": "t5",
-   "line": 5,
-   "text": "Step one",
-   "slot": "key",
-   "from": "Step",
-   "size": "key"
-  },
-  {
-   "erase": [
-    "t5"
-   ],
-   "at": "5:Pick"
-  },
-  {
-   "write": "sh",
-   "line": 5,
-   "text": "short piece",
-   "slot": "top",
-   "from": "short",
-   "accent": [
-    "short",
-    "piece"
-   ],
-   "size": "key"
-  },
-  {
-   "draw": "lb5",
-   "figure": "long_bar",
-   "at": "5:short",
-   "slot": "ns04_mid",
-   "dur": 0.8
-  },
-  {
-   "draw": "bp5",
-   "figure": "bar_piece",
-   "at": "5:hear",
-   "slot": "ns04_mid",
-   "dur": 0.7,
-   "color": "yellow"
-  },
-  {
-   "erase": "all",
-   "at": "6:^"
-  },
-  {
-   "write": "op",
-   "line": 6,
-   "text": "one person",
-   "slot": "ns03_t",
-   "from": "One",
-   "size": "key"
-  },
-  {
-   "write": "th",
-   "line": 6,
-   "text": "thirty seconds",
-   "slot": "ns03_p1",
-   "from": "thirty",
-   "accent": [
-    "thirty",
-    "seconds"
-   ]
-  },
-  {
-   "draw": "lb6",
-   "figure": "long_bar",
-   "at": "6:podcast",
-   "slot": "ns04_mid",
-   "dur": 0.6
-  },
-  {
-   "draw": "bc6",
-   "figure": "bar_cuts",
-   "at": "6:pieces",
-   "slot": "ns04_mid",
-   "dur": 0.9,
-   "color": "yellow"
-  },
-  {
-   "erase": [
-    "op"
-   ],
-   "at": "6:That"
-  },
-  {
-   "write": "pt",
-   "line": 6,
-   "text": "one piece at a time",
-   "slot": "ns03_t",
-   "from": "one:2"
-  },
-  {
-   "erase": "all",
-   "at": "7:^"
-  },
-  {
-   "write": "tf",
-   "line": 7,
-   "text": "ten to fifteen minutes",
-   "slot": "ns03_t",
-   "from": "ten"
-  },
-  {
-   "draw": "lb7",
-   "figure": "long_bar",
-   "at": "7:videos",
-   "slot": "ns04_mid",
-   "dur": 0.8
-  },
-  {
-   "erase": [
-    "tf"
-   ],
-   "at": "7:could"
-  },
-  {
-   "write": "fw",
-   "line": 7,
-   "text": "only a few sentences",
-   "slot": "ns03_t",
-   "from": "only"
-  },
-  {
-   "draw": "bp7",
-   "figure": "bar_piece",
-   "at": "7:only",
-   "slot": "ns04_mid",
-   "dur": 0.7,
-   "color": "yellow"
-  },
-  {
-   "erase": [
-    "fw",
-    "bp7"
-   ],
-   "at": "8:^"
-  },
-  {
-   "draw": "bc8",
-   "figure": "bar_cuts",
-   "at": "8:stop",
-   "slot": "ns04_mid",
-   "dur": 1.0,
-   "color": "yellow"
-  },
-  {
-   "write": "ae",
-   "line": 8,
-   "text": "after every sentence",
-   "slot": "ns03_t",
-   "from": "after"
-  },
-  {
-   "erase": [
-    "ae"
-   ],
-   "at": "8:called"
-  },
-  {
-   "write": "ha",
-   "line": 8,
-   "text": "a bit of a hassle",
-   "slot": "ns03_t",
-   "from": "a:1",
-   "accent": [
-    "hassle"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "9:^"
-  },
-  {
-   "write": "rp",
-   "line": 9,
-   "text": "Repeat it.",
-   "slot": "ns03_t",
-   "from": "Repeat",
-   "size": "key"
-  },
-  {
-   "write": "ow9",
-   "line": 9,
-   "text": "one writer",
-   "slot": "ns03_p1",
-   "from": "One"
-  },
-  {
-   "write": "al",
-   "line": 9,
-   "text": "at least ten times",
-   "slot": "ns03_p3",
-   "from": "at",
-   "accent": [
-    "ten",
-    "times"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "10:^"
-  },
-  {
-   "draw": "bt",
-   "figure": "ns03_spk",
-   "at": "10:keeps",
-   "slot": "ns03_wide",
-   "dur": 1.0
-  },
-  {
-   "draw": "by",
-   "figure": "ns04_you",
-   "at": "10:own",
-   "slot": "ns03_wide",
-   "dur": 1.0,
-   "color": "yellow"
-  },
-  {
-   "write": "ov",
-   "line": 10,
-   "text": "own voice on top of the audio",
-   "slot": "top",
-   "from": "own",
-   "accent": [
-    "top"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "11:^"
-  },
-  {
-   "write": "sa",
-   "line": 11,
-   "text": "short audio",
-   "slot": "ns03_t",
-   "from": "short",
-   "size": "key"
-  },
-  {
-   "erase": [
-    "sa"
-   ],
-   "at": "11:Two"
-  },
-  {
-   "write": "tt",
-   "line": 11,
-   "text": "two to three minutes",
-   "slot": "ns03_t",
-   "from": "Two"
-  },
-  {
-   "write": "ft",
-   "line": 11,
-   "text": "five times",
-   "slot": "ns03_p1",
-   "from": "five",
-   "accent": [
-    "five",
-    "times"
-   ]
-  },
-  {
-   "write": "me",
-   "line": 12,
-   "text": "more effective than",
-   "slot": "ns03_p2",
-   "from": "more"
-  },
-  {
-   "write": "tm",
-   "line": 12,
-   "text": "thirty minutes, one time",
-   "slot": "ns03_p3",
-   "from": "thirty"
-  },
-  {
-   "erase": "all",
-   "at": "13:^"
-  },
-  {
-   "write": "t13",
-   "line": 13,
-   "text": "Step three",
-   "slot": "key",
-   "from": "Step",
-   "size": "key"
-  },
-  {
-   "write": "cb",
-   "line": 13,
-   "text": "come back to it",
-   "slot": "ns03_p1",
-   "from": "Come"
-  },
-  {
-   "write": "sm",
-   "line": 13,
-   "text": "the same material",
-   "slot": "ns03_p2",
-   "from": "the"
-  },
-  {
-   "write": "sd",
-   "line": 13,
-   "text": "several days",
-   "slot": "ns01_c4",
-   "from": "several",
-   "accent": [
-    "several",
-    "days"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "14:^"
-  },
-  {
-   "write": "st",
-   "line": 14,
-   "text": "same text, three days",
-   "slot": "ns03_t",
-   "from": "same",
-   "accent": [
-    "three",
-    "days"
-   ]
-  },
-  {
-   "draw": "td",
-   "figure": "three_days",
-   "at": "14:use",
-   "slot": "ns04_mid",
-   "dur": 1.4
-  },
-  {
-   "erase": "all",
-   "at": "15:^"
-  },
-  {
-   "write": "a15",
-   "line": 15,
-   "text": "ten times",
-   "slot": "ns03_p1",
-   "from": "Ten"
-  },
-  {
-   "write": "b15",
-   "line": 15,
-   "text": "five times",
-   "slot": "ns03_p2",
-   "from": "five"
-  },
-  {
-   "write": "c15",
-   "line": 15,
-   "text": "thirty seconds",
-   "slot": "ns01_c4",
-   "from": "thirty"
-  },
-  {
-   "write": "nr",
-   "line": 15,
-   "text": "not one rule",
-   "slot": "ns03_t",
-   "from": "not",
-   "accent": [
-    "not",
-    "one",
-    "rule"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "16:^"
-  },
-  {
-   "write": "dn",
-   "line": 16,
-   "text": "Do not add them",
-   "slot": "ns03_t",
-   "from": "Do"
-  },
-  {
-   "draw": "pl",
-   "figure": "ns04_plus",
-   "at": "16:add",
-   "slot": "ns04_mid",
-   "dur": 0.6
-  },
-  {
-   "draw": "cr",
-   "figure": "ns04_slash",
-   "at": "16:together",
-   "slot": "ns04_mid",
-   "dur": 0.5,
-   "color": "yellow"
-  },
-  {
-   "erase": "all",
-   "at": "16:Start"
-  },
-  {
-   "write": "sw",
-   "line": 16,
-   "text": "one short piece.",
-   "slot": "ns03_t",
-   "from": "one",
-   "accent": [
-    "short",
-    "piece"
-   ]
-  },
-  {
-   "draw": "lb16",
-   "figure": "long_bar",
-   "at": "16:with",
-   "slot": "ns04_mid",
-   "dur": 0.6
-  },
-  {
-   "draw": "bp16",
-   "figure": "bar_piece",
-   "at": "16:short",
-   "slot": "ns04_mid",
-   "dur": 0.6,
-   "color": "yellow"
-  },
-  {
-   "erase": "all",
-   "at": "17:^"
-  },
-  {
-   "write": "li",
-   "line": 17,
-   "text": "Listen",
-   "slot": "key",
-   "from": "listen",
-   "size": "key"
-  },
-  {
-   "draw": "p17",
-   "figure": "phone",
-   "at": "17:to",
-   "slot": "low",
-   "dur": 1.2
-  },
-  {
-   "erase": [
-    "p17"
-   ],
-   "at": "18:^"
-  },
-  {
-   "write": "s18",
-   "line": 18,
-   "text": "Your hat is dry, so please stay home till I get there.",
-   "slot": "ns04_say",
-   "from": "Your"
-  },
-  {
-   "draw": "ht",
-   "figure": "hat",
-   "at": "18:hat",
-   "slot": "fig",
-   "dur": 0.9
-  },
-  {
-   "write": "y0",
-   "line": 20,
-   "text": "Your",
-   "from": "Your",
-   "accent": [
-    "your"
-   ],
-   "over": "s18.0"
-  },
-  {
-   "write": "y1",
-   "line": 20,
-   "text": "hat",
-   "from": "hat",
-   "accent": [
-    "hat"
-   ],
-   "over": "s18.1"
-  },
-  {
-   "write": "y2",
-   "line": 20,
-   "text": "is",
-   "from": "is",
-   "accent": [
-    "is"
-   ],
-   "over": "s18.2"
-  },
-  {
-   "write": "y3",
-   "line": 20,
-   "text": "dry",
-   "from": "dry",
-   "accent": [
-    "dry"
-   ],
-   "over": "s18.3"
-  },
-  {
-   "erase": [
-    "li",
-    "ht"
-   ],
-   "at": "21:^"
-  },
-  {
-   "write": "yt",
-   "line": 21,
-   "text": "Your turn",
-   "slot": "key",
-   "from": "Your",
-   "size": "key"
-  },
-  {
-   "write": "wm",
-   "line": 21,
-   "text": "with me",
-   "slot": "under",
-   "from": "with",
-   "size": "key"
-  },
-  {
-   "erase": [
-    "s18",
-    "y0",
-    "y1",
-    "y2",
-    "y3"
-   ],
-   "at": "22:^"
-  },
-  {
-   "write": "s22",
-   "line": 22,
-   "text": "Your hat is dry, so please stay home till I get there.",
-   "slot": "ns04_say"
-  },
-  {
-   "write": "w1",
-   "line": 23,
-   "text": "with",
-   "from": "with",
-   "accent": [
-    "with"
-   ],
-   "over": "wm.0"
-  },
-  {
-   "write": "w2",
-   "line": 23,
-   "text": "me",
-   "from": "me",
-   "accent": [
-    "me"
-   ],
-   "over": "wm.1"
-  },
-  {
-   "erase": [
-    "s22"
-   ],
-   "at": "24:^"
-  },
-  {
-   "write": "s24",
-   "line": 24,
-   "text": "Your hat is dry, so please stay home till I get there.",
-   "slot": "ns04_say"
-  },
-  {
-   "erase": "all",
-   "at": "25:^"
-  },
-  {
-   "write": "gs",
-   "line": 25,
-   "text": "If you get stuck, say the sentence again.",
-   "slot": "top",
-   "from": "If",
-   "accent": [
-    "stuck"
-   ]
-  },
-  {
-   "write": "kr",
-   "line": 25,
-   "text": "keep repeating it",
-   "slot": "ns03_p2",
-   "from": "keep"
-  },
-  {
-   "write": "tmr",
-   "line": 25,
-   "text": "come back to it tomorrow",
-   "slot": "ns03_p3",
-   "from": "come",
-   "accent": [
-    "tomorrow"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "26:^"
-  },
-  {
-   "write": "t26",
-   "line": 26,
-   "text": "remember",
-   "slot": "ns03_t",
-   "from": "remember",
-   "size": "key"
-  },
-  {
-   "write": "r1",
-   "line": 26,
-   "text": "1. pick a short piece",
-   "slot": "ns03_p1",
-   "from": "Pick"
-  },
-  {
-   "write": "r2",
-   "line": 26,
-   "text": "2. repeat it",
-   "slot": "ns03_p2",
-   "from": "Repeat"
-  },
-  {
-   "write": "r3",
-   "line": 26,
-   "text": "3. come back to it",
-   "slot": "ns03_p3",
-   "from": "Come"
-  },
-  {
-   "erase": "all",
-   "at": "27:^"
-  },
-  {
-   "write": "sy",
-   "line": 27,
-   "text": "a story",
-   "slot": "key",
-   "from": "a",
-   "size": "key"
-  },
-  {
-   "draw": "h27",
-   "figure": "hat",
-   "at": "27:podcast",
-   "slot": "low",
-   "dur": 1.0
-  },
-  {
-   "erase": [
-    "sy"
-   ],
-   "at": "27:Marta"
-  },
-  {
-   "write": "ms",
-   "line": 27,
-   "text": "Marta has that sentence",
-   "slot": "top",
-   "from": "Marta"
-  },
-  {
-   "erase": [
-    "ms"
-   ],
-   "at": "28:^"
-  },
-  {
-   "write": "lg",
-   "line": 28,
-   "text": "a long video",
-   "slot": "top",
-   "from": "a",
-   "accent": [
-    "long",
-    "video"
-   ]
-  },
-  {
-   "erase": [
-    "lg"
-   ],
-   "at": "28:Listen"
-  },
-  {
-   "write": "hf",
-   "line": 28,
-   "text": "How far does Marta get?",
-   "slot": "top",
-   "from": "How",
-   "accent": [
-    "far"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "29:^"
-  },
-  {
-   "write": "pc",
-   "line": 29,
-   "text": "Podcast NS-04",
-   "slot": "next",
-   "from": "podcast"
-  },
-  {
-   "draw": "ar",
-   "figure": "arrow",
-   "at": "29:there",
-   "slot": "nextarrow",
-   "dur": 0.3
-  }
+  {"write": "a1", "line": 1, "text": "a long video", "slot": "t_head", "size": "line", "from": "a"},
+  {"draw": "ph1", "figure": "phone", "at": "1:play", "slot": "pic_l", "dur": 1.1},
+  {"draw": "lb1", "figure": "long_bar", "at": "1:video", "slot": "pic_r", "dur": 0.9},
+  {"write": "a2", "line": 1, "text": "only a few sentences", "slot": "row_5", "size": "line", "from": "only", "accent": ["few"]},
+  {"erase": "all", "at": "2:^"},
+  {"write": "b1", "line": 2, "text": "after every sentence", "slot": "t_head", "size": "line", "from": "after"},
+  {"draw": "lb2", "figure": "long_bar", "at": "2:stop", "slot": "pic_c", "dur": 0.8},
+  {"draw": "bc2", "figure": "bar_cuts", "at": "2:every", "slot": "pic_c", "dur": 1.0, "color": "yellow"},
+  {"write": "b2", "line": 2, "text": "a bit of a hassle", "slot": "row_5", "size": "line", "from": "a", "accent": ["hassle"]},
+  {"erase": "all", "at": "3:Take"},
+  {"write": "pc1", "line": 3, "text": "one short piece", "slot": "row_1", "size": "line", "from": "one", "accent": ["one", "short", "piece"]},
+  {"draw": "sp3", "figure": "ns05_speak", "at": "3:say", "slot": "pic_c", "dur": 1.1},
+  {"write": "pc2", "line": 3, "text": "many times", "slot": "row_5", "size": "line", "from": "many", "accent": ["many", "times"]},
+  {"erase": "all", "at": "4:^"},
+  {"write": "d1", "line": 4, "text": "You can still stop", "slot": "t_head", "size": "line", "from": "You"},
+  {"draw": "pq4", "figure": "phone_quiet", "at": "4:stop", "slot": "pic_c", "dur": 1.1},
+  {"write": "d2", "line": 4, "text": "when you need to.", "slot": "row_5", "size": "line", "from": "when"},
+  {"erase": "all", "at": "5:^"},
+  {"write": "n3", "line": 5, "text": "three steps", "slot": "wk_2", "size": "line", "from": "three"},
+  {"write": "s1", "line": 5, "text": "1. pick a short piece", "slot": "st_1", "size": "step", "from": "Pick"},
+  {"write": "s2", "line": 5, "text": "2. repeat it", "slot": "st_2", "size": "step", "from": "Repeat"},
+  {"write": "s3", "line": 5, "text": "3. come back to it", "slot": "st_3", "size": "step", "from": "Come"},
+  {"erase": ["n3"], "at": "6:^"},
+  {"underline": "s1.1-4", "id": "u1", "at": "6:Step"},
+  {"write": "e1", "line": 6, "text": "Start very small.", "slot": "wk_1", "size": "line", "from": "Start", "accent": ["small"]},
+  {"write": "e2", "line": 6, "text": "One sentence is fine.", "slot": "wk_2", "size": "line", "from": "One", "accent": ["One", "sentence"]},
+  {"erase": ["e1", "e2"], "at": "7:^"},
+  {"write": "f1", "line": 7, "text": "later: thirty seconds", "slot": "wk_1", "size": "line", "from": "Later", "accent": ["thirty", "seconds"]},
+  {"write": "f2", "line": 7, "text": "with written words,", "slot": "wk_2", "size": "line", "from": "with", "accent": ["written", "words"]},
+  {"write": "f3", "line": 7, "text": "so you can understand it", "slot": "wk_3", "size": "line", "from": "so"},
+  {"erase": ["f1", "f2", "f3", "u1"], "at": "8:^"},
+  {"underline": "s2.1-2", "id": "u2", "at": "8:Step"},
+  {"write": "g1", "line": 8, "text": "play your piece", "slot": "wk_1", "size": "line", "from": "Play"},
+  {"write": "g2", "line": 8, "text": "say it with the speaker,", "slot": "wk_2", "size": "line", "from": "say"},
+  {"write": "g3", "line": 8, "text": "at the same time", "slot": "wk_3", "size": "line", "from": "at", "accent": ["same", "time"]},
+  {"erase": ["g1"], "at": "8:The:3"},
+  {"write": "g4", "line": 8, "text": "speaker: the person you hear", "slot": "wk_1", "size": "line", "from": "The:3"},
+  {"erase": ["g2", "g3", "g4"], "at": "9:^"},
+  {"write": "h1", "line": 9, "text": "five times", "slot": "wk_1", "size": "key", "from": "five", "accent": ["five", "times"]},
+  {"write": "h2", "line": 9, "text": "a start, not a rule", "slot": "wk_2", "size": "line", "from": "a"},
+  {"write": "h3", "line": 9, "text": "still hard: do it more", "slot": "wk_3", "size": "line", "from": "still"},
+  {"erase": ["h1", "h2", "h3"], "at": "10:^"},
+  {"write": "i1", "line": 10, "text": "If you get stuck,", "slot": "wk_1", "size": "line", "from": "If", "accent": ["stuck"]},
+  {"write": "i2", "line": 10, "text": "say the sentence again.", "slot": "wk_2", "size": "line", "from": "say"},
+  {"write": "i3", "line": 10, "text": "stuck: you cannot go on", "slot": "wk_3", "size": "line", "from": "Get:2", "accent": ["stuck"]},
+  {"erase": ["i1", "i2", "i3", "u2"], "at": "11:^"},
+  {"underline": "s3.1-4", "id": "u3", "at": "11:Step"},
+  {"draw": "td", "figure": "three_days", "at": "11:next", "slot": "wk_pic", "dur": 1.6},
+  {"write": "j1", "line": 11, "text": "the next day: the same piece", "slot": "wk_3", "size": "line", "from": "The", "accent": ["next", "day"]},
+  {"erase": ["td", "j1"], "at": "12:^"},
+  {"write": "k2", "line": 12, "text": "one writer: at least ten times", "slot": "wk_1", "size": "line", "from": "One"},
+  {"write": "k3", "line": 12, "text": "the same words: three days", "slot": "wk_3", "size": "line", "from": "the"},
+  {"erase": ["k2", "k3"], "at": "13:Your"},
+  {"write": "m1", "line": 13, "text": "your first plan:", "slot": "wk_1", "size": "line", "from": "Your"},
+  {"write": "m2", "line": 13, "text": "much smaller", "slot": "wk_2", "size": "line", "from": "much", "accent": ["much", "smaller"]},
+  {"erase": ["m1", "m2", "u3"], "at": "14:^"},
+  {"draw": "hat", "figure": "hat", "at": "14:your", "slot": "wk_l", "dur": 1.2},
+  {"write": "n1", "line": 14, "text": "wet, but now dry", "slot": "wk_3", "size": "line", "from": "wet"},
+  {"draw": "call", "figure": "phone", "at": "14:home", "slot": "wk_r", "dur": 1.1},
+  {"erase": ["hat", "n1", "call"], "at": "15:^"},
+  {"underline": "s1.1-4", "id": "u4", "at": "15:Step"},
+  {"write": "o1", "line": 15, "text": "one sentence", "slot": "wk_1", "size": "line", "from": "one:2"},
+  {"write": "o2", "line": 15, "text": "Listen.", "slot": "wk_2", "size": "line", "from": "Listen"},
+  {"erase": ["o1", "o2"], "at": "16:^"},
+  {"write": "p1", "line": 16, "text": "Your hat is dry,", "slot": "wk_1", "size": "line", "from": "Your"},
+  {"write": "p2", "line": 16, "text": "so please stay home till I get there.", "slot": "wk_2", "size": "line", "from": "so"},
+  {"write": "p3", "line": 17, "text": "two parts", "slot": "wk_3", "size": "line", "from": "two"},
+  {"underline": "p1.0-3", "id": "up1", "at": "17:Your"},
+  {"underline": "p2.0-7", "id": "up2", "at": "17:so"},
+  {"erase": ["p3", "up1", "up2"], "at": "18:^"},
+  {"write": "q1", "line": 18, "text": "till I get there: until I arrive", "slot": "wk_3", "size": "line", "from": "Till", "accent": ["until", "arrive"]},
+  {"erase": ["q1", "u4"], "at": "19:^"},
+  {"underline": "s2.1-2", "id": "u5", "at": "19:Step"},
+  {"write": "r1", "line": 19, "text": "say it with the speaker", "slot": "wk_3", "size": "line", "from": "say", "accent": ["with", "the", "speaker"]},
+  {"underline": "p1.0-3", "id": "up3", "at": "20:Your"},
+  {"underline": "p2.0-7", "id": "up4", "at": "20:so"},
+  {"erase": ["p1", "p2", "r1", "up3", "up4", "u5"], "at": "21:^"},
+  {"underline": "s1.1-4", "id": "u6", "at": "21:step"},
+  {"write": "t1", "line": 21, "text": "Your turn.", "slot": "wk_1", "size": "line", "from": "Your", "accent": ["Your", "turn"]},
+  {"write": "t2", "line": 21, "text": "Only listen.", "slot": "wk_2", "size": "line", "from": "Only", "accent": ["listen"]},
+  {"write": "t3", "line": 21, "text": "Do not speak yet.", "slot": "wk_3", "size": "line", "from": "Do"},
+  {"erase": ["t1", "t2", "t3"], "at": "22:^"},
+  {"write": "v1", "line": 22, "text": "I'm running late,", "slot": "wk_1", "size": "line", "from": "I'm"},
+  {"write": "v2", "line": 22, "text": "so please start without me.", "slot": "wk_2", "size": "line", "from": "so"},
+  {"write": "v3", "line": 23, "text": "running late: not on time", "slot": "wk_3", "size": "line", "from": "Running", "accent": ["running", "late"]},
+  {"erase": ["v3", "u6"], "at": "24:^"},
+  {"underline": "s2.1-2", "id": "u7", "at": "24:step"},
+  {"write": "w1", "line": 24, "text": "say it with me", "slot": "wk_3", "size": "line", "from": "Say", "accent": ["with", "me"]},
+  {"erase": ["w1"], "at": "25:^"},
+  {"write": "c0", "line": 25, "text": "Three, two, one.", "slot": "wk_3", "size": "line", "from": "Three"},
+  {"underline": "v1.0-2", "id": "l0", "at": "25:I'm"},
+  {"underline": "v2.0-4", "id": "mm0", "at": "25:so"},
+  {"erase": ["c0", "l0", "mm0"], "at": "26:^"},
+  {"write": "ag1", "line": 26, "text": "Again.", "slot": "wk_3", "size": "line", "from": "Again"},
+  {"erase": ["ag1"], "at": "27:^"},
+  {"write": "c1", "line": 27, "text": "Three, two, one.", "slot": "wk_3", "size": "line", "from": "Three"},
+  {"underline": "v1.0-2", "id": "l1", "at": "27:I'm"},
+  {"underline": "v2.0-4", "id": "mm1", "at": "27:so"},
+  {"erase": ["c1", "l1", "mm1"], "at": "28:^"},
+  {"write": "ag2", "line": 28, "text": "One more time.", "slot": "wk_3", "size": "line", "from": "One"},
+  {"erase": ["ag2"], "at": "29:^"},
+  {"write": "c2", "line": 29, "text": "Three, two, one.", "slot": "wk_3", "size": "line", "from": "Three"},
+  {"underline": "v1.0-2", "id": "l2", "at": "29:I'm"},
+  {"underline": "v2.0-4", "id": "mm2", "at": "29:so"},
+  {"erase": ["c2", "l2", "mm2", "u7"], "at": "30:^"},
+  {"write": "y1", "line": 30, "text": "only the first part", "slot": "wk_3", "size": "line", "from": "only", "accent": ["first", "part"]},
+  {"underline": "v1.0-2", "id": "y2", "at": "30:first"},
+  {"underline": "v2.0-4", "id": "y3", "at": "30:Then"},
+  {"erase": ["v1", "v2", "y1", "y2", "y3"], "at": "31:^"},
+  {"underline": "s3.1-4", "id": "u8", "at": "31:Step"},
+  {"draw": "hat2", "figure": "hat", "at": "31:Remember", "slot": "wk_pic", "dur": 1.3, "color": "yellow"},
+  {"write": "z1", "line": 31, "text": "Say it with me.", "slot": "wk_3", "size": "line", "from": "Say"},
+  {"erase": ["hat2", "z1"], "at": "32:^"},
+  {"write": "z2", "line": 32, "text": "Three, two, one.", "slot": "wk_3", "size": "line", "from": "Three"},
+  {"write": "z3", "line": 32, "text": "Your hat is dry,", "slot": "wk_1", "size": "line", "from": "Your"},
+  {"write": "z4", "line": 32, "text": "so please stay home till I get there.", "slot": "wk_2", "size": "line", "from": "so"},
+  {"erase": "all", "at": "33:^"},
+  {"write": "th", "line": 33, "text": "Tomorrow: one sentence", "slot": "t_head", "size": "line", "from": "tomorrow", "accent": ["one", "sentence"]},
+  {"write": "a33", "line": 33, "text": "audio and written words", "slot": "do_1", "size": "cell", "from": "audio"},
+  {"write": "b33", "line": 33, "text": "only a few seconds long", "slot": "do_2", "size": "cell", "from": "only"},
+  {"write": "a34", "line": 34, "text": "from our podcast", "slot": "do_4", "size": "cell", "from": "from"},
+  {"write": "b34", "line": 34, "text": "look away the first time", "slot": "do_5", "size": "cell", "from": "Look"},
+  {"erase": ["a33", "b33", "a34", "b34"], "at": "35:^"},
+  {"write": "x1", "line": 35, "text": "1. look at the words", "slot": "do_1", "size": "cell", "from": "Look"},
+  {"write": "x2", "line": 35, "text": "2. say it: five times a day", "slot": "do_2", "size": "cell", "from": "say"},
+  {"write": "x3", "line": 36, "text": "3. do this for three days", "slot": "do_3", "size": "cell", "from": "Do"},
+  {"write": "x4", "line": 37, "text": "4. day three: do not look", "slot": "do_4", "size": "cell", "from": "On"},
+  {"write": "x5", "line": 37, "text": "finish together, no stops?", "slot": "do_5", "size": "cell", "from": "finish"},
+  {"write": "x6", "line": 38, "text": "not yet: one more day", "slot": "do_6", "size": "cell", "from": "Not", "accent": ["one", "more", "day"]},
+  {"erase": "all", "at": "39:Pick"},
+  {"write": "r1b", "line": 39, "text": "1. pick a short piece", "slot": "row_1", "size": "cell", "from": "Pick"},
+  {"write": "r2b", "line": 39, "text": "2. repeat it", "slot": "row_2", "size": "cell", "from": "Repeat"},
+  {"write": "r3b", "line": 39, "text": "3. come back to it", "slot": "row_3", "size": "cell", "from": "Come"},
+  {"write": "r4b", "line": 39, "text": "Say one short piece many times,", "slot": "row_4", "size": "line", "from": "Say", "accent": ["one", "short", "piece", "many", "times"]},
+  {"write": "r5b", "line": 39, "text": "on more than one day.", "slot": "row_5", "size": "line", "from": "on"},
+  {"erase": "all", "at": "40:In"},
+  {"write": "ma", "line": 40, "text": "Marta", "slot": "t_head", "size": "line", "from": "Marta"},
+  {"draw": "h40", "figure": "hat", "at": "40:dad's", "slot": "pic_l", "dur": 1.2},
+  {"draw": "p40", "figure": "phone", "at": "40:call", "slot": "pic_r", "dur": 1.1},
+  {"write": "qq", "line": 41, "text": "Which word does she stop at?", "slot": "row_5", "size": "line", "from": "Which"},
+  {"erase": "all", "at": "42:^"},
+  {"card": "podcast", "at": "42:podcast"}
  ]
 }

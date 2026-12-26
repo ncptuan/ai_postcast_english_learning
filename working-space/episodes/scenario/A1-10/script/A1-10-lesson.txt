@@ -1,31 +1,53 @@
-Narron: [clear] Going to London. Going to visit London. They look almost the same, but they are built in two ways.
-Narron: [warmly] Hi, I'm Narron. In this short lesson, you will learn how to talk about your plans.
-Narron: [steady] Here is the big idea. For a plan, use am, is, or are, then going to, then the simple verb.
-Narron: [steady] A plan here means something you decided before you speak.
-Narron: [steady] Look at this sentence. We are going to make a pizza this evening.
-Narron: [steady] We, then are, then going to, then make. So this is our plan for this evening.
-Narron: [steady] With they, we use are too. They're is short for they are. They're going to visit London tomorrow.
-Narron: [steady] Here is one with we again. This weekend we're going to see some friends. The weekend is Saturday and Sunday.
-Narron: [steady] So the word before going to changes with the person. I am. You are. He is. She is. We are. They are.
-Narron: [clear] Now be careful. After going to, look at the next word. Is it an action, or a place?
-Narron: [steady] Visit is an action. So this is our form. Going to visit London.
-Narron: [steady] London is a place. In going to London, there is no action after to. It is go, and then a place.
-Narron: [steady] So if you want to say what you plan to do there, add the action. Visit, make, see, study.
-Narron: [clear] The action stays in its simple form. Going to make. Going to see. Going to study.
-Narron: [steady] To say no, put not after am, is, or are. I'm not going to read that book.
-Narron: [steady] For a question, put am, is, or are first. You are going to study. Are you going to study this weekend?
-Narron: [steady] To ask about her, start with is. Is she going to have pizza for dinner?
-Narron: [warmly] Now it's your turn. I'll ask three questions. Say your answer out loud.
-Narron: [steady] Number one. We, blank, going to make a pizza. Am, is, or are?
+Narron: [clear] Your friend asks about tonight. You want to cook dinner at home. How do you tell your friend that plan in English?
+Narron: [warmly] I'm going to cook dinner. This is called be going to. I'm Narron, and today we'll learn it part by part.
+Narron: [steady] Here is the big idea. We use be going to for a plan. You think first, and you say it after.
+Narron: [clear] First, what does it look like? We are going to make a pizza this evening.
+Narron: [steady] We say am, is, or are. Then we say going to, and then the verb. Here, the verb is make.
+Narron: [steady] With the word I, use am, like this. I am going to study tonight.
+Narron: [steady] Say are with you, we, and they. You are going to study. They are going to watch a film.
+Narron: [steady] With he, she, and it, we use the word is. My sister is going to cook. She is going to make soup.
+Narron: [steady] A name works the same way. My brother Ben is going to buy a car. He is going to buy it next year.
+Narron: [steady] Use the word it for a thing, like a shop. Look at the sign on the door. It's going to close early.
+Narron: [steady] When we talk, we make it short. I am becomes I'm. He is becomes he's. She is becomes she's. It is becomes it's.
+Narron: [steady] We are becomes we're. You are becomes you're. They are becomes they're. They're going to visit London tomorrow.
+Narron: [clear] To say no, put the word not after am, is, or are. I'm not going to watch TV. I'm going to read.
+Narron: [steady] We can make is not short, too. We say isn't. He isn't going to work tomorrow.
+Narron: [steady] And for are not, we say aren't. We aren't going to drive. We're going to walk.
+Narron: [clear] To ask, put am, is, or are first. You are going to study. Are you going to study this weekend?
+Narron: [steady] The short answer uses am, is, or are again. Yes, I am. Or, no, I'm not.
+Narron: [steady] Is she going to cook? Yes, she is. Or, no, she isn't.
+Narron: [steady] Now look at them together. She's going to cook. She isn't going to cook. Is she going to cook? Yes, she is.
+Narron: [steady] Do you want to ask about the plan itself? Start with the word what. What are you going to do tonight? I'm going to watch a film.
+Narron: [steady] It works for other people too. What is she going to do? She's going to call her mother.
+Narron: [clear] Next, how do we make it? The verb after going to does not change. Going to make. Going to see. Going to study.
+Narron: [steady] She is going to visit her friend. No S on visit, and no I N G.
+Narron: [steady] The verb go can come here too. I'm going to go home. The verb be can come here too. He's going to be a teacher.
+Narron: [clear] Now, when do we use it? For a plan. You decided it before you speak.
+Narron: [steady] Mia put her swim things in her bag this morning. Now Mia says, I'm going to swim after work.
+Narron: [clear] Which words go with it? Words about a later time. Tonight. Tomorrow. This weekend. Next week.
+Narron: [steady] We often put these words at the end. I'm going to call the doctor tomorrow.
+Narron: [steady] They can also come first. This weekend we're going to see some friends. The weekend is Saturday and Sunday.
+Narron: [clear] Now, when is it different? Sometimes a place comes after going to. I'm going to London. That sentence is right.
+Narron: [steady] There, the word going comes from the verb go, and London is a place. To say your plan there, add a verb. We're going to visit London.
+Narron: [clear] Last, two mistakes. One. Don't say, I going to study. Say, I'm going to study. You need am, is, or are here.
+Narron: [steady] Two. Don't say, she's going to cooks. Say, she's going to cook. The verb stays the same.
+Narron: [warmly] Now it's your turn. Say your answer out loud.
+Narron: [steady] Number one. My parents, blank, going to buy a new table. Am, is, or are?
 [pause 3]
-Narron: [steady] Are. We are going to make a pizza.
-Narron: [steady] Number two. They're going to, blank, London tomorrow. Visit, or visits?
+Narron: [steady] Are. My parents means they. My parents are going to buy a new table.
+Narron: [steady] Number two. Your friend asks, are you going to work tomorrow? Tomorrow is your free day. What do you say?
 [pause 3]
-Narron: [steady] Visit. After going to, the action stays simple.
-Narron: [steady] Number three. Make a question. You are going to study.
+Narron: [steady] No, I'm not. Then you can say the whole plan. I'm not going to work tomorrow.
+Narron: [steady] Number three. Put it in order. Going to, Tom, is, swim.
 [pause 3]
-Narron: [steady] Are you going to study? Are goes first.
-Narron: [steady] So, am, is, or are, then going to, then the action. To say no, put not after am, is, or are. To ask, start with am, is, or are.
-Narron: [warmly] Now hear these words in real life. In our podcast, Hugo is waiting on his front step for his wife.
-Narron: [steady] His brother Teo sends him a message. Teo is going to give his friends something at five. What is it? Listen for I'm going to give them.
+Narron: [steady] Tom comes first. Then comes the word is. Tom is going to swim.
+Narron: [steady] Number four. Ask your friend about next week. Start with the word what.
+[pause 3]
+Narron: [steady] The word are comes before you. What are you going to do next week?
+Narron: [steady] Number five. Now you. Say one plan for this weekend. Start with, I'm going to.
+[pause 3]
+Narron: [warmly] Here is mine. This weekend I'm going to clean my room.
+Narron: [steady] So remember. Say am, is, or are, then going to, then the verb. The word not says no. To ask, put am, is, or are first. I'm going to cook dinner.
+Narron: [warmly] In our podcast, a man called Hugo is waiting at his front door for his wife. His brother, Teo, sends him a message.
+Narron: [steady] Teo is going to give his friends something at five. What is it? Listen for, I'm going to give them.
 Narron: [warmly] The podcast is next. See you there.

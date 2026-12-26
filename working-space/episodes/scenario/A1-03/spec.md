@@ -33,7 +33,7 @@ Không dạy trong ba từ này:
 
 ## Câu tập này dùng
 
-Chỉ những câu dưới đây, và bảng ngôi ở mục sau. Câu nào mang tên riêng hoặc từ ngoài ba từ thì từ đó không thành từ mới.
+Danh sách này là giới hạn của podcast. Lesson video dùng thêm câu ở mục «Câu cho lesson». Chỉ những câu dưới đây, và bảng ngôi ở mục sau. Câu nào mang tên riêng hoặc từ ngoài ba từ thì từ đó không thành từ mới.
 
 Khẳng định, việc đang xảy ra. Mỗi câu dưới đây một nhà in, nên từng câu còn mở:
 
@@ -58,7 +58,7 @@ Phủ định đã in trên trang. Hai câu đầu mỗi câu một nguồn, cò
 
 Trang teens in «You're not really studying at all, are you?» và, trong phần giải thích, «You aren't really studying…» với dấu lửng [4]. Câu hỏi đuôi không thuộc tập này. Trang không in câu trần «You're not really studying at all.» hay «You aren't really studying.» Tập không khóa hai câu đã cắt đuôi hoặc cắt bằng dấu lửng. really, at all và that không phải từ mới. doing trong I'm not doing that là ví dụ phủ định của trang beginner [3], không phải từ mới thứ tư.
 
-Câu hỏi đã in. Trang không in câu trả lời ngắn, nên tập không thêm câu trả lời ngắn. Mỗi câu hỏi một nhà in, nên từng câu còn mở:
+Câu hỏi đã in. Ba trang thì này đã mở ngày 2026-11-19 không in câu trả lời ngắn, nên podcast không thêm câu trả lời ngắn; lesson dạy ở mục D5. Mỗi câu hỏi một nhà in, nên từng câu còn mở:
 
 - What are you doing? Transcript và phần giải thích của teens [4].
 - What am I doing here? British Council, bậc beginner [3].
@@ -68,7 +68,59 @@ Câu hỏi đã in. Trang không in câu trả lời ngắn, nên tập không t
 
 What are you doing? có hai lời đáp trong transcript, hai cảnh khác nhau: «I'm studying for tomorrow's exam.» và «I'm studying, Mum.» [4]. Transcript không in câu trần «I'm studying.» What am I doing here?, Are you working hard for the exam?, và Why are we waiting? chưa có câu trả lời trên các trang đã mở. wait không phải từ của tập. Không điền câu trả lời bằng trí nhớ.
 
-Việc còn mở: câu trả lời ngắn của hiện tại tiếp diễn. Trang Cambridge và hai trang British Council đã mở không in Yes, I am hay No, I'm not cho thì này [3] [4] [5]. Không lấy câu đó từ trang to be của tập khác, và không điền từ trí nhớ.
+Câu trả lời ngắn: Young Learners Handbook ghi chung cho mọi dạng động từ trong danh sách của sách, «Positive, negative, question, imperative and short-answer forms, including contractions» [20]. Không trang nào đã mở in Yes, I am hay No, I'm not cho đúng thì này [3] [4] [5] [17] [18] [19]. Lesson dạy bốn câu ở mục D5, đánh dấu `ghép`; chỗ thiếu trang in ghi ở `auto/gaps.md`.
+
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | Công thức am, is, are cộng -ing: I dùng am; he, she, it dùng is; you, we, they dùng are [3] [5] | `I am cooking.` `He is cooking.` `They are cooking.` | |
+| D2 | dạng | Dạng rút gọn của mọi ngôi: I'm, you're, he's, she's, it's, we're, they're [5] [20] | `I am, I'm.` `She is, she's.` `They are, they're.` | |
+| D3 | dạng | Phủ định: not sau am, is, are; I'm not, isn't, aren't [3] [5] | `I'm not sleeping.` `She isn't working.` `You aren't listening.` | có |
+| D4 | dạng | Câu hỏi yes/no: đưa am, is, are lên trước [3] [5] | `Are you listening?` `Is she sleeping?` | có |
+| D5 | dạng | Trả lời ngắn lặp lại am, is, isn't; sau yes không rút gọn [20], câu `ghép` | `Yes, I am.` `No, I'm not.` `Yes, she is.` `No, he isn't.` | |
+| D6 | dạng | Câu hỏi What: what đứng đầu, rồi are hoặc is [4] [17] | `What are you doing?` | |
+| C1 | cách tạo | Phần lớn động từ chỉ thêm -ing; study giữ y [4] [5] [9] | `sleep, sleeping` `study, studying` | |
+| C2 | cách tạo | Chính tả: thường bỏ e; một số động từ ngắn gấp đôi phụ âm cuối [4] [5] | `make, making` `sit, sitting` `run, running` | |
+| U1 | dùng khi | Việc đang xảy ra lúc nói [3] [7] | `The children are sleeping.` | có |
+| U2 | dùng khi | Việc tạm thời trong một quãng dài hơn, không mãi mãi [2] [4] | `My brother is living with me this month.` | |
+| S1 | dấu hiệu | now, right now đứng cuối câu; Look!, Listen! đứng đầu [2] [8] [17] | `now` `right now` `Look!` | |
+| N1 | không dùng khi | Thói quen, every day: dùng hiện tại đơn, dạy ở A1-02 [16] [17] | `I cook every day.` | |
+| N2 | không dùng khi | like, know, want thường không thêm -ing [3] [4] [6] | `I want tea.` `Don't say, I'm wanting tea.` | |
+| L1 | lỗi hay gặp | Bỏ am, is, are [3] [5] | `He is eating now.` | |
+| L2 | lỗi hay gặp | Bỏ -ing: I'm study, Are you listen? [3] [5] | `Don't say, I'm study.` `I'm studying.` | |
+| L3 | lỗi hay gặp | Dùng do để hỏi thì này [3] [16] | `Don't say, do you listening?` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ bậc A1 vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | I am cooking. / He is cooking. / They are cooking. / She is cooking. / She isn't cooking. / Is she cooking? | nhà | ghép, mẫu bảng [5] |
+| 2 | We are eating. / We're eating right now. / He is eating now. | ăn uống | ghép, mẫu She's eating an apple now [17] |
+| 3 | I am, I'm. / She is, she's. / They are, they're. | ngôi | ghép, bảng [5] |
+| 4 | I'm not sleeping. I'm working. | sức khoẻ, công việc | ghép, mẫu I'm not going to school [17] |
+| 5 | She isn't working. / He isn't cooking. | công việc, nhà | ghép, mẫu She isn't studying maths [17] |
+| 6 | You aren't listening. | bạn bè | in ở [3] |
+| 7 | Are you listening? | bạn bè | in ở [3] |
+| 8 | Is she sleeping? / Is he sleeping? | nhà | ghép, mẫu Is + chủ ngữ + -ing [5] |
+| 9 | Are you cooking? Yes, I am. No, I'm not. / Yes, she is. / No, he isn't. | nhà | ghép, mẫu short-answer forms [20] |
+| 10 | What are you doing? | bạn bè | in ở [4] |
+| 11 | What is he doing? He's watching TV. / He's watching TV now. | nhà | ghép, mẫu What is he doing right now? [17] |
+| 12 | I'm making dinner. | nhà | ghép, mẫu My dad makes dinner [17], bảng [5] |
+| 13 | I'm studying Italian right now. / I'm studying. | học | in ở [9] và [4] |
+| 14 | The children are sleeping. | nhà | in ở [3] |
+| 15 | It's raining. | thời tiết | in ở [7] |
+| 16 | My brother is living with me this month. | gia đình | ghép, mẫu I'm learning to drive [4] |
+| 17 | Look! The bus is coming. / Listen! Someone is singing. | đi lại, hàng xóm | ghép, mẫu Look, she's winning! [8] |
+| 18 | I cook every day. / But right now, I'm eating. | nhà | ghép, mẫu I play basketball every Sunday. I'm playing hockey now. [17] |
+| 19 | I want tea. | mua sắm, quán | ghép, want trong danh sách [3] |
+| 20 | My parents are watching TV. / She is swimming. / My dad drinks coffee every morning. / I'm listening to you. / I'm talking to you. | gia đình, thể thao | ghép, mẫu [5] [14] [17] |
+
+Ba lỗi ở mục L1 đến L3 là chỗ trộn quy tắc, không trang nào in; lesson gọi chúng là sai ngay khi nói.
 
 ## Bảng hiện tại tiếp diễn
 
@@ -132,16 +184,15 @@ Quy tắc khác, cho động từ không thuộc ba từ. Ví dụ là ví dụ 
 
 | Mục | Nguồn xác nhận | Lý do để ngoài |
 | --- | --- | --- |
-| Hiện tại đơn: thói quen và sự thật chung | Inventory, mục A1 [2]. British Council: I eat a lot of fruit and vegetables. My brother studies at university. They work at home. Where do you work? [16] | Trục của tập A1-02. Tập này chỉ đối chiếu |
+| Hiện tại đơn: thói quen và sự thật chung | Inventory, mục A1 [2]. British Council: I eat a lot of fruit and vegetables. My brother studies at university. They work at home. Where do you work? [16] | Trục của tập A1-02. Lesson của tập này chỉ nói khi nào dùng nó, một cặp câu (mục N1) |
 | to be khi be là động từ chính | Tập A1-01 | Trong tập này be chỉ là trợ động từ của thì |
 | can/can't, trong đó I can't swim | Inventory, mục A1 [2] | Trục của tập A1-07. swim chờ lát đó |
 | like / hate / love + -ing | Inventory: I love swimming. I don't like waiting for buses. I hate being late [2] | Trục của tập A1-11. Mẫu đó là like cộng -ing, không có be. Không phải hiện tại tiếp diễn |
 | going to | Inventory: We are going to make a pizza this evening [2] | Trục của tập A1-10. going to cộng động từ không phải hiện tại tiếp diễn của go |
 | Hiện tại tiếp diễn cho sắp xếp tương lai | Inventory tách thành mục A2: Nareene's playing basketball tonight. I'm seeing him at 11.00 this morning [2] | Cambridge và British Council in cách này trên cùng trang với việc lúc đang nói: We're moving to Cambridge in July. Mary is going to a new school next term. What are you doing next week? At eight I'm meeting Lucas [3] [4] [5]. Tập này theo chỗ Inventory tách mục, và không dạy các câu đó. «I'm working late this evening» nằm trong more examples của nghĩa A1 trên trang work, không có nhãn tương lai [12]. Tập để ngoài vì mốc this evening trùng cách Inventory tách sang A2 |
 | Exponent hiện tại tiếp diễn bậc A2 | I am staying with Hilary at the moment. What is he wearing? [2] | stay, wear, và cụm at the moment không vào tập. Cambridge dùng at the moment trong ví dụ tình huống tạm [5]. Tập không khóa cụm đó |
-| Tình huống tạm, sự thay đổi, always, kể chuyện | British Council gắn temporary, change, và always ở bậc intermediate. Kể chuyện và tóm tắt sách ở bậc advanced [3]. Cambridge mô tả các việc đó trên cùng trang, không gắn bậc [5] | Không mở rộng quá ba câu A1 của Inventory và việc lúc đang nói. She's living with her parents là cặp đối chiếu của Cambridge [6], không phải câu dạy của tập |
+| Tình huống tạm, sự thay đổi, always, kể chuyện | British Council gắn temporary, change, và always ở bậc intermediate. Kể chuyện và tóm tắt sách ở bậc advanced [3]. Cambridge mô tả các việc đó trên cùng trang, không gắn bậc [5] | Tình huống tạm được lesson nói ở mức A1 (mục U2), theo ba câu Inventory và trang teens [4]. Sự thay đổi, always, kể chuyện để ngoài vì trên bậc A1 [3]. She's living with her parents là cặp đối chiếu của Cambridge [6], không phải câu dạy của tập |
 | Động từ trạng thái dùng tiếp diễn | British Council liệt kê be trong nhóm không dùng tiếp diễn [3] [4]. Cambridge in «I think she’s being really really rude.» cho cách cư xử lúc này [6] | Hai trang không cùng một câu. Trang Cambridge không in «She's being really rude.» Tập không dạy being |
-| Câu trả lời ngắn | Không có trên ba trang thì này đã mở [3] [4] [5] | Việc còn mở, ghi ở mục câu |
 
 ## Chỗ dạy sai nếu trộn dạng
 
@@ -206,3 +257,11 @@ have cho sở hữu nằm trong danh sách không dùng tiếp diễn của Brit
 [15] Cambridge University Press. Cambridge Dictionary, mục eat. Động từ nghĩa ăn gắn A1. Đọc 2026-11-19. https://dictionary.cambridge.org/dictionary/english/eat
 
 [16] British Council LearnEnglish. «Present simple». Mục A1–A2. Trang không ghi ngày xuất bản. Đọc 2026-11-19. https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple
+
+[17] British Council LearnEnglish Kids. «Present simple and present continuous». Đọc 2026-12-26. https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/present-simple-present-continuous
+
+[18] British Council LearnEnglish. «Questions and negatives», English Grammar Reference. Không in câu trả lời ngắn. Đọc 2026-12-26. https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives
+
+[19] EF. «Present continuous». Không in câu trả lời ngắn. Đọc 2026-12-26. https://www.ef.com/wwen/english-resources/english-grammar/present-continuous/
+
+[20] Cambridge. *Young Learners Handbook*, 2024, danh sách Pre A1 Starters tr. 29–30. Không mở lại lần này; lời trích lấy từ `working-space/docs/lesson-review-2026-12-26-nguon.md`.

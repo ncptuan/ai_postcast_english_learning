@@ -4,7 +4,7 @@
 
 ## Ý chính
 
-Nói cùng lúc với audio, theo gợi ý của một người trong thread LingQ: đúng lúc audio đang nói, bắt chước tone và accent. Bắt đầu bằng đoạn ngắn.
+Nói cùng lúc với audio: lấy clip ngắn, nghe một lần (cách của Narron), rồi nói đúng lúc audio nói và bắt chước giọng. Cách nói cùng lúc là gợi ý của một người trong thread LingQ.
 
 ## Câu chung
 
@@ -18,14 +18,14 @@ Lấy nguyên văn từ podcast (ba câu khép). Cả ba có trong cả hai kị
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | Ba bước trên bảng. Speak at the very same time. Almost like singing along. Even 5–10 minutes of focused practice can be quite effective. Một người thấy quá căng. Hai lượt nói theo cùng Narron |
-| Chỉ podcast có | Chuyện Priya, Meera, con voi đất, bản ghi dài trong bếp, câu cảm ơn cho Diya, cuộc gọi của Lila |
+| Chỉ lesson dạy | Ba bước trên bảng, nghe một lần trước, nghĩa của clip, rhythm, pronunciation, intonation. Chỉ ra giọng lên xuống trong câu «Thank you for coming. It's so nice to see you!». Ba lượt nói cùng Narron. Việc ngày mai, cách biết là được, làm gì khi vẫn trễ hoặc thấy căng. 5–10 phút là thời gian tập, không phải độ dài clip |
+| Chỉ podcast có | Chuyện Priya, Meera, con voi đất, câu cảm ơn cho Diya, cuộc gọi của Lila |
 
 ## Việc giao nghe
 
-Trước khi đi làm, Arun dừng ở cửa và nói một câu. Arun nói giờ đã biết điều gì?
+Priya tập với một bản ghi dài trong bếp. Priya nói gì về giọng của chính mình khi phát lại?
 
-**Đáp án, không đưa vào lesson:** `He stopped at the door and said, now I know "which voice is yours".`
+**Đáp án, không đưa vào lesson:** `Mine was always "a little behind, or a little ahead".`
 
 ## Tiêu đề
 

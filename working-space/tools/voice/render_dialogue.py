@@ -19,6 +19,7 @@ Usage:
 Local and free (open the Voicebox app first; voices are in voicebox_voices.json):
     python3 render_dialogue.py episodes/episode.example.txt --engine voicebox
 The same models without the app, on the CPU (Linux runner): --engine local
+More silence before some lines (voicebox, local): --gaps '{"4": 0.76}'. Lines already read are not read again.
 """
 
 from __future__ import annotations
@@ -215,7 +216,7 @@ def render_voicebox(args: argparse.Namespace) -> None:
     if args.engine == "local":
         from local_engine import LocalBackend
         backend = LocalBackend()
-    voicebox_engine.render(turns, voices, out, args.tempo, backend)
+    voicebox_engine.render(turns, voices, out, args.tempo, backend, {int(n): float(s) for n, s in json.loads(args.gaps).items()})
     print(out)
 
 
@@ -228,11 +229,14 @@ def main() -> None:
     parser.add_argument("--engine", choices=["elevenlabs", "voicebox", "local"], default="elevenlabs")
     parser.add_argument("--tempo", type=float, default=None, help="voicebox, local: speech speed for this run, e.g. 0.85 (slower)")
     parser.add_argument("--force", action="store_true", help="voicebox, local: overwrite an existing mp3")
+    parser.add_argument("--gaps", default="{}", help='voicebox, local: JSON, {"spoken line": more seconds of silence before it}')
     args = parser.parse_args()
 
     if args.engine != "elevenlabs":
         render_voicebox(args)
         return
+    if args.gaps != "{}":
+        raise SystemExit("--gaps works with --engine voicebox or local only.")
 
     load_env(HERE / ".env")
     api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()

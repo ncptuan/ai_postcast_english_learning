@@ -1,650 +1,230 @@
-{
- "id": "A1-05",
- "ops": [
-  {
-   "write": "h1",
-   "line": 1,
-   "text": "in",
-   "slot": "hook1",
-   "size": "key",
-   "accent": [
-    "in"
-   ]
-  },
-  {
-   "write": "h2",
-   "line": 1,
-   "text": "on",
-   "slot": "hook2",
-   "size": "key",
-   "accent": [
-    "on"
-   ],
-   "from": "on"
-  },
-  {
-   "write": "h3",
-   "line": 1,
-   "text": "at",
-   "slot": "hook3",
-   "size": "key",
-   "accent": [
-    "at"
-   ],
-   "from": "at"
-  },
-  {
-   "erase": "all",
-   "at": "3:^"
-  },
-  {
-   "write": "b1",
-   "line": 3,
-   "text": "in",
-   "slot": "key1",
-   "size": "key",
-   "accent": [
-    "in"
-   ],
-   "from": "in"
-  },
-  {
-   "draw": "b1f",
-   "figure": "box",
-   "at": "3:inside",
-   "slot": "fig1",
-   "dur": 1.1
-  },
-  {
-   "write": "b2",
-   "line": 3,
-   "text": "on",
-   "slot": "key2",
-   "size": "key",
-   "accent": [
-    "on"
-   ],
-   "from": "on"
-  },
-  {
-   "draw": "b2f",
-   "figure": "table",
-   "at": "3:surface",
-   "slot": "fig2",
-   "dur": 1.0
-  },
-  {
-   "write": "b3",
-   "line": 3,
-   "text": "at",
-   "slot": "key3",
-   "size": "key",
-   "accent": [
-    "at"
-   ],
-   "from": "at"
-  },
-  {
-   "draw": "b3f",
-   "figure": "pin",
-   "at": "3:point",
-   "slot": "fig3",
-   "dur": 1.1
-  },
-  {
-   "erase": "all",
-   "at": "4:^"
-  },
-  {
-   "write": "ik",
-   "line": 4,
-   "text": "in",
-   "slot": "key",
-   "size": "key",
-   "accent": [
-    "in"
-   ],
-   "from": "in"
-  },
-  {
-   "write": "s4",
-   "line": 4,
-   "text": "I am in the kitchen.",
-   "slot": "text",
-   "accent": [
-    "in"
-   ],
-   "from": "I"
-  },
-  {
-   "draw": "f5",
-   "figure": "box",
-   "at": "5:kitchen",
-   "slot": "fig",
-   "dur": 1.2
-  },
-  {
-   "draw": "f5p",
-   "figure": "inbox",
-   "at": "5:inside",
-   "slot": "fig",
-   "dur": 0.9
-  },
-  {
-   "erase": [
-    "s4",
-    "f5",
-    "f5p"
-   ],
-   "at": "6:^"
-  },
-  {
-   "draw": "f6",
-   "figure": "city",
-   "at": "6:city",
-   "slot": "fig",
-   "dur": 2.2
-  },
-  {
-   "write": "s6",
-   "line": 6,
-   "text": "They live in Helsinki.",
-   "slot": "text",
-   "accent": [
-    "in"
-   ],
-   "from": "They"
-  },
-  {
-   "erase": [
-    "s6"
-   ],
-   "at": "7:^"
-  },
-  {
-   "write": "s7",
-   "line": 7,
-   "text": "They live on Helsinki.",
-   "slot": "text",
-   "accent": [
-    "on"
-   ],
-   "from": "they"
-  },
-  {
-   "strike": "s7.2",
-   "id": "x7",
-   "at": "7:Helsinki"
-  },
-  {
-   "erase": [
-    "s7.2",
-    "x7"
-   ],
-   "at": "8:say"
-  },
-  {
-   "write": "r8",
-   "line": 8,
-   "text": "in",
-   "slot": "text",
-   "over": "s7.2",
-   "accent": [
-    "in"
-   ],
-   "from": "in"
-  },
-  {
-   "erase": "all",
-   "at": "9:^"
-  },
-  {
-   "write": "ok",
-   "line": 9,
-   "text": "on",
-   "slot": "key",
-   "size": "key",
-   "accent": [
-    "on"
-   ],
-   "from": "on"
-  },
-  {
-   "write": "s9",
-   "line": 9,
-   "text": "The books are on the desk.",
-   "slot": "text",
-   "accent": [
-    "on"
-   ],
-   "from": "The"
-  },
-  {
-   "draw": "f10",
-   "figure": "table",
-   "at": "10:desk",
-   "slot": "fig",
-   "dur": 1.0
-  },
-  {
-   "draw": "f10b",
-   "figure": "books",
-   "at": "10:books",
-   "slot": "fig",
-   "dur": 1.0
-  },
-  {
-   "erase": [
-    "s9",
-    "f10",
-    "f10b"
-   ],
-   "at": "11:^"
-  },
-  {
-   "write": "s11",
-   "line": 11,
-   "text": "Our shop is on the High Street.",
-   "slot": "text",
-   "accent": [
-    "on"
-   ],
-   "from": "Our"
-  },
-  {
-   "draw": "f12",
-   "figure": "street",
-   "at": "12:street",
-   "slot": "fig",
-   "dur": 1.3
-  },
-  {
-   "draw": "f12s",
-   "figure": "shop",
-   "at": "12:shop",
-   "slot": "fig",
-   "dur": 1.2
-  },
-  {
-   "erase": [
-    "s11",
-    "f12",
-    "f12s"
-   ],
-   "at": "13:^"
-  },
-  {
-   "write": "s13",
-   "line": 13,
-   "text": "Our shop is at the High Street.",
-   "slot": "text",
-   "accent": [
-    "at"
-   ],
-   "from": "our"
-  },
-  {
-   "strike": "s13.3",
-   "id": "x13",
-   "at": "13:Street"
-  },
-  {
-   "erase": [
-    "s13.3",
-    "x13"
-   ],
-   "at": "13:we:2"
-  },
-  {
-   "write": "r13",
-   "line": 13,
-   "text": "on",
-   "slot": "text",
-   "over": "s13.3",
-   "accent": [
-    "on"
-   ],
-   "from": "is:2"
-  },
-  {
-   "erase": [
-    "s13",
-    "r13"
-   ],
-   "at": "14:^"
-  },
-  {
-   "draw": "f14",
-   "figure": "bus",
-   "at": "14:bus",
-   "slot": "fig",
-   "dur": 1.3
-  },
-  {
-   "draw": "f14p",
-   "figure": "rider",
-   "at": "14:sitting",
-   "slot": "fig",
-   "dur": 0.7,
-   "color": "yellow"
-  },
-  {
-   "write": "s14",
-   "line": 14,
-   "text": "He's on the bus now.",
-   "slot": "text",
-   "accent": [
-    "on"
-   ],
-   "from": "Hes"
-  },
-  {
-   "erase": "all",
-   "at": "15:^"
-  },
-  {
-   "write": "ak",
-   "line": 15,
-   "text": "at",
-   "slot": "key",
-   "size": "key",
-   "accent": [
-    "at"
-   ],
-   "from": "at"
-  },
-  {
-   "write": "s15",
-   "line": 15,
-   "text": "The children are at school.",
-   "slot": "text",
-   "accent": [
-    "at"
-   ],
-   "from": "The:2"
-  },
-  {
-   "draw": "f16",
-   "figure": "school",
-   "at": "16:School",
-   "slot": "school",
-   "dur": 1.5
-  },
-  {
-   "draw": "f16p",
-   "figure": "pin_above",
-   "at": "16:At",
-   "slot": "school",
-   "dur": 0.8,
-   "color": "yellow"
-  },
-  {
-   "draw": "f17",
-   "figure": "pin",
-   "at": "17:work",
-   "slot": "workpin",
-   "dur": 0.7
-  },
-  {
-   "write": "s17",
-   "line": 17,
-   "text": "I'm at work.",
-   "slot": "work",
-   "accent": [
-    "at"
-   ],
-   "from": "Im"
-  },
-  {
-   "erase": "all",
-   "at": "18:^",
-   "keep": [
-    "ak"
-   ]
-  },
-  {
-   "write": "s18",
-   "line": 18,
-   "text": "Come and sit at the table.",
-   "slot": "text",
-   "accent": [
-    "at"
-   ],
-   "from": "Come"
-  },
-  {
-   "draw": "f18c",
-   "figure": "chair",
-   "at": "18:chair",
-   "slot": "fig",
-   "dur": 0.6
-  },
-  {
-   "draw": "f18s",
-   "figure": "sitter",
-   "at": "18:chair",
-   "slot": "fig",
-   "dur": 1.0,
-   "delay": 0.6
-  },
-  {
-   "draw": "f18t",
-   "figure": "table_side",
-   "at": "18:table:2",
-   "slot": "fig",
-   "dur": 0.9
-  },
-  {
-   "draw": "f18p",
-   "figure": "pin_on_table",
-   "at": "18:point",
-   "slot": "fig",
-   "dur": 0.8,
-   "color": "yellow"
-  },
-  {
-   "erase": "all",
-   "at": "19:^"
-  },
-  {
-   "write": "yt",
-   "line": 19,
-   "text": "Your turn",
-   "slot": "title",
-   "from": "your"
-  },
-  {
-   "write": "q1",
-   "line": 20,
-   "text": "1. They live ___ Helsinki.",
-   "slot": "q1"
-  },
-  {
-   "write": "a1",
-   "line": 21,
-   "text": "in",
-   "slot": "q1",
-   "over": "q1.3",
-   "accent": [
-    "in"
-   ]
-  },
-  {
-   "write": "q2",
-   "line": 22,
-   "text": "2. The books are ___ the desk.",
-   "slot": "q2"
-  },
-  {
-   "write": "a2",
-   "line": 23,
-   "text": "on",
-   "slot": "q2",
-   "over": "q2.4",
-   "accent": [
-    "on"
-   ]
-  },
-  {
-   "write": "q3",
-   "line": 24,
-   "text": "3. The children are ___ school.",
-   "slot": "q3"
-  },
-  {
-   "write": "a3",
-   "line": 25,
-   "text": "at",
-   "slot": "q3",
-   "over": "q3.4",
-   "accent": [
-    "at"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "26:^"
-  },
-  {
-   "write": "t1",
-   "line": 26,
-   "text": "in",
-   "slot": "key1",
-   "size": "key",
-   "accent": [
-    "in"
-   ],
-   "from": "in"
-  },
-  {
-   "draw": "t1f",
-   "figure": "box",
-   "at": "26:in",
-   "slot": "fig1",
-   "dur": 0.9,
-   "delay": 0.3
-  },
-  {
-   "write": "t2",
-   "line": 26,
-   "text": "on",
-   "slot": "key2",
-   "size": "key",
-   "accent": [
-    "on"
-   ],
-   "from": "On"
-  },
-  {
-   "draw": "t2f",
-   "figure": "table",
-   "at": "26:surface",
-   "slot": "fig2",
-   "dur": 0.9
-  },
-  {
-   "write": "t3",
-   "line": 26,
-   "text": "at",
-   "slot": "key3",
-   "size": "key",
-   "accent": [
-    "at"
-   ],
-   "from": "At"
-  },
-  {
-   "draw": "t3f",
-   "figure": "pin",
-   "at": "26:point",
-   "slot": "fig3",
-   "dur": 0.9
-  },
-  {
-   "erase": "all",
-   "at": "27:^"
-  },
-  {
-   "draw": "p1",
-   "figure": "bus",
-   "at": "27:words",
-   "slot": "look1",
-   "dur": 2.2
-  },
-  {
-   "draw": "p2",
-   "figure": "shop",
-   "at": "27:shop",
-   "slot": "look2",
-   "dur": 1.2
-  },
-  {
-   "draw": "p3",
-   "figure": "paper",
-   "at": "27:paper",
-   "slot": "paper",
-   "dur": 1.6
-  },
-  {
-   "erase": [
-    "p1",
-    "p2"
-   ],
-   "at": "28:^"
-  },
-  {
-   "write": "wq",
-   "line": 28,
-   "text": "Which word is wrong?",
-   "slot": "ask",
-   "from": "Which"
-  },
-  {
-   "write": "c1",
-   "line": 28,
-   "text": "in",
-   "slot": "pick1",
-   "size": "key",
-   "accent": [
-    "in"
-   ],
-   "from": "in"
-  },
-  {
-   "write": "c2",
-   "line": 28,
-   "text": "on",
-   "slot": "pick2",
-   "size": "key",
-   "accent": [
-    "on"
-   ],
-   "from": "on"
-  },
-  {
-   "write": "c3",
-   "line": 28,
-   "text": "at",
-   "slot": "pick3",
-   "size": "key",
-   "accent": [
-    "at"
-   ],
-   "from": "at"
-  },
-  {
-   "write": "pc",
-   "line": 29,
-   "text": "Podcast A1-05",
-   "slot": "next",
-   "from": "podcast"
-  },
-  {
-   "draw": "ar",
-   "figure": "arrow",
-   "at": "29:there",
-   "slot": "nextarrow",
-   "dur": 0.6
-  }
- ]
-}
+{"id": "A1-05", "ops": [
+{"draw": "p1", "figure": "two_people", "at": "1:neighbour", "slot": "pic_c", "dur": 1.3},
+{"write": "q1", "line": 1, "text": "where is the bank?", "slot": "t_head", "size": "line", "from": "where:1"},
+{"erase": "all", "at": "2:where"},
+{"write": "a2", "line": 2, "text": "where things are", "slot": "t_head", "size": "line", "from": "where", "accent": ["where"]},
+{"draw": "pin2", "figure": "pin", "at": "2:things", "slot": "pic_c", "dur": 1.2},
+{"write": "b2", "line": 2, "text": "show someone the way", "slot": "row_5", "size": "line", "from": "show", "accent": ["way"]},
+{"erase": "all", "at": "3:in"},
+{"write": "k3", "line": 3, "text": "in, on, at", "slot": "t_head", "size": "key", "from": "in", "accent": ["in", "on", "at"]},
+{"write": "t3", "line": 3, "text": "tell where", "slot": "row_2", "size": "line", "from": "tell:1", "accent": ["where"]},
+{"write": "w3", "line": 3, "text": "the way", "slot": "row_4", "size": "line", "from": "the:2"},
+{"write": "v3", "line": 3, "text": "start with the verb", "slot": "row_5", "size": "line", "from": "start", "accent": ["verb"]},
+{"erase": "all", "at": "4:^"},
+{"write": "h4", "line": 4, "text": "1. What does it look like?", "slot": "t_head", "size": "line", "from": "what"},
+{"write": "n4", "line": 4, "text": "before a noun", "slot": "row_2", "size": "line", "from": "before", "accent": ["noun"]},
+{"write": "e4a", "line": 4, "text": "in the kitchen", "slot": "row_3", "size": "line", "from": "In", "accent": ["in"]},
+{"write": "e4b", "line": 4, "text": "on the desk", "slot": "row_4", "size": "line", "from": "On", "accent": ["on"]},
+{"write": "e4c", "line": 4, "text": "at school", "slot": "row_5", "size": "line", "from": "At", "accent": ["at"]},
+{"erase": "all", "at": "5:^"},
+{"write": "h5", "line": 5, "text": "ask about a place", "slot": "t_head", "size": "line", "from": "ask"},
+{"write": "q5", "line": 5, "text": "Where is the bank?", "slot": "row_2", "size": "line", "from": "Where", "accent": ["where"]},
+{"write": "r5", "line": 5, "text": "It's on the High Street.", "slot": "row_3", "size": "line", "from": "Its", "accent": ["on"]},
+{"draw": "st5", "figure": "bank", "at": "5:bank", "slot": "pic_low", "dur": 0.9},
+{"erase": "all", "at": "6:^"},
+{"write": "h6", "line": 6, "text": "ask about one place", "slot": "t_head", "size": "line", "from": "ask"},
+{"write": "q6", "line": 6, "text": "Are you at home?", "slot": "row_2", "size": "line", "from": "Are", "accent": ["at"]},
+{"write": "y6", "line": 6, "text": "Yes, I am.", "slot": "row_3", "size": "line", "from": "Yes", "accent": ["yes", "am"]},
+{"write": "n7", "line": 7, "text": "No, I'm not.", "slot": "row_4", "size": "line", "from": "No", "accent": ["no", "not"]},
+{"write": "w7", "line": 7, "text": "I'm at work.", "slot": "row_5", "size": "line", "from": "Im:2", "accent": ["at"]},
+{"erase": "all", "at": "8:^"},
+{"write": "h8", "line": 8, "text": "tell someone what to do", "slot": "t_head", "size": "line", "from": "tell"},
+{"write": "o8", "line": 8, "text": "Open the door.", "slot": "row_2", "size": "line", "from": "Open", "accent": ["open"]},
+{"draw": "dr", "figure": "door", "at": "8:door", "slot": "pic_low", "dur": 0.9},
+{"write": "s8", "line": 8, "text": "Sit down, please.", "slot": "row_3", "size": "line", "from": "Sit", "accent": ["sit"]},
+{"underline": "s8.2", "id": "u9", "at": "9:polite", "color": "yellow"},
+{"erase": "all", "at": "10:^"},
+{"write": "h10", "line": 10, "text": "don't first", "slot": "t_head", "size": "line", "from": "dont:1", "accent": ["dont"]},
+{"write": "a10", "line": 10, "text": "Don't talk to the driver.", "slot": "row_2", "size": "line", "from": "Dont:2", "accent": ["dont"]},
+{"draw": "bus10", "figure": "bus", "at": "10:driver", "slot": "pic_low", "dur": 0.9},
+{"write": "b10", "line": 10, "text": "Don't be late.", "slot": "row_3", "size": "line", "from": "Dont:3", "accent": ["dont"]},
+{"erase": "all", "at": "11:^"},
+{"write": "h11", "line": 11, "text": "2. How do we make these sentences?", "slot": "t_head", "size": "line", "from": "How"},
+{"write": "s11", "line": 11, "text": "Start with the verb.", "slot": "row_2", "size": "line", "from": "Start", "accent": ["verb"]},
+{"write": "v1", "line": 11, "text": "open", "slot": "pair_l3", "size": "line", "from": "Open", "accent": ["open"]},
+{"write": "v2", "line": 11, "text": "sit", "slot": "pair_r3", "size": "line", "from": "sit", "accent": ["sit"]},
+{"write": "v3b", "line": 11, "text": "turn", "slot": "pair_l4", "size": "line", "from": "turn", "accent": ["turn"]},
+{"write": "v4", "line": 11, "text": "go", "slot": "pair_r4", "size": "line", "from": "go", "accent": ["go"]},
+{"write": "all11", "line": 11, "text": "They're all verbs.", "slot": "row_5", "size": "line", "from": "Theyre", "accent": ["verbs"]},
+{"erase": "all", "at": "12:^"},
+{"write": "h12", "line": 12, "text": "Don't say you.", "slot": "t_head", "size": "line", "from": "Dont:1"},
+{"write": "x12", "line": 12, "text": "you open the door", "slot": "row_2", "size": "line", "from": "you:2"},
+{"strike": "x12.0", "id": "k12", "at": "12:We:2"},
+{"write": "r12", "line": 12, "text": "Open the door.", "slot": "row_3", "size": "line", "from": "open:2", "accent": ["open"]},
+{"draw": "dr12", "figure": "door", "at": "12:open:2", "slot": "pic_low", "dur": 0.9},
+{"erase": "all", "at": "13:^"},
+{"write": "h13", "line": 13, "text": "3. When do we use each word?", "slot": "t_head", "size": "line", "from": "when:1"},
+{"write": "i13", "line": 13, "text": "in: inside", "slot": "row_2", "size": "line", "from": "in:1", "accent": ["in"]},
+{"write": "e13", "line": 13, "text": "I am in the kitchen.", "slot": "row_3", "size": "line", "from": "I", "accent": ["in"]},
+{"draw": "bx", "figure": "box", "at": "13:in:2", "slot": "pic_low", "dur": 0.8},
+{"draw": "bxp", "figure": "inbox", "at": "13:kitchen", "slot": "pic_low", "dur": 0.6, "color": "yellow"},
+{"erase": "all", "at": "14:^"},
+{"write": "h14", "line": 14, "text": "a city or a country", "slot": "t_head", "size": "line", "from": "a:1"},
+{"write": "e14a", "line": 14, "text": "They live in Helsinki.", "slot": "row_2", "size": "line", "from": "They", "accent": ["in"]},
+{"draw": "city", "figure": "city", "at": "14:Helsinki", "slot": "pic_low", "dur": 1.2},
+{"write": "e14b", "line": 14, "text": "My friends live in Vietnam.", "slot": "row_3", "size": "line", "from": "My", "accent": ["in"]},
+{"erase": "all", "at": "15:^"},
+{"write": "h15", "line": 15, "text": "on: a surface", "slot": "t_head", "size": "line", "from": "on", "accent": ["on"]},
+{"draw": "tb", "figure": "table", "at": "15:surface", "slot": "pic_c", "dur": 0.8},
+{"draw": "bk", "figure": "books", "at": "15:desk", "slot": "pic_c", "dur": 0.8, "color": "yellow"},
+{"write": "e15", "line": 15, "text": "The books are on the desk.", "slot": "row_5", "size": "line", "from": "The:2", "accent": ["on"]},
+{"erase": "all", "at": "16:^"},
+{"write": "h16", "line": 16, "text": "A street: on", "slot": "t_head", "size": "line", "from": "A:1", "accent": ["on"]},
+{"draw": "st16", "figure": "street", "at": "16:line", "slot": "pic_c", "dur": 1.0},
+{"draw": "sh16", "figure": "shop", "at": "16:shop", "slot": "pic_c", "dur": 0.8, "color": "yellow"},
+{"write": "e16", "line": 16, "text": "Our shop is on the High Street.", "slot": "row_5", "size": "line", "from": "Our", "accent": ["on"]},
+{"erase": "all", "at": "17:^"},
+{"write": "h17", "line": 17, "text": "on: a bus, a train, a plane", "slot": "t_head", "size": "line", "from": "on", "accent": ["on"]},
+{"draw": "bus17", "figure": "bus", "at": "17:bus:1", "slot": "pic_c", "dur": 1.2},
+{"draw": "rd17", "figure": "rider", "at": "17:brother", "slot": "pic_c", "dur": 0.6, "color": "yellow"},
+{"write": "e17", "line": 17, "text": "He's on the bus now.", "slot": "row_5", "size": "line", "from": "Hes", "accent": ["on"]},
+{"erase": "all", "at": "18:^"},
+{"write": "h18", "line": 18, "text": "we still say on", "slot": "t_head", "size": "line", "from": "we", "accent": ["on"]},
+{"write": "e18a", "line": 18, "text": "on the bus", "slot": "row_2", "size": "line", "from": "On:2", "accent": ["on"]},
+{"write": "e18b", "line": 18, "text": "on a train", "slot": "row_3", "size": "line", "from": "on:3", "accent": ["on"]},
+{"write": "e18c", "line": 18, "text": "on a plane", "slot": "row_4", "size": "line", "from": "on:4", "accent": ["on"]},
+{"erase": "all", "at": "19:^"},
+{"write": "h19", "line": 19, "text": "at: one point", "slot": "t_head", "size": "line", "from": "at", "accent": ["at"]},
+{"draw": "ch", "figure": "chair", "at": "19:chair", "slot": "pic_c", "dur": 0.5},
+{"draw": "tbs", "figure": "table_side", "at": "19:table", "slot": "pic_c", "dur": 0.7},
+{"draw": "sit", "figure": "sitter", "at": "19:sit", "slot": "pic_c", "dur": 0.9},
+{"draw": "pt", "figure": "pin_on_table", "at": "19:at:2", "slot": "pic_c", "dur": 0.8, "color": "yellow"},
+{"write": "e19", "line": 19, "text": "Come and sit at the table.", "slot": "row_5", "size": "line", "from": "Come", "accent": ["at"]},
+{"erase": "all", "at": "20:^"},
+{"write": "h20", "line": 20, "text": "at: where we do something", "slot": "t_head", "size": "line", "from": "at", "accent": ["at"]},
+{"draw": "sh20", "figure": "a106_shop", "at": "20:shopping", "slot": "pic_l", "dur": 1.0},
+{"draw": "bg20", "figure": "bags", "at": "20:food", "slot": "pic_r", "dur": 0.9},
+{"write": "e20", "line": 20, "text": "They're at the supermarket.", "slot": "row_5", "size": "line", "from": "Theyre", "accent": ["at"]},
+{"erase": "all", "at": "21:^"},
+{"write": "h21", "line": 21, "text": "next to and near", "slot": "t_head", "size": "line", "from": "next:1", "accent": ["next", "to", "near"]},
+{"draw": "nx", "figure": "next_to", "at": "21:bank", "slot": "pic_c", "dur": 1.4},
+{"write": "e21", "line": 21, "text": "The bank is next to the shop.", "slot": "row_5", "size": "line", "from": "The:2", "accent": ["next", "to"]},
+{"erase": "all", "at": "22:^"},
+{"write": "h22", "line": 22, "text": "near: not far", "slot": "t_head", "size": "line", "from": "Near", "accent": ["near"]},
+{"draw": "nr", "figure": "near", "at": "22:bank", "slot": "pic_c", "dur": 1.4},
+{"write": "e22", "line": 22, "text": "The bank is near the station.", "slot": "row_5", "size": "line", "from": "The", "accent": ["near"]},
+{"erase": "all", "at": "23:^"},
+{"draw": "tb23", "figure": "table", "at": "23:table", "slot": "pic_c", "dur": 0.8},
+{"draw": "bg23", "figure": "bag_under", "at": "23:bag", "slot": "pic_c", "dur": 0.8, "color": "yellow"},
+{"write": "e23", "line": 23, "text": "The bag is under the table.", "slot": "row_5", "size": "line", "from": "The", "accent": ["under"]},
+{"erase": "all", "at": "24:^"},
+{"draw": "ho", "figure": "house_mid", "at": "24:house:1", "slot": "pic_c", "dur": 1.0},
+{"draw": "car", "figure": "car_front", "at": "24:car", "slot": "pic_c", "dur": 0.8, "color": "yellow"},
+{"write": "e24a", "line": 24, "text": "The car is in front of the house.", "slot": "t_head", "size": "line", "from": "The:1", "accent": ["in", "front", "of"]},
+{"draw": "gd", "figure": "garden_behind", "at": "24:garden", "slot": "pic_c", "dur": 0.9, "color": "yellow"},
+{"write": "e24b", "line": 24, "text": "The garden is behind the house.", "slot": "row_5", "size": "line", "from": "The:3", "accent": ["behind"]},
+{"erase": "all", "at": "25:^"},
+{"write": "h25", "line": 25, "text": "show the way", "slot": "t_head", "size": "line", "from": "show"},
+{"draw": "man", "figure": "person", "at": "25:man", "slot": "pic_l", "dur": 0.9},
+{"draw": "sh25", "figure": "a106_shop", "at": "25:supermarket", "slot": "pic_r", "dur": 1.0},
+{"write": "e25", "line": 25, "text": "Where is the supermarket?", "slot": "row_5", "size": "line", "from": "where", "accent": ["where"]},
+{"erase": "all", "at": "26:^"},
+{"write": "a26", "line": 26, "text": "It's straight ahead.", "slot": "t_head", "size": "line", "from": "its", "accent": ["straight", "ahead"]},
+{"draw": "gs", "figure": "go_straight", "at": "26:straight", "slot": "pic_c", "dur": 1.0, "color": "yellow"},
+{"write": "b26", "line": 26, "text": "Go to the end of the street.", "slot": "row_5", "size": "line", "from": "go", "accent": ["go"]},
+{"erase": "all", "at": "27:^"},
+{"write": "h27", "line": 27, "text": "two ways", "slot": "t_head", "size": "line", "from": "two"},
+{"draw": "rs", "figure": "road_split", "at": "27:ways", "slot": "pic_c", "dur": 1.0},
+{"draw": "ml", "figure": "map_left", "at": "27:left", "slot": "pic_c", "dur": 0.6, "color": "yellow"},
+{"write": "l27", "line": 27, "text": "Turn left.", "slot": "c2_l5", "size": "cell", "from": "Turn:1", "accent": ["left"]},
+{"draw": "mr", "figure": "map_right", "at": "27:right", "slot": "pic_c", "dur": 0.6, "color": "yellow"},
+{"write": "r27", "line": 27, "text": "Turn right.", "slot": "c2_r5", "size": "cell", "from": "Turn:2", "accent": ["right"]},
+{"erase": "all", "at": "28:^"},
+{"write": "h28", "line": 28, "text": "which side", "slot": "t_head", "size": "line", "from": "which"},
+{"draw": "rds", "figure": "road_sides", "at": "28:side", "slot": "pic_c", "dur": 1.0},
+{"draw": "sl", "figure": "side_left", "at": "28:left", "slot": "pic_c", "dur": 0.7, "color": "yellow"},
+{"write": "l28", "line": 28, "text": "on the left.", "slot": "c2_l5", "size": "cell", "from": "on:2", "accent": ["left"]},
+{"draw": "sr", "figure": "side_right", "at": "28:right", "slot": "pic_c", "dur": 0.7, "color": "yellow"},
+{"write": "r28", "line": 28, "text": "on the right.", "slot": "c2_r5", "size": "cell", "from": "on:3", "accent": ["right"]},
+{"erase": "all", "at": "29:Go"},
+{"write": "a29", "line": 29, "text": "Go to the end of the street and turn right.", "slot": "t_head", "size": "line", "from": "Go", "accent": ["turn", "right"]},
+{"draw": "rs29", "figure": "road_split", "at": "29:end", "slot": "pic_c", "dur": 1.0},
+{"draw": "mr29", "figure": "map_right", "at": "29:right", "slot": "pic_c", "dur": 0.7, "color": "yellow"},
+{"draw": "mh", "figure": "map_hotel", "at": "29:hotel", "slot": "pic_c", "dur": 1.0},
+{"write": "b29", "line": 29, "text": "The hotel is on the left.", "slot": "row_5", "size": "line", "from": "The:2", "accent": ["on", "left"]},
+{"erase": "all", "at": "30:^"},
+{"write": "h30", "line": 30, "text": "Signs: the verb, too", "slot": "t_head", "size": "line", "from": "Signs"},
+{"write": "k30", "line": 30, "text": "Keep left.", "slot": "row_2", "size": "line", "from": "Keep", "accent": ["keep"]},
+{"draw": "sg", "figure": "sign_keep_left", "at": "30:left", "slot": "pic_low", "dur": 1.0},
+{"write": "m30", "line": 30, "text": "stay on the left side", "slot": "row_3", "size": "line", "from": "stay", "accent": ["stay"]},
+{"erase": "all", "at": "31:^"},
+{"write": "h31", "line": 31, "text": "ask a friend", "slot": "t_head", "size": "line", "from": "ask"},
+{"draw": "tp", "figure": "two_people", "at": "31:friend", "slot": "pic_c", "dur": 1.3},
+{"write": "e31", "line": 31, "text": "Play it again, please.", "slot": "row_5", "size": "line", "from": "Play", "accent": ["play"]},
+{"erase": "all", "at": "32:^"},
+{"write": "h32", "line": 32, "text": "4. learn as one piece", "slot": "t_head", "size": "line", "from": "learn"},
+{"write": "a32", "line": 32, "text": "at home", "slot": "row_2", "size": "line", "from": "At", "accent": ["at"]},
+{"write": "b32", "line": 32, "text": "at school", "slot": "row_3", "size": "line", "from": "at:2", "accent": ["at"]},
+{"write": "c32", "line": 32, "text": "at work", "slot": "row_4", "size": "line", "from": "at:3", "accent": ["at"]},
+{"erase": ["a32", "b32", "c32"], "at": "33:^"},
+{"write": "t33", "line": 33, "text": "don't use the word the", "slot": "row_2", "size": "line", "from": "dont"},
+{"write": "t33b", "line": 33, "text": "the", "over": "t33.4", "from": "the:2", "accent": ["the"]},
+{"write": "a33", "line": 33, "text": "I'm at home.", "slot": "row_3", "size": "line", "from": "Im", "accent": ["at"]},
+{"write": "b33", "line": 33, "text": "My sister is at school.", "slot": "row_4", "size": "line", "from": "My", "accent": ["at"]},
+{"erase": "all", "at": "34:^"},
+{"write": "h34", "line": 34, "text": "5. When do we not say on?", "slot": "t_head", "size": "line", "from": "When", "accent": ["not"]},
+{"draw": "car34", "figure": "car", "at": "34:car:1", "slot": "pic_l", "dur": 1.0},
+{"draw": "tx34", "figure": "taxi", "at": "34:small", "slot": "pic_r", "dur": 1.0},
+{"write": "a34", "line": 34, "text": "in a car", "slot": "c2_l5", "size": "cell", "from": "In:2", "accent": ["in"]},
+{"write": "b34", "line": 34, "text": "in a taxi", "slot": "c2_r5", "size": "cell", "from": "in:3", "accent": ["in"]},
+{"erase": "all", "at": "35:^"},
+{"write": "h35", "line": 35, "text": "6. common mistakes", "slot": "t_head", "size": "line", "from": "common"},
+{"write": "x35a", "line": 35, "text": "in the left", "slot": "row_2", "size": "line", "from": "in"},
+{"strike": "x35a.0", "id": "k35a", "at": "35:left:1"},
+{"write": "x35b", "line": 35, "text": "at the left", "slot": "row_3", "size": "line", "from": "at"},
+{"strike": "x35b.0", "id": "k35b", "at": "35:left:2"},
+{"write": "r35", "line": 35, "text": "on the left", "slot": "row_4", "size": "line", "from": "on", "accent": ["on"]},
+{"erase": ["x35a", "k35a", "x35b", "k35b", "r35"], "at": "36:^"},
+{"write": "x36", "line": 36, "text": "on Helsinki", "slot": "row_2", "size": "line", "from": "on"},
+{"strike": "x36.0", "id": "k36", "at": "36:Helsinki:2"},
+{"write": "r36", "line": 36, "text": "in Helsinki", "slot": "row_3", "size": "line", "from": "in", "accent": ["in"]},
+{"erase": ["x36", "k36", "r36"], "at": "37:^"},
+{"write": "x37", "line": 37, "text": "at the High Street", "slot": "row_2", "size": "line", "from": "at"},
+{"strike": "x37.0", "id": "k37", "at": "37:Say:2"},
+{"write": "r37", "line": 37, "text": "on the High Street", "slot": "row_3", "size": "line", "from": "on", "accent": ["on"]},
+{"erase": "all", "at": "38:^"},
+{"write": "yt", "line": 38, "text": "your turn", "slot": "pic_c", "size": "key", "from": "your", "accent": ["your", "turn"]},
+{"erase": "all", "at": "39:^"},
+{"draw": "tb39", "figure": "table", "at": "39:find", "slot": "pic_c", "dur": 0.9},
+{"draw": "key", "figure": "key_on_table", "at": "39:see", "slot": "pic_c", "dur": 1.0, "color": "yellow"},
+{"write": "q39", "line": 39, "text": "1. My keys are ___ the table.", "slot": "row_5", "size": "line", "from": "My"},
+{"write": "a40", "line": 40, "text": "on", "over": "q39.4", "from": "On:1", "accent": ["on"]},
+{"erase": "all", "at": "41:^"},
+{"draw": "tx", "figure": "taxi", "at": "41:bus", "slot": "pic_c", "dur": 1.3},
+{"write": "q41", "line": 41, "text": "2. Dad is ___ a taxi.", "slot": "row_5", "size": "line", "from": "Dad:2"},
+{"write": "a42", "line": 42, "text": "in", "over": "q41.3", "from": "In", "accent": ["in"]},
+{"erase": "all", "at": "43:^"},
+{"draw": "fr", "figure": "person", "at": "43:friend", "slot": "pic_l", "dur": 0.9},
+{"draw": "wd", "figure": "window", "at": "43:cold", "slot": "pic_r", "dur": 1.0},
+{"write": "q43", "line": 43, "text": "3. Use please.", "slot": "t_head", "size": "line", "from": "Use", "accent": ["please"]},
+{"write": "r44", "line": 44, "text": "Don't open the window, please.", "slot": "row_5", "size": "line", "from": "Dont:2", "accent": ["dont"]},
+{"erase": "all", "at": "45:^"},
+{"write": "q45", "line": 45, "text": "4. the library", "slot": "t_head", "size": "line", "from": "the"},
+{"draw": "rs45", "figure": "road_split", "at": "45:get", "slot": "pic_c", "dur": 1.0},
+{"draw": "lib", "figure": "map_library", "at": "45:walk", "slot": "pic_c", "dur": 1.0},
+{"draw": "ml45", "figure": "map_left", "at": "45:left", "slot": "pic_c", "dur": 0.7, "color": "yellow"},
+{"write": "u45", "line": 45, "text": "Use turn.", "slot": "row_5", "size": "line", "from": "Use", "accent": ["turn"]},
+{"erase": ["u45"], "at": "46:^"},
+{"write": "r46", "line": 46, "text": "Go to the end of the road and turn left.", "slot": "row_5", "size": "line", "from": "Go:2", "accent": ["turn", "left"]},
+{"erase": "all", "at": "47:^"},
+{"write": "i47", "line": 47, "text": "in", "slot": "pair_l2", "size": "line", "from": "in", "accent": ["in"]},
+{"write": "i47b", "line": 47, "text": "inside", "slot": "pair_r2", "size": "line", "from": "inside"},
+{"write": "o47", "line": 47, "text": "on", "slot": "pair_l3", "size": "line", "from": "on", "accent": ["on"]},
+{"write": "o47b", "line": 47, "text": "surface, street", "slot": "pair_r3", "size": "line", "from": "surface"},
+{"write": "a47", "line": 47, "text": "at", "slot": "pair_l4", "size": "line", "from": "at", "accent": ["at"]},
+{"write": "a47b", "line": 47, "text": "a point", "slot": "pair_r4", "size": "line", "from": "a:3"},
+{"write": "v47", "line": 47, "text": "start with the verb", "slot": "row_5", "size": "line", "from": "start", "accent": ["verb"]},
+{"erase": ["v47"], "at": "48:^"},
+{"write": "s48", "line": 48, "text": "Go to the end of the road and turn right.", "slot": "row_5", "size": "line", "from": "Go", "accent": ["turn", "right"]},
+{"erase": "all", "at": "49:^"},
+{"write": "h49", "line": 49, "text": "our podcast", "slot": "t_head", "size": "line", "from": "our"},
+{"draw": "sh49", "figure": "a106_shop", "at": "49:shop:1", "slot": "pic_l", "dur": 1.0},
+{"write": "l49", "line": 49, "text": "Linnea", "slot": "c2_l5", "size": "cell", "from": "Linnea"},
+{"draw": "bus49", "figure": "bus", "at": "49:bus", "slot": "pic_r", "dur": 1.0},
+{"write": "r49", "line": 49, "text": "Aino", "slot": "c2_r5", "size": "cell", "from": "Aino"},
+{"erase": "all", "at": "50:where"},
+{"write": "q50", "line": 50, "text": "Where is the hotel?", "slot": "t_head", "size": "line", "from": "where", "accent": ["where"]},
+{"draw": "hot", "figure": "hotel", "at": "50:hotel", "slot": "pic_c", "dur": 1.2},
+{"erase": "all", "at": "51:^"},
+{"card": "podcast", "at": "51:podcast"}
+]}

@@ -41,6 +41,19 @@ class PartsTest(unittest.TestCase):
                 voicebox_engine.render([("Narron", w) for w in words], {"Narron": {}}, out, 1.0, backend)
                 self.assertEqual((texts(), backend.generate.call_count), (sorted(words), made))
 
+    def test_more_silence_goes_before_the_named_line(self):
+        backend = mock.Mock(parts_suffix="local-parts")
+        backend.resolve.return_value = ("me", "chatterbox")
+        backend.generate.side_effect = lambda profile, engine, text, part: part.write_bytes(b"x")
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(voicebox_engine, "stitch") as stitch, mock.patch.object(voicebox_engine.shutil, "which", return_value="ffmpeg"):
+            turns = [("Narron", "One."), (None, "3"), ("Narron", "Two."), ("Narron", "Three.")]
+            voicebox_engine.render(turns, {"Narron": {}}, Path(tmp) / "x.mp3", 1.0, backend, {2: .5, 3: .25})
+            short = voicebox_engine.PAUSE_SECONDS
+            self.assertEqual([pause for *_, pause in stitch.call_args[0][0]], [3.5, short + .25, short])
+            for line in (1, 4):       # nothing stands before line 1, and there is no line 4
+                with self.assertRaises(SystemExit):
+                    voicebox_engine.render(turns, {"Narron": {}}, Path(tmp) / "x.mp3", 1.0, backend, {line: 1})
+
 
 if __name__ == "__main__":
     unittest.main()

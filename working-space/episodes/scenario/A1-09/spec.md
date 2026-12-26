@@ -39,7 +39,66 @@ Không dạy trong ba từ này:
 - cinema. Cambridge gắn nghĩa rạp A2, và nghĩa ngành điện ảnh C1 [16]. Từ này không vào ba từ.
 - song. Đây là từ chờ của cùng chủ đề. Cambridge gắn A2 cho nghĩa «bài ngắn có lời để hát», ví dụ «to sing a song» [15]. Lý do để chờ: lát này đã đủ ba từ A1. Các lát Giải trí sau là A2-03, A2-18 và A2-21. Câu «Her sister sang a beautiful song at the party» có trên trang ngữ pháp [8]. song đã là A2, nên câu đó không vào tập này. beautiful, sang và party không thành từ của tập.
 
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | Câu khẳng định dùng dạng quá khứ, giống nhau cho mọi ngôi [6] [8] | `I worked.` `She worked.` `They worked.` | |
+| D2 | dạng | Phủ định: didn't rồi động từ nguyên mẫu, cho mọi ngôi [6] [7] [19] | `They didn't work.` `She didn't call.` | có |
+| D3 | dạng | Câu hỏi: Did, rồi người hoặc vật, rồi động từ nguyên mẫu [7] [8] | `Did they work?` `Did the film start?` | |
+| D4 | dạng | Trả lời ngắn: Yes, I did. No, I didn't. [20] [25] | `Yes, I did.` `No, I didn't.` | |
+| D5 | dạng | Câu hỏi What, Where: từ hỏi đứng trước did [4] [20] | `What did you do yesterday?` `Where did you go?` | |
+| C1 | cách tạo | Phần lớn động từ thêm -ed; tận cùng e thì thêm d [6] [8] [21] | `watch, watched` `live, lived` | |
+| C2 | cách tạo | Đổi chính tả: stop gấp đôi p, study đổi y thành i, play giữ y [21] | `stop, stopped` `study, studied` `play, played` | |
+| C3 | cách tạo | Ba cách đọc đuôi -ed: /t/, /d/, /ɪd/ [8] [21] | `worked` `played` `wanted` | |
+| C4 | cách tạo | Động từ bất quy tắc hằng ngày có dạng riêng [6] [22] | `go, went` `see, saw` `buy, bought` `eat, ate` `do, did` `have, had` `get, got` `say, said` | |
+| C5 | cách tạo | read viết giống nhau, quá khứ đọc như red [8] [14] | `I read that book last year.` | có |
+| U1 | dùng khi | Việc đã xong, ở một lúc đã qua [6] [8] [21] | `The time is finished.` | |
+| S1 | dấu hiệu | yesterday, last week, last year, … ago; thường đứng cuối câu [8] [20] [23] | `yesterday` `last week` `two days ago` | |
+| N1 | không dùng khi | be dùng was, were, không dùng did; bảng be thuộc A1-08 [7] | `I was at home.` `Were you at home?` | |
+| N2 | không dùng khi | Việc ngày nào cũng làm: dùng hiện tại đơn (A1-02) [24] | `I work every day.` `I worked yesterday.` | |
+| L1 | lỗi hay gặp | Sau did, didn't không dùng dạng quá khứ [19] [20] | `didn't go` `Did you watch?` | có |
+| L2 | lỗi hay gặp | Sau to giữ nguyên mẫu, không đổi thành quá khứ [10] | `I went to see a film.` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ bậc A1 vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | I had dinner and watched TV for a couple of hours. | nhà | in ở [13] |
+| 2 | I lived in Paris for six months. | nhà | in ở [4] |
+| 3 | After the meal we went to a club. | bạn bè | in ở [4] |
+| 4 | She fell and broke her leg. | sức khoẻ, câu chung với podcast | in ở [4] |
+| 5 | They worked. / They didn't work. / Did they work? / She worked. / I worked. | công việc | ghép, mẫu They worked hard [7] |
+| 6 | They didn't go to Spain last year. | đi chơi | ghép, mẫu They didn't go to Spain this year [6] |
+| 7 | I didn't see you yesterday. | bạn bè | in ở [6] |
+| 8 | She didn't call. / Did he call? | bạn bè | ghép, mẫu Did your friend call you yesterday? [20] |
+| 9 | Did you go to the cinema? Yes, I did. | đi chơi | in ở [25] |
+| 10 | Did you sleep well? No, I didn't. | nhà | ghép, mẫu Did you finish your homework? [20] |
+| 11 | What did you do yesterday? / Where did you go? | bạn bè | ghép, mẫu What did they watch on TV last night? [20] |
+| 12 | Did the film start? | đi chơi | ghép, mẫu Did + chủ ngữ + động từ [7] |
+| 13 | The bus stopped at my school. | đi lại, trường | ghép, mẫu The bus stopped suddenly [8] |
+| 14 | I studied English last night. | trường | ghép, mẫu try, tried [21] |
+| 15 | We played tennis on Sunday. | bạn bè | ghép, mẫu We played tennis every day in August [21] |
+| 16 | I walked to work. I wanted a coffee. | công việc | ghép, -ed [8] [21] |
+| 17 | I saw my friend. We ate pizza. | bạn bè | ghép, saw và ate ở [22] |
+| 18 | I bought a dictionary. | mua sắm | in ở [4] |
+| 19 | I did my homework last night. | trường | ghép, mẫu We did our homework last night [23] |
+| 20 | I got home at six. / She said yes. | nhà | ghép, got và said ở [22] |
+| 21 | She called me two days ago. | bạn bè | ghép, mẫu a week ago [23] |
+| 22 | I was at home. / Were you at home? | nhà | ghép, mẫu I was, Was I? [7] |
+| 23 | I work every day. I worked yesterday. | công việc | ghép, hiện tại đơn [24] |
+| 24 | We didn't go home after work. | công việc | ghép, phủ định [6] |
+| 25 | I went to see a film. | đi chơi | ghép, mẫu We took the children to see a film [10] |
+| 26 | My mum cooked lunch on Friday. | nhà | ghép, mẫu Her father cooked lunch on Friday [25] |
+| 27 | He met his friend last week. | bạn bè | ghép, meet, met ở [22]; last week ở [23] |
+
 ## Câu tập này dùng
+
+Danh sách này là giới hạn của podcast. Lesson video dùng thêm câu ở mục «Câu cho lesson» và các mục của bản đồ.
 
 Chỉ những câu dưới đây, và bảng dạng ở mục sau. Câu nào mang từ ngoài ba từ thì từ đó không thành từ mới.
 
@@ -102,11 +161,11 @@ arrive trong «When did you arrive?» đứng ở nguyên mẫu, sau did [4]. T�
 Việc còn mở, không điền bằng trí nhớ:
 
 - Không có câu phủ định đã in với film, book hoặc television. Dạng phủ định đã in là «They did not (didn't) work hard.», «They didn't go to Spain this year.», «I didn't see you yesterday.» [6] [7]. Không viết thêm «I didn't watch that film».
-- Câu trả lời ngắn cho «Did you watch that film yesterday?» không có trên các trang đã mở. British Council có «Yes, they did» và «No, they didn't» khi đồng ý hoặc không đồng ý với một câu trần thuật: «Everybody really enjoyed the trip. Yes, they did.» và «The children went to Malaysia last year. No, they didn't. They went to Singapore.» [18]. Đó không phải câu trả lời của câu hỏi yes/no. Cambridge in «Yes, we did too.» sau câu «We went to the concert in the park this year.» [9]. Đó cũng là thay cho một câu trần thuật. Tập không đổi các câu đó thành Yes, I did hoặc No, I didn't.
+- Câu trả lời ngắn cho «Did you watch that film yesterday?» không có trên các trang đã mở. British Council có «Yes, they did» và «No, they didn't» khi đồng ý hoặc không đồng ý với một câu trần thuật: «Everybody really enjoyed the trip. Yes, they did.» và «The children went to Malaysia last year. No, they didn't. They went to Singapore.» [18]. Đó không phải câu trả lời của câu hỏi yes/no. Cambridge in «Yes, we did too.» sau câu «We went to the concert in the park this year.» [9]. Đó cũng là thay cho một câu trần thuật. Tập không đổi các câu đó thành Yes, I did hoặc No, I didn't. Cập nhật 2026-12-26: đã có câu in. Young Learners Handbook in «Did you go to the cinema? Yes, I did.» [25]; British Council Kids in «Did you finish your homework? Yes, I did.» và «Did your friend call you yesterday? No, she didn't.» [20]. «No, I didn't.» theo cùng mẫu. Lesson dạy (D4).
 - Bảng Cambridge còn in câu hỏi phủ định, dạng đủ «Did I, she, he, it, you, we, they not» và dạng rút «Didn't I, she, he, it, you, we, they», chữ «work?» gộp từ hàng đủ [8]. Trang do có «Didn't you get my email?» [9]. Trang quá khứ đơn bậc beginner không in câu hỏi phủ định [6]. Tập không khóa câu hỏi phủ định.
-- Cambridge in ba cách đọc -ed, /d/, /t/ và /ɪd/, và đặt watched ở cột /t/, lived ở cột /d/ [8]. Trang beginner không in ba cách đọc đó [6]. Tập không dạy bảng phát âm -ed.
-- Cambridge in quy tắc gấp phụ âm cuối, với «stop: The bus stopped suddenly.» và «plan: Who planned this trip?» [8]. Trang beginner không in quy tắc đó [6]. Các động từ đã khóa không cần quy tắc này. Tập không dạy quy tắc gấp chữ.
-- ago. Cambridge liệt kê ago trong các mốc thời gian xác định [8]. British Council có «I met my wife a long time ago» [6]. Inventory A1 không in ago trong mục quá khứ đơn [4]. Tập không thêm câu ago.
+- Cambridge in ba cách đọc -ed, /d/, /t/ và /ɪd/, và đặt watched ở cột /t/, lived ở cột /d/ [8]. Trang beginner không in ba cách đọc đó [6]. Tập không dạy bảng phát âm -ed. Cập nhật 2026-12-26: podcast không dạy; lesson dạy (C3). British Council Teens cũng in ba âm, với asked, arrived, wanted [21].
+- Cambridge in quy tắc gấp phụ âm cuối, với «stop: The bus stopped suddenly.» và «plan: Who planned this trip?» [8]. Trang beginner không in quy tắc đó [6]. Các động từ đã khóa không cần quy tắc này. Tập không dạy quy tắc gấp chữ. Cập nhật 2026-12-26: podcast không dùng; lesson dạy (C2). British Council Teens in stop → stopped, try → tried, play → played [21].
+- ago. Cambridge liệt kê ago trong các mốc thời gian xác định [8]. British Council có «I met my wife a long time ago» [6]. Inventory A1 không in ago trong mục quá khứ đơn [4]. Tập không thêm câu ago. Cập nhật 2026-12-26: lesson dạy ago (S1); EF in a week ago [23].
 
 Hai mốc thời gian có trong câu đã khóa:
 
@@ -152,7 +211,7 @@ Nếu một câu đã khóa được nghe, điều kiện lấy từ thang toàn
 | going to | Tập A1-10 | |
 | like / hate / love + -ing, và like + danh từ | «Do you like dancing?» là câu hỏi A1 của Inventory [4]. «I like films with a lot of action» nằm ở more examples của film [10]. Tập A1-02 và A1-11 | Không dạy thích phim ở tập này |
 | So sánh, very | Tập A1-12 | |
-| Câu hỏi wh- quá khứ, mục riêng | A2: «Where did she go to university?» «How did they travel?» «When did it happen?» [4] | Tập này chỉ giữ «When did you arrive?», câu A1 đã in [4] [5] |
+| How, Why và who với quá khứ | A2: «How did they travel?» [4] | Mục wh- riêng của A2. Lesson chỉ thêm What và Where (D5), là mẫu của «When did you arrive?», theo yêu cầu 2026-12-26 [20] |
 | Cụm trạng ngữ và trật tự từ | A2: «He went home yesterday.» [4] | yesterday của tập chỉ đứng trong câu film đã in [8]. Không dạy mục trật tự từ |
 | Quá khứ tiếp diễn, used to | A2, mục 68 và 69 [4]. Cambridge in «the meaning is similar to used to» và «I did a lot of travelling when I was younger» [8] | Tập không đổi câu đã khóa thành used to. Câu travelling không phải câu của tập |
 | Hiện tại hoàn thành | «Have you read any good books recently?» nằm dưới nghĩa A1 của book [11]. Ngữ pháp này là lát A2-03, cùng chủ đề Giải trí | Câu recently không phải quá khứ đơn |
@@ -229,3 +288,15 @@ a film và that film là cách các câu đã in dùng [8] [10]. television tron
 [18] British Council LearnEnglish. «Short forms». Level beginner. «Yes, they did» và «No, they didn't» nằm ở mục đồng ý hoặc không đồng ý với câu trần thuật, không nằm ở mục trả lời câu hỏi. Trang không ghi ngày xuất bản. Đọc 2026-12-11. https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/short-forms
 
 [19] Cambridge University Press. Cambridge Grammar, «Word patterns: didn't». «Didn't is not followed by a verb in the past tense.» Cặp «We didn't saw» và «We didn't see», cặp «The film didn't frightened» và «The film didn't frighten». Trang không in «didn't went». Trang không ghi ngày xuất bản. Đọc 2026-12-11. https://dictionary.cambridge.org/us/grammar/british-grammar/word-patterns-didn-t
+
+[20] British Council LearnEnglish Kids. «Past simple – questions». «Did you finish your homework? Yes, I did.», «Did your friend call you yesterday? No, she didn't.», «What did they watch on TV last night?». Đọc 2026-12-26. https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/past-simple-questions
+
+[21] British Council LearnEnglish Teens. «Past simple – regular verbs», A1–A2. Chính tả (liked, stopped, tried, played), ba cách đọc -ed (asked /t/, arrived /d/, wanted /ɪd/), mốc two years ago. Đọc 2026-12-26. https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/past-simple-regular-verbs
+
+[22] British Council LearnEnglish. «Irregular verbs». saw, bought, ate, did, got, said, had, went, took, broke, came. Bảng không có fall. Đọc 2026-12-26. https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/irregular-verbs
+
+[23] EF English Grammar. «Simple past tense». last week, yesterday, a week ago, «We did our homework last night.» Đọc 2026-12-26. https://www.ef.com/wwen/english-resources/english-grammar/simple-past-tense/
+
+[24] Đặc tả A1-02, mục U1 (thói quen, hiện tại đơn, «I get the bus every day») và các nguồn của nó. ../A1-02/spec.md
+
+[25] Cambridge. Young Learners Handbook, 2024, A1 Movers tr. 52: «Did you go to the cinema? Yes, I did.», «Her father cooked lunch on Friday.» Đọc qua bản trích docs/lesson-review-2026-12-26-nguon.md, không mở lại PDF.

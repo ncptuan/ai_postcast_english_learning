@@ -1,6 +1,6 @@
 {
   "lesson.publish": {
-    "episodes/scenario/A1-12/script/A1-12-lesson.txt": "01d001a4bf9fa0ca4f8899de9c7ac0862f4d1cc9b382e74a7ba9f14b9cb64c9f"
+    "episodes/scenario/A1-12/script/A1-12-lesson.txt": "6ee5b0d7fb71eec02932ea6e8cef1cbb758c742ac61f0f4fbad4c64feaf8ed3b"
   },
   "lesson.video": {
     "episodes/scenario/A1-12/audio/A1-12-lesson.mp3": "42780638bdfed54a36b4075bab567f3e4f6443f5d4ba8e749c3f8c072ea8b150",
@@ -8,7 +8,7 @@
     "episodes/scenario/A1-12/video/A1-12-lesson/words.json": "a092b11b59624656437c0f98e3fa82354c3ccbfa4d4021f757c117dcd7e2962f"
   },
   "lesson.write": {
-    "episodes/scenario/A1-12/spec.md": "ad357f27580f105fc41bc211f70ad658ff1a3474acdf4e6cf4f82fd223a111b1"
+    "episodes/scenario/A1-12/spec.md": "afd57ca788a52db9eb58cd6ba51dd01cb088b640e5348899282041e78b7e6f8c"
   },
   "podcast.publish": {
     "episodes/scenario/A1-12/script/A1-12.txt": "59053e923fb8cded8187927bb815ae7b42d94f3aea0eac23e74fe5c687b67f59"

@@ -1,34 +1,39 @@
-Narron: [clear] You want to repeat an English line. But the audio is still playing, and your voice goes on top of it.
-Narron: [warmly] Hi, I'm Narron. Today we practice one simple way. You wait, and then you repeat.
-Narron: [steady] The idea comes from one person on a language forum. There are other ways too.
-Narron: [steady] There are three steps. Let the speaker finish. Try to mimic. Use only your voice.
+Narron: [clear] You want to repeat an English line. You start too soon. Now two voices talk together, and you cannot hear the line.
+Narron: [warmly] Hi, I'm Narron. Today you will learn an easy way to practice. First the speaker talks. Then you talk.
+Narron: [steady] The idea comes from one person on a website for language learners. There are other ways too.
+Narron: [clear] There are three steps. Let the speaker finish. Try to mimic, that means copy the sound. Use only your voice.
 Narron: [steady] Step one. Repeat after the speaker stops.
-Narron: [steady] So play one line, and listen to all of it. Do not start yet.
-Narron: [steady] When the line is over, the speaker has stopped. Now it is your turn.
-Narron: [steady] You do not have to race. The speaker is finished, so you can take your turn. First you listen. Then you speak.
+Narron: [steady] Choose one short line. A line is one short sentence. Choose a line you understand.
+Narron: [steady] Play the line and listen to all of it. Then press pause. Now the next line cannot start.
 Narron: [steady] Step two. Try to mimic the way the line was said.
-Narron: [steady] Remember the words you just heard. Then try to say them the same way.
+Narron: [steady] So what do you copy? Copy the words, and then listen for two more things.
+Narron: [steady] One, which word is strong? A strong word sounds louder or longer. Two, does the voice go up or down at the end?
 Narron: [steady] Step three. Then it is only your voice.
-Narron: [steady] No audio under you. No second voice. You can hear yourself.
-Narron: [clear] Be careful. If the audio is still going, this is not the step we practice today.
-Narron: [steady] You may also hear about a delay. A delay is how far you are behind the speaker.
-Narron: [steady] People do not agree about it. One person says one second. Another person thinks that makes no sense.
-Narron: [steady] Today we do not count. We wait for the speaker to stop.
-Narron: [warmly] Now listen to me. Do not speak yet. Listen until I stop.
+Narron: [steady] The audio is quiet now. You speak alone, and you can hear yourself.
+Narron: [steady] Some people speak while the audio is still playing. That is a different way. Today, we wait.
+Narron: [warmly] Watch me first. I play one line, and I only listen.
 Narron: [steady] Can you close the door, please?
-Narron: [steady] Did you hear how my voice moved? Try to mimic that.
-Narron: [warmly] Your turn. Listen, wait until I stop, and then repeat.
-Narron: [steady] Can you close the door, please?
+Narron: [steady] The line is over, so I press pause. I keep the words and the sound in my head.
+Narron: [steady] Now only my voice. Can you close the door, please?
+Narron: [warmly] Your turn. In this video, I leave a quiet space for you. Listen to my whole line. Start after my last word.
+Narron: [steady] I'll meet you outside the station.
 [pause 4]
-Narron: [warmly] Good. Did you wait for the end? Try one more time, with only your voice.
-Narron: [steady] Can you close the door, please?
+Narron: [steady] Listen again. Which word is strong? Does the voice go up or down? Then copy it.
+Narron: [steady] I'll meet you outside the station.
 [pause 4]
-Narron: [steady] One last time. Listen to the end, wait for me to stop, and then repeat.
-Narron: [steady] Can you close the door, please?
+Narron: [steady] Now check. My voice goes down at the end. Did you hear it? Listen to the line again, for one more thing you missed.
+Narron: [steady] I'll meet you outside the station.
+[pause 2]
+Narron: [warmly] Try one more time, with that one thing. Wait for me to stop.
+Narron: [steady] I'll meet you outside the station.
 [pause 4]
-Narron: [steady] When you practice alone, wait for the end of the line. Then say what you heard, with only your voice.
-Narron: [steady] So remember. Let the speaker finish. Try to mimic. Use only your voice.
-Narron: [warmly] Now hear it in a story. In our podcast, Callum practices a line for a dog called Biscuit.
-Narron: [steady] On one try, Callum waits for the clip to finish. But something comes out before the word sit.
-Narron: [steady] Listen for that part. What slips out before sit?
+Narron: [clear] Now, tomorrow. Take one short clip. A clip is a short piece of audio. You can use our podcast. Its words are on the screen, so look away the first time.
+Narron: [steady] Pick three short lines that you understand.
+Narron: [steady] For each line, listen, press pause, and say it with only your voice.
+Narron: [steady] Then play the same line again. Listen for one thing you missed, and try again. Start with three times for each line.
+Narron: [steady] How do you know it is working? You wait for the end, and you catch something you missed before. That is my tip for you.
+Narron: [steady] So remember. Let the speaker finish. Try to mimic. Use only your voice. Repeat after the speaker stops.
+Narron: [warmly] Now hear it in a story. In our podcast, a man called Callum wants his dog to sit. He copies a line from a clip, but he talks while the clip is still playing.
+Narron: [steady] Later, he waits for the clip to finish. But some extra words come out before the word sit.
+Narron: [steady] Listen for that part. What are the extra words?
 Narron: [warmly] The podcast is next. See you there.

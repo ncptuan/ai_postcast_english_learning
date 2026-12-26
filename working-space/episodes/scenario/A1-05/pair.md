@@ -4,7 +4,7 @@
 
 ## Ý chính
 
-in: bên trong. on: bề mặt hoặc con phố. at: một điểm, hoặc chỗ của một việc.
+in, on, at và các từ chỉ vị trí cho biết cái gì ở đâu. Muốn chỉ đường hay bảo ai làm gì thì bắt đầu bằng động từ.
 
 ## Câu chung
 
@@ -18,20 +18,20 @@ Lấy nguyên văn từ podcast. Cả ba có trong cả hai kịch bản.
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | I am in the kitchen. The books are on the desk. He's on the bus now. The children are at school. I'm at work. So sánh ba từ, ba câu hỏi |
-| Chỉ podcast có | Chuyện Linnea và mẹ, chỉ đường tới cửa hàng, việc sửa tờ giấy, shop / street / hotel trong chuyện |
+| Chỉ lesson dạy | Hỏi nơi chốn và trả lời ngắn; mệnh lệnh khẳng định và phủ định; on với xe buýt, tàu, máy bay; in với ô tô, taxi; next to, near, under, behind, in front of; straight ahead, turn left, turn right, on the left, on the right; at home, at school, at work; lỗi hay gặp |
+| Chỉ podcast có | Chuyện Linnea và mẹ, tờ giấy chỉ đường cần sửa, điểm xuống xe |
 
 ## Việc giao nghe
 
-Trên tờ giấy có một từ sai. Từ nào: in, on hay at? Linnea đổi thành từ nào?
+Khi mẹ Linnea đã xuống xe buýt, khách sạn ở đâu so với bà? Nghe một trong các từ chỉ vị trí mới học.
 
-**Đáp án, không đưa vào lesson:** `"The hotel is in the left."` Linnea sửa: `I'll change it to "on the left"`.
+**Đáp án, không đưa vào lesson:** `Mum says she's on the pavement and the hotel is "behind her".`
 
 ## Tiêu đề
 
 | Bên | Tiêu đề |
 | --- | --- |
-| Lesson | In, on, at: which one do you say? \| Prepositions of place, English lesson \| Narron English Lesson |
+| Lesson | Prepositions of place and directions \| In, on, at, turn left, don't \| Narron English Lesson |
 | Podcast (đã có, giữ nguyên) | In, on, and at in English \| The stop after the hotel, American accent \| Narron English Podcast |
 
 ## Link YouTube

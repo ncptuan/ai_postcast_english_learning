@@ -14,6 +14,10 @@ on:
       episode_id:
         description: "ID, ví dụ A2-03. Để trống = hàng Chưa kế tiếp. Chạy tiếp một ID dở dang thì điền ID đó"
         default: ""
+      only_lesson:
+        description: "Chỉ làm lại lesson của một ID đã có podcast (phải điền ID). Podcast giữ nguyên, không có bước listen và fresh"
+        type: boolean
+        default: false
       stop_after:
         description: "Dừng sau bước này"
         type: choice
@@ -29,7 +33,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: stage-1
+  group: stage-1${{ inputs.only_lesson && format('-{0}', inputs.episode_id) || '' }}   # làm lại lesson thì nhiều ID chạy cùng lúc được
   cancel-in-progress: false
 defaults:
   run:
@@ -67,8 +71,9 @@ jobs:
           STOP_AFTER: ${{ inputs.stop_after }}
           REDO: ${{ inputs.redo_step }}
           BELOW_8: ${{ inputs.accept_below_8 && '1' || '0' }}
+          ONLY: ${{ inputs.only_lesson && 'lesson' || '' }}
         run: |
-          args=(--episode "$EPISODE" --redo "$REDO")
+          args=(--episode "$EPISODE" --redo "$REDO" --only "$ONLY")
           if [ "$DRY" = 1 ]; then args+=(--dry-run)
           elif [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then echo "Thiếu secret CLAUDE_CODE_OAUTH_TOKEN"; exit 1; fi
           case "$STOP_AFTER" in ""|"(chạy hết)") ;; *) args+=(--stop-after "$STOP_AFTER") ;; esac

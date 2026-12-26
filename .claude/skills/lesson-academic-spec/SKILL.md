@@ -56,7 +56,7 @@ Open the pages the map below needs, not only the page of the slice the title sug
 
 ## The map: what the lesson video must teach
 
-An `NS` ID teaches a way of practising and has no map. Every other ID has one.
+An `NS` ID teaches a way of practising and has no map. In its place it has `## Lời hướng dẫn của Narron cho lesson`: a table `| Việc người xem cần biết | Lời khuyên của Narron |` with what to take and how long, what each step asks the viewer to do, how many times, the easy meaning of each hard word of the method (`script`, `chunk`), and what to look at to know it worked. It holds only what the sources do not print, and says in its first line that it is Narron's advice, not the source's, and that its numbers are a start, not a rule. It may not contradict a source of the file. Model: `{project-root}/working-space/episodes/scenario/NS-01/spec.md`. Every other ID has a map.
 
 1. Under `## Bản đồ bài giảng`, write one table with exactly these five columns: `| Mã | Phần | Dạy gì | Phải nói | Podcast |`. The model is `{project-root}/working-space/episodes/scenario/A2-03/spec.md`.
 2. `Phần` is one of these six, spelled as here. Each has at least one row. `Dạy gì` answers the learner's question in one Vietnamese sentence, with its source marker.
@@ -93,6 +93,18 @@ Match the jobs of `{project-root}/working-space/episodes/scenario/A1-01/spec.md`
 - a numbered source list that every inline marker resolves to
 
 Write the file as the sources firm up, so a stopped run still has what was confirmed.
+
+## An older spec: adding the map
+
+A spec from before 2026-12-26 has no map, and its podcast is usually recorded and posted. When the user asks to add the map, or to redo the lesson of such an ID:
+
+1. Read the whole spec, the podcast txt, and the level inventory. When `{project-root}/working-space/docs/lesson-review-2026-12-26-nguon.md` has a heading for this ID, start from it: it holds what the inventories print for the axis, with page numbers. When `docs/tracking/lesson-{ID}-tracking.md` has a review of 2026-12-26, its table `Bản đồ` is a checklist of what the lesson lacked.
+2. Add `## Bản đồ bài giảng` and `## Câu cho lesson`, in the shape above. Every row has a source marker: one the spec already has, or a page you opened in this run and added to the source list.
+3. The podcast's part of the file stays: its words, its locked sentences, its limits. Mark with `có` the rows the podcast txt really teaches. Nothing the podcast says may become wrong; when a new source contradicts it, keep both wordings, say which one the lesson uses, and report it.
+4. Go through «Đúng ở bậc này nhưng không thuộc tập này». A line without the ID of the row that owns it, or a higher level, moves into the map.
+5. A line that says the file is unfinished is either finished in this run or named as a gap with its reason. It does not stay as it was.
+
+For an `NS` ID, steps 2 and 4 are one thing: add `## Lời hướng dẫn của Narron cho lesson` as described above.
 
 ## Close
 

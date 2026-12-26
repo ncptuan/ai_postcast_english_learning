@@ -166,6 +166,30 @@ Can-do nói sản sinh A2 trên Europass: «I can use a series of phrases and se
 - Bài gốc Kaneko (2012) và các bài hội nghị 2013, 2016: chưa mở.
 - Trang Reddit gốc của bài `t3_1wqlyor` chưa mở lần này. Chỉ có mười lăm mục của bản lưu PullPush [3].
 
+## Lời hướng dẫn của Narron cho lesson
+
+Mục này là **lời khuyên của Narron**, không phải lời của báo cáo Kaneko và không phải lời nhà xuất bản nào. Lesson không được gán câu nào ở đây cho người viết báo cáo. Nó chỉ dùng cho lesson, podcast không dựa vào nó. Giới hạn ở mục «Đoạn nói trong tập» giữ cho phần kể báo cáo; câu cách làm, câu mẫu và câu dặn dưới đây là câu của Narron. Các số là mốc để bắt đầu, không phải quy tắc.
+
+Đây là cách để người xem **tự nghe mình**. Không hứa rằng nó làm người xem nói giỏi hơn. Báo cáo không đo cách này.
+
+| Việc người xem cần biết | Lời khuyên của Narron |
+| --- | --- |
+| Chỗ hay vướng | Đợi một câu dài, hay rồi mới nói, nên đứng im lâu |
+| Fluency nói bằng lời thường | Fluency means you can keep talking, with no long stops. Đây là cách nói cho lesson, không phải định nghĩa của hai số đo |
+| Ba bước | talk and record · listen for the stops · do it again |
+| Lấy gì | Máy ghi âm trên điện thoại và một câu hỏi dễ, ví dụ What do you do on a day off? |
+| Nói thế nào | Không chuẩn bị trước. Talk in short sentences. When you don't know a word, use an easy one and keep going |
+| Chỗ dừng là gì | A stop is a time with no words. A long um is a stop, too. Lần này chỉ tìm chỗ dừng, không tìm mọi lỗi |
+| Lần hai | Cùng đề tài. At the place where you stopped, say a short sentence and keep going |
+| Dài bao lâu, mấy lần | Ngày mai: forty-five seconds (độ dài một câu trả lời trong bài đo của báo cáo), bắt đầu với hai lần. Trong video: chừng mười giây |
+| Xem lại thế nào | Nghe cả hai bản ghi, đếm chỗ dừng lâu. Lần hai có thể dễ hơn vì vừa nói xong; điều đó không cho thấy tiếng Anh đã giỏi lên |
+| Câu mẫu của Narron | I usually eat lunch at home. I like rice and eggs. My sister cooks them. It is very good. |
+| Đề tài người xem thử trong video | your morning. Câu ngắn để lấp chỗ dừng, ví dụ Then I drink tea. |
+| Luật của cách làm | Say a short sentence, and keep going. |
+| Báo cáo, nói một ý | Sau khi tập trong lớp, trong cùng 45 giây cả hai nhóm nói được nhiều hơn; bảng số không cho thấy câu dài ra, lỗi vẫn gần như cũ, và không có nhóm không tập |
+
+Trên bảng, ba bước đứng thành một danh sách.
+
 ## Nguồn
 
 [1] Kaneko Emiko (金子恵美子), Đại học Aizu. 科学研究費助成事業 研究成果報告書, 基盤研究(C)（一般）, kỳ 2013–2015, mã 25370637. Tiêu đề tiếng Nhật: シャドーイングと誘出模倣のL2自発発話に対する影響の比較. Tiêu đề tiếng Anh in: «Effects of shadwoing and elicited imitation on L2 spontaneous speech». Ngày in: 平成28年9月23日. PDF 4 trang, 146841 byte, do người dùng tải bằng trình duyệt, đặt ở `working-space/docs/NS-06/kaken.nii.ac.jp_25370637seika.pdf` (bản thứ hai `-2.pdf` giống hệt từng byte). Đọc 2026-12-17 bằng `pdftotext -layout`. Curl trực tiếp tới URL gốc trả `403`, nên không dùng. https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-25370637/25370637seika.pdf

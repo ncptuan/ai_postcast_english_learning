@@ -1,14 +1,17 @@
-"""Stage 2: from approved content to a pull request with the recordings and four videos. No Claude.
+"""Stage 2: from approved content to a pull request with the recordings and the videos. No Claude.
 
-    stage2.py prep [--episode A2-03 | --since COMMIT] [--again]   may this ID be made? prints the ID
+    stage2.py prep [--episode "A2-03" | --since COMMIT] [--side both|podcast|lesson] [--again]   what may be made
     stage2.py voice A2-03 podcast|lesson [--redo 14,33]           record, listen back, time the words
     stage2.py render A2-03 podcast|lesson long|short              one video
-    stage2.py finish A2-03 [--no-remote]                          check everything, commit, open the pull request
-    stage2.py get A2-03                                           on the Mac: fetch the four videos
+    stage2.py finish A2-03 [--side lesson] [--no-remote]          check everything, commit, open the pull request
+    stage2.py get A2-03 [A1-02 ...]                               on the Mac: fetch the videos
+
+`prep --episode "A1-02 A1-03" --side lesson` takes many IDs: each lesson is made on its own machines and gets its own
+pull request. A podcast is made one ID at a time, because a new guest's voice is picked from the voices on main.
 
 The jobs run on different machines. Each leaves its files in $STAGE2_OUT, laid out like working-space/, and
 `finish` finds them all there. mp3 and mp4 never go into git. The workflow
-carries them through the private R2 bucket in _work/{ID}/{run}/{part}/. `finish` leaves the four videos in {ID}/ and
+carries them through the private R2 bucket in _work/{ID}/{run}/{part}/. `finish` leaves the videos in {ID}/ and
 removes that run's _work.
 """
 
@@ -34,12 +37,18 @@ from stage1 import BOT, git_env, say  # noqa: E402
 
 WS = P.WORKSPACE
 SIDES = ("podcast", "lesson")
+CHOICES = ("both", *SIDES)
 TAKES = 3
 VOICES = "tools/voice/voicebox_voices.json"
 FORM = {("podcast", "long"): "landscape", ("podcast", "short"): "portrait", ("lesson", "long"): "landscape", ("lesson", "short"): "vertical"}
 SIZE = {"long": (1920, 1080), "short": (1080, 1920)}
 R2 = HERE.parent / "ci/r2.sh"
 WHAT = {"podcast": "Podcast", "lesson": "Lesson", "long": "ngang (YouTube)", "short": "dọc (TikTok, Reels)"}
+CHALK = HERE.parent / "render/chalk/render.mjs"
+
+
+def sides_of(choice: str) -> tuple[str, ...]:
+    return SIDES if choice == "both" else (choice,)
 
 
 def python(which: str) -> str:
@@ -94,15 +103,37 @@ def write_note(ident: str, name: str, note: dict) -> None:
 
 
 # ---------------------------------------------------------------- prep
-def newly_merged(since: str) -> list[str]:
-    """IDs whose stage 1 state changed since a commit."""
+def newly_merged(since: str) -> list[tuple[str, str]]:
+    """(ID, which side) for each stage 1 state that changed since a commit."""
     names = run("git", "diff", "--name-only", since, "HEAD", show=False).splitlines()
     hits = [re.fullmatch(r"working-space/episodes/scenario/([A-Z0-9]+-\d{2})/auto/stage1\.json", n) for n in names]
-    return [m[1] for m in hits if m and (ROOT / m[0]).is_file()]
+    return [(m[1], json.loads((ROOT / m[0]).read_text(encoding="utf-8")).get("only") or "both") for m in hits if m and (ROOT / m[0]).is_file()]
 
 
-def why_not(ws: Path, ident: str, again: bool = False) -> str:
-    """Why this ID may not be made yet, or an empty string."""
+def approved(ws: Path, course: str, ident: str, side: str) -> bool:
+    """This side has an approved video, and nothing in git that it was made from has changed since."""
+    stamps = pair_status.read_stamps(ws, course, ident)
+    made_from = stamps.get(f"{side}.audio", {}) | stamps.get(f"{side}.video", {})
+    return f"{side}.video" in stamps and all(pair_status.digest(ws / name) in (None, old) for name, old in made_from.items())   # None: an mp3, not in git
+
+
+def board_strays(ws: Path, ident: str) -> list[str]:
+    """Places in board.json that name no word of the lesson script. A board made for older words has many."""
+    norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())   # as in board.js
+    said = [[norm(w) for w in line["text"].split()] for line in align_cues.spoken_lines(P.script(ws, ident, "lesson"))]
+    strays = []
+    for op in json.loads((P.video_dir(ws, ident, "lesson") / "board.json").read_text(encoding="utf-8"))["ops"]:
+        spots = ([op["at"]] if "at" in op else []) + ([f"{op['line']}:{op.get('from', '^')}"] if "write" in op else [])
+        for spot in spots:
+            line, word, nth = (spot.split(":") + ["1"])[:3]
+            words = said[int(line) - 1] if 0 < int(line) <= len(said) else []
+            if not words or (word != "^" and words.count(norm(word)) < int(nth)):
+                strays.append(spot)
+    return strays
+
+
+def why_not(ws: Path, ident: str, sides: tuple[str, ...] = SIDES, again: bool = False) -> str:
+    """Why these sides of this ID may not be made yet, or an empty string."""
     if not P.ID.fullmatch(ident):
         return f"ID không đúng dạng: {ident!r}"
     ep = ws / "episodes/scenario" / ident
@@ -115,46 +146,67 @@ def why_not(ws: Path, ident: str, again: bool = False) -> str:
         return "nội dung này là dữ liệu chạy thử"
     if state and "pack" not in state["done"]:
         return "stage 1 chưa xong: chạy tiếp stage 1 với ID này tới hết bước pack rồi merge"
-    for side in SIDES:
+    for side in sides:
         for stage in ("write", "publish"):   # an upload set older than a corrected line is still usable
             if now[side][stage]["state"] not in (("co",) if stage == "write" else ("co", "cu")):
                 return f"{side}: phần {pair_status.STAGE_NAMES[stage]} chưa đủ: {now[side][stage]['missing'] or now[side][stage]['changed']}"
     if now["link"]["state"] != "dat":
         return f"podcast và lesson chưa khớp nhau: {now['link']['problems']}"
     for side, name in (("podcast", "lesson.json"), ("lesson", "board.json")):
-        if not (P.video_dir(ws, ident, side) / name).is_file():
+        if side in sides and not (P.video_dir(ws, ident, side) / name).is_file():
             return f"{side}: thiếu {name}"
-    made = [s for s in SIDES if f"{s}.video" in pair_status.read_stamps(ws, now["course"], ident)]
+    if "lesson" in sides and (strays := board_strays(ws, ident)):
+        return f"lesson: bảng phấn làm cho lời cũ, {len(strays)} chỗ không có trong kịch bản: {', '.join(strays[:4])}"
+    made = [s for s in sides if approved(ws, now["course"], ident, s)]
     if made and not again:
         return f"{', '.join(made)} đã có video được duyệt. Muốn làm lại thì tick ô làm lại"
     return ""
 
 
+def choose(wanted: list[tuple[str, str]], refuse) -> tuple[list[tuple[str, str]], list[str]]:
+    """What this run makes, and why the rest is not made. `refuse(ident, side)` gives the reason or an empty string."""
+    go, left = [], []
+    for ident, side in wanted:
+        podcast = next((i for i, s in go if s != "lesson"), "")
+        if side != "lesson" and podcast:
+            left.append(f"{ident}: mỗi lượt chỉ dựng podcast của một ID. Merge xong {podcast} rồi chạy tay cho {ident}")
+        elif why := refuse(ident, side):
+            left.append(f"{ident} chưa làm được stage 2: {why}")
+        else:
+            go.append((ident, side))
+    return go, left
+
+
 def prep(a) -> int:
-    ids = [a.episode] if a.episode else newly_merged(a.since) if a.since else []
-    if not ids:
+    asked = list(dict.fromkeys(filter(None, re.split(r"[\s,;]+", a.episode))))
+    wanted = [(ident, a.side) for ident in asked] if asked else newly_merged(a.since) if a.since else []
+    if not wanted:
         say("Không có ID nào vừa được duyệt.")
         return 0
-    if len(ids) > 1:
-        say(f"Có {len(ids)} ID cùng được duyệt, làm {ids[0]} trước. Chạy tay cho: {', '.join(ids[1:])}")
-    if why := why_not(WS, ids[0], a.again):
-        say(f"**{ids[0]} chưa làm được stage 2:** {why}")
-        return 1
-    added = cast(WS, ids[0])
-    say(f"## Stage 2: {ids[0]}" + "".join(f"\n- Giọng mới: {name} dùng `{voice}`" for name, voice in added.items()))
+    if a.redo and len(asked) > 1:
+        raise SystemExit("Đọc lại từng câu thì mỗi lượt một ID, vì số câu của mỗi bài một khác.")
+    go, left = choose(wanted, lambda ident, side: why_not(WS, ident, sides_of(side), a.again))
+    say(f"## Stage 2: {', '.join(f'{i} (chỉ {s})' if s != 'both' else i for i, s in go) or 'không có gì để làm'}")
+    for line in left:
+        say(f"- **{line}**")
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(f"::warning::{line}")
+    for ident, side in go:
+        for name, voice in cast(WS, ident, sides_of(side)).items():
+            say(f"- {ident}: giọng mới, {name} dùng `{voice}`")
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-            f.write(f"id={ids[0]}\n")
-    return 0
+            f.write(f"episodes={json.dumps([{'id': i, 'side': s} for i, s in go])}\n")
+    return 0 if go else 1
 
 
 # ---------------------------------------------------------------- voice
-def cast(ws: Path, ident: str) -> dict[str, str]:
+def cast(ws: Path, ident: str, sides: tuple[str, ...] = SIDES) -> dict[str, str]:
     """Give every new speaker a Kokoro voice: the least used of the right sex. The same answer on every machine."""
     path = ws / VOICES
     voices = json.loads(path.read_text(encoding="utf-8"))
     pool = json.loads((ws / "tools/voice/kokoro_pool.json").read_text(encoding="utf-8"))
-    speakers = list(dict.fromkeys(line["speaker"] for side in SIDES for line in align_cues.spoken_lines(P.script(ws, ident, side))))
+    speakers = list(dict.fromkeys(line["speaker"] for side in sides for line in align_cues.spoken_lines(P.script(ws, ident, side))))
     added = {}
     for name in (s for s in speakers if s not in voices):
         guest = ws / "episodes/scenario" / ident / "podcast/guest_into.md"
@@ -231,8 +283,8 @@ def parts_of(ident: str, side: str, line: int) -> list[Path]:
     return sorted(folder.glob(f"{line:03d}_*.wav"))
 
 
-def record(ident: str, side: str, take: int) -> None:
-    extra = ["--tempo", "0.85"] if side == "lesson" else []
+def record(ident: str, side: str, take: int, gaps: dict[int, float] | None = None) -> None:
+    extra = (["--tempo", "0.85"] if side == "lesson" else []) + (["--gaps", json.dumps(gaps)] if gaps else [])
     run(python("voice"), "-W", "ignore", WS / "tools/voice/render_dialogue.py", P.script(WS, ident, side), "--engine", "local", "--force", *extra,
         env={"NARRON_TAKE": str(take)})
 
@@ -282,6 +334,31 @@ def best_takes(ident: str, side: str, tmp: Path, take: int, redo: list[int]):
     return lines, words, heard, names, again
 
 
+def silence_needed(ident: str) -> dict[int, float]:
+    """{line: seconds} the voice has to wait there, so that the last chalk stands a second before the board is wiped."""
+    said = run("node", CHALK, P.video_dir(WS, ident, "lesson"), "holds", show=False)
+    return {int(n): s for n, s in json.loads(re.search(r"^silence before lines: (\{.*\})$", said, re.M)[1]).items()}
+
+
+def later(words: list[dict], gaps: dict[int, float]) -> list[dict]:
+    """The same word times after that silence was added."""
+    return [w | {k: round(w[k] + sum(s for n, s in gaps.items() if n <= w["line"]), 3) for k in ("t0", "t1")} for w in words]
+
+
+def breathe(ident: str, words: list[dict], take: int) -> tuple[list[dict], dict[int, float]]:
+    """Give the viewer time to read. Only silence is added, between lines that are already read."""
+    path, mp3 = P.video_dir(WS, ident, "lesson") / "words.json", P.audio(WS, ident, "lesson")
+    path.write_text(json.dumps(words, indent=1) + "\n")
+    if gaps := silence_needed(ident):
+        before = seconds(mp3)
+        record(ident, "lesson", take, gaps)
+        if abs(seconds(mp3) - before - sum(gaps.values())) > 0.2:
+            raise SystemExit(f"tiếng dài thêm {seconds(mp3) - before:.2f} giây, cần {sum(gaps.values()):.2f}: mốc từng từ sẽ lệch")
+        words = later(words, gaps)
+        path.write_text(json.dumps(words, indent=1) + "\n")
+    return words, gaps
+
+
 def check_cues(path: Path) -> list[dict]:
     script = ROOT / "skills/create_video_and_thumbnails/narron-video/scripts/check_cues.py"
     done = subprocess.run([sys.executable, str(script), str(path)], capture_output=True, text=True)
@@ -301,15 +378,15 @@ def mend_cues(cues: list[dict], words: list[dict], flagged: list[int]) -> None:
 
 
 def voice(a) -> int:
-    ident, side = a.id, a.side
-    cast(WS, ident)
+    ident, side, gaps = a.id, a.side, {}
+    cast(WS, ident, (side,))
     folder, mp3 = P.video_dir(WS, ident, side), P.audio(WS, ident, side)
     redo = [int(n) for n in re.findall(r"\d+", a.redo)]
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
         lines, words, heard, names, again = best_takes(ident, side, tmp, a.take, redo)
         if side == "lesson":
-            (folder / "words.json").write_text(json.dumps(words, indent=1) + "\n")
+            words, gaps = breathe(ident, words, a.take)
             keep(folder / "words.json")
         else:
             run(python("align"), WS / "tools/align/align_cues.py", folder, tmp / "a.wav")
@@ -331,7 +408,8 @@ def voice(a) -> int:
     write_note(ident, f"voice-{side}", {"seconds": round(dur, 2), "lines": len(lines), "words": len(words), "again": again, "listen": odd})
     keep(mp3)
     wrong = sum(o["misread"] for o in odd)
-    say(f"- {WHAT[side]}: {clock(dur)}, {len(lines)} câu, thu lại {len(again)} câu, còn {wrong} câu nghi đọc sai, {len(odd) - wrong} chỗ nên nghe lại")
+    say(f"- {ident} {WHAT[side]}: {clock(dur)}, {len(lines)} câu, thu lại {len(again)} câu, còn {wrong} câu nghi đọc sai, {len(odd) - wrong} chỗ nên nghe lại"
+        + (f", thêm {sum(gaps.values()):.0f} giây lặng ở {len(gaps)} chỗ lau bảng" if gaps else ""))
     return 0
 
 
@@ -347,6 +425,8 @@ def board_warnings(said: str) -> list[str]:
         found.append(f"phụ đề đè lên hình phấn: {m[1][:200]}")
     if (m := re.search(r"^chalk on chalk: (.*)$", said, re.M)) and m[1] != "none":
         found.append(f"chữ hay hình phấn đè lên nhau: {m[1][:200]}")
+    if (m := re.search(r"^wiped too soon: (\[.*\])$", said, re.M)) and (soon := [x for x in json.loads(m[1]) if x[2] < 0.7]):   # the author's limit is 1 s, with guessed times
+        found.append("viết xong bị lau quá nhanh: " + "; ".join(f"câu {at.split(':')[0]} «{what[:60]}» đứng {stood} giây" for at, what, stood in soon[:4]))
     return found
 
 
@@ -362,10 +442,9 @@ def render(a) -> int:
     folder, shape = P.video_dir(WS, ident, side), FORM[(side, form)]
     video, warn = P.video_file(WS, ident, side, form), []
     if side == "lesson":
-        tool = WS / "tools/render/chalk/render.mjs"
-        warn = board_warnings(run("node", tool, folder, "full", shape, env={"WORKERS": str(os.cpu_count() or 2)}))
+        warn = board_warnings(run("node", CHALK, folder, "full", shape, env={"WORKERS": str(os.cpu_count() or 2)}))
         if form == "long":
-            run("node", tool, folder, "srt")
+            run("node", CHALK, folder, "srt")
             keep(video.parent / f"{P.name(ident, side)}.en.srt")
     else:
         run(sys.executable, WS / "tools/render/podcast/render_video.py", folder, shape)
@@ -374,15 +453,15 @@ def render(a) -> int:
     sheet(video, picture, form, dur)
     keep(video, picture)
     write_note(ident, f"video-{side}-{form}", {"seconds": round(dur, 2), "mb": round(video.stat().st_size / 1e6), "warnings": warn})
-    say(f"- {WHAT[side]} {WHAT[form]}: {clock(dur)}, {video.stat().st_size / 1e6:.0f} MB" + "".join(f"\n  - {w}" for w in warn))
+    say(f"- {ident} {WHAT[side]} {WHAT[form]}: {clock(dur)}, {video.stat().st_size / 1e6:.0f} MB" + "".join(f"\n  - {w}" for w in warn))
     return 0
 
 
 # ---------------------------------------------------------------- finish
-def problems(ident: str) -> list[str]:
+def problems(ident: str, sides: tuple[str, ...] = SIDES) -> list[str]:
     """What makes a video unfit to post."""
     found = []
-    for side in SIDES:
+    for side in sides:
         mp3 = P.audio(WS, ident, side)
         if not mp3.is_file():
             found.append(f"thiếu {mp3.name}")
@@ -402,22 +481,24 @@ def problems(ident: str) -> list[str]:
     return found
 
 
-def body(ident: str, title: str, branch: str) -> tuple[str, bool]:
+def body(ident: str, title: str, branch: str, sides: tuple[str, ...] = SIDES) -> tuple[str, bool]:
     """The pull request's text, and whether something needs a careful look."""
     note = {n: json.loads(note_file(ident, n).read_text(encoding="utf-8")) for n in
-            [f"voice-{s}" for s in SIDES] + [f"video-{s}-{f}" for s in SIDES for f in P.FORMS]}
+            [f"voice-{s}" for s in sides] + [f"video-{s}-{f}" for s in sides for f in P.FORMS]}
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     out, look = [f"**{ident} — {title}**", "", "| Video | Dài | Nặng |", "|---|---|---|"], False
-    for side in SIDES:
+    for side in sides:
         for form in P.FORMS:
             v = note[f"video-{side}-{form}"]
             out.append(f"| {WHAT[side]} {WHAT[form]} | {clock(v['seconds'])} | {v['mb']} MB |")
-    out += ["", f"Video nằm trong kho R2 riêng của kênh. Lấy cả bốn về đúng thư mục trên Mac: `python3 working-space/tools/auto/stage2.py get {ident}`"]
-    warned = [f"- {WHAT[s]} {WHAT[f]}: {w}" for s in SIDES for f in P.FORMS for w in note[f"video-{s}-{f}"]["warnings"]]
+    if len(sides) == 1:
+        out += ["", f"Lượt này chỉ dựng {sides[0]}. {'Podcast' if sides[0] == 'lesson' else 'Lesson'} giữ nguyên, không đụng tới."]
+    out += ["", f"Video nằm trong kho R2 riêng của kênh. Lấy về đúng thư mục trên Mac: `python3 working-space/tools/auto/stage2.py get {ident}`"]
+    warned = [f"- {WHAT[s]} {WHAT[f]}: {w}" for s in sides for f in P.FORMS for w in note[f"video-{s}-{f}"]["warnings"]]
     if warned:
         look = True
         out += ["", "**Bảng phấn cần xem kỹ:**", *warned]
-    for side in SIDES:
+    for side in sides:
         v = note[f"voice-{side}"]
         wrong, rest = [o for o in v["listen"] if o["misread"]], [o for o in v["listen"] if not o["misread"]]
         def row(o):
@@ -429,11 +510,11 @@ def body(ident: str, title: str, branch: str) -> tuple[str, bool]:
             out += ["", f"<details><summary>{WHAT[side]}: {len(rest)} chỗ máy nghe khác kịch bản, thường là tên riêng</summary>", "", *map(row, rest), "", "</details>"]
     if repo:
         out += ["", "**Xem nhanh:**"]
-        for side in SIDES:
+        for side in sides:
             for form in P.FORMS:
                 out += ["", f"{WHAT[side]} {WHAT[form]}", f"![{side} {form}](https://raw.githubusercontent.com/{repo}/{branch}/working-space/episodes/scenario/{ident}/auto/preview/{side}-{form}.jpg)"]
     out += ["", "**Merge = duyệt giọng và video.** Câu nào đọc chưa ưng: chạy lại `stage-2-video` với ID này, ghi số câu vào ô `redo_podcast` hoặc `redo_lesson`. "
-            "Giọng khách đọc lại sẽ y hệt, nên muốn khác thì phải sửa lời.", "", "🤖 Generated with [Claude Code](https://claude.com/claude-code)"]
+            + ("Giọng khách đọc lại sẽ y hệt, nên muốn khác thì phải sửa lời." if "podcast" in sides else ""), "", "🤖 Generated with [Claude Code](https://claude.com/claude-code)"]
     return "\n".join(out), look
 
 
@@ -446,16 +527,17 @@ def git(*args: str) -> str:
 
 def finish(a) -> int:
     import select_episode
-    ident, title, branch = a.id, select_episode.select(WS, a.id)["title"], f"auto/{a.id}-video"
-    if found := problems(ident):
-        say("**Chưa mở PR:** " + "; ".join(found))
+    sides = sides_of(a.side)
+    ident, title, branch = a.id, select_episode.select(WS, a.id)["title"], f"auto/{a.id}-{'video' if a.side == 'both' else a.side + '-video'}"
+    if found := problems(ident, sides):
+        say(f"**{ident} chưa mở PR:** " + "; ".join(found))
         return 1
-    cast(WS, ident)
-    for side in SIDES:   # these take effect when the pull request is merged, which is the approval
+    cast(WS, ident, sides)
+    for side in sides:   # these take effect when the pull request is merged, which is the approval
         for stage in ("audio", "video"):
             pair_status.record(WS, ident, side, stage)
-    text, look = body(ident, title, branch)
-    heading = f"{'[NGHE KỸ] ' if look else ''}{ident}: video ({title})"
+    text, look = body(ident, title, branch, sides)
+    heading = f"{'[NGHE KỸ] ' if look else ''}{ident}: {'video' if a.side == 'both' else 'video ' + a.side} ({title})"
     if a.no_remote:
         say(f"\n(không mở PR)\n{heading}\n\n{text}")
         return 0
@@ -463,7 +545,7 @@ def finish(a) -> int:
     git("add", "-A", "--", *[f"working-space/{p}" for p in (f"episodes/scenario/{ident}", f"publish/media/{ident}", VOICES)])
     git("-c", f"user.name={BOT[0]}", "-c", f"user.email={BOT[1]}", "commit", "-q", "-m", f"{ident}: audio và video")
     git("push", "-q", "--force", "origin", f"HEAD:refs/heads/{branch}")
-    for side in SIDES:
+    for side in sides:
         for form in P.FORMS:
             video = P.video_file(WS, ident, side, form)
             run("sh", R2, "put", video, f"{ident}/{video.name}", show=False)
@@ -480,17 +562,30 @@ def finish(a) -> int:
 
 
 # ---------------------------------------------------------------- get
+def on_r2(ident: str, side: str) -> list[Path]:
+    """Where the videos of one side go, for those that are on R2."""
+    found = []
+    for to in (P.video_file(WS, ident, side, form) for form in P.FORMS):
+        code = subprocess.run(["sh", R2, "exists", f"{ident}/{to.name}"]).returncode
+        if code not in (0, 1):
+            raise SystemExit("Không hỏi được R2: mất mạng, hoặc máy này chưa có khoá R2. Chưa chép gì.")
+        found += [to] if code == 0 else []
+    return found
+
+
 def get(a) -> int:
-    """Bring the four videos to their folders. A different file that is there is not replaced."""
-    ident, waiting = a.id, []
-    if not P.ID.fullmatch(ident):
-        raise SystemExit(f"ID không đúng dạng: {ident!r}")
+    """Bring the videos of each ID to their folders. A side that was never made is left out; a different file that is there is not replaced."""
+    waiting = []
+    if wrong := [i for i in a.id if not P.ID.fullmatch(i)]:
+        raise SystemExit(f"ID không đúng dạng: {', '.join(map(repr, wrong))}")
     with tempfile.TemporaryDirectory() as t:
-        for side in SIDES:
-            for form in P.FORMS:
-                to = P.video_file(WS, ident, side, form)
-                if subprocess.run(["sh", R2, "exists", f"{ident}/{to.name}"]).returncode:
-                    raise SystemExit(f"Không thấy {ident}/{to.name} trên R2: stage 2 chưa chạy xong, hoặc máy này chưa có khoá R2. Chưa chép gì.")
+        found = {(ident, side): on_r2(ident, side) for ident in a.id for side in SIDES}
+        for ident in a.id:
+            half = [s for s in SIDES if len(found[ident, s]) == 1]
+            if half or not any(found[ident, s] for s in SIDES):
+                raise SystemExit(f"{ident}: {'thiếu một video của ' + half[0] if half else 'không thấy video nào'} trên R2, stage 2 chưa chạy xong. Chưa chép gì.")
+        for (ident, side), files in found.items():
+            for to in files:
                 print(f"tải {to.name}", flush=True)
                 run("sh", R2, "get", f"{ident}/{to.name}", Path(t) / to.name, show=False)
                 waiting.append((Path(t) / to.name, to))
@@ -508,8 +603,10 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="command", required=True)
     p = sub.add_parser("prep")
-    p.add_argument("--episode", default="")
+    p.add_argument("--episode", default="", help="one ID, or several lessons with a space or a comma between them")
+    p.add_argument("--side", choices=CHOICES, default="both")
     p.add_argument("--since", default="")
+    p.add_argument("--redo", default="", help="line numbers to read again; one ID only")
     p.add_argument("--again", action="store_true")
     p = sub.add_parser("voice")
     p.add_argument("id")
@@ -522,9 +619,10 @@ def main() -> int:
     p.add_argument("form", choices=P.FORMS)
     p = sub.add_parser("finish")
     p.add_argument("id")
+    p.add_argument("--side", choices=CHOICES, default="both")
     p.add_argument("--no-remote", action="store_true")
     p = sub.add_parser("get")
-    p.add_argument("id")
+    p.add_argument("id", nargs="+")
     p.add_argument("--force", action="store_true")
     a = ap.parse_args()
     return {"prep": prep, "voice": voice, "render": render, "finish": finish, "get": get}[a.command](a)

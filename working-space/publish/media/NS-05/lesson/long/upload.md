@@ -1,6 +1,6 @@
 # NS-05 — Lesson
 
-Bộ này của video **lesson**. Bộ của podcast ở `../NS-05/`.
+Bộ này của video **lesson**. Bộ của podcast ở `../../podcast/long/`.
 
 File: `publish/media/NS-05/lesson/long/NS-05-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `NS-05-lesson.en.srt`.
 
@@ -9,7 +9,7 @@ File: `publish/media/NS-05/lesson/long/NS-05-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-NS-05 | Lesson | Shadowing English: what did studies measure? | Reading aloud and free talk
+NS-05 | Lesson | Shadowing English: copy a voice, then talk freely | Two speaking steps
 ```
 
 ## Mô tả
@@ -17,20 +17,21 @@ NS-05 | Lesson | Shadowing English: what did studies measure? | Reading aloud an
 Dán vào ô Description.
 
 ```text
-Shadowing English: what did studies measure?
+Shadowing English: copy a voice, then talk freely.
 
-A short chalkboard lesson in easy English. Narron writes each word on the board as you hear it.
+A short chalkboard lesson in easy English. Narron writes the words on the board as you hear them.
 
-What one review of forty-four studies says.
-Shadowing can help some things, such as how easy you are to follow, and fluency.
-For single sounds, the results are not clear.
-Many studies used controlled speaking, like reading aloud. Reading better may not mean talking better.
+What is shadowing? You copy a voice while it is still talking.
+What can it do? One review of forty-four studies says shadowing can help you speak more clearly. Reading better may not mean talking better.
+Step one, copy the voice: listen once and read along, then look away and speak with the voice. I usually have lunch at my desk.
+Step two, talk freely: same topic, your own words, no reading. Today I had soup.
+Something to do tomorrow: a clip with a script, one short sentence, then ten seconds of your own.
 
-At the end, it's your turn to practise.
+In the middle, it's your turn to do both steps with one sentence: I take the bus to work.
 
-Then listen to the podcast. Asha records a card, read aloud, for a friend called Idris. Idris writes back. What does Idris say he can do?
+Then listen to the podcast NS-05. Asha can read a card well, but she has something to tell her friend Idris, and it is not on the card. She sends him a recording of the card. What does Idris write back?
 
-Say one thing about your morning, without reading.
+How do you go to work or school? Answer in one line.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
@@ -47,26 +48,27 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-NS-05 | Lesson | Shadowing tiếng Anh: nghiên cứu đo gì? | Đọc thành tiếng và nói tự do
+NS-05 | Lesson | Shadowing tiếng Anh: chép giọng, rồi tự nói | Hai bước luyện nói
 ```
 
 ### Mô tả
 
 ```text
-Shadowing tiếng Anh: nghiên cứu đo gì?
+Shadowing tiếng Anh: chép giọng, rồi tự nói.
 
 Bài học ngắn trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
 
-Một bài tổng quan 44 nghiên cứu nói gì.
-Shadowing có thể giúp vài mặt, như độ dễ theo dõi và độ trôi chảy.
-Với từng âm riêng, kết quả chưa rõ.
-Nhiều nghiên cứu đo bài nói có kiểm soát, như đọc thành tiếng. Đọc hay hơn chưa chắc là nói hay hơn.
+Shadowing là gì? Bạn chép theo một giọng trong khi giọng đó vẫn đang nói.
+Nó giúp được gì? Một bài tổng quan 44 nghiên cứu nói shadowing có thể giúp bạn nói rõ hơn. Đọc hay hơn chưa chắc là nói chuyện hay hơn.
+Bước một, chép giọng: nghe một lần và đọc theo, rồi rời mắt khỏi chữ và nói cùng lúc với giọng. I usually have lunch at my desk.
+Bước hai, nói tự do: cùng chủ đề, lời của bạn, không đọc. Today I had soup.
+Việc cho ngày mai: một đoạn audio có kèm chữ, một câu ngắn, rồi mười giây nói bằng lời của bạn.
 
-Cuối bài đến lượt bạn luyện.
+Giữa bài đến lượt bạn làm cả hai bước với một câu: I take the bus to work.
 
-Sau đó hãy nghe podcast. Asha thu âm một tấm thẻ, đọc thành tiếng, gửi bạn là Idris. Idris nhắn lại. Ông nói ông làm được gì?
+Sau đó hãy nghe podcast NS-05. Asha đọc một tấm thẻ rất tốt, nhưng cô có điều muốn nói với bạn mình là Idris, và điều đó không có trên thẻ. Cô gửi Idris bản ghi đọc tấm thẻ. Idris viết lại gì?
 
-Hãy nói một điều về buổi sáng của bạn, không đọc.
+How do you go to work or school? Trả lời bằng một câu tiếng Anh.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu

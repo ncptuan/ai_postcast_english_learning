@@ -8,7 +8,7 @@ Trục: **will và going to**, phân biệt theo lúc quyết định. **going t
 
 Dự đoán bằng will hoặc going to **không** thuộc tập này: path giao cho B1-02 «Đoán sẽ», và Core Inventory đặt «will and going to, for prediction» ở B1 [1][2].
 
-going to cho kế hoạch đã dạy ở tập A1-10. Tập này không dạy lại từ đầu, mà đặt nó cạnh will.
+going to cho kế hoạch đã dạy ở tập A1-10. Podcast không dạy lại từ đầu, mà đặt nó cạnh will. Lesson phải tự đứng được, nên nhắc lại dạng going to với mọi ngôi và câu hỏi What (mục «Bản đồ bài giảng»).
 
 ## Ba từ của tập
 
@@ -32,7 +32,7 @@ Blog Cambridge nói thường không dùng will cho kế hoạch hay ý định 
 
 ## Câu tập này dùng
 
-Câu được dạy, được trích làm ví dụ, và câu trong bài lesson: chỉ những câu dưới đây, hoặc câu đã in trong mục «Ba từ của tập», «Hai cách nói», «Bảng dạng» và «Dễ tưởng đổi được cho nhau». Lời trong chuyện podcast được đặt câu mới, miễn chỉ dùng đúng hai khung đã khoá (am/is/are + going to + nguyên mẫu; will, 'll, won't + nguyên mẫu) đúng việc dùng ở trên, với động từ đời thường bậc A2. Một ngoại lệ: câu trả lời của người học được ghép khung I'm going to hoặc I'll với cụm động từ đã có trong các câu đó (ví dụ I'll do the shopping). Đó là câu ghép từ hai mẫu có nguồn, không phải câu in sẵn.
+Câu được dạy và được trích làm ví dụ (lesson thêm các câu ở mục «Câu cho lesson»): chỉ những câu dưới đây, hoặc câu đã in trong mục «Ba từ của tập», «Hai cách nói», «Bảng dạng» và «Dễ tưởng đổi được cho nhau». Lời trong chuyện podcast được đặt câu mới, miễn chỉ dùng đúng hai khung đã khoá (am/is/are + going to + nguyên mẫu; will, 'll, won't + nguyên mẫu) đúng việc dùng ở trên, với động từ đời thường bậc A2. Một ngoại lệ: câu trả lời của người học được ghép khung I'm going to hoặc I'll với cụm động từ đã có trong các câu đó (ví dụ I'll do the shopping). Đó là câu ghép từ hai mẫu có nguồn, không phải câu in sẵn.
 
 Đối chiếu (cốt lõi của tập):
 
@@ -73,7 +73,62 @@ will trong thông báo («The train will now depart from Platform 9») là báo 
 | Câu hỏi yes/no | đảo am/is/are: Are you going to study this weekend? [1] Is he going to jog? [10] | đảo will: Will you carry this for me, please? [8] Will she ask? [11] |
 | Câu hỏi what | What are you going to do next year? [7] What are you going to get for Sophie's birthday? [6] | chưa có câu đã in; không dạy |
 
-Câu trả lời ngắn (Yes, I am. / Yes, I will.) chưa có nguồn đọc được trong lần này. Không dạy. Người học trả lời bằng câu đầy đủ với I'm going to hoặc I'll.
+Câu trả lời ngắn: lesson dạy (bản đồ D3 và D6). going to có câu in: «Are you going to buy a new T-shirt? Yes, I am.», «Is she going to have pizza for dinner? No, she isn't.» [13]. will chỉ có chỉ dẫn chung rằng bậc A2 gồm câu trả lời ngắn [15] [16]; «Yes, I will.» và «No, I won't.» là câu ghép, ghi ở `auto/gaps.md`. Podcast không dùng câu trả lời ngắn để dạy.
+
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | am, is hoặc are, rồi going to, rồi động từ: I am; he, she, it is; you, we, they are [1] [13] | `I'm going to phone Mum after dinner.` `He's going to buy a car.` `They're going to watch a film.` | có |
+| D2 | dạng | Phủ định của going to: not đứng sau am, is, are [9] [12] [13] | `We're not going to do the race!` `He isn't going to play football.` | có |
+| D3 | dạng | Câu hỏi yes/no đưa am, is, are lên trước; trả lời ngắn lặp lại am, is, are [1] [13] | `Are you going to study this weekend?` `Yes, I am.` `No, she isn't.` | |
+| D4 | dạng | Câu hỏi về kế hoạch bắt đầu bằng What [6] [7] [13] | `What are you going to do tonight?` | |
+| D5 | dạng | will rồi động từ; khi nói rút thành 'll; giống nhau với mọi ngôi [8] [11] [14] | `I'll help you.` `She'll help you.` | có |
+| D6 | dạng | Phủ định won't; câu hỏi đưa will lên trước; trả lời ngắn [11] [14] [15] [16] | `I won't be late.` `Will you be at home tonight?` `Yes, I will.` `No, I won't.` | |
+| C1 | cách tạo | Sau going to và sau will, động từ giữ dạng đầu, không thêm s; sau will không có to [11] [13] [14] | `Say buy, not buys.` `Say help, not helps.` | |
+| U1 | dùng khi | going to: việc đã quyết trước lúc nói [1] [5] | `before now` `I'm going to see John on Saturday.` | có |
+| U2 | dùng khi | will: quyết ngay lúc nói [1] [5] | `There's no milk.` `I'll buy some.` | có |
+| U3 | dùng khi | will: đề nghị giúp [1] [8] | `I'll help you.` `I'll do the shopping.` | có |
+| U4 | dùng khi | will: lời hứa [8] [16] | `I'll call you tomorrow.` `I won't forget.` | |
+| U5 | dùng khi | will trong thông báo ở ga hoặc sân bay: báo tin, không phải người nói vừa quyết [4] | `The train will now depart from Platform 9.` `Depart means leave.` | có |
+| S1 | dấu hiệu | tonight, tomorrow, this weekend, on Saturday cho biết lúc nào và thường đứng cuối câu; chúng không tự chọn hộ will hay going to [1] [6] [13] | `tonight` `tomorrow` `this weekend` `on Saturday` | |
+| N1 | không dùng khi | Kế hoạch đã có từ trước thì thường không dùng will; dùng going to [6] | `I'm going to call Louisa tonight.` | |
+| L1 | lỗi hay gặp | Bỏ quên am, is, are trước going to [13] | `I'm going to phone.` | có |
+| L2 | lỗi hay gặp | Thêm to sau will hoặc 'll [11] [14] | `I'll buy.` | có |
+| L3 | lỗi hay gặp | I'm going to the shops nói về nơi đến, không phải dạng kế hoạch; kế hoạch cần động từ sau going to [5] [7] | `I'm going to the shops.` `I'm going to go to the supermarket` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu dựng từ một mẫu có nguồn với từ quen ở bậc này.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | I'm going to phone Mum after dinner. | nhà | in ở [5], câu chung với podcast |
+| 2 | He's going to buy a car. | mua sắm | in ở [1] mục 74 (in thêm next year) |
+| 3 | They're going to watch a film. | bạn bè | in ở [13] (in thêm this weekend) |
+| 4 | We're not going to do the race! | thể thao | in ở [12] |
+| 5 | He isn't going to play football. | bạn bè | ghép, mẫu He isn't going to ride a bike [13] |
+| 6 | Are you going to study this weekend? / Yes, I am. | học | in ở [1]; trả lời ở [13] |
+| 7 | Is she going to have pizza for dinner? / No, she isn't. | ăn uống | in ở [13] |
+| 8 | What are you going to do tonight? / I'm going to cook. | nhà | ghép, mẫu What are we going to do tonight? [13] |
+| 9 | I'll help you. / She'll help you. / They'll help you. | bạn bè | câu đầu in ở [1]; hai câu sau ghép từ bảng 'll [11] |
+| 10 | I won't be late. | công việc | ghép, mẫu won't + động từ [14] |
+| 11 | Will you be at home tonight? / Yes, I will. / No, I won't. | nhà | ghép, mẫu Will you…? [14] và câu trả lời ngắn [15] [16] |
+| 12 | I'm going to see John on Saturday. | bạn bè | in ở [1] |
+| 13 | There's no milk. I'll buy some. | mua sắm | in ở [5] (in thêm when I go to the shops) |
+| 14 | Don't worry, I'll do the shopping. | mua sắm | in ở [6] |
+| 15 | I'll call you tomorrow. / I won't forget. | bạn bè | ghép, mẫu lời hứa [8]; I won't forget my friends… [14] |
+| 16 | The train will now depart from Platform 9. | đi lại | in ở [4], câu chung với podcast |
+| 17 | I'm going to call Louisa tonight. | bạn bè | in ở [1] |
+| 18 | I'll do it after dinner. | nhà | in ở [1] |
+| 19 | I'm going to the shops. / I'm going to go to the supermarket after work. | mua sắm | câu sau in ở [5]; câu đầu ghép, mẫu I'm going + to + nơi chốn [7] |
+| 20 | He's going to buy a new phone. | mua sắm | ghép, mẫu câu 2 |
+| 21 | I'll close the window. | nhà | ghép, mẫu đề nghị giúp [8] |
+| 22 | I'm going to visit my grandma in May. | gia đình | ghép, mẫu câu 12 |
+| 23 | She isn't going to work tonight. | công việc | ghép, mẫu câu 5 |
+| 24 | I'm going to cook tonight. | nhà | ghép, mẫu câu 17 |
 
 ## Chức năng và cụm
 
@@ -110,7 +165,7 @@ Người học nghe hoặc đọc một thông báo ngắn ở ga hoặc sân ba
 ## Việc còn mở
 
 1. Nhãn bậc theo từng nghĩa trên Cambridge Dictionary cho delay, platform, flight: trang trả 403. Oxford Learner's Dictionaries cũng 403. Mức dùng hiện tại là danh sách A2 Key (một nhà in).
-2. Câu trả lời ngắn cho going to và will.
+2. Câu trả lời ngắn của will: chưa trang nào đã mở in nguyên «Yes, I will.» / «No, I won't.» (going to đã có [13]).
 3. Cambridge Grammar (trang will, be going to) trả 403 trong lần này; xác nhận từ Cambridge lấy từ blog Cambridge Dictionary [6]. Blog không in bảng phủ định và câu hỏi.
 4. Phủ định going to: trong năm nhà in chính chỉ British Council in [9][12]; EF [10] là trang ngoài danh sách. Câu hỏi yes/no với will: chỉ British Council [8]. Thông báo ngắn: chỉ British Council [4]. Câu hỏi what với will: chưa có. Core Inventory và LearnEnglish cùng gốc British Council, nên độ độc lập giữa hai nguồn này hạn chế.
 5. CEFR trên coe.int trả 403; can-do lấy từ poster Core Inventory [2].
@@ -141,3 +196,11 @@ Người học nghe hoặc đọc một thông báo ngắn ở ga hoặc sân ba
 [11] EF. «Simple future tense». Đọc 2026-12-23. https://www.ef.com/wwen/english-resources/english-grammar/simple-future-tense/
 
 [12] British Council LearnEnglish Teens. «Future forms», B1–B2. Đọc 2026-12-23. https://learnenglishteens.britishcouncil.org/grammar/b1-b2-grammar/future-forms
+
+[13] British Council LearnEnglish Kids. «Going to - plans». Đọc 2026-12-26. https://learnenglishkids.britishcouncil.org/en/grammar-practice/going-plans
+
+[14] British Council LearnEnglish Kids. «Will - future predictions». Đọc 2026-12-26. https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/will-future-predictions
+
+[15] Cambridge English. *Young Learners Handbook*, 2024, A2 Flyers, tr. 77 (dạng will, gồm câu trả lời ngắn). Đọc qua bản trích `working-space/docs/lesson-review-2026-12-26-nguon.md`.
+
+[16] Cambridge English. *A2 Key Handbook*, 2020, «Language specifications», tr. 49–51 (will cho đề nghị và lời hứa; câu trả lời ngắn). Đọc qua cùng bản trích.

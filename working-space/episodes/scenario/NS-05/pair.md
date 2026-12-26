@@ -4,7 +4,7 @@
 
 ## Ý chính
 
-Một bài review đo gì sau khi luyện shadowing: phần nào có thể giúp, phần nào chưa rõ, và phần lớn đo trên bài nói có kiểm soát.
+Shadowing có thể giúp nói rõ hơn, còn nói tự do thì chưa chắc. Người xem làm hai việc: chép giọng một câu ngắn, rồi nói về cùng chủ đề bằng lời của mình.
 
 ## Câu chung
 
@@ -17,12 +17,12 @@ Lấy nguyên văn từ podcast.
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | 44 nghiên cứu, năm thước, segmental chưa rõ, nhận xét của người học, thử đọc một câu rồi nói tự do |
-| Chỉ podcast có | Chuyện Asha, cây dương xỉ, Idris, cái bình tưới, tấm thẻ |
+| Chỉ lesson dạy | Một review 44 nghiên cứu, hai bước copy the voice và talk freely, mẫu của Narron, người xem làm cả hai bước, việc cho ngày mai và cách tự kiểm |
+| Chỉ podcast có | Chuyện Asha, cây dương xỉ, Idris, cái bình tưới, tấm thẻ, intelligibility, accentedness |
 
 ## Việc giao nghe
 
-Asha gửi Idris bản ghi đọc tấm thẻ. Idris viết lại câu gì, và câu đó thuộc thước nào?
+Asha gửi Idris bản ghi đọc tấm thẻ. Idris viết lại gì?
 
 **Đáp án, không đưa vào lesson:** `This Wednesday he wrote, "I can follow you".`
 
@@ -30,7 +30,7 @@ Asha gửi Idris bản ghi đọc tấm thẻ. Idris viết lại câu gì, và 
 
 | Bên | Tiêu đề |
 | --- | --- |
-| Lesson | Shadowing English: what did studies measure? \| Reading aloud and free talk \| Narron English Lesson |
+| Lesson | Shadowing English: copy a voice, then talk freely \| Two speaking steps \| Narron English Lesson |
 | Podcast | The fern on Asha's sink \| What shadowing measures, American accent \| Narron English Podcast |
 
 ## Link YouTube

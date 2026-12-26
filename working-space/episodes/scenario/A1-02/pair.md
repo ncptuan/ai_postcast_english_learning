@@ -4,7 +4,7 @@
 
 ## Ý chính
 
-Hiện tại đơn, cho việc xảy ra đều và điều đúng ở hiện tại. Cùng lần đó: trạng từ tần suất, và and, but, because.
+Hiện tại đơn, cho việc xảy ra đều và điều đúng lâu dài, cùng trạng từ tần suất và and, but, because. Lesson dạy trọn điểm này ở bậc A1: dạng, cách tạo, lúc dùng, từ đi kèm, lúc không dùng và lỗi hay gặp. Podcast dùng một lát: he, she, it thêm -s, don't và doesn't, always đứng trước động từ.
 
 ## Câu chung
 
@@ -18,7 +18,7 @@ Lấy nguyên văn từ podcast, và đều có trong đặc tả. Cả ba có t
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | Vị trí always, usually, often, sometimes, never; thêm -s, go thành goes; doesn't và does đi với động từ nguyên mẫu; and, but, because qua câu ví dụ; ba câu hỏi |
+| Chỉ lesson dạy | Trả lời ngắn (D5), câu hỏi Where và How often (D6), goes, watches, studies, has, does (C1, C2), đủ năm trạng từ kèm nghĩa và vị trí sau be (S1, S2), việc đang xảy ra và am, is, are, who (N1, N2), ba lỗi hay gặp, năm câu hỏi |
 | Chỉ podcast có | Chuyện tuần của Mateo: xe buýt, việc lúc bảy giờ, em gái Ana, Luis và trận bóng thứ Bảy, nhạc ban đêm; từ music |
 
 ## Việc giao nghe
@@ -31,7 +31,7 @@ Mateo nói một câu về em gái, có một từ sai. Từ nào sai, và từ 
 
 | Bên | Tiêu đề |
 | --- | --- |
-| Lesson | Present simple: I play, she plays \| don't, doesn't, do, does \| Narron English Lesson |
+| Lesson | Present simple: I play, she plays \| don't, do you, always, never \| Narron English Lesson |
 | Podcast (đã có, giữ nguyên) | Say what you do in English \| His week at the table, Mexican accent \| Narron English Podcast |
 
 ## Link YouTube

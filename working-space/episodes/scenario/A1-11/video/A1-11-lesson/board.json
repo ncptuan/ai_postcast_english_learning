@@ -1,869 +1,192 @@
-{
- "id": "A1-11",
- "ops": [
-  {
-   "write": "m1",
-   "line": 1,
-   "text": "I love swim.",
-   "slot": "a109_r1",
-   "from": "I:1"
-  },
-  {
-   "write": "m2",
-   "line": 1,
-   "text": "I don't like wait.",
-   "slot": "a109_r2",
-   "from": "I:2"
-  },
-  {
-   "write": "m3",
-   "line": 1,
-   "text": "I hate be late.",
-   "slot": "a109_r3",
-   "from": "I:3"
-  },
-  {
-   "strike": "m1.2",
-   "id": "k1",
-   "at": "1:In"
-  },
-  {
-   "strike": "m2.3",
-   "id": "k2",
-   "at": "1:three"
-  },
-  {
-   "strike": "m3.2",
-   "id": "k3",
-   "at": "1:something"
-  },
-  {
-   "erase": "all",
-   "at": "2:mistakes"
-  },
-  {
-   "write": "i2",
-   "line": 2,
-   "text": "ing",
-   "slot": "a109_r2",
-   "from": "ing",
-   "accent": [
-    "ing"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "4:^"
-  },
-  {
-   "write": "a4",
-   "line": 4,
-   "text": "like, love, or hate",
-   "slot": "a109_r1",
-   "from": "like",
-   "accent": [
-    "like",
-    "love",
-    "hate"
-   ]
-  },
-  {
-   "draw": "dn",
-   "figure": "a109_down",
-   "at": "4:put",
-   "slot": "a109_r2",
-   "dur": 0.7
-  },
-  {
-   "write": "b4",
-   "line": 4,
-   "text": "verb with ing.",
-   "slot": "a109_r3",
-   "from": "verb",
-   "accent": [
-    "ing"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "t5",
-   "line": 5,
-   "text": "to",
-   "slot": "a109_o4",
-   "from": "to"
-  },
-  {
-   "erase": "all",
-   "at": "6:^"
-  },
-  {
-   "write": "s6",
-   "line": 6,
-   "text": "swim, swimming.",
-   "slot": "a109_r1",
-   "accent": [
-    "swimming"
-   ],
-   "size": "key"
-  },
-  {
-   "draw": "sw",
-   "figure": "swimmer",
-   "at": "6:swimming",
-   "slot": "fig",
-   "dur": 1.2
-  },
-  {
-   "write": "n6",
-   "line": 6,
-   "text": "the thing you do.",
-   "slot": "a109_r2",
-   "from": "the:2"
-  },
-  {
-   "erase": "all",
-   "at": "7:^"
-  },
-  {
-   "write": "s7",
-   "line": 7,
-   "text": "I love swimming.",
-   "slot": "a109_r1",
-   "from": "I",
-   "accent": [
-    "love",
-    "swimming"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "s8",
-   "line": 8,
-   "text": "first love, then swimming.",
-   "slot": "a109_o2",
-   "from": "First",
-   "accent": [
-    "love",
-    "swimming"
-   ]
-  },
-  {
-   "erase": [
-    "s8"
-   ],
-   "at": "9:^"
-  },
-  {
-   "draw": "ht",
-   "figure": "heart",
-   "at": "9:strong",
-   "slot": "fig",
-   "dur": 0.9,
-   "color": "yellow"
-  },
-  {
-   "write": "v9",
-   "line": 9,
-   "text": "very much.",
-   "slot": "a109_r2",
-   "from": "very"
-  },
-  {
-   "erase": "all",
-   "at": "10:^"
-  },
-  {
-   "write": "s10",
-   "line": 10,
-   "text": "I like reading.",
-   "slot": "a109_r1",
-   "from": "I",
-   "accent": [
-    "like",
-    "reading"
-   ],
-   "size": "key"
-  },
-  {
-   "draw": "bk",
-   "figure": "book_open",
-   "at": "10:reading",
-   "slot": "fig",
-   "dur": 1.1
-  },
-  {
-   "write": "a11",
-   "line": 11,
-   "text": "any book, on any day.",
-   "slot": "a109_o2",
-   "from": "any",
-   "accent": [
-    "any"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "12:^"
-  },
-  {
-   "write": "s12",
-   "line": 12,
-   "text": "I like sitting in the sun and doing nothing.",
-   "slot": "a109_top1",
-   "from": "I",
-   "accent": [
-    "sitting",
-    "doing"
-   ]
-  },
-  {
-   "draw": "ch",
-   "figure": "chair",
-   "at": "12:sitting",
-   "slot": "low",
-   "dur": 0.5
-  },
-  {
-   "draw": "si",
-   "figure": "sitter",
-   "at": "12:sitting",
-   "slot": "low",
-   "dur": 0.9,
-   "delay": 0.5
-  },
-  {
-   "draw": "su",
-   "figure": "sun_corner",
-   "at": "12:sun",
-   "slot": "low",
-   "dur": 0.8,
-   "color": "yellow",
-   "delay": 0.3
-  },
-  {
-   "erase": "all",
-   "at": "12:Sitting:2"
-  },
-  {
-   "write": "a12",
-   "line": 12,
-   "text": "Sitting",
-   "slot": "a109_r1",
-   "from": "Sitting:2",
-   "accent": [
-    "sitting"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "b12",
-   "line": 12,
-   "text": "doing",
-   "slot": "a109_r2",
-   "from": "doing:2",
-   "accent": [
-    "doing"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "c12",
-   "line": 12,
-   "text": "end in ing.",
-   "slot": "a109_r3",
-   "from": "end",
-   "accent": [
-    "ing"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "13:^"
-  },
-  {
-   "write": "s13",
-   "line": 13,
-   "text": "I hate being late.",
-   "slot": "a109_r1",
-   "from": "I",
-   "accent": [
-    "hate",
-    "being"
-   ]
-  },
-  {
-   "draw": "cl",
-   "figure": "clock",
-   "at": "13:late",
-   "slot": "fig",
-   "dur": 1.0
-  },
-  {
-   "write": "a14",
-   "line": 14,
-   "text": "strong word",
-   "slot": "a109_r2",
-   "from": "strong",
-   "accent": [
-    "strong"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "15:^"
-  },
-  {
-   "write": "x15",
-   "line": 15,
-   "text": "I hate be late.",
-   "slot": "a109_r2",
-   "from": "I"
-  },
-  {
-   "strike": "x15.2",
-   "id": "k15",
-   "at": "15:late"
-  },
-  {
-   "write": "v15",
-   "line": 15,
-   "text": "be needs ing",
-   "slot": "a109_r1",
-   "from": "be:3",
-   "accent": [
-    "ing"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": [
-    "x15",
-    "k15"
-   ],
-   "at": "15:I:2"
-  },
-  {
-   "write": "y15",
-   "line": 15,
-   "text": "I hate being late.",
-   "slot": "a109_r2",
-   "from": "I:2",
-   "accent": [
-    "being"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "16:^"
-  },
-  {
-   "write": "a16",
-   "line": 16,
-   "text": "you don't like something?",
-   "slot": "a109_o1",
-   "from": "you",
-   "accent": [
-    "dont"
-   ]
-  },
-  {
-   "write": "b16",
-   "line": 16,
-   "text": "don't before like.",
-   "slot": "a109_r2",
-   "from": "don't:2",
-   "accent": [
-    "dont"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "17:^"
-  },
-  {
-   "write": "s17",
-   "line": 17,
-   "text": "I don't like waiting for buses.",
-   "slot": "a109_r1",
-   "from": "I",
-   "accent": [
-    "dont",
-    "waiting"
-   ]
-  },
-  {
-   "draw": "wt",
-   "figure": "waiting",
-   "at": "17:waiting",
-   "slot": "who1",
-   "dur": 0.8
-  },
-  {
-   "draw": "bs",
-   "figure": "bus",
-   "at": "17:buses",
-   "slot": "who2",
-   "dur": 0.6
-  },
-  {
-   "erase": "all",
-   "at": "18:^"
-  },
-  {
-   "write": "a18",
-   "line": 18,
-   "text": "a cold morning",
-   "slot": "a109_r1",
-   "from": "a",
-   "accent": [
-    "cold"
-   ]
-  },
-  {
-   "draw": "st",
-   "figure": "street",
-   "at": "18:stop",
-   "slot": "fig",
-   "dur": 0.5
-  },
-  {
-   "draw": "wt2",
-   "figure": "waiting",
-   "at": "18:stop",
-   "slot": "fig",
-   "dur": 1.2,
-   "delay": 0.5
-  },
-  {
-   "write": "b18",
-   "line": 18,
-   "text": "That is waiting.",
-   "slot": "a109_r2",
-   "from": "That",
-   "accent": [
-    "waiting"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "19:^"
-  },
-  {
-   "write": "a19",
-   "line": 19,
-   "text": "It's waiting, with ing on the end.",
-   "slot": "a109_r1",
-   "from": "It's",
-   "accent": [
-    "waiting",
-    "ing"
-   ]
-  },
-  {
-   "write": "x19",
-   "line": 19,
-   "text": "I don't like wait.",
-   "slot": "a109_r3",
-   "from": "I"
-  },
-  {
-   "strike": "x19.3",
-   "id": "k19",
-   "at": "19:wait"
-  },
-  {
-   "erase": "all",
-   "at": "20:friend"
-  },
-  {
-   "write": "q20",
-   "line": 20,
-   "text": "Do you like dancing?",
-   "slot": "a109_o1",
-   "from": "Do",
-   "accent": [
-    "dancing"
-   ]
-  },
-  {
-   "draw": "da",
-   "figure": "dancer",
-   "at": "20:dancing",
-   "slot": "low",
-   "dur": 0.9
-  },
-  {
-   "erase": [
-    "da"
-   ],
-   "at": "21:^"
-  },
-  {
-   "write": "o1",
-   "line": 21,
-   "text": "Do",
-   "slot": "a109_c1",
-   "accent": [
-    "do"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "o2",
-   "line": 21,
-   "text": "you",
-   "slot": "a109_c2",
-   "from": "you",
-   "size": "key"
-  },
-  {
-   "write": "o3",
-   "line": 21,
-   "text": "like",
-   "slot": "a109_c3",
-   "from": "like",
-   "size": "key"
-  },
-  {
-   "write": "o4",
-   "line": 21,
-   "text": "dancing.",
-   "slot": "a109_c4",
-   "from": "dancing",
-   "accent": [
-    "dancing"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": [
-    "o1",
-    "o2",
-    "o3",
-    "o4"
-   ],
-   "at": "22:^"
-  },
-  {
-   "write": "k22",
-   "line": 22,
-   "text": "keeps its ing",
-   "slot": "a109_r2",
-   "from": "keeps",
-   "accent": [
-    "ing"
-   ],
-   "size": "key"
-  },
-  {
-   "draw": "da2",
-   "figure": "dancer",
-   "at": "22:question",
-   "slot": "fig",
-   "dur": 0.9
-  },
-  {
-   "erase": "all",
-   "at": "23:^"
-  },
-  {
-   "write": "a23",
-   "line": 23,
-   "text": "ask a new friend",
-   "slot": "a109_r1",
-   "from": "ask"
-  },
-  {
-   "draw": "tp",
-   "figure": "two_people",
-   "at": "23:friend",
-   "slot": "fig",
-   "dur": 0.9
-  },
-  {
-   "write": "b23",
-   "line": 23,
-   "text": "listen to the answer.",
-   "slot": "a109_o2",
-   "from": "listen",
-   "accent": [
-    "listen"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "24:^"
-  },
-  {
-   "write": "yt",
-   "line": 24,
-   "text": "Your turn",
-   "slot": "title",
-   "from": "Your",
-   "size": "key"
-  },
-  {
-   "write": "h25",
-   "line": 25,
-   "text": "be",
-   "slot": "a109_r3",
-   "from": "be",
-   "accent": [
-    "be"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "q25",
-   "line": 25,
-   "text": "1. I hate _____ late.",
-   "slot": "a109_o2",
-   "from": "I"
-  },
-  {
-   "write": "an26",
-   "line": 26,
-   "text": "being",
-   "slot": "a109_r2",
-   "accent": [
-    "being"
-   ],
-   "over": "q25.3"
-  },
-  {
-   "erase": "all",
-   "at": "27:^",
-   "keep": [
-    "yt"
-   ]
-  },
-  {
-   "write": "h27",
-   "line": 27,
-   "text": "wait",
-   "slot": "a109_r3",
-   "from": "wait",
-   "accent": [
-    "wait"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "q27",
-   "line": 27,
-   "text": "2. I don't like _______ for buses.",
-   "slot": "a109_r2",
-   "from": "I"
-  },
-  {
-   "write": "an28",
-   "line": 28,
-   "text": "waiting",
-   "slot": "a109_r2",
-   "accent": [
-    "waiting"
-   ],
-   "over": "q27.4"
-  },
-  {
-   "erase": "all",
-   "at": "29:^",
-   "keep": [
-    "yt"
-   ]
-  },
-  {
-   "write": "h29",
-   "line": 29,
-   "text": "dance",
-   "slot": "a109_r3",
-   "from": "dance",
-   "accent": [
-    "dance"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "q29",
-   "line": 29,
-   "text": "3. Do you like _______",
-   "slot": "a109_o2",
-   "from": "Do"
-  },
-  {
-   "write": "an30",
-   "line": 30,
-   "text": "dancing",
-   "slot": "a109_r2",
-   "accent": [
-    "dancing"
-   ],
-   "over": "q29.4"
-  },
-  {
-   "erase": "all",
-   "at": "31:^"
-  },
-  {
-   "write": "a31",
-   "line": 31,
-   "text": "like, love, or hate",
-   "slot": "a109_r1",
-   "from": "like",
-   "accent": [
-    "like",
-    "love",
-    "hate"
-   ]
-  },
-  {
-   "write": "b31",
-   "line": 31,
-   "text": "don't like.",
-   "slot": "a109_r3",
-   "from": "don't",
-   "accent": [
-    "dont"
-   ]
-  },
-  {
-   "write": "c31",
-   "line": 31,
-   "text": "Do you like.",
-   "slot": "a109_r4",
-   "from": "Do:2"
-  },
-  {
-   "write": "i31",
-   "line": 31,
-   "text": "ing.",
-   "slot": "a109_r2",
-   "from": "ing",
-   "accent": [
-    "ing"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "32:I"
-  },
-  {
-   "write": "a32",
-   "line": 32,
-   "text": "I love swimming.",
-   "slot": "a109_r1",
-   "accent": [
-    "swimming"
-   ]
-  },
-  {
-   "write": "b32",
-   "line": 32,
-   "text": "I don't like waiting for buses.",
-   "slot": "a109_r2",
-   "from": "I:2",
-   "accent": [
-    "waiting"
-   ]
-  },
-  {
-   "write": "c32",
-   "line": 32,
-   "text": "I hate being late.",
-   "slot": "a109_r3",
-   "from": "I:3",
-   "accent": [
-    "being"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "33:our"
-  },
-  {
-   "write": "a33",
-   "line": 33,
-   "text": "the front desk",
-   "slot": "a109_r1",
-   "from": "the",
-   "accent": [
-    "desk"
-   ]
-  },
-  {
-   "draw": "co",
-   "figure": "counter",
-   "at": "33:desk",
-   "slot": "two1",
-   "dur": 0.8
-  },
-  {
-   "write": "b33",
-   "line": 33,
-   "text": "a dance studio.",
-   "slot": "a109_r2",
-   "from": "a",
-   "accent": [
-    "dance"
-   ]
-  },
-  {
-   "draw": "bs3",
-   "figure": "bus",
-   "at": "33:bus",
-   "slot": "two2",
-   "dur": 0.5
-  },
-  {
-   "erase": "all",
-   "at": "34:to"
-  },
-  {
-   "write": "a34",
-   "line": 34,
-   "text": "Do you like dancing?",
-   "slot": "a109_o1",
-   "from": "Do",
-   "accent": [
-    "dancing"
-   ]
-  },
-  {
-   "draw": "da3",
-   "figure": "dancer",
-   "at": "34:dancing",
-   "slot": "fig",
-   "dur": 0.9
-  },
-  {
-   "write": "b34",
-   "line": 34,
-   "text": "What does Priya say?",
-   "slot": "a109_o2",
-   "from": "What"
-  },
-  {
-   "erase": "all",
-   "at": "35:podcast"
-  },
-  {
-   "write": "pc",
-   "line": 35,
-   "text": "Podcast A1-11",
-   "slot": "next",
-   "from": "podcast"
-  },
-  {
-   "draw": "ar",
-   "figure": "arrow",
-   "at": "35:there",
-   "slot": "nextarrow",
-   "dur": 0.6
-  }
- ]
-}
+{"id": "A1-11", "ops": [
+{"write": "q1", "line": 1, "text": "free time?", "slot": "t_head", "size": "line", "from": "free"},
+{"draw": "p1", "figure": "two_people", "at": "1:friend", "slot": "pic_c", "dur": 1.3},
+{"erase": ["p1"], "at": "1:cooking"},
+{"write": "w1", "line": 1, "text": "cooking", "slot": "row_2", "size": "line", "from": "cooking"},
+{"write": "w2", "line": 1, "text": "football", "slot": "row_3", "size": "line", "from": "football"},
+{"write": "w3", "line": 1, "text": "bus", "slot": "row_4", "size": "line", "from": "bus"},
+{"erase": "all", "at": "2:^"},
+{"write": "a2", "line": 2, "text": "I like cooking.", "slot": "row_2", "size": "line", "from": "I:1", "accent": ["like", "cooking"]},
+{"write": "b2", "line": 2, "text": "I don't like waiting for buses.", "slot": "row_3", "size": "line", "from": "I:2", "accent": ["like", "waiting"]},
+{"draw": "bus2", "figure": "bus", "at": "2:buses", "slot": "pic_low", "dur": 0.9},
+{"erase": "all", "at": "3:^"},
+{"write": "h3", "line": 3, "text": "the big idea", "slot": "t_head", "size": "line", "from": "the"},
+{"write": "lk", "line": 3, "text": "like", "slot": "pair_l2", "size": "line", "from": "like", "accent": ["like"]},
+{"write": "lv", "line": 3, "text": "love", "slot": "pair_l3", "size": "line", "from": "love", "accent": ["love"]},
+{"write": "ht", "line": 3, "text": "hate", "slot": "pair_l4", "size": "line", "from": "hate", "accent": ["hate"]},
+{"draw": "hrt", "figure": "heart", "at": "3:love", "slot": "pic_r", "dur": 0.9},
+{"erase": ["hrt"], "at": "3:After"},
+{"write": "vi", "line": 3, "text": "verb with I N G", "slot": "row_5", "size": "line", "from": "verb", "accent": ["i", "n", "g"]},
+{"erase": "all", "at": "4:^"},
+{"write": "h4", "line": 4, "text": "1. What does it look like?", "slot": "t_head", "size": "line", "from": "What"},
+{"draw": "sw", "figure": "swimmer", "at": "4:pool", "slot": "pic_c", "dur": 1.2},
+{"write": "e4", "line": 4, "text": "I love swimming.", "slot": "row_5", "size": "line", "from": "I", "accent": ["love", "swimming"]},
+{"erase": ["sw", "e4"], "at": "5:^"},
+{"write": "g5", "line": 5, "text": "I you we they", "slot": "row_2", "size": "line", "from": "I:1"},
+{"write": "v5", "line": 5, "text": "like, love, hate", "slot": "row_3", "size": "line", "from": "like:1", "accent": ["like", "love", "hate"]},
+{"write": "e5a", "line": 5, "text": "We like watching TV.", "slot": "row_4", "size": "line", "from": "We:2", "accent": ["like", "watching"]},
+{"write": "e5b", "line": 5, "text": "They love playing football.", "slot": "row_5", "size": "line", "from": "They", "accent": ["love", "playing"]},
+{"erase": "all", "at": "6:^"},
+{"write": "h6", "line": 6, "text": "he or she: add S", "slot": "t_head", "size": "line", "from": "he:1", "accent": ["s"]},
+{"write": "v6", "line": 6, "text": "likes, loves, hates", "slot": "row_2", "size": "line", "from": "likes:1", "accent": ["likes", "loves", "hates"]},
+{"draw": "sam", "figure": "person", "at": "6:Sam", "slot": "pic_low", "dur": 1},
+{"write": "e6", "line": 6, "text": "He likes telling jokes.", "slot": "row_3", "size": "line", "from": "He:2", "accent": ["likes", "telling"]},
+{"erase": ["sam", "e6"], "at": "7:^"},
+{"draw": "sis", "figure": "woman", "at": "7:sister", "slot": "pic_low", "dur": 1},
+{"write": "e7", "line": 7, "text": "She hates cleaning her room.", "slot": "row_3", "size": "line", "from": "She", "accent": ["hates", "cleaning"]},
+{"erase": "all", "at": "8:^"},
+{"write": "h8", "line": 8, "text": "don't like, doesn't like", "slot": "t_head", "size": "line", "from": "dont:1", "accent": ["dont", "doesnt"]},
+{"write": "p8", "line": 8, "text": "plus I N G", "slot": "row_2", "size": "line", "from": "plus", "accent": ["i", "n", "g"]},
+{"write": "e8", "line": 8, "text": "I don't like waiting for buses.", "slot": "row_3", "size": "line", "from": "I:2", "accent": ["dont", "waiting"]},
+{"draw": "bus8", "figure": "bus", "at": "8:buses", "slot": "pic_low", "dur": 0.9},
+{"erase": ["p8", "e8", "bus8"], "at": "9:^"},
+{"write": "g9", "line": 9, "text": "he or she", "slot": "pair_l2", "size": "line", "from": "he"},
+{"write": "v9", "line": 9, "text": "doesn't like", "slot": "pair_r2", "size": "line", "from": "doesnt", "accent": ["doesnt"]},
+{"write": "e9", "line": 9, "text": "She doesn't like getting up early.", "slot": "row_3", "size": "line", "from": "She:2", "accent": ["doesnt", "getting"]},
+{"draw": "bed", "figure": "bed", "at": "9:early", "slot": "pic_low", "dur": 1},
+{"underline": "e9.2", "id": "u9", "at": "9:like:3", "color": "yellow"},
+{"erase": "all", "at": "10:^"},
+{"write": "h10", "line": 10, "text": "do, person, like, activity", "slot": "t_head", "size": "line", "from": "do:1", "accent": ["do"]},
+{"write": "e10", "line": 10, "text": "Do you like dancing?", "slot": "row_3", "size": "line", "from": "Do:2", "accent": ["do", "dancing"]},
+{"draw": "dn", "figure": "dancer", "at": "10:dancing", "slot": "pic_low", "dur": 1},
+{"erase": ["dn"], "at": "11:^"},
+{"write": "g11", "line": 11, "text": "does: he or she", "slot": "row_4", "size": "line", "from": "does", "accent": ["does"]},
+{"write": "e11", "line": 11, "text": "Does he like cooking?", "slot": "row_5", "size": "line", "from": "Does:2", "accent": ["does", "cooking"]},
+{"underline": "e11.0", "id": "u11", "at": "11:no", "color": "yellow"},
+{"erase": "all", "at": "12:^"},
+{"write": "h12", "line": 12, "text": "The short answer", "slot": "t_head", "size": "line", "from": "The"},
+{"write": "q12", "line": 12, "text": "Do you like dancing?", "slot": "row_2", "size": "line", "from": "Do:1", "accent": ["do"]},
+{"write": "y12", "line": 12, "text": "Yes, I do.", "slot": "row_3", "size": "line", "from": "Yes", "accent": ["do"]},
+{"write": "n12", "line": 12, "text": "No, I don't.", "slot": "row_4", "size": "line", "from": "no", "accent": ["dont"]},
+{"erase": ["q12", "y12", "n12"], "at": "13:^"},
+{"write": "q13a", "line": 13, "text": "Does she like cooking?", "slot": "row_2", "size": "line", "from": "Does:1", "accent": ["does"]},
+{"write": "y13", "line": 13, "text": "Yes, she does.", "slot": "row_3", "size": "line", "from": "Yes", "accent": ["does"]},
+{"write": "q13b", "line": 13, "text": "Does he like cooking?", "slot": "row_4", "size": "line", "from": "Does:2", "accent": ["does"]},
+{"write": "n13", "line": 13, "text": "No, he doesn't.", "slot": "row_5", "size": "line", "from": "No", "accent": ["doesnt"]},
+{"erase": "all", "at": "14:^"},
+{"write": "t1", "line": 14, "text": "He likes cooking.", "slot": "row_1", "size": "line", "from": "He:1", "accent": ["likes"]},
+{"write": "t2", "line": 14, "text": "He doesn't like cooking.", "slot": "row_2", "size": "line", "from": "He:2", "accent": ["doesnt"]},
+{"write": "t3", "line": 14, "text": "Does he like cooking?", "slot": "row_3", "size": "line", "from": "Does", "accent": ["does"]},
+{"write": "t4", "line": 14, "text": "Yes, he does.", "slot": "row_4", "size": "line", "from": "Yes", "accent": ["does"]},
+{"erase": "all", "at": "15:^"},
+{"write": "h15", "line": 15, "text": "2. How do we make the I N G word?", "slot": "t_head", "size": "line", "from": "How", "accent": ["i", "n", "g"]},
+{"write": "c1a", "line": 15, "text": "cook", "slot": "c2_l1", "size": "cell", "from": "Cook"},
+{"write": "c1b", "line": 15, "text": "cooking", "slot": "c2_r1", "size": "cell", "from": "cooking", "accent": ["cooking"]},
+{"write": "c2a", "line": 15, "text": "play", "slot": "c2_l2", "size": "cell", "from": "Play"},
+{"write": "c2b", "line": 15, "text": "playing", "slot": "c2_r2", "size": "cell", "from": "playing", "accent": ["playing"]},
+{"write": "c3a", "line": 16, "text": "dance", "slot": "c2_l3", "size": "cell", "from": "Dance"},
+{"underline": "c3a.0", "id": "u16", "at": "16:Dance", "color": "yellow"},
+{"write": "c3b", "line": 16, "text": "dancing", "slot": "c2_r3", "size": "cell", "from": "dancing", "accent": ["dancing"]},
+{"write": "c4a", "line": 17, "text": "swim", "slot": "c2_l4", "size": "cell", "from": "Swim"},
+{"write": "c4b", "line": 17, "text": "swimming", "slot": "c2_r4", "size": "cell", "from": "swimming", "accent": ["swimming"]},
+{"write": "c5a", "line": 17, "text": "sit", "slot": "c2_l5", "size": "cell", "from": "Sit"},
+{"write": "c5b", "line": 17, "text": "sitting", "slot": "c2_r5", "size": "cell", "from": "sitting", "accent": ["sitting"]},
+{"erase": "all", "at": "18:^"},
+{"write": "be1", "line": 18, "text": "be", "slot": "pair_l2", "size": "line", "from": "be:1"},
+{"write": "be2", "line": 18, "text": "being", "slot": "pair_r2", "size": "line", "from": "being:1", "accent": ["being"]},
+{"write": "e18", "line": 18, "text": "I hate being late.", "slot": "row_3", "size": "line", "from": "I", "accent": ["being"]},
+{"draw": "clk", "figure": "clock", "at": "18:late", "slot": "pic_low", "dur": 1},
+{"erase": ["be1", "be2"], "at": "19:^"},
+{"write": "x19", "line": 19, "text": "I hate be late.", "slot": "row_2", "size": "line", "from": "I"},
+{"strike": "x19.2", "id": "k19", "at": "19:late:1"},
+{"underline": "e18.2", "id": "u19", "at": "19:being", "color": "yellow"},
+{"erase": "all", "at": "20:^"},
+{"write": "h20", "line": 20, "text": "3. When do we use it?", "slot": "t_head", "size": "line", "from": "When"},
+{"write": "g20", "line": 20, "text": "in general", "slot": "row_2", "size": "line", "from": "in", "accent": ["in", "general"]},
+{"write": "n20", "line": 20, "text": "Not only about today.", "slot": "row_3", "size": "line", "from": "Not"},
+{"draw": "hrt20", "figure": "heart", "at": "20:like", "slot": "pic_low", "dur": 0.9},
+{"erase": ["g20", "n20", "hrt20"], "at": "21:^"},
+{"draw": "sun", "figure": "sun", "at": "21:Sunday", "slot": "pic_l", "dur": 1, "color": "yellow"},
+{"draw": "sit", "figure": "sitter", "at": "21:sitting", "slot": "pic_r", "dur": 1},
+{"write": "e21", "line": 21, "text": "I like sitting in the sun.", "slot": "row_5", "size": "line", "from": "I:1", "accent": ["like", "sitting"]},
+{"erase": "all", "at": "22:^"},
+{"write": "h22", "line": 22, "text": "love is stronger", "slot": "t_head", "size": "line", "from": "love:1", "accent": ["stronger"]},
+{"write": "l22", "line": 22, "text": "love", "slot": "pair_l2", "size": "line", "from": "love:1", "accent": ["love"]},
+{"write": "k22", "line": 22, "text": "like", "slot": "pair_l3", "size": "line", "from": "like:1", "accent": ["like"]},
+{"write": "ek", "line": 22, "text": "I like cooking.", "slot": "pair_r3", "size": "line", "from": "I:1"},
+{"write": "el", "line": 22, "text": "I love cooking.", "slot": "pair_r2", "size": "line", "from": "I:2", "accent": ["love"]},
+{"write": "h23", "line": 23, "text": "hate", "slot": "pair_l5", "size": "line", "from": "hate", "accent": ["hate"]},
+{"write": "eh", "line": 23, "text": "I hate cleaning.", "slot": "pair_r5", "size": "line", "from": "I", "accent": ["hate"]},
+{"erase": "all", "at": "24:^"},
+{"write": "h24", "line": 24, "text": "4. Which words go with it?", "slot": "t_head", "size": "line", "from": "Which"},
+{"write": "al", "line": 24, "text": "a lot", "slot": "row_2", "size": "line", "from": "a", "accent": ["a", "lot"]},
+{"write": "e24", "line": 24, "text": "I like walking a lot.", "slot": "row_3", "size": "line", "from": "I", "accent": ["a", "lot"]},
+{"underline": "e24.3-4", "id": "u24", "at": "24:That", "color": "yellow"},
+{"write": "vm", "line": 24, "text": "very much", "slot": "row_4", "size": "line", "from": "very"},
+{"erase": "all", "at": "25:^"},
+{"write": "h25", "line": 25, "text": "5. When don't we add I N G?", "slot": "t_head", "size": "line", "from": "When:1", "accent": ["i", "n", "g"]},
+{"write": "th", "line": 25, "text": "a thing, not an activity", "slot": "row_2", "size": "line", "from": "a", "accent": ["thing"]},
+{"write": "e25", "line": 25, "text": "I like fish.", "slot": "row_3", "size": "line", "from": "I:2"},
+{"draw": "fish", "figure": "fish", "at": "25:fish:1", "slot": "pic_low", "dur": 1},
+{"erase": ["th", "e25"], "at": "26:^"},
+{"write": "e26a", "line": 26, "text": "I don't like fish.", "slot": "row_2", "size": "line", "from": "I:1"},
+{"write": "e26b", "line": 26, "text": "I like cooking fish.", "slot": "row_3", "size": "line", "from": "I:2", "accent": ["cooking"]},
+{"underline": "e26b.2", "id": "u26", "at": "26:Cooking:2", "color": "yellow"},
+{"erase": "all", "at": "27:^"},
+{"write": "h27", "line": 27, "text": "would like", "slot": "t_head", "size": "line", "from": "would"},
+{"write": "d27", "line": 27, "text": "is different", "slot": "row_2", "size": "line", "from": "is"},
+{"write": "t27", "line": 27, "text": "doesn't take I N G", "slot": "row_3", "size": "line", "from": "It", "accent": ["i", "n", "g"]},
+{"write": "n27", "line": 27, "text": "another lesson", "slot": "row_4", "size": "line", "from": "another"},
+{"erase": "all", "at": "28:^"},
+{"write": "e28", "line": 28, "text": "I like to cook.", "slot": "row_2", "size": "line", "from": "I:1"},
+{"write": "nw", "line": 28, "text": "not wrong", "slot": "row_3", "size": "line", "from": "not"},
+{"write": "tp", "line": 28, "text": "Today: I N G", "slot": "row_4", "size": "line", "from": "Today", "accent": ["i", "n", "g"]},
+{"erase": "all", "at": "29:^"},
+{"write": "h29", "line": 29, "text": "6. Three mistakes.", "slot": "t_head", "size": "line", "from": "Three"},
+{"write": "x29", "line": 29, "text": "I love swim.", "slot": "row_2", "size": "line", "from": "I:1"},
+{"strike": "x29.2", "id": "k29", "at": "29:say:2"},
+{"write": "r29", "line": 29, "text": "I love swimming.", "slot": "row_3", "size": "line", "from": "I:2", "accent": ["swimming"]},
+{"erase": ["x29", "k29", "r29"], "at": "30:^"},
+{"write": "x30", "line": 30, "text": "He like cooking.", "slot": "row_2", "size": "line", "from": "he:2"},
+{"strike": "x30.1", "id": "k30", "at": "30:say:2"},
+{"write": "r30", "line": 30, "text": "He likes cooking.", "slot": "row_3", "size": "line", "from": "he:3", "accent": ["likes"]},
+{"erase": ["x30", "k30", "r30"], "at": "31:^"},
+{"write": "x31", "line": 31, "text": "Do you like dance?", "slot": "row_2", "size": "line", "from": "do:1"},
+{"strike": "x31.3", "id": "k31", "at": "31:say:2"},
+{"write": "r31", "line": 31, "text": "Do you like dancing?", "slot": "row_3", "size": "line", "from": "do:2", "accent": ["dancing"]},
+{"erase": "all", "at": "32:^"},
+{"write": "yt", "line": 32, "text": "your turn", "slot": "pic_c", "size": "key", "from": "your", "accent": ["your", "turn"]},
+{"erase": "all", "at": "33:She:1"},
+{"write": "q33", "line": 33, "text": "1. She ___ cooking.", "slot": "row_2", "size": "line", "from": "She:1"},
+{"write": "c33", "line": 33, "text": "Love, or loves?", "slot": "row_3", "size": "line", "from": "Love"},
+{"write": "a34", "line": 34, "text": "loves", "over": "q33.2", "from": "Loves", "accent": ["loves"]},
+{"write": "r34", "line": 34, "text": "My sister loves cooking.", "slot": "row_4", "size": "line", "from": "My", "accent": ["loves"]},
+{"erase": "all", "at": "35:^"},
+{"write": "vr", "line": 35, "text": "verb: run", "slot": "row_3", "size": "line", "from": "The"},
+{"write": "q35", "line": 35, "text": "2. I like ___", "slot": "row_2", "size": "line", "from": "I"},
+{"write": "a36", "line": 36, "text": "running", "over": "q35.3", "from": "Running", "accent": ["running"]},
+{"write": "r36", "line": 36, "text": "I like running.", "slot": "row_4", "size": "line", "from": "I", "accent": ["running"]},
+{"underline": "a36.0", "id": "u36", "at": "36:two", "color": "yellow"},
+{"erase": "all", "at": "37:^"},
+{"write": "h37", "line": 37, "text": "3. eggs", "slot": "t_head", "size": "line", "from": "eggs:1"},
+{"draw": "eg", "figure": "eggs", "at": "37:eggs:1", "slot": "pic_c", "dur": 1.1},
+{"write": "r38", "line": 38, "text": "I don't like eggs.", "slot": "row_5", "size": "line", "from": "I:1", "accent": ["dont"]},
+{"erase": "all", "at": "39:^"},
+{"write": "h39", "line": 39, "text": "4. Does your dad like dancing?", "slot": "t_head", "size": "line", "from": "does"},
+{"draw": "dn39", "figure": "dancer", "at": "39:dancing", "slot": "pic_low", "dur": 1},
+{"write": "q39", "line": 39, "text": "___", "slot": "row_2", "size": "line", "from": "Give"},
+{"write": "a40", "line": 40, "text": "No, he doesn't.", "over": "q39.0", "from": "No", "accent": ["doesnt"]},
+{"write": "r40", "line": 40, "text": "My dad doesn't like dancing.", "slot": "row_3", "size": "line", "from": "My", "accent": ["doesnt"]},
+{"erase": "all", "at": "41:^"},
+{"write": "h41", "line": 41, "text": "5. What do you love doing at home?", "slot": "t_head", "size": "line", "from": "What"},
+{"draw": "door", "figure": "door", "at": "41:home", "slot": "pic_low", "dur": 1},
+{"write": "q41", "line": 41, "text": "I love ___", "slot": "row_2", "size": "line", "from": "I:1", "accent": ["love"]},
+{"write": "r42", "line": 42, "text": "I love singing in the kitchen.", "slot": "row_3", "size": "line", "from": "I", "accent": ["love", "singing"]},
+{"erase": "all", "at": "43:^"},
+{"write": "s1", "line": 43, "text": "I like, he likes", "slot": "row_1", "size": "line", "from": "I:1", "accent": ["likes"]},
+{"write": "s2", "line": 43, "text": "verb with I N G", "slot": "row_2", "size": "line", "from": "verb", "accent": ["i", "n", "g"]},
+{"write": "s3", "line": 43, "text": "don't like, doesn't like", "slot": "row_3", "size": "line", "from": "dont:1", "accent": ["dont", "doesnt"]},
+{"write": "s4", "line": 43, "text": "do and does to ask", "slot": "row_4", "size": "line", "from": "do:1", "accent": ["do", "does"]},
+{"erase": "all", "at": "44:^"},
+{"write": "s5", "line": 44, "text": "She doesn't like getting up early.", "slot": "row_2", "size": "line", "from": "She", "accent": ["doesnt", "getting"]},
+{"write": "s6", "line": 44, "text": "I like fish.", "slot": "row_3", "size": "line", "from": "I"},
+{"erase": "all", "at": "45:^"},
+{"write": "h45", "line": 45, "text": "Priya", "slot": "t_head", "size": "line", "from": "Priya"},
+{"draw": "wom", "figure": "woman", "at": "45:woman", "slot": "pic_c", "dur": 1.1},
+{"write": "e45", "line": 45, "text": "I don't like waiting for buses.", "slot": "row_5", "size": "line", "from": "I"},
+{"erase": ["wom", "e45"], "at": "46:^"},
+{"draw": "wt", "figure": "waiting", "at": "46:waits", "slot": "pic_c", "dur": 1.3},
+{"write": "e46", "line": 46, "text": "What does she like doing there?", "slot": "row_5", "size": "line", "from": "What", "accent": ["doing"]},
+{"erase": "all", "at": "47:^"},
+{"card": "podcast", "at": "47:podcast"}
+]}

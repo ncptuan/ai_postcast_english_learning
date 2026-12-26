@@ -1,32 +1,53 @@
-Narron: [clear] I can't swim. She can plays chess. One of these is right, and one is wrong.
-Narron: [warmly] Hi, I'm Narron. In this short lesson, you will learn how to use can and could.
-Narron: [steady] Here is the big idea. Can is for now. Could is for the past. After them comes the simple verb.
-Narron: [steady] Start with can. She can play chess.
-Narron: [steady] She knows the game, so we say can. After can, the verb is play. No s, and no to.
-Narron: [clear] We don't say, she can plays chess. We don't say, she can to play chess.
-Narron: [steady] Can stays the same for I, he, and she. He can swim like a fish. He can speak Spanish, French and Italian.
-Narron: [steady] For no, say can't. I can't swim. They can't dance very well.
-Narron: [clear] You can also write cannot. Cannot is one word. And don't put don't before can. Just say can't.
-Narron: [steady] Now the past. Think about a time before now. She could speak several languages.
-Narron: [steady] Could tells us what she knew how to do then. My mum could speak several languages.
-Narron: [steady] For no, say couldn't, or could not. I couldn't see you.
-Narron: [steady] The verb stays simple here too. Could speak. Couldn't see.
-Narron: [clear] So be careful with time. I can't see you is about now. I couldn't see you is about the past.
-Narron: [steady] Can and could also help you ask for something. Put can or could first. Can I use your phone?
-Narron: [steady] You can also say, Could I use your phone? This one is more polite. Here, could is not about the past.
-Narron: [clear] One way to say yes is, yes, you can. One way to say no is, no, you can't. Don't answer, yes, you could.
-Narron: [steady] And when you want to give help, you can ask, Can I help?
-Narron: [warmly] Now it's your turn. I'll ask three questions. Say your answer out loud.
-Narron: [steady] Number one. She can, blank, chess. Play, or plays?
+Narron: [clear] A new friend asks, can you drive? Your answer is no. What do you say?
+Narron: [warmly] You say, no, I can't. I'm Narron, and today we'll learn can and could, part by part.
+Narron: [steady] Here is the big idea. Think about the things you know how to do. The word can is for now. The word could is for the past.
+Narron: [clear] First, what does it look like? Say can, and then a verb. A verb is an action word. I can cook. I can ride a bike.
+Narron: [steady] To say no, say can't. I can't swim. You can also write cannot. Cannot is one word.
+Narron: [steady] Now go back to when you were little. Say could for yes, and couldn't for no. I could run. I couldn't read.
+Narron: [steady] Couldn't is the short way to say could not.
+Narron: [clear] To ask, put can first. Can you drive? Yes, I can. Or, no, I can't.
+Narron: [steady] For the past, put could first. Could you drive last year? Yes, I could. Or, no, I couldn't.
+Narron: [steady] Now look at them together. I can drive. I can't drive. Can you drive? Yes, I can.
+Narron: [clear] Now, how do we make it? After can and could, the verb does not change. Drive, not drives. Drive, not to drive.
+Narron: [steady] So there is no S, and no to. She can read English. He can drive.
+Narron: [steady] The words can and could never change. I can, she can, they can. It's the same with you, he, it, and we.
+Narron: [clear] Next, when do we use it? One, for things you know how to do now. He can swim like a fish. That means he swims very well.
+Narron: [steady] They can't dance very well, but they can sing.
+Narron: [gentle] Two, for things a person knew how to do in the past. Think of my mum, many years ago. My mum could speak several languages.
+Narron: [clear] Three, to ask for something. Can I use your phone? You can also say, Could I use your phone?
+Narron: [steady] The question with could is more polite. Here, could is not about the past.
+Narron: [steady] To say yes, you can say, Yes, you can. Or, sure. To say no, say, sorry, you can't.
+Narron: [warmly] Four, to give help. Your friend has two big bags. You ask, Can I help?
+Narron: [steady] Five, to say what is OK. A man looks at the chair next to you. Nobody is using it. Say, You can sit here.
+Narron: [steady] And for a thing that is not OK, use can't. Here is a rule at one office. You can't wear jeans at work.
+Narron: [clear] Now, which words go with could? Words about a time in the past. When I was young. When I was five. Last year.
+Narron: [steady] These words can come first. When I was five, I couldn't read. Or they can come last. I could run when I was four.
+Narron: [clear] Next, what don't we use? We don't use do with can or could. Don't say, I don't can. Say, I can't.
+Narron: [steady] It's the same in the past. Don't say, I didn't could. Say, I couldn't.
+Narron: [steady] And to ask, don't say, do you can drive? Say, can you drive?
+Narron: [steady] Be careful with time. You're on a video call, and the screen is black. Say, I can't see you.
+Narron: [steady] The next day, you talk to that person again. Say, I couldn't see you.
+Narron: [clear] Last, three mistakes. One. Don't say, she can drives. Say, she can drive.
+Narron: [steady] Two. Don't say, she can to drive. Say, she can drive.
+Narron: [steady] Three. A friend asks, could I use your phone? Don't say, yes, you could. Say, yes, you can.
+Narron: [warmly] Now it's your turn. Say your answer out loud.
+Narron: [steady] Number one. My sister can, blank, a bus. Drive, or drives?
 [pause 3]
-Narron: [steady] Play. She can play chess. After can, there is no s.
-Narron: [steady] Number two. We are talking about the past. She, blank, speak several languages. Can, or could?
+Narron: [steady] Drive. After can, there is no S. My sister can drive a bus.
+Narron: [steady] Number two. Ask me if I know how to cook. Start with can.
 [pause 3]
-Narron: [steady] The word is could. She could speak several languages.
-Narron: [steady] Number three. You need a phone. Ask for it in the more polite way.
+Narron: [steady] Put can first, then you. Can you cook?
+Narron: [steady] Number three. Last year, I, blank, ride a horse. It's a no sentence. Can't, or couldn't?
 [pause 3]
-Narron: [steady] The word is could. Could I use your phone? That is a kind way to ask.
-Narron: [steady] So, can for now. Could for the past, or for a polite question. Then the simple verb.
-Narron: [warmly] Now hear these words in real life. In our podcast, Dalia is sitting beside a pool. Her brother is in the water, and she has something to tell him.
-Narron: [steady] Dalia also remembers a day when she was little. She shouted in that pool. What did she shout? Listen for I can't, and the word after it.
+Narron: [steady] Couldn't. Last year is in the past. I couldn't ride a horse last year.
+Narron: [steady] Number four. You're a teacher. Phones are not OK in your class. Start with, you can't.
+[pause 3]
+Narron: [steady] Use can't for a thing that is not OK. You can't use your phone in class.
+Narron: [warmly] Number five. Now you. Say one thing you can do, and one thing you can't do.
+[pause 3]
+Narron: [warmly] Here is mine. I can sing, but I can't dance.
+Narron: [steady] So remember. The word can is for now, and could is for the past. After them, the verb does not change.
+Narron: [steady] I can drive. I can't drive. Can you drive? Yes, I can.
+Narron: [warmly] Now hear these words in real life. In our podcast, a young woman, Dalia, is sitting beside a pool. Her brother is in the water, and she has something to tell him.
+Narron: [gentle] Dalia also remembers a day when she was little. She shouted in that pool. What did she shout? Listen for I can't, and the word after it.
 Narron: [warmly] The podcast is next. See you there.

@@ -1,10 +1,13 @@
 """Stage 1: from a planning row to a pull request with everything written. The only stage that uses Claude.
 
-    python3 working-space/tools/auto/stage1.py [--episode A2-03] [--dry-run] [--no-remote]
+    python3 working-space/tools/auto/stage1.py [--episode A2-03] [--only lesson] [--dry-run] [--no-remote]
         [--stop-after STEP] [--redo STEP] [--accept-below-8]
 
 Progress is episodes/scenario/{ID}/auto/stage1.json on the branch auto/{ID}-script. It is pushed after
 every step, so a stopped run goes on where it was. Merging the pull request approves the content.
+
+`--only lesson` makes the lesson of a finished ID again, on the branch auto/{ID}-lesson. The podcast's files are
+read-only: what a step does to them is put back. There is no listener and no gate of 8, because a lesson is not a story.
 
 owner-review.md in the episode's folder, with the sections `## script`, `## visuals`, `## pack`, holds what
 the owner wants changed. The next run carries it out and files it under auto/.
@@ -31,9 +34,11 @@ import gate  # noqa: E402
 import run_step  # noqa: E402
 import select_episode  # noqa: E402
 from run_step import StepFailed  # noqa: E402
+from status import pair_status  # noqa: E402
 
 ROUNDS = 3
 ORDER = ["spec", "spec-review", "write", "review", "listen", "fresh", "final", "visuals", "pack"]
+LESSON_ORDER = [step for step in ORDER if step not in ("listen", "fresh")]
 SHARED = ["working-space/tools/render/chalk/page/figures.js", "working-space/tools/render/chalk/page/board.js"]
 BOT = ("github-actions[bot]", "41898282+github-actions[bot]@users.noreply.github.com")
 
@@ -67,11 +72,12 @@ def sections(text: str) -> dict[str, str]:
 
 
 class Stage1:
-    def __init__(self, root: Path, row: dict, runner, remote: bool, dry: bool, accept: bool = False, stop_after: str = ""):
+    def __init__(self, root: Path, row: dict, runner, remote: bool, dry: bool, accept: bool = False, stop_after: str = "", only: str = "", redo: tuple[str, ...] = ()):
         self.root, self.ws, self.id, self.title = root, root / "working-space", row["id"], row["title"]
         self.ep = self.ws / "episodes/scenario" / self.id
         self.state_file = self.ep / "auto/stage1.json"
-        self.branch = f"{'dryrun' if dry else 'auto'}/{self.id}-script"
+        self.only, self.redo = only, redo
+        self.branch = f"{'dryrun' if dry else 'auto'}/{self.id}-{only or 'script'}"
         self.runner, self.remote, self.dry, self.accept, self.stop_after = runner, remote, dry, accept, stop_after
         self.claude = select_episode.config(self.ws)["claude"]
         self.private = Path(os.environ.get("RUNNER_TEMP") or tempfile.gettempdir()) / f"narron-{self.id}"
@@ -89,29 +95,47 @@ class Stage1:
             raise SystemExit("Thư mục đang có thay đổi chưa commit. Chạy trên một bản clone sạch.")
         start = self.git("rev-parse", "HEAD")
         there = self.git("ls-remote", "--heads", "origin", self.branch) if self.remote else self.git("branch", "--list", self.branch)
-        if there:
-            if self.remote:
-                self.git("fetch", "-q", "origin", f"+refs/heads/{self.branch}:refs/remotes/origin/{self.branch}")
-            self.git("checkout", "-q", "-B", self.branch, *([f"origin/{self.branch}"] if self.remote else [self.branch]))
-            # An old branch still gets today's tools and skills.
+        tip = f"origin/{self.branch}" if self.remote else self.branch
+        if there and self.remote:
+            self.git("fetch", "-q", "origin", f"+refs/heads/{self.branch}:refs/remotes/origin/{self.branch}")
+        # A branch that is in main already is a finished run that nobody deleted.
+        going_on = bool(there) and self.git("merge-base", tip, start) != self.git("rev-parse", tip)
+        self.git("checkout", "-q", "-B", self.branch, tip if going_on else start)
+        if going_on:   # An old branch still gets today's tools and skills.
             self.git("-c", f"user.name={BOT[0]}", "-c", f"user.email={BOT[1]}", "merge", "-q", "--no-edit", start)
-        else:
-            self.git("checkout", "-q", "-b", self.branch)
-        self.state = json.loads(self.state_file.read_text(encoding="utf-8")) if self.state_file.is_file() else {
-            "id": self.id, "dry_run": self.dry, "done": {}, "failed": {}, "rounds": [], "gate": None}
+        self.state = self.first_state(going_on)
+        for key in self.redo:
+            if key not in self.state["done"] and key not in self.state["failed"]:
+                raise SystemExit(f"redo: {key} chưa chạy lần nào. Đã có: {', '.join(self.state['done'])}")
+            self.state["done"].pop(key, None)
+            self.state["failed"].pop(key, None)
+
+    def first_state(self, going_on: bool) -> dict:
+        """What earlier runs did. Making the lesson again starts from nothing, whatever the finished run left on main."""
+        if self.state_file.is_file() and (going_on or not self.only):
+            state = json.loads(self.state_file.read_text(encoding="utf-8"))
+            if state.get("only", "") != self.only:
+                raise SystemExit(f"{self.id}: lượt trước chỉ làm lại lesson. Muốn sửa nữa thì tick ô 'Chỉ làm lại lesson'.")
+            return state
+        state = {"id": self.id, "dry_run": self.dry, "done": {}, "failed": {}, "rounds": [], "gate": None}
+        if self.only:
+            state |= {"only": self.only, "podcast_was": pair_status.status(self.ws, self.id)["podcast"]["write"]["state"]}
+        return state
 
     def save(self, message: str) -> None:
         """Commit only this episode's files. Anything else a step touched is put back."""
         self.state_file.parent.mkdir(parents=True, exist_ok=True)
         self.state_file.write_text(json.dumps(self.state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        mine = [f"working-space/episodes/scenario/{self.id}", f"working-space/publish/media/{self.id}", "working-space/channel_planning/courses", *SHARED]
-        self.git("add", "-A", "--", *[p for p in mine if (self.root / p).exists()])
+        ep, media = f"working-space/episodes/scenario/{self.id}", f"working-space/publish/media/{self.id}"
+        mine = [ep, media, "working-space/channel_planning/courses", *SHARED]
+        finished = [f"{ep}/podcast", f"{ep}/script/{self.id}.txt", f"{ep}/video/{self.id}", f"{ep}/reviews", f"{media}/podcast"] if self.only else []
+        self.git("add", "-A", "--", *[p for p in mine if (self.root / p).exists()], *[f":(exclude){p}" for p in finished])
         staged = self.git("diff", "--cached", "--name-only")
         if staged:
             self.git("-c", f"user.name={BOT[0]}", "-c", f"user.email={BOT[1]}", "commit", "-q", "-m", f"{self.id}: {message}")
         stray = self.git("status", "--porcelain")
         if stray:
-            say(f"  - trả lại file ngoài phạm vi của tập: {', '.join(line[3:] for line in stray.splitlines()[:6])}")
+            say(f"  - trả lại file ngoài phạm vi của {'lesson' if self.only else 'tập'}: {', '.join(line.split(maxsplit=1)[1] for line in stray.splitlines()[:6])}")
             self.git("checkout", "-q", "HEAD", "--", ".")
             self.git("clean", "-fdq")
         if self.remote:
@@ -126,12 +150,15 @@ class Stage1:
         if failed.get(key, 0) >= 2:
             raise Stop(f"bước {key} đã lỗi 2 lần chạy. Xem lý do rồi chạy lại với redo_step={key}.")
         extra = note
+        if step in ("review", "final-check"):   # an old report must not pass for the new one
+            (self.ep / f"auto/{step}.md").unlink(missing_ok=True)
         for attempt in (1, 2):
             try:
                 if step == "visuals":
                     checks.estimate(self.ws, self.id)
-                ran = self.runner(self.root, step, self.id, self.claude, self.private / f"{key}-{attempt}.jsonl", review, extra)
-                found = checks.CHECKS[step](self.ws, self.id) or {}
+                ran = self.runner(self.root, step, self.id, self.claude, self.private / f"{key}-{attempt}.jsonl", review, extra, self.only)
+                self.stamp(step)
+                found = checks.CHECKS[step](self.ws, self.id, self.only) or {}
                 break
             except checks.NotMet as exc:
                 kind, why = "check", str(exc)
@@ -144,13 +171,25 @@ class Stage1:
                     failed[key] = failed.get(key, 0) + 1
                 self.save(f"dừng ở {key}")
                 raise Stop(f"bước {key} dừng ({kind}): {why}")
-            say(f"  - {key}: chưa đạt ({kind}), làm lại một lần")
+            say(f"  - {key}: chưa đạt ({kind}), làm lại một lần. Lý do: {' '.join(why.split())[:300]}")
         failed.pop(key, None)
         done[key] = found | {k: ran[k] for k in ("turns", "secs") if k in ran}
         shown = f" · {found['gay']} Gãy, {found['cung']} Cứng → {found['score']:g}" if "score" in found else ""
         say(f"- {key}: xong{shown} · {ran.get('turns', 0)} lượt, {ran.get('secs', 0)} giây" + (f" · bị chặn quyền: {', '.join(ran['denied'])}" if ran.get("denied") else ""))
         self.save(key)
         return done[key]
+
+    def stamp(self, step: str) -> None:
+        """The spec of a finished ID got a map. What the podcast rests on did not change, so its script is not out of date."""
+        if not self.only:
+            return
+        try:
+            if self.state["podcast_was"] == "co":
+                pair_status.record(self.ws, self.id, "podcast", "write")
+            if step in ("write", "review-fix", "final-fix", "pack"):
+                pair_status.record(self.ws, self.id, "lesson", "publish" if step == "pack" else "write")
+        except ValueError:
+            pass   # a file is missing: the check says which
 
     def reached(self, name: str) -> None:
         if name == self.stop_after and name != ORDER[-1]:
@@ -209,7 +248,7 @@ class Stage1:
         if not gate.clean(found):
             self.state.setdefault("before_final", before)
             self.do("final-fix", "final-fix")
-            if self.script_hash() != self.state["before_final"]:
+            if not self.only and self.script_hash() != self.state["before_final"]:
                 score = self.do("final-recheck", "recheck", self.newest())
             found = self.do("final-check-2", "final-check")
         self.state["final"] = {k: found[k] for k in ("podcast", "lesson", "link", "changes")}
@@ -224,8 +263,9 @@ class Stage1:
         n = 1 + sum(k.startswith("owner-script-") for k in done)
         if "script" in asked:
             self.do(f"owner-script-{n}", "review-fix", note="Ignore auto/review.md this time. The owner asks for exactly this, and it wins over any earlier review:\n" + asked["script"])
-            score = self.do(f"owner-recheck-{n}", "recheck", self.newest())
-            self.state["gate"] = {"passed": score["score"] >= gate.PASS, "score": score["score"], "by": f"owner-recheck-{n}"}
+            if not self.only:
+                score = self.do(f"owner-recheck-{n}", "recheck", self.newest())
+                self.state["gate"] = {"passed": score["score"] >= gate.PASS, "score": score["score"], "by": f"owner-recheck-{n}"}
             for key in ("final-check", "final-fix", "final-recheck", "final-check-2", "visuals", "pack"):
                 done.pop(key, None)
             self.state.pop("before_final", None)
@@ -236,13 +276,26 @@ class Stage1:
         path.rename(self.ep / f"auto/owner-review-{len(list((self.ep / 'auto').glob('owner-review-*.md'))) + 1}.md")
         self.save("ý kiến của chủ kênh")
 
-    def write(self) -> None:
-        for step in ("spec", "spec-review", "write"):
+    def first_draft(self) -> None:
+        for step in self.missing_first():
             self.do(step, step)
             self.reached(step)
         if not gate.clean(self.do("review", "review")):
             self.do("review-fix", "review-fix")
         self.reached("review")
+
+    def missing_first(self) -> list[str]:
+        """The steps up to the first script. A spec that has its map and was reviewed is not made again with the lesson."""
+        if self.only and "spec" not in self.state["done"] and not {"spec", "spec-review"} & set(self.redo):
+            try:
+                checks.spec_review(self.ws, self.id, self.only)
+                return ["write"]
+            except checks.NotMet:
+                pass
+        return ["spec", "spec-review", "write"]
+
+    def write(self) -> None:
+        self.first_draft()
         score = self.listen_loop()
         self.set_gate(score, "listen")
         self.reached("listen")
@@ -263,15 +316,7 @@ class Stage1:
     def run(self) -> str:
         """Returns why it stopped, or an empty string when everything is made."""
         try:
-            if self.state.get("gate"):
-                self.owner()
-            if not (self.state.get("gate") or {}).get("by", "").startswith("owner"):
-                self.write()
-            self.need_gate()
-            gate_now = self.state["gate"]
-            score = self.final({"score": gate_now["score"]})
-            self.state["gate"] |= {"passed": score["score"] >= gate.PASS, "score": score["score"]}
-            self.need_gate()
+            self.lesson_words() if self.only else self.both_words()
             self.reached("final")
             for step in ("visuals", "pack"):
                 self.do(step, step, note=self.state.get("notes", {}).get(step, ""))
@@ -279,6 +324,26 @@ class Stage1:
             return ""
         except Stop as stop:
             return str(stop)
+
+    def both_words(self) -> None:
+        if self.state.get("gate"):
+            self.owner()
+        if not (self.state.get("gate") or {}).get("by", "").startswith("owner"):
+            self.write()
+        self.need_gate()
+        score = self.final({"score": self.state["gate"]["score"]})
+        self.state["gate"] |= {"passed": score["score"] >= gate.PASS, "score": score["score"]}
+        self.need_gate()
+
+    def lesson_words(self) -> None:
+        """The same road without the listener. A lesson that passes its first review is not reviewed twice."""
+        self.first_draft()
+        self.owner()
+        done = self.state["done"]
+        if gate.clean(done["review"]) and not any(k.startswith("owner-script-") for k in done):
+            self.state["final"] = {k: done["review"][k] for k in ("podcast", "lesson", "link", "changes")}
+        else:
+            self.final({})
 
     # the pull request
     def tag(self, why: str) -> str:
@@ -288,7 +353,8 @@ class Stage1:
         if why:
             return head + "[DỞ DANG] "
         final = self.state.get("final") or {}
-        return head + ("[CÒN LỖI] " if any(final.get(k) == "fail" for k in ("podcast", "lesson", "link")) else "") + ("[CHƯA ĐẠT 8] " if not self.state["gate"]["passed"] else "")
+        below = self.state.get("gate") and not self.state["gate"]["passed"]
+        return head + ("[CÒN LỖI] " if any(final.get(k) == "fail" for k in ("podcast", "lesson", "link")) else "") + ("[CHƯA ĐẠT 8] " if below else "")
 
     def body(self, why: str) -> str:
         d, ep = self.state["done"], f"working-space/episodes/scenario/{self.id}"
@@ -300,20 +366,21 @@ class Stage1:
             lines.append(f"- Điểm cuối: **{self.state['gate']['score']:g}** ({'đạt' if self.state['gate']['passed'] else 'chưa đạt'} cổng 8)")
         if self.state.get("final"):
             f = self.state["final"]
-            lines.append(f"- Kiểm cuối: podcast {f['podcast']}, lesson {f['lesson']}, liên kết {f['link']}, còn {f['changes']} chỗ đề nghị sửa (`{ep}/auto/final-check.md`)")
+            report = "final-check" if (self.ep / "auto/final-check.md").is_file() else "review"
+            lines.append(f"- Kiểm cuối: {'' if self.only else 'podcast ' + f['podcast'] + ', '}lesson {f['lesson']}, liên kết {f['link']}, còn {f['changes']} chỗ đề nghị sửa (`{ep}/auto/{report}.md`)")
         if (self.ep / "auto/gaps.md").is_file():
             lines.append(f"- Nguồn còn thiếu: `{ep}/auto/gaps.md`")
         if scored:
             lines += ["", "| Lượt chấm | Gãy | Cứng | Điểm |", "|---|---|---|---|", *scored]
-        lines += ["", "**Đọc gì:**", f"- Podcast: `{ep}/script/{self.id}.txt`", f"- Lesson: `{ep}/script/{self.id}-lesson.txt`",
-                  f"- Thumbnail, tiêu đề, caption: `working-space/publish/media/{self.id}/`", "",
+        lines += ["", "**Đọc gì:**", "- Podcast: giữ nguyên, không đổi chữ nào" if self.only else f"- Podcast: `{ep}/script/{self.id}.txt`", f"- Lesson: `{ep}/script/{self.id}-lesson.txt`",
+                  f"- Thumbnail, tiêu đề, caption: `working-space/publish/media/{self.id}/{'lesson/' if self.only else ''}`", "",
                   "**Merge = duyệt nội dung.** Chưa ưng thì tạo "
                   f"`{ep}/owner-review.md` trên nhánh `{self.branch}` với mục `## script`, `## visuals` hoặc `## pack`, rồi chạy lại stage 1 với ID này.",
                   "", "🤖 Generated with [Claude Code](https://claude.com/claude-code)"]
         return "\n".join(lines)
 
     def pull_request(self, why: str) -> None:
-        title, body = f"{self.tag(why)}{self.id}: nội dung ({self.title})", self.body(why)
+        title, body = f"{self.tag(why)}{self.id}: {'làm lại lesson' if self.only else 'nội dung'} ({self.title})", self.body(why)
         if not self.remote:
             say(f"\n(không mở PR)\n{title}\n\n{body}")
             return
@@ -346,6 +413,7 @@ def unmerged(root: Path) -> list[str]:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--episode", default="")
+    ap.add_argument("--only", default="", choices=["", "lesson"], help="the podcast is finished; make its lesson again")
     ap.add_argument("--dry-run", action="store_true", help="copy an old episode instead of calling Claude")
     ap.add_argument("--no-remote", action="store_true", help="no push and no pull request")
     ap.add_argument("--stop-after", default="", choices=["", *ORDER])
@@ -354,6 +422,10 @@ def main() -> int:
     ap.add_argument("--root", type=Path, default=HERE.parents[2])
     a = ap.parse_args()
     root = a.root.resolve()
+    if a.only and not a.episode:
+        raise SystemExit("Làm lại lesson thì phải điền ID.")
+    if a.only and a.stop_after and a.stop_after not in LESSON_ORDER:
+        raise SystemExit(f"Làm lại lesson không có bước {a.stop_after}. Các bước: {', '.join(LESSON_ORDER)}")
     if not a.episode and not a.no_remote and not a.dry_run and (waiting := unmerged(root)):
         say(f"Chưa chọn ID mới: còn PR chưa merge ({', '.join(waiting)}).")
         return 0
@@ -367,14 +439,9 @@ def main() -> int:
         runner = fake_claude.run
     else:
         runner = run_step.run
-    job = Stage1(root, row, runner, not a.no_remote, a.dry_run, a.accept_below_8, a.stop_after)
-    say(f"## Stage 1: {row['id']} — {row['title']}" + (" (chạy thử, không gọi Claude)" if a.dry_run else ""))
+    job = Stage1(root, row, runner, not a.no_remote, a.dry_run, a.accept_below_8, a.stop_after, a.only, tuple(filter(None, a.redo.replace(" ", "").split(","))))
+    say(f"## Stage 1: {row['id']} — {row['title']}" + (" (chỉ làm lại lesson)" if a.only else "") + (" (chạy thử, không gọi Claude)" if a.dry_run else ""))
     job.open_branch()
-    for key in filter(None, a.redo.replace(" ", "").split(",")):
-        if key not in job.state["done"] and key not in job.state["failed"]:
-            raise SystemExit(f"redo: {key} chưa chạy lần nào. Đã có: {', '.join(job.state['done'])}")
-        job.state["done"].pop(key, None)
-        job.state["failed"].pop(key, None)
     why = job.run()
     job.save("kết quả stage 1")
     if why and why != "GATE":

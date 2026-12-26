@@ -1,33 +1,39 @@
-Narron: [clear] You read an English line again and again. It sounds good. So can you talk well now?
-Narron: [warmly] Hi, I'm Narron. Today we look at what researchers measured after shadowing practice.
-Narron: [steady] In this review, shadowing means repeating what you hear, almost at the same time, with no script.
-Narron: [steady] So what did studies find? Let us look, one point at a time.
-Narron: [steady] One review included forty-four studies. A review is a study that reads many studies.
-Narron: [steady] Point one. The review suggests shadowing can help some things.
-Narron: [steady] Comprehensibility is how easy you were to follow.
-Narron: [steady] Intelligibility is how much of your message people understand.
-Narron: [steady] Accentedness is how noticeable your accent sounds. Here, help means a less noticeable accent.
-Narron: [steady] It can also help fluency. Some studies count how many words you say in a minute.
-Narron: [steady] It may help rhythm, and the way your voice goes up and down. The authors are less sure here.
-Narron: [steady] Point two. For single sounds, the results are not clear.
-Narron: [steady] A single sound is one small sound, like the first sound in the word sit.
-Narron: [steady] Not clear does not mean it helps. It also does not mean it fails.
-Narron: [steady] One more thing. In these studies, learners appear to find shadowing interesting, enjoyable, and effective. That is their view, not a speaking score.
-Narron: [steady] Point three. Many studies used controlled speaking. That means you already know the words.
-Narron: [steady] For example, you read aloud, or you say words you learned by heart.
-Narron: [steady] Free talk is different. You choose the words while you speak.
-Narron: [steady] When you talk to a friend, nobody gives you the words. You find them yourself.
-Narron: [steady] The review says too many studies relied on controlled tasks.
-Narron: [clear] Be careful. Reading better may not mean talking better.
-Narron: [steady] Some studies did use free talk. So we cannot say it never helps real speaking. We just need to be careful.
-Narron: [warmly] Now listen to me. First, a controlled line. These are words I already have.
-Narron: [steady] I get up early and have a cup of tea.
-Narron: [warmly] Your turn. This is not shadowing. It is only to feel the difference. Read the line on the board aloud.
-[pause 4]
-Narron: [warmly] Good. Now try free talk. Do not read. Say one thing about your own morning.
-[pause 6]
-Narron: [steady] Was the second one harder, or easier? Either way, these are two kinds of speaking.
-Narron: [steady] So remember. The review says shadowing can help some things. Single sounds are not clear. Ask what kind of speaking was measured.
-Narron: [warmly] Now hear it in a story. In our podcast, Asha records a card, read aloud, for a friend called Idris.
-Narron: [steady] Idris hears the recording and writes back. Listen. What does Idris say he can do, and which of our words fits that?
+Narron: [clear] You read one English line again and again. It sounds good. Then a friend asks you something, and the words do not come.
+Narron: [warmly] Hi, I'm Narron. Today we practice shadowing. That means you copy a voice while it is still talking.
+Narron: [steady] Researchers wrote a review of forty-four studies. A review is one paper about many studies. It says shadowing can help you speak more clearly.
+Narron: [steady] There is a long word for one part of this. Comprehensibility is how easy you were to follow.
+Narron: [steady] But most of the studies tested people who already knew the words. Reading better may not mean talking better. For talking freely, in your own words, we are not sure yet.
+Narron: [steady] So here is my advice, in two steps. One, copy the voice. Two, talk freely.
+Narron: [steady] Step one, copy the voice. Take one short sentence, with the written words. Listen once, and read along.
+Narron: [steady] Then look away from the words. Play it again, and speak with the voice, at the same time.
+Narron: [steady] Here is an easy way to start. You read the words first, and then you speak.
+Narron: [steady] Step two, talk freely. That means you choose the words while you speak.
+Narron: [steady] Stay with the same topic. Do not read. Ten seconds is enough to start.
+Narron: [warmly] Watch me first. I play one sentence about lunch, and I read along.
+Narron: [steady] I usually have lunch at my desk.
+Narron: [steady] Now I look away and play it again. The voice and I speak at the same time.
+Narron: [steady] I usually have lunch at my desk.
+Narron: [steady] Now step two. The topic is still lunch, but I use my own words.
+Narron: [steady] Today I had soup. Um, it was very hot. So I ate it slowly.
+Narron: [warmly] It was not perfect, and that is fine. I did not read it.
+Narron: [warmly] Your turn. Listen to this sentence and read it.
+Narron: [steady] I take the bus to work.
+Narron: [steady] Now look away from the words. You will say it with me. Get ready.
+[pause 2]
+Narron: [steady] Three, two, one. I take the bus to work.
+Narron: [steady] Good. One more time, together. Get ready.
+[pause 2]
+Narron: [steady] Three, two, one. I take the bus to work.
+Narron: [warmly] Now step two. How do you go to work or school? Tell me in your own words. Start now.
+[pause 10]
+Narron: [steady] Did you stop to look for a word? That is all right. I think free talking needs its own practice.
+Narron: [warmly] Now, tomorrow. Take a clip with a script. A clip is a short piece of audio, and the script is the written words.
+Narron: [steady] You can use our podcast, because the words are on the screen. Choose one short sentence.
+Narron: [steady] Listen and read. Then look away, play it, and speak with the voice. Start with three times.
+Narron: [steady] After that, stop the audio. Talk about the same topic for ten seconds, in your own words.
+Narron: [steady] Now record your voice. Say the short sentence without the audio, then talk for ten seconds again. Listen. Can you understand every word you said? Did you say one whole sentence of your own?
+Narron: [steady] Two yes answers mean you did it. If not, try again the next day.
+Narron: [steady] So remember. Copy the voice, then talk freely. First you copy, then you use your own words.
+Narron: [warmly] Now hear it in a story. In our podcast, a woman called Asha can read a card well. But she has something to tell her friend Idris, and it is not on the card.
+Narron: [steady] Asha sends Idris a recording of the card. Listen. What does Idris write back?
 Narron: [warmly] The podcast is next. See you there.

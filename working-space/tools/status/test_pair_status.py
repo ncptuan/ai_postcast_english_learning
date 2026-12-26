@@ -190,6 +190,33 @@ class Tree(unittest.TestCase):
         self.lesson(lines=("A concert.", "Two concerts.", "A festival.", *self.TAUGHT))
         self.assertIn("3/9 lượt của lesson dùng từ của podcast", self.problems())
 
+    def test_half_of_the_questions_use_a_new_sentence(self):
+        def asked(*answers):
+            text = "Narron: [calm] She has visited us. I saw him yesterday.\n" + "".join(f"Narron: Number one. Blank?\n[pause 3]\nNarron: [happy] {a}\n" for a in answers)
+            return ps.heard_answers(self.put("x.txt", text + "Narron: Bye.\n"))
+        self.assertEqual(asked("Has. She has visited us.", "Saw. I saw him yesterday."), (2, [3, 5]))
+        self.assertEqual(asked("Has. She has visited us.", "Yes. She has visited them."), (2, [3]))
+        self.assertEqual(asked("Saw. She saw them.", "Saw. She saw them."), (2, [5]))      # the first question counts as said
+        self.assertEqual(asked("Has. She has visited us. Use has with she."), (1, [3]))     # anywhere in the answer
+        self.podcast()
+        self.spec_with_map(*self.FULL)
+        for last, problem in (("Not with a long time ago.", True), ("Not a long time ago.", False)):
+            self.lesson(lines=(*self.TAUGHT, "One?", "She has fixed it.", "Two?", last, "Three?", "Go, went, sang.", "Bye."), pauses=0)
+            txt = self.root / "episodes/scenario/A1-05/script/A1-05-lesson.txt"
+            txt.write_text(txt.read_text().replace("?\n", "?\n[pause 3]\n"))
+            self.assertEqual("2/3 câu hỏi có đáp án là câu bài đã nói rồi (lượt 8, 10)" in self.problems(), problem)
+
+    def test_a_practice_lesson_says_what_to_do_tomorrow(self):
+        self.put("episodes/scenario/NS-01/spec.md", "spec")
+        text = "".join(f"Narron: {t}\n[pause 3]\n" for t in ("Copy this.", "Again.")) + f"Narron: {FILLER}\n"
+        self.put("episodes/scenario/NS-01/script/NS-01-lesson.txt", text)
+        self.put("episodes/scenario/NS-01/lesson.md", "".join(f"| {i} | {t} | x |\n" for i, t in enumerate(("Copy this.", "Again.", FILLER), 1)))
+        self.assertIn("tomorrow", "".join(ps.check_lesson(self.root, "c", "NS-01")))
+        for name in ("script/NS-01-lesson.txt", "lesson.md"):
+            p = self.root / "episodes/scenario/NS-01" / name
+            p.write_text(p.read_text().replace("Again.", "Again tomorrow."))
+        self.assertEqual(ps.check_lesson(self.root, "c", "NS-01"), [])
+
     def test_the_map_answers_all_six_questions(self):
         self.assertEqual(self.run_main("map", "A1-05")[0], 1)          # no such section
         self.spec_with_map(*self.FULL)

@@ -232,6 +232,35 @@ Trong tập này không nói:
 - Âm đoạn đã kết luận vì nằm trong phát âm. Abstract và phần segmental đều in inconclusive [1] [2] [3].
 - Has a clear, natural, pronunciation and intonation là comprehensibility. Đó là một dòng kịch bản trong Core Inventory [11].
 
+## Suy luận cho lesson
+
+Mục này là **suy luận của Narron từ hai câu bài in**, không phải một kết quả bài đo. Chỉ lesson dùng. Trục của tập không đổi.
+
+Hai câu gốc, cả hai chỉ có trên trang tạp chí [1]:
+
+- improved performance in controlled tasks, such as read-aloud tests, may not directly translate into meaningful improvement in real-world speaking
+- controlled and spontaneous L2 pronunciation performance are two distinct phenomena and should therefore be assessed and interpreted separately
+
+**Suy luận:** nói tự do cần được luyện riêng. Bài nói hai loại bài nói là hai việc khác nhau và nên được đánh giá riêng. Bài **không** in câu nói tự do cần luyện riêng, và không đo việc luyện riêng đó. Lesson nói câu này bằng «I think», và không gán cho nghiên cứu.
+
+Lesson kể kết quả bằng một ý: shadowing có thể giúp nói rõ hơn; phần lớn nghiên cứu đo người đã biết sẵn lời, nên với nói tự do thì chưa chắc. «Chưa chắc» không có nghĩa là không có nghiên cứu nào: đoạn fluency in ba nghiên cứu dùng spontaneous tasks.
+
+## Lời hướng dẫn của Narron cho lesson
+
+Mục này là **lời khuyên của Narron**, không phải lời của bài review và không phải lời nhà xuất bản nào. Lesson không được gán câu nào ở đây cho người viết review. Nó chỉ dùng cho lesson, podcast không dựa vào nó. Các số là mốc để bắt đầu, không phải quy tắc.
+
+Review không khóa một cách luyện. Hai việc nhỏ dưới đây là của Narron. Câu «Tập này không dạy các bước đó» và câu về bài tập nói tự do ở trên nói về điều review chống đỡ được; chúng không cấm lời khuyên này trong lesson.
+
+| Việc người xem cần biết | Lời khuyên của Narron |
+| --- | --- |
+| Lấy gì | Một câu ngắn trong một đoạn audio có kèm bản chữ. Một chỗ lấy được: podcast của Narron, chữ hiện trên màn hình |
+| Bước một: copy the voice | Nghe một lần, mắt nhìn chữ. Rồi nhìn đi chỗ khác, phát lại, và nói cùng lúc với giọng. Đọc trước là cách dễ: định nghĩa của review là without a script |
+| Bước hai: talk freely | Dừng audio. Nói về cùng chủ đề bằng lời của mình, không đọc |
+| Mấy lần, bao lâu | Bắt đầu: ba lần cho bước một, mười giây cho bước hai |
+| Biết là được | Ghi âm giọng mình: nói lại câu ngắn khi đã tắt audio, rồi nói tự do mười giây; nghe lại. Hiểu được từng từ mình nói, và nói được trọn một câu của mình không cần đọc. Đây là cách tự kiểm, không phải thước comprehensibility của bài (thước đó do người khác nghe và chấm) |
+
+Trên bảng, hai bước (copy the voice, talk freely) đứng thành một danh sách.
+
 ## Nguồn
 
 [1] Benen Whitworth và Heath Rose. «A Systematic Review of Research on the use of Shadowing for Second Language Pronunciation Teaching». Trang HTML của DOI 10.1080/29984475.2025.2546827. Đầu trang in Research Synthesis in Applied Linguistics, Volume 1, 2025 - Issue 2. Dòng trên trang: Pages 239-269, Received 02 Apr 2025, Accepted 07 Aug 2025, Published online: 01 Sep 2025. Đọc 2026-12-15. File PDF cùng DOI, lần curl, trả `403`. Chữ lấy từ trang HTML này. https://www.tandfonline.com/doi/full/10.1080/29984475.2025.2546827

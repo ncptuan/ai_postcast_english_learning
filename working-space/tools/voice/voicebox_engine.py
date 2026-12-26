@@ -118,8 +118,8 @@ def stitch(parts: list[tuple[Path, float, float]], out: Path) -> None:
 
 
 def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Path, tempo_override: float | None = None,
-           backend=None) -> None:
-    """`backend` replaces the Voicebox app (see local_engine.py)."""
+           backend=None, gaps: dict[int, float] | None = None) -> None:
+    """`backend` replaces the Voicebox app (see local_engine.py). `gaps`: {spoken line, from 1: more seconds of silence before it}."""
     if not shutil.which("ffmpeg"):
         raise SystemExit("The voicebox engine needs ffmpeg on PATH.")
     profiles = {} if backend else {p["name"]: p["id"] for p in call("/profiles")}
@@ -128,7 +128,9 @@ def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Pa
 
     parts: list[tuple[Path, float, float]] = []
     total = sum(1 for speaker, _ in turns if speaker is not None)
-    index = 0
+    index, gaps = 0, dict(gaps or {})
+    if wrong := [n for n in gaps if not 1 < n <= total]:
+        raise SystemExit(f"No silence can go before line {wrong}: the script has {total} spoken lines.")
     for speaker, raw in turns:
         if speaker is None:
             # A written pause replaces the short gap after the turn above it.
@@ -136,6 +138,9 @@ def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Pa
             parts[-1] = (path, tempo, float(raw) + (0 if pause == PAUSE_SECONDS else pause))
             continue
         index += 1
+        if index in gaps:
+            path, tempo, pause = parts[-1]
+            parts[-1] = (path, tempo, pause + gaps[index])
         spec = voices[speaker]
         profile_id, engine = backend.resolve(speaker, spec) if backend else resolve(speaker, spec, profiles)
         text = clean_text(raw, engine)

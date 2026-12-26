@@ -33,7 +33,7 @@ Then write `episodes/scenario/{ID}/script/{ID}-lesson.txt` from the Lời column
 
 Grammar lesson (A1 to C2), in this order:
 
-1. Print the map: `python3 working-space/tools/status/pair_status.py map {ID}`. No map means the lesson file is an older one: stop and say that `lesson-academic-spec` has to add it first.
+1. Print the map: `python3 working-space/tools/status/pair_status.py map {ID}`. No map means the lesson file is an older one: stop and say that `lesson-academic-spec` has to add it first (its section "An older spec").
 2. Write the parts below. Part 3 goes through **every** row of the map, in the order of the table.
 
    | Part | Time | Content |
@@ -48,7 +48,10 @@ Grammar lesson (A1 to C2), in this order:
 4. Inside a section: example first, rule second. One row of the map gets two to four short turns. Say every string of its `Phải nói` cell exactly as written there.
 5. Take the examples from `## Câu cho lesson`, from different situations. At most a quarter of the turns may use the podcast's own words, and that quarter already holds the shared sentences and part 5.
 6. Part 4 asks about different sections: one about the form, one about how it is made, one about when to use it or which word goes with it. At least one question is outside the podcast's theme.
-7. Count: 550 to 950 spoken words. Under 550 means a row was skipped or only named. Over 950 means a row was told twice.
+   - The answer turn is: the answer, one short reason when it helps, then the whole right sentence. That sentence is the last one of the turn: `For. It tells how long. I've worked here for five years.`
+   - In at least half of the questions that last sentence is new: the lesson has not said it before. A question whose answer was heard word for word tests memory, not the point. Take a sentence of `## Câu cho lesson` that part 3 left out, or change the person, the verb or the place of one it used. A machine compares the sentences of each answer turn with everything said before.
+7. Part 5 shows one whole model sentence again, not only loose words.
+8. Count: 550 to 950 spoken words. Under 550 means a row was skipped or only named. Over 950 means a row was told twice.
 
 Rules for every lesson:
 
@@ -56,13 +59,47 @@ Rules for every lesson:
 2. Forms and rules come only from the lesson file. Its wrong-use section supplies the "be careful" parts.
 3. The explanation matches the picture. If the point is the table, do not point at the chair.
 4. The board writes only words Narron says. Three things may stand there unspoken: numbering, the heads of columns (V1 V2 V3), and the podcast card. The recap is the one place old words come back.
-5. Verb forms and signal words go on the board as columns, so the viewer can stop the video and copy them.
+5. Verb forms and signal words go on the board as columns, so the viewer can stop the video and copy them. The yes sentence, the no sentence, the question and the short answer stand there together once, and stay until the talk leaves the form.
 6. The last row's Bảng cell is always `Thẻ podcast {ID}`. Narron does not have to say the ID; the board has to show it.
 7. Do not tell how the podcast ends. Do not say the answer words.
+8. A wrong sentence is called wrong where it appears, in the opening too: `Don't say, she have.` before it, or a strike on the board before the next line. A viewer who looks up for one second must not learn it as right.
+9. A person of the podcast is introduced before the name is used alone: `In our podcast, a new student, Aino, is looking for her hotel.`
+10. A rule is as wide as it is true. `Always comes before go` is too narrow; `Always comes before the main verb` is right. `Add S` is too wide; `In a yes sentence, with he, she, or it, add S` is right. When a rule has a limit the lesson does not teach, say `most` or `usually`.
+11. The first turn is one thing the learner sees or wants, told in plain words. It does not open with a broken sentence to repair: a beginner does not know yet that it is broken.
+12. A small word that is the thing being taught does not open a sentence on its own, and does not end one. The ear hears `But shows a different idea` and `Do goes with I` as broken talk, because it cannot see the chalk. Say `The word but shows a different idea.` `Say do with I and you.` `We don't use the word the with them.`
 
-NS lesson (a way of practising, not grammar; 400 to 550 spoken words, no map): (1) where learners go wrong, (2) the method in two or three steps, on the board, (3) Narron models one short sentence, (4) the viewer does it twice **the way that NS lesson file describes**, (5) one thing to listen for. A method done after the speaker (repeat after a pause) puts the `[pause …]` after the model sentence. A method done at the same time as the speaker (shadowing) puts the `[pause …]` before it, to get ready, and the viewer speaks together with the next turn. Say clearly which one. An NS title opens with the practice words a learner types, such as "Shadowing English". Keep the strength of claim the NS lesson file has; one learner's report is not a general rule. Coaching and linking lines are allowed, but add no claim the file does not support. Tell Narron if the frame does not fit the method.
+NS lesson (a way of practising, not grammar; 400 to 650 spoken words, no map). The viewer has to be able to do it alone tomorrow. In this order:
+
+   | Part | Content |
+   | --- | --- |
+   | 1. The mistake | where learners go wrong when they practise, in one picture they recognise |
+   | 2. The method | two or three steps, as a list on the board. The list stays until the whole list has been said. Then each step: what to do, with what, how long |
+   | 3. The model | Narron does it with one short sentence |
+   | 4. You do it | at least two turns with `[pause …]`, done **the way that NS lesson file describes**. Every step that can be tried inside a video is tried once |
+   | 5. Tomorrow | what to take (which clip, how long), the steps, how many times, and what to look at to know it worked. A list on the board. The word `tomorrow` is said |
+   | 6. To the podcast | the steps again and one whole sentence that is the rule of the method (`First you understand, then you copy.`), then one thing to listen for |
+
+- Everything the source does not print and the viewer still needs (what to take, how many times, how to know it worked) comes from the section `## Lời hướng dẫn của Narron cho lesson` of the lesson file. Say it as Narron's own advice, never as the writer's or the study's.
+- A step has the name of what the viewer does alone tomorrow: `copy the voice`, not `say it after me`. When Narron makes a step easier than the source does, say so: `Here is an easy way.`
+- Part 5 names one real place to take the audio from. Narron's podcast is one: its words stand on the screen, so the viewer looks away the first time.
+- Part 6: when the podcast person has the trouble of part 1, say that trouble in one or two plain sentences, then the listening task. It is the best reason to go and listen.
+- A method done after the speaker (repeat after a pause) puts the `[pause …]` after the model sentence. A method done at the same time as the speaker (shadowing) puts the `[pause …]` before it, to get ready, and the viewer speaks together with the next turn. That turn opens with a count, so both voices start together: `Now say it with me. Get ready.` `[pause 2]` `Three, two, one. Thank you for coming.` Without the count nobody knows when the voice starts. Say clearly which one, and in part 5 say to stop the audio when the method needs that.
+- Explain a word the method needs before using it: `A clip is a short piece of audio.` `The script is the written words.` Words of the level of the file only.
+- A number for tomorrow (a length, a count) comes from the lesson file. When the file has none, give a small one as a start, not as a rule: `Start with three times.`
+- Telling about research, a review, or one learner's post: at most three turns in the whole lesson, and at most two numbers. A number the viewer will not use tomorrow stays in the podcast. The viewer came to do something, not to hear who measured what. When the lesson file is about results and locks no method (NS-05, NS-06), put the result in one plain idea, then take two small tasks from it that the viewer does in the video and again tomorrow.
+- Keep the strength of claim the NS lesson file has; one learner's report is not a general rule. Coaching and linking lines are allowed, but add no claim the file does not support.
+- An NS title opens with the practice words a learner types, such as "Shadowing English".
 
 The figures the board can already draw are in `tools/render/chalk/page/figures.js`. Use those first. They are shared: a new one is added, an existing one is not changed. Name any new figure the script needs when you report.
+
+### Redoing a lesson that exists
+
+Only when the user asked for it. The podcast of the ID is finished and often already posted: not one word of it changes.
+
+1. Read the newest review section in `docs/tracking/lesson-{ID}-tracking.md`, when there is one. Its map says what was missing, `Câu nên sửa` lists lines not to say again, `Cần chốt` lists what Narron decided.
+2. `pair.md`: keep `## Câu chung`, the answer line, the podcast title and the links as they are. Change the listening task only when it asks for something the map makes the lesson teach; then choose another thing said aloud in the podcast txt. Bring `## Ý chính`, `## Phần riêng` and the lesson title up to the map.
+3. Write the lesson again from the map, from line 1. Do not patch the old one: it was built for three points. Keep an old line when it is right and still has a place.
+4. Old audio, word times and board belong to the old words. Do not repair them here.
 
 ## 3. Check against the lesson file, item by item
 

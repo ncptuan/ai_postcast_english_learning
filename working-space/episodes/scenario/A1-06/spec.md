@@ -34,9 +34,59 @@ cheese không phải từ thứ tư. Cambridge gắn A1, [C or U] [14]. Nó đã
 
 cup trong a cup of coffee không phải từ thứ tư. Đó là danh từ của câu Inventory [2].
 
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | Muốn một thứ: I'd like (dạng rút gọn của I would like) cộng danh từ, lịch sự [2] [4] [5] | `I'd like a cup of coffee.` `I'd like that one, please.` | có |
+| D2 | dạng | Muốn làm một việc: I'd like to cộng động từ nguyên mẫu [2] [4] [5] | `I'd like to go home.` | có |
+| D3 | dạng | Nói về người khác: he'd like, she'd like [5] | `She'd like a cup of tea.` `He'd like to go home.` | |
+| D4 | dạng | Được mời bằng Would you like và đáp; đúng một cặp hỏi đáp [5] [15] | `Would you like a coffee?` `Yes, please.` `No, thank you.` | |
+| D5 | dạng | Trả lời how much, how many bằng một con số [2] [6] [7] | `How many sisters do you have? Two.` | |
+| C1 | cách tạo | Số đếm một đến mười hai, các chục và một trăm [18] [19] | `one, two, three, four, five` `six, seven, eight, nine, ten` `eleven, twelve` `twenty, thirty, forty, fifty` `sixty, seventy, eighty, ninety, a hundred` | |
+| C2 | cách tạo | Phân biệt số đuôi teen và đuôi ty [9] [17] | `thirteen, thirty` `fourteen, forty` | |
+| C3 | cách tạo | Đọc giá: số trước, rồi đơn vị; có phần lẻ thì đọc tiếp con số [2] [3] [17] | `It's five dollars.` `It's two dollars fifty.` | |
+| C4 | cách tạo | Đọc giờ: giờ trước, phút sau; a quarter to là còn mười lăm phút [2] [9] | `It's nine forty-five.` `a quarter to seven` | |
+| C5 | cách tạo | half past là thêm ba mươi phút, a quarter past là thêm mười lăm phút [9] [16] | `It's half past five.` `It's a quarter past six.` | |
+| U1 | dùng khi | Hỏi số lượng thứ đếm được: how many cộng danh từ số nhiều [2] [6] [7] | `How many sisters do you have?` | |
+| U2 | dùng khi | Hỏi lượng thứ không đếm được (money, bread, coffee): how much, danh từ không thêm s [2] [6] [7] [8] | `How much money do you have?` `How much bread?` | |
+| U3 | dùng khi | Hỏi giá: how much [2] [17] | `How much is that?` `How much does this cost?` | có |
+| U4 | dùng khi | Hỏi giờ [2] [9] | `What's the time?` `What time is it?` `Can you tell me the time, please?` | |
+| S1 | dấu hiệu | o'clock đi với giờ đúng [2] [9] [16] | `It's three o'clock.` | |
+| S2 | dấu hiệu | please đứng cuối lời xin, lời hỏi [2] [4] | `I'd like two apples, please.` | |
+| N1 | không dùng khi | I like nói sở thích nói chung, không phải xin một thứ lúc này [2] [5] | `I like coffee.` | |
+| L1 | lỗi hay gặp | Sau I'd like, động từ cần to, không dùng -ing [5] | `I'd like to go home.` | |
+| L2 | lỗi hay gặp | Hỏi giá dùng how much, không dùng how many [2] [6] | `How much does this cost?` | |
+| L3 | lỗi hay gặp | Không thêm o'clock sau half past hay a quarter past [9] | `It's half past five.` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ bậc A1 vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | I'd like a cup of coffee. I'd like that one, please. | quán, cửa hàng | in ở [2] [4] |
+| 2 | I'd like to go home. | công việc | in ở [2] |
+| 3 | I'd like to sit down. / I'd like to see a doctor. | đi lại, sức khoẻ | ghép, mẫu I'd like to go home [2] |
+| 4 | She'd like a cup of tea. He'd like to go home. He'd like to play football. | bạn bè, trường | ghép, mẫu She'd like the Margarita pizza, please [5]; to [2] [5] |
+| 5 | Would you like a coffee? Yes, please. / No, thank you. | bạn bè | ghép, mẫu Would you like a biscuit with your coffee? [5], Would like + n [15]; lời đáp: xem `auto/gaps.md` |
+| 6 | How many sisters do you have? Two. / How many children are in your class? Twenty. | gia đình, trường | câu hỏi đầu in ở [2]; còn lại ghép, mẫu How many [6] [7] |
+| 7 | How much money do you have? Ten dollars. / How much bread? | mua sắm | in ở [2]; còn lại ghép [7] |
+| 8 | How much is that? How much does this cost? How much is the ticket? | mua sắm, đi lại | in ở [17] [2]; câu vé ghép, mẫu How much does the room cost? [2] |
+| 9 | It's five dollars. It's two dollars fifty. The ticket is seven pounds fifty. | mua sắm, đi lại | ghép, mẫu 7 pounds 50 [2], cách đọc [17] |
+| 10 | What's the time? What time is it? Can you tell me the time, please? | đường, công việc | in ở [2] [9] |
+| 11 | It's three o'clock. It's nine forty-five. It's a quarter to seven. | công việc, đi lại | ghép, mẫu [2] [9] |
+| 12 | It's half past five. It's a quarter past six. | trường, công việc | ghép, mẫu half past, a quarter past [9] [16] |
+| 13 | I'd like two apples, please. | mua sắm | ghép, mẫu I'd like that one, please [4] |
+| 14 | I like coffee. | sở thích | ghép, mẫu I like fresh fruit for breakfast [2] |
+
+Số đếm: một đến mười hai in ở [18]; các chục và a hundred in ở [19]. Mười chín không dạy; xem `auto/gaps.md`.
+
 ## Câu tập này dùng
 
-Chỉ những câu dưới đây. Danh từ trong câu nguồn, như money, sisters, cats, dog, room, train, ticket, chairs, không thành từ mới.
+Chỉ những câu dưới đây. Danh sách này là giới hạn của podcast. Lesson video dùng thêm câu ở mục «Câu cho lesson». Danh từ trong câu nguồn, như money, sisters, cats, dog, room, train, ticket, chairs, không thành từ mới.
 
 ### I'd like
 
@@ -154,7 +204,7 @@ Can you tell me the time, please? là cụm của mục giờ [2]. Bảng can th
 
 leaves trong The train leaves at three o'clock thuộc hiện tại đơn, tập A1-02. Tập này lấy three o'clock.
 
-Bảng năm phút của Cambridge, từ 9.05 đến 9.55, gồm five past, quarter past, half past, twenty to, và dạng nine fifteen [9]. Inventory A1 không in các cụm đó [2]. Một nhà in. Tập không dạy cả bảng. Tập cũng không dạy am, pm, đồng hồ 24 giờ, thirteen hundred, eighteen forty [9]. Không dạy cách bỏ o'clock trong I usually get up at seven [9]. Không dạy Half two [9].
+Bảng năm phút của Cambridge, từ 9.05 đến 9.55, gồm five past, quarter past, half past, twenty to, và dạng nine fifteen [9]. Inventory A1 không in các cụm đó [2]. Một nhà in. Podcast không dạy cả bảng. Lesson dạy riêng half past và a quarter past (mục C5): trang British Council [16] in a quarter past six, và half past five trong lời đáp của nhóm LearnEnglish, nên hai cụm này đã có nguồn thứ hai. Tập không dạy am, pm, đồng hồ 24 giờ, thirteen hundred, eighteen forty [9]. Không dạy cách bỏ o'clock trong I usually get up at seven [9]. Không dạy Half two [9].
 
 ## Nghe hoặc viết
 
@@ -180,12 +230,12 @@ Thang Table 1, ô A1, lần này đã mở. Ô đó không có chữ number, pri
 | Quá khứ đơn | I bought an apple and some bread [2] | Tập A1-09. Tập này lấy an apple và some bread |
 | Giới từ thời gian in / on / at như một hệ | It starts at 6 o'clock. I'll see you in December. My sister is coming on Tuesday [2] | A1-05 đã để hệ này cho A2-14. Tập này chỉ giữ at three o'clock trong câu tàu |
 | very, so sánh, tính từ chỉ định | This pizza is really good. Those oranges look very nice [2] | Tập A1-12. pizza và orange không mở |
-| Would you like…, lời mời, would like + to thành bài | Would you like another drink? Would you like to come round tomorrow? [4]. Would you like a biscuit with your coffee? Would you like to dance? [5]. Inventory đặt Would you like to come to my party? và Would you like to go to the cinema? ở khối sau đầu mục A2, chữ nghiêng ở câu party [2] | Tập A2-11 giữ like / want / would like + -ing hoặc to. Câu A1 I'd like to go home là cụm của mục 85, không mở thành bài đó |
+| would like + to hay -ing thành bài; lời mời ngoài một cặp Would you like a coffee? (cặp đó đã vào bản đồ, mục D4) | Would you like another drink? Would you like to come round tomorrow? [4]. Would you like a biscuit with your coffee? Would you like to dance? [5]. Inventory đặt Would you like to come to my party? và Would you like to go to the cinema? ở khối sau đầu mục A2, chữ nghiêng ở câu party [2] | Tập A2-11 giữ like / want / would like + -ing hoặc to. Câu A1 I'd like to go home là cụm của mục 85, không mở thành bài đó |
 | much / many ngoài câu hỏi, mạo từ đếm được và không đếm được | Cambridge in a lot of, too much, much of [6]. British Council in not much, not many, some, any [7]. Inventory A2 in How much furniture does he have? [2] | Tập A2-10. Tập này chỉ dạy lựa how much hay how many trong các câu đã khóa |
 | Câu I'd like in nghiêng | I'd like an apple juice, please. I'd like some vegetables, please [2] | Phụ lục gọi chữ nghiêng là ít core [2]. Trang juice và vegetable không mở trong lần này |
 | have got | Have you got any money? chữ nghiêng [2]. Have you got the time, please? [9] | Không đổi Do you have the time please? thành Have you got the time? |
 | Mua sắm ở A2, yêu cầu Could I | Could I have a glass of milk, please? nằm ở Requests, sau đầu mục A2 [2] | Không vào I'd like của A1 |
-| Đọc các chữ số chưa chú | 45, 7, 50, 500, 6, 8 trong các câu Inventory [2] | Việc còn mở. nine forty-five không thành quy tắc đọc mọi số |
+| Đọc các chữ số chưa chú | 45, 500, 6, 8 trong các câu Inventory [2] | Việc còn mở. Cách đọc giá đã có ở [17]; lesson dùng giá khác (five dollars, two dollars fifty, seven pounds fifty) |
 
 ## Chỗ dạy sai nếu trộn dạng
 
@@ -249,3 +299,13 @@ Do you have the time please? [2]. Have you got the time, please? [9]. Hai câu k
 [13] Cambridge University Press. Cambridge Dictionary, mục tea. Nghĩa đồ uống gắn A1, [C or U]. Nghĩa bữa ăn gắn B1. Đọc 2026-12-09. https://dictionary.cambridge.org/dictionary/english/tea
 
 [14] Cambridge University Press. Cambridge Dictionary, mục cheese. Gắn A1, [C or U]. Đọc 2026-12-09. https://dictionary.cambridge.org/dictionary/english/cheese
+
+[15] Cambridge English. *Young Learners Handbook*, 2024. Pre A1 Starters tr.30, «Would like + n or v». Đọc qua bản trích `docs/lesson-review-2026-12-26-nguon.md`, 2026-12-26.
+
+[16] British Council LearnEnglish. «Episode 11 - What time is it?», Starting out. Lời thoại và lời đáp của nhóm LearnEnglish. Trang không ghi ngày xuất bản. Đọc 2026-12-26. https://learnenglish.britishcouncil.org/free-resources/general/video-series/starting-out/episode-11-what-time-it
+
+[17] British Council LearnEnglish. LearnEnglish Elementary podcast, series 1, episode 4. Đoạn giá tiền và lời giải thích. Trang không ghi ngày xuất bản. Đọc 2026-12-26. https://learnenglish.britishcouncil.org/learnenglish-podcasts/series-01-episode-04
+
+[18] British Council LearnEnglish Kids. Flashcards «Numbers 1-12». Trang không ghi ngày xuất bản. Đọc 2026-12-27. https://learnenglishkids.britishcouncil.org/sites/kids/files/attachment/flashcards-numbers-1-12.pdf
+
+[19] British Council LearnEnglish Kids. Flashcards «Numbers 10-1000». Trang không ghi ngày xuất bản. Đọc 2026-12-27. https://learnenglishkids.britishcouncil.org/sites/kids/files/attachment/flashcards-numbers-10-1000.pdf

@@ -37,7 +37,7 @@ Các từ cùng chủ đề đã mở, không vào ba từ:
 
 ## Câu tập này dùng
 
-Chỉ những câu dưới đây. Câu nào mang từ ngoài ba từ thì từ đó không thành từ mới. Các câu đối chiếu ở mục «Chỗ dạy sai nếu trộn dạng» và ở bảng «Việc A1 có thật» là để giáo viên nhận ra lỗi. Chúng không phải câu của tập, và giáo viên không dạy chúng như câu của tập.
+Chỉ những câu dưới đây. Câu nào mang từ ngoài ba từ thì từ đó không thành từ mới. Danh sách này là của podcast. Câu của lesson video ở mục «Câu cho lesson». Các câu đối chiếu ở mục «Chỗ dạy sai nếu trộn dạng» và ở bảng «Việc A1 có thật» là để giáo viên nhận ra lỗi. Chúng không phải câu của tập, và giáo viên không dạy chúng như câu của tập.
 
 Năm dòng của khối A1. Bốn dòng ở mục 86, Verb + -ing like/hate/love. Một dòng ở mục Questions. Phụ lục E, file 2011. Đầu phụ lục nói chữ nghiêng là ít core. Lần rà này đọc được lớp chữ của PDF: cả năm dòng nằm ở font BritishCouncilSans-Light, cờ nghiêng bằng 0, không phải mặt Italic. Dòng tiêu đề mục 17 và 88 của khối A2 mới là mặt Itali [2]:
 
@@ -90,9 +90,61 @@ Các ô chưa in, không điền: I hate reading, I love dancing, I like swimmin
 
 Câu trả lời ngắn của «Do you like dancing?» chưa in. Tập không khóa Yes, I do hay No, I don't cho câu này. Công thức trả lời ngắn của do thuộc tập A1-02.
 
--ing trong các câu của tập là dạng đã in: swimming, dancing, reading, waiting, being, sitting, doing. Tập không mở bài chính tả của -ing. Bài động từ thêm -ing thuộc chất liệu của tập A2-11.
+Đoạn trên là giới hạn của podcast. Lesson video dạy cả ngôi he, she, câu hỏi và câu trả lời ngắn, theo bản đồ bài giảng ở dưới và nguồn [22].
+
+-ing trong các câu của tập là dạng đã in: swimming, dancing, reading, waiting, being, sitting, doing. Tập không mở bài chính tả của -ing. Bài động từ thêm -ing thuộc chất liệu của tập A2-11. Đó là giới hạn của podcast. Lesson video có dạy phần chính tả cần để tự đặt câu (mục C1 đến C3 của bản đồ), theo nguồn [23] [24].
 
 like, hate và love trong các câu của tập đứng ở hiện tại đơn. Cambridge, trang Present simple or present continuous, xếp hate và like vào động từ cảm xúc, normally used in the present simple and not in the present continuous [21]. Danh sách trang đó không có love. Trang Verbs: types in «I like reading» là trạng thái, và in «I'm not liking this book» cùng «She's loving the CD you gave her» như lời nói rất thân mật, «not usually found in traditional grammar books» [8]. Tập dạy câu hiện tại đơn đã khóa. Tập không dạy I'm not liking hay She's loving.
+
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy. would like không dạy ở đây: I'd like thuộc tập A1-06, would like cạnh like / want thuộc tập A2-11.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | I, you, we, they: like, love, hate, rồi động từ thêm -ing [2] [4] [6] | `I love swimming.` `We like watching TV.` | có |
+| D2 | dạng | he, she ở câu khẳng định: likes, loves, hates, rồi -ing [4] [5] [22] | `He likes telling jokes.` `She hates cleaning her room.` | |
+| D3 | dạng | Phủ định: don't like hoặc doesn't like, rồi -ing [2] [4] [22] | `I don't like waiting for buses.` `She doesn't like getting up early.` | có |
+| D4 | dạng | Câu hỏi: Do hoặc Does, rồi người, rồi like, rồi -ing [2] [22] | `Do you like dancing?` `Does he like cooking?` | có |
+| D5 | dạng | Trả lời ngắn lặp lại do, does, don't, doesn't [22] | `Yes, I do.` `No, I don't.` `Yes, she does.` `No, he doesn't.` | |
+| C1 | cách tạo | Phần lớn động từ chỉ thêm -ing [24] | `cook, cooking` `play, playing` | |
+| C2 | cách tạo | Chính tả: bỏ e; một số động từ ngắn viết chữ cuối hai lần [23] [24] | `dance, dancing` `swim, swimming` `sit, sitting` | |
+| C3 | cách tạo | be cũng thêm -ing: being [2] [24] | `be, being` `I hate being late.` | có |
+| U1 | dùng khi | Nói việc mình thích hay không thích làm, nói chung [4] [5] [7] | `I like sitting in the sun.` | |
+| U2 | dùng khi | Độ mạnh: love hơn like, hate theo phía ngược lại [9] [10] | `I love cooking.` `I hate cleaning.` | |
+| S1 | dấu hiệu | a lot đứng sau việc đó [11] | `I like walking a lot.` | |
+| N1 | không dùng khi | Sau like là một vật, không phải việc làm: không thêm -ing [3] [11] | `I like fish.` `I don't like eggs.` | |
+| N2 | không dùng khi | would like là mẫu khác, không đi với -ing; thuộc A1-06 và A2-11 [4] [7] | `would like is different` | |
+| L1 | lỗi hay gặp | Để động từ trần sau like, love, hate [6] | `Don't say, I love swim.` | có |
+| L2 | lỗi hay gặp | he, she quên -s: he like [4] [22] | `Don't say, he like cooking.` | |
+| L3 | lỗi hay gặp | Câu hỏi và phủ định mất -ing [2] [6] | `Don't say, do you like dance?` | có |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ quen thuộc vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | I love swimming. | sức khỏe | [2] |
+| 2 | I like cooking. / I love cooking. | ở nhà | ghép, mẫu [4] [5] |
+| 3 | We like watching TV. | ở nhà | ghép, mẫu [6] |
+| 4 | He likes telling jokes. | bạn bè | [4] |
+| 5 | She hates cleaning her room. | ở nhà | [5] |
+| 6 | I hate cleaning. | ở nhà | ghép, mẫu [4] |
+| 7 | I don't like waiting for buses. | đi lại | [2] |
+| 8 | She doesn't like getting up early. | công việc | ghép, mẫu [22] [4] |
+| 9 | I hate being late. | công việc, trường học | [2] |
+| 10 | Do you like dancing? | bạn bè | [2] [3] |
+| 11 | Does he like cooking? | gia đình | ghép, mẫu [22] |
+| 12 | Do you like playing football? | trường học | ghép, mẫu [2] [22] |
+| 13 | I like walking a lot. | sức khỏe | ghép, mẫu [11] |
+| 14 | I like sitting in the sun. | cuối tuần | [2], rút ngắn |
+| 15 | I like fish. / I don't like fish. | ăn uống | [3] |
+| 16 | I don't like eggs. | ăn uống | Young Learners Handbook, theo bản trích `docs/lesson-review-2026-12-26-nguon.md` |
+| 17 | My sister loves cooking. | gia đình | ghép, mẫu [4] [22] |
+| 18 | I like running. | sức khỏe | ghép, mẫu [4] [24] |
+| 19 | My dad doesn't like dancing. | gia đình | ghép, mẫu [22] |
+| 20 | I love singing in the kitchen. | ở nhà | ghép, mẫu [4] |
 
 ## Chất liệu
 
@@ -223,3 +275,9 @@ He likes telling jokes và They don't like sitting for too long là câu Cambrid
 [20] Cambridge University Press. Cambridge Dictionary, mục hike. Trang đã mở không hiện nhãn bậc cho danh từ «a long walk, especially in the countryside» hay cho động từ «to go for a long walk in the countryside». Câu đã đọc: We're going hiking in the Sierra Nevada. Trang không ghi ngày xuất bản. Đọc 2026-12-16. https://dictionary.cambridge.org/dictionary/english/hike
 
 [21] Cambridge University Press. Cambridge Grammar, «Present simple or present continuous?». hate và like nằm trong danh sách động từ cảm xúc, normally used in the present simple and not in the present continuous. Danh sách đã đọc: admire, adore, detest, hate, like, respect. love không có trong danh sách đó. Trang không ghi ngày xuất bản. Đọc 2026-12-16. https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-or-present-simple
+
+[22] British Council LearnEnglish. «Present simple», ngữ pháp A1–A2. In: thêm s hoặc es cho he, she, it; don't và doesn't; do và does trong câu hỏi; Does he speak English?; Do you like cheese? Yes, I do.; Does she play football on Saturdays? No, she doesn't. Đọc 2026-12-26. https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple
+
+[23] British Council LearnEnglish Teens. «Present continuous». swim → swimming, run → running, have → having. Cùng nguồn [4] của đặc tả A1-03, lấy theo đặc tả đó (đọc 2026-11-19), lần này không mở lại. https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/present-continuous
+
+[24] Cambridge University Press. Cambridge Grammar, «Present continuous (I am working)». eat → eating, play → playing, be → being, come → coming. Cùng nguồn [5] của đặc tả A1-03, lấy theo đặc tả đó (đọc 2026-11-19), lần này không mở lại. https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-working

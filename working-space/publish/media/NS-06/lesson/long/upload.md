@@ -1,15 +1,15 @@
 # NS-06 — Lesson
 
-Bộ này của video **lesson**. Bộ của podcast ở `../NS-06/`.
+Bộ này của video **lesson**. Bộ của podcast ở `../../podcast/long/`.
 
-File: `publish/media/NS-06/lesson/long/NS-06-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `NS-06-lesson.en.srt`.
+File: `publish/media/NS-06/lesson/long/NS-06-lesson.mp4` (chưa render). Thumbnail: `wide.jpg`. Phụ đề: `NS-06-lesson.en.srt` (làm khi render).
 
 ## Tiêu đề
 
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-NS-06 | Lesson | Shadowing English: does it help you speak? | What one report found
+NS-06 | Lesson | Shadowing English and fluency: talk for 45 seconds | Hear where you stop
 ```
 
 ## Mô tả
@@ -17,20 +17,23 @@ NS-06 | Lesson | Shadowing English: does it help you speak? | What one report fo
 Dán vào ô Description.
 
 ```text
-Shadowing English: does it help you speak?
+Shadowing English and fluency: talk for 45 seconds.
 
-A short chalkboard lesson in easy English. Narron writes each word on the board as you hear it.
+A chalkboard lesson in easy English. Narron writes the words on the board as you hear them.
 
-One report, forty-eight first-year students in Japan, two practice groups.
-Fluency got better in both groups.
-The table does not show longer sentences.
-There was no group that did nothing, so we do not know how much came from the practice.
+What is fluency? You can keep talking, with no long stops.
+Three steps: talk and record, listen for the stops, do it again.
+How to talk: do not plan it first, use short sentences, use an easy word and keep going.
+What is a stop? A time with no words. A long um is a stop, too.
+Watch Narron do it first: I usually eat lunch at home. I like rice and eggs.
+What about shadowing? In one report, both groups said more, but the sentences did not clearly get longer. It may help. I don't know how much.
+For tomorrow: What do you do on a day off? Talk for forty-five seconds, and record it.
 
-At the end, it's your turn to practise.
+At the end of the practice, it's your turn: talk about your morning, find your stops, and talk again.
 
-Then listen to the podcast. Ren has a speaking test on Monday, with forty-five seconds to answer, and reads the report. How many words are usually in one of the students' sentences?
+Then listen to the podcast NS-06. Ren has a speaking test on Monday, with forty-five seconds to answer. He reads the report about the students. How many words do they usually say in one sentence?
 
-Say what you know about one way of practising, and what you don't.
+Where did you stop? Write one short sentence for that place.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
@@ -47,26 +50,29 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-NS-06 | Lesson | Shadowing tiếng Anh: có giúp bạn nói không? | Một báo cáo thấy gì
+NS-06 | Lesson | Shadowing và nói trôi chảy: nói 45 giây | Nghe chỗ mình dừng
 ```
 
 ### Mô tả
 
 ```text
-Shadowing tiếng Anh: có giúp bạn nói không?
+Shadowing và nói trôi chảy: nói 45 giây.
 
-Bài học ngắn trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
+Bài học trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
 
-Một báo cáo, 48 sinh viên năm nhất ở Nhật, hai nhóm tập.
-Cả hai nhóm nói trôi chảy hơn.
-Bảng số không cho thấy câu dài ra.
-Không có nhóm không tập, nên không biết bao nhiêu là nhờ luyện.
+Fluency là gì? Là bạn nói tiếp được, không dừng lâu.
+Ba bước: talk and record (nói và ghi âm), listen for the stops (nghe chỗ mình dừng), do it again (làm lại).
+Nói thế nào: không chuẩn bị trước, nói câu ngắn, dùng một từ dễ rồi nói tiếp.
+Chỗ dừng là gì? Là lúc không có từ nào. Một tiếng um dài cũng là chỗ dừng.
+Xem Narron làm trước: I usually eat lunch at home. I like rice and eggs.
+Còn shadowing? Trong một báo cáo, cả hai nhóm đều nói được nhiều hơn, nhưng câu không dài ra rõ. Nó có thể có ích. Tôi không biết được bao nhiêu.
+Cho ngày mai: What do you do on a day off? Nói 45 giây và ghi âm.
 
-Cuối bài đến lượt bạn luyện.
+Trong bài có lượt của bạn: nói về buổi sáng của bạn, tìm chỗ mình dừng, rồi nói lại.
 
-Sau đó hãy nghe podcast. Ren có bài thi nói vào thứ Hai, 45 giây để trả lời, và đọc báo cáo. Một câu của sinh viên thường có mấy từ?
+Sau đó hãy nghe podcast NS-06. Ren có bài thi nói vào thứ Hai, có 45 giây để trả lời. Ren đọc báo cáo về các sinh viên. Một câu của họ thường có mấy từ?
 
-Hãy nói bạn biết gì về một cách luyện, và chưa biết gì.
+Bạn dừng ở đâu? Viết một câu tiếng Anh ngắn cho chỗ đó.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
@@ -78,4 +84,9 @@ Apple Podcast: https://podcasts.apple.com/us/podcast/narron-english-podcast/id68
 
 ## Link qua lại
 
-Tải cả hai video ở chế độ riêng tư rồi gửi link để điền `Listen to the story:` và `Watch the lesson:`.
+Chưa có link nên khối mô tả chưa có. Sau khi tải cả hai video ở chế độ riêng tư:
+
+1. Lưu link lesson vào `publish/media/NS-06/lesson/long/link.md`, link podcast vào `publish/media/NS-06/podcast/long/link.md`.
+2. Thêm vào mô tả lesson một dòng `Listen to the story: ` kèm link podcast, ngay sau đoạn "Then listen to the podcast".
+3. Thêm vào mô tả podcast một dòng `Watch the lesson: ` kèm link lesson.
+4. Chuyển cả hai sang công khai.

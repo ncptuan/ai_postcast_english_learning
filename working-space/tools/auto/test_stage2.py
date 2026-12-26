@@ -65,9 +65,9 @@ class Get(unittest.TestCase):
         for f in self.files:
             (self.bucket / "A2-99" / f.name).write_text(text)
 
-    def get(self, force=False):
+    def get(self, *ids, force=False):
         with mock.patch("builtins.print"):
-            return stage2.get(mock.Mock(id="A2-99", force=force))
+            return stage2.get(mock.Mock(id=list(ids) or ["A2-99"], force=force))
 
     def test_brings_four_videos_and_keeps_a_different_file(self):
         self.assertEqual(len({f.name for f in self.files}), 4)
@@ -85,6 +85,110 @@ class Get(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.get()
         self.assertFalse(self.ws.exists())
+
+    def test_an_id_that_only_has_a_lesson(self):
+        for f in self.files[:2]:
+            (self.bucket / "A2-99" / f.name).unlink()
+        (self.bucket / "A2-98").mkdir()
+        for f in self.files[2:]:
+            (self.bucket / "A2-98" / f.name.replace("A2-99", "A2-98")).write_text("8")
+        self.assertEqual(self.get("A2-99", "A2-98"), 0)
+        self.assertEqual([f.exists() for f in self.files], [False, False, True, True])
+        self.assertEqual(stage2.P.video_file(self.ws, "A2-98", "lesson", "short").read_text(), "8")
+        with self.assertRaises(SystemExit):
+            self.get("A2-97")
+
+
+class Choose(unittest.TestCase):
+    def test_many_lessons_and_one_podcast(self):
+        go, left = stage2.choose([("A1-02", "lesson"), ("A2-04", "both"), ("A2-05", "both"), ("A1-03", "lesson"), ("A1-04", "lesson")],
+                                 lambda ident, side: "chưa viết" if ident == "A1-03" else "")
+        self.assertEqual(go, [("A1-02", "lesson"), ("A2-04", "both"), ("A1-04", "lesson")])
+        self.assertEqual([line[:5] for line in left], ["A2-05", "A1-03"])
+
+    def test_ids_may_be_written_in_many_ways(self):
+        seen = []
+        with mock.patch.object(stage2, "choose", lambda wanted, refuse: (seen.extend(wanted), ([], []))[1]), mock.patch.object(stage2, "say"):
+            stage2.prep(mock.Mock(episode=" A1-02, A1-03  A1-02;A1-04 ", side="lesson", redo=""))
+            with self.assertRaises(SystemExit):
+                stage2.prep(mock.Mock(episode="A1-02 A1-03", side="lesson", redo="14"))
+        self.assertEqual(seen, [("A1-02", "lesson"), ("A1-03", "lesson"), ("A1-04", "lesson")])
+
+
+class Sides(unittest.TestCase):
+    """why_not on a copy of A2-03, the first ID that is complete."""
+
+    def setUp(self):
+        self.ws = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.ws)
+        for part in ("episodes/scenario/A2-03", "publish/media/A2-03"):
+            shutil.copytree(stage2.WS / part, self.ws / part, ignore=shutil.ignore_patterns("*.mp3", "*.mp4", "*.wav", "out", "*-parts"))
+        shutil.copytree(stage2.WS / "channel_planning/courses", self.ws / "channel_planning/courses")
+        self.ep = self.ws / "episodes/scenario/A2-03"
+        self.stamps = self.ep / "stamps.json"
+        kept = {k: v for k, v in json.loads(self.stamps.read_text()).items() if k.endswith(("write", "publish"))}
+        self.stamps.write_text(json.dumps(kept))
+
+    def stamp(self, side):
+        made = json.loads(self.stamps.read_text())
+        folder = stage2.P.video_dir(self.ws, "A2-03", side)
+        file = folder / ("board.json" if side == "lesson" else "lesson.json")
+        made[f"{side}.audio"] = {f"episodes/scenario/A2-03/audio/x-{side}.mp3": "not here"}
+        made[f"{side}.video"] = {str(file.relative_to(self.ws)): stage2.pair_status.digest(file)}
+        self.stamps.write_text(json.dumps(made))
+        return file
+
+    def why(self, *sides, again=False):
+        return stage2.why_not(self.ws, "A2-03", sides or stage2.SIDES, again)
+
+    def test_an_approved_side_does_not_stop_the_other(self):
+        self.assertEqual(self.why(), "")
+        board = self.stamp("lesson")
+        self.assertIn("lesson đã có video được duyệt", self.why())
+        self.assertIn("lesson đã có video được duyệt", self.why("lesson"))
+        self.assertEqual((self.why("podcast"), self.why(again=True)), ("", ""))
+        board.write_text(board.read_text() + "\n")          # the lesson was made again
+        self.assertEqual(self.why("lesson"), "")
+
+    def test_a_board_for_older_words_is_refused(self):
+        board = stage2.P.video_dir(self.ws, "A2-03", "lesson") / "board.json"
+        self.assertEqual(stage2.board_strays(self.ws, "A2-03"), [])
+        board.write_text(board.read_text().replace('"2:keys"', '"2:bags"'))      # a word the script does not have
+        self.assertEqual(set(stage2.board_strays(self.ws, "A2-03")), {"2:bags"})
+        self.assertIn("lời cũ", self.why("lesson"))
+        self.assertEqual(self.why("podcast"), "")
+
+    def test_only_the_side_that_is_made_has_to_be_ready(self):
+        (stage2.P.video_dir(self.ws, "A2-03", "podcast") / "lesson.json").unlink()
+        self.assertIn("thiếu lesson.json", self.why())
+        self.assertEqual(self.why("lesson"), "")
+
+
+class Breathe(unittest.TestCase):
+    def setUp(self):
+        self.ws = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.ws)
+        stage2.P.video_dir(self.ws, "A2-99", "lesson").mkdir(parents=True)
+        self.length = 10.0
+
+    def go(self, gaps, added=None):
+        def record(ident, side, take, more):
+            self.length += sum(more.values()) if added is None else added
+        words = [{"line": 1, "w": "One.", "t0": 0, "t1": .5}, {"line": 2, "w": "Two.", "t0": 1, "t1": 1.5}, {"line": 3, "w": "Three.", "t0": 2, "t1": 2.5}]
+        with mock.patch.multiple(stage2, WS=self.ws, record=record, seconds=lambda f: self.length, silence_needed=lambda i: gaps):
+            return stage2.breathe("A2-99", words, 1)[0]
+
+    def test_words_move_with_the_silence(self):
+        self.assertEqual([(w["t0"], w["t1"]) for w in self.go({2: .5, 3: .25})], [(0, .5), (1.5, 2.0), (2.75, 3.25)])
+        self.assertEqual(json.loads((stage2.P.video_dir(self.ws, "A2-99", "lesson") / "words.json").read_text())[2]["t0"], 2.75)
+
+    def test_nothing_to_add_changes_nothing(self):
+        self.assertEqual([w["t0"] for w in self.go({})], [0, 1, 2])
+        self.assertEqual(self.length, 10)
+
+    def test_a_recording_that_did_not_grow_as_asked_stops(self):
+        with self.assertRaises(SystemExit):
+            self.go({2: .5}, added=0)
 
 
 class Takes(unittest.TestCase):
@@ -163,6 +267,21 @@ class Rest(unittest.TestCase):
         good = "early 0  max lag 0.20 s  words over 0.35 s late: []\nsubtitles over chalk: none\nchalk on chalk: none\n"
         self.assertEqual(stage2.board_warnings(good), [])
         self.assertEqual(len(stage2.board_warnings('early 2  max lag 1 s  words over 0.35 s late: [[0.5,"x"]]\nsubtitles over chalk: ["a"]\nchalk on chalk: [[3,"a","b"]]\n')), 4)
+        self.assertEqual(stage2.board_warnings(good + "wiped too soon: none\n"), [])
+        self.assertEqual(stage2.board_warnings(good + 'wiped too soon: [["7:Can","k6b",0.19],["9:And","one word",0.8]]\n'), ["viết xong bị lau quá nhanh: câu 7 «k6b» đứng 0.19 giây"])
+
+    def test_the_pull_request_of_a_lesson_only(self):
+        ws = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, ws)
+        with mock.patch.object(stage2, "WS", ws), mock.patch.dict("os.environ", {"GITHUB_REPOSITORY": "a/b", "STAGE2_OUT": ""}):
+            stage2.write_note("A2-99", "voice-lesson", {"listen": []})
+            for form in stage2.P.FORMS:
+                stage2.write_note("A2-99", f"video-lesson-{form}", {"seconds": 200, "mb": 30, "warnings": []})
+            text, look = stage2.body("A2-99", "Tên", "auto/A2-99-lesson-video", ("lesson",))
+        self.assertFalse(look)
+        self.assertIn("Podcast giữ nguyên", text)
+        self.assertNotIn("podcast-long", text)
+        self.assertEqual(text.count("| 3:20 |"), 2)
 
     def test_a_new_guest_gets_a_free_voice_once(self):
         ws = Path(tempfile.mkdtemp())

@@ -3,6 +3,9 @@
 FAKE_COUNTS="2/5 0/1 0/7 0/0"  Gãy/Cứng given by each hearing and rescore, in order (this is the default)
 FAKE_FAIL="visuals:quota"      make one step fail that way
 FAKE_BREAK="write"             leave this step's result broken the first time, to see the repair
+
+With only="lesson" the ID has to be a finished one that passes the checks, such as A2-03: nothing is copied, the lesson gets one
+more word, and every step also touches the podcast, which stage 1 has to put back.
 """
 
 from __future__ import annotations
@@ -42,15 +45,38 @@ def _status(ws: Path, ident: str, value: str) -> None:
             plan.write_text(new, encoding="utf-8")
 
 
-def run(root, step, ident, claude, transcript, review="", note="") -> dict:
-    assert ident != MODEL
-    prompt(step, ident, review, note)
+def _report(ep: Path, step: str) -> None:
+    (ep / "auto").mkdir(exist_ok=True)
+    first = _seen[step] == 1
+    (ep / f"auto/{step}.md").write_text(f"<!-- narron-check: podcast={'fail' if first else 'pass'} lesson=pass link=pass changes={2 if first else 0} -->\nfake\n", encoding="utf-8")
+
+
+def again(ep: Path, step: str, ident: str) -> None:
+    """The lesson of a finished ID, made again."""
+    for rel in (f"script/{ident}.txt", "podcast/scenario.md"):
+        with open(ep / rel, "a", encoding="utf-8") as f:
+            f.write("Narron: A step must not touch the podcast.\n")
+    if step in ("write", "review-fix"):
+        for rel in (f"script/{ident}-lesson.txt", "lesson.md"):
+            text = (ep / rel).read_text(encoding="utf-8")
+            assert "See you there." in text
+            (ep / rel).write_text(text.replace("See you there.", "See you there. Bye."), encoding="utf-8")
+
+
+def run(root, step, ident, claude, transcript, review="", note="", only="") -> dict:
+    assert only or ident != MODEL
+    prompt(step, ident, review, note, only)
     _seen[step] = _seen.get(step, 0) + 1
     fail, _, kind = os.environ.get("FAKE_FAIL", "").partition(":")
     if fail == step:
         raise StepFailed(kind or "other", "lỗi giả")
     ws, ep = root / "working-space", root / "working-space/episodes/scenario" / ident
     scenario = "episodes/scenario/{ID}/"
+    if only:
+        again(ep, step, ident)
+        if step in ("review", "final-check"):
+            _report(ep, step)
+        return {"turns": 0, "secs": 0, "denied": []}
     if step == "spec":
         _copy(ws, ident, scenario + "spec.md")
         _status(ws, ident, "Rồi")
@@ -61,9 +87,7 @@ def run(root, step, ident, claude, transcript, review="", note="") -> dict:
         if os.environ.get("FAKE_BREAK") == step and _seen[step] == 1:
             (ep / f"script/{ident}.txt").write_text("no speaker here\n", encoding="utf-8")
     elif step in ("review", "final-check"):
-        (ep / "auto").mkdir(exist_ok=True)
-        first = _seen[step] == 1
-        (ep / f"auto/{step}.md").write_text(f"<!-- narron-check: podcast={'fail' if first else 'pass'} lesson=pass link=pass changes={2 if first else 0} -->\nfake\n", encoding="utf-8")
+        _report(ep, step)
     elif step in ("listen", "recheck"):
         reviews = ep / "reviews"
         reviews.mkdir(exist_ok=True)

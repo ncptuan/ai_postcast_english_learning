@@ -4,26 +4,24 @@
 
 ## Ý chính
 
-Quá khứ đơn của động từ thường: khẳng định dùng dạng quá khứ (-ed hoặc bất quy tắc), phủ định và câu hỏi dùng did + động từ nguyên mẫu.
+Quá khứ đơn của động từ thường, cho việc đã xong ở một lúc đã qua: khẳng định dùng dạng quá khứ (-ed hoặc bất quy tắc), phủ định và câu hỏi dùng did + động từ nguyên mẫu. Lesson dạy trọn điểm này ở bậc A1: dạng, trả lời ngắn, cách tạo, cách đọc -ed, lúc dùng, từ đi kèm, lúc không dùng và lỗi hay gặp.
 
 ## Câu chung
 
-Lấy nguyên văn từ podcast. Cả ba có trong cả hai kịch bản.
+Lấy nguyên văn từ podcast. Câu này có trong cả hai kịch bản.
 
 1. She fell and broke her leg.
-2. I took Lena and Olek to see a film.
-3. We didn't go straight back to Basia's house.
 
 ## Phần riêng
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | After the meal we went to a club; I lived in Paris for 6 months; I had dinner and watched TV; I read that book last year; They didn't go to Spain this year; Did they work hard?; When did you arrive?; ba câu hỏi thử |
+| Chỉ lesson dạy | Trả lời ngắn (D4), What và Where (D5), chính tả và ba cách đọc -ed (C2, C3), saw, ate, bought, did, got, said (C4), lúc dùng và từ chỉ thời gian (U1, S1), was / were và việc ngày nào cũng làm (N1, N2), to see (L2), năm câu hỏi |
 | Chỉ podcast có | Chuyện Ewa, Basia, Lena, Olek; bộ phim; cái bó bột; cuộc gọi |
 
 ## Việc giao nghe
 
-Ở chỗ bác sĩ, Olek cầm cái gì? Nghe chỗ có `He held`.
+Ở chỗ bác sĩ, cậu bé cầm cái gì? Nghe chỗ có `He held`.
 
 **Đáp án, không đưa vào lesson:** `He held "Lena's book".`
 
@@ -31,7 +29,7 @@ Lấy nguyên văn từ podcast. Cả ba có trong cả hai kịch bản.
 
 | Bên | Tiêu đề |
 | --- | --- |
-| Lesson | Go, went, didn't go \| Past simple, English lesson \| Narron English Lesson |
+| Lesson | Past simple: went, didn't go \| Did you? Yes, I did \| Narron English Lesson |
 | Podcast (đã có, giữ nguyên) | Past simple in English \| Ewa tells Basia which film, American accent \| Narron English Podcast |
 
 ## Link YouTube

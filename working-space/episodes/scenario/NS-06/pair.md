@@ -4,22 +4,21 @@
 
 ## Ý chính
 
-Một báo cáo đo fluency trên câu trả lời 45 giây không chuẩn bị: fluency tăng ở cả hai nhóm tập, độ dài câu trong bảng không đổi có nghĩa, và không có nhóm không tập.
+Fluency trên bài nói 45 giây không chuẩn bị. Lesson cho người xem một cách tự nghe mình: nói, ghi âm, nghe chỗ mình dừng, nói lại. Báo cáo được kể một ý: cả hai nhóm tập nói được nhiều hơn, câu không dài ra rõ, và không có nhóm không tập.
 
 ## Câu chung
 
 Lấy nguyên văn từ podcast.
 
 1. In the same 45 seconds, both groups said more.
-2. The table does not show longer sentences.
-3. It may help. I don't know how much.
+2. It may help. I don't know how much.
 
 ## Phần riêng
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | Ai được đo, đo thế nào, ba điều đọc ra từ báo cáo, người xem nói lại hai câu nói thận trọng |
-| Chỉ podcast có | Chuyện Ren, tiệm bánh, bài thi thứ Hai, Mika, đồng hồ bếp |
+| Chỉ lesson dạy | Ba bước thành danh sách trên bảng, Narron làm mẫu một bài nói ngắn có một chỗ dừng, người xem nói chừng mười giây, nghe lại, nói lần hai, rồi việc cho ngày mai |
+| Chỉ podcast có | Chuyện Ren, tiệm bánh, bài thi thứ Hai, Mika, đồng hồ bếp, tóm tắt của báo cáo |
 
 ## Việc giao nghe
 
@@ -31,7 +30,7 @@ Ren đọc trong báo cáo: một câu trung bình của sinh viên có mấy t�
 
 | Bên | Tiêu đề |
 | --- | --- |
-| Lesson | Shadowing English: does it help you speak? \| What one report found \| Narron English Lesson |
+| Lesson | Shadowing English and fluency: talk for 45 seconds \| Hear where you stop \| Narron English Lesson |
 | Podcast | Ren has forty-five seconds \| Shadowing and fluency, Japanese accent \| Narron English Podcast |
 
 ## Link YouTube

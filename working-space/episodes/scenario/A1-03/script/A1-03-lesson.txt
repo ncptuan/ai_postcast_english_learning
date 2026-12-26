@@ -1,33 +1,52 @@
-Narron: [clear] The children sleeping. He working. It raining. You can guess the meaning, but one word is missing in each one.
-Narron: [warmly] Hi, I'm Narron. In this short lesson, you will say what is happening now.
-Narron: [steady] Here is the big idea. For something happening now, we use am, is, or are, and then a verb with ing at the end.
-Narron: [steady] Look. The children are sleeping. Right now, they are in bed with their eyes closed.
-Narron: [steady] Children means more than one, so we use are. Then sleep gets ing. Sleeping.
-Narron: [steady] Now it is one thing. It's raining. It is raining becomes it's raining.
-Narron: [steady] And for me, I use am. I'm studying Italian right now.
-Narron: [steady] Look at study. The y stays. Just add ing. Study, studying.
-Narron: [clear] Don't forget the little word. We don't say, he working now. We say, he is working now.
-Narron: [steady] It can be a longer time too, not just this second. Ibrahim is studying medicine at Bristol University.
-Narron: [steady] It can be one person or many people. We still use am, is, or are, and then ing.
-Narron: [steady] Now say no. Put not after am, is, or are. I'm not doing that.
-Narron: [steady] With you, there are two good ways. You aren't listening. You're not listening.
-Narron: [steady] With I, there is only one short way. We say, I'm not.
-Narron: [steady] I'm not doing that means, no, that is not my action right now.
-Narron: [steady] Now ask. You are listening. Move are to the front. Are you listening?
-Narron: [steady] To ask about the action, start with what. What are you doing?
-Narron: [steady] You can answer with the same form. I'm studying.
-Narron: [clear] And we don't use do here. We don't say, do you listening? We say, are you listening?
-Narron: [warmly] Now it's your turn. Three small questions. Say your answer out loud.
-Narron: [steady] Number one. Look, rain. It, blank, raining.
+Narron: [clear] A friend calls and asks, what are you doing? You're in the kitchen. You know the word cook. But what do you say?
+Narron: [warmly] I'm Narron, and today we'll learn the present continuous, part by part.
+Narron: [steady] Here is the big idea. The present continuous is for an action that is happening now. We use am, is, or are, and a verb with ing.
+Narron: [steady] First, how do we make it? I am cooking. He is cooking. They are cooking.
+Narron: [steady] With I, use am. With he, she, and it, use is. With you, we, and they, use are. We are eating.
+Narron: [steady] When we talk, we usually make it short. I am, I'm. You are, you're. We are, we're. They are, they're.
+Narron: [steady] He is, he's. She is, she's. It is, it's. Look out of the window. It's raining.
+Narron: [steady] To say no, put not after am, is, or are. I'm not sleeping. I'm working.
+Narron: [steady] With he, she, and it, we can say isn't. She isn't working. He isn't cooking.
+Narron: [steady] With you, we, and they, we can say aren't. You aren't listening. You're not listening is right too.
+Narron: [clear] To ask, put am, is, or are first. You are listening. Are you listening?
+Narron: [steady] It's the same with he and she. She is sleeping. Is she sleeping?
+Narron: [steady] Now, how do we answer? Are you cooking? Yes, I am. No, I'm not.
+Narron: [steady] Is she sleeping? Yes, she is. Is he sleeping? No, he isn't.
+Narron: [steady] After yes, don't make it short. Don't say, yes, I'm. Say, yes, I am.
+Narron: [clear] Now look at them together. She is cooking. She isn't cooking. Is she cooking? Yes, she is.
+Narron: [steady] To ask about the action, start with what. What are you doing? I'm making dinner.
+Narron: [steady] Your brother is on the sofa. What is he doing? He's watching TV.
+Narron: [clear] Now, how do we make the ing word? Most verbs just add ing. Sleep, sleeping. Eat, eating.
+Narron: [steady] Look at study. The Y stays. Study, studying. I'm studying Italian right now.
+Narron: [steady] A verb with E at the end usually loses the E. Make, making. Come, coming.
+Narron: [steady] Some short verbs write the last letter two times. Sit, sitting. Run, running. Swim, swimming.
+Narron: [clear] Next, when do we use it? One, for an action happening now. The children are sleeping. They're in bed as I talk.
+Narron: [steady] Two, for something that is true for a short time, like a few weeks. My brother is living with me this month.
+Narron: [steady] He has his own home in another city. This month is different. It isn't forever.
+Narron: [clear] Now, which words go with it? Listen for the words now and right now. They often come at the end. He's watching TV now. We're eating right now.
+Narron: [steady] The words look and listen help you too. Look! The bus is coming. Listen! Someone is singing.
+Narron: [clear] Next, when do we not use it? Not for things you do every day. For those, use the present simple. I cook every day. But right now, I'm eating.
+Narron: [steady] Some verbs don't usually take ing. Three of them are like, know, and want. Say, I want tea. Don't say, I'm wanting tea.
+Narron: [clear] Last, three mistakes. One. Don't say, he eating now. You need is. Say, he is eating now.
+Narron: [steady] Two. Don't forget ing. Don't say, I'm study. Say, I'm studying.
+Narron: [steady] Three. Don't say, do you listening? Say, are you listening? This question needs are, not do.
+Narron: [warmly] Now it's your turn. Say your answer out loud.
+Narron: [steady] Number one. My parents, blank, watching TV. Am, is, or are?
 [pause 3]
-Narron: [steady] Is. It is raining. It's one thing, so we use is.
-Narron: [steady] Number two. I am sleeping. Say no.
+Narron: [steady] Are. My parents means they. My parents are watching TV.
+Narron: [steady] Number two. A girl is in the pool. She is, blank. The verb is swim. What do you say?
 [pause 3]
-Narron: [steady] I'm not sleeping. Not comes after am.
-Narron: [steady] Number three. You are studying. Make it a question.
+Narron: [steady] Swimming. Write the M two times. She is swimming.
+Narron: [steady] Number three. I ask you, are you sleeping? Your eyes are open. Give the short answer.
 [pause 3]
-Narron: [steady] Are you studying? Are goes to the front.
-Narron: [steady] So remember. Am, is, or are, then the verb ending in ing. Put not after am, is, or are to say no. Put am, is, or are first to ask yes or no.
-Narron: [warmly] Now hear it in real life. In our podcast, Yara is studying at my table, the night before an exam.
-Narron: [steady] Listen for her phone. Yara reads a question from her brother. It starts with, are you. Which two words come next?
+Narron: [steady] No, I'm not. Your eyes are open. I'm watching this lesson.
+Narron: [steady] Number four. Every morning, my dad, blank, coffee. Drinks, or is drinking?
+[pause 3]
+Narron: [steady] Drinks. It's a habit, so use the present simple. My dad drinks coffee every morning.
+Narron: [steady] Number five. Now you. What are you doing right now? Say one true sentence.
+[pause 3]
+Narron: [gentle] Here is mine. I'm talking to you.
+Narron: [steady] So remember. For an action now, use am, is, or are, and then the verb with ing. She is cooking. She isn't cooking. Is she cooking?
+Narron: [warmly] Now hear it in real life. In our podcast, a woman called Yara is studying at my table, the night before an exam.
+Narron: [steady] Listen for her phone. Yara reads a question from her brother. It starts with the words, are you. Which two words come next?
 Narron: [warmly] The podcast is next. See you there.

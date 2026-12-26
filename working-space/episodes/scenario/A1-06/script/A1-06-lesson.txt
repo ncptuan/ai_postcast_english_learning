@@ -1,33 +1,71 @@
-Narron: [clear] You are at a shop. You say, I like a cup of coffee. That tells people what you enjoy. It does not ask for a cup now.
-Narron: [warmly] Hi, I'm Narron. In this short lesson, you will ask for food, prices, and the time.
-Narron: [steady] Here is the big idea. Say I'd like when you want something. Ask a clear question when you need a number.
-Narron: [steady] Look. I'd like a cup of coffee.
-Narron: [steady] I'd like is short for I would like. It is a polite way to say what you want.
-Narron: [steady] You can point to a thing and say, I'd like that one, please.
-Narron: [steady] You can also want to do something. Then we add to and the action. I'd like to go home.
-Narron: [clear] Be careful. We don't say, I'd like going home. We say, I'd like to go home.
-Narron: [steady] So after I'd like, you can name a thing. Or you can say to, and then what you want to do.
-Narron: [steady] Now the questions. How much money do you have? We don't say one money, two money, so we ask how much.
-Narron: [steady] How many sisters do you have? We can count sisters, so we ask how many.
-Narron: [steady] For a price, we ask, how much. How much does this cost?
-Narron: [clear] So we don't say, how many does this cost.
-Narron: [steady] Here is an easy check. Look at the word after how many. It means more than one, like sisters or apples.
-Narron: [steady] The word after how much can be money. We don't add s to it here.
-Narron: [steady] The last point is the time. You can ask, what's the time?
-Narron: [steady] One answer is, a quarter to seven. That is fifteen minutes before seven.
-Narron: [steady] You can also ask, can you tell me the time, please? It's nine forty-five.
-Narron: [steady] Listen to the whole sentence. It's nine forty-five. Here, we say the hour first, and then the minutes.
-Narron: [warmly] Now it's your turn. Three small questions. Say your answer out loud.
-Narron: [steady] Number one. You want to go home. Say it with I'd like.
+Narron: [clear] You're in a shop in a new town. You want something to drink. You know some words, but how do you ask? And can you understand the price?
+Narron: [warmly] I'm Narron. Today we'll learn I'd like, prices, numbers, and the time.
+Narron: [steady] Here is the big idea. When you want something now, say I'd like, and then the thing. For a price or the time, ask a question, and listen for the number.
+Narron: [clear] First, how do we ask for a thing? I'd like a cup of coffee.
+Narron: [steady] I'd like is short for I would like. It's a polite way to say I want.
+Narron: [steady] After I'd like, say the thing. You can point and say, I'd like that one, please.
+Narron: [steady] Say please at the end. I'd like two apples, please.
+Narron: [clear] Now, how do we ask to do something? Add the word to, and then the action.
+Narron: [steady] After work, you're tired. You say, I'd like to go home.
+Narron: [steady] You feel sick. You say, I'd like to see a doctor.
+Narron: [steady] Now talk about other people. A woman wants tea. She'd like a cup of tea.
+Narron: [steady] A man wants to leave. He'd like to go home.
+Narron: [steady] She'd is short for she would. He'd is short for he would. The word like stays the same.
+Narron: [clear] Now someone offers you a drink. Would you like a coffee?
+Narron: [gentle] A coffee means one cup of coffee. To take it, say, Yes, please.
+Narron: [gentle] And if you don't want it, say, No, thank you.
+Narron: [steady] Be careful with one small sound. I like coffee means you enjoy it. It doesn't ask for a cup.
+Narron: [clear] Do you want a cup now? Then don't forget the D sound. Say, I'd like a cup of coffee.
+Narron: [steady] Here is a common mistake. Don't say, I'd like going home. Say, I'd like to go home.
+Narron: [clear] Next, numbers. You need them for prices and for time. Say them with me.
+Narron: [clear] One, two, three, four, five.
+Narron: [clear] Six, seven, eight, nine, ten.
+Narron: [clear] Eleven, twelve.
+Narron: [steady] Now some bigger numbers. Twenty, thirty, forty, fifty.
+Narron: [clear] Sixty, seventy, eighty, ninety, a hundred.
+Narron: [steady] Two numbers can sound nearly the same. Listen. Thirteen, thirty.
+Narron: [clear] Fourteen, forty. Listen to the end. One ends with teen, and one ends with ty.
+Narron: [clear] Now, how do we ask about a number of things? How many sisters do you have? Two.
+Narron: [steady] We can count sisters, one, two. So we ask how many, and we say sisters, with an S.
+Narron: [steady] Some things we don't count one by one, like money. How much money do you have?
+Narron: [steady] A short answer is enough. Ten dollars.
+Narron: [steady] It's the same with food like bread. How much bread? Don't add an S to bread.
+Narron: [clear] So there are two groups. Use how many for things you can count. Use how much for things you can't count.
+Narron: [clear] Next, how do we ask the price? Use how much. How much is that?
+Narron: [steady] You can also say, How much does this cost?
+Narron: [steady] Don't say, How many does this cost? For a price, always use how much.
+Narron: [steady] Now the answer. It's five dollars. The number comes first, and then the money.
+Narron: [steady] Some prices have two numbers. It's two dollars fifty.
+Narron: [steady] Say the dollars first, and then fifty. At the station, you may hear, The ticket is seven pounds fifty.
+Narron: [steady] Pounds are British money. Listen for the first number, and then the second one.
+Narron: [clear] Now, the time. How do we ask? What's the time?
+Narron: [steady] You can also ask, what time is it?
+Narron: [gentle] To a person you don't know, say, Can you tell me the time, please?
+Narron: [clear] Look at the clock. It's three o'clock.
+Narron: [steady] We use o'clock for a full hour, with no minutes. It's twelve o'clock.
+Narron: [steady] With minutes, say the hour first, and then the minutes. It's nine forty-five.
+Narron: [steady] We can say the same time another way. It's a quarter to ten.
+Narron: [steady] A quarter is fifteen minutes. So a quarter to seven is fifteen minutes before seven.
+Narron: [clear] Here is another one. It's half past five. That means thirty minutes after five.
+Narron: [steady] And this one. It's a quarter past six. That means fifteen minutes after six.
+Narron: [clear] Don't say, It's half past five o'clock. Say, It's half past five. Leave out o'clock.
+Narron: [warmly] Now it's your turn. Say each answer out loud.
+Narron: [clear] Number one. You want to sit down. Say it with I'd like.
 [pause 3]
-Narron: [steady] I'd like to go home. Don't forget to.
-Narron: [steady] Number two. How, blank, apples are in the bag? Much, or many?
+Narron: [steady] Use the word to, and then the action. I'd like to sit down.
+Narron: [clear] Number two. Your friend is a man. He wants to play football. Start with He'd.
 [pause 3]
-Narron: [steady] How many. We can count apples.
-Narron: [steady] Number three. You see some bread, and you need the price. Ask.
+Narron: [steady] Say the word to before play. He'd like to play football.
+Narron: [clear] Number three. How, blank, children are in your class? Much, or many?
 [pause 3]
-Narron: [steady] How much does this cost? A price takes how much.
-Narron: [steady] So remember. I'd like, for what you want. How much, for a price or for money. How many, for things you can count.
-Narron: [warmly] Now hear it in real life. In our podcast, Noor is at the counter in her brother's food shop. She needs bread for a train trip.
-Narron: [steady] Listen for the prices. I read them from a price list. Where is that list?
+Narron: [steady] Many, because we can count children. How many children are in your class?
+Narron: [clear] Number four. You see a nice bag in a shop. Ask the price.
+[pause 3]
+Narron: [steady] It's a price, so use how much. How much is the bag?
+Narron: [clear] Number five. The clock shows six thirty. Say it with half past.
+[pause 3]
+Narron: [steady] Thirty minutes after six is half past six. It's half past six.
+Narron: [warmly] So remember. Say I'd like for what you want, and how much for a price. I'd like that one, please. How much does this cost?
+Narron: [steady] In our podcast, a woman called Noor is in her brother's food shop. She wants some bread for a train trip.
+Narron: [clear] Listen. In the story, I read her some prices from a list. Where is that list?
 Narron: [warmly] The podcast is next. See you there.

@@ -4,7 +4,7 @@
 
 ## Ý chính
 
-going to cho việc đã quyết trước lúc nói. will cho việc vừa quyết ngay lúc nói, gồm cả đề nghị giúp.
+will và going to chọn theo lúc quyết định: going to cho việc đã quyết trước lúc nói; will cho việc vừa quyết, đề nghị giúp và lời hứa.
 
 ## Câu chung
 
@@ -18,7 +18,7 @@ Cả ba do file bài khoá, có nguyên văn trong cả hai kịch bản.
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | Cặp sữa và cửa hàng, John; I'm going to the shops khác I'm going to go; ba câu hỏi |
+| Chỉ lesson dạy | Đủ ngôi của going to; câu hỏi yes/no, câu hỏi What và trả lời ngắn; won't, Will…?; lời hứa; từ chỉ thời gian; ba lỗi (thiếu am, thêm to, I'm going to the shops) |
 | Chỉ podcast có | Chuyện Bruno ở ga, chuyến bay về đám cưới em gái Lia, hộp nhẫn của mẹ, tai nghe, bà cụ với vali đỏ |
 
 ## Việc giao nghe
@@ -31,7 +31,7 @@ Cả ba do file bài khoá, có nguyên văn trong cả hai kịch bản.
 
 | Bên | Tiêu đề |
 | --- | --- |
-| Lesson | Will or going to: which one do you say? \| Future forms in English \| Narron English Lesson |
+| Lesson | Will and going to: plans, offers and promises \| Future forms in English \| Narron English Lesson |
 | Podcast | He missed his sister's big day once \| Will and going to, American accent \| Narron English Podcast |
 
 ## Link YouTube

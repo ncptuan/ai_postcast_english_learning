@@ -1,10 +1,15 @@
+import contextlib
+import io
 import json
 import os
+import shutil
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
 
+import checks
 import gate
 import run_step
 import select_episode
@@ -106,6 +111,130 @@ class Owner(unittest.TestCase):
     def test_nothing_is_missed(self):
         for text in ("## scritp\nx", "loose words\n## script\nx"):
             self.assertRaises(SystemExit, stage1.sections, text)
+
+
+REAL = Path(__file__).resolve().parents[2]
+CLEAN, DIRTY = ({"podcast": "pass", "lesson": "pass", "link": "pass", "changes": n} for n in (0, 2))
+
+
+class LessonOnly(unittest.TestCase):
+    """stage1 --only lesson on a small repository that holds the finished A2-03. No Claude; the checks are not run."""
+
+    def setUp(self):
+        self.root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.ws = self.root / "working-space"
+        plan = next(f for f in (REAL / "channel_planning/courses").glob("*/planning.md") if "| A2-03 |" in f.read_text(encoding="utf-8"))
+        for src in [REAL / "channel_planning/auto-workflow.config.json", plan, *(REAL / "episodes/scenario/A2-03").rglob("*"), *(REAL / "publish/media/A2-03").rglob("*")]:
+            if src.is_file() and src.suffix in (".md", ".txt", ".json", ".jpg") and "out" not in src.parts:
+                to = self.ws / src.relative_to(REAL)
+                to.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(src, to)
+        self.git("init", "-q", "-b", "main")
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", "start")
+        self.podcast = self.ws / "episodes/scenario/A2-03/script/A2-03.txt"
+        self.lesson = self.ws / "episodes/scenario/A2-03/script/A2-03-lesson.txt"
+        self.before, self.steps = self.podcast.read_text(encoding="utf-8"), []
+        self.enterContext(mock.patch.object(checks, "estimate"))
+
+    def git(self, *args):
+        done = subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *args], cwd=self.root, capture_output=True, text=True)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        return done.stdout.strip()
+
+    def claude(self, root, step, ident, claude, transcript, review="", note="", only=""):
+        self.assertEqual(only, "lesson")
+        self.steps.append(step)
+        for f in (self.podcast, self.lesson, self.ws / "tools/stray.txt"):
+            f.parent.mkdir(exist_ok=True)
+            with open(f, "a", encoding="utf-8") as out:
+                out.write(f"Narron: {step}\n")
+        if step in ("spec", "write"):
+            with open(self.ws / "episodes/scenario/A2-03/spec.md", "a", encoding="utf-8") as out:
+                out.write(f"{step}\n")
+        return {"turns": 1, "secs": 1}
+
+    def go(self, spec_ready=True, reports=(CLEAN,), redo=(), stop_after=""):
+        said = list(reports)
+        job = stage1.Stage1(self.root, {"id": "A2-03", "title": "x"}, self.claude, False, False, stop_after=stop_after, only="lesson", redo=redo)
+        fake = {step: (lambda *_: said.pop(0)) if step in ("review", "final-check") else (lambda *_: {}) for step in checks.CHECKS}
+        ready = mock.patch.object(checks, "spec_review", side_effect=None if spec_ready else checks.NotMet("no map"))
+        with mock.patch.dict(checks.CHECKS, fake), ready, contextlib.redirect_stdout(io.StringIO()):
+            job.open_branch()
+            why = job.run()
+            job.save("end")
+        return job, why
+
+    def test_the_podcast_is_put_back(self):
+        job, why = self.go()
+        self.assertEqual((why, self.steps), ("", ["write", "review", "visuals", "pack"]))
+        self.assertEqual(self.git("branch", "--show-current"), "auto/A2-03-lesson")
+        self.assertEqual(self.podcast.read_text(encoding="utf-8"), self.before)
+        self.assertIn("Narron: pack", self.lesson.read_text(encoding="utf-8"))
+        self.assertEqual(self.git("status", "--porcelain"), "")
+        self.assertNotIn("listen", job.body(""))
+        self.assertIn("giữ nguyên", job.body(""))
+        self.assertEqual(job.tag(""), "")
+        self.assertEqual(json.loads(job.state_file.read_text(encoding="utf-8"))["only"], "lesson")
+
+    def test_a_spec_without_a_map_comes_first(self):
+        job, _ = self.go(spec_ready=False)
+        self.assertEqual(self.steps, ["spec", "spec-review", "write", "review", "visuals", "pack"])
+        now = stage1.pair_status.status(self.ws, "A2-03")
+        self.assertEqual((now["podcast"]["write"]["state"], now["lesson"]["write"]["state"]), ("co", "co"))
+
+    def test_a_bad_review_is_fixed_and_checked_again(self):
+        job, _ = self.go(reports=(DIRTY, DIRTY, DIRTY))
+        self.assertEqual(self.steps, ["write", "review", "review-fix", "final-check", "final-fix", "final-check", "visuals", "pack"])
+        self.assertEqual(job.state["final"]["changes"], 2)
+
+    def test_it_goes_on_where_it_stopped(self):
+        _, why = self.go(stop_after="review")
+        self.assertIn("review", why)
+        self.git("checkout", "-q", "main")
+        self.go()
+        self.assertEqual(self.steps, ["write", "review", "visuals", "pack"])
+
+    def test_a_merged_run_starts_from_nothing(self):
+        self.go()
+        self.git("checkout", "-q", "main")
+        self.git("merge", "-q", "--no-edit", "auto/A2-03-lesson")
+        self.go()
+        self.assertEqual(self.steps, ["write", "review", "visuals", "pack"] * 2)
+
+    def test_the_owner_wants_another_word(self):
+        self.go()
+        self.git("checkout", "-q", "main")
+        review = self.ws / "episodes/scenario/A2-03/owner-review.md"
+        self.git("checkout", "-q", "auto/A2-03-lesson")
+        review.write_text("## script\nChange line 3.\n", encoding="utf-8")
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", "owner")
+        self.git("checkout", "-q", "main")
+        self.steps.clear()
+        self.go()
+        self.assertEqual(self.steps, ["review-fix", "final-check", "visuals", "pack"])
+        self.assertFalse(review.exists())
+
+    def test_a_full_run_does_not_take_over_its_state(self):
+        self.go()
+        self.git("checkout", "-q", "main")
+        self.git("merge", "-q", "--no-edit", "auto/A2-03-lesson")
+        full = stage1.Stage1(self.root, {"id": "A2-03", "title": "x"}, self.claude, False, False)
+        self.assertRaises(SystemExit, full.open_branch)
+
+    def test_no_listener_step_and_no_missing_id(self):
+        for args in (["--episode", "A2-03", "--only", "lesson", "--stop-after", "listen"], ["--only", "lesson"]):
+            with mock.patch("sys.argv", ["stage1.py", "--no-remote", *args]):
+                self.assertRaises(SystemExit, stage1.main)
+
+
+class Pack(unittest.TestCase):
+    def test_the_sheet_has_the_title_of_the_new_script(self):
+        want, got = checks.titles(REAL, "A2-03", "lesson")
+        self.assertEqual(want, got)
+        self.assertTrue(want.startswith("A2-03 | Lesson | "))
+        self.assertEqual(*checks.titles(REAL, "A2-03", "podcast"))
 
 
 if __name__ == "__main__":

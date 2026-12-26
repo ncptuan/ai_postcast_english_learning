@@ -31,9 +31,69 @@ Không dạy trong ba từ này:
 - gym. Inventory có «I never go to the gym after work» [2]. Trang Cambridge đã mở không gắn A1 cho nghĩa câu lạc bộ; nghĩa phòng tập và môn ở trường gắn A2 [21]. gym không phải từ mới.
 - cinema. Nghĩa rạp gắn A2 [19]. Câu tần suất ở dưới có cinema vì trang ngữ pháp in sẵn. cinema không phải từ của chủ đề lần này.
 
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | I, you, we, they: động từ giữ nguyên [2] [4] [7] | `We go to the beach on Sundays.` `They live near here.` | |
+| D2 | dạng | he, she, it ở câu khẳng định: phần lớn động từ thêm -s [4] [5] [7] | `She works in London.` `She never plays football.` | có |
+| D3 | dạng | Phủ định: don't hoặc doesn't, rồi động từ nguyên mẫu [4] [5] [7] | `We don't eat meat.` `She doesn't drive to work.` | có |
+| D4 | dạng | Câu hỏi yes/no: Do hoặc Does, rồi người, rồi động từ [2] [4] [9] | `Do you work here?` `Does he work here?` | |
+| D5 | dạng | Trả lời ngắn lặp lại do, does, don't, doesn't [4] | `Yes, I do.` `No, he doesn't.` | |
+| D6 | dạng | Câu hỏi Where, How often: từ hỏi đứng trước do hoặc does [4] [5] [6] [10] | `Where do you live?` `How often do you cook?` | |
+| C1 | cách tạo | Chính tả khi thêm đuôi: goes, watches, studies [4] [7] | `go, goes` `watch, watches` `study, studies` | |
+| C2 | cách tạo | have thành has, do thành does [4] [7] | `I have, she has.` `I do, he does.` | |
+| C3 | cách tạo | Nối ý: and thêm ý, but đối ý, because nói lý do [2] [11] [12] [13] | `I cook and she cleans.` `I like tennis but I don't like football.` `because my job starts early` | |
+| U1 | dùng khi | Thói quen, việc lặp đi lặp lại [2] [4] [5] [7] | `I get the bus every day.` | |
+| U2 | dùng khi | Điều đúng lâu dài, như nơi ở và việc làm [4] [5] [7] | `I live in London.` | |
+| S1 | dấu hiệu | always, usually, often, sometimes, never, từ nhiều đến không lần nào [2] [5] [6] [7] | `always` `usually` `often` `sometimes` `never` | |
+| S2 | dấu hiệu | Trạng từ đứng trước động từ, nhưng đứng sau am, is, are [6] [8] | `I always eat breakfast.` `She is always late.` | có |
+| S3 | dấu hiệu | Cụm thời gian đứng cuối câu [2] [4] [5] | `every day` `on Mondays` `at the weekend` | |
+| N1 | không dùng khi | Việc đang xảy ra ngay lúc này: dùng am, is, are cộng -ing, dạy ở A1-03 [23] | `Right now, I'm cooking.` | |
+| N2 | không dùng khi | Không thêm do hoặc does: khi động từ là am, is, are; khi who là chủ ngữ [5] [9] [10] | `Are you tired?` `Who lives in London?` | |
+| L1 | lỗi hay gặp | Quên -s ở he, she, it, nói she have [4] [7] | `He has a flat.` | |
+| L2 | lỗi hay gặp | Giữ -s sau does và doesn't [4] [7] | `She doesn't have a car.` | |
+| L3 | lỗi hay gặp | Hỏi mà bỏ do: Where you live [5] [9] | `Don't say, Where you live?` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ bậc A1 vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | We go to the beach on Sundays. | đi chơi | in ở [2] |
+| 2 | They live near here. | hàng xóm | ghép, mẫu They live near Edinburgh [2] |
+| 3 | She works in London. | công việc | in ở [5] |
+| 4 | We don't eat meat. | ăn uống | in ở [4] |
+| 5 | She doesn't drive to work. | đi lại | ghép, mẫu Angela doesn't drive to work [4] |
+| 6 | Do you work here? / Does he work here? Yes, I do. No, he doesn't. | công việc | ghép, mẫu Do you like cheese? Does Jack play football? [4] |
+| 7 | Where do you live? | nhà | in ở [5] |
+| 8 | How often do you cook? I sometimes cook. | nhà | ghép, mẫu How often do you go to the cinema? I sometimes go to the cinema [6] |
+| 9 | My dad watches the news. / He watches TV every night. / My sister studies English. | bạn bè, nhà, học | ghép, chính tả [7] |
+| 10 | He has a flat. | nhà | ghép, rút từ He has a flat in the city centre [4] |
+| 11 | I cook and she cleans. | việc nhà | ghép, mẫu and nối hai mệnh đề [11] |
+| 12 | I go to bed early because my job starts early. | công việc, sức khoẻ | ghép, mẫu I go to bed early because my job starts at 7.00 [2] |
+| 13 | I get the bus every day. | đi lại | ghép, mẫu I get the bus to college every day [2] |
+| 14 | I live in London. | nhà | ghép, mẫu I live in Beirut [2] |
+| 15 | I always eat breakfast. | ăn uống | ghép, vị trí [6] [8] |
+| 16 | She is always late. | trường, công việc | ghép, mẫu She's always late for everything [8] |
+| 17 | I work on Mondays. | công việc | ghép, mẫu on Sundays [2] |
+| 18 | Right now, I'm cooking. | nhà | ghép, mẫu I'm just leaving work [23] |
+| 19 | Are you tired? | sức khoẻ | ghép, mẫu Is she your sister? [9] |
+| 20 | Who lives in London? | nhà | in ở [5] |
+| 21 | She doesn't have a car. | đi lại | ghép, mẫu She doesn't have a lot of free time [4] |
+| 22 | I usually walk to school. / We often go shopping at the weekend. | trường, mua sắm | ghép, mẫu We always go shopping on Saturdays [2] |
+| 23 | I play football every weekend. / She never plays football. / I like tennis but I don't like football. | câu chung với podcast | in ở [5] |
+
+Nghĩa dạy cho năm trạng từ (always là lần nào cũng vậy, usually là phần lớn các lần, often là nhiều lần, sometimes là thỉnh thoảng, never là không lần nào) là lời giải đơn giản của Narron. Các trang đã mở liệt kê năm từ mà không in thang nghĩa; xem `auto/gaps.md`.
+
 ## Câu tập này dùng
 
 Chỉ những câu dưới đây, bảng hiện tại đơn ở mục sau, và công thức trả lời ngắn viết ở mục đó. Tất cả đều là hiện tại đơn, trạng từ tần suất, and, but, because, hoặc cụm cố định nằm trong exponent đã đọc.
+
+Danh sách này là giới hạn của podcast. Lesson video dùng thêm câu ở mục «Câu cho lesson», và nói một câu chỉ sang hiện tại tiếp diễn (mục N1); phần đối chiếu kỹ vẫn thuộc A1-03.
 
 Về một người, thói quen hoặc việc người đó làm:
 
@@ -314,3 +374,7 @@ I always go swimming on Tuesdays là thói quen, hiện tại đơn. I love swim
 [21] Cambridge University Press. Cambridge Dictionary, mục gym. Nghĩa phòng tập và môn ở trường gắn A2. Nghĩa câu lạc bộ trên trang đã mở không hiện nhãn A1. Đọc 2026-11-15. https://dictionary.cambridge.org/dictionary/english/gym
 
 [22] Cambridge University Press. Cambridge Dictionary, mục sport. Nghĩa trò chơi và nghĩa hoạt động thể chất, UK, gắn A1. Đọc 2026-11-15. https://dictionary.cambridge.org/dictionary/english/sport
+
+[23] British Council LearnEnglish. «Present continuous», English Grammar Reference. Phần «actions at the moment of speaking», Level: beginner. Đọc 2026-12-26. https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous
+
+Trang [6] đọc lại ngày 2026-12-26.

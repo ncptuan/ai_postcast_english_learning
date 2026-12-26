@@ -16,6 +16,13 @@ Mỗi tuần, GitHub Actions tự lấy một ID kế tiếp (ví dụ A2-03) v�
 > - Mỗi bước xong là push ngay, máy hỏng giữa chừng không mất việc.
 > - Không đạt 8 điểm thì dừng trước phần hình và chữ, mở PR `[CHƯA ĐẠT 8]`.
 
+> **Thêm ngày 2026-12-26: chế độ chỉ làm lesson.** Dùng khi podcast đã xong hoặc đã đăng, chỉ lesson cần làm lại.
+>
+> - **Stage 1:** điền ID, tick ô `only_lesson`. Claude sửa đặc tả, viết lại lesson, vẽ bảng, viết chữ đăng của lesson. Bước nào lỡ sửa podcast thì script trả podcast về nguyên như cũ. Không có phần nghe chấm điểm, vì phần đó dành cho podcast. Nhánh `auto/{ID}-lesson`.
+> - **Stage 2:** điền một hoặc nhiều ID (`A1-02 A1-03 A1-04`), ô `side` chọn "chỉ lesson". Các bài dựng song song, mỗi bài một nhánh `auto/{ID}-lesson-video` và một PR riêng. Một bài lỗi thì các bài khác vẫn chạy tiếp. Podcast thì mỗi lượt một ID.
+> - Stage 2 không nhận bài có bảng vẽ cho lời cũ: nó báo bảng trỏ vào chữ nào không còn trong kịch bản.
+> - Viết trên máy rồi push cũng được: stage 2 chỉ cần kịch bản, bảng, chữ đăng đủ và khớp nhau.
+
 ```
 Lịch hàng tuần hoặc chạy tay
   → Giai đoạn 1: đặc tả + kịch bản   → PR 1 (bạn đọc kịch bản, merge = duyệt)
@@ -318,7 +325,11 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 
 ### Bước 3. Giai đoạn 2 thật
 - [x] Chạy A2-03 lần đầu: đủ 4 video và PR, nhưng R2 nặng 1 GB (đã sửa ở Bước 1).
-- [ ] Dựng lại A2-03 sau khi sửa nội dung.
+- [x] Dựng lại A2-03 sau khi sửa nội dung (2026-12-26, chạy 38 phút, đủ 4 video, PR #6). Narron xem và ưng.
+- [x] Review 19 lesson chưa đăng theo chuẩn của A2-03: [lesson-review-2026-12-26.md](lesson-review-2026-12-26.md).
+- [x] Vá phần chung theo review đó, thêm chế độ chỉ làm lesson (2026-12-26). Danh sách ở bảng bên dưới.
+- [x] Viết lại nội dung 19 lesson trên máy bằng Sonnet 5.6 (2026-12-26). Podcast không đổi chữ nào.
+- [ ] Stage 2 thu giọng và dựng 19 lesson đó, mỗi bài một PR.
 - [ ] Thử sửa một câu audio và một chỗ trên bảng qua `owner-review.md`.
 - [ ] Workflow nhỏ điền link sau khi bạn đăng (`narron-thumbnail`, phần điền link).
 
@@ -334,7 +345,26 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 | Cuối bài không thấy podcast nào | Lệnh `card` vẽ thẻ `Podcast {ID}` | Bảng không có thẻ thì không render |
 | Podcast: ai đang nói với ai, và đồng hồ | Dải trên cùng: `parts` và `clock` trong `lesson.json` | `checks.py` ở bước `visuals` |
 
-Đã thử bằng Sonnet 5.6 medium trên bản copy: đặc tả A2-03, đặc tả A2-04, kịch bản lesson A2-03 đều đủ bản đồ. Bước `visuals` với luật mới chưa thử bằng Claude thật; ID kế tiếp là lần đầu.
+Đã thử bằng Sonnet 5.6 medium trên bản copy: đặc tả A2-03, đặc tả A2-04, kịch bản lesson A2-03 đều đủ bản đồ.
+
+**Sửa theo review 19 lesson (2026-12-26).** Cũng sửa phần chung trước:
+
+| Lỗi ở 19 lesson | Sửa ở đâu | Ai giữ cho khỏi tái diễn |
+|---|---|---|
+| Chữ vừa viết xong đã bị lau | Khăn lau ở đầu câu thì giọng tự nghỉ thêm cho đủ 1 giây (`render.mjs holds`, `--gaps`). Giữa câu thì máy báo lỗi | `render.mjs check`, dòng `wiped too soon`; stage 2 tự thêm khoảng nghỉ |
+| Bảng trống trong lúc Narron nói | Máy đo chỗ trống từ 3 giây | `check`, dòng `board empty` |
+| Chữ tô màu hoặc đáp án lệch, dính chữ bên cạnh | Chữ viết đè phải giống hệt chữ cũ; ô trống tự rộng theo đáp án | `check`, dòng `chalk on chalk`; `test_board.mjs` |
+| Bài NS kể nghiên cứu, không giao việc | SPEC lesson: khung bài NS có phần "ngày mai làm gì", 400–650 từ | `checks.py` ở bước `write` |
+| "Your turn" hỏi lại câu vừa nghe | Skill viết và review: câu hỏi phải là câu mới | `pair_status.py {ID}` |
+| Lần nào cũng dựng cả podcast đã đăng | Chế độ chỉ làm lesson | `stage1.py --only lesson` trả podcast về như cũ |
+| Bảng cũ có thể bị dựng với lời mới | Stage 2 so từng chỗ neo của bảng với kịch bản | `stage2.py prep` |
+| Một nét vẽ không bao giờ hiện vì hai bước trùng tên | `board.js` không nhận hai bước cùng tên | Bảng báo lỗi và dừng ngay; `test_board.mjs` |
+| Từ cần tô vàng mà viết hoa thì không vàng | `board.js` hiểu cả chữ hoa, và không nhận từ không có trong câu | Bảng báo lỗi và dừng ngay; `test_board.mjs` |
+| Câu dài xuống dòng sai chỗ ("the / supermarket") | Máy ngắt sau dấu câu, sau một cụm trọn nghĩa như `going to`, không để `the`, `and`, `how` đứng cuối dòng | `test_board.mjs` có 20 câu mẫu |
+| Hai cột chữ to nhỏ khác nhau | Mọi ô của một bảng hai cột dùng chung một cỡ chữ | `test_board.mjs` |
+| Hình không giống vật được nói: cửa hàng như ngôi nhà, đồng hồ 10 giờ 10 cạnh câu "at 8 o'clock" | Vẽ lại cửa hàng, kim đồng hồ, nhà và ô tô; thêm chìa khoá trên bàn, đĩa vừa ăn xong | Skill `narron-video` ghi giờ nào dùng kim nấy |
+
+Người vẽ bảng có thêm hai lệnh: `render.mjs … check` báo mọi lỗi máy thấy được trong vài giây, và `… sheet` chụp mọi bảng đầy của hai khổ để nhìn bằng mắt. Hình có sẵn: `node working-space/tools/render/chalk/figures.mjs <thư mục>`.
 
 ### Bước 4. Bật lịch
 - [ ] Chạy tay thêm một ID nữa, không cần sửa code giữa chừng.

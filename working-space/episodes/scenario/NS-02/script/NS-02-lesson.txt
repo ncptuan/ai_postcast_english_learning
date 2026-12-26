@@ -1,32 +1,40 @@
-Narron: [clear] You play some English audio. You try to speak with it. But your voice comes late, and you hear a mess.
-Narron: [warmly] Hi, I'm Narron. Today we practice one way of shadowing.
-Narron: [steady] One learner on a language forum gave this idea. There are other ways too.
-Narron: [steady] There are three steps. A short clip. The same time. The same sound.
-Narron: [steady] Step one. Start with a short piece of audio. Another learner on the forum thinks this is the key.
-Narron: [steady] That learner thinks you should not start with a long conversation.
-Narron: [steady] The same learner says, even five to ten minutes of focused practice can be quite effective.
-Narron: [steady] That is one person's experience. It is not a rule for everybody.
-Narron: [steady] Step two. Press play, and speak at the very same time as the speaker.
-Narron: [steady] Listen to the beat. When the speaker starts a word, you start that word.
-Narron: [clear] Be careful. If you are off the beat, you hear two voices that are not in time.
-Narron: [steady] The first learner calls that a jumbled mess. So listen for one beat, not two.
-Narron: [steady] Step three. Copy the sound. Try to mimic the tone and the accent.
-Narron: [steady] Does the voice go up? Does it sound warm? Let your voice do the same.
-Narron: [steady] The first learner says it is almost like singing along.
-Narron: [steady] You are still speaking. You just stay with the voice.
-Narron: [warmly] Now listen to me. Do not speak yet. Just hear the beat.
-Narron: [steady] Speak along with the speaker, and follow the rhythm.
-Narron: [steady] Listen one more time. Hear where my voice goes up, and where it goes down.
-Narron: [steady] Speak along with the speaker, and follow the rhythm.
-Narron: [warmly] Your turn. Say it with me, at the same time. Get ready.
+Narron: [clear] You play some English audio. You try to speak with it. But your voice comes late, and you hear a big mess.
+Narron: [warmly] Hi, I'm Narron. Today we practice shadowing. You speak with the audio, and your voice follows, like a shadow.
+Narron: [steady] Today's way comes from one learner on a language website. There are other ways too.
+Narron: [steady] In another lesson, you listen, stop the audio, and then speak. Today is different. The audio does not stop.
+Narron: [steady] There are three steps. One, take a short clip. A clip is a short piece of audio. Two, speak at the same time. Three, copy the voice.
+Narron: [clear] Step one. Start with a short clip, and practice carefully. The word carefully here means this: one clip, again and again.
+Narron: [steady] My advice is, do not start with a long conversation. One or two sentences are enough to begin.
+Narron: [clear] Step two. First, listen one time, and do not speak. Then press play again.
+Narron: [steady] Now speak at the very same time as the speaker, the person on the clip. The rhythm is the beat of the words.
+Narron: [steady] Speak along with the speaker, and follow the rhythm. When the speaker starts a word, you start that word.
+Narron: [clear] If you are off the beat, you are not with the speaker. You hear two voices. One is early, and one is late.
+Narron: [clear] Step three. Copy the voice. Pronunciation is how you say the sounds. Intonation means your voice goes up and down.
+Narron: [steady] So copy the pronunciation and the intonation.
+Narron: [steady] The tone is how the voice sounds, warm or tired. The accent shows where a person is from. Try to copy them too.
+Narron: [steady] It is almost like singing along. But don't sing. Speak, and follow the voice.
+Narron: [steady] Listen to me. Here is our clip. Thank you for coming. It's so nice to see you!
+Narron: [steady] Listen to where my voice goes. It goes up on the word so. It goes down on the last word, you.
+Narron: [steady] Listen one more time. Thank you for coming. It's so nice to see you!
+Narron: [warmly] Your turn. First, just listen. Do not speak yet.
+Narron: [steady] Thank you for coming. It's so nice to see you!
+Narron: [warmly] Now say it with me, at the same time. Get ready.
 [pause 2]
-Narron: [steady] Speak along with the speaker, and follow the rhythm.
-Narron: [warmly] Good. Were you a little late? Try again. Start with my first word. Get ready.
+Narron: [steady] Three, two, one. Thank you for coming. It's so nice to see you!
+Narron: [warmly] Good try. Were you late? Try again, and start on my first word. Get ready.
 [pause 2]
-Narron: [steady] Speak along with the speaker, and follow the rhythm.
-Narron: [steady] When you practice alone, use one clip. Copy the pronunciation and the intonation.
-Narron: [steady] One learner tried shadowing and found it too stressful. It does not work the same for everybody.
-Narron: [steady] So remember. Start with a short clip, and practice carefully. Speak at the same time, and copy the sound.
-Narron: [warmly] Now hear it in a story. In our podcast, Priya has a thank you line to say tonight. She practices it at home, and Arun listens.
-Narron: [steady] Before Arun goes to work, he stops at the door. Listen. What does he say he knows now?
+Narron: [steady] Three, two, one. Thank you for coming. It's so nice to see you!
+Narron: [warmly] One more. Now copy the voice. Go up on the word so, and come down on the word you. Get ready.
+[pause 2]
+Narron: [steady] Three, two, one. Thank you for coming. It's so nice to see you!
+Narron: [clear] Now, tomorrow. Take one short clip, one or two sentences. You can use a part of our podcast. The words are on the screen, so look away the first time.
+Narron: [steady] Listen one time. Then press play and speak along. Start with three times. Copy the voice, up and down.
+Narron: [steady] Another learner says even five to ten minutes of focused practice can be quite effective.
+Narron: [steady] Focused means you do only this. And five to ten minutes is your practice time, not your clip.
+Narron: [steady] On the last try, do you start and finish with the speaker? Then it is working.
+Narron: [steady] Still late? Take a shorter clip and play it again.
+Narron: [steady] One learner found shadowing too stressful. It does not work the same for everybody. Too stressful for you? Stop. It is okay to try another way.
+Narron: [steady] So remember. Start with a short clip. Listen first, then speak together. And copy the voice.
+Narron: [warmly] In our podcast, my neighbor Priya has a thank-you line to say tonight. At home, she practices with a long recording.
+Narron: [steady] Her voice and the speaker do not match. Listen. What does she say about her own voice?
 Narron: [warmly] The podcast is next. See you there.

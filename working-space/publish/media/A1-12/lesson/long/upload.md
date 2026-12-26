@@ -9,7 +9,7 @@ File: `publish/media/A1-12/lesson/long/A1-12-lesson.mp4`. Thumbnail: `wide.jpg`.
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-A1-12 | Lesson | Taller, the tallest, very: compare people | Comparatives in English
+A1-12 | Lesson | Comparatives: older than, the oldest, very | Compare people and things
 ```
 
 ## Mô tả
@@ -17,20 +17,22 @@ A1-12 | Lesson | Taller, the tallest, very: compare people | Comparatives in Eng
 Dán vào ô Description.
 
 ```text
-Taller, the tallest, very: compare people.
+Comparatives: older than, the oldest, very.
 
-A short chalkboard lesson in easy English. Narron writes each word on the board as you hear it.
+A full chalkboard lesson in easy English. Narron writes the words on the board as you hear them.
 
-Taller than compares two: Anna is taller than Tom.
-The tallest looks at a whole group: Anna is the tallest in the class.
-Good changes: better, the best.
-Very makes a word strong, and does not compare: He is a very good friend.
+How do we compare two? Add E R and say than. My brother is taller than my dad. My dad isn't taller than me. Is your brother older than you?
+How do we pick one from a group? Use the and add E S T. Anna is the tallest in the class. Who is the oldest in your family?
+How do we spell these words? Old, older, the oldest. Nice, nicer, the nicest. Big, bigger, the biggest. Happy, happier, the happiest. Good, better, the best.
+When do we use each one? E R and than for two people or two things. The and E S T for one in a group.
+What about very? It makes a word stronger: He is a very good friend. It does not compare: My room is very small.
+Two mistakes to stop: don't say more taller or very taller, say taller. Don't say gooder or more good, say better.
 
-At the end, it's your turn: three small questions.
+At the end, it's your turn: five questions, with time to say your answer.
 
-Then listen to the podcast. Ada is a teacher. Tomorrow is the class photo, and Ada needs to tell Tom where to stand. Where is the best place for Tom?
+Then listen to the podcast A1-12. Ada is a teacher with a class photo tomorrow, and Ada needs to tell Tom where to stand. Where is the best place for Tom?
 
-Compare two things you know.
+Compare two things you know. Answer in one line.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
@@ -47,26 +49,28 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-A1-12 | Lesson | Taller, the tallest, very: so sánh người | So sánh trong tiếng Anh
+A1-12 | Lesson | So sánh: older than, the oldest, very | So sánh người và vật
 ```
 
 ### Mô tả
 
 ```text
-Taller, the tallest, very: so sánh người.
+So sánh: older than, the oldest, very.
 
-Bài học ngắn trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
+Bài học đầy đủ trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
 
-Taller than so hai người: Anna is taller than Tom.
-The tallest xét cả nhóm: Anna is the tallest in the class.
-Good đổi dạng: better, the best.
-Very làm từ mạnh hơn, không so sánh: He is a very good friend.
+So sánh hai người hay hai vật thế nào? Thêm E R rồi nói than. My brother is taller than my dad. My dad isn't taller than me. Is your brother older than you?
+Chọn một trong cả nhóm thế nào? Dùng the và thêm E S T. Anna is the tallest in the class. Who is the oldest in your family?
+Viết các từ này thế nào? Old, older, the oldest. Nice, nicer, the nicest. Big, bigger, the biggest. Happy, happier, the happiest. Good, better, the best.
+Khi nào dùng cái nào? E R và than cho hai người hoặc hai vật. The và E S T cho một trong cả nhóm.
+Còn very? Very làm từ mạnh hơn: He is a very good friend. Very không so sánh: My room is very small.
+Hai lỗi cần bỏ: đừng nói more taller hay very taller, hãy nói taller. Đừng nói gooder hay more good, hãy nói better.
 
-Cuối bài đến lượt bạn: ba câu hỏi nhỏ.
+Cuối bài đến lượt bạn: năm câu hỏi, có thời gian để bạn nói câu trả lời.
 
-Sau đó hãy nghe podcast. Ada là giáo viên. Mai chụp ảnh lớp, và cô cần nói cho Tom chỗ đứng. Chỗ đẹp nhất cho Tom là đâu?
+Sau đó hãy nghe podcast A1-12. Ada là giáo viên, mai chụp ảnh lớp, và Ada cần nói cho Tom chỗ đứng. Chỗ đẹp nhất cho Tom là đâu?
 
-Hãy so sánh hai thứ bạn biết.
+Hãy so sánh hai thứ bạn biết. Trả lời bằng một câu tiếng Anh.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu

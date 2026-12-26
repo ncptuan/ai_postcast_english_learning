@@ -1,15 +1,15 @@
 # A2-01 — Lesson
 
-Bộ này của video **lesson**. Bộ của podcast ở `../A2-01/`.
+Bộ này của video **lesson**. Bộ của podcast ở `../../podcast/long/`.
 
-File: `publish/media/A2-01/lesson/long/A2-01-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `A2-01-lesson.en.srt`.
+File: `publish/media/A2-01/lesson/long/A2-01-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: `A2-01-lesson.en.srt`. Lời thu và bảng đã đổi, nên mp4 và srt cần dựng lại trước khi tải lên.
 
 ## Tiêu đề
 
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-A2-01 | Lesson | Present continuous for plans: I'm meeting | English for the future
+A2-01 | Lesson | Present continuous for future plans: I'm meeting | Yes, no and questions
 ```
 
 ## Mô tả
@@ -17,20 +17,25 @@ A2-01 | Lesson | Present continuous for plans: I'm meeting | English for the fut
 Dán vào ô Description.
 
 ```text
-Present continuous for plans: I'm meeting.
+Present continuous for future plans: I'm meeting.
 
-A short chalkboard lesson in easy English. Narron writes each word on the board as you hear it.
+A full chalkboard lesson in easy English. Narron writes the words on the board as you hear them.
 
-For an arranged plan: am, is, or are, a verb with -ing, and a time.
-I'm meeting Jane at 8 o'clock on Saturday.
-We are having dinner with friends tonight.
-To ask: Is Sasha arriving today? What are you doing this weekend?
+What does it look like? Am, is, or are, then a verb with -ing: I'm meeting Jane on Saturday.
+Short forms: I'm, she's, they're. She's coming on Sunday.
+How do we say no? Add not: She isn't coming tonight.
+How do we ask and answer? Are you coming tonight? Yes, I am. No, I'm not.
+How do we make the -ing word? Meet, meeting. Come, coming. Swim, swimming.
+When do we use it? When the plan is fixed: We are meeting John at 8 o'clock.
+Which words go with it? Tonight, tomorrow, this weekend, next week, on Saturday, at 8 o'clock.
+When do we not use it? Nothing fixed: I'm going to see John. A guess: I think it will rain tomorrow. Bus and plane times: The plane lands at six.
+Three mistakes to stop: "I meeting Jane", "he is work tonight", "what you are doing?"
 
-At the end, it's your turn: three small questions.
+At the end, it's your turn: five questions, with time to say your answer.
 
-Then listen to the podcast. Minjun's father is flying to America, and Minjun needs to send him a card with the plan. After Narron leaves tonight, where is Minjun going, and what for?
+Then listen to the podcast A2-01. Minjun gets ready for his father's visit, and his father is flying to America. Where is Minjun going tonight, and why?
 
-Say one plan you have for tomorrow, with a time.
+What are you doing tomorrow morning? Answer in one line.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
@@ -47,7 +52,7 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-A2-01 | Lesson | Hiện tại tiếp diễn cho kế hoạch: I'm meeting | Nói về tương lai
+A2-01 | Lesson | Hiện tại tiếp diễn cho kế hoạch: I'm meeting | Câu có, không và câu hỏi
 ```
 
 ### Mô tả
@@ -55,18 +60,23 @@ A2-01 | Lesson | Hiện tại tiếp diễn cho kế hoạch: I'm meeting | Nói
 ```text
 Hiện tại tiếp diễn cho kế hoạch: I'm meeting.
 
-Bài học ngắn trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
+Bài học đầy đủ trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
 
-Cho việc đã sắp xếp: am, is, hoặc are, động từ thêm -ing, và mốc thời gian.
-I'm meeting Jane at 8 o'clock on Saturday.
-We are having dinner with friends tonight.
-Muốn hỏi: Is Sasha arriving today? What are you doing this weekend?
+Câu trông thế nào? Am, is, hoặc are, rồi động từ thêm -ing: I'm meeting Jane on Saturday.
+Dạng rút gọn: I'm, she's, they're. She's coming on Sunday.
+Nói không thế nào? Thêm not: She isn't coming tonight.
+Hỏi và trả lời thế nào? Are you coming tonight? Yes, I am. No, I'm not.
+Thêm -ing thế nào? Meet, meeting. Come, coming. Swim, swimming.
+Dùng khi nào? Khi kế hoạch đã chắc: We are meeting John at 8 o'clock.
+Từ nào đi kèm? Tonight, tomorrow, this weekend, next week, on Saturday, at 8 o'clock.
+Khi nào không dùng? Chưa sắp xếp gì: I'm going to see John. Đoán: I think it will rain tomorrow. Giờ xe buýt, máy bay: The plane lands at six.
+Ba lỗi cần bỏ: "I meeting Jane", "he is work tonight", "what you are doing?"
 
-Cuối bài đến lượt bạn: ba câu hỏi nhỏ.
+Cuối bài đến lượt bạn: năm câu hỏi, có thời gian để bạn nói câu trả lời.
 
-Sau đó hãy nghe podcast. Bố Minjun sắp bay sang Mỹ, và Minjun cần gửi cho bố tấm thẻ ghi kế hoạch. Tối nay sau khi Narron về, Minjun đi đâu và để làm gì?
+Sau đó hãy nghe podcast A2-01. Minjun chuẩn bị cho chuyến thăm của bố, và bố sắp bay sang Mỹ. Tối nay Minjun đi đâu, và để làm gì?
 
-Hãy nói một kế hoạch ngày mai của bạn, kèm giờ.
+Sáng mai bạn làm gì? Trả lời bằng một câu tiếng Anh.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
@@ -78,4 +88,9 @@ Apple Podcast: https://podcasts.apple.com/us/podcast/narron-english-podcast/id68
 
 ## Link qua lại
 
-Tải cả hai video ở chế độ riêng tư rồi gửi link để điền `Listen to the story:` và `Watch the lesson:`.
+Chưa có link nên khối mô tả chưa có. Sau khi tải cả hai video ở chế độ riêng tư:
+
+1. Lưu link lesson vào `publish/media/A2-01/lesson/long/link.md`, link podcast vào `publish/media/A2-01/podcast/long/link.md`.
+2. Thêm vào mô tả lesson một dòng `Listen to the story: ` kèm link podcast, ngay sau đoạn "Then listen to the podcast".
+3. Thêm vào mô tả podcast một dòng `Watch the lesson: ` kèm link lesson.
+4. Chuyển cả hai sang công khai.

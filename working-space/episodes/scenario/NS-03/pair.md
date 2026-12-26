@@ -4,7 +4,7 @@
 
 ## Ý chính
 
-Nhắc lại sau khi người nói dừng, theo câu của một người trong thread LingQ: bắt chước điều vừa được nói, chỉ còn giọng mình. Các con số độ trễ là lời từng người, không thành quy tắc.
+Nhắc lại sau khi người nói dừng, theo câu của một người trong thread LingQ: bắt chước điều vừa được nói, chỉ còn giọng mình. Bấm dừng audio và nghe lại rồi thử lại là lời khuyên của Narron.
 
 ## Câu chung
 
@@ -18,12 +18,12 @@ Lấy nguyên văn từ podcast (ba câu khép).
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | Ba bước trên bảng. Một giây, nửa giây là lời từng người. Hai lượt nhắc lại theo Narron |
-| Chỉ podcast có | Chuyện Callum, con chó Biscuit, Helen, cái bát xanh, điện thoại ướt, công viên |
+| Chỉ lesson dạy | Ba bước trên bảng, chọn câu ngắn mình hiểu, bấm dừng audio, bắt chước chữ, từ được nhấn và giọng lên xuống. Narron làm mẫu một câu, người xem làm với câu thứ hai, nghe lại rồi thử lại, và việc cho ngày mai |
+| Chỉ podcast có | Chuyện Callum, con chó Biscuit, Helen, cái bát xanh, điện thoại ướt, công viên. Lesson không nhắc số giây độ trễ |
 
 ## Việc giao nghe
 
-Callum chờ đoạn thu kết thúc rồi nói câu của mình. Cái gì lọt ra trước chữ sit?
+Callum chờ đoạn thu kết thúc rồi nói câu của mình. Callum nói thừa mấy chữ gì trước chữ sit?
 
 **Đáp án, không đưa vào lesson:** `I waited for the clip to finish, but "good boy" slipped out before sit.`
 

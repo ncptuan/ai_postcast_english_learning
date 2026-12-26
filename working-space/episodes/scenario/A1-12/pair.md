@@ -4,7 +4,7 @@
 
 ## Ý chính
 
-taller than so một với một. the tallest so với cả nhóm. very làm tính từ mạnh hơn, không so sánh.
+So sánh hơn (-er than) cho hai người hoặc hai vật, so sánh nhất ngắn (the -est) cho một trong cả nhóm, và very làm tính từ mạnh hơn mà không so sánh. Lesson dạy trọn điểm này ở bậc A1; podcast dùng một lát với tall, small, good.
 
 ## Câu chung
 
@@ -18,7 +18,7 @@ Lấy nguyên văn từ podcast. Cả ba là câu file bài liệt kê, có tron
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | smaller, câu hỏi đảo be, hai căn phòng, smallest, good / better / the best, ba câu hỏi |
+| Chỉ lesson dạy | shorter cho người, than me, phủ định, câu hỏi Is và Who, chính tả -r, nhân đôi phụ âm, -y thành -i, old, big, nice, happy, hot, từ dài, hai lỗi chồng từ, năm câu hỏi |
 | Chỉ podcast có | Chuyện Ada, tấm biển Room Four, bức ảnh năm ngoái, vạch đo trên khung cửa |
 
 ## Việc giao nghe
@@ -31,7 +31,7 @@ Ada nói chỗ nào là chỗ đẹp nhất cho Tom đứng trong ảnh?
 
 | Bên | Tiêu đề |
 | --- | --- |
-| Lesson | Taller, the tallest, very: compare people \| Comparatives in English \| Narron English Lesson |
+| Lesson | Comparatives: older than, the oldest, very \| Compare people and things \| Narron English Lesson |
 | Podcast | A sign hid his face in the photo \| Taller than and very, Nigerian accent \| Narron English Podcast |
 
 ## Link YouTube

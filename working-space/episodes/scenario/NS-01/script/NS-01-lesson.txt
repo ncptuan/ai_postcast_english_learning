@@ -1,32 +1,46 @@
 Narron: [clear] You hear an English message. You copy it right away. But you do not know what it means.
-Narron: [warmly] Hi, I'm Narron. Today we practice shadowing, after you understand.
-Narron: [steady] The steps come from one writer's post. It is one person's way.
-Narron: [steady] Today we use three steps from that post. Take notes. Check the script. Then copy the voice.
-Narron: [steady] Step one. First, play the audio and take notes on what you notice, words you could hear, and parts you couldn't hear.
-Narron: [steady] For example, you notice the speaker sounds fast. You write that down.
-Narron: [steady] You hear the word coffee. Write coffee. You miss the end. Write, the end.
-Narron: [steady] These are different notes. Keep them on different lines.
-Narron: [steady] Step two. The script is the written words. Listen to the audio again while checking it against the script.
+Narron: [warmly] Hi, I'm Narron. Today we practice shadowing. That means copying a voice. But first, you understand it.
+Narron: [steady] The order comes from one writer's post. First you understand, then you copy. One, take notes. Two, check the script. Three, copy the voice.
+Narron: [steady] The script is the written words. In a video, that can be the subtitles.
+Narron: [clear] Step one. First, play the audio and take notes on what you notice, words you could hear, and parts you couldn't hear.
+Narron: [steady] So make three lines. First, what you notice. Maybe the voice is fast. Write, fast.
+Narron: [steady] Next, words. Maybe you hear, coffee. Then, missed parts. Maybe you miss the end.
+Narron: [steady] Do not open the script yet.
+Narron: [clear] Step two. Now open the script. Listen to the audio again while checking it against the script.
+Narron: [steady] Follow the words with your eyes. Find the parts you missed.
 Narron: [steady] Thoroughly understand the content in your head.
-Narron: [steady] Always take notes on unknown words and sounds you couldn't hear.
-Narron: [steady] An unknown word is a word you do not know. A missed sound is something you could not catch.
-Narron: [clear] Be careful. You can read the words and understand them, but still not follow the voice.
-Narron: [steady] Step three. Now you know the meaning. Now you can copy the voice.
-Narron: [steady] The writer says shadowing something whose meaning you do not understand has a thin effect.
-Narron: [steady] A thin effect means you do not get much from it. So the meaning comes first.
-Narron: [steady] Shadowing is a simple practice method where you just imitate and pronounce the English you hear exactly as it is. Say it at the same speed.
-Narron: [warmly] Now listen to me. Do not speak yet. Just listen, and notice. What can you hear?
-Narron: [steady] Can we meet at the station after work?
-Narron: [steady] Here is the script. Can we meet at the station after work?
-Narron: [steady] It is a question. One person asks another to meet, at the station, after work.
-Narron: [warmly] Your turn. Now you know the meaning. Here, you say it after me. Listen, then say it like me.
-Narron: [steady] Can we meet at the station after work?
-[pause 4]
-Narron: [warmly] Good. One more time. Copy the sound, and keep the same speed.
-Narron: [steady] Can we meet at the station after work?
-[pause 4]
-Narron: [steady] With your own audio, take your time on the first two steps. Then copy.
-Narron: [steady] So remember. Take notes. Check the script until you understand the content. Then copy the voice.
-Narron: [warmly] Now hear it in a story. In our podcast, Leila gets a voice message from her mother. Leila wants to say it well.
-Narron: [steady] Leila talks about the notes for that message. Listen. Which two words could Leila hear?
+Narron: [steady] That means, know what the message says.
+Narron: [steady] You can have two problems. A new word: you do not know it, so find its meaning. A missed sound: you know the word, but you did not hear it. Play that part again.
+Narron: [steady] Can you read the words, but not follow the voice yet? Play it again and look at the words. Do it until you can follow.
+Narron: [clear] Step three, copy the voice. Here is an easy way. Listen to the whole sentence. Stop the audio. Then say it.
+Narron: [steady] The writer says shadowing is simple. You copy the English you hear, just as it is. Keep the same speed.
+Narron: [steady] The writer also says, if you do not know the meaning, copying does not help much.
+Narron: [warmly] Watch me first. I only listen.
+Narron: [steady] Can you call the doctor before lunch?
+Narron: [steady] My notes. I notice a question. I hear the word doctor. I miss the end.
+Narron: [steady] I check the script. Can you call the doctor before lunch? The end is, before lunch.
+Narron: [steady] So first you call, and then you eat.
+Narron: [steady] Step three. Can you call the doctor before lunch? I stop the audio, and I say it. Can you call the doctor before lunch?
+Narron: [warmly] Your turn. Get a pen and some paper.
+[pause 3]
+Narron: [steady] First, just listen.
+Narron: [steady] Could you buy some bread on your way home?
+Narron: [clear] Now write one word you heard, and one part you missed. If you missed nothing, that is fine.
+[pause 8]
+Narron: [steady] Now check the script. Could you buy some bread on your way home? Look at your notes.
+[pause 5]
+Narron: [steady] On your way home means, while you are going home.
+Narron: [warmly] Listen to the whole sentence, then say it after me.
+Narron: [steady] Could you buy some bread on your way home?
+[pause 5]
+Narron: [warmly] Good. One more time. Keep the same speed.
+Narron: [steady] Could you buy some bread on your way home?
+[pause 5]
+Narron: [clear] Now, tomorrow. Take a short audio with a script. Two or three sentences are enough. You can use a part of our podcast. The words are on the screen, so do not look the first time.
+Narron: [steady] Listen and write three lines. Open the script, find new words, and follow the voice.
+Narron: [steady] Then play one sentence. Stop. Say it the same way. Start with three times.
+Narron: [steady] At the end, play it all again, and do not look at the words. Do you hear a part you missed before? Then it is working. If not, try again.
+Narron: [steady] So remember. Take notes. Check the script. Then copy the voice. First you understand, then you copy.
+Narron: [warmly] Now hear it in a story. In our podcast, Leila gets a voice message from her mother. She copies it right away, with no notes. Then she buys the wrong meat.
+Narron: [steady] Later, she tells me what she could hear. Listen. Which two words could she hear?
 Narron: [warmly] The podcast is next. See you there.

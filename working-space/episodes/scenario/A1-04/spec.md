@@ -30,7 +30,60 @@ Không dạy trong ba từ này:
 - mother. Cambridge gắn nghĩa «mẹ» là A1 [18]. Từ này chờ lát sau của cùng chủ đề. Inventory có mother trong «On Sundays I visit my mother», ở mục mô tả thói quen của khối A2, không phải exponent A1 [2]. Câu từ điển «My mother was 21 when she got married» ở quá khứ [18]. «Have you met my mother?» nằm ở thesaurus của trang father và trang mother, không phải ví dụ chính, và dùng hiện tại hoàn thành [17] [18].
 - family, nghĩa nhóm người thân. Cambridge gắn A1, câu «I come from a large family - I have three brothers and two sisters» [19]. Bảng từ vựng của Inventory đặt Family life ở cột A1 [2]. Ô từ vựng A1 trên poster 2018, trang đã đọc, không in Family life [3]. Câu Inventory có chữ family là «I phone my family at the weekend», cùng mục A2 với câu mother [2]. Lát này đã đủ ba từ có mặt trong exponent A1, nên không khóa family. Nghĩa B1 của family, «con cái», câu «Women shouldn't have to choose between career and family», không dạy [19]. Nghĩa gia đình thú, và nghĩa họ sinh học, không dạy [19]. Cùng trang còn nghĩa nhóm người gần vì quan hệ hoặc việc chung, và nghĩa nhóm thứ cùng loại. Lần đọc này hai nghĩa đó không có nhãn A1. Không dạy [19].
 
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy, cho cả ô trục của hàng kế hoạch: there is / there are, sở hữu, tính từ thông dụng. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | Khẳng định: there is, there's cho một; there are cho hai trở lên [4] [5] | `There is a restaurant in the station.` `There are two shops in the village.` | có |
+| D2 | dạng | Phủ định: there isn't a, there aren't any, there are no [4] [7] [8] | `There isn't a bus at ten o'clock.` `There aren't any seats left.` `There are no eggs in the fridge.` | |
+| D3 | dạng | Câu hỏi: Is there cho một, Are there cho nhiều [2] [4] [21] | `Is there a supermarket near here?` `Are there any chairs?` | |
+| D4 | dạng | Trả lời ngắn; không nói Yes, there's [4] | `Yes, there is.` `No, there isn't.` `Yes, there are.` `No, there aren't.` | |
+| C1 | cách tạo | Tính từ sở hữu cho đủ các ngôi, đứng trước danh từ [9] [10] | `I, my. You, your.` `He, his. She, her.` `It, its. We, our. They, their.` | |
+| C2 | cách tạo | Thêm 's sau tên người hoặc từ chỉ người [2] [11] [12] | `Simon's phone is new.` `The red one is Lotte's.` | có |
+| C3 | cách tạo | Tính từ đứng trước danh từ, hoặc đứng sau be [13] [14] | `That's a beautiful phone.` `Their house is beautiful.` | |
+| U1 | dùng khi | Báo cho ai biết có một người hoặc vật ở đâu [4] [5] | `There's a man at the door.` `There's a bank near the station.` | |
+| U2 | dùng khi | Đã đưa ra bằng there rồi thì câu sau dùng it hoặc they [5] | `There's a new cafe. It's small.` `There are two bags. They are red.` | |
+| U3 | dùng khi | Nói người hoặc vật là của ai [9] [11] | `That's our house.` `Is this your pen?` | |
+| S1 | dấu hiệu | a, one đi với is; two, some, a lot of đi với are; any trong câu phủ định và câu hỏi [2] [4] [21] [22] | `There are some books on the table.` `There are a lot of seats.` `some` `any` | |
+| N1 | không dùng khi | Không mở lời báo có bằng it's, và không bỏ there [5] [6] | `There's a letter on your desk.` `don't say, are two shops` | |
+| L1 | lỗi hay gặp | his hay her theo người có, không theo vật [9] | `It's his bag.` `It's her bag.` | |
+| L2 | lỗi hay gặp | its không có dấu phẩy trên; it's là it is [9] [10] [12] | `The cat is in its box.` | |
+| L3 | lỗi hay gặp | Đặt tính từ sau danh từ: a table big [13] | `a big table` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ quen vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | There is a restaurant in the station. | đi lại | in ở [4] |
+| 2 | There are two shops in the village. | mua sắm | in ở [6] |
+| 3 | There isn't a bus at ten o'clock. | đi lại | in ở [8] |
+| 4 | There aren't any seats left. | đi lại | in ở [8] |
+| 5 | There are no eggs in the fridge. | nhà | in ở [7] |
+| 6 | Is there a supermarket near here? | mua sắm | in ở [2] |
+| 7 | Are there any chairs? | công việc, nhà | in ở [21] |
+| 8 | There's a man at the door. | nhà | in ở [21] |
+| 9 | There's a bank near the station. | việc trong phố | in ở [2] |
+| 10 | Simon's phone is new. | bạn bè | in ở [11] |
+| 11 | That's a beautiful phone. / Their house is beautiful. | bạn bè | in ở [2] và [13] |
+| 12 | That's our house. / Is this your pen? | nhà, học | in ở [2] [9] |
+| 13 | There are some books on the table. | học | in ở [22] |
+| 14 | There are a lot of seats. | đi xem, đi lại | ghép, rút từ There are a lot of seats at the front [2] |
+| 15 | There's a new cafe. It's small. | bạn bè, phố | ghép, mẫu There is a new cafe in the centre of town [5] và Their house is beautiful [13] |
+| 16 | There are two bags. They are red. | chuyện podcast | ghép, mẫu there are rồi they [5] |
+| 17 | It's his bag. / It's her bag. / The cat is in its box. | bạn bè, nhà | ghép, bảng tính từ sở hữu [9] |
+| 18 | There's a letter on your desk. | công việc | in ở [5] |
+| 19 | There are a lot of students in my class. | học | ghép, mẫu There are three Japanese students in my class [5] |
+| 20 | Is there a lift in this hotel? / There are two shops near my flat. / There's a small house. | đi lại, nhà | ghép, mẫu [2] [6] [13]; dùng cho phần tự làm |
+
+Câu và quy tắc «some trong câu khẳng định, any trong câu phủ định và câu hỏi» nói với chữ «usually», vì bậc sau còn chỗ ngoại lệ (some trong lời mời, lời xin [21]). big, new, small là tính từ thường gặp Narron chọn để ghép vào mẫu [13]; nhãn bậc của ba chữ đó chưa mở, xem `auto/gaps.md`.
+
 ## Câu tập này dùng
+
+Danh sách này và các giới hạn đi kèm là giới hạn của podcast. Lesson video dạy theo «Bản đồ bài giảng» ở trên, và được dùng thêm câu của «Câu cho lesson».
 
 Chỉ những câu dưới đây, và bảng ở các mục sau. Danh từ trong câu there is / there are, như bank, letter, eggs, cafe, là danh từ của trang nguồn. Chúng không thành từ mới. house trong That's our house và trong câu tính từ cũng không phải từ mới. Nhãn bậc của house chưa mở trong lần này.
 
@@ -77,7 +130,7 @@ Chỗ bị loại: «there is no với số ít ít gặp hơn there isn't a». 
 Một nhà in, còn mở:
 
 - Câu trả lời ngắn của British Council. Câu quy tắc: Yes, there is (not Yes, there's), No, there isn't, Yes, there are, No, there aren't. Câu mẫu quán: Is there a café near here? Yes, there is. / No, there isn't. Câu mẫu sữa, cùng trang: Yes there is. / No, there isn't, không có dấu phẩy sau Yes. Câu mẫu số nhiều: Are there any toilets in the park? Yes, there are. / No, there aren't. Còn Is there any milk in the fridge? [4]. Dấu phẩy của câu sữa còn mở, vì chính trang in hai kiểu. Trang phủ định của Cambridge trả lời Is there a bus…? bằng No, không in Yes, there is hay No, there isn't [8].
-- Are there cho số nhiều. British Council in Are there any toilets in the park? [4]. Các trang Cambridge đã mở không in Are there.
+- Are there cho số nhiều. British Council in Are there any toilets in the park? [4]. Các trang Cambridge đã mở không in Are there. Lần đọc 2026-12-26: một trang British Council khác in Are there any chairs? [21]. Core Inventory và Young Learners Handbook, theo bản trích đã đọc, không in Are there. Cùng một nhà in (British Council), hai trang.
 
 ### Gia đình
 
@@ -362,3 +415,7 @@ Tính từ đứng trước danh từ, hoặc sau be. They have a beautiful hous
 [19] Cambridge University Press. Cambridge Dictionary, mục family. Nghĩa nhóm người thân gắn A1. Nghĩa «con cái» gắn B1. Đọc 2026-12-06. https://dictionary.cambridge.org/dictionary/english/family
 
 [20] British Council LearnEnglish. «Adjective order». Level: intermediate. Trang không ghi ngày xuất bản. Đọc 2026-12-06. https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/adjective-order
+
+[21] British Council LearnEnglish. «Nouns: countable and uncountable». Mục A1–A2. Trang không ghi ngày xuất bản. In Are there any chairs?, There's a man at the door, There's some money on the table. Đọc 2026-12-26. https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable
+
+[22] Cambridge. Young Learners Handbook, 2024, Pre A1 Starters p. 30: There are some books on the table. Lấy qua bản trích `working-space/docs/lesson-review-2026-12-26-nguon.md`, chép từ PDF ngày 2026-12-26; lần này không mở lại PDF.

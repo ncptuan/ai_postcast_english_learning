@@ -51,13 +51,14 @@ These are the failures this kind of file has already produced. Fix the ones that
 - Another unit printed inside the same downloaded file. The page header decides the unit. Leave the other unit out, even when the sentences on it are real.
 - A spoken form, a reply, or a farewell the opened pages do not show. Leave it open in the file.
 - A map that leaves something out. `## Bản đồ bài giảng` is everything the lesson video teaches, and the axis cell of the planning row is its size, not the title and not the podcast's story. Each use, signal word and mistake that two retrieved publishers give the axis at this level is a row there, or it stands under «Đúng ở bậc này nhưng không thuộc tập này» with the ID of the row that owns it. «Cùng thì, khác cách dùng» and «podcast không dùng» are not owners. Add the missing row with its source, and a sentence for it under `## Câu cho lesson`. The shape of both is in the section "The map" of `{project-root}/skills/create_new_lessons/lesson-academic-spec/SKILL.md`, and what the level contains is in its `references/level-inventory.md`: compare the map with that line word by word. The label «B1–B2» on a grammar page is not a reason to leave a word out when the A2 inventory prints it.
+- An `NS` file without `## Lời hướng dẫn của Narron cho lesson`, or with advice there that is told as the source's, or that a source of the file contradicts. Its shape is in the section "The map" of `lesson-academic-spec`. The advice needs no publisher: leave it as Narron's.
 - Example sentences that all come from the podcast's theme. The lesson is for the learner's own life: at least five everyday situations, and at least five main verbs when the axis is a verb form.
 
 When the research profile repeats a sentence you have shown to be false, correct that sentence too. Otherwise the next run copies the error back.
 
 Do not restructure the file for length or scanability. Move or retitle a passage only when that is what stops a false lock.
 
-A spec without a map: when the lesson script does not exist yet, add the map and the lesson's sentences. When the lesson is already written, it is an older file. Say the map is missing, and add it only when the user asked for that.
+A spec without a map: when the lesson script does not exist yet, add the map and the lesson's sentences. When the lesson is already written, it is an older file. Say the map is missing, and add it only when the user asked for that, by the section "An older spec: adding the map" of `lesson-academic-spec`.
 
 After editing, re-read the sentences you changed. A fix that leaves the old claim anywhere the file still points is not done. When the file has a map, run `python3 {project-root}/working-space/tools/status/pair_status.py map {ID}`: it must end with `bản đồ đủ sáu phần`.
 

@@ -12,14 +12,14 @@ Read `episodes/scenario/{ID}/pair.md`, `lesson.md`, `episodes/scenario/{ID}/scri
    - Look at the map itself. Would a teacher of this level expect a use, a form, or a signal word that is not there and that no other row of `planning.md` owns? Report it as a gap of the lesson file.
    - Say one sentence about your own day with the point, from a situation the script did not use. If the script does not give you enough to build it, name what is missing.
    - Read the examples in a row. When most of them are about the podcast's story or theme, or use one verb, fail the lesson and name the turns to change.
-   An older lesson file has no map: say so in one line and go on. An NS lesson has none.
+   An older lesson file has no map: say so in one line and go on. An NS lesson has none; item 8 is its test.
 3. Go through the lesson file item by item. Each rule and form in the script is in that file. An example is in the file, or it is a printed pattern with a word of this level. List items the script should teach and does not.
-4. No sentence that is easy but wrong. No rule that forbids something the lesson file allows.
+4. No sentence that is easy but wrong. No rule that forbids something the lesson file allows, and none that is wider or narrower than the truth (`Always comes before go`). A wrong sentence is called wrong where it appears, in the opening too. A person of the podcast is introduced before the name stands alone. Read the script with your eyes shut to the board: a small word that is being taught (`but`, `do`, `in`) does not open a sentence without `the word` before it.
 5. With the sound off, the Bảng column alone still gives the main idea.
 6. Each picture matches its explanation.
 7. The board writes only words Narron says, outside the recap, numbering, the heads of columns, and the podcast card. The last row of the Bảng column is the podcast card with the ID.
-8. Grammar lesson: a learner at that level can answer the questions of "Your turn" from this video alone, and they ask about different parts of the map. Answer each one yourself using only what the script taught.
-   NS lesson: there are no grammar questions. The method has two or three steps, Narron models one short sentence, and the viewer has two turns to copy it, each with its own `[pause …]`. The strength of claim is the one in the NS lesson file: one learner's report or one study is not told as a general rule.
+8. Grammar lesson: a learner at that level can answer the questions of "Your turn" from this video alone, and they ask about different parts of the map. Answer each one yourself using only what the script taught. At least half need the viewer to use the point in a sentence the lesson has not said; a question that only asks for a sentence heard a minute ago is named, with a new one in its place.
+   NS lesson: there are no grammar questions. Answer from the script alone, as the viewer the next morning: what do I take, how long is it, which steps, how many times, how do I know it worked? A question without an answer fails the lesson. The method has two or three steps, Narron models one short sentence, and the viewer has at least two turns to copy it, each with its own `[pause …]`. A word the method needs is explained before it is used. At most three turns tell about research or one learner's post. The strength of claim is the one in the NS lesson file: one learner's report or one study is not told as a general rule, and Narron's own advice is not told as the writer's.
 9. The listening task asks only what the lesson taught or what the podcast says aloud. The script does not tell how the story ends.
 10. The two sides do not teach opposite things. Compare each rule with the podcast's glosses.
 

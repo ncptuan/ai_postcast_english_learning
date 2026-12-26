@@ -1,7 +1,7 @@
-# Stage 2: từ nội dung đã duyệt tới PR có giọng và 4 video. Không gọi Claude. Chỉ cần 4 khoá R2.
-# Khi xong, R2 chỉ giữ 4 video trong thư mục {ID}/. File trung gian nằm trong _work/ và được dọn ở bước cuối.
-# Giọng và video đi qua kho R2 riêng, không vào Artifacts, vì repo public thì ai cũng tải được Artifacts.
+# Stage 2: từ nội dung đã duyệt tới PR có giọng và video. Không gọi Claude. Chỉ cần 4 khoá R2.
 # Tự chạy khi PR của stage 1 được merge. Chạy tay để làm lại, hoặc cho ID viết tay.
+# Chạy tay nhiều lesson một lượt: điền "A1-02 A1-03 A1-04" và chọn "chỉ lesson". Các bài dựng song song, mỗi bài một PR riêng.
+# Podcast thì mỗi lượt một ID. Việc của từng ID nằm ở stage-2-episode.yml.
 name: stage-2-video
 on:
   push:
@@ -10,8 +10,13 @@ on:
   workflow_dispatch:
     inputs:
       episode_id:
-        description: "ID, ví dụ A2-03"
+        description: "ID, ví dụ A2-03. Nhiều lesson thì cách nhau bằng dấu cách: A1-02 A1-03"
         required: true
+      side:
+        description: "Dựng bên nào"
+        type: choice
+        default: "cả hai"
+        options: ["cả hai", "chỉ lesson", "chỉ podcast"]
       redo_podcast:
         description: "Podcast: số các câu cần đọc lại, ví dụ 14,33. Các câu khác giữ nguyên"
         default: ""
@@ -30,14 +35,12 @@ concurrency:
 defaults:
   run:
     shell: bash
-env:
-  STAGE2_OUT: ${{ github.workspace }}/.stage2-out
 jobs:
   prep:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
-      id: ${{ steps.prep.outputs.id }}
+      episodes: ${{ steps.prep.outputs.episodes }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { fetch-depth: 0, filter: "blob:none", persist-credentials: false }
@@ -54,120 +57,32 @@ jobs:
       - id: prep
         env:
           EPISODE: ${{ inputs.episode_id }}
+          CHOICE: ${{ inputs.side }}
           SINCE: ${{ github.event.before }}
+          REDO: ${{ inputs.redo_podcast }}${{ inputs.redo_lesson }}
           AGAIN: ${{ inputs.again && '--again' || '' }}
-        run: python3 -B working-space/tools/auto/stage2.py prep --episode "$EPISODE" --since "$SINCE" $AGAIN
-  voice:
+        run: |
+          case "$CHOICE" in "chỉ lesson") side=lesson ;; "chỉ podcast") side=podcast ;; *) side=both ;; esac
+          python3 -B working-space/tools/auto/stage2.py prep --episode "$EPISODE" --side "$side" --since "$SINCE" --redo "$REDO" $AGAIN
+  make:
     needs: prep
-    if: needs.prep.outputs.id != ''
+    if: needs.prep.outputs.episodes != ''
     strategy:
-      fail-fast: false
+      fail-fast: false   # một ID lỗi thì các ID khác vẫn chạy tiếp
       matrix:
-        side: [podcast, lesson]
-    runs-on: ubuntu-latest
-    timeout-minutes: 180
-    env:
-      ID: ${{ needs.prep.outputs.id }}
-      SIDE: ${{ matrix.side }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: { persist-credentials: false }
-      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
-      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: ~/.cache/huggingface
-          key: hf-voice-749d1c1a-f3ff3571
-      # Từng câu đã thu của ID này. Lần chạy lại chỉ thu câu mới hoặc câu được yêu cầu.
-      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: working-space/episodes/scenario/${{ env.ID }}/audio
-          key: lines-${{ env.ID }}-${{ matrix.side }}-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: lines-${{ env.ID }}-${{ matrix.side }}-
-      - name: Cài công cụ
-        run: sh working-space/tools/ci/setup-env.sh system align voice rclone
-      - name: Tạo giọng, nghe lại, căn từ
-        env:
-          REDO: ${{ matrix.side == 'podcast' && inputs.redo_podcast || matrix.side == 'lesson' && inputs.redo_lesson || '' }}
-          # Số khác cho cách đọc khác. Lần đầu luôn là 1 để chạy lại vẫn ra đúng giọng đó.
-          TAKE: ${{ (inputs.redo_podcast || inputs.redo_lesson) && github.run_number || '1' }}
-        run: python3 -B working-space/tools/auto/stage2.py voice "$ID" "$SIDE" --redo "$REDO" --take "$TAKE"
-      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        if: always()
-        with:
-          path: working-space/episodes/scenario/${{ env.ID }}/audio
-          key: lines-${{ env.ID }}-${{ matrix.side }}-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Cất giọng lên R2
-        env:
-          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "_work/$ID/$GITHUB_RUN_ID/voice-$SIDE"
-  render:
-    needs: [prep, voice]
-    strategy:
-      fail-fast: false
-      matrix:
-        side: [podcast, lesson]
-        form: [long, short]
-    runs-on: ubuntu-latest
-    timeout-minutes: 180
-    env:
-      ID: ${{ needs.prep.outputs.id }}
-      SIDE: ${{ matrix.side }}
-      FORM: ${{ matrix.form }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: { persist-credentials: false }
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with: { node-version: "22" }
-      - name: Cài công cụ
-        run: sh working-space/tools/ci/setup-env.sh system chalk podcast rclone
-      - name: Lấy giọng từ R2
-        env:
-          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: sh working-space/tools/ci/r2.sh pull "_work/$ID/$GITHUB_RUN_ID/voice-$SIDE" working-space
-      - name: Render
-        run: python3 -B working-space/tools/auto/stage2.py render "$ID" "$SIDE" "$FORM"
-      - name: Cất video lên R2
-        env:
-          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "_work/$ID/$GITHUB_RUN_ID/$SIDE-$FORM"
-  finish:
-    needs: [prep, render]
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
+        episode: ${{ fromJSON(needs.prep.outputs.episodes) }}
+    name: ${{ matrix.episode.id }}
     permissions:
       contents: write
       pull-requests: write
-    env:
-      ID: ${{ needs.prep.outputs.id }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: { persist-credentials: false }
-      - name: Cài công cụ
-        run: sh working-space/tools/ci/setup-env.sh system rclone
-      - name: Lấy giọng và video từ R2
-        env:
-          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: |
-          for part in voice-podcast voice-lesson podcast-long podcast-short lesson-long lesson-short; do
-            sh working-space/tools/ci/r2.sh pull "_work/$ID/$GITHUB_RUN_ID/$part" working-space
-          done
-      - name: Kiểm và mở PR
-        env:
-          GH_TOKEN: ${{ github.token }}
-          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: python3 -B working-space/tools/auto/stage2.py finish "$ID"
+    uses: ./.github/workflows/stage-2-episode.yml
+    with:
+      id: ${{ matrix.episode.id }}
+      side: ${{ matrix.episode.side }}
+      redo_podcast: ${{ inputs.redo_podcast || '' }}
+      redo_lesson: ${{ inputs.redo_lesson || '' }}
+    secrets:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}

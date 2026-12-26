@@ -672,3 +672,170 @@ A1-07 và sáu bài NS không có. Ngoài ra, ở vài bài có từ đầu câu
 | A1-06, A1-08 | Kim đồng hồ 9:45 gần trùng nhau; người và bánh ở khung ngang hơi nhỏ |
 
 Chưa ai nghe audio hay xem video chạy, chỉ xem ảnh. Chưa ghi `lesson audio`.
+
+## Review theo chuẩn mới (2026-12-26): chỉ xem, chưa sửa
+
+Bài này viết ngày 2026-12-23, đúng luật lúc đó: tối đa ba điểm, 400–550 từ, chỉ dùng câu có in trong đặc tả. Luật mới (từ A2-03) là lesson phải dạy trọn điểm ngữ pháp. "Chưa đạt" dưới đây là so với luật mới.
+
+Cách làm: Sonnet 5.6 (medium) đọc kịch bản, đặc tả và hình; sau đó đối chiếu lại với hình cắt đúng giây và mốc giờ đo từ bảng. "Câu N" là số dòng trong `lesson.md`, không tính dòng nghỉ. Tổng hợp cả 19 bài: [lesson-review-2026-12-26.md](../lesson-review-2026-12-26.md).
+
+**Kết quả: chưa đạt chuẩn mới.** Bản đồ 16 mục: 4 đủ, 4 lướt, 8 thiếu.
+
+Xem xong, người học chọn được in / on / at trong vài trường hợp cơ bản. Chưa hỏi đường, chỉ đường, chưa nói được câu mệnh lệnh, không có từ nào cho "cạnh, gần, dưới, sau". Mệnh lệnh và chỉ đường nằm ngay trong hàng kế hoạch của bài. **Đây là bài hụt nhiều nhất.**
+
+Phần tự làm: 3/3 câu hỏi có đáp án là câu người học vừa nghe nguyên văn.
+
+### Bản đồ
+
+Cột Nguồn: "spec" là `spec.md` của bài, số trong [ ] là số nguồn trong spec. "Bảng nguồn" là [bản trích từ ba danh sách trình độ](../lesson-review-2026-12-26-nguon.md): [C] Core Inventory, [K] A2 Key Handbook, [Y] Young Learners Handbook.
+
+BC là trang British Council “in, on, at” (nguồn [4] của spec, mở lại ngày 2026-12-26).
+
+| Nhóm | Mục | Nguồn | Đã dạy? | Câu nào, nói gì |
+| --- | --- | --- | --- | --- |
+| dạng | Giới từ đứng trước danh từ: in the kitchen | spec “Bảng in, on, at” | lướt | Câu 4, 9, 15: chỉ nằm trong ví dụ |
+| dạng | Hỏi và đáp nơi chốn: Where is…? It's… | bảng nguồn “6 Directions” | thiếu | Không có câu hỏi nào về nơi chốn |
+| dạng | Mệnh lệnh khẳng định, có please | bảng nguồn “58 Imperatives”; spec “Mệnh lệnh” | lướt | Câu 18 “Come and sit at the table.” Không gọi tên, không giải thích |
+| dạng | Mệnh lệnh phủ định: Don't… | bảng nguồn “58”; spec bảng Mệnh lệnh | thiếu | |
+| cách tạo | Động từ nguyên mẫu đứng đầu, không có you | spec “Mệnh lệnh” | thiếu | Cả nhóm “cách tạo” trống |
+| dùng khi | in: phòng, thành phố | BC; spec | đủ | Câu 4–8 “I am in the kitchen.” “They live in Helsinki.” (chưa có nước) |
+| dùng khi | on: mặt phẳng, tên phố, xe buýt | BC; bảng nguồn “133a” | đủ | Câu 9–14 “The books are on the desk.” “Our shop is on the High Street.” “He's on the bus now.” |
+| dùng khi | at: một điểm, chỗ làm một việc | BC; bảng nguồn “131” | đủ | Câu 15–18 “at school”, “at work”, “at the table” |
+| dùng khi | next to, near, under, behind, in front of | bảng nguồn (near, next to); spec nguồn [5] | thiếu | Do spec: bỏ cả bảng vì chưa mở trang Cambridge; near không được đưa vào bảng |
+| dùng khi | Chỉ đường: on the left / right, turn left / right, straight ahead, go to the end of the street | bảng nguồn “6 Directions” | thiếu | Spec có 3 câu nhưng lesson không dạy câu nào. turn left và on the right thiếu cả do spec (cấm vì Inventory không in) |
+| dùng khi | Lúc nào dùng mệnh lệnh: chỉ đường, mời, nhờ, biển báo | spec “Mệnh lệnh”; bảng nguồn “58” | thiếu | |
+| dấu hiệu | Cụm cần thuộc: at home, at school, at work, at the station | BC | lướt | Câu 15–17 có school, work. Không có at home, không có trạm hay ga |
+| không dùng khi | Không nói on Helsinki, at the High Street | BC; bảng nguồn “133a” | đủ | Câu 7–8, 13 |
+| không dùng khi | Ô tô, taxi: in, không phải on | BC “in a car / a taxi” | thiếu | Do spec: coi là một nhà in nên không dạy. Câu 14 chỉ nói về bus |
+| lỗi hay gặp | on the left, không nói in the left / at the left | spec “Chỗ dạy sai nếu trộn dạng” | thiếu | |
+| lỗi hay gặp | at school, at work không có the; in the kitchen có the | BC (các ví dụ) | lướt | Câu 4, 15, 17: có ví dụ, không nói gì |
+
+Tổng: 4 đủ, 4 lướt, 8 thiếu. Để hàng khác: chuyển động into, along (A2-13); in / on / at chỉ thời gian (A2-14); there is / there are (A1-04); số nhà và cách đọc số (A1-06); let's (A2-18).
+
+**Thử làm người học.** “I am in my room.” và “He is on the bus.” nói được. Câu phủ định và câu trả lời ngắn (“I'm not at work.” “Yes, I am.”) phải dựa vào A1-01, bài này không nhắc. “Are you ___ home?” phải đoán. “He is ___ the car.” dễ đoán sai thành “on” vì câu 14. “Nhà tôi cạnh ngân hàng” và “rẽ trái” không nói được.
+
+### Câu nên sửa
+
+| Câu | Nguyên văn | Vấn đề | Nên nói |
+| --- | --- | --- | --- |
+| 3, 26 | “At is for a point, or a place where we do something.” | Quá rộng. Bếp cũng là chỗ ta làm việc gì đó, mà câu 4–5 lại dùng in | “At is for a point, like a table. And for places like school or work, when we think about what people do there.” |
+| 14 | “For a bus, we say on, even when he is sitting inside.” | Không nói giới hạn, người học suy ra “on the car” | Thêm: “But in a car or a taxi, we say in.” |
+| 14 | “There is one more on.” | Không tự nhiên | “We use on in one more way.” |
+| 16 | “At tells us that place.” | Gượng, khó hiểu | “So we say at school.” |
+| 18 | “The table is the point, and you are there.” | Trừu tượng với A1 | “You are by the table. So we say at the table.” |
+| 27 | “Linnea is helping her mum find the way to her shop.” | “her shop” không rõ của ai | “Linnea is helping her mum find the way to the shop.” |
+| 28 | “Which word is wrong?” | Câu sai trong podcast là “in the left”, mà lesson chưa hề dạy “on the left” | Dạy “on the left” trong phần chỉ đường, và đổi việc giao nghe (xem “Cần chốt”) |
+
+### Ví dụ và phần tự làm
+
+8 câu đúng (câu 4, 6, 9, 11, 14, 15, 17, 18) và 2 câu sai để tránh. Động từ chính: be, live, come/sit. Tình huống: 8 chỗ (bếp, thành phố, bàn học, phố, xe buýt, trường, chỗ làm, bàn ăn).
+Ba câu lấy nguyên từ podcast (Helsinki, High Street, table); xe buýt cũng gắn với chuyện.
+Cả 3 câu luyện (câu 20–25) lặp y nguyên câu vừa dạy, nên người xem chỉ cần nhớ, không phải chọn.
+
+### Hình trên bảng
+
+2 trong 14 dòng chữ từ ba từ trở lên đứng chưa tới 1 giây trước khi bị lau.
+
+| Lúc | Vấn đề | Nên |
+| --- | --- | --- |
+| 0:31–0:34,6 | "I am inside it" nhưng trong hộp chỉ có một vòng tròn nhỏ | Vẽ người que trong phòng |
+| 0:25–1:59 | Mỗi giới từ bị lau trước khi sang từ sau, không lúc nào thấy ba ví dụ cạnh nhau | Tổng kết giữ ba dòng: in the kitchen / on the desk / at school |
+| 2:44–2:53 | Tổng kết chỉ có từ và hình, không có cụm mẫu | Thêm một cụm dưới mỗi từ |
+
+### Nên thêm hoặc đổi
+
+1. **Chỉ đường.** Là một phần của trục và là việc người học cần nhất ở thị trấn. Vẽ một bản đồ nhỏ. Cần mở spec cho turn left và on the right, có nguồn.
+   “Where is the supermarket? Go to the end of the street and turn right. It's on the left.”
+   “Turn left. Turn right. It's straight ahead. We say on the left, on the right.”
+2. **Mệnh lệnh.** Hàng kế hoạch có ghi, bài chưa dạy. Không có nó thì không chỉ đường được.
+   “To tell someone what to do, start with the verb. Don't say you. Sit down, please.”
+   “To say no, put don't first. Don't talk to the driver.”
+3. **Các từ chỉ vị trí khác.** Chỉ có in, on, at thì không tả được đồ vật và cửa hàng ở đâu. Spec cần bổ sung nguồn trước.
+   “The bank is next to the shop. It's near the station.”
+   “The bag is under the table. The car is in front of the house. The garden is behind it.”
+4. **Hỏi nơi chốn và trả lời.** Người học phải hỏi được, không chỉ trả lời.
+   “Where is the bank? It's on the High Street.” “Are you at home? Yes, I am. No, I'm not.”
+5. **Ô tô và taxi.** Chặn lỗi do chính câu 14 gây ra.
+   “On the bus, on the train. But in a car, in a taxi.”
+6. **at home và cụm cần thuộc.** Dùng hằng ngày.
+   “I'm at home. I'm at work. I'm at school. We don't use the with these three.”
+7. **Sửa luật của at** ở câu 3 và 26 (xem phần "Câu nên sửa").
+8. **Đổi bài luyện** sang câu mới, thêm một câu chỉ đường và một câu mệnh lệnh.
+   “Number one. My keys are, blank, the table.” “You want your friend to sit. What do you say?”
+
+### Cần chốt
+
+- **Việc giao nghe phải đổi.** Podcast hỏi đúng chỗ "in the left" sửa thành "on the left", nên máy kiểm không cho lesson nói "on the left". Muốn dạy chỉ đường thì đổi việc giao nghe trong `pair.md` sang chi tiết khác của podcast. Podcast đã đăng, giữ nguyên.
+- Spec đang cấm turn left và on the right vì Core Inventory không in. Cần tìm nguồn rồi mở ra; cả under, behind, in front of cũng vậy.
+- Nếu bài quá 7 phút: giữ chỉ đường, mệnh lệnh, in a car, luật của at; rút ngắn phần next to / near / under.
+
+## Làm lại theo chuẩn mới (2026-12-26)
+
+Viết lại toàn bộ `lesson.md` và `A1-05-lesson.txt` theo bản đồ mới trong `spec.md`. Podcast không đổi chữ nào. Audio, mốc chữ và bảng cũ thuộc lời cũ, chưa làm lại.
+
+### Bản đồ → lượt
+
+| Mục | Lượt | Người chỉ nghe các lượt này dùng được không |
+| --- | --- | --- |
+| D1 giới từ + danh từ | 4 | được |
+| D2 Where / It's | 5 | được |
+| D3 hỏi, trả lời ngắn | 6–7 | được |
+| D4 mệnh lệnh, please | 8–9 | được |
+| D5 Don't | 10 | được |
+| C1 động từ đứng đầu, không you | 11–12 | được |
+| U1 in | 13–14 | được |
+| U2 on | 15–16 | được |
+| U3 on xe buýt, tàu, máy bay | 17–18 | được |
+| U4 at | 19–20 | được |
+| U5 next to, near | 21–22 | được |
+| U6 under, in front of, behind | 23–24 | được khi có hình trên bảng |
+| U7 straight ahead, end of the street | 25–26 | được |
+| U8 turn, on the left / right | 27–29 | được khi có hình |
+| U9 biển báo, nhờ | 30–31 | được |
+| S1 at home / school / work | 32–33 | được |
+| N1 in a car, a taxi | 34 | được |
+| L1 on the left | 35 | được |
+| L2 in Helsinki, on the High Street | 36–37 | được |
+
+Phần tự làm: lượt 38–46. Sang podcast: lượt 47–51.
+
+### Nên thêm hoặc đổi
+
+| Mục trong review | Đã làm |
+| --- | --- |
+| 1. Chỉ đường | Lượt 25–29, bản đồ nhỏ |
+| 2. Mệnh lệnh | Lượt 8–12 |
+| 3. Từ chỉ vị trí khác | Lượt 21–24 (under, behind, in front of dùng chung hai lượt) |
+| 4. Hỏi và trả lời nơi chốn | Lượt 5–7 |
+| 5. Ô tô, taxi | Lượt 34, câu 2 phần tự làm |
+| 6. at home, không the | Lượt 32–33, nói «usually» |
+| 7. Sửa luật của at | Lượt 19–20 |
+| 8. Bài luyện câu mới | Bốn câu, cả bốn câu trả lời đều mới, một câu mệnh lệnh, một câu chỉ đường |
+
+Câu nên sửa: không dùng lại câu nào trong bảng đó. Việc giao nghe đổi sang «khách sạn ở đâu khi mẹ Linnea xuống xe» (đáp án trong `pair.md`). Tiêu đề lesson viết lại theo cả bản đồ.
+
+### Ghi lại
+
+- Số từ: khoảng 870; 51 lượt.
+- Nguồn mở lần này: British Council «in, on, at» và «Adverbials of location» (đọc lại), «Finding the library» (A1), «Giving directions – transcript» (Teens), và một lần tìm trên web.
+- Chỗ còn mở: `auto/gaps.md`. Quyết định: `auto/decisions.md`.
+- Để đạt giới hạn một phần tư lượt dùng từ của podcast, câu 4 phần tự làm và câu tổng kết dùng road thay street.
+- Chưa kiểm: nghe giọng đọc, bảng và hình.
+
+## Đọc lại và chỉnh tay (2026-12-26)
+
+Đọc từng lượt như người học nghe một lần, sau khi agent viết xong. Số lượt là số trong `lesson.md`.
+
+| Lượt | Lời bây giờ | Vì sao đổi |
+|---|---|---|
+| 33 | With these, we usually don't use the word the. I'm at home. My sister is at school. | Bỏ câu dài về quy tắc, thay bằng hai ví dụ |
+
+## Bảng phấn và gói đăng (2026-12-26)
+
+- `board.json` viết mới cho lời 51 lượt: 226 op, 46 bảng trước thẻ podcast. `check`, `checks.py visuals` và `pack` đều đạt.
+- Khác cột Bảng: thêm vào bảng khi còn cùng ý; đầu mục đổi theo lời nói thật (`2. How do we make these sentences?`, `4. learn as one piece`), thêm `6. common mistakes`.
+- Lượt 17–18: chỉ vẽ xe buýt (bỏ tàu, máy bay vì ba hình chen nhau), rồi ba dòng `on the bus / a train / a plane`.
+- Lượt 34: vẽ ô tô và taxi, không vẽ xe buýt ghi `on`. Lượt 47: hai cột thay ba khối có hình.
+- Hình còn thiếu: chìa khoá đặt trên mặt bàn (lượt 39 vẽ chìa và bàn riêng). `car_front` nằm bên trái nhà, chưa rõ nghĩa «phía trước».
+- Gói đăng viết lại theo tiêu đề mới; `wide.jpg`, `short.jpg` giữ nguyên. Chưa kiểm: bảng với giọng đọc thật.
+- Xem lại ảnh bảng (2026-12-26): cửa hàng đứng trên con phố (dòng 16); chỉ tô vàng chữ `the` cuối (dòng 33); có hình chìa khoá trên mặt bàn (dòng 39); hình nhà, ô tô, vườn vẽ lại nên rõ trước và sau.

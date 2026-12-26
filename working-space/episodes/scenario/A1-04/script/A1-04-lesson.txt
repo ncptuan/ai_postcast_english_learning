@@ -1,32 +1,57 @@
-Narron: [clear] Is a letter on the table. Are two bags by the door. Each one needs a little word at the start.
-Narron: [warmly] Hi, I'm Narron. In this short lesson, you will say what is in a place.
-Narron: [steady] Here is the big idea. We say there is for one thing, and there are for two or more.
-Narron: [steady] Look. There's a letter for Fleur on the table, by my cup.
-Narron: [steady] There is one letter, so we say there is. When we speak, we often say there's.
-Narron: [steady] Now look at the door. There are two bags just inside the kitchen door.
-Narron: [steady] Two bags, more than one. So we say there are.
-Narron: [steady] We use these words to tell someone that a thing is in a place. There's a bank near the station.
-Narron: [clear] Be careful. We don't say, it's a letter on your desk. We say, there's a letter on your desk.
-Narron: [clear] And don't drop there. We don't say, are two bags. We say, there are two bags.
-Narron: [steady] Now say no. For one thing, we say there isn't. There isn't a bus at ten o'clock.
-Narron: [steady] For more than one, we say there aren't any. There aren't any seats left.
-Narron: [steady] We can also say no before the word. There are no eggs in the fridge.
-Narron: [steady] To ask about one thing, move is to the front. Is there a supermarket near here?
-Narron: [steady] One more thing. Whose is it? Put apostrophe s after a person's name. Lotte, Lotte's.
-Narron: [steady] Look at the bag. The red one is Lotte's. That means the red bag is her bag.
-Narron: [steady] We also have small words before a thing. My seat. Your pen. Her coat.
-Narron: [steady] The word there's means there is. But in Lotte's bag, apostrophe s shows that the bag belongs to Lotte.
-Narron: [warmly] Now it's your turn. Three small questions. Say your answer out loud.
-Narron: [steady] Number one. Blank, two chairs in the room.
+Narron: [clear] You see a letter on the table. You want to tell your sister that it is there. You know the words letter and table. But how do you start?
+Narron: [warmly] I'm Narron, and today we'll learn there is and there are, part by part.
+Narron: [steady] Here is the big idea. We say there is for one, and there are for two or more.
+Narron: [clear] First, what does it look like? There is a restaurant in the station. There are two shops in the village.
+Narron: [steady] One restaurant, so we say there is. Two shops, so we say there are. When we speak, we often say there's.
+Narron: [steady] Now here is a sentence from our podcast. A woman, Saskia, writes a letter to her sister Fleur. She says this. There's a letter for Fleur on the table, by my cup.
+Narron: [steady] Saskia also says this. There are two bags just inside the kitchen door.
+Narron: [clear] How do we say no? For one, say there isn't. There isn't a bus at ten o'clock.
+Narron: [steady] For two or more, we say there aren't any. There aren't any seats left.
+Narron: [steady] We can also use no before the thing. There are no eggs in the fridge. Don't use not and no together.
+Narron: [clear] How do we ask? The word is moves to the front. Is there a supermarket near here?
+Narron: [steady] For two or more, the word are moves to the front. Are there any chairs?
+Narron: [steady] Now the short answers. Is there a bank? Yes, there is. No, there isn't.
+Narron: [steady] Are there any shops? Yes, there are. No, there aren't.
+Narron: [gentle] After yes, say there is in full. Don't say, yes, there's.
+Narron: [clear] Next, whose is it? These small words go before a thing, and tell us whose. I, my. You, your.
+Narron: [steady] He, his. She, her.
+Narron: [steady] It, its. We, our. They, their.
+Narron: [steady] With a name, add apostrophe s. My friend Simon has a phone. Simon's phone is new.
+Narron: [steady] Back to Saskia. She has another sister, Lotte, and one bag is for Lotte's shoes. The red one is Lotte's. It's her bag.
+Narron: [gentle] The word there's means there is. But after a name, apostrophe s can show whose it is.
+Narron: [clear] Now, words like big or new. They tell us what a thing is like. Put them before the thing. There's a big table. That's a beautiful phone.
+Narron: [steady] These words can also go after is or are. Their house is beautiful.
+Narron: [clear] Now, when do we use there is? To tell someone that a person or a thing is in a place. There's a man at the door.
+Narron: [steady] You can help a visitor too. There's a bank near the station.
+Narron: [steady] Now you want to say more about it. Use the word it for one thing. There's a new cafe. It's small.
+Narron: [steady] The word they is for more than one. There are two bags. They are red.
+Narron: [steady] We use my, your, or our to say whose a thing is. That's our house. Is this your pen?
+Narron: [clear] Which words go with it? Say there is with a or one. With things you can count, say there are with two, some, or a lot of.
+Narron: [steady] There are some books on the table. There are a lot of seats.
+Narron: [gentle] In a yes sentence, we usually say some. In a no sentence or a question, we usually say any.
+Narron: [clear] Now be careful. You see a new letter for your friend. Don't say, it's a letter on your desk. Say, there's a letter on your desk.
+Narron: [steady] And keep the word there. In a yes sentence, don't say, are two shops. Say, there are two shops.
+Narron: [clear] Last, three mistakes. One. The word for whose follows the person, not the thing. Tom has a bag. It's his bag.
+Narron: [steady] Anna has a bag. It's her bag.
+Narron: [gentle] Two. The word its, for whose, has no apostrophe. The cat is in its box. With the apostrophe, it's means it is.
+Narron: [steady] Three. Don't say, a table big. Say, a big table.
+Narron: [warmly] Now it's your turn. Say your answer out loud.
+Narron: [clear] Number one. Blank, a lot of students in my class. There is, or there are?
 [pause 3]
-Narron: [steady] There are. There are two chairs in the room. Two chairs, so we use are.
-Narron: [steady] Number two. There is a bank near here. Make it a question.
+Narron: [steady] There are. A lot of means more than one. There are a lot of students in my class.
+Narron: [clear] Number two. There is a lift in this hotel. Make it a question.
 [pause 3]
-Narron: [steady] Is there a bank near here? Is moves to the front.
-Narron: [steady] Number three. Mary has a coat. Whose coat is it? Use apostrophe s.
+Narron: [steady] The word is moves to the front. Is there a lift in this hotel?
+Narron: [clear] Number three. A friend asks, are there any shops near your flat? You can see two. Say yes, and then say how many.
 [pause 3]
-Narron: [steady] Mary's coat. The name comes first, then apostrophe s, then the thing.
-Narron: [steady] So remember. There is for one. There are for two or more. And apostrophe s shows whose it is.
-Narron: [warmly] Now hear it in real life. In our podcast, Saskia is at her kitchen table. There are bags by the door, and she needs the right one for her sister.
+Narron: [steady] Start with the short answer. Yes, there are. There are two shops near my flat.
+Narron: [clear] Number four. Ben is a man. He has a new phone. Is it his phone, or her phone?
+[pause 3]
+Narron: [steady] His, because Ben is a man. It's his phone.
+Narron: [clear] Number five. Put it in order. A, house, small, there's.
+[pause 3]
+Narron: [steady] The word small goes before house. There's a small house.
+Narron: [warmly] So remember. There is for one, there are for two or more. The words my, his, and her tell us whose. Words like big go before the thing. There are two big bags.
+Narron: [steady] Now hear it in real life. In our podcast, Saskia is at her kitchen table. She wants her sister Lotte to get the right bag.
 Narron: [steady] Listen for a happy phone call after a run. Lotte says something about the little hole in her shoe. What does she say?
 Narron: [warmly] The podcast is next. See you there.

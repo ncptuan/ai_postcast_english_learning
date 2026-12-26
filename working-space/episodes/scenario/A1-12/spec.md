@@ -18,7 +18,7 @@ Trục: **so sánh hơn và so sánh nhất của tính từ.** Cùng lần đó
 
 Dạng taller và smaller là dạng áp quy tắc một âm tiết của [1] (thêm -er, thêm -est). Chữ taller in nguyên trong [2]. tallest, smaller, smallest không in trong trang nào đã đọc. Chúng là dạng suy từ quy tắc, độ tin vừa.
 
-Từ chờ lát sau, cùng chủ đề: big. [1] dùng big / bigger / biggest để minh họa quy tắc nhân đôi phụ âm. Tập này chưa khóa big vì ba từ đã đủ, và vì quy tắc nhân đôi chưa phải mục tiêu của tập. cheap và expensive cũng chờ: Core Inventory không in chúng ở mục 149 hay 161 [2], và trang Cambridge để xác nhận bậc chưa mở được.
+Từ chờ lát sau của podcast, cùng chủ đề: big. Lesson video dùng big, nice, happy, old, short làm tính từ để tạo dạng (xem «Bản đồ bài giảng»), không đếm là từ mới của tập. [1] dùng big / bigger / biggest để minh họa quy tắc nhân đôi phụ âm. Podcast chưa khóa big vì ba từ đã đủ, và vì quy tắc nhân đôi chưa phải mục tiêu của tập. cheap và expensive cũng chờ: Core Inventory không in chúng ở mục 149 hay 161 [2], và trang Cambridge để xác nhận bậc chưa mở được.
 
 old đứng trong câu mẫu «Tom is the oldest in the class» [2] và trong [1] (old / older / oldest). old đã là từ quen từ «How old are you?» của A1-01. Tập dùng old như chữ của câu mẫu, không đếm là từ mới.
 
@@ -27,7 +27,56 @@ Không dạy trong ba từ này:
 - Dạng so sánh của tall, small trong nghĩa bóng. Không trang nào đã đọc có.
 - Nghĩa «little» chỉ cỡ. Đội British Council nói little không có dạng so sánh khi chỉ cỡ, dùng smaller / smallest. Câu đó nằm trong bình luận của trang, không nằm trong bài [1]. Tập không đưa little vào.
 
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy. Với người, từ trái nghĩa của taller là shorter; small và smaller lesson chỉ dùng cho vật. Podcast vẫn nói small cho Tom và giữ nguyên.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | So sánh hơn: be, từ thêm -er, than, rồi người hoặc vật kia [1] [4] | `My brother is taller than my dad.` `This bag is bigger than that bag.` | có |
+| D2 | dạng | So sánh nhất: the, từ thêm -est, rồi nhóm [1] [2] | `Anna is the tallest in the class.` `My grandma is the oldest in my family.` | có |
+| D3 | dạng | Phủ định: isn't hoặc aren't trước dạng so sánh hoặc very [2] [5] | `My dad isn't taller than me.` `My flat isn't very big.` | |
+| D4 | dạng | Hỏi Is …? và trả lời ngắn [5] | `Is your brother older than you?` `Yes, he is.` `No, he isn't.` | |
+| D5 | dạng | Hỏi người nào bằng who, who làm chủ ngữ [5] | `Who is taller, Tom or Anna?` `Who is the oldest in your family?` | |
+| C1 | cách tạo | Từ ngắn: thêm -er, -est [1] [4] | `old, older, the oldest` | |
+| C2 | cách tạo | Từ tận cùng -e: chỉ thêm -r, -st [1] [4] | `nice, nicer, the nicest` | |
+| C3 | cách tạo | Nguyên âm rồi phụ âm ở cuối: nhân đôi phụ âm [1] [4] | `big, bigger, the biggest` | |
+| C4 | cách tạo | Phụ âm rồi -y: đổi y thành i [1] [4] | `happy, happier, the happiest` | |
+| C5 | cách tạo | good bất quy tắc [1] [4] | `good, better, the best` | có |
+| U1 | dùng khi | -er than cho hai người, hai vật; the -est cho một trong cả nhóm [1] [4] | `two people or two things` `one in a group` | |
+| U2 | dùng khi | very đứng trước tính từ để làm mạnh hơn [2] [3] | `He is a very good friend.` | có |
+| S1 | dấu hiệu | than đứng sau từ so sánh; nói về mình: than me [1] [4] | `My brother is taller than me.` | |
+| S2 | dấu hiệu | Cụm chỉ nhóm sau -est: in my family, in the class [1] [2] | `in my family` `in the class` | |
+| N1 | không dùng khi | very không so hai thứ; muốn so thì dùng -er than [2] [3] | `My room is very small.` `My room is smaller than your room.` | |
+| N2 | không dùng khi | Từ dài không thêm -er; dạng với more dạy ở A2-08 [4] | `Long words, like beautiful, are different.` | |
+| L1 | lỗi hay gặp | Chồng hai từ: more taller, very taller [4]; phần very taller là quy ước của tập [3] | `Don't say, more taller, or very taller.` | |
+| L2 | lỗi hay gặp | Nói gooder, more good thay cho better [1] [4] | `Don't say, gooder or more good.` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ bậc A1 vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | My brother is taller than my dad. / My brother is taller than me. / I am shorter than my brother. | gia đình | ghép, quy tắc -er và than [1] [4] |
+| 2 | This bag is bigger than that bag. | mua sắm | ghép, mẫu This house is older than my house [4] |
+| 3 | My room is smaller than your room. / My room is very small. | nhà | câu đầu ghép [1]; câu sau in ở [2] |
+| 4 | My grandma is the oldest in my family. / My mum is the shortest in my family. | gia đình | ghép, mẫu Tom is the oldest in the class [2] |
+| 5 | Anna is taller than Tom. / Anna is the tallest in the class. / He is a very good friend. | trường, câu chung | ghép, mẫu ở [2] |
+| 6 | My dad isn't taller than me. / My flat isn't very big. | gia đình, nhà | ghép, phủ định be [5] và not very [2] |
+| 7 | Is your brother older than you? Yes, he is. No, he isn't. | gia đình | ghép, câu hỏi be [5] |
+| 8 | Who is taller, Tom or Anna? / Who is the oldest in your family? | trường, gia đình | ghép, who làm chủ ngữ [5] |
+| 9 | My phone is older than your phone. | đồ dùng | ghép [1] |
+| 10 | This park is nicer than that park. | đi chơi | ghép, nice → nicer [4] |
+| 11 | Today is hotter than yesterday. | thời tiết | ghép, hot → hotter [4] |
+| 12 | My sister is happier at her new school. | học | ghép, happy → happier [4] |
+| 13 | This coffee is better than that coffee. / Her English is better than my English. | ăn uống, học | ghép, good → better [4] |
+| 14 | My house is the oldest in the street. | hàng xóm | ghép [1] |
+| 15 | This cake is nicer than that one. | ăn uống | ghép [4] |
+
 ## Câu tập này dùng
+
+Danh sách dưới đây là giới hạn của podcast. Lesson video dùng thêm câu ở mục «Câu cho lesson».
 
 Câu in nguyên trong nguồn:
 
@@ -50,7 +99,7 @@ Câu ghép theo mẫu của câu trên, với từ đã khóa. Đây là câu c�
 - She is very tall. / It is very small. (mẫu «My room is very small»)
 - He is a very good friend. mẫu của «John is a really good friend» [2]. Trong câu đó Inventory dùng really. Tập này khóa very, không khóa really.
 
-Sau than, các câu của tập dùng tên người. [1] in «older than me» [1], và Inventory A2 in «much older than me» [2]. Đại từ tân ngữ me thuộc tập khác (A1-01 đã loại). Quy tắc chọn me hay I sau than chưa tìm thấy trên trang đã đọc. Tập không dạy quy tắc đó.
+Sau than, các câu của tập dùng tên người. [1] in «older than me» [1], và Inventory A2 in «much older than me» [2]. Đại từ tân ngữ me thuộc tập khác (A1-01 đã loại). Quy tắc chọn me hay I sau than chưa tìm thấy trên trang đã đọc. Tập không dạy quy tắc đó. Lesson video dạy «than me» như một cụm nguyên để nói về mình [1] [4], không giảng quy tắc chọn me hay I.
 
 ## Paradigm của trục
 
@@ -70,7 +119,7 @@ Quy tắc đã khóa:
 - good, bad, far bất quy tắc [1]. Tập chỉ dạy good / better / best. bad và far chờ.
 - Hai mẫu cùng bảng nhưng khác việc. Taller than so hai đối tượng. The tallest so một đối tượng với cả nhóm: Anna is the tallest in the class. Cụm in the class là chữ trong câu mẫu [2]. [1] in «in the world» trong «Everest is the highest mountain in the world», nhưng không trang nào đã đọc nêu quy tắc cho in the class. Tập dùng cụm đó như chữ cố định.
 
-Quy tắc chính tả có trên [1] nhưng tập này không dạy, vì ba từ đã khóa không cần: từ tận cùng -e (nice / nicer / nicest); nhân đôi phụ âm (big / bigger / biggest); phụ âm + -y (happy / happier / happiest) [1].
+Quy tắc chính tả có trên [1] và [4]. Podcast không dùng, vì ba từ đã khóa không cần. Lesson video dạy (mục C2 đến C4): từ tận cùng -e (nice / nicer / nicest); nhân đôi phụ âm (big / bigger / biggest); phụ âm + -y (happy / happier / happiest) [1].
 
 ## very
 
@@ -99,13 +148,13 @@ Chưa tìm thấy mục chức năng nào ở A1 trong Core Inventory đã đọ
 
 ## Có ở bậc này, không thuộc tập này
 
-- Tính từ thông dụng như red, beautiful, happy, và tính từ chỉ định this / that / these / those: A1-04 [2].
+- Tính từ thông dụng như red, beautiful, happy, và tính từ chỉ định this / that / these / those: A1-04 [2]. Lesson A1-12 chỉ dạy dạng so sánh của happy, và dùng this / that trong câu ví dụ.
 - «It was very good» (mục 68, quá khứ của to be): A1-08 [2]. very trong câu đó thuộc tập A1-12 về cách dùng, câu thuộc A1-08.
 - «How much / how many and very common countable and uncountable» (mục 121): A1-06 [2]. very ở đó đứng trong cụm «very common», không phải từ tăng nghĩa của tập này.
 - really trong «John is a really good friend» (mục 161): cùng mục với very, ô chất liệu chỉ ghi very. Tập không khóa really [2].
-- Các mục A2 của Inventory: «Adjectives – comparative, use of than» («This book is more interesting than these ones», «My sister is much older than me») và «Adjectives – superlative, use of definite article» («The fastest mammal in the world is the cheetah», «Maths is the most difficult subject for me») [2]. Do đó **more / most + tính từ** là dạng A2 trong Inventory, tập không dạy, dù [1] có.
+- Các mục A2 của Inventory: «Adjectives – comparative, use of than» («This book is more interesting than these ones», «My sister is much older than me») và «Adjectives – superlative, use of definite article» («The fastest mammal in the world is the cheetah», «Maths is the most difficult subject for me») [2]. Do đó **more / most + tính từ** là dạng A2 trong Inventory, tập không dạy, dù [1] có: so sánh hơn thuộc A2-08, so sánh nhất thuộc A2-09. Lesson video chỉ nói một câu chỉ đường (mục N2).
 - Mục 178 A2 «Adjectives: personality, description, feelings» («very happy», «very strict») [2]. Không lấy.
-- Bảng ngữ pháp của Inventory đặt «Comparatives and superlatives» ở cả A1 và B1 [2]. A1 là mức mục 149 với ba câu mẫu. Phần sâu hơn thuộc B1.
+- Bảng ngữ pháp của Inventory đặt «Comparatives and superlatives» ở cả A1 và B1 [2]. A1 là mức mục 149 với ba câu mẫu. Phần sâu hơn thuộc B1. Trong khóa này, so sánh nhất ở mức sâu hơn mức câu «Tom is the oldest in the class» (the ... in the world, most + tính từ dài) thuộc hàng A2-09 «Nhất trong nhóm». Hàng A1-12 vẫn giữ so sánh nhất ngắn, theo trục trong planning.md.
 - Có trên [1], không thuộc tập: the faster, the more dangerous (so sánh hai chiều); bigger and bigger (tăng dần); hai dạng cùng đúng với tính từ hai âm tiết (handsome, polite, simple…); farther / further; far; bad / worse / worst.
 - So sánh hơn và nhất của **trạng từ** (Inventory có mục riêng ở Phụ lục D [2]). Cột bậc của mục đó chưa kiểm. Tập không dạy.
 - as … as, less, least: [1] không có phần về chúng. Chưa mở trang nào khác. Tập không dạy.
@@ -135,6 +184,10 @@ Chưa tìm thấy mục chức năng nào ở A1 trong Core Inventory đã đọ
 - Không có chỗ nào mà trang British Council tự mâu thuẫn trong lần đọc này. Trang chỉ không nói về very, as … as, less / least.
 
 ## Nguồn
+
+[4] British Council, LearnEnglish. «Comparative adjectives», ngữ pháp A1–A2. Nhãn trang: A1 Elementary và A2 Pre-intermediate. Có quy tắc -er, -r, nhân đôi phụ âm, -y thành -i, more cho từ dài, good / better, than. Đọc 2026-12-26. https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/comparative-adjectives
+
+[5] British Council, LearnEnglish. «Questions and negatives», English Grammar Reference, phần Level: beginner: phủ định với not sau be, câu hỏi, who làm chủ ngữ (Who gave you the chocolates?). Đọc 2026-12-26. https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives
 
 [1] British Council, LearnEnglish. «Comparative and superlative adjectives». Nhãn trang: Level: beginner. Có phần Comparative adjectives, Superlative adjectives, How to form comparative and superlative adjectives. Trang không có phần về very, as … as, less / least. Đọc 2026-12-17. https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives
 

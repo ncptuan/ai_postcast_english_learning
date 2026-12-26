@@ -38,9 +38,60 @@ Các từ cùng chủ đề đã mở, không vào ba từ:
 - Christmas. Trang đã mở không hiện nhãn bậc [17]. Việc còn mở: không gắn A1 hay A2 cho Christmas bằng trí nhớ.
 - Easter. Trang đã mở không hiện nhãn bậc [18]. Việc còn mở: không gắn bậc bằng trí nhớ.
 
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy. A2-02 sau này chỉ nhắc lại going to trong một câu, nên mọi dạng phải dạy đủ ở đây.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | I dùng am; you, we, they dùng are; rồi going to, rồi động từ nguyên mẫu [2] [4] [5] [11] | `We are going to make a pizza` `I am going to study tonight.` `They are going to watch a film.` | có |
+| D2 | dạng | he, she, it, tên người dùng is [4] [5] [11] | `My sister is going to cook.` `He is going to buy it next year.` `It's going to close early.` | |
+| D3 | dạng | Rút gọn: I'm, you're, he's, she's, it's, we're, they're [4] [5] [11] | `I am becomes I'm.` `He is becomes he's.` `They are becomes they're.` | |
+| D4 | dạng | Phủ định: not sau am, is, are; isn't, aren't [5] [11] | `I'm not going to watch TV.` `He isn't going to work tomorrow.` `We aren't going to drive.` | |
+| D5 | dạng | Câu hỏi yes/no: am, is hoặc are đứng trước chủ ngữ [2] [3] [11] | `Are you going to study this weekend?` `Is she going to cook?` | có |
+| D6 | dạng | Trả lời ngắn lặp lại am, is, are [11] | `Yes, I am.` `No, I'm not.` `No, she isn't.` | |
+| D7 | dạng | Câu hỏi What đứng trước am, is, are [9] [11] | `What are you going to do tonight?` `What is she going to do?` | |
+| C1 | cách tạo | Động từ sau going to giữ nguyên mẫu, không thêm -s hay -ing [4] [5] [11] | `going to make` `going to see` `going to study` | |
+| C2 | cách tạo | go và be cũng đứng được sau going to [4] [9] | `I'm going to go home.` `He's going to be a teacher.` | |
+| U1 | dùng khi | Kế hoạch đã quyết trước lúc nói [4] [9] | `You decided it before you speak.` | có |
+| S1 | dấu hiệu | Từ chỉ thời gian sau này, thường ở cuối câu, cũng đứng đầu được [2] [9] [11] [12] | `tonight` `tomorrow` `this weekend` `next week` | |
+| N1 | không dùng khi | Sau to là nơi chốn thì going là động từ go; câu đó đúng nhưng không phải dạng này. Muốn nói làm gì ở đó thì thêm động từ [5] [9] | `I'm going to London.` `We're going to visit London.` | |
+| M1 | lỗi hay gặp | Bỏ mất am, is, are [5] [11] | `Don't say, I going to study.` `Say, I'm going to study.` | |
+| M2 | lỗi hay gặp | Thêm -s vào động từ sau going to [4] [5] | `Don't say, she's going to cooks.` `Say, she's going to cook.` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ bậc A1 vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | We are going to make a pizza this evening. | ăn uống, câu chung với podcast | in ở [2] |
+| 2 | They're going to visit London tomorrow. | du lịch, câu chung | in ở [2] |
+| 3 | Are you going to study this weekend? | học, câu chung | in ở [2] [3] |
+| 4 | I'm going to cook dinner. | nhà | ghép, mẫu I'm going to write my homework tonight [11] |
+| 5 | I am going to study tonight. | học | ghép, mẫu [11] |
+| 6 | They are going to watch a film. | bạn bè | ghép, mẫu They're going to watch a film this weekend [11] |
+| 7 | My sister is going to cook. / She is going to make soup. | nhà | ghép, mẫu be + going to + base form [5] |
+| 8 | My brother is going to buy a car. / He is going to buy it next year. | mua sắm | ghép, mẫu He's going to buy a car next year [2] |
+| 9 | It's going to close early. | mua sắm | ghép, khung [5] [11] |
+| 10 | I'm not going to watch TV. / I'm going to read. | nhà | ghép, mẫu I'm not going to read that book [11] |
+| 11 | He isn't going to work tomorrow. | công việc | ghép, mẫu He isn't going to ride a bike [11] |
+| 12 | We aren't going to drive. / We're going to walk. | đi lại | ghép, mẫu They aren't going to visit us [11] |
+| 13 | Is she going to cook? Yes, she is. No, she isn't. | nhà | ghép, mẫu Is she going to have pizza for dinner? No, she isn't [11] |
+| 14 | Yes, I am. / No, I'm not. / Yes, they are. | chung | Yes, I am in ở [11]; hai câu kia ghép theo cùng mẫu |
+| 15 | What are you going to do tonight? I'm going to watch a film. | bạn bè | ghép, mẫu What are you going to do next year? [9], What are we going to do tonight? [11] |
+| 16 | What is she going to do? She's going to call her mother. | gia đình | ghép, mẫu What + be + going to [9] [11] |
+| 17 | I'm going to go home. | công việc, nhà | ghép, mẫu I'm going to go on holiday this year [9] |
+| 18 | He's going to be a teacher. | công việc | ghép, mẫu I'm going to be a teacher [11] |
+| 19 | I'm going to swim after work. | sức khoẻ | ghép, khung [5] [11] |
+| 20 | I'm going to call the doctor tomorrow. | sức khoẻ | ghép, khung [5] [11] |
+| 21 | This weekend we're going to see some friends. | bạn bè | in ở [12] |
+| 22 | I'm going to London. | du lịch, ranh giới | ghép, mẫu He is going to Paris [9] |
+| 23 | My parents are going to buy a new table. / I'm not going to work tomorrow. / Tom is going to swim. / What are you going to do next week? / This weekend I'm going to clean my room. | phần tự làm | ghép, khung [5] [9] [11] |
+
 ## Câu tập này dùng
 
-Chỉ những câu dưới đây. Câu nào mang từ ngoài ba từ thì từ đó không thành từ mới.
+Chỉ những câu dưới đây. Câu nào mang từ ngoài ba từ thì từ đó không thành từ mới. Danh sách này là giới hạn của podcast. Lesson video dùng câu ở mục «Câu cho lesson».
 
 Ba exponent của mục 74, Going to, khối A1. Phụ lục E, file 2011. Đầu phụ lục nói chữ nghiêng là ít core. Lần này lớp chữ của PDF không ghi tên font, nên không đọc lại được BritishCouncilSans-Light hay Itali. Việc ba dòng này có phải chữ nghiêng hay không còn mở [2]:
 
@@ -70,7 +121,7 @@ Không có trên các trang đã mở, nên không điền:
 - I'm going to study this weekend. I'm not going to study this weekend.
 - We're going to take a vacation. I'm going to be on vacation.
 - We're going to France for our summer holiday. Suy từ câu 'd [15], hoặc từ câu Croatia [6].
-- Yes, I am. No, I'm not. làm câu trả lời của «Are you going to study this weekend?» LearnEnglish Kids in «Yes, I am» sau «Are you going to buy a new T-shirt?», và «No, she isn't» sau «Is she going to have pizza for dinner?» [11]. Đó là một nguồn, trang Kids, không phải trang LearnEnglish. Cambridge và trang intermediate đã mở không in hai câu trả lời đó cho câu study.
+- Yes, I am. No, I'm not. làm câu trả lời của «Are you going to study this weekend?» LearnEnglish Kids in «Yes, I am» sau «Are you going to buy a new T-shirt?», và «No, she isn't» sau «Is she going to have pizza for dinner?» [11]. Đó là một nguồn, trang Kids, không phải trang LearnEnglish. Cambridge và trang intermediate đã mở không in hai câu trả lời đó cho câu study. Từ 2026-12-26, lesson dạy trả lời ngắn theo nguồn đó (mục D6); podcast giữ nguyên.
 
 ## Bảng be going to
 
@@ -90,9 +141,9 @@ Mệnh lệnh: chỉ Cambridge, một nguồn. Trang in lời bố mẹ với co
 | Khẳng định | am/is/are + going to + nguyên mẫu | We are going to make a pizza this evening. They're going to visit London tomorrow [2]. This/Next weekend we're going to see some friends [12]. Cambridge còn in I'm going to take a few exams at the end of the year, She's going to be a professional dancer when she grows up, I'm going to look for a new place to live next month [4] | cao cho khung am/is/are rồi going to rồi nguyên mẫu, vì trang Going to của Cambridge in present form of be + base form [5] và Kids in am, is or are với infinitive [11]. Phần bình luận của LearnEnglish in am/is/are going to = present [9]. Phần đánh số của trang đó không in dòng am/is/are. Câu pizza và câu London một nhà in. Câu dancer, exams và place to live không phải câu của tập |
 | Phủ định | not đứng sau am, is hoặc are | Cambridge in «You're not going to do all this in an hour» [5]. LearnEnglish Kids in I'm not going to read that book, He's not going to ride a bike, He isn't going to ride a bike, They're not going to visit us, They aren't going to visit us [11] | cao cho chỗ của not: sau be, trước going to. Câu you're not một nhà in trên trang ngữ pháp Cambridge. Lưới I'm not, he's not, he isn't, they're not, they aren't là trang Kids, còn mở với Cambridge |
 | Câu hỏi yes/no | đảo am, is hoặc are lên trước chủ ngữ | Are you going to study this weekend? [2] [3]. LearnEnglish Kids in Are you going to buy a new T-shirt? và Is she going to have pizza for dinner? [11]. Cambridge in Are you going to try… trong lời giải của câu gonna [4] | cao cho Are you going to + nguyên mẫu. Câu study một nhà in. Is she going to một nguồn, trang Kids |
-| Câu hỏi What | What + be + chủ ngữ + going to + nguyên mẫu | LearnEnglish intermediate in «What are you going to do next year?» [9]. LearnEnglish Kids in «What are we going to do tonight?» [11] | còn mở. Hai câu không cùng một trang, và không cùng một ngôi. Tập không ghép thành một câu mới. Hai câu này không vào danh sách câu của tập |
+| Câu hỏi What | What + be + chủ ngữ + going to + nguyên mẫu | LearnEnglish intermediate in «What are you going to do next year?» [9]. LearnEnglish Kids in «What are we going to do tonight?» [11] | Hai câu in ở hai trang, hai ngôi. Podcast không dùng. Lesson dạy câu hỏi What (mục D7) |
 
-Câu trả lời ngắn: chỉ LearnEnglish Kids, «Yes, I am» và «No, she isn't» [11]. Còn mở với nhà in thứ hai. Tập không khóa Yes, I am hay No, she isn't cho câu study.
+Câu trả lời ngắn: chỉ LearnEnglish Kids, «Yes, I am» và «No, she isn't» [11]. Còn mở với nhà in thứ hai. Podcast không khóa Yes, I am hay No, she isn't. Lesson khóa cả hai (mục D6), theo quyết định 2026-12-26.
 
 Các ô chưa in, không điền: Am I going to, Are they going to, Is it going to, We aren't going to, She isn't going to trong một câu Cambridge. Trang Not của Cambridge không mở lại trong lần này.
 
@@ -139,11 +190,11 @@ Cùng Companion, mục nói dài để mô tả, ô A1: người học mô tả 
 | like / hate / love + -ing | Tập A1-11. Inventory A1 có I love swimming [2] | |
 | very, so sánh | Tập A1-12 | |
 | will, và will cạnh going to | Inventory A2, mục 76: I’m going to see John on Saturday ( . . . already decided). I’ll tell him about the party ( . . . you are deciding as you speak). A: I am going to lose my match. B: No you won’t. I’ll help you. [2]. Poster A2 có Future Time (will and going to) [3]. LearnEnglish intermediate tách will khỏi be going to [9]. Tập A2-02 | Câu John, câu party, và câu match không vào tập này. Câu match trên Inventory còn I’ll help you |
-| Going to ở khối A2 của Inventory | He's going to buy a car next year. She's going to have an operation in October [2]. Poster A2 in She's going to have an operation [3] | Không phải ba exponent A1 |
+| Going to ở khối A2 của Inventory | He's going to buy a car next year. She's going to have an operation in October [2]. Poster A2 in She's going to have an operation [3] | Hai câu in ở khối A2 không vào podcast. Dạng he, she là của hàng A1-10 này (mục D2), lesson dạy bằng câu ở «Câu cho lesson» |
 | I am going to have a party for a few friends | Inventory A2, mục determiners [2] | a few không thuộc tập này. party thuộc tập A1-08 |
 | Dự đoán bằng going to trong Inventory | Look at those clouds. It's going to rain. Khối B1, mục 76 [2] | Cambridge và LearnEnglish có mô tả việc dùng này [4] [9]. Câu A1 của phụ lục không phải câu dự đoán |
 | Hiện tại đơn cho lịch | The train arrives at 6.30 in the morning. The holidays start next week. It's my birthday tomorrow [9] | Trang intermediate. Không phải be going to |
-| would like, plan, want, mean, hope, expect | What are you going to do next year? I'd like to go to university. We plan to go to France for our holidays. George wants to buy a new car [9] | Điểm 7 in danh sách động từ đó. Trang không in câu hope to. Tập không dạy các động từ đó |
+| would like, plan, want, mean, hope, expect | What are you going to do next year? I'd like to go to university. We plan to go to France for our holidays. George wants to buy a new car [9] | Điểm 7 in danh sách động từ đó. Trang không in câu hope to. Đây không phải be going to; tập không dạy các động từ đó |
 | Giới từ thời gian | Tập A2-14. on my birthday thuộc trang LearnEnglish đã có ở tập A1-08 | this weekend trong exponent không thành bài in/on/at |
 
 ## Chỗ dạy sai nếu trộn dạng
@@ -174,7 +225,7 @@ on vacation đi với were trong câu California [13]. on holiday đi với were
 
 We thought we'd go to France for our summer holiday là câu của từ summer [15]. Câu Croatia là go rồi to rồi Croatia [6]. Tập không sửa câu France thành We are going to France for our summer holiday.
 
-Are you going to study this weekend? là câu hỏi của exponent [2] [3]. This/Next weekend we're going to see some friends là câu khẳng định, một nguồn [12]. Tập không đổi câu thứ hai thành câu hỏi, và không đổi câu thứ nhất thành câu khẳng định I'm going to study.
+Are you going to study this weekend? là câu hỏi của exponent [2] [3]. This/Next weekend we're going to see some friends là câu khẳng định, một nguồn [12]. Tập không đổi câu thứ hai thành câu hỏi, và không đổi câu thứ nhất thành câu khẳng định I'm going to study. Giới hạn này là của podcast; lesson theo bản đồ.
 
 ## Nguồn
 

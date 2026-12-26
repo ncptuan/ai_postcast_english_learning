@@ -32,9 +32,59 @@ Không dạy trong ba từ này:
 
 Spanish, French, Italian, chess, phone và help đứng trong câu đã khóa. Chúng không phải từ mới. French ở đây là tên tiếng. Trang speak in «He speaks fluent French» cho nghĩa ngôn ngữ [11]. Trang đó không in tính từ French. Tính từ French thuộc tập A1-01.
 
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | can rồi động từ nguyên mẫu; phủ định can't, viết đủ là cannot một chữ [4] [6] [8] | `I can cook.` `I can't swim.` `Cannot is one word.` | có |
+| D2 | dạng | could và couldn't cho quá khứ; couldn't là could not [4] [8] | `I could run.` `I couldn't read.` `could not` | |
+| D3 | dạng | Hỏi về khả năng và đáp ngắn: can đứng trước chủ ngữ [14] [16] [17] | `Can you drive?` `Yes, I can.` `No, I can't.` | |
+| D4 | dạng | Hỏi và đáp ngắn về quá khứ: could đứng trước chủ ngữ [15] | `Could you drive last year?` `Yes, I could.` `No, I couldn't.` | |
+| C1 | cách tạo | Sau can, could là động từ nguyên mẫu: không -s, không to [8] [14] | `Drive, not drives.` `Drive, not to drive.` | |
+| C2 | cách tạo | can, could không đổi theo chủ ngữ [8] | `I can, she can, they can.` | |
+| U1 | dùng khi | can: việc biết làm, bây giờ [2] [4] [5] | `I can ride a bike.` `He can swim like a fish.` | |
+| U2 | dùng khi | could: việc làm được ngày trước [4] [5] | `My mum could speak several languages.` | có |
+| U3 | dùng khi | Xin, mượn: Can I, Could I (lịch sự hơn); đáp yes, you can hoặc no, you can't [2] [4] [7] | `Could I use your phone?` `Yes, you can.` | có |
+| U4 | dùng khi | Đề nghị giúp [2] | `Can I help?` | |
+| U5 | dùng khi | Được phép và không được phép [2] [4] [6] | `You can sit here.` `You can't wear jeans at work.` | |
+| S1 | dấu hiệu | could hay đi với cụm chỉ thời gian đã qua, đứng đầu hoặc cuối câu [7] [14] [15] | `When I was five` `when I was four` `last year` | |
+| N1 | không dùng khi | Không dùng do, don't, didn't với can, could, cả khi phủ định lẫn khi hỏi [6] [7] [8] | `Don't say, I don't can.` `Don't say, I didn't could.` | |
+| N2 | không dùng khi | can cho bây giờ, could cho đã qua: không đổi chỗ khi nói về khả năng [5] [6] | `I can't see you.` `I couldn't see you.` | |
+| L1 | lỗi hay gặp | Thêm -s hoặc to sau can [8] [14] [16] | `Don't say, she can drives.` `Don't say, she can to drive.` | |
+| L2 | lỗi hay gặp | Đáp lời xin bằng yes, you could [7] | `Don't say, yes, you could.` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ bậc A1 vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | I can cook. / I can ride a bike. | nhà, đi lại | ghép, mẫu I can swim [14] [16] |
+| 2 | I can't swim. | sức khoẻ, hồ bơi | in ở [2] |
+| 3 | I could run. / I couldn't read. When I was five, I couldn't read. | tuổi nhỏ | ghép, mẫu I could swim when I was four [14]; couldn't [4] |
+| 4 | I could run when I was four. | tuổi nhỏ | ghép, mẫu I could swim when I was four [14] |
+| 5 | Can you drive? Yes, I can. No, I can't. | đi lại | in ở [17] |
+| 6 | Could you drive last year? Yes, I could. No, I couldn't. | đi lại | ghép, mẫu Could you play chess last year? Yes, I could [15]; No, I couldn't ghép từ No, he couldn't [15] |
+| 7 | He can swim like a fish. / They can't dance very well, but they can sing. | bạn bè | in ở [4]; câu sing ghép, mẫu I can sing one song in Polish [6] |
+| 8 | She can read English. / He can drive. / My sister can drive a bus. | đi lại, công việc | ghép, mẫu She can write Chinese [16]; Can you drive? [17] |
+| 9 | My mum could speak several languages. | gia đình | câu chung với podcast, mẫu She could speak several languages [4] |
+| 10 | Can I use your phone? / Could I use your phone? Yes, you can. Sorry, you can't. | công việc, bạn bè | in ở [2]; câu đáp theo [7] |
+| 11 | Can I help? | mua sắm, bạn bè | in ở [2] |
+| 12 | You can sit here. | đi lại, bạn bè | ghép, mẫu You can go home now [4] |
+| 13 | You can't wear jeans at work. | công việc | in ở [2] |
+| 14 | I can't see you. / I couldn't see you. | gọi điện | ghép, mẫu I can see you [4]; in ở [5] |
+| 15 | Can you cook? | nhà | ghép, mẫu Can you drive? [17] |
+| 16 | I couldn't ride a horse last year. | đi chơi | ghép, mẫu couldn't [4] và last year [15] |
+| 17 | You can't use your phone in class. | trường | ghép, mẫu You can't park there [6] |
+| 18 | I can sing, but I can't dance. | bạn bè | ghép, mẫu I can sing one song in Polish [6] |
+
+Không biết chắc và không nói trong lesson: can và can't nghe khác nhau thế nào (xem `auto/gaps.md`).
+
 ## Câu tập này dùng
 
-Chỉ những câu dưới đây, và bảng dạng ở mục sau. Câu nào mang từ ngoài ba từ thì từ đó không thành từ mới.
+Danh sách này là giới hạn của podcast; lesson video dùng thêm câu ở mục «Câu cho lesson». Với podcast, chỉ những câu dưới đây, và bảng dạng ở mục sau. Câu nào mang từ ngoài ba từ thì từ đó không thành từ mới.
 
 Khả năng ở hiện tại, kỹ năng. Câu Inventory:
 
@@ -123,9 +173,9 @@ Quy tắc:
 - can không có dạng -ed. Trang Modality: forms nói modal không có past form và không có -ed form, với câu chặn «Not: They musted sell their house.» và «Not: I'd love to can see the Taj Mahal one day.» [8]. Trang Can vẫn gọi could là quá khứ của can [6]. Trang Could và hai trang British Council dùng could cho khả năng ở quá khứ [4] [5] [7]. Dạy could cho việc đó. Không dạy caned, và không dạy to can.
 - Modal đứng một mình chỉ khi động từ đã rõ. Cambridge in «She could.» sau «She could take the bus.» [8]. Câu đó không phải câu trả lời ngắn của khả năng. Một nhà in, còn mở với nhà in thứ hai.
 
-Việc còn mở: No, I can't. Trang Kids can in «Yes, I can.» và «No, she can't.», không in «No, I can't.» [14]. Trang Kids could in «Yes, I could.» và «No, he couldn't.» [15]. Trang can and could, trang Ability, và các trang Cambridge đã mở không in các câu trả lời ngắn đó. Tập không khóa Yes, I can, No, she can't, Yes, I could, hay No, he couldn't. Không suy ra No, I can't từ No, she can't, và không suy ra các câu đó từ «She could.»
+Câu trả lời ngắn. Kids in «Yes, I can.» và «No, she can't.» [14]; bảng đáp án cùng chủ đề in «Can you swim?», «Yes, I can.» và «No, I can't.» [16]. Bài Starting Out, tập 14, cũng in «No, I can't.» [17]. Ba trang cùng một nhà in. Kids could in «Yes, I could.» và «No, he couldn't.» [15]. «No, I couldn't» chưa thấy in; lesson ghép từ «No, he couldn't» và file ghi là còn mở.
 
-Câu hỏi khả năng với swim, speak, play cũng chưa khóa. Kids in «Can you swim?» [14]. Cambridge in «Can you sleep on your back?» [6]. sleep thuộc tập A1-03. Tập không lấy hai câu hỏi đó. Không điền Can she play chess? hay Can he speak Spanish?
+Câu hỏi khả năng: «Can you swim?» [14] [16], «Can you drive?» [17], «Could you play chess last year?» [15]. Lesson hỏi bằng drive để không lặp từ của podcast. Podcast đã đăng không dựa vào các câu hỏi này; lesson dạy chúng theo bản đồ.
 
 ## Xin phép
 
@@ -182,7 +232,7 @@ Nếu một câu đã khóa được nghe, điều kiện lấy từ thang toàn
 | may khi xin phép | Trang can and could đã mở không in «May I ask a question, please?» [4] | Câu bị loại. Tập không dạy may |
 | Câu hỏi đuôi | Abby can speak Japanese, can't she? [6]. You can't live like that, can you? [8] | Không có trong mục 104 hay 105 |
 | Một việc đã làm được trong quá khứ | I was able to/managed to buy a wonderful bag to match my shoes. Not: I could buy a wonderful bag to match my shoes [7] | Chỉ Cambridge in sự phân biệt này. Hai trang beginner của British Council không in was able to. Tập không mở be able to, và không dạy câu could đó |
-| Can you swim? và các câu Kids còn lại | I can swim. He can't ride a bike. We can't speak Japanese. They can't play the guitar. Can she play the piano? No, she can't. I could swim when I was four [14] [15] | Một nguồn. Nghĩa chơi nhạc trên trang British là A2, ví dụ «play the clarinet» và «Jean plays the guitar» [12]. «play the piano» nằm ở khối American Dictionary trên cùng URL, không lấy. Tập không lấy |
+| Các câu Kids về nhạc cụ | They can't play the guitar. Can she play the piano? No, she can't. [14] | Nghĩa chơi nhạc là A2, ví dụ «play the clarinet» và «Jean plays the guitar» [12]. «play the piano» nằm ở khối American Dictionary trên cùng URL, không lấy |
 
 ## Chỗ dạy sai nếu trộn dạng
 
@@ -231,3 +281,9 @@ Dòng «Can/could I have a retunr?» không phải một câu để sửa lỗi 
 [14] British Council LearnEnglish Kids. «Modals – 'can' and 'can't'». Trang không ghi ngày xuất bản. Đọc 2026-12-09. https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/modals-can-cant
 
 [15] British Council LearnEnglish Kids. «Modals – 'could' and 'couldn't'». Trang không ghi ngày xuất bản. Đọc 2026-12-09. https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/modals-could-couldnt
+
+[16] British Council LearnEnglish Kids. «Grammar test – Modals – can and can't: Answer Sheet». Đọc 2026-12-26. https://learnenglishkids.britishcouncil.org/sites/kids/files/attachment/grammar_practice_modals_can_and_cant_answers.pdf
+
+[17] British Council LearnEnglish. «Starting Out, Episode 14 – Can you speak French?», support pack. 2017. Đọc 2026-12-26. https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Starting-Out-episode-14-support-pack.pdf
+
+Trang [4] đọc lại ngày 2026-12-26.

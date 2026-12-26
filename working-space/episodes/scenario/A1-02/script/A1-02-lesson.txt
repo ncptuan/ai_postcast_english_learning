@@ -1,34 +1,61 @@
-Narron: [clear] I play. She plays. It is one small letter, and it is easy to forget.
-Narron: [warmly] Hi, I'm Narron. In this short lesson, you will learn to say what people do.
-Narron: [steady] Here is the big idea. We use the present simple for things that happen again and again, and for things that are true now. Think of your week. The same things come back.
-Narron: [steady] Let's start with your week. Look at this sentence. I play football every weekend.
-Narron: [steady] One weekend, I play. The next weekend, I play again. Football comes back every week.
-Narron: [steady] Now say how often. Listen. I always go swimming on Tuesdays.
-Narron: [steady] Always means every time. The word always comes before go. We can also say usually, often, sometimes, or never, in the same place.
-Narron: [clear] Be careful here. We don't usually start with always. So don't say, always I go swimming. Say, I always go swimming.
-Narron: [steady] Now talk about another person. She never plays football.
-Narron: [steady] One person, and it is not me and not you. So play gets an s. With he, she, and it, most verbs get an s.
-Narron: [steady] Look at this longer sentence. She lives in Switzerland and she goes skiing a lot.
-Narron: [steady] Live becomes lives. Go gets an e and an s: goes. The word and puts two ideas together.
-Narron: [steady] You can also say why, with because. I go to bed early because my job starts at seven.
-Narron: [clear] My job is one thing, like it. So we don't say, my job start. We say, my job starts.
-Narron: [steady] Next, how to say no. I like tennis but I don't like football.
-Narron: [steady] The word but turns the other way. Don't means do not. With I, you, we, and they, we say don't.
-Narron: [steady] With he, she, or it, we say doesn't. She doesn't have a lot of free time.
-Narron: [clear] Look, the s is already in doesn't. So we don't say, she doesn't has. We say, she doesn't have.
-Narron: [steady] Many questions use do or does too. Where do you live? Does she play football on Saturdays? No, she doesn't.
-Narron: [steady] Does already has the s, so we say play, not plays.
-Narron: [warmly] Now it's your turn. I'll say a sentence with one word missing. You say the word.
-Narron: [steady] Number one. She never, blank, football. Play, or plays?
+Narron: [clear] A new friend asks, what do you do every day? You know the words. Work, bus, cook. But can you make the sentences?
+Narron: [warmly] I'm Narron, and today we'll learn the present simple, part by part.
+Narron: [steady] Here is the big idea. The present simple is for things that happen again and again. It's also for things that are true for a long time.
+Narron: [clear] First, how do we make it? We go to the beach on Sundays. They live near here.
+Narron: [steady] With I, you, we, and they, the verb does not change. I work. You work. We work. They work.
+Narron: [steady] Now talk about a woman you know. She works in London. Listen to the end. Works.
+Narron: [steady] With he, she, and it, in a yes sentence, most verbs get an S. Think of a friend. She never plays football.
+Narron: [steady] To say no, use don't or doesn't, and then the verb. We don't eat meat.
+Narron: [steady] With I, you, we, and they, say don't. With he, she, and it, say doesn't. She doesn't drive to work.
+Narron: [clear] To ask, start with do or does. Then the person, then the verb. Do you work here? Does he work here?
+Narron: [steady] Say do with I, you, we, and they. Say does with he, she, and it.
+Narron: [steady] The short answer uses do or does again. Do you work here? Yes, I do. No, I don't.
+Narron: [steady] Does he work here? Yes, he does. No, he doesn't.
+Narron: [clear] Now look at them together. I work. I don't work. Do you work? Yes, I do.
+Narron: [steady] She works. She doesn't work. Does she work? Yes, she does.
+Narron: [steady] Do you want to ask where, or how often? Put those words first, before do or does. Where do you live?
+Narron: [steady] How often asks about the number of times. How often do you cook? Every day.
+Narron: [clear] Now, how do we spell the S words? Some verbs get E S. Go, goes. Watch, watches. My dad watches the news.
+Narron: [steady] Look at study. The Y changes to I, and we add E S. Study, studies. But in play, Y stays. Plays.
+Narron: [steady] Two verbs are special. I have, she has. I do, he does.
+Narron: [steady] Now, how do we join two ideas? The word and adds one more. My sister and I share the work. I cook and she cleans.
+Narron: [steady] The word but shows a different idea. I like tennis but I don't like football.
+Narron: [steady] The word because tells why. I go to bed early because my job starts early.
+Narron: [clear] Next, when do we use it? One, for habits. A habit is a thing you do again and again. I get the bus every day.
+Narron: [steady] This weekend, next weekend, every weekend, the same game. I play football every weekend.
+Narron: [steady] Two, for things that are true for a long time. I live in London. My mum works in a hospital.
+Narron: [clear] Now, which words go with it? Five small words tell how often.
+Narron: [steady] Always means every time. Usually means most times.
+Narron: [steady] Often means many times. Sometimes means on some days only. Never means not one time.
+Narron: [steady] Where do these words go? Before the verb. I always eat breakfast. I usually walk to school.
+Narron: [steady] It's the same with often and sometimes. We often go shopping at the weekend. I sometimes cook.
+Narron: [steady] But with am, is, and are, the word comes after. Think of one more friend. She is always late.
+Narron: [steady] We don't usually start a sentence with always. Don't say, always I eat breakfast. Say, I always eat breakfast.
+Narron: [steady] Longer time words go at the end. I work on Mondays. I read every day. We rest at the weekend.
+Narron: [clear] Next, when do we not use it? Not for a thing that is happening right now. Then use am, is, or are, and a verb with I N G. Right now, I'm cooking. That's another lesson.
+Narron: [steady] And with am, is, or are, don't use do. Say, Are you tired? Don't say, Do you tired?
+Narron: [steady] To ask which person, start with who, and don't add do. Who lives in London?
+Narron: [clear] Last, three mistakes. One. Don't say, he have. Say, he has. He has a flat.
+Narron: [steady] Two. After does or doesn't, the verb has no S. Don't say, she doesn't has. Say, She doesn't have a car.
+Narron: [steady] It's the same in a question. Don't say, does she plays? Say, does she play?
+Narron: [steady] Three. A question needs do or does. Don't say, Where you live? Say, Where do you live?
+Narron: [warmly] Now it's your turn. Say your answer out loud.
+Narron: [steady] Number one. He, blank, TV every night. Watch, or watches?
 [pause 3]
-Narron: [steady] Plays. She never plays football. With she, play gets an s.
-Narron: [steady] Number two. I like tennis but I, blank, like football. Don't, or doesn't?
+Narron: [steady] Watches. With he, watch gets E S. He watches TV every night.
+Narron: [steady] Number two. Blank, your brother like coffee? Do, or does?
 [pause 3]
-Narron: [steady] Don't. I like tennis but I don't like football. With I, we say don't.
-Narron: [steady] Number three. Blank, she play football on Saturdays? Do, or does?
+Narron: [steady] Does. Your brother means he. Does your brother like coffee?
+Narron: [steady] Number three. Put it in order. My boss, late, is, always.
 [pause 3]
-Narron: [steady] Does. Does she play football on Saturdays? With she, we ask with does.
-Narron: [steady] So, use the present simple for your week. With he, she, or it, most verbs get an s. To say no, use don't or doesn't. Many questions use do or does.
-Narron: [warmly] Now hear these words in real life. In our podcast, Mateo tells me about his week. One time, he says a sentence about his sister, and one word is wrong.
-Narron: [steady] Which word is wrong? And what is the right word?
+Narron: [steady] Always comes after is. My boss is always late.
+Narron: [steady] Number four. Your friend calls. Your book is open in front of you. What do you say? I study, or I'm studying?
+[pause 3]
+Narron: [steady] It's happening as you talk. I'm studying right now.
+Narron: [steady] Number five. Now you. Say one thing you do every morning. Start with I.
+[pause 3]
+Narron: [gentle] Here is mine. I drink coffee every morning.
+Narron: [steady] So remember. I work, she works. Don't and doesn't say no. Do and does ask. Always and never go before the verb. She never plays football.
+Narron: [warmly] In our podcast, a man called Mateo tells us about his normal week. He talks about his sister, Ana.
+Narron: [steady] Mateo says one sentence about her, and one word is wrong. Which word is it, and what is the right one?
 Narron: [warmly] The podcast is next. See you there.

@@ -17,7 +17,11 @@ const bag = (x, y, w, h) => [P([x, y + h * .3], [x + w, y + h * .3], [x + w * .9
 const beats = (x, base, heights, step) => [P([x - 4, base], [x + step * (heights.length - 1) + 4, base]),
   ...heights.map((h, i) => P([x + step * i, base], [x + step * i, base - h]))];
 const hand = (turn, len) => P([50, 50], [50 + Math.sin(turn * Math.PI * 2) * len, 50 - Math.cos(turn * Math.PI * 2) * len]);
-const hands = (h, m) => [hand((h % 12 + m / 60) / 12, 20), hand(m / 60, 31)];
+// the hour hand is short and thick, the minute hand long and thin
+const hands = (h, m) => {
+  const turn = (h % 12 + m / 60) / 12, [dx, dy] = [Math.cos(turn * Math.PI * 2), Math.sin(turn * Math.PI * 2)];
+  return [...[-1.1, 1.1].map(d => hand(turn, 21).map(([x, y]) => [x + d * dx, y + d * dy])), hand(m / 60, 35)];
+};
 const clockFace = [C(50, 50, 42), P([50, 8], [50, 14]), P([92, 50], [86, 50]), P([50, 92], [50, 86]), P([8, 50], [14, 50])];
 const room = (x, y, w, h) => [rect(x, y, w, h), rect(x + w * .22, y + h * .18, w * .56, h * .52),
   P([x, y], [x + w * .22, y + h * .18]), P([x + w, y], [x + w * .78, y + h * .18]),
@@ -42,7 +46,8 @@ export const FIGURES = {
   city: [P([3, 92], [3, 30], [20, 30], [20, 92]), P([20, 45], [34, 45], [34, 18], [42, 8], [50, 18], [50, 92]),
     P([50, 38], [70, 38], [70, 92]), P([70, 55], [97, 55], [97, 92]), P([3, 92], [97, 92])],
   street: [P([2, 82], [98, 82]), P([10, 92], [22, 92]), P([44, 92], [56, 92]), P([78, 92], [90, 92])],
-  shop: [rect(32, 46, 36, 36), P([28, 46], [50, 30], [72, 46]), rect(51, 61, 11, 21), rect(37, 54, 10, 10)],
+  shop: [rect(39, 30, 22, 6), P([28, 47], [32, 36], [68, 36], [72, 47]), ...[1, 2, 3, 4].map(k => P([32 + 7.2 * k, 36], [28 + 8.8 * k, 47])), ...[0, 1, 2, 3, 4].map(k => C(32.4 + 8.8 * k, 47, 4.4, 3.4, 0, Math.PI)),
+    P([32, 50], [32, 82], [68, 82], [68, 50]), rect(54, 58, 10, 24), rect(36, 57, 14, 13)],
   bus: [P([6, 74], [6, 28], [12, 22], [90, 22], [95, 40], [95, 74], [6, 74]), rect(13, 30, 18, 20), rect(37, 30, 18, 20), rect(61, 30, 18, 20),
     C(24, 77, 8), C(76, 77, 8)],
   rider: [C(46, 37, 4.5), P([39, 50], [41, 43], [51, 43], [53, 50])],
@@ -281,3 +286,78 @@ FIGURES.ns05_study = [...ns05_sheet(16, 8, 52, 72), C(66, 62, 19), P([80, 76], [
 FIGURES.ns05_smile = [C(50, 50, 40), C(37, 40, 3), C(63, 40, 3), C(50, 52, 23, 21, Math.PI * .15, Math.PI * .85)];
 FIGURES.ns05_letter = [rect(12, 28, 76, 46), P([12, 28], [50, 56], [88, 28])];
 FIGURES.ns05_uline = [P([0, 50], [100, 50])];
+
+// ───── shared by every lesson from here on: places, things, the way, more clock hands, voices
+const moved = (polys, k, dx, dy) => polys.map(poly => poly.map(([x, y]) => [x * k + dx, y * k + dy]));
+const hatch = (x0, y0, x1, y1, n) => Array.from({ length: n }, (_, i) => { const t = (i + .5) / n; return P([x0 + (x1 - x0) * t, y0], [x0 + (x1 - x0) * t, y1]); });
+const windows = (xs, ys, w, h) => ys.flatMap(y => xs.map(x => rect(x, y, w, h)));
+
+// buildings; the word under them says which one it is
+FIGURES.house = FIGURES.a106_house;
+FIGURES.houses = [2, 35, 68].flatMap(x => moved(FIGURES.house, .32, x - 1, 38)).concat([P([2, 68], [98, 68])]);
+FIGURES.house_garden = [...moved(FIGURES.house, .56, -2, 34), P([2, 86], [98, 86]), P([58, 86], [58, 66]), P([68, 86], [68, 66]), P([78, 86], [78, 66]), P([88, 86], [88, 66]), P([97, 86], [97, 66]), P([54, 72], [98, 72]),
+  C(75, 44, 13, 12), P([75, 56], [75, 66])];
+FIGURES.bank = [P([8, 36], [50, 10], [92, 36], [8, 36]), P([18, 40], [18, 80]), P([39, 40], [39, 80]), P([61, 40], [61, 80]), P([82, 40], [82, 80]), rect(8, 82, 84, 8), C(50, 26, 5)];
+FIGURES.hotel = [rect(22, 8, 56, 84), ...windows([30, 45, 60], [16, 32, 48], 10, 9), rect(42, 68, 16, 24), P([34, 66], [66, 66])];
+FIGURES.library = [rect(10, 26, 80, 64), P([6, 26], [50, 8], [94, 26]), rect(42, 64, 16, 26), ...[18, 24, 30, 66, 72, 78].map(x => rect(x, 38, 5, 18)), P([16, 57], [36, 57]), P([64, 57], [84, 57])];
+FIGURES.station = [P([4, 34], [18, 20], [82, 20], [96, 34], [4, 34]), P([12, 34], [12, 66]), P([88, 34], [88, 66]), C(50, 27, 5), ...moved(FIGURES.train, .56, 22, 34), P([2, 90], [98, 90])];
+
+// things
+FIGURES.car = [P([4, 70], [4, 54], [18, 50], [32, 32], [66, 32], [80, 50], [96, 55], [96, 70], [4, 70]), P([28, 50], [37, 38], [48, 38], [48, 50], [28, 50]), P([53, 50], [53, 38], [63, 38], [72, 50], [53, 50]), C(25, 72, 9), C(76, 72, 9)];
+FIGURES.taxi = [...FIGURES.car, rect(39, 21, 22, 10), P([45, 26], [55, 26])];
+FIGURES.cat = [C(50, 38, 21, 18), P([33, 27], [30, 8], [44, 21]), P([56, 21], [70, 8], [67, 27]), C(42, 36, 2.4), C(58, 36, 2.4), P([47, 44], [50, 47], [53, 44]), P([50, 47], [50, 51]),
+  P([22, 40], [36, 43]), P([22, 48], [36, 47]), P([78, 40], [64, 43]), P([78, 48], [64, 47]), P([36, 54], [28, 74], [30, 92], [70, 92], [72, 74], [64, 54]), P([72, 86], [86, 82], [90, 68], [84, 60])];
+FIGURES.cat_box = [...moved(FIGURES.cat.slice(0, 11), .8, 10, 4), P([10, 50], [90, 50], [84, 92], [16, 92], [10, 50]), P([10, 50], [2, 62]), P([90, 50], [98, 62])];
+FIGURES.fridge = [rect(26, 6, 48, 86), P([26, 36], [74, 36]), P([33, 20], [33, 30]), P([33, 43], [33, 58])];
+FIGURES.fridge_empty = [rect(10, 6, 46, 86), P([10, 34], [56, 34]), P([10, 62], [56, 62]), P([56, 6], [88, 14], [88, 98], [56, 92]), P([81, 48], [81, 62])];
+FIGURES.pen = [P([14, 86], [20, 68], [74, 14], [86, 26], [32, 80], [14, 86]), P([20, 68], [32, 80]), P([64, 24], [76, 36])];
+FIGURES.window = [rect(14, 10, 72, 80), P([50, 10], [50, 90]), P([14, 50], [86, 50]), P([8, 94], [92, 94])];
+FIGURES.photo = [rect(6, 12, 88, 76), rect(13, 19, 74, 62), ...moved(FIGURES.group, .62, 19, 24)];
+FIGURES.sea = [30, 50, 70].map((y, i) => wave(4 + i * 4, 88 + i * 4, y, 6, 3));
+FIGURES.plate = [C(50, 58, 44, 18), C(50, 57, 29, 10)];
+FIGURES.plate_dirty = [C(50, 50, 31), C(50, 50, 21), P([3, 14], [3, 31], [9, 40], [15, 31], [15, 14]), P([9, 14], [9, 88]), P([92, 88], [92, 14], [99, 26], [99, 50], [92, 54]),
+  C(43, 43, 4.5, 3), C(57, 55, 4, 2.6), C(58, 42, 1.8, 1.4), C(46, 59, 1.8, 1.4), P([39, 52], [44, 49], [48, 53], [53, 48])];
+FIGURES.fish = [P([8, 50], [22, 34], [44, 27], [62, 33], [76, 48], [94, 32], [90, 50], [94, 70], [76, 54], [62, 68], [44, 74], [22, 66], [8, 50]), C(24, 46, 2.6), P([36, 34], [41, 50], [36, 67])];
+FIGURES.eggs = [C(30, 56, 17, 23), C(70, 56, 17, 23), P([4, 84], [96, 84])];
+FIGURES.milk = [P([30, 36], [30, 92], [70, 92], [70, 36], [30, 36]), P([30, 36], [40, 20], [60, 20], [70, 36]), P([40, 20], [40, 10], [60, 10], [60, 20]), wave(30, 70, 62, 2.5, 2)];
+FIGURES.beach = [...moved(FIGURES.sun, .46, 54, -4), wave(2, 98, 54, 4, 4), wave(2, 98, 64, 4, 4), P([2, 92], [26, 76], [60, 74], [98, 82]), P([26, 88], [32, 60]), P([14, 66], [32, 58], [50, 68], [14, 66])];
+FIGURES.tree = [C(50, 34, 27, 25), P([46, 58], [44, 92]), P([54, 58], [56, 92]), P([24, 92], [76, 92])];
+FIGURES.phone_quiet = FIGURES.phone.slice(0, 3);
+
+// the way
+FIGURES.road_split = [P([42, 98], [42, 44], [4, 44]), P([58, 98], [58, 44], [96, 44]), P([4, 28], [96, 28]), P([50, 92], [50, 82]), P([50, 74], [50, 64]), P([50, 56], [50, 46])];
+FIGURES.go_left = [P([50, 92], [50, 36], [12, 36]), P([26, 22], [10, 36], [26, 50])];
+FIGURES.go_right = [P([50, 92], [50, 36], [88, 36]), P([74, 22], [90, 36], [74, 50])];
+FIGURES.go_straight = [P([50, 92], [50, 12]), P([32, 32], [50, 10], [68, 32])];
+// draw these in the same slot as `road_split`: the way there, and the place beside it
+FIGURES.map_right = [P([50, 92], [50, 36], [91, 36]), P([83, 30], [92, 36], [83, 42])];
+FIGURES.map_left = [P([50, 92], [50, 36], [9, 36]), P([17, 30], [8, 36], [17, 42])];
+FIGURES.map_hotel = moved(FIGURES.hotel, .27, 64, -1);          // turn right, and the hotel is on the left
+FIGURES.map_library = moved(FIGURES.library, .27, 6, 0);        // turn left, and the library is there
+FIGURES.road_sides = [P([40, 98], [40, 4]), P([60, 98], [60, 4]), P([50, 92], [50, 80]), P([50, 68], [50, 56]), P([50, 44], [50, 32]), P([50, 20], [50, 8])];
+FIGURES.side_left = moved(FIGURES.house, .36, 0, 30);           // in the slot of `road_sides`
+FIGURES.side_right = moved(FIGURES.house, .36, 64, 30);
+// one street, seen from the side
+FIGURES.next_to = [...moved(FIGURES.bank, .5, -1, 36), ...moved(FIGURES.a106_shop, .5, 48, 33.9), P([2, 82], [98, 82])];
+FIGURES.near = [...moved(FIGURES.bank, .36, 0, 49), ...moved(FIGURES.station, .36, 64, 49.5), P([2, 82], [98, 82])];
+// Before and behind a house, all three in one slot: the car hides the foot of the house, the garden shows over its roof.
+FIGURES.house_mid = [P([18, 46], [50, 20], [82, 46], [18, 46]), P([10, 84], [24, 84], [24, 46]), P([76, 46], [76, 84], [90, 84]), rect(31, 52, 10, 9), rect(59, 52, 10, 9), P([46, 62], [46, 52], [54, 52], [54, 62])];
+FIGURES.car_front = moved(FIGURES.car, .47, 26.5, 49);
+FIGURES.garden_behind = [...[2.17, 3.1, 4.02, 4.95, 5.87].map(a => C(26 + 8 * Math.cos(a), 25 + 8 * Math.sin(a), 5.5, 5.5, a - 1.3, a + 1.3)),
+  P([70, 34], [74, 28], [71, 28], [76, 19], [73, 19], [79, 7], [85, 19], [82, 19], [88, 30], [84, 30], [91, 42], [80, 42]), P([86, 42], [86, 60]), ...[3, 10, 17, 83, 90, 97].map(x => P([x, 78], [x, 62])), P([0, 68], [21, 68]), P([79, 68], [100, 68])];
+FIGURES.bag_under = moved(FIGURES.bag, .38, 31, 47);            // under `table`
+FIGURES.key_on_table = moved(FIGURES.door_key, .42, 28.8, 18.3);   // on `table`
+FIGURES.sign_keep_left = [C(50, 34, 30), P([64, 20], [38, 46]), P([38, 30], [37, 47], [54, 48]), P([50, 64], [50, 94]), P([36, 94], [64, 94])];
+
+// clock hands on `clock_face`, and the part of the face the words talk about
+Object.assign(FIGURES, { hands_300: hands(3, 0), hands_530: hands(5, 30), hands_600: hands(6, 0), hands_615: hands(6, 15), hands_630: hands(6, 30), hands_1200: hands(12, 0) });
+const slice = (from, to, n) => Array.from({ length: n }, (_, i) => { const a = (from + (to - from) * (i + .5) / n) * Math.PI * 2; return P([50 + Math.sin(a) * 12, 50 - Math.cos(a) * 12], [50 + Math.sin(a) * 33, 50 - Math.cos(a) * 33]); });
+FIGURES.clock_past_quarter = slice(0, .25, 7);
+FIGURES.clock_past_half = slice(0, .5, 13);
+FIGURES.clock_to_quarter = slice(.75, 1, 7);
+
+// voices
+FIGURES.voice_down = [P([14, 24], [32, 42], [46, 56], [60, 66], [76, 72], [92, 74]), P([78, 62], [94, 74], [80, 86])];
+FIGURES.voice_line = [P([4, 50], ...[14, -12, 20, -18, 12, -8, 18, -20, 10, -14, 16, -10].map((d, i) => [11 + i * 7, 50 - d]), [96, 50])];
+FIGURES.voice_two = [...moved(FIGURES.voice_line, .96, 2, -20), ...moved(FIGURES.voice_line, .96, 2, 22)];
+FIGURES.voice_gap = [P([2, 50], ...[14, -12, 20, -16].map((d, i) => [8 + i * 6, 50 - d]), [32, 50]), P([68, 50], ...[16, -14, 18, -10].map((d, i) => [74 + i * 6, 50 - d]), [98, 50])];

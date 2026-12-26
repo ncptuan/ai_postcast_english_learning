@@ -2,13 +2,13 @@
 
 ## Caption
 
-Video: `publish/media/NS-06/lesson/short/NS-06-lesson.vertical.mp4`. Ảnh bìa: `publish/media/NS-06/lesson/short/short.jpg`.
+Video: `publish/media/NS-06/lesson/short/NS-06-lesson.vertical.mp4` (chưa render). Ảnh bìa: `publish/media/NS-06/lesson/short/short.jpg`.
 
 ```text
-NS-06 | Lesson | Shadowing English: does it help you speak?
-A short chalkboard lesson in easy English. It may help. I don't know how much.
+NS-06 | Lesson | Shadowing English and fluency: talk for 45 seconds
+Talk, record, and hear where you stop. Then say it again. Your turn is in the video. Where did you stop?
 
 #Narron #Shadowing
 ```
 
-Đăng khác ngày với video podcast dọc.
+Chú thích nói lesson dạy ba bước và có lượt người xem nói. Đăng khác ngày với video podcast dọc.

@@ -201,6 +201,25 @@ Trong tập này không nói:
 - Nhại audio người bạn Ireland là bài ngữ pháp hoặc bài nói trôi. Câu đó dừng ở accent của một người, và ở «it depends» [1].
 - Bảy bước của trang hướng dẫn là việc của tập này. Trang đó định nghĩa nhắc trễ khoảng một giây [15]. Video YouTube vẫn chưa mở.
 
+## Lời hướng dẫn của Narron cho lesson
+
+Mục này là **lời khuyên của Narron**, không phải lời của người nào trên thread LingQ hay Reddit, và không phải lời nhà xuất bản nào. Lesson không được gán câu nào ở đây cho họ. Nó chỉ dùng cho lesson, podcast không dựa vào nó. Các số là mốc để bắt đầu, không phải quy tắc.
+
+| Việc người xem cần biết | Lời khuyên của Narron |
+| --- | --- |
+| Lấy gì | Một clip rất ngắn: một hai câu. Một chỗ bắt đầu cụ thể: một đoạn trong podcast của Narron; video hiện chữ, nên lần nghe đầu đừng nhìn |
+| Nghe trước | Nghe một lần, chưa nói. Rồi bấm play lần nữa và nói cùng lúc. Đây là cách của Narron, không phải của người trên forum |
+| Bắt đầu cùng lúc | Khi làm mẫu trong video, Narron đếm «Three, two, one» trước câu. Lúc nói thì không dừng audio |
+| Nghe giọng ở đâu | Câu mẫu «Thank you for coming. It's so nice to see you!»: giọng lên ở «so», xuống ở cuối, ở «you». Phải nghe lại trên bản thu |
+| Vẫn bị trễ | Lấy clip ngắn hơn, phát lại |
+| Thấy căng quá | Dừng. Thử cách khác cũng được |
+| Mấy lần | Bắt đầu với ba lần |
+| 5–10 phút | Là thời gian tập (lời lubrizy, mục «Liều ngắn»), không phải độ dài của clip |
+| Biết là được | Lần cuối, bắt đầu và kết thúc cùng người nói |
+| Khác NS-01 | NS-01: nghe, dừng audio, rồi nói lại. Bài này: audio không dừng, nói cùng lúc |
+
+Trên bảng, ba bước (short clip, same time, copy the voice) đứng thành một danh sách.
+
 ## Nguồn
 
 [1] LingQ Language Forums. Thread «Who practices the method called shadowing?», michael214 mở 27/8/2026, bài cuối 30/8/2026. Đọc 2026-11-19, trang và JSON. Bản JSON cho đúng chữ, gồm dấu …, suggest, mimicing, corusing. https://forum.lingq.com/t/who-practices-the-method-called-shadowing/2622250

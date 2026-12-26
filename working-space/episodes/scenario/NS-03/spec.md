@@ -172,6 +172,20 @@ Trong tập này không nói:
 - Only your voice là đuổi theo ở khoảng 0,5 giây. Only your voice nằm ở câu ericb100 [1]. Câu 0,5 giây không có cụm đó [2] [3].
 - Các số phút, số lần, và tốc độ 0,75 hay 1,25 trên bài note.com là quy tắc của câu nhắc sau khi dừng [2] [3]. Các số đó thuộc hàng khác, hoặc chưa thành quy tắc của phiếu.
 
+## Lời hướng dẫn của Narron cho lesson
+
+Mục này là **lời khuyên của Narron**, không phải lời của ericb100, không phải lời của người nào trên forum và không phải lời nhà xuất bản nào. Lesson không được gán câu nào ở đây cho người viết. Nó chỉ dùng cho lesson, podcast không dựa vào nó. Các số là mốc để bắt đầu, không phải quy tắc.
+
+| Việc người xem cần biết | Lời khuyên của Narron |
+| --- | --- |
+| Lấy gì | Một đoạn audio ngắn (clip). Một chỗ bắt đầu cụ thể: podcast của Narron; video hiện chữ, nên lần nghe đầu nhìn đi chỗ khác |
+| Chọn câu | Câu ngắn, mình hiểu nghĩa. Bắt đầu với ba câu |
+| Dừng audio | Nghe hết một câu rồi bấm pause, để audio không chạy sang câu sau. Trang IELTS của British Council [19] cũng in "Play one line from the video, pause, then repeat" |
+| Bắt chước gì | Chữ; từ nào được nhấn (to hơn hoặc dài hơn); cuối câu giọng lên hay xuống. Trọng âm và ngữ điệu: Cambridge Grammar [13] |
+| Nghe lại và thử lại | Phát lại đúng câu đó, nghe một chỗ đã sót, rồi nói lại một lần. Đây là gợi ý luyện tập (xem thêm [14] "Repeat the practice until…", [19] "as closely as you can"), **không** phải lời người trên forum |
+| Mấy lần | Bắt đầu với ba lần mỗi câu |
+| Biết là được | Đợi được đến hết câu, và nghe ra một chỗ trước đó bỏ sót |
+
 ## Nguồn
 
 [1] LingQ Language Forums. Thread «Who practices the method called shadowing?», michael214 mở 27/8/2026, bài cuối 30/8/2026. Đọc 2026-12-06, trang và JSON. JSON không có `raw`. Chữ lấy từ `cooked`, trùng trang, gồm dấu …, can’t, “off the beat”, AFTER, và câu không chấm của michael214. https://forum.lingq.com/t/who-practices-the-method-called-shadowing/2622250

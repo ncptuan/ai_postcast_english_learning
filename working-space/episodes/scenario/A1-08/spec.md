@@ -31,7 +31,7 @@ Christmas có trên Cambridge Dictionary, với «We had a fantastic Christmas»
 
 ## Câu tập này dùng
 
-Chỉ những câu dưới đây, và bảng dạng ở mục sau. Câu nào mang từ ngoài ba từ thì từ đó không thành từ mới.
+Phần này là chỗ dựa của podcast. Lesson dạy theo `## Bản đồ bài giảng` và `## Câu cho lesson` ở dưới. Podcast: chỉ những câu dưới đây, và bảng dạng ở mục sau. Câu nào mang từ ngoài ba từ thì từ đó không thành từ mới.
 
 Ba exponent của mục 68, Past simple (to be), khối A1. File 2011 và file 2015 in cùng ba dòng [2]:
 
@@ -110,7 +110,7 @@ Không có trên các trang đã mở, nên không điền:
 - The party wasn't very good. The holiday was very good.
 - It was my birthday. Suy từ «It's my birthday» [16].
 - Where was the party?
-- Yes, I was. No, I wasn't. No, they weren't. làm mẫu câu trả lời ngắn. Trang Be của Cambridge và bảng verb be của LearnEnglish không in các câu đó [4] [5]. Một comment trên trang past continuous của LearnEnglish in «Yes, I was» để trả lời «were you living» [23]. Câu hỏi đó có -ing. Đó không phải mẫu câu trả lời ngắn của be chính. Tập không khóa câu trả lời ngắn.
+- Yes, I was. No, I wasn't. không in trên trang Be của Cambridge và bảng verb be của LearnEnglish [4] [5]. LearnEnglish Kids in cả hai dạng [24], nên câu trả lời ngắn đã khóa cho lesson (mục D5 của bản đồ). Podcast không dùng mẫu này.
 
 ## Bảng was / were
 
@@ -145,7 +145,7 @@ Quy tắc đã khóa khi hai trang cùng in:
 
 Việc còn mở, không điền:
 
-- Câu trả lời ngắn. Trang Be của Cambridge và trang verb be của LearnEnglish không in Yes, I was, No, I wasn't, Yes, they were, hay No, they weren't [4] [5]. Comment [23] không đổi chỗ này. Tập không khóa các câu đó.
+- Câu trả lời ngắn: đã đóng. LearnEnglish Kids in «Were you tired this morning? Yes, I was.» và «Was she at the park last Sunday? No, she wasn't.» [24]. Yes, they were và No, they weren't là câu ghép theo cùng mẫu và lưới [4].
 - Dòng cấm in sẵn cho «I weren't» hoặc «you wasn't». Hai trang không in dòng Not: đó. Tập dạy đúng ô trong bảng, và không bịa một câu sai để sửa.
 
 Bài Singapore in một cặp có đánh dấu: «Did you were here yesterday?» sai, «Were you here yesterday?» đúng [14]. Một nguồn, không phải LearnEnglish. Còn mở với nhà in thứ hai. Cùng bài in «Where you were born?» cạnh «When were you born?» và không đánh dấu đúng hay sai cho chuỗi nào. Tập không dạy hai chuỗi đó. Câu bài đánh dấu đúng là Were you here yesterday. Đáp án bài in là Where were you yesterday [14].
@@ -179,10 +179,10 @@ Lần này đã mở Table 1 trên trang HTML của Hội đồng Châu Âu, và
 
 | Mục | Nguồn xác nhận | Lý do để ngoài |
 | --- | --- | --- |
-| to be hiện tại, câu hỏi và phủ định, đại từ | Tập A1-01. Are you French? | Ngôi trong bảng was/were lấy đại từ đã có. Tập này không dạy am, is, are |
+| to be hiện tại, câu hỏi và phủ định, đại từ | Tập A1-01. Are you French? | Ngôi trong bảng was/were lấy đại từ đã có. Lesson chỉ nhắc am, is, are để nối sang was, were (mục C1, K1) |
 | Hiện tại đơn | The holidays begin in July. She eats fruit every day. Mục 132 và mục 64, Inventory A1 [2]. File 2011 in dòng July chữ nghiêng, tức ít core | begin và eats không phải was/were |
 | Hiện tại tiếp diễn | Tập A1-03 | were on holiday không phải were feeding |
-| there is / there are | Tập A1-04. Bài Singapore còn in there was và there were, với bảng There was a và There were [14] | there trong We were happy there không phải there was |
+| there is / there are (hiện tại) | Tập A1-04 | there was và there were không có hàng nào khác nhận, nên nằm ở mục U4 của bản đồ [14] [25] |
 | Sở hữu | your birthday, Cath's party [8] [14]. Tập A1-04 | Chỉ là cụm trong câu đã in |
 | Giới từ nơi chốn | Were you at the U2 concert? [5]. Tập A1-05 | at trong câu đó không thành bài giới từ |
 | I'd like, giờ, số, giá | The match was at seven o'clock [5]. How much was the pizza? It was €18! [14]. Tập A1-06 | Câu giờ và câu giá không vào tập này. Dạng đọc của 15 còn mở |
@@ -196,7 +196,6 @@ Lần này đã mở Table 1 trên trang HTML của Hội đồng Châu Âu, và
 | Mô tả việc đã làm trong kỳ nghỉ | Checklist A2 và poster A2 [1] [3] | Can-do đó dùng quá khứ đơn, tập A1-09, và nằm ở A2 |
 | Thì tương lai trên trang intermediate | It's my birthday tomorrow. We're having a party at Christmas. The holidays start next week. We plan to go to France for our holidays [18] | Trang gắn intermediate. Không lấy làm câu A1 |
 | It's my birthday | Trang it và there, LearnEnglish, mục thời gian và ngày [16] | Hiện tại. Không sửa is thành was để được một câu mới |
-| was born | Bài Singapore in «I was born in Seoul» và «I was born in 1995» [14] | Không phải từ ngày lễ. Tập không dạy |
 | Nghề | My grandmother was a nurse [5]. Inventory A1 có I am a psychology student ở mục to be hiện tại [2] | Nghề không thuộc ba từ. A1-01 đã để nghề ngoài |
 | Bị động | The house was built in 1890 [4] | was ở đó là trợ động từ. Bị động không thuộc tập này |
 | I am going to have a party for a few friends | Inventory, khối A2, mục determiners rộng hơn [2] | going to và a few không thuộc tập này. party của tập này là danh từ trong câu was |
@@ -216,6 +215,57 @@ Was it your birthday on Sunday? là câu hỏi quá khứ, một nguồn [14]. I
 Wasn't it Cath's party last night? là câu hỏi phủ định đã in [8]. The party was amazing! là câu khẳng định, một nguồn [14]. party nghĩa buổi liên hoan gắn A1. party nghĩa đảng gắn B1 [11].
 
 We were on holiday là be chính [6] [15]. She was feeding her neighbours' cat là quá khứ tiếp diễn [7]. Where did you go for your holidays? là did, quá khứ đơn [15]. Ba mẫu đó là ba việc. Câu bơi của LearnEnglish giữ were on holiday, và đưa swam sang tập A1-09.
+
+## Bản đồ bài giảng
+
+Đây là toàn bộ những gì lesson video phải dạy. Cột «Phải nói» là câu hoặc từ Narron đọc nguyên văn. Cột «Podcast» ghi `có` ở mục mà podcast cũng dạy.
+
+| Mã | Phần | Dạy gì | Phải nói | Podcast |
+| --- | --- | --- | --- | --- |
+| D1 | dạng | I, he, she, it lấy was [4] [5] | `I was at home.` `She was at school.` | |
+| D2 | dạng | you, we, they lấy were; you chỉ một người cũng vậy [4] [5] | `We were happy there.` `You were late.` | có |
+| D3 | dạng | Phủ định: not sau was, were; nói gọn wasn't, weren't [4] [24] [25] | `I wasn't at your party.` `They weren't at home.` | có |
+| D4 | dạng | Câu hỏi yes/no: was, were đứng trước người [4] [5] [24] | `Were you at work?` `Was it cold?` | |
+| D5 | dạng | Trả lời ngắn lặp lại was, were [4] [24] | `Yes, I was.` `No, I wasn't.` `No, they weren't.` | |
+| D6 | dạng | Câu hỏi where, what, how: từ hỏi đứng trước was, were [7] [25] | `Where were you?` `What was the weather like?` | có |
+| C1 | cách tạo | am, is thành was; are thành were [4] | `Am and is become was.` `Are becomes were.` | |
+| C2 | cách tạo | Tên và danh từ: một người hay vật lấy was, nhiều lấy were [4] | `My mum was at home.` `My friends were there.` | |
+| U1 | dùng khi | Chuyện đã qua: ở đâu, cảm thấy thế nào, cái gì ra sao [4] [5] [24] | `We were at the beach.` `It was very good.` | |
+| U2 | dùng khi | Nghề và tuổi lúc trước [5] | `My grandmother was a nurse.` `I was ten.` | |
+| U3 | dùng khi | Nói nơi và lúc sinh: was born [14] [25] | `I was born in London.` `Where were you born?` | |
+| U4 | dùng khi | Có gì ở đó lúc trước: there was cho một, there were cho nhiều [14] [25] | `There was a big cake.` `There were ten people.` | |
+| S1 | dấu hiệu | yesterday, last night, last week, last Sunday; đứng đầu hoặc cuối câu [24] | `yesterday` `last night` `last week` | |
+| K1 | không dùng khi | Chuyện bây giờ thì dùng am, is, are [4] | `Today I am at home.` `Yesterday I was at work.` | |
+| L1 | lỗi hay gặp | Không thêm did vào câu hỏi của was, were [14] | `You don't need did.` `Were you there?` | |
+| L2 | lỗi hay gặp | Không chèn was trước động từ khác để kể việc đã làm; quá khứ của go là went (bài riêng: A1-09) [15] | `Don't say, I was go.` `I went to school.` | |
+| L3 | lỗi hay gặp | on holiday, không in holiday, at holiday, on holidays; người Mỹ nói on vacation [6] [9] | `on holiday` `on vacation` | |
+
+## Câu cho lesson
+
+Câu `ghép` là câu thay từ bậc A1 vào mẫu của nguồn đã ghi.
+
+| # | Câu | Chuyện đời thường | Nguồn |
+| --- | --- | --- | --- |
+| 1 | I was at home. / She was at school. | nhà, trường | ghép, mẫu I was at my gran's house yesterday [24] |
+| 2 | You were late. | trường, công việc | ghép, lưới [4] |
+| 3 | We were happy there. | du lịch | in ở [2] |
+| 4 | My mum was at home. / My friends were there. | nhà, bạn bè | ghép, mẫu Bill Clinton was…, The children were good [4] |
+| 5 | I wasn't at your party. / They weren't at home. | bạn bè, nhà | ghép, lưới [4] |
+| 6 | Were you at work? / Was it cold? | công việc, thời tiết | ghép, mẫu Were you tired this morning? [24] |
+| 7 | Yes, I was. / No, I wasn't. | công việc | mẫu in ở [24] |
+| 8 | Where were you? | bạn bè | in ở [7] |
+| 9 | What was the weather like? | thời tiết | ghép, mẫu What was the weather like last weekend? (Movers, bảng nguồn) và What was that noise? [25] |
+| 10 | It was very good. | giải trí | in ở [2] |
+| 11 | We were at the beach. | du lịch | ghép, mẫu They were at the beach last weekend [24] |
+| 12 | My grandmother was a nurse. | công việc | in ở [5] |
+| 13 | I was born in London. / Where were you born? | đời mình | in ở [25] |
+| 14 | There was a big cake. / There were ten people. | tiệc | ghép, mẫu There was a, There were [14]; There weren't any peppers [25] |
+| 15 | Today I am at home. Yesterday I was at work. | nhà, công việc | ghép, lưới hiện tại và quá khứ [4] |
+| 16 | I went to school. | trường | ghép, mẫu We went to Spain for our holidays [15] |
+| 17 | We were on holiday. | du lịch | ghép, mẫu on holiday [6] [15] |
+| 18 | My parents were at work yesterday. | công việc | ghép, lưới [4] |
+| 19 | Last night I was hungry. | sức khoẻ | ghép, mẫu I was hungry this morning [24] |
+| 20 | Where were you last Sunday? | cuối tuần | ghép, mẫu Where was he yesterday? [24] |
 
 ## Nguồn
 
@@ -264,3 +314,7 @@ We were on holiday là be chính [6] [15]. She was feeding her neighbours' cat l
 [22] British Council LearnEnglish. «Infinitives». Level intermediate. Câu: We were happy to come to the end of our journey. Đó không phải We were happy there. Trang không ghi ngày xuất bản. Đọc 2026-12-11. https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/infinitives
 
 [23] British Council LearnEnglish. «Past continuous». Comment của Peter M., 12 tháng 3 năm 2024, in «Yes, I was. I moved here three years ago.» trong chuyện sống ở London khi vụ cướp xảy ra. Không phải mẫu câu trả lời ngắn trong bảng verb be. Trang không ghi ngày xuất bản. Đọc 2026-12-11. https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-continuous
+
+[24] British Council LearnEnglish Kids. «Past simple - verb 'to be'». In: I was at my gran's house yesterday. I was hungry this morning. They were at the beach last weekend. I wasn't late for school this morning. He wasn't at home last Saturday. We weren't cold yesterday. Were you tired this morning? Yes, I was. Was she at the park last Sunday? No, she wasn't. Where was he yesterday? Đọc 2026-12-26. https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-practice/past-simple-verb-be
+
+[25] British Council LearnEnglish Teens. «To be» (be present and past, A1–A2). In: Where were you at 5 o'clock? What was that noise? She wasn't always a writer. There weren't any peppers in the supermarket. Where were you born? I was born in London. Đọc 2026-12-26. https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/be-present-past

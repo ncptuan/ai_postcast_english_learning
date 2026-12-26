@@ -1,802 +1,205 @@
-{
- "id": "A1-10",
- "ops": [
-  {
-   "write": "h1",
-   "line": 1,
-   "text": "going to London.",
-   "slot": "a109_r2",
-   "size": "key"
-  },
-  {
-   "write": "h2",
-   "line": 1,
-   "text": "going to visit London.",
-   "slot": "a109_o3",
-   "from": "Going:2",
-   "accent": [
-    "visit"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "3:^"
-  },
-  {
-   "write": "a3",
-   "line": 3,
-   "text": "am, is, or are",
-   "slot": "a109_r1",
-   "from": "am",
-   "accent": [
-    "am",
-    "is",
-    "are"
-   ]
-  },
-  {
-   "write": "g3",
-   "line": 3,
-   "text": "going to, then the simple verb.",
-   "slot": "a109_r2",
-   "from": "going",
-   "accent": [
-    "going",
-    "to"
-   ]
-  },
-  {
-   "write": "p4",
-   "line": 4,
-   "text": "plan",
-   "slot": "a109_r4s",
-   "from": "plan",
-   "accent": [
-    "plan"
-   ]
-  },
-  {
-   "draw": "up",
-   "figure": "a109_up",
-   "at": "4:means",
-   "slot": "a109_r3",
-   "dur": 0.7
-  },
-  {
-   "erase": "all",
-   "at": "5:^"
-  },
-  {
-   "write": "s5",
-   "line": 5,
-   "text": "We are going to make a pizza this evening.",
-   "slot": "top",
-   "from": "We",
-   "accent": [
-    "are",
-    "going"
-   ]
-  },
-  {
-   "draw": "pz",
-   "figure": "pizza",
-   "at": "5:pizza",
-   "slot": "low",
-   "dur": 1.0
-  },
-  {
-   "erase": "all",
-   "at": "6:We"
-  },
-  {
-   "write": "a6",
-   "line": 6,
-   "text": "We",
-   "slot": "a109_o1"
-  },
-  {
-   "write": "b6",
-   "line": 6,
-   "text": "are",
-   "slot": "a109_o2",
-   "from": "are",
-   "accent": [
-    "are"
-   ]
-  },
-  {
-   "write": "c6",
-   "line": 6,
-   "text": "going to",
-   "slot": "a109_o3",
-   "from": "going",
-   "accent": [
-    "going",
-    "to"
-   ]
-  },
-  {
-   "write": "d6",
-   "line": 6,
-   "text": "make.",
-   "slot": "a109_o4",
-   "from": "make",
-   "accent": [
-    "make"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "7:^"
-  },
-  {
-   "write": "a7",
-   "line": 7,
-   "text": "they are",
-   "slot": "a109_r1",
-   "from": "they",
-   "accent": [
-    "are"
-   ]
-  },
-  {
-   "write": "b7",
-   "line": 7,
-   "text": "they're",
-   "slot": "a109_r2",
-   "from": "They're",
-   "accent": [
-    "theyre"
-   ]
-  },
-  {
-   "write": "c7",
-   "line": 7,
-   "text": "They're going to visit London tomorrow.",
-   "slot": "a109_r3",
-   "from": "They're:2",
-   "accent": [
-    "theyre"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "8:^"
-  },
-  {
-   "write": "a8",
-   "line": 8,
-   "text": "This weekend we're going to see some friends.",
-   "slot": "top",
-   "from": "This",
-   "accent": [
-    "were",
-    "going"
-   ]
-  },
-  {
-   "draw": "tp",
-   "figure": "two_people",
-   "at": "8:friends",
-   "slot": "fig",
-   "dur": 0.9
-  },
-  {
-   "write": "b8",
-   "line": 8,
-   "text": "Saturday and Sunday.",
-   "slot": "a109_mid",
-   "from": "Saturday",
-   "accent": [
-    "saturday",
-    "sunday"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "9:^"
-  },
-  {
-   "write": "g9",
-   "line": 9,
-   "text": "going to",
-   "slot": "a109_r1",
-   "from": "going",
-   "accent": [
-    "going",
-    "to"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "p90",
-   "line": 9,
-   "text": "I am.",
-   "slot": "a109_c1",
-   "from": "I",
-   "accent": [
-    "am",
-    "are",
-    "is"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "p91",
-   "line": 9,
-   "text": "You are.",
-   "slot": "a109_c2",
-   "from": "You",
-   "accent": [
-    "am",
-    "are",
-    "is"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "p92",
-   "line": 9,
-   "text": "He is.",
-   "slot": "a109_c3",
-   "from": "He",
-   "accent": [
-    "am",
-    "are",
-    "is"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "p93",
-   "line": 9,
-   "text": "She is.",
-   "slot": "a109_c4",
-   "from": "She",
-   "accent": [
-    "am",
-    "are",
-    "is"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "p94",
-   "line": 9,
-   "text": "We are.",
-   "slot": "a109_c5",
-   "from": "We",
-   "accent": [
-    "am",
-    "are",
-    "is"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "p95",
-   "line": 9,
-   "text": "They are.",
-   "slot": "a109_c6",
-   "from": "They",
-   "accent": [
-    "am",
-    "are",
-    "is"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "10:^"
-  },
-  {
-   "write": "a10",
-   "line": 10,
-   "text": "going to",
-   "slot": "a109_r1",
-   "from": "going",
-   "accent": [
-    "going",
-    "to"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "b10",
-   "line": 10,
-   "text": "action?",
-   "slot": "a109_r2",
-   "from": "action",
-   "accent": [
-    "action"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "c10",
-   "line": 10,
-   "text": "place?",
-   "slot": "a109_r3",
-   "from": "place",
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "11:^"
-  },
-  {
-   "write": "a11",
-   "line": 11,
-   "text": "Visit is an action.",
-   "slot": "a109_r1",
-   "accent": [
-    "visit"
-   ]
-  },
-  {
-   "write": "b11",
-   "line": 11,
-   "text": "going to visit London.",
-   "slot": "a109_o2",
-   "from": "Going",
-   "accent": [
-    "visit"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "12:^"
-  },
-  {
-   "write": "a12",
-   "line": 12,
-   "text": "London is a place.",
-   "slot": "a109_r1",
-   "accent": [
-    "place"
-   ]
-  },
-  {
-   "write": "b12",
-   "line": 12,
-   "text": "going to London.",
-   "slot": "a109_r2",
-   "from": "going",
-   "accent": [
-    "london"
-   ]
-  },
-  {
-   "draw": "ct",
-   "figure": "city",
-   "at": "12:place",
-   "slot": "fig",
-   "dur": 1.0
-  },
-  {
-   "erase": "all",
-   "at": "13:^"
-  },
-  {
-   "write": "a13",
-   "line": 13,
-   "text": "what you plan to do",
-   "slot": "a109_o1",
-   "from": "what"
-  },
-  {
-   "write": "b13",
-   "line": 13,
-   "text": "add the action.",
-   "slot": "a109_r2",
-   "from": "add",
-   "accent": [
-    "action"
-   ]
-  },
-  {
-   "write": "c13",
-   "line": 13,
-   "text": "Visit, make",
-   "slot": "a109_r3",
-   "from": "Visit",
-   "accent": [
-    "visit",
-    "make"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "d13",
-   "line": 13,
-   "text": "see, study.",
-   "slot": "a109_r4",
-   "from": "see",
-   "accent": [
-    "see",
-    "study"
-   ],
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "14:^"
-  },
-  {
-   "write": "a14",
-   "line": 14,
-   "text": "simple form.",
-   "slot": "a109_r1",
-   "from": "simple",
-   "accent": [
-    "simple"
-   ]
-  },
-  {
-   "write": "b14",
-   "line": 14,
-   "text": "going to make.",
-   "slot": "a109_r2",
-   "from": "Going",
-   "accent": [
-    "make"
-   ]
-  },
-  {
-   "write": "c14",
-   "line": 14,
-   "text": "going to see.",
-   "slot": "a109_r3",
-   "from": "Going:2",
-   "accent": [
-    "see"
-   ]
-  },
-  {
-   "write": "d14",
-   "line": 14,
-   "text": "going to study.",
-   "slot": "a109_r4",
-   "from": "Going:3",
-   "accent": [
-    "study"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "15:^"
-  },
-  {
-   "write": "a15",
-   "line": 15,
-   "text": "put not after am, is, or are.",
-   "slot": "a109_r1",
-   "from": "put",
-   "accent": [
-    "not"
-   ]
-  },
-  {
-   "write": "b15",
-   "line": 15,
-   "text": "I'm not going to read that book.",
-   "slot": "a109_r2",
-   "from": "I'm",
-   "accent": [
-    "not"
-   ]
-  },
-  {
-   "draw": "bk",
-   "figure": "book_open",
-   "at": "15:read",
-   "slot": "fig",
-   "dur": 1.0
-  },
-  {
-   "erase": "all",
-   "at": "16:^"
-  },
-  {
-   "write": "a16",
-   "line": 16,
-   "text": "am, is, or are first.",
-   "slot": "a109_r1",
-   "from": "am",
-   "accent": [
-    "am",
-    "is",
-    "are"
-   ]
-  },
-  {
-   "write": "b16",
-   "line": 16,
-   "text": "You are going to study.",
-   "slot": "a109_o2",
-   "from": "You",
-   "accent": [
-    "are"
-   ]
-  },
-  {
-   "write": "c16",
-   "line": 16,
-   "text": "Are you going to study this weekend?",
-   "slot": "a109_r3",
-   "from": "Are:2",
-   "accent": [
-    "are"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "17:^"
-  },
-  {
-   "write": "a17",
-   "line": 17,
-   "text": "start with is.",
-   "slot": "a109_r1",
-   "from": "start",
-   "accent": [
-    "is"
-   ]
-  },
-  {
-   "write": "b17",
-   "line": 17,
-   "text": "Is she going to have pizza for dinner?",
-   "slot": "a109_r2",
-   "from": "Is",
-   "accent": [
-    "is"
-   ]
-  },
-  {
-   "draw": "pz2",
-   "figure": "pizza",
-   "at": "17:pizza",
-   "slot": "fig",
-   "dur": 0.9
-  },
-  {
-   "erase": "all",
-   "at": "18:your"
-  },
-  {
-   "write": "yt",
-   "line": 18,
-   "text": "Your turn",
-   "slot": "title",
-   "from": "your",
-   "size": "key"
-  },
-  {
-   "write": "q19",
-   "line": 19,
-   "text": "1. We ___ going to make a pizza.",
-   "slot": "a109_r2",
-   "from": "We"
-  },
-  {
-   "write": "o19",
-   "line": 19,
-   "text": "am, is, or are?",
-   "slot": "a109_r3",
-   "from": "Am",
-   "size": "key"
-  },
-  {
-   "write": "an20",
-   "line": 20,
-   "text": "are",
-   "slot": "a109_r2",
-   "accent": [
-    "are"
-   ],
-   "over": "q19.2"
-  },
-  {
-   "erase": "all",
-   "at": "21:^",
-   "keep": [
-    "yt"
-   ]
-  },
-  {
-   "write": "q21",
-   "line": 21,
-   "text": "2. They're going to ___ London tomorrow.",
-   "slot": "a109_r2",
-   "from": "They're"
-  },
-  {
-   "write": "o21",
-   "line": 21,
-   "text": "visit or visits?",
-   "slot": "a109_r3",
-   "from": "Visit",
-   "size": "key"
-  },
-  {
-   "write": "an22",
-   "line": 22,
-   "text": "visit",
-   "slot": "a109_r2",
-   "accent": [
-    "visit"
-   ],
-   "over": "q21.4"
-  },
-  {
-   "strike": "o21.2",
-   "id": "k21",
-   "at": "22:Visit"
-  },
-  {
-   "write": "s22",
-   "line": 22,
-   "text": "stays simple.",
-   "slot": "a109_r4",
-   "from": "stays",
-   "accent": [
-    "simple"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "23:^",
-   "keep": [
-    "yt"
-   ]
-  },
-  {
-   "write": "q23",
-   "line": 23,
-   "text": "3. You are going to study.",
-   "slot": "a109_o2",
-   "from": "You"
-  },
-  {
-   "write": "m23",
-   "line": 23,
-   "text": "question",
-   "slot": "a109_r4",
-   "from": "question"
-  },
-  {
-   "write": "an24",
-   "line": 24,
-   "text": "Are you going to study?",
-   "slot": "a109_o3",
-   "accent": [
-    "are"
-   ]
-  },
-  {
-   "erase": "all",
-   "at": "25:^"
-  },
-  {
-   "write": "a25",
-   "line": 25,
-   "text": "am, is, or are",
-   "slot": "a109_r1",
-   "from": "am",
-   "accent": [
-    "am",
-    "is",
-    "are"
-   ]
-  },
-  {
-   "write": "b25",
-   "line": 25,
-   "text": "going to, then the action.",
-   "slot": "a109_o2",
-   "from": "going",
-   "accent": [
-    "going",
-    "to"
-   ]
-  },
-  {
-   "write": "c25",
-   "line": 25,
-   "text": "not",
-   "slot": "a109_r3",
-   "from": "not",
-   "accent": [
-    "not"
-   ],
-   "size": "key"
-  },
-  {
-   "write": "d25",
-   "line": 25,
-   "text": "Am? Is? Are?",
-   "slot": "a109_r4",
-   "from": "am:3",
-   "size": "key"
-  },
-  {
-   "erase": "all",
-   "at": "26:^"
-  },
-  {
-   "write": "rl",
-   "line": 26,
-   "text": "real life",
-   "slot": "top",
-   "from": "real",
-   "size": "key"
-  },
-  {
-   "draw": "sd",
-   "figure": "sitter_at_door",
-   "at": "26:Hugo",
-   "slot": "low",
-   "dur": 1.8
-  },
-  {
-   "erase": "all",
-   "at": "27:message"
-  },
-  {
-   "draw": "pp",
-   "figure": "paper",
-   "at": "27:message",
-   "slot": "figtop",
-   "dur": 1.0
-  },
-  {
-   "write": "a27",
-   "line": 27,
-   "text": "something at five.",
-   "slot": "a109_r1",
-   "from": "something"
-  },
-  {
-   "erase": [
-    "pp",
-    "a27"
-   ],
-   "at": "27:What"
-  },
-  {
-   "write": "w27",
-   "line": 27,
-   "text": "What is it?",
-   "slot": "a109_r2",
-   "from": "What",
-   "size": "key"
-  },
-  {
-   "write": "g27",
-   "line": 27,
-   "text": "I'm going to give them ___",
-   "slot": "a109_r3",
-   "from": "I'm"
-  },
-  {
-   "erase": "all",
-   "at": "28:podcast"
-  },
-  {
-   "write": "pc",
-   "line": 28,
-   "text": "Podcast A1-10",
-   "slot": "next",
-   "from": "podcast"
-  },
-  {
-   "draw": "ar",
-   "figure": "arrow",
-   "at": "28:there",
-   "slot": "nextarrow",
-   "dur": 0.6
-  }
- ]
-}
+{"id": "A1-10", "ops": [
+{"draw": "p1", "figure": "two_people", "at": "1:friend", "slot": "pic_c", "dur": 1.4},
+{"write": "q1", "line": 1, "text": "tonight?", "slot": "t_head", "size": "line", "from": "tonight"},
+{"write": "cd", "line": 1, "text": "cook dinner", "slot": "row_5", "size": "line", "from": "cook"},
+{"erase": "all", "at": "2:^"},
+{"write": "e2", "line": 2, "text": "I'm going to cook dinner.", "slot": "row_2", "size": "line", "from": "Im:1", "accent": ["going", "to"]},
+{"draw": "bw", "figure": "bowl", "at": "2:dinner", "slot": "pic_low", "dur": 1},
+{"write": "bg", "line": 2, "text": "be going to", "slot": "row_3", "size": "line", "from": "be", "accent": ["be", "going", "to"]},
+{"erase": "all", "at": "3:We"},
+{"write": "h3", "line": 3, "text": "be going to", "slot": "t_head", "size": "line", "from": "be", "accent": ["be", "going", "to"]},
+{"write": "pl", "line": 3, "text": "a plan", "slot": "row_2", "size": "line", "from": "a", "accent": ["plan"]},
+{"write": "th", "line": 3, "text": "You think first,", "slot": "row_3", "size": "line", "from": "You:1"},
+{"write": "sy", "line": 3, "text": "you say it after.", "slot": "row_4", "size": "line", "from": "you:2"},
+{"erase": "all", "at": "4:what"},
+{"write": "h1", "line": 4, "text": "1. What does it look like?", "slot": "t_head", "size": "line", "from": "what"},
+{"write": "e4", "line": 4, "text": "We are going to make a pizza this evening.", "slot": "row_2", "size": "line", "from": "We", "accent": ["are", "going", "to"]},
+{"draw": "pz", "figure": "pizza", "at": "4:pizza", "slot": "pic_low", "dur": 1},
+{"erase": ["pz"], "at": "5:^"},
+{"write": "f1", "line": 5, "text": "am, is, or are", "slot": "row_3", "size": "line", "from": "am", "accent": ["am", "is", "are"]},
+{"write": "f2", "line": 5, "text": "going to", "slot": "row_4", "size": "line", "from": "going", "accent": ["going", "to"]},
+{"write": "f3", "line": 5, "text": "verb", "slot": "row_5", "size": "line", "from": "verb:1"},
+{"underline": "e4.4", "id": "u5", "at": "5:make"},
+{"erase": "all", "at": "6:^"},
+{"write": "l1", "line": 6, "text": "I", "slot": "pair_l1", "size": "line", "from": "I:1"},
+{"write": "r1", "line": 6, "text": "am", "slot": "pair_r1", "size": "line", "from": "am:1", "accent": ["am"]},
+{"write": "x6", "line": 6, "text": "I am going to study tonight.", "slot": "row_5", "size": "line", "from": "I:2", "accent": ["am"]},
+{"erase": ["x6"], "at": "7:^"},
+{"write": "l2", "line": 7, "text": "you we they", "slot": "pair_l2", "size": "line", "from": "you:1"},
+{"write": "r2", "line": 7, "text": "are", "slot": "pair_r2", "size": "line", "from": "Say", "accent": ["are"]},
+{"write": "x7", "line": 7, "text": "You are going to study.", "slot": "row_4", "size": "line", "from": "You:2", "accent": ["are"]},
+{"write": "x7b", "line": 7, "text": "They are going to watch a film.", "slot": "row_5", "size": "line", "from": "They:2", "accent": ["are"]},
+{"erase": ["x7", "x7b"], "at": "8:^"},
+{"write": "l3", "line": 8, "text": "he she it", "slot": "pair_l3", "size": "line", "from": "he"},
+{"write": "r3", "line": 8, "text": "is", "slot": "pair_r3", "size": "line", "from": "is:1", "accent": ["is"]},
+{"write": "x8", "line": 8, "text": "My sister is going to cook.", "slot": "row_4", "size": "line", "from": "My", "accent": ["is"]},
+{"write": "x8b", "line": 8, "text": "She is going to make soup.", "slot": "row_5", "size": "line", "from": "She:2", "accent": ["is"]},
+{"erase": ["x8", "x8b"], "at": "9:^"},
+{"write": "x9", "line": 9, "text": "Ben is going to buy a car.", "slot": "row_4", "size": "line", "from": "Ben", "accent": ["is"]},
+{"write": "x9b", "line": 9, "text": "He is going to buy it next year.", "slot": "row_5", "size": "line", "from": "He", "accent": ["is"]},
+{"erase": "all", "at": "10:^"},
+{"write": "h10", "line": 10, "text": "it: a thing", "slot": "t_head", "size": "line", "from": "it", "accent": ["it"]},
+{"draw": "sh", "figure": "a106_shop", "at": "10:shop", "slot": "pic_l", "dur": 1},
+{"draw": "sg", "figure": "paper", "at": "10:sign", "slot": "pic_r", "dur": 1},
+{"write": "e10", "line": 10, "text": "It's going to close early.", "slot": "row_5", "size": "line", "from": "Its", "accent": ["its"]},
+{"erase": "all", "at": "11:^"},
+{"write": "h11", "line": 11, "text": "we make it short", "slot": "t_head", "size": "line", "from": "we:2", "accent": ["short"]},
+{"write": "a0", "line": 11, "text": "I am", "slot": "pair_l2", "size": "line", "from": "I:1"},
+{"write": "b0", "line": 11, "text": "I'm", "slot": "pair_r2", "size": "line", "from": "Im:1", "accent": ["Im"]},
+{"write": "a1", "line": 11, "text": "he is", "slot": "pair_l3", "size": "line", "from": "He:1"},
+{"write": "b1", "line": 11, "text": "he's", "slot": "pair_r3", "size": "line", "from": "hes:1", "accent": ["hes"]},
+{"write": "a2", "line": 11, "text": "she is", "slot": "pair_l4", "size": "line", "from": "She:1"},
+{"write": "b2", "line": 11, "text": "she's", "slot": "pair_r4", "size": "line", "from": "shes:1", "accent": ["shes"]},
+{"write": "a3", "line": 11, "text": "it is", "slot": "pair_l5", "size": "line", "from": "It:1"},
+{"write": "b3", "line": 11, "text": "it's", "slot": "pair_r5", "size": "line", "from": "its:1", "accent": ["its"]},
+{"erase": "all", "at": "12:^", "keep": ["h11"]},
+{"write": "c0", "line": 12, "text": "we are", "slot": "pair_l2", "size": "line", "from": "We:1"},
+{"write": "d0", "line": 12, "text": "we're", "slot": "pair_r2", "size": "line", "from": "were:1", "accent": ["were"]},
+{"write": "c1", "line": 12, "text": "you are", "slot": "pair_l3", "size": "line", "from": "You:1"},
+{"write": "d1", "line": 12, "text": "you're", "slot": "pair_r3", "size": "line", "from": "youre:1", "accent": ["youre"]},
+{"write": "c2", "line": 12, "text": "they are", "slot": "pair_l4", "size": "line", "from": "They:1"},
+{"write": "d2", "line": 12, "text": "they're", "slot": "pair_r4", "size": "line", "from": "theyre:1", "accent": ["theyre"]},
+{"write": "e12", "line": 12, "text": "They're going to visit London tomorrow.", "slot": "row_5", "size": "line", "from": "Theyre:2", "accent": ["theyre"]},
+{"erase": "all", "at": "13:^"},
+{"write": "h13", "line": 13, "text": "not after am, is, or are", "slot": "t_head", "size": "line", "from": "not", "accent": ["not"]},
+{"write": "e13", "line": 13, "text": "I'm not going to watch TV.", "slot": "row_2", "size": "line", "from": "Im:1", "accent": ["not"]},
+{"draw": "tv", "figure": "tv", "at": "13:Im:1", "slot": "pic_low", "dur": 0.9},
+{"draw": "cx", "figure": "cross", "at": "13:watch", "slot": "pic_low", "dur": 0.4, "color": "yellow"},
+{"write": "e13b", "line": 13, "text": "I'm going to read.", "slot": "row_3", "size": "line", "from": "Im:2"},
+{"erase": ["tv", "cx"], "at": "13:read"},
+{"draw": "bk", "figure": "book_open", "at": "13:read", "slot": "pic_low", "dur": 1},
+{"erase": "all", "at": "14:^", "keep": ["h13"]},
+{"write": "in1", "line": 14, "text": "is not", "slot": "pair_l2", "size": "line", "from": "is:1"},
+{"write": "in2", "line": 14, "text": "isn't", "slot": "pair_r2", "size": "line", "from": "isnt:1", "accent": ["isnt"]},
+{"write": "e14", "line": 14, "text": "He isn't going to work tomorrow.", "slot": "row_4", "size": "line", "from": "He", "accent": ["isnt"]},
+{"erase": ["e14"], "at": "15:are"},
+{"write": "an1", "line": 15, "text": "are not", "slot": "pair_l3", "size": "line", "from": "are"},
+{"write": "an2", "line": 15, "text": "aren't", "slot": "pair_r3", "size": "line", "from": "arent:1", "accent": ["arent"]},
+{"write": "e15", "line": 15, "text": "We aren't going to drive.", "slot": "row_4", "size": "line", "from": "We:2", "accent": ["arent"]},
+{"write": "e15b", "line": 15, "text": "We're going to walk.", "slot": "row_5", "size": "line", "from": "Were"},
+{"erase": "all", "at": "16:^"},
+{"write": "h16", "line": 16, "text": "To ask, put am, is, or are first", "slot": "t_head", "size": "line", "from": "To", "accent": ["am", "is", "are"]},
+{"write": "st", "line": 16, "text": "You are going to study.", "slot": "row_2", "size": "line", "from": "You", "accent": ["are"]},
+{"write": "qu", "line": 16, "text": "Are you going to study this weekend?", "slot": "row_3", "size": "line", "from": "Are:2", "accent": ["are"]},
+{"write": "y17", "line": 17, "text": "Yes, I am.", "slot": "row_4", "size": "line", "from": "Yes", "accent": ["am"]},
+{"write": "n17", "line": 17, "text": "No, I'm not.", "slot": "row_5", "size": "line", "from": "no", "accent": ["im", "not"]},
+{"erase": "all", "at": "18:^", "keep": ["h16"]},
+{"write": "q18", "line": 18, "text": "Is she going to cook?", "slot": "row_2", "size": "line", "from": "Is", "accent": ["is"]},
+{"write": "y18", "line": 18, "text": "Yes, she is.", "slot": "row_3", "size": "line", "from": "Yes", "accent": ["is"]},
+{"write": "n18", "line": 18, "text": "No, she isn't.", "slot": "row_4", "size": "line", "from": "no", "accent": ["isnt"]},
+{"erase": "all", "at": "19:Shes"},
+{"write": "m1", "line": 19, "text": "She's going to cook.", "slot": "row_1", "size": "line", "from": "Shes", "accent": ["shes"]},
+{"write": "m2", "line": 19, "text": "She isn't going to cook.", "slot": "row_2", "size": "line", "from": "She:1", "accent": ["isnt"]},
+{"write": "m3", "line": 19, "text": "Is she going to cook?", "slot": "row_3", "size": "line", "from": "Is", "accent": ["is"]},
+{"write": "m4", "line": 19, "text": "Yes, she is.", "slot": "row_4", "size": "line", "from": "Yes", "accent": ["is"]},
+{"erase": "all", "at": "20:Start"},
+{"write": "h20", "line": 20, "text": "what", "slot": "t_head", "size": "line", "from": "what:1", "accent": ["what"]},
+{"write": "q20", "line": 20, "text": "What are you going to do tonight?", "slot": "row_2", "size": "line", "from": "What:2", "accent": ["what"]},
+{"write": "a20", "line": 20, "text": "I'm going to watch a film.", "slot": "row_3", "size": "line", "from": "Im"},
+{"draw": "tv2", "figure": "tv", "at": "20:watch", "slot": "pic_low", "dur": 1},
+{"erase": "all", "at": "21:What", "keep": ["h20"]},
+{"write": "q21", "line": 21, "text": "What is she going to do?", "slot": "row_2", "size": "line", "from": "What", "accent": ["what"]},
+{"write": "a21", "line": 21, "text": "She's going to call her mother.", "slot": "row_3", "size": "line", "from": "Shes"},
+{"draw": "ph", "figure": "phone", "at": "21:call", "slot": "pic_low", "dur": 1},
+{"erase": "all", "at": "22:how"},
+{"write": "h22", "line": 22, "text": "2. How do we make it?", "slot": "t_head", "size": "line", "from": "how"},
+{"write": "nc", "line": 22, "text": "The verb does not change.", "slot": "row_2", "size": "line", "from": "The", "accent": ["not", "change"]},
+{"write": "g1", "line": 22, "text": "going to make", "slot": "row_3", "size": "line", "from": "Going:2", "accent": ["make"]},
+{"write": "g2", "line": 22, "text": "going to see", "slot": "row_4", "size": "line", "from": "Going:3", "accent": ["see"]},
+{"write": "g3", "line": 22, "text": "going to study", "slot": "row_5", "size": "line", "from": "Going:4", "accent": ["study"]},
+{"erase": "all", "at": "23:^", "keep": ["h22"]},
+{"write": "e23", "line": 23, "text": "She is going to visit her friend.", "slot": "row_2", "size": "line", "from": "She"},
+{"underline": "e23.4", "id": "u23", "at": "23:visit:2"},
+{"write": "no", "line": 23, "text": "No S, no I N G.", "slot": "row_4", "size": "line", "from": "No", "accent": ["s", "i", "n", "g"]},
+{"erase": "all", "at": "24:^", "keep": ["h22"]},
+{"write": "e24", "line": 24, "text": "I'm going to go home.", "slot": "row_2", "size": "line", "from": "Im", "accent": ["go"]},
+{"draw": "hm", "figure": "house", "at": "24:home", "slot": "pic_low", "dur": 1},
+{"write": "e24b", "line": 24, "text": "He's going to be a teacher.", "slot": "row_3", "size": "line", "from": "Hes", "accent": ["be"]},
+{"erase": ["hm"], "at": "24:Hes"},
+{"draw": "sc", "figure": "school", "at": "24:teacher", "slot": "pic_low", "dur": 0.8},
+{"erase": "all", "at": "25:when"},
+{"write": "h25", "line": 25, "text": "3. When do we use it?", "slot": "t_head", "size": "line", "from": "when"},
+{"write": "fp", "line": 25, "text": "for a plan", "slot": "row_2", "size": "line", "from": "For", "accent": ["plan"]},
+{"write": "dc", "line": 25, "text": "You decided it before you speak.", "slot": "row_4", "size": "line", "from": "You", "accent": ["before"]},
+{"erase": "all", "at": "26:^", "keep": ["h25"]},
+{"draw": "bag", "figure": "bag", "at": "26:swim:1", "slot": "pic_l", "dur": 1},
+{"draw": "sw", "figure": "swimmer", "at": "26:says", "slot": "pic_r", "dur": 1.2},
+{"write": "e26", "line": 26, "text": "I'm going to swim after work.", "slot": "row_5", "size": "line", "from": "Im", "accent": ["im", "going", "to"]},
+{"erase": "all", "at": "27:^"},
+{"write": "h27", "line": 27, "text": "4. Which words go with it?", "slot": "t_head", "size": "line", "from": "Which"},
+{"write": "t1", "line": 27, "text": "tonight, tomorrow", "slot": "row_2", "size": "line", "from": "Tonight", "accent": ["tonight", "tomorrow"]},
+{"write": "t3", "line": 27, "text": "this weekend, next week", "slot": "row_3", "size": "line", "from": "This", "accent": ["this", "weekend", "next", "week"]},
+{"write": "e28", "line": 28, "text": "I'm going to call the doctor tomorrow.", "slot": "row_5", "size": "line", "from": "Im"},
+{"underline": "e28.6", "id": "u28", "at": "28:tomorrow"},
+{"erase": "all", "at": "29:^", "keep": ["h27"]},
+{"write": "e29", "line": 29, "text": "This weekend we're going to see some friends.", "slot": "row_2", "size": "line", "from": "This"},
+{"underline": "e29.0-1", "id": "u29", "at": "29:were"},
+{"write": "ss", "line": 29, "text": "Saturday and Sunday", "slot": "row_4", "size": "line", "from": "Saturday", "accent": ["saturday", "and", "sunday"]},
+{"erase": "all", "at": "30:when"},
+{"write": "h30", "line": 30, "text": "5. When is it different?", "slot": "t_head", "size": "line", "from": "when"},
+{"write": "ap", "line": 30, "text": "a place after going to", "slot": "row_2", "size": "line", "from": "a", "accent": ["place"]},
+{"write": "e30", "line": 30, "text": "I'm going to London.", "slot": "row_3", "size": "line", "from": "Im"},
+{"draw": "ct", "figure": "city", "at": "30:London", "slot": "pic_low", "dur": 1},
+{"erase": ["ct", "ap"], "at": "31:^"},
+{"write": "gg", "line": 31, "text": "going: go", "slot": "row_2", "size": "line", "from": "going:1", "accent": ["go"]},
+{"write": "lp", "line": 31, "text": "London: a place", "slot": "row_4", "size": "line", "from": "London:1", "accent": ["place"]},
+{"write": "e31", "line": 31, "text": "We're going to visit London.", "slot": "row_5", "size": "line", "from": "Were", "accent": ["visit"]},
+{"erase": "all", "at": "32:two"},
+{"write": "h32", "line": 32, "text": "6. two mistakes", "slot": "t_head", "size": "line", "from": "two"},
+{"write": "x32", "line": 32, "text": "I going to study.", "slot": "row_2", "size": "line", "from": "I:1"},
+{"strike": "x32.0-3", "id": "k32", "at": "32:study:1"},
+{"write": "r32", "line": 32, "text": "I'm going to study.", "slot": "row_3", "size": "line", "from": "Im", "accent": ["im"]},
+{"write": "need", "line": 32, "text": "am, is, or are", "slot": "row_4", "size": "line", "from": "am", "accent": ["am", "is", "are"]},
+{"erase": "all", "at": "33:^", "keep": ["h32"]},
+{"write": "x33", "line": 33, "text": "she's going to cooks", "slot": "row_2", "size": "line", "from": "shes:1"},
+{"strike": "x33.3", "id": "k33", "at": "33:cooks"},
+{"write": "r33", "line": 33, "text": "she's going to cook", "slot": "row_3", "size": "line", "from": "shes:2", "accent": ["cook"]},
+{"erase": "all", "at": "34:^"},
+{"write": "yt", "line": 34, "text": "your turn", "slot": "pic_c", "size": "key", "from": "your:1", "accent": ["your", "turn"]},
+{"erase": "all", "at": "35:^"},
+{"write": "q1a", "line": 35, "text": "1. My parents ___ going to buy a new table.", "slot": "row_2", "size": "line", "from": "My"},
+{"write": "ch", "line": 35, "text": "Am, is, or are?", "slot": "row_3", "size": "line", "from": "Am"},
+{"draw": "tb", "figure": "table", "at": "35:table", "slot": "pic_low", "dur": 0.9},
+{"erase": ["tb"], "at": "36:^"},
+{"write": "an", "line": 36, "text": "are", "over": "q1a.3", "from": "Are:1", "accent": ["are"]},
+{"write": "they", "line": 36, "text": "My parents: they", "slot": "row_4", "size": "line", "from": "My:1", "accent": ["they"]},
+{"erase": "all", "at": "37:^"},
+{"write": "q2", "line": 37, "text": "2. Are you going to work tomorrow?", "slot": "row_1", "size": "line", "from": "are"},
+{"write": "fd", "line": 37, "text": "Tomorrow is your free day.", "slot": "row_2", "size": "line", "from": "Tomorrow:2", "accent": ["free", "day"]},
+{"write": "n38", "line": 38, "text": "No, I'm not.", "slot": "row_3", "size": "line", "from": "No", "accent": ["im", "not"]},
+{"write": "e38", "line": 38, "text": "I'm not going to work tomorrow.", "slot": "row_4", "size": "line", "from": "Im:2", "accent": ["not"]},
+{"erase": "all", "at": "39:^"},
+{"write": "h39", "line": 39, "text": "3. Put it in order.", "slot": "t_head", "size": "line", "from": "Put"},
+{"write": "k1", "line": 39, "text": "going to", "slot": "pair_l2", "size": "line", "from": "Going"},
+{"write": "k2", "line": 39, "text": "Tom", "slot": "pair_r2", "size": "line", "from": "Tom"},
+{"write": "k3", "line": 39, "text": "is", "slot": "pair_l3", "size": "line", "from": "is"},
+{"write": "k4", "line": 39, "text": "swim", "slot": "pair_r3", "size": "line", "from": "swim"},
+{"write": "o40", "line": 40, "text": "Tom is going to swim.", "slot": "row_5", "size": "line", "from": "Tom:2", "accent": ["is", "going", "to"]},
+{"erase": "all", "at": "41:^"},
+{"write": "h41", "line": 41, "text": "4. next week", "slot": "t_head", "size": "line", "from": "next"},
+{"write": "s41", "line": 41, "text": "Ask your friend.", "slot": "row_2", "size": "line", "from": "Ask"},
+{"write": "w41", "line": 41, "text": "What ___", "slot": "row_3", "size": "line", "from": "what"},
+{"erase": ["w41"], "at": "42:What"},
+{"write": "a42", "line": 42, "text": "What are you going to do next week?", "slot": "row_3", "size": "line", "from": "What", "accent": ["are"]},
+{"erase": "all", "at": "43:one"},
+{"write": "h43", "line": 43, "text": "5. one plan for this weekend", "slot": "t_head", "size": "line", "from": "one"},
+{"write": "w43", "line": 43, "text": "I'm going to ___", "slot": "row_2", "size": "line", "from": "Im"},
+{"write": "a44", "line": 44, "text": "This weekend I'm going to clean my room.", "slot": "row_4", "size": "line", "from": "This", "accent": ["im", "going", "to"]},
+{"erase": "all", "at": "45:Say"},
+{"write": "s1", "line": 45, "text": "am, is, or are", "slot": "t_head", "size": "line", "from": "am:1", "accent": ["am", "is", "are"]},
+{"write": "s2", "line": 45, "text": "going to, then the verb", "slot": "row_2", "size": "line", "from": "going:1", "accent": ["going", "to"]},
+{"write": "s4", "line": 45, "text": "The word not says no.", "slot": "row_3", "size": "line", "from": "The:2", "accent": ["not"]},
+{"write": "s5", "line": 45, "text": "To ask: am, is, or are first.", "slot": "row_4", "size": "line", "from": "To:2", "accent": ["am", "is", "are"]},
+{"write": "s6", "line": 45, "text": "I'm going to cook dinner.", "slot": "row_5", "size": "line", "from": "Im", "accent": ["im", "going", "to"]},
+{"erase": "all", "at": "46:^"},
+{"write": "h46", "line": 46, "text": "our podcast", "slot": "t_head", "size": "line", "from": "our"},
+{"draw": "man", "figure": "sitter_at_door", "at": "46:waiting", "slot": "pic_l", "dur": 1.3},
+{"write": "n1", "line": 46, "text": "Hugo", "slot": "c2_l5", "size": "cell", "from": "Hugo"},
+{"write": "n2", "line": 46, "text": "Teo", "slot": "c2_r5", "size": "cell", "from": "Teo"},
+{"draw": "msg", "figure": "ns05_letter", "at": "46:message", "slot": "pic_r", "dur": 0.9},
+{"erase": "all", "at": "47:What", "keep": ["h46"]},
+{"write": "w47", "line": 47, "text": "What is it?", "slot": "row_2", "size": "line", "from": "What"},
+{"write": "l47", "line": 47, "text": "I'm going to give them ___", "slot": "row_4", "size": "line", "from": "Im"},
+{"erase": "all", "at": "48:^"},
+{"card": "podcast", "at": "48:podcast"}
+]}

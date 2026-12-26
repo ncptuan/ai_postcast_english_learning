@@ -4,7 +4,7 @@
 
 ## Ý chính
 
-Hiện tại tiếp diễn (am / is / are + -ing) cho việc đang xảy ra.
+Hiện tại tiếp diễn (am / is / are + -ing) cho việc đang xảy ra, gồm cả việc tạm thời: khẳng định, rút gọn, phủ định, câu hỏi, trả lời ngắn, chính tả -ing, từ báo hiệu, khi nào không dùng.
 
 ## Câu chung
 
@@ -18,7 +18,7 @@ Lấy nguyên văn từ podcast.
 
 | Bên | Nội dung |
 | --- | --- |
-| Chỉ lesson dạy | Ghép be + -ing, study → studying, Ibrahim is studying medicine (tình huống dài hơn), not, câu hỏi Are you / What are you doing, ba câu hỏi |
+| Chỉ lesson dạy | Mọi ngôi và dạng rút gọn, trả lời ngắn, câu hỏi What, chính tả -ing, việc tạm thời, từ báo hiệu, phân biệt với present simple, like / know / want, ba lỗi hay gặp, năm câu tự làm |
 | Chỉ podcast có | Chuyện Yara học trang cuối ở nhà Narron, mưa, cuộc gọi và tin nhắn của John |
 
 ## Việc giao nghe
@@ -31,7 +31,7 @@ Yara đọc một câu hỏi của anh trên điện thoại, mở đầu bằng
 
 | Bên | Tiêu đề |
 | --- | --- |
-| Lesson | Present continuous: I'm studying, it's raining \| Am, is, are + -ing \| Narron English Lesson |
+| Lesson | Present continuous: am, is, are + -ing \| Questions, short answers, spelling \| Narron English Lesson |
 | Podcast (đã có, giữ nguyên) | Say what is happening in English \| Last page before home, American accent \| Narron English Podcast |
 
 ## Link YouTube

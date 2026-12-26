@@ -1,44 +1,49 @@
 # A1-05 — Lesson
 
-Bộ này của video **lesson**. Bộ của podcast ở `../A1-05/`.
+Bộ này của video **lesson**. Bộ của podcast ở `../../podcast/long/`.
 
-File: `publish/media/A1-05/lesson/long/A1-05-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `A1-05-lesson.en.srt` (tiếng Anh, đủ cả bài).
+File: `publish/media/A1-05/lesson/long/A1-05-lesson.mp4`. Thumbnail: `wide.jpg`. Phụ đề: tải `A1-05-lesson.en.srt` (tiếng Anh, đủ cả bài; làm khi render).
 
 ## Tiêu đề
 
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-A1-05 | Lesson | In, on, at: which one do you say? | Prepositions of place, English lesson
+A1-05 | Lesson | Prepositions of place and directions | In, on, at, turn left, don't
 ```
 
-Tiền tố `A1-05 | Lesson` cho biết tập và loại video; sau đó là in, on, at.
+Tiền tố `A1-05 | Lesson` cho biết tập và loại video; sau đó là chủ điểm và những chữ người học hay gõ để tìm.
 
 ## Mô tả
 
 Dán vào ô Description.
 
 ```text
-In, on, at: which one do you say?
+Prepositions of place and directions.
 
-A short chalkboard lesson in easy English. Narron writes each word on the board as you hear it.
+A full chalkboard lesson in easy English. Narron writes the words on the board as you hear them.
 
-In is for inside: I am in the kitchen. They live in Helsinki.
-On is for a surface, a street, or a bus: The books are on the desk. Our shop is on the High Street. He's on the bus now.
-At is for a point, or a place where we do something: The children are at school. I'm at work. Come and sit at the table.
+What does it look like? A small word before a noun, a question with where, and a command: in the kitchen, Where is the bank?, Open the door.
+How do we make a command? Start with the verb. To say no, put don't first: Don't be late.
+When do we use in, on, and at? In for inside, on for a surface or a street, at for a point: The books are on the desk.
+Where is it? Next to, near, under, in front of, behind: The bank is next to the shop.
+How do you show the way? Straight ahead, turn left, turn right, on the left, on the right: Go to the end of the street and turn right.
+Which words do we learn as one piece? At home, at school, at work: I'm at home.
+When do we not say on? With a small car or a taxi: Dad is in a taxi.
+Common mistakes: don't say "in the left". Say "on the left".
 
-At the end, it's your turn: three sentences with one word missing.
+At the end, it's your turn: four questions, with time to say your answer.
 
-Then listen to the podcast. Linnea is helping her mum find the way to her shop. Her mum has a paper with directions, but one small word is wrong. Is it in, on, or at?
+Then listen to the podcast A1-05. Linnea is waiting in a shop. Her mum, Aino, is on a bus and needs to find that shop. When Aino gets off the bus, where is the hotel?
 
-Tell someone where you are right now, with in, on, or at.
+Where are you right now? Answer in one line, with in, on, or at.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
 Facebook: https://www.facebook.com/profile.php?id=61596346096803
 Apple Podcast: https://podcasts.apple.com/us/podcast/narron-english-podcast/id6837269240
 
-#Narron #InOnAt
+#Narron #PrepositionsOfPlace
 ```
 
 ## Bản dịch tiếng Việt
@@ -48,32 +53,37 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-A1-05 | Lesson | In, on, at: bạn nói từ nào? | Giới từ chỉ nơi chốn, bài học tiếng Anh
+A1-05 | Lesson | Giới từ chỉ nơi chốn và chỉ đường | In, on, at, turn left, don't
 ```
 
 ### Mô tả
 
 ```text
-In, on, at: bạn nói từ nào?
+Giới từ chỉ nơi chốn và chỉ đường.
 
-Bài học ngắn trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
+Bài học đầy đủ trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
 
-In dùng khi ở bên trong: I am in the kitchen. They live in Helsinki.
-On dùng cho bề mặt, con phố, hoặc xe buýt: The books are on the desk. Our shop is on the High Street. He's on the bus now.
-At dùng cho một điểm, hoặc nơi ta làm việc gì đó: The children are at school. I'm at work. Come and sit at the table.
+Câu trông thế nào? Một từ nhỏ đứng trước danh từ, câu hỏi với where, và câu mệnh lệnh: in the kitchen, Where is the bank?, Open the door.
+Câu mệnh lệnh làm thế nào? Bắt đầu bằng động từ. Muốn nói đừng thì đặt don't lên đầu: Don't be late.
+Khi nào dùng in, on, at? In là ở bên trong, on là trên bề mặt hoặc trên một con phố, at là tại một điểm: The books are on the desk.
+Nó ở đâu? Next to, near, under, in front of, behind: The bank is next to the shop.
+Chỉ đường thế nào? Straight ahead, turn left, turn right, on the left, on the right: Go to the end of the street and turn right.
+Cụm nào nên học liền một khối? At home, at school, at work: I'm at home.
+Khi nào không nói on? Với ô tô nhỏ hoặc taxi: Dad is in a taxi.
+Lỗi hay gặp: đừng nói "in the left". Hãy nói "on the left".
 
-Cuối bài đến lượt bạn: ba câu, mỗi câu thiếu một từ.
+Cuối bài đến lượt bạn: bốn câu hỏi, có thời gian để bạn nói câu trả lời.
 
-Sau đó hãy nghe podcast. Linnea đang giúp mẹ tìm đường đến cửa hàng của mẹ. Mẹ có tờ giấy chỉ đường, nhưng một từ nhỏ bị sai. Là in, on, hay at?
+Sau đó hãy nghe podcast A1-05. Linnea đang đợi trong một cửa hàng. Mẹ của Linnea, Aino, đang ở trên xe buýt và cần tìm cửa hàng đó. Khi Aino xuống xe, khách sạn ở đâu?
 
-Hãy nói cho ai đó biết bạn đang ở đâu, bằng in, on, hoặc at.
+Bây giờ bạn đang ở đâu? Trả lời bằng một câu tiếng Anh, dùng in, on, hoặc at.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
 Facebook: https://www.facebook.com/profile.php?id=61596346096803
 Apple Podcast: https://podcasts.apple.com/us/podcast/narron-english-podcast/id6837269240
 
-#Narron #InOnAt
+#Narron #PrepositionsOfPlace
 ```
 
 ## Link qua lại

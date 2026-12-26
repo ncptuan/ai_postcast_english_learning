@@ -2,10 +2,13 @@
 
 Everything printed here can end up in a public log, so Claude's own words are never printed.
 The full transcript goes to a file that the caller keeps private.
+
+    python3 working-space/tools/auto/run_step.py write A1-02 --only lesson     print the task, to do the step by hand
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import re
@@ -14,7 +17,8 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-STEPS = {k: v for k, v in json.loads((HERE / "steps.json").read_text(encoding="utf-8")).items() if k != "_note"}
+TEXTS = json.loads((HERE / "steps.json").read_text(encoding="utf-8"))
+STEPS = {k: v for k, v in TEXTS.items() if not k.startswith("_")}
 # Only these reach Claude. Keys for R2 and GitHub never do.
 KEEP_ENV = re.compile(r"^(PATH|HOME|USER|LOGNAME|SHELL|LANG|LC_.*|TERM|TMPDIR|TZ|CI|UV_.*|PLAYWRIGHT_.*|CLAUDE_CODE_OAUTH_TOKEN)$")
 BASE_TOOLS = ["Read", "Write", "Edit", "Glob", "Grep", "Skill", "TodoWrite"] + [
@@ -45,9 +49,11 @@ class StepFailed(Exception):
         self.kind = kind
 
 
-def prompt(step: str, ident: str, review: str = "", note: str = "") -> str:
+def prompt(step: str, ident: str, review: str = "", note: str = "", only: str = "") -> str:
+    """The whole text of one step. `only` is "lesson" when the podcast is finished and only the lesson is made again."""
     spec, ep = STEPS[step], f"working-space/episodes/scenario/{ident}"
-    text = RULES.format(skill=spec["skill"]) + "\n" + spec["task"].replace("{REVIEW}", review).replace("{EP}", ep).replace("{ID}", ident)
+    task = spec[f"{only}_only" if only else "task"].replace("{BOARD}", TEXTS["_board"])
+    text = RULES.format(skill=spec["skill"]) + "\n" + task.replace("{REVIEW}", review).replace("{EP}", ep).replace("{ID}", ident)
     text += COUNT_MARKER if spec.get("count_marker") else CHECK_MARKER if spec.get("check_marker") else ""
     return text + (f"\n\n{note}" if note else "")
 
@@ -98,13 +104,25 @@ def environment() -> dict:
     return env | {"AUTO_WORKFLOW": "1", "CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1"}   # the token stays out of Claude's own shell commands
 
 
-def run(root: Path, step: str, ident: str, claude: dict, transcript: Path, review: str = "", note: str = "") -> dict:
+def run(root: Path, step: str, ident: str, claude: dict, transcript: Path, review: str = "", note: str = "", only: str = "") -> dict:
     started = time.time()
     try:
-        done = subprocess.run(command(step, prompt(step, ident, review, note), claude), cwd=root, env=environment(),
+        done = subprocess.run(command(step, prompt(step, ident, review, note, only), claude), cwd=root, env=environment(),
                               capture_output=True, text=True, timeout=3600, stdin=subprocess.DEVNULL)
     except subprocess.TimeoutExpired as exc:
         raise StepFailed("transient", "quá 60 phút") from exc
     transcript.parent.mkdir(parents=True, exist_ok=True)
     transcript.write_text(done.stdout + "\n" + done.stderr, encoding="utf-8")
     return outcome(done.stdout, done.stderr, done.returncode) | {"secs": round(time.time() - started)}
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description="Print the task of one step, as the workflow gives it to Claude.")
+    ap.add_argument("step", choices=STEPS)
+    ap.add_argument("id")
+    ap.add_argument("--only", default="", choices=["", "lesson"])
+    ap.add_argument("--review", default="", help="apply, recheck: the review file")
+    a = ap.parse_args()
+    if a.only and f"{a.only}_only" not in STEPS[a.step]:
+        raise SystemExit(f"{a.step} is not part of a run that only makes the {a.only}")
+    print(prompt(a.step, a.id, a.review, "", a.only))

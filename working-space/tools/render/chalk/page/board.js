@@ -7,7 +7,7 @@ import { FIGURES } from '/page/figures.js';
 
 const W = innerWidth, H = innerHeight, format = H > W ? 'vertical' : 'landscape';
 const { board, words } = window.DATA;
-const ACCENT = 'yellow', ERASE = .35, LEAD = .4, TAIL = .8, WAIT = .8;
+const ACCENT = 'yellow', ERASE = .35, LEAD = .4, TAIL = .8, WAIT = .8, HOLD = 1, BARE = 3;
 // Board colours. `green` was picked by Narron; window.DATA.theme picks another one.
 const THEMES = {
   dark:  { slate: '#0f1c15', shade: .035, wood: '#6b4a2b', edge: '#3d2915' },
@@ -208,10 +208,13 @@ const LAYOUT = {
 //   tl_line                the timeline and what is drawn on it; tl_start and tl_now are the labels under it
 //   tl_pic tl_say tl_say2  under the timeline: a picture and two sentences beside it; or tl_row1..tl_row3; or row_4 and row_5
 //   pic_c, or pic_l pic_r  pictures between t_head and row_5; pic_low is a small one under row_3
+//   st_1..st_3             a list of steps that stays, on top (vertical) or on the left (landscape), size "step"
+//   wk_1..wk_3             the room beside that list; or wk_pic, or wk_l and wk_r, for pictures, with wk_3 under them
+//   do_1..do_6             a list of things to do, under t_head
 //   card_*                 the podcast card at the end, drawn by the `card` op
 {
   const grid = format === 'vertical'
-    ? { head: [60, 180, 960, 150], rows: [60, 180, 960, 190, 220], y: [370, 510, 660, 810, 960, 1110], h: 130, three: [[40, 240], [312, 330], [690, 345]], two: [[45, 415], [475, 560]] }
+    ? { head: [60, 180, 960, 150], rows: [60, 180, 960, 190, 220], y: [370, 510, 660, 810, 960, 1110], h: 130, three: [[40, 240], [312, 330], [690, 345]], two: [[45, 415], [470, 550]] }
     : { head: [90, 80, 1740, 140], rows: [90, 80, 1740, 150, 172], y: [235, 355, 470, 585, 700, 815], h: 105, three: [[210, 470], [725, 470], [1240, 470]], two: [[130, 790], [1000, 790]] };
   LAYOUT.t_head = grid.head;
   const [x, y, w, h, step] = grid.rows;
@@ -222,23 +225,29 @@ const LAYOUT = {
     grid.two.forEach(([cx, cw], c) => { LAYOUT[r ? `c2_${'lr'[c]}${r}` : `c2_h${'lr'[c]}`] = [cx, top, cw, grid.h]; });
   });
   const more = format === 'vertical'
-    ? { ex: [370, 165, 150, [45, 290], [355, 680]], pair: [[50, 580], [660, 370]] }
+    ? { ex: [370, 165, 150, [45, 290], [355, 680]], pair: [[50, 575], [645, 370]] }
     : { ex: [240, 132, 118, [130, 420], [590, 1200]], pair: [[90, 1040], [1190, 640]] };
   for (let i = 0; i < 5; i++) {
     const [top, gap, tall, word, say] = more.ex;
     [[`ex_w${i + 1}`, word], [`ex_s${i + 1}`, say]].forEach(([name, [cx, cw]]) => { LAYOUT[name] = [cx, top + i * gap, cw, tall]; });
     more.pair.forEach(([cx, cw], c) => { LAYOUT[`pair_${'lr'[c]}${i + 1}`] = [cx, y + i * step, cw, h]; });
   }
+  // lines that all begin at the left edge, as in a list
+  const list = (name, n, [x, y, w, h], step) => Object.fromEntries(Array.from({ length: n }, (_, i) => [`${name}_${i + 1}`, [x, y + i * step, w, h, 'left']]));
   Object.assign(LAYOUT, format === 'vertical' ? {
     duo_w1: [60, 190, 480, 190], duo_p1: [620, 165, 300, 300], duo_s1: [60, 480, 960, 170], duo_w2: [60, 740, 480, 190], duo_p2: [620, 715, 300, 300], duo_s2: [60, 1030, 960, 170],
     tl_line: [60, 120, 960, 960], tl_start: [149, 660, 360, 110], tl_now: [840, 660, 170, 110],
     tl_pic: [60, 840, 340, 340], tl_say: [420, 840, 600, 165], tl_say2: [420, 1015, 600, 165], tl_row1: [60, 830, 960, 140], tl_row2: [60, 985, 960, 140], tl_row3: [60, 1140, 960, 140],
     pic_c: [240, 420, 600, 600], pic_l: [50, 430, 480, 480], pic_r: [550, 430, 480, 480], pic_low: [380, 860, 320, 320],
+    wk_1: [60, 540, 960, 230], wk_2: [60, 790, 960, 230], wk_3: [60, 1050, 960, 230], wk_pic: [300, 550, 480, 480], wk_l: [60, 560, 460, 460], wk_r: [560, 560, 460, 460],
+    ...list('st', 3, [70, 150, 940, 105], 112), ...list('do', 6, [70, 320, 940, 150], 160),
   } : {
     duo_w1: [130, 100, 780, 170], duo_p1: [360, 290, 320, 320], duo_s1: [110, 640, 780, 170], duo_w2: [1010, 100, 780, 170], duo_p2: [1240, 290, 320, 320], duo_s2: [1030, 640, 780, 170],
     tl_line: [360, -170, 1200, 1200], tl_start: [496, 500, 400, 90], tl_now: [1400, 500, 200, 90],
     tl_pic: [150, 610, 330, 330], tl_say: [540, 615, 1290, 150], tl_say2: [540, 775, 1290, 150], tl_row1: [90, 605, 1740, 105], tl_row2: [90, 718, 1740, 105], tl_row3: [90, 831, 1740, 105],
     pic_c: [700, 235, 520, 520], pic_l: [300, 235, 520, 520], pic_r: [1100, 235, 520, 520], pic_low: [800, 590, 320, 320],
+    wk_1: [850, 110, 1010, 230], wk_2: [850, 370, 1010, 230], wk_3: [850, 650, 1010, 230], wk_pic: [1115, 130, 480, 480], wk_l: [850, 130, 480, 480], wk_r: [1380, 130, 480, 480],
+    ...list('st', 3, [80, 150, 730, 110], 140), ...list('do', 6, [90, 225, 1740, 106], 112),
   });
   Object.assign(LAYOUT, format === 'vertical'
     ? { card_box: [130, 380, 820, 520], card_name: [170, 465, 740, 160], card_id: [170, 660, 740, 240], card_arrow: [390, 930, 300, 300] }
@@ -246,7 +255,7 @@ const LAYOUT = {
 }
 // `size` picks the largest letters a slot may get: "key" for the one big word, "line" for lines under one another,
 // "cell" inside a table, so that words side by side are equally big.
-const CAPS = format === 'vertical' ? { key: 180, text: 128, line: 92, cell: 60, t3: 56 } : { key: 140, text: 100, line: 84, cell: 64, t3: 64 };
+const CAPS = format === 'vertical' ? { key: 180, text: 128, line: 92, cell: 60, t3: 56, step: 60 } : { key: 140, text: 100, line: 84, cell: 64, t3: 64, step: 50 };
 
 const isBlank = w => /^_{3,}$/.test(w);    // ___ is 3 caps wide; more underscores, wider
 const norm = s => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]/g, '');
@@ -263,10 +272,18 @@ function anchor(a) {                       // "line:word" or "line:word:nth" or 
 await loadSvgFont('/fonts/EMSDelight.svg');
 installDeposit();
 
+// A check asks where a stroke stands, not how its chalk looks. DATA.quick leaves out the slow drawing; the box is the one bake() makes.
+const paint = !window.DATA.quick ? bake : (s, R) => {
+  if (s.o.outline) return bake(s, R);
+  const dust = s.o.specks ?? 1, edge = s.w * 1.4 + 1 + (dust ? Math.min(s.w * 3.2, 34) + 4 : 2), xs = s.pts.map(p => p[0]), ys = s.pts.map(p => p[1]);
+  const x0 = Math.min(...xs) - edge, y0 = Math.min(...ys) - edge, x1 = Math.max(...xs) + edge, y1 = Math.max(...ys) + edge + (dust ? Math.min(s.w * 2, 20) : 0);
+  s.sprite = { x0, y0, W: Math.max(2, Math.ceil((x1 - x0) * R)), H: Math.max(2, Math.ceil((y1 - y0) * R)), R };
+};
 const elements = new Map(), report = { free: [], early: [], maxLag: 0, lags: [] };
 
 function add(id, strokes, t0, t1) {
-  strokes.forEach(s => bake(s, 1.25));
+  if (elements.has(id)) throw new Error(`two steps are called "${id}", so the first one would never be seen: give every step its own name`);
+  strokes.forEach(s => paint(s, 1.25));
   elements.set(id, { id, strokes, t0, t1, erase: null, words: [] });
   return elements.get(id);
 }
@@ -276,32 +293,68 @@ function schedule(strokes, t0, dur) {
   let t = t0;
   for (const s of strokes) { const d = dur * cost(s) / total; s.t0 = t; s.t1 = t + d * .94; t += d; }
 }
-function wrap(tokens, cap, maxW) {
-  const space = cap * .62, width = w => isBlank(w) ? cap * w.length : latinWidth(w, cap);
+const SPACE = .62, wide = (words, cap) => words.reduce((a, w) => a + latinWidth(w, cap), 0) + SPACE * cap * (words.length - 1);
+function wrap(tokens, cap, maxW, answers) {
+  // a blank is at least as wide as the answer that is written over it later
+  const space = cap * SPACE, width = (w, i) => isBlank(w) ? Math.max(cap * w.length, answers?.[i] ? wide(answers[i].split(' '), cap) + cap * .3 : 0) : latinWidth(w, cap);
   const lines = [[]];
   let x = 0;
-  for (const w of tokens) {
-    const wd = width(w);
+  tokens.forEach((w, i) => {
+    const wd = width(w, i);
     if (lines.at(-1).length && x + space + wd > maxW) { lines.push([]); x = 0; }
     x += (lines.at(-1).length ? space : 0) + wd;
     lines.at(-1).push({ w, wd });
-  }
+  });
   return { lines, space, fits: lines.every(l => l.reduce((a, t) => a + t.wd, 0) + space * (l.length - 1) <= maxW) };
 }
-function place(tokens, [x, y, w, h], maxCap) {
+// Where a text of two lines turns: after a sentence or a comma, or before a word that opens a new part ("at", "and", "like").
+// Not after a number, "the" or "to", and no word stands alone. Among places as good as each other, the one that shares the words out evenly.
+const OPENS = /^(and|or|but|so|because|when|if|than|like|to|in|on|at|for|from|with|before|after|about|under|behind|near|next|who|where|what|how|why|which)$/;
+const GLUED = /^(an?|the|my|your|his|her|our|their|to|of|very)$/;
+const STUCK = /^(i|im|and|or|but|word)$/;
+const SMALL = /^(in|on|at|for|from|with|how|what|which|where|who|why|when|if|because|than|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty)$/;
+const HELPS = '(?:is|are|was|were|do|does|did|ca|could|wo|have|has)nt|am|is|are|was|were|do|does|did|can|could|will|would|have|has|had';
+const TIED = new RegExp(`^(next|last|every|one|two|no|this|that|he|she|it|we|they|you|its|hes|shes|not|be|${HELPS})$`), ASKS = new RegExp(`^(${HELPS}) (i|you|he|she|it|we|they)$`);
+const PAIRS = /^(next|going|have|has|had|used|want|wants|need|needs|how|able)$/;      // "going to", "next to": two words that are one
+function turn(list, space, w) {
+  const width = part => part.reduce((a, t) => a + t.wd, 0) + space * (part.length - 1), number = t => /^\d+\.$/.test(t.w);
+  return list.slice(1).map((next, i) => {
+    const parts = [list.slice(0, i + 1), list.slice(i + 1)], [a, b] = parts.map(width), last = list[i].w, word = norm(last);
+    const before = list[i - 1]?.w || '', among = /,$/.test(next.w) || (/,$/.test(before) && (/^(or|and)$/.test(next.w) || i === list.length - 2));      // inside "am, is, or are"
+    const ends = word === 'i' && before === 'and' ? 0 : word === 'to' && PAIRS.test(norm(before)) ? -.3 : GLUED.test(word) || (i && !number(list[i - 1]) && /^[A-Z][a-z]/.test(last) && /^[A-Z][a-z]|^\d/.test(next.w)) ? -1 : STUCK.test(word) ? -.8 : SMALL.test(word) ? -.6 : TIED.test(word) || isBlank(last) ? -.4 : 0;
+    const starts = PAIRS.test(word) && next.w === 'to' ? -1 : OPENS.test(norm(next.w)) ? .3 : next.w === 'of' ? -.5 : ASKS.test(`${word} ${norm(next.w)}`) ? -.3 : 0;
+    const alone = parts.some(part => part.filter(t => !number(t)).length < 2) ? -.5 : 0;
+    // after a mark one word may stand alone: "mimic: / copy the sound"
+    const sense = number(list[i]) ? -3 : /[.?!]$/.test(last) ? 1 : /[:;]$/.test(last) ? .8 : /,$/.test(last) ? (among ? -.4 : .6) : ends + starts + alone;
+    return { parts, score: Math.max(a, b) > w ? -9 : sense - Math.abs(a - b) / (a + b) };
+  }).reduce((a, b) => b.score > a.score ? b : a);
+}
+function place(tokens, [x, y, w, h, side], maxCap, answers, lines = 9) {
+  const tall = (cap, n) => cap * 1.35 + cap * 1.85 * (n - 1);
+  const fit = (cap, most) => {
+    const r = wrap(tokens, cap, w, answers), n = r.lines.length;
+    return r.fits && n <= most && tall(cap, n) <= h && !(n > 2 && r.lines.at(-1).length === 1) && r;      // no lone last word
+  };
   for (let cap = maxCap; cap > 20; cap -= 2) {
-    const r = wrap(tokens, cap, w), lh = cap * 1.85, total = cap * 1.35 + lh * (r.lines.length - 1);
-    if (!r.fits || total > h) continue;
-    if (r.lines.length > 2 && r.lines.at(-1).length === 1) continue;      // no lone last word
-    for (let narrow = w - 10; r.lines.length === 2 && r.lines[1].length === 1 && narrow > w / 2; narrow -= 10) {      // two lines: share the words out
-      const next = wrap(tokens, cap, narrow);
-      if (!next.fits || next.lines.length > 2) break;
-      if (next.lines[1].length > 1) r.lines = next.lines;
+    let r = fit(cap, lines);
+    if (!r) continue;
+    for (let c = cap - 2; c >= cap * .9 && r.lines.length > 1; c -= 2) {      // one line less is worth letters that are a little smaller
+      const flat = fit(c, r.lines.length - 1);
+      if (flat) { r = flat; cap = c; break; }
     }
-    const top = y + (h - total) / 2, out = [];
+    if (r.lines.length === 2) {
+      const full = cap;
+      let best = null;
+      for (let c = full; c >= full * .7; c -= 2) {      // and so is a better place to turn
+        const { lines: two, space } = wrap(tokens, c, w, answers), { parts, score } = turn(two.flat(), space, w), worth = score - (1 - c / full) * 1.8;
+        if (!best || worth > best.worth) best = { lines: parts, space, worth, c };
+      }
+      r = best; cap = best.c;
+    }
+    const top = y + (h - tall(cap, r.lines.length)) / 2, out = [];
     r.lines.forEach((line, i) => {
-      let X = x + (w - line.reduce((a, t) => a + t.wd, 0) - r.space * (line.length - 1)) / 2;
-      for (const t of line) { out.push({ w: t.w, x: X, by: top + cap + i * lh, wd: t.wd, cap }); X += t.wd + r.space; }
+      let X = side === 'left' ? x : x + (w - line.reduce((a, t) => a + t.wd, 0) - r.space * (line.length - 1)) / 2;
+      for (const t of line) { out.push({ w: t.w, x: X, by: top + cap + i * cap * 1.85, wd: t.wd, cap }); X += t.wd + r.space; }
     });
     return out;
   }
@@ -331,15 +384,38 @@ function wordStrokes(p, color) {
   return [...s];
 }
 
+// Where the words of a `write` stand in its slot. `most` is the largest letter it may get.
+const setOut = (op, most = Infinity) => {
+  const tokens = op.text.split(' ');
+  return place(tokens, slot(op.slot), Math.min(most, CAPS[op.size === 'cell' && op.slot.startsWith('t3_') ? 't3' : op.size || 'text']), tokens.map((w, i) => isBlank(w) &&
+    board.ops.filter(o => o.over === `${op.write}.${i}`).map(o => o.text).sort((a, b) => b.length - a.length)[0]), op.lines);
+};
+// The cells of a two-column table get one letter size: the one its longest cell needs. A cell that needs far smaller letters keeps them for itself.
+const even = new Map();
+{
+  let table = [];
+  const close = () => {
+    const top = Math.max(...table.map(c => c.cap)), cap = Math.min(...table.map(c => c.cap).filter(c => c >= top * .6));
+    table.forEach(c => even.set(c.op, Math.min(c.cap, cap)));
+    table = [];
+  };
+  for (const op of board.ops)
+    if (op.erase === 'all') close();
+    else if (op.write && !op.over && op.size !== 'key' && /^(pair|c2)_/.test(op.slot)) table.push({ op, cap: setOut(op)[0].cap });
+  close();
+}
+
 // ───── writes and draws, in order
 for (const op of board.ops) {
   if (op.write) {
     const tokens = op.text.split(' ');
     const over = op.over && written(op.over, op.from ? anchor(`${op.line}:${op.from}`) : lineWords(op.line)[0], 'over').list[0];
-    const big = op.size === 'key';
+    const big = op.size === 'key', yellow = (op.accent || []).map(norm), lost = yellow.findIndex(a => !tokens.some(w => norm(w) === a));
+    if (lost >= 0) throw new Error(`"${op.text}" has no word "${op.accent[lost]}" to colour`);
     const placed = over
-      ? [{ w: tokens[0], cap: over.cap, by: over.by - (isBlank(over.w) ? over.cap * .1 : 0), x: over.x + (over.wd - latinWidth(tokens[0], over.cap)) / 2, wd: latinWidth(tokens[0], over.cap) }]
-      : place(tokens, slot(op.slot), CAPS[op.size === 'cell' && op.slot.startsWith('t3_') ? 't3' : op.size || 'text']);
+      ? tokens.map((w, i) => ({ w, cap: over.cap, by: over.by - (isBlank(over.w) ? over.cap * .1 : 0), wd: latinWidth(w, over.cap),
+        x: over.x + (over.wd - wide(tokens, over.cap)) / 2 + (i && wide(tokens.slice(0, i), over.cap) + SPACE * over.cap) }))
+      : setOut(op, even.get(op));
     const spoken = lineWords(op.line);
     let k = op.from ? spoken.indexOf(anchor(`${op.line}:${op.from}`)) : 0;
     const el = add(op.write, [], 0, 0);
@@ -347,7 +423,7 @@ for (const op of board.ops) {
     placed.forEach((p, i) => {
       const want = isBlank(p.w) ? 'blank' : norm(p.w);
       const j = spoken.findIndex((s, n) => n >= k && norm(s.w) === want);
-      const strokes = wordStrokes(p, (op.accent || []).includes(norm(p.w)) ? ACCENT : 'white');
+      const strokes = wordStrokes(p, yellow.includes(norm(p.w)) ? ACCENT : 'white');
       let t0, dur, said = null;
       if (j >= 0) {
         const s = said = spoken[j]; k = j + 1;
@@ -357,19 +433,29 @@ for (const op of board.ops) {
         const lag = t0 + dur - s.t1; report.maxLag = Math.max(report.maxLag, lag); report.lags.push([+lag.toFixed(2), op.line, p.w]);
         if (t0 < s.t0 - 1e-6) report.early.push([op.line, p.w]);
         free = s.t1;
-      } else { t0 = Math.max(free, prevEnd); dur = .3; report.free.push([op.line, p.w]); }
+      } else { t0 = Math.max(free, prevEnd); dur = .3; if (!isBlank(p.w)) report.free.push([op.line, p.w]); }
       schedule(strokes, t0, dur); prevEnd = t0 + dur;
-      strokes.forEach(s => bake(s, 1.25));
+      strokes.forEach(s => paint(s, 1.25));
       el.words.push({ ...p, strokes, said });
       el.strokes.push(...strokes);
     });
     el.t0 = el.strokes[0].t0; el.t1 = prevEnd; el.key = big;
   } else if (op.draw) {
-    const start = anchor(op.at).t0 + (op.delay || 0), [x, y, w, h] = slot(op.slot);
     if (!FIGURES[op.figure]) throw new Error('no figure ' + op.figure);
-    const size = Math.min(w, h), ox = x + (w - size) / 2, oy = y + (h - size) / 2;
-    const strokes = FIGURES[op.figure].map(poly => new Stroke(poly.map(([px, py]) => [ox + px * size / 100, oy + py * size / 100]),
-      { w: Math.max(5, size * .013), color: op.color || 'white', wob: size * .0035, wav: size * .3, taper: .15 }));
+    let start = anchor(op.at).t0 + (op.delay || 0), size, sy, ox, oy, thick;
+    if (op.on) {                            // a mark right above a word, as a teacher shows where the voice goes up or down
+      const { list: [p], from } = written(op.on, anchor(op.at), 'on'), id = op.on.split('.')[0], first = elements.get(id).words[0];
+      const box = [0, 1].flatMap(k => { const all = FIGURES[op.figure].flat().map(q => q[k]); return [Math.min(...all), Math.max(...all)]; });
+      const under = board.ops.find(o => o.write === id), room = p.by === first.by && !under.over ? p.by - p.cap - slot(under.slot)[1] : 0;      // more room above the first line than between two
+      const wide = Math.max(p.cap * 1.3, Math.min(p.wd, p.cap * 2)), tall = p.cap * .1 + Math.max(p.cap * .34, Math.min(p.cap * .7, room));
+      size = 100 * wide / (box[1] - box[0]); sy = 100 * tall / (box[3] - box[2]); thick = p.cap * .09; start = Math.max(start, from);
+      ox = p.x + p.wd / 2 - (box[0] + box[1]) / 2 * size / 100; oy = p.by - p.cap * 1.14 - box[3] * sy / 100;
+    } else {
+      const [x, y, w, h] = slot(op.slot);
+      size = Math.min(w, h); thick = size * .013; ox = x + (w - size) / 2; oy = y + (h - size) / 2;
+    }
+    const strokes = FIGURES[op.figure].map(poly => new Stroke(poly.map(([px, py]) => [ox + px * size / 100, oy + py * (sy || size) / 100]),
+      { w: Math.max(5, thick), color: op.color || 'white', wob: size * .0035, wav: size * .3, taper: .15, ...(sy && { press: 1 }) }));
     schedule(strokes, start, op.dur || 1);
     add(op.draw, strokes, start, start + (op.dur || 1));
   } else if (op.strike) {
@@ -411,6 +497,9 @@ function hurry(e, at) {
   for (const s of tail(e)) { s.t0 = from + (s.t0 - from) * rate; s.t1 = from + (s.t1 - from) * rate; }
   e.t1 = at;
 }
+// What is written last has to stand HOLD seconds, or nobody can read it. Before the first word of a line the voice can
+// wait: `gap` is the silence that line needs (render.mjs holds). In the middle of a line it cannot, so that is a mistake in board.json.
+const holds = [], underlines = new Set(board.ops.filter(o => o.underline).map(o => o.id));
 for (const op of board.ops) {
   if (!op.erase) continue;
   const planned = op.at.endsWith(':^') ? anchor(op.at).t0 - LEAD : anchor(op.at).t0;
@@ -425,8 +514,11 @@ for (const op of board.ops) {
     return part;
   });
   const at = Math.max(planned, ...targets.map(soonest)), group = { at, planned, box: null };
+  const line = +op.at.split(':')[0], start = anchor(op.at) === lineWords(line)[0];
+  const last = targets.filter(e => start || !underlines.has(e.id)).reduce((a, b) => a && a.t1 > b.t1 ? a : b, null);
+  if (last && planned - last.t1 < HOLD - 1e-3) holds.push({ at: op.at, line, start, stood: planned - last.t1, gap: HOLD - (planned - last.t1), what: last.words.map(p => p.w).join(' ') || last.id });
   for (const e of targets) {
-    if (at > planned + WAIT) throw new Error(`erase at ${op.at} (${planned.toFixed(1)} s) cuts ${e.id}, which is written until ${e.t1.toFixed(1)} s: erase at a later word, or keep ${e.id}`);
+    if (at > planned + WAIT && !(start && window.DATA.waits)) throw new Error(`erase at ${op.at} (${planned.toFixed(1)} s) cuts ${e.id}, which is written until ${e.t1.toFixed(1)} s: erase at a later word, or keep ${e.id}`);
     if (e.t1 > at + 1e-3) hurry(e, at);
     e.erase = group;
     for (const s of e.strokes) {
@@ -440,7 +532,9 @@ for (const op of board.ops) {
 for (const op of board.ops) {
   if (!op.over) continue;
   const id = op.over.split('.')[0], under = elements.get(id).words[+op.over.split('.')[1]], gone = elements.get(op.over)?.erase || elements.get(id).erase;
-  if (!isBlank(under.w) && norm(under.w) !== norm(op.text) && !(gone && gone.planned <= elements.get(op.write).t0 + .05)) throw new Error(`over ${op.over}: "${under.w}" is still on the board; erase it first`);
+  if (isBlank(under.w) || (gone && gone.planned <= elements.get(op.write).t0 + .05)) continue;
+  if (norm(under.w) !== norm(op.text)) throw new Error(`over ${op.over}: "${under.w}" is still on the board; erase it first`);
+  if (under.w !== op.text) throw new Error(`over ${op.over}: "${op.text}" goes on "${under.w}" and would stand beside it, not on it; write the text exactly as it is on the board, with its comma, full stop and capital letter`);
 }
 // The voice says "the podcast is next"; the viewer has to see which one.
 if (![...elements.values()].some(e => !e.erase && e.words.some(p => p.w === board.id)))
@@ -450,14 +544,26 @@ if (![...elements.values()].some(e => !e.erase && e.words.some(p => p.w === boar
 const clashes = [];
 {
   const until = e => e.erase ? e.erase.planned : Infinity, seen = (a, b) => a.t0 < until(b) - .05 && b.t0 < until(a) - .05;
-  const over = new Set(board.ops.filter(o => o.over).map(o => o.write)), drawn = new Set(board.ops.filter(o => o.draw).map(o => o.draw));
+  const under = new Map(board.ops.filter(o => o.over).map(o => [o.write, o.over])), drawn = new Set(board.ops.filter(o => o.draw).map(o => o.draw));
+  const home = spot => under.has(spot.split('.')[0]) ? home(under.get(spot.split('.')[0])) : spot;      // a word written over another one stands in its place
   const ink = p => [p.x, p.by - p.cap, p.x + p.wd, p.by + p.cap * .12];
-  const words = [...elements.values()].flatMap(e => e.words.map((p, i) => ({ e: elements.get(`${e.id}.${i}`) || e, w: p.w, box: ink(p), id: e.id })));
+  const words = [...elements.values()].flatMap(e => e.words.map((p, i) => ({ e: elements.get(`${e.id}.${i}`) || e, w: p.w, box: ink(p), id: e.id, home: home(`${e.id}.${i}`), near: under.has(e.id) ? p.cap * .15 : 0 })));
   for (const [i, a] of words.entries()) {
-    for (const b of words.slice(i + 1)) if (a.id !== b.id && !over.has(a.id) && !over.has(b.id) && seen(a.e, b.e) &&
-      Math.min(a.box[2], b.box[2]) - Math.max(a.box[0], b.box[0]) > 6 && Math.min(a.box[3], b.box[3]) - Math.max(a.box[1], b.box[1]) > 6) clashes.push([+Math.max(a.e.t0, b.e.t0).toFixed(1), a.w, b.w]);
+    for (const b of words.slice(i + 1)) if (a.id !== b.id && a.home !== b.home && seen(a.e, b.e) &&
+      Math.min(a.box[2], b.box[2]) - Math.max(a.box[0], b.box[0]) > (-Math.max(a.near, b.near) || 6) && Math.min(a.box[3], b.box[3]) - Math.max(a.box[1], b.box[1]) > 6) clashes.push([+Math.max(a.e.t0, b.e.t0).toFixed(1), a.w, b.w]);
     for (const f of elements.values()) if (drawn.has(f.id) && seen(a.e, f) && f.strokes.some(s => s.pts.some(([x, y]) => x > a.box[0] + 6 && x < a.box[2] - 6 && y > a.box[1] + 6 && y < a.box[3] - 6)))
       clashes.push([+Math.max(a.e.t0, f.t0).toFixed(1), a.w, `(${f.id})`]);
+  }
+}
+
+// The voice goes on and nothing stands on the board for BARE seconds or more.
+const empty = [];
+{
+  let now = 0;
+  const spot = t => { const w = words.findLast(w => w.t0 <= t + 1e-6) || words[0]; return `${w.line}:${norm(w.w)}`; };
+  for (const e of [...elements.values()].filter(e => e.strokes.length).sort((a, b) => a.t0 - b.t0)) {
+    if (e.t0 - now >= BARE) empty.push([spot(now), spot(e.t0), +(e.t0 - now).toFixed(1)]);
+    now = Math.max(now, e.erase ? e.erase.at : Infinity);
   }
 }
 
@@ -572,4 +678,8 @@ window.REPORT = report;
 window.CUES = cues.map(({ line, t0, end, text, hidden }) => ({ line, t0, end, text, hidden }));
 window.OVERLAPS = overlaps;
 window.CLASHES = clashes;
+window.HOLDS = holds;
+window.EMPTY = empty;
+window.SLOTS = LAYOUT;
+window.PLACES = [...elements.values()].flatMap(e => e.words.map(({ w, x, by, wd, cap, strokes }) => ({ id: e.id, w, x, by, wd, cap, yellow: strokes?.[0].o.color === ACCENT })));
 window.READY = true;

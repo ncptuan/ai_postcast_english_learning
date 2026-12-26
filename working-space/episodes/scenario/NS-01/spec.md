@@ -123,6 +123,22 @@ Trong tập này không nói:
 
 What's your name? trong bài này là ví dụ nối âm [1]. Poster Core Inventory in cùng chuỗi đó trong Spoken Interaction của khối hết bậc A1, cạnh How old are you?, là câu hỏi cá nhân [12]. Câu đó không thành câu hỏi tên của tập này, và không thành bài nối âm.
 
+## Lời hướng dẫn của Narron cho lesson
+
+Mục này là **lời khuyên của Narron**, không phải lời của bài note.com và không phải lời nhà xuất bản nào. Lesson không được gán câu nào ở đây cho người viết. Nó chỉ dùng cho lesson, podcast không dựa vào nó. Các số là mốc để bắt đầu, không phải quy tắc.
+
+| Việc người xem cần biết | Lời khuyên của Narron |
+| --- | --- |
+| Lấy gì | Một đoạn audio ngắn có kèm bản chữ. Hai hay ba câu là đủ để bắt đầu. Một chỗ bắt đầu cụ thể: một đoạn trong podcast của Narron; video hiện chữ dạng phụ đề, nên lần nghe đầu đừng nhìn |
+| Script | The script is the written words. In a video, that can be the subtitles. |
+| Làm gì để hiểu | Từ mới (chưa biết): tìm nghĩa. Âm bỏ sót (biết từ mà không nghe ra): phát lại đoạn đó |
+| Đọc hiểu mà chưa theo được | Phát lại, mắt nhìn chữ, đến khi theo được |
+| Nói thế nào | Bước ba là "copy the voice". Cách dễ: phát một câu, nghe hết, dừng audio, rồi nói lại như giọng đó, cùng tốc độ. Xong mới sang câu sau. Nói cùng lúc với giọng thuộc NS-02, không dạy ở đây |
+| Mấy lần | Bắt đầu với ba lần mỗi câu |
+| Biết là được | Phát lại cả đoạn, không nhìn chữ, mở ghi chép: nghe ra một phần trước đó bỏ sót. Chưa ra thì xem lại script và làm lại |
+
+Trên bảng, ba bước (take notes, check the script, copy the voice) đứng thành một danh sách.
+
 ## Nguồn
 
 [1] 小森谷 友美. 「リスニング力を、30日で爆上がりさせた方法。」 note.com. 2025-08-15. Đọc 2026-11-18. Bản tiếng Nhật là chữ của người viết. https://note.com/chinana/n/na2f369ffd9c7

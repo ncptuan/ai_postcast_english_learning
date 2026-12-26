@@ -207,6 +207,22 @@ Trong tập này không nói:
 - perfectly, more natural, và super powerful là thước phát âm hoặc fluency đã đo [3]. Đó là chữ một bình luận. Hàng NS-05 và NS-06 giữ chỗ bài báo đo.
 - 8 lên 23, hoặc 27, là đích của người học trong tập. Các điểm đó có trên cùng bài [1] [2]. NS-01 để chúng ngoài đích của phiếu.
 
+## Lời hướng dẫn của Narron cho lesson
+
+Mục này là **lời khuyên của Narron**, không phải lời của bài note.com, của một bình luận hay của nhà xuất bản nào. Lesson không được gán câu nào ở đây cho người viết. Nó chỉ dùng cho lesson, podcast không dựa vào nó. Các số là mốc để bắt đầu (this is a start, not a rule), không phải quy tắc.
+
+| Việc người xem cần biết | Lời khuyên của Narron |
+| --- | --- |
+| Lấy đoạn nào | Một đoạn audio có bản chữ, một câu người xem cần dùng. Một chỗ lấy cụ thể: podcast của Narron; chữ đứng trên màn hình, nên lần đầu nhìn đi chỗ khác |
+| Dài chừng nào | Bắt đầu rất nhỏ: một câu, vài giây. Sau này thử khoảng 30 giây, từ video hoặc podcast |
+| Trước khi lặp | Nhìn chữ và hiểu câu nói gì |
+| Lặp thế nào | Phát đoạn đó và nói cùng người nói, cùng lúc. Nhanh quá thì nói phần đầu trước, rồi thêm phần sau |
+| Mấy lần một ngày | Bắt đầu với năm lần. Đây là chỗ bắt đầu, không phải quy tắc. Còn khó thì làm thêm |
+| Mấy ngày | Ba ngày liền, cùng một đoạn |
+| Bị tắc | Nói lại câu. Get stuck nghĩa là không đi tiếp được |
+| Có được dừng video không | Vẫn dừng được khi cần |
+| Biết là được | Ngày thứ ba, không nhìn chữ, nói cùng người nói: đi được đến cuối cùng nhau, không phải dừng. Chưa được thì giữ đoạn đó thêm một ngày |
+
 ## Nguồn
 
 [1] 小森谷 友美. 「リスニング力を、30日で爆上がりさせた方法。」 note.com. Dòng ngày trên trang: 2025年8月15日 11:05. Schema của trang in datePublished 2025-08-15T11:05:10+09:00 và dateModified 2026-04-17T08:50:09+09:00. Đọc 2026-12-10. Bản tiếng Nhật là chữ của người viết. Mười lần nằm ở mục 5. Hai mẹo ngắn nằm ở mục «効果の上がるシャドーイングのコツ». https://note.com/chinana/n/na2f369ffd9c7
