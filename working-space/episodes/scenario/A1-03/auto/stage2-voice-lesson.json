@@ -1,0 +1,225 @@
+{
+ "seconds": 419.53,
+ "lines": 47,
+ "words": 766,
+ "again": [
+  3,
+  6,
+  44
+ ],
+ "listen": [
+  {
+   "line": 2,
+   "at": "0:09",
+   "who": "Narron",
+   "text": "I'm Narron, and today we'll learn the present continuous, part by part.",
+   "missed": [
+    "narron"
+   ],
+   "extra": [
+    "naren"
+   ],
+   "misread": false
+  },
+  {
+   "line": 3,
+   "at": "0:14",
+   "who": "Narron",
+   "text": "Here is the big idea. The present continuous is for an action that is happening now. We use am, is, or are, and a verb with ing.",
+   "missed": [],
+   "extra": [
+    "or",
+    "est"
+   ],
+   "misread": false
+  },
+  {
+   "line": 4,
+   "at": "0:27",
+   "who": "Narron",
+   "text": "First, how do we make it? I am cooking. He is cooking. They are cooking.",
+   "missed": [
+    "first"
+   ],
+   "extra": [],
+   "misread": false
+  },
+  {
+   "line": 5,
+   "at": "0:35",
+   "who": "Narron",
+   "text": "With I, use am. With he, she, and it, use is. With you, we, and they, use are. We are eating.",
+   "missed": [
+    "use",
+    "is"
+   ],
+   "extra": [
+    "uses"
+   ],
+   "misread": false
+  },
+  {
+   "line": 6,
+   "at": "0:45",
+   "who": "Narron",
+   "text": "When we talk, we usually make it short. I am, I'm. You are, you're. We are, we're. They are, they're.",
+   "missed": [
+    "we",
+    "are"
+   ],
+   "extra": [
+    "were",
+    "where",
+    "where"
+   ],
+   "misread": true
+  },
+  {
+   "line": 8,
+   "at": "1:07",
+   "who": "Narron",
+   "text": "To say no, put not after am, is, or are. I'm not sleeping. I'm working.",
+   "missed": [
+    "im"
+   ],
+   "extra": [
+    "are"
+   ],
+   "misread": false
+  },
+  {
+   "line": 10,
+   "at": "1:25",
+   "who": "Narron",
+   "text": "With you, we, and they, we can say aren't. You aren't listening. You're not listening is right too.",
+   "missed": [
+    "too"
+   ],
+   "extra": [
+    "to"
+   ],
+   "misread": false
+  },
+  {
+   "line": 15,
+   "at": "2:02",
+   "who": "Narron",
+   "text": "After yes, don't make it short. Don't say, yes, I'm. Say, yes, I am.",
+   "missed": [
+    "i",
+    "am"
+   ],
+   "extra": [
+    "im",
+    "are"
+   ],
+   "misread": false
+  },
+  {
+   "line": 16,
+   "at": "2:09",
+   "who": "Narron",
+   "text": "Now look at them together. She is cooking. She isn't cooking. Is she cooking? Yes, she is.",
+   "missed": [
+    "yes"
+   ],
+   "extra": [
+    "is"
+   ],
+   "misread": false
+  },
+  {
+   "line": 19,
+   "at": "2:31",
+   "who": "Narron",
+   "text": "Now, how do we make the ing word? Most verbs just add ing. Sleep, sleeping. Eat, eating.",
+   "missed": [
+    "ing"
+   ],
+   "extra": [
+    "inging"
+   ],
+   "misread": false
+  },
+  {
+   "line": 21,
+   "at": "2:49",
+   "who": "Narron",
+   "text": "A verb with E at the end usually loses the E. Make, making. Come, coming.",
+   "missed": [
+    "e"
+   ],
+   "extra": [],
+   "misread": false
+  },
+  {
+   "line": 31,
+   "at": "4:38",
+   "who": "Narron",
+   "text": "Two. Don't forget ing. Don't say, I'm study. Say, I'm studying.",
+   "missed": [
+    "ing"
+   ],
+   "extra": [
+    "and"
+   ],
+   "misread": false
+  },
+  {
+   "line": 35,
+   "at": "5:07",
+   "who": "Narron",
+   "text": "Are. My parents means they. My parents are watching TV.",
+   "missed": [
+    "they"
+   ],
+   "extra": [
+    "day"
+   ],
+   "misread": false
+  },
+  {
+   "line": 37,
+   "at": "5:23",
+   "who": "Narron",
+   "text": "Swimming. Write the M two times. She is swimming.",
+   "missed": [
+    "m",
+    "two"
+   ],
+   "extra": [
+    "m2"
+   ],
+   "misread": false
+  },
+  {
+   "line": 41,
+   "at": "5:58",
+   "who": "Narron",
+   "text": "Drinks. It's a habit, so use the present simple. My dad drinks coffee every morning.",
+   "missed": [
+    "so"
+   ],
+   "extra": [
+    "to"
+   ],
+   "misread": false
+  },
+  {
+   "line": 44,
+   "at": "6:19",
+   "who": "Narron",
+   "text": "So remember. For an action now, use am, is, or are, and then the verb with ing. She is cooking. She isn't cooking. Is she cooking?",
+   "missed": [
+    "ing"
+   ],
+   "extra": [
+    "inge",
+    "cooking",
+    "she",
+    "isnt"
+   ],
+   "misread": true
+  }
+ ]
+}

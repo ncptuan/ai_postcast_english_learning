@@ -1,323 +1,667 @@
 1
-00:00:00,000 --> 00:00:01,720
-The children sleeping.
+00:00:00,000 --> 00:00:03,840
+A friend calls and asks, what are you doing?
 
 2
-00:00:01,970 --> 00:00:03,280
-He working.
+00:00:04,090 --> 00:00:05,410
+You're in the kitchen.
 
 3
-00:00:03,280 --> 00:00:04,360
-It raining.
+00:00:05,410 --> 00:00:07,360
+You know the word cook.
 
 4
-00:00:04,570 --> 00:00:09,810
-You can guess the meaning, but one word is missing in each one.
+00:00:07,360 --> 00:00:08,780
+But what do you say?
 
 5
-00:00:09,810 --> 00:00:11,970
-Hi, I'm Narron.
+00:00:09,160 --> 00:00:14,220
+I'm Narron, and today we'll learn the present continuous, part by part.
 
 6
-00:00:11,970 --> 00:00:16,360
-In this short lesson, you will say what is happening now.
-
-7
-00:00:16,600 --> 00:00:18,340
+00:00:14,790 --> 00:00:16,580
 Here is the big idea.
 
+7
+00:00:16,890 --> 00:00:21,560
+The present continuous is for an action that is happening now.
+
 8
-00:00:18,650 --> 00:00:26,450
-For something happening now, we use am, is, or are, and then a verb with ing at the end.
+00:00:22,000 --> 00:00:27,060
+We use am, is, or are, and a verb with ing.
 
 9
-00:00:26,450 --> 00:00:27,060
-Look.
+00:00:27,940 --> 00:00:30,390
+First, how do we make it?
 
 10
-00:00:27,060 --> 00:00:28,620
-The children are sleeping.
+00:00:30,390 --> 00:00:31,510
+I am cooking.
 
 11
-00:00:28,620 --> 00:00:31,920
-Right now, they are in bed with their eyes closed.
+00:00:31,510 --> 00:00:32,950
+He is cooking.
 
 12
-00:00:31,920 --> 00:00:35,820
-Children means more than one, so we use are.
+00:00:32,950 --> 00:00:34,400
+They are cooking.
 
 13
-00:00:35,820 --> 00:00:37,500
-Then sleep gets ing.
+00:00:35,640 --> 00:00:37,520
+With I, use am.
 
 14
-00:00:37,500 --> 00:00:38,440
-Sleeping.
+00:00:37,520 --> 00:00:40,260
+With he, she, and it, use is.
 
 15
-00:00:38,820 --> 00:00:40,520
-Now it is one thing.
+00:00:40,260 --> 00:00:43,240
+With you, we, and they, use are.
 
 16
-00:00:40,520 --> 00:00:41,500
-It's raining.
+00:00:43,240 --> 00:00:44,500
+We are eating.
 
 17
-00:00:41,790 --> 00:00:44,860
-It is raining becomes it's raining.
+00:00:45,660 --> 00:00:49,400
+When we talk, we usually make it short.
 
 18
-00:00:45,120 --> 00:00:47,260
-And for me, I use am.
+00:00:49,400 --> 00:00:50,890
+I am, I'm.
 
 19
-00:00:47,510 --> 00:00:50,310
-I'm studying Italian right now.
+00:00:50,890 --> 00:00:52,540
+You are, you're.
 
 20
-00:00:50,310 --> 00:00:51,660
-Look at study.
+00:00:52,540 --> 00:00:54,970
+We are, we're.
 
 21
-00:00:51,660 --> 00:00:52,640
-The y stays.
+00:00:54,970 --> 00:00:56,570
+They are, they're.
 
 22
-00:00:52,640 --> 00:00:54,800
-Just add ing.
+00:00:57,620 --> 00:00:59,310
+He is, he's.
 
 23
-00:00:54,800 --> 00:00:56,760
-Study, studying.
+00:00:59,310 --> 00:01:01,180
+She is, she's.
 
 24
-00:00:57,110 --> 00:00:59,260
-Don't forget the little word.
+00:01:01,180 --> 00:01:02,900
+It is, it's.
 
 25
-00:00:59,260 --> 00:01:01,820
-We don't say, he working now.
+00:01:02,900 --> 00:01:05,060
+Look out of the window.
 
 26
-00:01:02,090 --> 00:01:05,230
-We say, he is working now.
+00:01:05,060 --> 00:01:06,190
+It's raining.
 
 27
-00:01:05,230 --> 00:01:09,080
-It can be a longer time too, not just this second.
+00:01:07,590 --> 00:01:12,680
+To say no, put not after am, is, or are.
 
 28
-00:01:09,080 --> 00:01:13,120
-Ibrahim is studying medicine at Bristol University.
-
-29
-00:01:13,410 --> 00:01:16,620
-It can be one person or many people.
-
-30
-00:01:16,620 --> 00:01:20,740
-We still use am, is, or are, and then ing.
-
-31
-00:01:21,000 --> 00:01:22,600
-Now say no.
-
-32
-00:01:22,600 --> 00:01:25,640
-Put not after am, is, or are.
-
-33
-00:01:25,640 --> 00:01:27,180
-I'm not doing that.
-
-34
-00:01:27,440 --> 00:01:29,990
-With you, there are two good ways.
-
-35
-00:01:29,990 --> 00:01:31,340
-You aren't listening.
-
-36
-00:01:31,340 --> 00:01:32,980
-You're not listening.
-
-37
-00:01:33,190 --> 00:01:35,760
-With I, there is only one short way.
-
-38
-00:01:35,760 --> 00:01:37,600
-We say, I'm not.
-
-39
-00:01:37,980 --> 00:01:43,000
-I'm not doing that means, no, that is not my action right now.
-
-40
-00:01:43,000 --> 00:01:44,330
-Now ask.
-
-41
-00:01:44,330 --> 00:01:45,380
-You are listening.
-
-42
-00:01:45,380 --> 00:01:47,140
-Move are to the front.
-
-43
-00:01:47,140 --> 00:01:48,280
-Are you listening?
-
-44
-00:01:48,670 --> 00:01:51,930
-To ask about the action, start with what.
-
-45
-00:01:51,930 --> 00:01:53,260
-What are you doing?
-
-46
-00:01:53,490 --> 00:01:56,340
-You can answer with the same form.
-
-47
-00:01:56,340 --> 00:01:57,460
-I'm studying.
-
-48
-00:01:57,890 --> 00:02:00,030
-And we don't use do here.
-
-49
-00:02:00,030 --> 00:02:02,240
-We don't say, do you listening?
-
-50
-00:02:02,240 --> 00:02:04,240
-We say, are you listening?
-
-51
-00:02:04,680 --> 00:02:06,190
-Now it's your turn.
-
-52
-00:02:06,190 --> 00:02:08,170
-Three small questions.
-
-53
-00:02:08,170 --> 00:02:10,240
-Say your answer out loud.
-
-54
-00:02:10,450 --> 00:02:11,660
-Number one.
-
-55
-00:02:11,660 --> 00:02:13,060
-Look, rain.
-
-56
-00:02:13,060 --> 00:02:15,620
-It, blank, raining.
-
-57
-00:02:18,650 --> 00:02:19,380
-Is.
-
-58
-00:02:19,380 --> 00:02:20,560
-It is raining.
-
-59
-00:02:20,560 --> 00:02:23,270
-It's one thing, so we use is.
-
-60
-00:02:23,270 --> 00:02:24,350
-Number two.
-
-61
-00:02:24,350 --> 00:02:25,630
-I am sleeping.
-
-62
-00:02:25,630 --> 00:02:26,620
-Say no.
-
-63
-00:02:29,490 --> 00:02:31,130
+00:01:12,680 --> 00:01:13,950
 I'm not sleeping.
 
+29
+00:01:13,950 --> 00:01:15,080
+I'm working.
+
+30
+00:01:16,310 --> 00:01:20,160
+With he, she, and it, we can say isn't.
+
+31
+00:01:20,160 --> 00:01:22,110
+She isn't working.
+
+32
+00:01:22,110 --> 00:01:23,670
+He isn't cooking.
+
+33
+00:01:25,000 --> 00:01:29,600
+With you, we, and they, we can say aren't.
+
+34
+00:01:29,600 --> 00:01:30,940
+You aren't listening.
+
+35
+00:01:30,940 --> 00:01:33,600
+You're not listening is right too.
+
+36
+00:01:33,950 --> 00:01:37,920
+To ask, put am, is, or are first.
+
+37
+00:01:37,920 --> 00:01:39,110
+You are listening.
+
+38
+00:01:39,110 --> 00:01:40,320
+Are you listening?
+
+39
+00:01:40,690 --> 00:01:43,370
+It's the same with he and she.
+
+40
+00:01:43,370 --> 00:01:45,020
+She is sleeping.
+
+41
+00:01:45,020 --> 00:01:46,220
+Is she sleeping?
+
+42
+00:01:47,620 --> 00:01:50,110
+Now, how do we answer?
+
+43
+00:01:50,110 --> 00:01:51,250
+Are you cooking?
+
+44
+00:01:51,250 --> 00:01:52,910
+Yes, I am.
+
+45
+00:01:52,910 --> 00:01:54,560
+No, I'm not.
+
+46
+00:01:55,590 --> 00:01:56,470
+Is she sleeping?
+
+47
+00:01:56,470 --> 00:01:58,600
+Yes, she is.
+
+48
+00:01:58,600 --> 00:02:00,050
+Is he sleeping?
+
+49
+00:02:00,050 --> 00:02:01,860
+No, he isn't.
+
+50
+00:02:02,860 --> 00:02:05,170
+After yes, don't make it short.
+
+51
+00:02:05,170 --> 00:02:07,370
+Don't say, yes, I'm.
+
+52
+00:02:07,370 --> 00:02:09,030
+Say, yes, I am.
+
+53
+00:02:09,980 --> 00:02:11,480
+Now look at them together.
+
+54
+00:02:11,730 --> 00:02:13,090
+She is cooking.
+
+55
+00:02:13,090 --> 00:02:14,860
+She isn't cooking.
+
+56
+00:02:14,860 --> 00:02:16,080
+Is she cooking?
+
+57
+00:02:16,080 --> 00:02:17,160
+Yes, she is.
+
+58
+00:02:18,190 --> 00:02:21,280
+To ask about the action, start with what.
+
+59
+00:02:21,280 --> 00:02:22,580
+What are you doing?
+
+60
+00:02:22,580 --> 00:02:23,960
+I'm making dinner.
+
+61
+00:02:24,410 --> 00:02:26,280
+Your brother is on the sofa.
+
+62
+00:02:26,520 --> 00:02:28,090
+What is he doing?
+
+63
+00:02:28,090 --> 00:02:29,620
+He's watching TV.
+
 64
-00:02:31,130 --> 00:02:33,320
-Not comes after am.
+00:02:31,030 --> 00:02:34,010
+Now, how do we make the ing word?
 
 65
-00:02:33,320 --> 00:02:34,370
-Number three.
+00:02:34,010 --> 00:02:36,500
+Most verbs just add ing.
 
 66
-00:02:34,370 --> 00:02:35,640
-You are studying.
+00:02:36,500 --> 00:02:38,660
+Sleep, sleeping.
 
 67
-00:02:35,640 --> 00:02:37,040
-Make it a question.
+00:02:38,660 --> 00:02:40,400
+Eat, eating.
 
 68
-00:02:39,950 --> 00:02:40,820
-Are you studying?
+00:02:40,800 --> 00:02:42,000
+Look at study.
 
 69
-00:02:40,820 --> 00:02:43,400
-Are goes to the front.
+00:02:42,280 --> 00:02:44,260
+The Y stays.
 
 70
-00:02:43,700 --> 00:02:44,680
-So remember.
+00:02:44,260 --> 00:02:46,250
+Study, studying.
 
 71
-00:02:44,940 --> 00:02:49,760
-Am, is, or are, then the verb ending in ing.
+00:02:46,250 --> 00:02:49,000
+I'm studying Italian right now.
 
 72
-00:02:50,020 --> 00:02:55,120
-Put not after am, is, or are to say no.
+00:02:49,860 --> 00:02:54,010
+A verb with E at the end usually loses the E.
 
 73
-00:02:55,950 --> 00:03:01,660
-Put am, is, or are first to ask yes or no.
+00:02:54,010 --> 00:02:55,910
+Make, making.
 
 74
-00:03:01,660 --> 00:03:03,600
-Now hear it in real life.
+00:02:56,400 --> 00:02:58,230
+Come, coming.
 
 75
-00:03:04,040 --> 00:03:09,660
-In our podcast, Yara is studying at my table, the night before an exam.
+00:02:58,690 --> 00:03:02,460
+Some short verbs write the last letter two times.
 
 76
-00:03:09,870 --> 00:03:11,450
-Listen for her phone.
+00:03:02,460 --> 00:03:03,990
+Sit, sitting.
 
 77
-00:03:11,450 --> 00:03:14,050
-Yara reads a question from her brother.
+00:03:04,220 --> 00:03:05,690
+Run, running.
 
 78
-00:03:14,050 --> 00:03:16,370
-It starts with, are you.
+00:03:05,690 --> 00:03:07,370
+Swim, swimming.
 
 79
-00:03:16,370 --> 00:03:18,500
-Which two words come next?
+00:03:08,860 --> 00:03:11,580
+Next, when do we use it?
 
 80
-00:03:18,500 --> 00:03:20,600
-The podcast is next.
+00:03:11,580 --> 00:03:14,980
+One, for an action happening now.
 
 81
-00:03:20,600 --> 00:03:21,860
+00:03:14,980 --> 00:03:16,690
+The children are sleeping.
+
+82
+00:03:16,990 --> 00:03:19,290
+They're in bed as I talk.
+
+83
+00:03:20,490 --> 00:03:25,840
+Two, for something that is true for a short time, like a few weeks.
+
+84
+00:03:25,840 --> 00:03:28,760
+My brother is living with me this month.
+
+85
+00:03:29,930 --> 00:03:32,810
+He has his own home in another city.
+
+86
+00:03:33,340 --> 00:03:35,270
+This month is different.
+
+87
+00:03:35,270 --> 00:03:36,750
+It isn't forever.
+
+88
+00:03:38,060 --> 00:03:40,570
+Now, which words go with it?
+
+89
+00:03:40,570 --> 00:03:43,610
+Listen for the words now and right now.
+
+90
+00:03:43,610 --> 00:03:45,590
+They often come at the end.
+
+91
+00:03:45,590 --> 00:03:47,630
+He's watching TV now.
+
+92
+00:03:47,630 --> 00:03:49,470
+We're eating right now.
+
+93
+00:03:50,430 --> 00:03:54,180
+The words look and listen help you too.
+
+94
+00:03:54,180 --> 00:03:55,010
+Look!
+
+95
+00:03:55,010 --> 00:03:56,580
+The bus is coming.
+
+96
+00:03:56,580 --> 00:03:57,480
+Listen!
+
+97
+00:03:57,480 --> 00:03:59,240
+Someone is singing.
+
+98
+00:04:00,350 --> 00:04:02,850
+Next, when do we not use it?
+
+99
+00:04:02,850 --> 00:04:05,330
+Not for things you do every day.
+
+100
+00:04:05,330 --> 00:04:08,080
+For those, use the present simple.
+
+101
+00:04:08,080 --> 00:04:09,820
+I cook every day.
+
+102
+00:04:09,820 --> 00:04:11,960
+But right now, I'm eating.
+
+103
+00:04:13,240 --> 00:04:16,100
+Some verbs don't usually take ing.
+
+104
+00:04:16,560 --> 00:04:20,000
+Three of them are like, know, and want.
+
+105
+00:04:20,320 --> 00:04:22,380
+Say, I want tea.
+
+106
+00:04:22,980 --> 00:04:25,780
+Don't say, I'm wanting tea.
+
+107
+00:04:27,090 --> 00:04:28,750
+Last, three mistakes.
+
+108
+00:04:29,030 --> 00:04:29,730
+One.
+
+109
+00:04:29,730 --> 00:04:32,530
+Don't say, he eating now.
+
+110
+00:04:32,760 --> 00:04:34,450
+You need is.
+
+111
+00:04:34,750 --> 00:04:37,150
+Say, he is eating now.
+
+112
+00:04:38,060 --> 00:04:38,760
+Two.
+
+113
+00:04:38,760 --> 00:04:40,500
+Don't forget ing.
+
+114
+00:04:40,500 --> 00:04:42,370
+Don't say, I'm study.
+
+115
+00:04:42,580 --> 00:04:44,230
+Say, I'm studying.
+
+116
+00:04:45,490 --> 00:04:46,150
+Three.
+
+117
+00:04:46,350 --> 00:04:48,050
+Don't say, do you listening?
+
+118
+00:04:48,050 --> 00:04:49,970
+Say, are you listening?
+
+119
+00:04:50,270 --> 00:04:53,530
+This question needs are, not do.
+
+120
+00:04:54,190 --> 00:04:55,640
+Now it's your turn.
+
+121
+00:04:55,870 --> 00:04:58,090
+Say your answer out loud.
+
+122
+00:04:58,500 --> 00:04:59,460
+Number one.
+
+123
+00:04:59,460 --> 00:05:02,540
+My parents, blank, watching TV.
+
+124
+00:05:02,760 --> 00:05:04,660
+Am, is, or are?
+
+125
+00:05:07,630 --> 00:05:08,450
+Are.
+
+126
+00:05:08,450 --> 00:05:10,370
+My parents means they.
+
+127
+00:05:10,370 --> 00:05:12,680
+My parents are watching TV.
+
+128
+00:05:12,970 --> 00:05:14,100
+Number two.
+
+129
+00:05:14,100 --> 00:05:15,950
+A girl is in the pool.
+
+130
+00:05:15,950 --> 00:05:17,600
+She is, blank.
+
+131
+00:05:17,600 --> 00:05:19,060
+The verb is swim.
+
+132
+00:05:19,320 --> 00:05:20,660
+What do you say?
+
+133
+00:05:23,590 --> 00:05:24,390
+Swimming.
+
+134
+00:05:24,390 --> 00:05:26,420
+Write the M two times.
+
+135
+00:05:26,420 --> 00:05:27,820
+She is swimming.
+
+136
+00:05:29,100 --> 00:05:30,230
+Number three.
+
+137
+00:05:30,450 --> 00:05:32,830
+I ask you, are you sleeping?
+
+138
+00:05:33,060 --> 00:05:35,010
+Your eyes are open.
+
+139
+00:05:35,540 --> 00:05:37,290
+Give the short answer.
+
+140
+00:05:40,400 --> 00:05:41,930
+No, I'm not.
+
+141
+00:05:41,930 --> 00:05:43,370
+Your eyes are open.
+
+142
+00:05:43,630 --> 00:05:45,610
+I'm watching this lesson.
+
+143
+00:05:46,690 --> 00:05:48,590
+Number four.
+
+144
+00:05:48,590 --> 00:05:52,530
+Every morning, my dad, blank, coffee.
+
+145
+00:05:52,900 --> 00:05:55,090
+Drinks, or is drinking?
+
+146
+00:05:58,100 --> 00:05:59,120
+Drinks.
+
+147
+00:05:59,120 --> 00:06:01,810
+It's a habit, so use the present simple.
+
+148
+00:06:01,810 --> 00:06:04,510
+My dad drinks coffee every morning.
+
+149
+00:06:05,670 --> 00:06:06,880
+Number five.
+
+150
+00:06:06,880 --> 00:06:08,110
+Now you.
+
+151
+00:06:08,110 --> 00:06:10,000
+What are you doing right now?
+
+152
+00:06:10,000 --> 00:06:11,830
+Say one true sentence.
+
+153
+00:06:15,190 --> 00:06:16,420
+Here is mine.
+
+154
+00:06:16,420 --> 00:06:18,210
+I'm talking to you.
+
+155
+00:06:19,250 --> 00:06:20,380
+So remember.
+
+156
+00:06:20,620 --> 00:06:26,620
+For an action now, use am, is, or are, and then the verb with ing.
+
+157
+00:06:26,620 --> 00:06:29,480
+She is cooking.
+
+158
+00:06:29,480 --> 00:06:31,070
+She isn't cooking.
+
+159
+00:06:31,070 --> 00:06:32,360
+Is she cooking?
+
+160
+00:06:32,870 --> 00:06:35,260
+Now hear it in real life.
+
+161
+00:06:35,260 --> 00:06:43,300
+In our podcast, a woman called Yara is studying at my table, the night before an exam.
+
+162
+00:06:43,740 --> 00:06:45,520
+Listen for her phone.
+
+163
+00:06:45,520 --> 00:06:48,770
+Yara reads a question from her brother.
+
+164
+00:06:48,770 --> 00:06:51,940
+It starts with the words, are you.
+
+165
+00:06:52,650 --> 00:06:55,060
+Which two words come next?
+
+166
+00:06:55,990 --> 00:06:58,010
+The podcast is next.
+
+167
+00:06:58,220 --> 00:06:59,270
 See you there.
