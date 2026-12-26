@@ -7,6 +7,7 @@
     python3 working-space/tools/status/pair_status.py plan A1-05 write [--only lesson] [--redo lesson]
     python3 working-space/tools/status/pair_status.py snapshot A1-05 /tmp/before.json
     python3 working-space/tools/status/pair_status.py verify A1-05 /tmp/before.json
+    python3 working-space/tools/status/pair_status.py map A2-03
 
 Stages: write, audio, video, publish. A stage is "co" (all its files), "chua" (none), "do" (some),
 or "cu" (complete, but an input changed since `record` stored its hash; nothing is redone).
@@ -15,6 +16,8 @@ An empty file counts as missing. An ID that cannot be read is reported and the o
 or "cu" is blocked. `snapshot` hashes every file both sides already have, with the pair file, the links
 and the data files; `verify` afterwards lists those that changed or vanished (exit 1).
 `record` is run by whoever has just finished a stage. A stage never recorded is never "cu".
+`map` checks the section "Bản đồ bài giảng" of the spec: everything a learner has to get from the lesson video.
+The lesson script must say every `…` of that table (exit 1 when the map is missing or not complete).
 """
 import argparse
 import hashlib
@@ -31,7 +34,10 @@ STAGES = ("write", "audio", "video", "publish")
 STAGE_NAMES = {"write": "viết", "audio": "audio", "video": "video", "publish": "đăng"}
 NEEDS = {"audio": "write", "video": "audio", "publish": "write"}
 STATE_NAMES = {"co": "có", "chua": "chưa", "do": "làm dở", "cu": "đã cũ"}
-WORDS = (400, 550)          # spoken words of one lesson
+MAP_WORDS = (550, 950)      # spoken words of one lesson
+WORDS = (400, 550)          # NS lessons, and lessons from before the spec had a map
+THEME_SHARE = 0.25          # at most this share of a lesson's lines may use the podcast's own words
+MAP_PARTS = ("dạng", "cách tạo", "dùng khi", "dấu hiệu", "không dùng khi", "lỗi hay gặp")
 PAUSES = {"NS": 2}          # NS lessons: two turns to follow; grammar lessons: three questions
 
 
@@ -133,8 +139,44 @@ def useful_pauses(path):
     return sum(1 for i in range(1, len(lines) - 1) if pause[i] and not pause[i - 1] and not pause[i + 1])
 
 
+def table(spec, heading):
+    """Cells of the table under one `## heading` of the spec, without its first row. None when there is no such heading."""
+    section = re.search(rf"^## {heading}[^\n]*\n(.*?)(?=^## |\Z)", spec.read_text(encoding="utf-8"), flags=re.M | re.S) if spec.is_file() else None
+    if not section:
+        return None
+    rows = [[c.strip() for c in line.strip().strip("|").split("|")] for line in section.group(1).splitlines() if line.lstrip().startswith("|")]
+    return [r for r in rows[1:] if not set("".join(r)) <= set("-: ")]
+
+
+def lesson_map(spec):
+    """Rows of the table under "Bản đồ bài giảng", or None when the spec has no such section."""
+    rows = table(spec, "Bản đồ bài giảng")
+    return rows and [{"code": r[0], "part": r[1].lower(), "what": r[2], "say": re.findall(r"`([^`]+)`", r[3]),
+                      "none": r[3].lower().startswith("không có"), "podcast": r[4].lower().startswith("có")} for r in rows if len(r) >= 5]
+
+
+def theme_words(spec):
+    """The two or three new words of the podcast's story."""
+    return [w for r in table(spec, "(?:Hai|Ba) từ của tập") or [] if (w := r[0].strip("*` ").lower())]
+
+
+def check_map(rows):
+    """What the map itself lacks."""
+    if not rows:
+        return ["spec.md chưa có mục '## Bản đồ bài giảng'"]
+    problems = [f"bản đồ thiếu phần '{part}'" for part in MAP_PARTS if not any(r["part"] == part for r in rows)]
+    for r in rows:
+        if r["part"] not in MAP_PARTS:
+            problems.append(f"bản đồ, mục {r['code']}: phần '{r['part']}' không có trong {', '.join(MAP_PARTS)}")
+        if not r["say"] and not r["none"]:
+            problems.append(f"bản đồ, mục {r['code']}: cột 'Phải nói' cần câu hoặc từ trong dấu `…`, hoặc 'không có: lý do'")
+    if not any(r["podcast"] for r in rows):
+        problems.append("bản đồ: cột 'Podcast' chưa có mục nào ghi 'có'")
+    return problems
+
+
 def check_lesson(root, course, ident):
-    """The lesson script against its own table, its length and its pauses."""
+    """The lesson script against its own table, the map of its spec, its length and its pauses."""
     txt = P.script(root, ident, "lesson")
     md = P.lesson_dir(root, course, ident) / "lesson.md"
     if not (txt.is_file() and md.is_file()):
@@ -144,9 +186,18 @@ def check_lesson(root, course, ident):
     if rows != spoken:
         first = next((i + 1 for i, (a, b) in enumerate(zip(rows, spoken)) if a != b), min(len(rows), len(spoken)) + 1)
         problems.append(f"lesson.md và file txt khác nhau từ lượt {first} ({len(rows)} dòng bảng, {len(spoken)} lượt)")
-    words = sum(len(t.split()) for t in spoken)
-    if not WORDS[0] <= words <= WORDS[1]:
-        problems.append(f"lesson có {words} từ, ngoài khoảng {WORDS[0]}–{WORDS[1]}")
+    words, spec = sum(len(t.split()) for t in spoken), P.spec(root, course, ident)
+    chart = lesson_map(spec)
+    low, high = MAP_WORDS if chart else WORDS
+    if not low <= words <= high:
+        problems.append(f"lesson có {words} từ, ngoài khoảng {low}–{high}")
+    if chart:
+        said, theme = flat(" ".join(spoken)), theme_words(spec)
+        problems += [f"lesson chưa nói `{text}` (bản đồ, mục {r['code']}: {r['what']})" for r in chart for text in r["say"] if flat(text) not in said]
+        near = [n for n, t in enumerate(spoken, 1) if any(re.search(rf"\b{re.escape(w)}(?:s|es)?\b", t.lower()) for w in theme)]
+        if len(near) > len(spoken) * THEME_SHARE:
+            problems.append(f"{len(near)}/{len(spoken)} lượt của lesson dùng từ của podcast ({', '.join(theme)}), nhiều hơn một phần tư: "
+                            f"lấy ví dụ từ chuyện đời thường khác ở các lượt {', '.join(map(str, near))}")
     pauses = useful_pauses(txt)
     need = PAUSES.get(ident.split("-")[0], 3)
     if pauses < need:
@@ -290,7 +341,7 @@ def report(result):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("args", nargs="*", help="IDs, or: record ID podcast|lesson write|audio|video|publish")
+    parser.add_argument("args", nargs="*", help="IDs, or: record ID podcast|lesson write|audio|video|publish, or: map ID")
     parser.add_argument("--all", action="store_true", help="every ID that has a script")
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--only", choices=SIDES, help="plan: the user asked for one side")
@@ -312,6 +363,16 @@ def main(argv=None):
             print(json.dumps(result, ensure_ascii=False, indent=2) if opts.json else
                   "\n".join([result["line"]] + [f"  liên kết: {p}" for p in link["problems"]]))
             return 0
+        if opts.args[:1] == ["map"]:
+            if len(opts.args) != 2:
+                parser.error("map ID")
+            rows = lesson_map(P.spec(opts.root, course_of(opts.root, opts.args[1]), opts.args[1]))
+            problems = check_map(rows)
+            for part in MAP_PARTS:
+                for r in (r for r in rows or [] if r["part"] == part):
+                    print(f"  {part:15} {r['code']:>4}  {r['what']}" + (" · podcast" if r["podcast"] else ""))
+            print("\n".join(["bản đồ chưa đủ:"] + problems) if problems else f"bản đồ đủ sáu phần, {len(rows)} mục")
+            return 1 if problems else 0
         if opts.args[:1] in (["snapshot"], ["verify"]):
             if len(opts.args) != 3:
                 parser.error("snapshot|verify ID FILE")

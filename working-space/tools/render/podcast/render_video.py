@@ -11,13 +11,18 @@ lesson.json names the audio, the script, the cast with each person's `look`, and
 two-shot for the spoken lines it names, and both forms show the same people in it. people.js draws the parts
 once in a headless browser (the npm packages of ../chalk); this file moves them at 30 frames a second. The mouth
 follows the loudness of the recording and opens only for the cue's speaker.
+
+`parts` and `clock` in lesson.json fill the strip at the top: which part of the episode this is, who is talking
+to whom, and what time it is in the story. An episode without them has no strip.
 """
 
 import argparse
 import array
+import functools
 import json
 import math
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -54,12 +59,23 @@ BARS = {
     "portrait": {"left": 64, "right": 972, "bottom": 1480, "text": 92, "wrap": 852, "top": 16, "gap": 40, "line": 54, "pad": 56, "font": 44, "name": 28, "radius": 18},
 }
 SIZES = {"landscape": (1920, 1080), "portrait": (1080, 1920)}
+# The strip at the top. In portrait it starts under the buttons that TikTok and Reels lay over the picture.
+STRIPS = {
+    "landscape": {"top": 24, "height": 70, "wide": 900, "font": 31},
+    "portrait": {"top": 176, "height": 82, "wide": 960, "font": 35},
+}
+PARTS = {   # the word on the coloured tag, and its colour: the same red and yellow as the two thumbnails
+    "podcast": ("PODCAST", (240, 118, 88)),
+    "lesson": ("LESSON", (250, 208, 92)),
+    "practice": ("YOUR TURN", (134, 216, 154)),
+}
+SHOW_MAX = 16          # characters of the story time
 MICS = [{"kind": "mic", "x": 890, "dir": -1}, {"kind": "mic", "x": 1030, "dir": 1}, {"kind": "mug", "x": 150}]
 # How many people are in the frame decides their size and place: left to right, scale, table height.
 SPOTS = {
-    ("landscape", 1): {"x": (960,), "scale": 1.28, "table": 790},
-    ("landscape", 2): {"x": (440, 1480), "scale": 1.28, "table": 790},
-    ("portrait", 1): {"x": (410, 670), "scale": 1.95, "table": 1290},     # who looks right stands left, and back
+    ("landscape", 1): {"x": (960,), "scale": 1.2, "table": 790},
+    ("landscape", 2): {"x": (440, 1480), "scale": 1.2, "table": 790},
+    ("portrait", 1): {"x": (410, 670), "scale": 1.85, "table": 1340},     # who looks right stands left, and back
     ("portrait", 2): {"x": (235, 845), "scale": 0.96, "table": 1130},
 }
 
@@ -146,8 +162,8 @@ def spoken_lines(script_text):
     return rows
 
 
-def cuts_for_cues(spoken, cues, cuts):
-    """The cut that covers each cue, matched to script lines in order. None keeps the two-shot."""
+def lines_for_cues(spoken, cues):
+    """The script line of each cue, matched in order. None when the script does not have it."""
     out = []
     j = 0
     warned = False
@@ -165,14 +181,86 @@ def cuts_for_cues(spoken, cues, cuts):
         elif not warned:
             print(f"cue not in script: {text[:60]}", file=sys.stderr)
             warned = True
-        hit = None
-        if line_no is not None:
-            for cut in cuts or []:
-                if int(cut["start"]) <= line_no <= int(cut["end"]):
-                    hit = cut
-                    break
-        out.append(hit)
+        out.append(line_no)
     return out
+
+
+def cuts_for_cues(spoken, cues, cuts):
+    """The cut that covers each cue. None keeps the two-shot."""
+    return [next((c for c in cuts or [] if n is not None and int(c["start"]) <= n <= int(c["end"])), None) for n in lines_for_cues(spoken, cues)]
+
+
+def two_people(lesson):
+    return [p["name"] for p in lesson["cast"] if not p.get("cutaway")]
+
+
+def minutes(show):
+    """6:30 PM as minutes after midnight, or None when the story time is only words, like Last June."""
+    hit = re.search(r"\b(\d{1,2}):([0-5]\d) ?(AM|PM)\b", show)
+    if not hit or not 1 <= int(hit[1]) <= 12:
+        return None
+    return int(hit[1]) % 12 * 60 + int(hit[2]) + (720 if hit[3] == "PM" else 0)
+
+
+def strips_for_cues(spoken, cues, lesson):
+    """What the strip shows during each cue, and since when. None when lesson.json has no `parts`."""
+    if not lesson.get("parts"):
+        return None
+    def newest(entries, line):
+        return [e for e in entries if int(e["from"]) <= line][-1]
+    out, line = [], spoken[0]["line"]
+    for cue, hit in zip(cues, lines_for_cues(spoken, cues)):
+        line = hit or line
+        part, time = newest(lesson["parts"], line), newest(lesson["clock"], line)
+        if part["part"] == "practice":
+            talk = ("Say it with us",)
+        else:
+            talk = tuple(part.get("talk") or (("Narron", "You") if part["part"] == "lesson" else two_people(lesson)))
+        now = {"part": part["part"], "talk": talk, "one_way": bool(part.get("talk")) or part["part"] == "lesson", "phone": bool(part.get("phone")), "show": time["show"]}
+        last = out[-1] if out else None
+        same = last and all(last[k] == now[k] for k in ("part", "talk", "phone"))
+        now["part_at"] = last["part_at"] if same else cue["start"] if last else -9.0
+        now["clock_at"], now["was"] = (last["clock_at"], last["was"]) if last and last["show"] == now["show"] else (cue["start"] if last else -9.0, last and last["show"])
+        out.append(now)
+    return out
+
+
+def check_strip(lesson, spoken):
+    """What is wrong with `parts` and `clock`, as a list of sentences."""
+    parts, clock, bad = lesson.get("parts") or [], lesson.get("clock") or [], []
+    if not parts or not clock:
+        return ["parts and clock are both needed: the strip shows who talks to whom and the time in the story"]
+    lines = [row["line"] for row in spoken]
+    def plain(text):
+        return " ".join(re.findall(r"[^\W_]+", text.lower().replace("\u2019", "'").replace("'", "")))
+    script, names = plain(" ".join(row["text"] for row in spoken)), {p["name"] for p in lesson["cast"]}
+    for name, entries in (("parts", parts), ("clock", clock)):
+        at = [e.get("from") for e in entries]
+        if at[0] != lines[0] or any(n not in lines for n in at) or at != sorted(set(at)):
+            bad.append(f"{name}: `from` starts at the first line, goes up, and is the number of a spoken line: {at}")
+            return bad
+    for i, e in enumerate(parts):
+        rows = [r for r in spoken if e["from"] <= r["line"] and (i + 1 == len(parts) or r["line"] < parts[i + 1]["from"])]
+        where, talk = f"parts from line {e['from']}", e.get("talk")
+        if e.get("part") not in PARTS:
+            bad.append(f"{where}: part is one of {', '.join(PARTS)}")
+        if talk is not None and (len(talk) != 2 or talk[0] not in names):
+            bad.append(f"{where}: talk is [who speaks, who listens], and the first is in the cast")
+        one = "Narron" if e.get("part") == "lesson" else talk[0] if talk else None
+        if one and (other := next((r for r in rows if r["speaker"] != one), None)):
+            bad.append(f"{where}: only {one} speaks in this part, but line {other['line']} is {other['speaker']}'s")
+        if e.get("part") == "podcast" and (not talk or talk[1] != "You"):
+            bad += [f"line {r['line']} is said to the listener, so its part is lesson or practice, or its talk is [\"Narron\", \"You\"]: {r['text'][:50]}"
+                    for r in rows if re.search(r"\bListener\b", r["text"])]
+    for e in clock:
+        where = f"clock from line {e['from']}"
+        if not 1 <= len(e.get("show", "")) <= SHOW_MAX:
+            bad.append(f"{where}: show has 1 to {SHOW_MAX} characters")
+        elif re.search(r"\d:\d", e["show"]) and minutes(e["show"]) is None:
+            bad.append(f"{where}: write a time as 6:30 PM")
+        if not plain(e.get("said", "")) or f" {plain(e['said'])} " not in f" {script} ":
+            bad.append(f"{where}: said must be the words of the script that give this time")
+    return bad
 
 
 def shot(form, cast, cut, speaker):
@@ -202,8 +290,8 @@ def room_items(form, room):
     return [{"kind": "mug", "x": 150}] if room == "table" and form == "landscape" else []
 
 
-def check_lesson(lesson, cues):
-    """Say what is wrong before drawing anything."""
+def check_lesson(lesson, cues, spoken=None):
+    """Say what is wrong before drawing anything. With the script, the strip is checked too."""
     names = [p["name"] for p in lesson["cast"]]
     bad = []
     if sum(not p.get("cutaway") for p in lesson["cast"]) != 2 or names[0] != "Narron":
@@ -213,6 +301,8 @@ def check_lesson(lesson, cues):
     for cut in lesson.get("cuts") or []:
         if cut.get("mark") not in ("counter", "table") or not 1 <= len(cut.get("show", [])) <= 2 or set(cut["show"]) - set(names):
             bad.append(f"cut {cut}: mark is counter or table, show has one or two people of the cast")
+    if spoken and (lesson.get("parts") or lesson.get("clock")):
+        bad += check_strip(lesson, spoken)
     if bad:
         raise SystemExit("lesson.json: " + "; ".join(bad))
 
@@ -334,6 +424,79 @@ class Person:
         self.stamp(img, "head", x + lean, y + nod + listen - breath * 1.6 * s, turn=turn, pic=pic)
 
 
+def mix(a, b, u):
+    return tuple(round(x + (y - x) * u) for x, y in zip(a, b))
+
+
+@functools.lru_cache(maxsize=64)
+def strip_picture(form, part, talk, one_way, phone, show, minute, part_glow, clock_glow):
+    """The strip as a small picture. Drawn three times as large and made small, so the edges are smooth."""
+    k, st = 3, STRIPS[form]
+    h, size = st["height"] * k, st["font"] * k
+    tag, color = PARTS[part]
+    dim = 1.0 if part == "podcast" else 0.45                     # the story stands still while Narron teaches
+    pen = ImageDraw.Draw(Image.new("L", (8, 8)))
+    words = [*talk[:-1], talk[-1] + (" (phone)" if phone else "")]
+    while True:
+        face, small = font(size), font(round(size * 0.86))
+        pad, gap = round(size * 0.55), round(size * 0.42)
+        arrow = round(size * 1.05) if one_way else round(pen.textlength("&", font=face))
+        tag_w = pen.textlength(tag, font=small) + 2 * round(size * 0.42)
+        talk_w = sum(pen.textlength(w, font=face) for w in words) + (arrow + 2 * gap) * (len(words) - 1)
+        icon = round(size * 1.25)
+        width = round(pad + tag_w + pad + talk_w + pad * 2 + icon + gap + pen.textlength(show, font=face) + pad * 1.3)
+        if width <= st["wide"] * k or size <= 45:
+            break
+        size -= 3
+    img = Image.new("RGBA", (width, h), (0, 0, 0, 0))
+    pen = ImageDraw.Draw(img)
+    pen.rounded_rectangle((0, 0, width - 1, h - 1), radius=h // 3, fill=INK, outline=mix(INK, color, part_glow), width=4 * k)
+    mid, x = h // 2, pad
+    pen.rounded_rectangle((x, mid - size * 0.72, x + tag_w, mid + size * 0.72), radius=round(size * 0.4), fill=color)
+    pen.text((x + tag_w / 2, mid), tag, font=small, fill=INK, anchor="mm")
+    x += tag_w + pad
+    for i, word in enumerate(words):
+        if i and one_way:
+            y, tip = mid + round(size * 0.04), x + arrow
+            pen.line((x, y, tip - 2 * k, y), fill=color, width=4 * k)
+            pen.polygon([(tip, y), (tip - size * 0.36, y - size * 0.26), (tip - size * 0.36, y + size * 0.26)], fill=color)
+        elif i:
+            pen.text((x + arrow / 2, mid), "&", font=face, fill=PAPER, anchor="mm")
+        if i:
+            x += arrow + gap
+        pen.text((x, mid), word, font=face, fill=PAPER, anchor="lm")
+        x += pen.textlength(word, font=face) + gap
+    x += pad * 2 - gap
+    pen.line((x - pad, mid - size * 0.6, x - pad, mid + size * 0.6), fill=mix(INK, PAPER, 0.35), width=2 * k)
+    tone = mix(INK, mix(PAPER, (255, 214, 92), clock_glow), dim)
+    r, cx = icon / 2, x + icon / 2
+    if minute is None:                                           # words only: a page of a calendar
+        box = (cx - r * 0.85, mid - r * 0.75, cx + r * 0.85, mid + r * 0.85)
+        pen.rounded_rectangle(box, radius=3 * k, outline=tone, width=3 * k)
+        pen.rectangle((box[0], box[1], box[2], box[1] + r * 0.45), fill=tone)
+        for side in (-0.42, 0.42):
+            pen.line((cx + side * r, mid - r, cx + side * r, mid - r * 0.6), fill=tone, width=3 * k)
+    else:
+        pen.ellipse((cx - r, mid - r, cx + r, mid + r), outline=tone, width=3 * k)
+        for turn, reach, thick in ((minute / 720, 0.48, 4), (minute / 60, 0.74, 3)):
+            a = turn * 2 * math.pi
+            pen.line((cx, mid, cx + math.sin(a) * r * reach, mid - math.cos(a) * r * reach), fill=tone, width=thick * k)
+    pen.text((x + icon + gap, mid), show, font=face, fill=tone, anchor="lm")
+    return img.resize((round(width / k), st["height"]), Image.Resampling.LANCZOS)
+
+
+def draw_strip(img, form, now, t):
+    """Lights up for a moment when something on it changes; the hands of the clock run to the new time."""
+    def glow(since):
+        return round(max(0.0, 1 - (t - since) / 1.4) * 12) / 12
+    minute, before, u = minutes(now["show"]), minutes(now["was"] or ""), min(1.0, max(0.0, (t - now["clock_at"]) / 1.2))
+    if minute is not None and before is not None and u < 1:
+        ahead = (minute - before) % 720                          # the short way round, and always forward
+        minute = round(before + ahead * u * u * (3 - 2 * u))
+    pic = strip_picture(form, now["part"], now["talk"], now["one_way"], now["phone"], now["show"], minute, glow(now["part_at"]), glow(now["clock_at"]))
+    img.paste(pic, ((img.width - pic.width) // 2, STRIPS[form]["top"]), pic)
+
+
 _S = {}
 
 
@@ -363,6 +526,8 @@ def paint(n):
         tr, person = _S["tracks"][name], _S["people"][part_key(form, name, d, spot)]
         person.at = (x, spot["table"] - TABLE_Y * spot["scale"])
         person.draw(img, t, tr["mouth"][n], tr["energy"][n], tr["floor"][n])
+    if _S["strips"]:
+        draw_strip(img, form, _S["strips"][i], t)
     if cue:
         bar, lines = BARS[form], _S["wrapped"][i]
         top = bar["bottom"] - bar["pad"] - len(lines) * bar["line"]
@@ -386,7 +551,7 @@ def look_of(person):
     return NARRON if person["name"] == "Narron" else person["look"]
 
 
-def prepare(form, lesson, cues, cuts, level, frames, tmp):
+def prepare(form, lesson, cues, cuts, strips, level, frames, tmp):
     """Draw every part this form needs and return what a worker has to know."""
     cast = lesson["cast"]
     rooms, people = {}, {}
@@ -400,17 +565,17 @@ def prepare(form, lesson, cues, cuts, level, frames, tmp):
          + [{"name": k, "look": looks[n], "scale": s, "dir": d} for k, (n, d, s) in people.items()])
     bar, pen = BARS[form], ImageDraw.Draw(Image.new("RGB", (8, 8)))
     face = font(bar["font"])
-    return {"form": form, "layers": str(tmp), "cast": cast, "cues": cues, "cuts": cuts, "rooms": list(rooms),
+    return {"form": form, "layers": str(tmp), "cast": cast, "cues": cues, "cuts": cuts, "strips": strips, "rooms": list(rooms),
             "people": [(k, *v) for k, v in people.items()], "tracks": tracks(cues, list(looks), level, frames),
             "wrapped": [wrap(pen, c["text"], bar["wrap"], face) for c in cues], "colors": {p["name"]: p["color"] for p in cast}}
 
 
-def render(form, lesson, cues, cuts, audio, level, n0, n1, out, workers):
+def render(form, lesson, cues, cuts, strips, audio, level, n0, n1, out, workers):
     part = out.with_name(out.stem + ".part" + out.suffix)          # a stopped run leaves no half video under the real name
     with tempfile.TemporaryDirectory() as tmp:
-        state = prepare(form, lesson, cues, cuts, level, len(level), tmp)
+        state = prepare(form, lesson, cues, cuts, strips, level, len(level), tmp)
         cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "{}x{}".format(*SIZES[form]), "-r", str(FPS), "-i", "-",
-               "-ss", f"{n0 / FPS:.3f}", "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
+               "-ss", f"{n0 / FPS:.3f}", "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "28",   # chalk dust moves in every frame: 20 looks the same and is four times the size
                "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", str(part)]
         proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         try:
@@ -465,11 +630,9 @@ def main():
     if a.form == "look":
         check_lesson(lesson, [])
         return cast_picture(lesson, a.out / f"{folder.name}.look.png")
-    cues = json.loads((folder / "cues.json").read_text())
-    check_lesson(lesson, cues)
-    cuts = [None] * len(cues)
-    if lesson.get("cuts"):
-        cuts = cuts_for_cues(spoken_lines((folder / lesson["script"]).resolve().read_text()), cues, lesson["cuts"])
+    cues, spoken = json.loads((folder / "cues.json").read_text()), spoken_lines((folder / lesson["script"]).resolve().read_text())
+    check_lesson(lesson, cues, spoken)
+    cuts, strips = cuts_for_cues(spoken, cues, lesson.get("cuts")), strips_for_cues(spoken, cues, lesson)
     audio = a.audio or (folder / lesson["audio"]).resolve()
     if not audio.is_file():
         raise SystemExit(f"No recording: {audio}")
@@ -480,7 +643,7 @@ def main():
     level = loudness(audio, total)
     for form in ("landscape", "portrait") if a.form == "both" else (a.form,):
         out = a.out / f"{folder.name}.{form}{'.sample' if sample else ''}.mp4" if a.out else finished(folder, lesson, "long" if form == "landscape" else "short")
-        render(form, lesson, cues, cuts, audio, level, n0, n1, out, a.workers)
+        render(form, lesson, cues, cuts, strips, audio, level, n0, n1, out, a.workers)
 
 
 if __name__ == "__main__":

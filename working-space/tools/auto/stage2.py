@@ -4,11 +4,12 @@
     stage2.py voice A2-03 podcast|lesson [--redo 14,33]           record, listen back, time the words
     stage2.py render A2-03 podcast|lesson long|short              one video
     stage2.py finish A2-03 [--no-remote]                          check everything, commit, open the pull request
-    stage2.py get A2-03                                           on the Mac: fetch the videos of the newest run
+    stage2.py get A2-03                                           on the Mac: fetch the four videos
 
 The jobs run on different machines. Each leaves its files in $STAGE2_OUT, laid out like working-space/, and
 `finish` finds them all there. mp3 and mp4 never go into git. The workflow
-carries them through the private R2 bucket as {ID}/{run}/{part}/, and `finish` names the good run in {ID}/latest.txt.
+carries them through the private R2 bucket in _work/{ID}/{run}/{part}/. `finish` leaves the four videos in {ID}/ and
+removes that run's _work.
 """
 
 from __future__ import annotations
@@ -38,7 +39,6 @@ VOICES = "tools/voice/voicebox_voices.json"
 FORM = {("podcast", "long"): "landscape", ("podcast", "short"): "portrait", ("lesson", "long"): "landscape", ("lesson", "short"): "vertical"}
 SIZE = {"long": (1920, 1080), "short": (1080, 1920)}
 R2 = HERE.parent / "ci/r2.sh"
-PARTS = [f"voice-{s}" for s in SIDES] + [f"{s}-{f}" for s in SIDES for f in P.FORMS]
 WHAT = {"podcast": "Podcast", "lesson": "Lesson", "long": "ngang (YouTube)", "short": "dọc (TikTok, Reels)"}
 
 
@@ -193,9 +193,26 @@ def joined(tokens: list[str]) -> str:
     return "".join(SHORT.get(t, t) if i else t for i, t in enumerate(tokens))
 
 
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def spelled(token: str) -> list[str]:
+    """43 -> forty three. The listener writes digits where the script has words."""
+    if not token.isdecimal() or int(token) > 99:
+        return [token]
+    n = int(token)
+    return [ONES[n]] if n < 20 else [TENS[n // 10 - 2]] + ([ONES[n % 10]] if n % 10 else [])
+
+
 def faults(found: dict, names: set[str]) -> int:
     """How many words of a line were really read otherwise. Names, digits and joined words do not count."""
-    missed, extra = found["missed"], found["extra"]
+    missed, extra = list(found["missed"]), []
+    for t in (w for token in found["extra"] for w in spelled(token)):
+        if t in missed and t not in found["extra"]:   # the same number, written in digits
+            missed.remove(t)
+        else:
+            extra.append(t)
     if missed and extra and (joined(missed) == joined(extra) or align_cues.close("".join(missed), "".join(extra))):
         return 0
     odd = [t for t in missed if t in names]
@@ -328,6 +345,8 @@ def board_warnings(said: str) -> list[str]:
         found.append(f"chữ hiện muộn hơn lời: {m[1][:200]}")
     if (m := re.search(r"^subtitles over chalk: (.*)$", said, re.M)) and m[1] != "none":
         found.append(f"phụ đề đè lên hình phấn: {m[1][:200]}")
+    if (m := re.search(r"^chalk on chalk: (.*)$", said, re.M)) and m[1] != "none":
+        found.append(f"chữ hay hình phấn đè lên nhau: {m[1][:200]}")
     return found
 
 
@@ -444,9 +463,10 @@ def finish(a) -> int:
     git("add", "-A", "--", *[f"working-space/{p}" for p in (f"episodes/scenario/{ident}", f"publish/media/{ident}", VOICES)])
     git("-c", f"user.name={BOT[0]}", "-c", f"user.email={BOT[1]}", "commit", "-q", "-m", f"{ident}: audio và video")
     git("push", "-q", "--force", "origin", f"HEAD:refs/heads/{branch}")
-    with tempfile.TemporaryDirectory() as t:   # from here on `get` brings this run
-        (Path(t) / "latest.txt").write_text(os.environ["GITHUB_RUN_ID"] + "\n", encoding="utf-8")
-        run("sh", R2, "put", Path(t) / "latest.txt", f"{ident}/latest.txt", show=False)
+    for side in SIDES:
+        for form in P.FORMS:
+            video = P.video_file(WS, ident, side, form)
+            run("sh", R2, "put", video, f"{ident}/{video.name}", show=False)
     def gh(*args):
         return subprocess.run(["gh", *args], cwd=ROOT, capture_output=True, text=True)
     there = gh("pr", "list", "--head", branch, "--state", "open", "--json", "url", "--jq", ".[0].url").stdout.strip()
@@ -454,27 +474,26 @@ def finish(a) -> int:
     if done.returncode:
         raise SystemExit(f"không mở được PR: {done.stderr[-300:]}")
     say(f"\nPR: {there or done.stdout.strip()}")
+    if subprocess.run(["sh", R2, "clean", f"{ident}/{os.environ['GITHUB_RUN_ID']}"], cwd=ROOT).returncode:
+        say("- chưa dọn được file trung gian trên R2 (thư mục _work), video không bị ảnh hưởng")
     return 0
 
 
 # ---------------------------------------------------------------- get
 def get(a) -> int:
-    """Bring the newest run's recordings and videos to their folders. A different file that is there is not replaced."""
+    """Bring the four videos to their folders. A different file that is there is not replaced."""
     ident, waiting = a.id, []
     if not P.ID.fullmatch(ident):
         raise SystemExit(f"ID không đúng dạng: {ident!r}")
-    if subprocess.run(["sh", R2, "exists", f"{ident}/latest.txt"]).returncode:
-        raise SystemExit(f"Không thấy {ident} trên R2: stage 2 chưa chạy xong, hoặc máy này chưa có khoá R2.")
     with tempfile.TemporaryDirectory() as t:
-        run("sh", R2, "get", f"{ident}/latest.txt", Path(t) / "latest.txt", show=False)
-        at = (Path(t) / "latest.txt").read_text(encoding="utf-8").strip()
-        for part in PARTS:
-            print(f"tải {part}", flush=True)
-            run("sh", R2, "pull", f"{ident}/{at}/{part}", Path(t) / part, show=False)
-            media = [f for f in sorted((Path(t) / part).rglob("*")) if f.suffix in (".mp3", ".mp4")]
-            if not media:   # rclone does not call a missing folder an error
-                raise SystemExit(f"Trên R2 thiếu {part} của {ident}, chưa chép gì.")
-            waiting += [(f, WS / f.relative_to(Path(t) / part)) for f in media]
+        for side in SIDES:
+            for form in P.FORMS:
+                to = P.video_file(WS, ident, side, form)
+                if subprocess.run(["sh", R2, "exists", f"{ident}/{to.name}"]).returncode:
+                    raise SystemExit(f"Không thấy {ident}/{to.name} trên R2: stage 2 chưa chạy xong, hoặc máy này chưa có khoá R2. Chưa chép gì.")
+                print(f"tải {to.name}", flush=True)
+                run("sh", R2, "get", f"{ident}/{to.name}", Path(t) / to.name, show=False)
+                waiting.append((Path(t) / to.name, to))
         taken = [to for f, to in waiting if to.exists() and pair_status.digest(to) != pair_status.digest(f)]
         if taken and not a.force:
             raise SystemExit("Trên máy đang có file khác, chưa chép gì. Thêm --force để thay:\n" + "\n".join(f"  {p}" for p in taken))

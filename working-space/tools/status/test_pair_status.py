@@ -160,6 +160,48 @@ class Tree(unittest.TestCase):
             code = ps.main([*args, "--root", str(self.root)])
         return code, out.getvalue()
 
+    def spec_with_map(self, *rows, theme=""):
+        head = "# A1-05\n\n## Hai từ của tập\n\n| Từ | Loại |\n| --- | --- |\n" + "".join(f"| {w} | x |\n" for w in theme.split())
+        body = "\n## Bản đồ bài giảng\n\n| Mã | Phần | Dạy gì | Phải nói | Podcast |\n| --- | --- | --- | --- | --- |\n"
+        self.put("episodes/scenario/A1-05/spec.md", head + body + "".join(f"| {i} | {part} | x | {say} | {pod} |\n" for i, (part, say, pod) in enumerate(rows, 1)) + "\n## Nguồn\n\n| a | b | c | d | e |\n")
+
+    FULL = [("dạng", "`She has fixed it`", "có"), ("cách tạo", "`go, went, gone`", ""), ("dùng khi", "`I've lost my keys`", ""), ("dấu hiệu", "`just` `already`", ""),
+            ("không dùng khi", "`a long time ago`", ""), ("lỗi hay gặp", "không có: chưa thấy nguồn", "")]
+    TAUGHT = (SHARED, "She has fixed it.", "Go, went, gone.", "I’ve lost my keys. Just, and already.", "Not with a long time ago.", " ".join(["word"] * 600))
+
+    def problems(self):
+        return "\n".join(ps.status(self.root, "A1-05")["link"]["problems"])
+
+    def test_a_lesson_teaches_the_whole_map(self):
+        self.podcast()
+        self.spec_with_map(*self.FULL)
+        self.lesson(lines=self.TAUGHT)
+        self.assertEqual(self.problems(), "")
+        self.lesson(lines=[t.replace("already", "yet") for t in self.TAUGHT])
+        self.assertIn("chưa nói `already` (bản đồ, mục 4", self.problems())
+        self.lesson(lines=(*self.TAUGHT[:-1], FILLER))
+        self.assertIn("ngoài khoảng 550–950", self.problems())
+
+    def test_a_lesson_is_not_only_about_the_podcast(self):
+        self.podcast()
+        self.spec_with_map(*self.FULL, theme="concert festival")
+        self.lesson(lines=("A concert.", *self.TAUGHT))
+        self.assertEqual(self.problems(), "")
+        self.lesson(lines=("A concert.", "Two concerts.", "A festival.", *self.TAUGHT))
+        self.assertIn("3/9 lượt của lesson dùng từ của podcast", self.problems())
+
+    def test_the_map_answers_all_six_questions(self):
+        self.assertEqual(self.run_main("map", "A1-05")[0], 1)          # no such section
+        self.spec_with_map(*self.FULL)
+        code, text = self.run_main("map", "A1-05")
+        self.assertEqual((code, "đủ sáu phần, 6 mục" in text), (0, True))
+        for rows, want in ((self.FULL[:3] + self.FULL[4:], "thiếu phần 'dấu hiệu'"), (self.FULL + [("mẹo", "`x`", "")], "phần 'mẹo'"),
+                           (self.FULL + [("dạng", "have và has", "")], "cột 'Phải nói'"), ([(a, b, "") for a, b, _ in self.FULL], "cột 'Podcast'")):
+            self.spec_with_map(*rows)
+            code, text = self.run_main("map", "A1-05")
+            self.assertEqual(code, 1)
+            self.assertIn(want, text)
+
     def test_one_bad_id_does_not_hide_the_others(self):
         self.podcast()
         code, text = self.run_main("B9-99", "A1-05")

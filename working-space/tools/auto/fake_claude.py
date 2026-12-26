@@ -1,4 +1,4 @@
-"""Stands in for run_step.run in a dry run: each step copies the finished episode A1-05 under the new ID.
+"""Stands in for run_step.run in a dry run: each step copies the finished episode A2-03 under the new ID.
 
 FAKE_COUNTS="2/5 0/1 0/7 0/0"  Gãy/Cứng given by each hearing and rescore, in order (this is the default)
 FAKE_FAIL="visuals:quota"      make one step fail that way
@@ -18,7 +18,7 @@ from pathlib import Path
 import gate
 from run_step import STEPS, StepFailed, prompt
 
-MODEL = "A1-05"
+MODEL = "A2-03"   # the first ID with a lesson map and a podcast strip, which the checks ask for
 _seen: dict[str, int] = {}
 
 

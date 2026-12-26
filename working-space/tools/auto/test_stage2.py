@@ -30,6 +30,11 @@ class Listen(unittest.TestCase):
         self.assertEqual(self.faults(["more", "on"], ["moron"]), 0)
         self.assertEqual(self.faults(["narron"], ["a", "run"]), 0)
 
+    def test_numbers_in_digits_are_not_faults(self):
+        self.assertEqual(self.faults(["forty", "three", "sixteen"], ["43", "16"]), 0)
+        self.assertEqual(self.faults(["sixty", "eight"], ["68"]), 0)
+        self.assertEqual(self.faults(["sixteen"], ["60"]), 1)
+
     def test_other_words_are_faults(self):
         self.assertEqual(self.faults(["three"], ["free"]), 1)
         self.assertEqual(self.faults(["one", "two", "three"], []), 3)
@@ -46,47 +51,40 @@ class Get(unittest.TestCase):
         self.top = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.top)
         self.ws, self.bucket = self.top / "ws", self.top / "bucket"
+        (self.bucket / "A2-99").mkdir(parents=True)
         tool = self.top / "r2.sh"
-        tool.write_text(f'B="{self.bucket}"\ncase $1 in exists) [ -f "$B/$2" ];; get) cp "$B/$2" "$3";; pull) [ -d "$B/$2" ] && mkdir -p "$3" && cp -R "$B/$2/." "$3";; esac\n')
-        for part in stage2.PARTS:
-            for run in ("1", "2"):
-                d = self.bucket / "A2-99" / run / part / "publish"
-                d.mkdir(parents=True)
-                (d / f"{part}.mp4").write_text(run)
-                (d / "note.json").write_text("{}")
+        tool.write_text(f'B="{self.bucket}"\ncase $1 in exists) [ -f "$B/$2" ];; get) cp "$B/$2" "$3";; esac\n')
         for name, value in (("WS", self.ws), ("R2", tool)):
             p = mock.patch.object(stage2, name, value)
             p.start()
             self.addCleanup(p.stop)
+        self.files = [stage2.P.video_file(self.ws, "A2-99", s, f) for s in stage2.SIDES for f in stage2.P.FORMS]
+        self.fill("1")
+
+    def fill(self, text):
+        for f in self.files:
+            (self.bucket / "A2-99" / f.name).write_text(text)
 
     def get(self, force=False):
         with mock.patch("builtins.print"):
             return stage2.get(mock.Mock(id="A2-99", force=force))
 
-    def test_nothing_before_a_run_is_good(self):
-        with self.assertRaises(SystemExit):
-            self.get()
-
-    def test_brings_the_named_run_and_keeps_a_different_file(self):
-        (self.bucket / "A2-99/latest.txt").write_text("1\n")
+    def test_brings_four_videos_and_keeps_a_different_file(self):
+        self.assertEqual(len({f.name for f in self.files}), 4)
         self.assertEqual(self.get(), 0)
-        got = sorted((self.ws / "publish").iterdir())
-        self.assertEqual([f.name for f in got], sorted(f"{p}.mp4" for p in stage2.PARTS))
-        self.assertEqual({f.read_text() for f in got}, {"1"})
-        (self.bucket / "A2-99/latest.txt").write_text("2\n")
+        self.assertEqual([f.read_text() for f in self.files], ["1"] * 4)
+        self.fill("2")
         with self.assertRaises(SystemExit):
             self.get()
-        self.assertEqual({f.read_text() for f in got}, {"1"})
+        self.assertEqual([f.read_text() for f in self.files], ["1"] * 4)
         self.get(force=True)
-        self.assertEqual({f.read_text() for f in got}, {"2"})
+        self.assertEqual([f.read_text() for f in self.files], ["2"] * 4)
 
-    def test_a_missing_part_copies_nothing(self):
-        (self.bucket / "A2-99/latest.txt").write_text("1\n")
-        shutil.rmtree(self.bucket / "A2-99/1/lesson-short")
+    def test_a_missing_video_copies_nothing(self):
+        (self.bucket / "A2-99" / self.files[3].name).unlink()
         with self.assertRaises(SystemExit):
             self.get()
         self.assertFalse(self.ws.exists())
-
 
 
 class Takes(unittest.TestCase):
@@ -162,9 +160,9 @@ class Rest(unittest.TestCase):
         self.assertEqual(cues, [{"start": 0, "end": 2.96}, {"start": 3.0, "end": 8.96}, {"start": 9, "end": 10}])
 
     def test_board_warnings(self):
-        good = "early 0  max lag 0.20 s  words over 0.35 s late: []\nsubtitles over chalk: none\n"
+        good = "early 0  max lag 0.20 s  words over 0.35 s late: []\nsubtitles over chalk: none\nchalk on chalk: none\n"
         self.assertEqual(stage2.board_warnings(good), [])
-        self.assertEqual(len(stage2.board_warnings('early 2  max lag 1 s  words over 0.35 s late: [[0.5,"x"]]\nsubtitles over chalk: ["a"]\n')), 3)
+        self.assertEqual(len(stage2.board_warnings('early 2  max lag 1 s  words over 0.35 s late: [[0.5,"x"]]\nsubtitles over chalk: ["a"]\nchalk on chalk: [[3,"a","b"]]\n')), 4)
 
     def test_a_new_guest_gets_a_free_voice_once(self):
         ws = Path(tempfile.mkdtemp())

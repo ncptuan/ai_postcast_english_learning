@@ -3,6 +3,7 @@
 //   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson clip vertical 34.9 56.2
 //   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson full vertical|landscape
 //   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson srt
+//   node tools/render/chalk/render.mjs episodes/scenario/A1-05/video/A1-05-lesson speeds      does the board hold for other voices?
 // The lesson folder holds board.json and words.json. Previews go to <lesson folder>/out/;
 // the finished videos and the srt go to publish/media/<ID>/lesson/{long,short}/.
 import { spawn, execFileSync } from 'child_process';
@@ -18,8 +19,8 @@ import { audioFile, episodeOf, publishDir, videoDir, videoFile } from '../../nar
 const here = path.dirname(fileURLToPath(import.meta.url));
 const [dirArg, mode, format, ...rest] = process.argv.slice(2);
 const SIZES = { vertical: [1080, 1920], landscape: [1920, 1080] };
-if (!dirArg || !(mode === 'srt' || (['stills', 'clip', 'full'].includes(mode) && SIZES[format]))) {
-  console.error('usage: render.mjs <lesson-folder> stills <vertical|landscape> t1,t2 | clip <format> t0 t1 | full <format> | srt');
+if (!dirArg || !(['srt', 'speeds'].includes(mode) || (['stills', 'clip', 'full'].includes(mode) && SIZES[format]))) {
+  console.error('usage: render.mjs <lesson-folder> stills <vertical|landscape> t1,t2 | clip <format> t0 t1 | full <format> | srt | speeds');
   process.exit(2);
 }
 const dir = path.resolve(dirArg), id = path.basename(dir), out = path.join(dir, 'out');
@@ -49,16 +50,51 @@ await new Promise(r => server.listen(0, '127.0.0.1', r));
 const [width, height] = SIZES[format] || SIZES.vertical;
 const browser = await chromium.launch();
 const errors = [];
-async function openPage() {
+async function load(words, [width, height]) {
   const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: 1 });
-  page.on('pageerror', e => errors.push(e.message));
+  let stop;
+  const broken = new Promise((_, reject) => { stop = reject; });   // a mistake in board.json is told at once, not after the timeout
+  broken.catch(() => {});
+  page.on('pageerror', e => { errors.push(e.message); stop(e); });
   page.on('console', m => m.type() === 'error' && errors.push(m.text()));
-  await page.addInitScript(d => { window.DATA = d; }, data);
+  await page.addInitScript(d => { window.DATA = d; }, { ...data, words });
   await page.goto(`http://127.0.0.1:${server.address().port}/page/index.html`);
-  await page.waitForFunction(() => window.READY === true, null, { timeout: 90000 }).catch(() => {
-    throw new Error('page not ready: ' + errors.join(' | '));
-  });
+  await Promise.race([broken, page.waitForFunction(() => window.READY === true, null, { timeout: 90000 })]);
   return page;
+}
+const openPage = () => load(data.words, [width, height]).catch(async () => {
+  console.error('board.json: ' + (errors.join(' | ') || 'the page did not get ready'));
+  await browser.close();
+  process.exit(1);
+});
+// The same words, read faster here and slower there. A number always gives the same reading.
+function reading(n) {
+  let seed = n * 7919 + 1, now = 0, line = 0, pace = 1;
+  const some = (from, to) => from + (to - from) * (seed = seed * 16807 % 2147483647) / 2147483647;
+  return data.words.map((w, i, all) => {
+    if (w.line !== line) { line = w.line; pace = some(.72, 1.32); }
+    const t0 = now + (i ? Math.max(0, w.t0 - all[i - 1].t1) * some(.3, 1.5) : 0);
+    return { ...w, t0, t1: now = t0 + (w.t1 - w.t0) * pace * some(.7, 1.3) };
+  });
+}
+if (mode === 'speeds') {
+  // Real times come after the board is approved, and every new voice brings others. A board that holds only for one reading breaks then.
+  const jobs = [1, 2, 3, 4].flatMap(n => Object.values(SIZES).map(size => [n, size])), all = jobs.length, found = new Set();
+  await Promise.all(Array.from({ length: Number(process.env.WORKERS || 4) }, async () => {
+    for (let job; (job = jobs.shift());) {
+      try {
+        const p = await load(reading(job[0]), job[1]);
+        const [early, over, clash] = await p.evaluate(() => [window.REPORT.early, window.OVERLAPS, window.CLASHES]);
+        early.forEach(([line, w]) => found.add(`"${w}" in line ${line} is written before it is said`));
+        over.forEach(([, id, text]) => found.add(`${id} stands under the subtitle "${text}"`));
+        clash.forEach(([, a, b]) => found.add(`${a} and ${b} are on one another`));
+        await p.close();
+      } catch (e) { found.add(e.message.replace(/[\d.]+ s\b/g, '… s')); }
+    }
+  }));
+  (found.size ? console.error : console.log)('other reading speeds:', found.size ? '\n  ' + [...found].join('\n  ') : `all ${all} fit`);
+  await browser.close();
+  process.exit(found.size ? 1 : 0);
 }
 const page = await openPage();
 const report = await page.evaluate(() => window.REPORT);
@@ -68,6 +104,8 @@ console.log('board words that are not spoken:', JSON.stringify(report.free));
 
 const overlaps = await page.evaluate(() => window.OVERLAPS);
 console.log('subtitles over chalk:', overlaps.length ? JSON.stringify(overlaps) : 'none');
+const clashes = await page.evaluate(() => window.CLASHES);
+console.log('chalk on chalk:', clashes.length ? JSON.stringify(clashes) : 'none');
 
 const shot = async (t, p = page) => { await p.evaluate(x => window.render(x), t); return p.screenshot({ type: 'jpeg', quality: 93 }); };
 const fps = 30, audio = audioFile(ident, side), chalk = path.join(out, `${id}.chalk.wav`);

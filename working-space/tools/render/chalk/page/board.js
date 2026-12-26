@@ -7,7 +7,7 @@ import { FIGURES } from '/page/figures.js';
 
 const W = innerWidth, H = innerHeight, format = H > W ? 'vertical' : 'landscape';
 const { board, words } = window.DATA;
-const ACCENT = 'yellow', ERASE = .35, LEAD = .4, TAIL = .8;
+const ACCENT = 'yellow', ERASE = .35, LEAD = .4, TAIL = .8, WAIT = .8;
 // Board colours. `green` was picked by Narron; window.DATA.theme picks another one.
 const THEMES = {
   dark:  { slate: '#0f1c15', shade: .035, wood: '#6b4a2b', edge: '#3d2915' },
@@ -197,6 +197,56 @@ const LAYOUT = {
     a203_pod: [360, 240, 1200, 280], a203_arrow: [760, 520, 400, 400],
   },
 }[format];
+// Shared slots for the parts every grammar lesson has. Use them before adding a slot of your own.
+//   t_head                 a title line above any of these
+//   row_1..row_5           five full lines, one under another
+//   t3_h1..t3_h3           heads of a three-column table (V1 V2 V3); its cells are t3_a1..t3_e3, rows a to e
+//   c2_hl c2_hr            heads of two columns; the cells are c2_l1..c2_l5 and c2_r1..c2_r5
+//   ex_w1..ex_w5           a word, and beside it in ex_s1..ex_s5 its meaning or a sentence with it
+//   pair_l1..pair_l5       the left part of a row_ line, and pair_r1..pair_r5 the right part
+//   duo_w1 duo_p1 duo_s1   two things people mix up: a word, its picture, a sentence; the other one is duo_w2 duo_p2 duo_s2
+//   tl_line                the timeline and what is drawn on it; tl_start and tl_now are the labels under it
+//   tl_pic tl_say tl_say2  under the timeline: a picture and two sentences beside it; or tl_row1..tl_row3; or row_4 and row_5
+//   pic_c, or pic_l pic_r  pictures between t_head and row_5; pic_low is a small one under row_3
+//   card_*                 the podcast card at the end, drawn by the `card` op
+{
+  const grid = format === 'vertical'
+    ? { head: [60, 180, 960, 150], rows: [60, 180, 960, 190, 220], y: [370, 510, 660, 810, 960, 1110], h: 130, three: [[40, 240], [312, 330], [690, 345]], two: [[45, 415], [475, 560]] }
+    : { head: [90, 80, 1740, 140], rows: [90, 80, 1740, 150, 172], y: [235, 355, 470, 585, 700, 815], h: 105, three: [[210, 470], [725, 470], [1240, 470]], two: [[130, 790], [1000, 790]] };
+  LAYOUT.t_head = grid.head;
+  const [x, y, w, h, step] = grid.rows;
+  for (let i = 0; i < 5; i++) LAYOUT[`row_${i + 1}`] = [x, y + i * step, w, h];
+  grid.y.forEach((top, r) => {
+    const row = r ? 'abcde'[r - 1] : 'h';
+    grid.three.forEach(([cx, cw], c) => { LAYOUT[`t3_${row}${c + 1}`] = [cx, top, cw, grid.h]; });
+    grid.two.forEach(([cx, cw], c) => { LAYOUT[r ? `c2_${'lr'[c]}${r}` : `c2_h${'lr'[c]}`] = [cx, top, cw, grid.h]; });
+  });
+  const more = format === 'vertical'
+    ? { ex: [370, 165, 150, [45, 290], [355, 680]], pair: [[50, 580], [660, 370]] }
+    : { ex: [240, 132, 118, [130, 420], [590, 1200]], pair: [[90, 1040], [1190, 640]] };
+  for (let i = 0; i < 5; i++) {
+    const [top, gap, tall, word, say] = more.ex;
+    [[`ex_w${i + 1}`, word], [`ex_s${i + 1}`, say]].forEach(([name, [cx, cw]]) => { LAYOUT[name] = [cx, top + i * gap, cw, tall]; });
+    more.pair.forEach(([cx, cw], c) => { LAYOUT[`pair_${'lr'[c]}${i + 1}`] = [cx, y + i * step, cw, h]; });
+  }
+  Object.assign(LAYOUT, format === 'vertical' ? {
+    duo_w1: [60, 190, 480, 190], duo_p1: [620, 165, 300, 300], duo_s1: [60, 480, 960, 170], duo_w2: [60, 740, 480, 190], duo_p2: [620, 715, 300, 300], duo_s2: [60, 1030, 960, 170],
+    tl_line: [60, 120, 960, 960], tl_start: [149, 660, 360, 110], tl_now: [840, 660, 170, 110],
+    tl_pic: [60, 840, 340, 340], tl_say: [420, 840, 600, 165], tl_say2: [420, 1015, 600, 165], tl_row1: [60, 830, 960, 140], tl_row2: [60, 985, 960, 140], tl_row3: [60, 1140, 960, 140],
+    pic_c: [240, 420, 600, 600], pic_l: [50, 430, 480, 480], pic_r: [550, 430, 480, 480], pic_low: [380, 860, 320, 320],
+  } : {
+    duo_w1: [130, 100, 780, 170], duo_p1: [360, 290, 320, 320], duo_s1: [110, 640, 780, 170], duo_w2: [1010, 100, 780, 170], duo_p2: [1240, 290, 320, 320], duo_s2: [1030, 640, 780, 170],
+    tl_line: [360, -170, 1200, 1200], tl_start: [496, 500, 400, 90], tl_now: [1400, 500, 200, 90],
+    tl_pic: [150, 610, 330, 330], tl_say: [540, 615, 1290, 150], tl_say2: [540, 775, 1290, 150], tl_row1: [90, 605, 1740, 105], tl_row2: [90, 718, 1740, 105], tl_row3: [90, 831, 1740, 105],
+    pic_c: [700, 235, 520, 520], pic_l: [300, 235, 520, 520], pic_r: [1100, 235, 520, 520], pic_low: [800, 590, 320, 320],
+  });
+  Object.assign(LAYOUT, format === 'vertical'
+    ? { card_box: [130, 380, 820, 520], card_name: [170, 465, 740, 160], card_id: [170, 660, 740, 240], card_arrow: [390, 930, 300, 300] }
+    : { card_box: [330, 250, 900, 500], card_name: [370, 325, 820, 160], card_id: [370, 522, 820, 240], card_arrow: [1290, 330, 340, 340] });
+}
+// `size` picks the largest letters a slot may get: "key" for the one big word, "line" for lines under one another,
+// "cell" inside a table, so that words side by side are equally big.
+const CAPS = format === 'vertical' ? { key: 180, text: 128, line: 92, cell: 60, t3: 56 } : { key: 140, text: 100, line: 84, cell: 64, t3: 64 };
 
 const isBlank = w => /^_{3,}$/.test(w);    // ___ is 3 caps wide; more underscores, wider
 const norm = s => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]/g, '');
@@ -243,6 +293,11 @@ function place(tokens, [x, y, w, h], maxCap) {
     const r = wrap(tokens, cap, w), lh = cap * 1.85, total = cap * 1.35 + lh * (r.lines.length - 1);
     if (!r.fits || total > h) continue;
     if (r.lines.length > 2 && r.lines.at(-1).length === 1) continue;      // no lone last word
+    for (let narrow = w - 10; r.lines.length === 2 && r.lines[1].length === 1 && narrow > w / 2; narrow -= 10) {      // two lines: share the words out
+      const next = wrap(tokens, cap, narrow);
+      if (!next.fits || next.lines.length > 2) break;
+      if (next.lines[1].length > 1) r.lines = next.lines;
+    }
     const top = y + (h - total) / 2, out = [];
     r.lines.forEach((line, i) => {
       let X = x + (w - line.reduce((a, t) => a + t.wd, 0) - r.space * (line.length - 1)) / 2;
@@ -251,6 +306,23 @@ function place(tokens, [x, y, w, h], maxCap) {
     return out;
   }
   throw new Error('text does not fit: ' + tokens.join(' '));
+}
+function slot(name) {
+  if (!LAYOUT[name]) throw new Error('no slot ' + name);
+  return LAYOUT[name];
+}
+// A word that is crossed out, underlined or written over must be on the board first.
+// `at` is where board.json puts that. A later word of the script is always fine; the chalk waits for the writing to end.
+function written(name, at, what) {
+  const [id, span = '0'] = name.split('.'), [a, b = a] = span.split('-').map(Number), el = elements.get(id);
+  if (!el) throw new Error(`${what} ${name}: nothing is written with that id before it`);
+  const list = el.words.slice(a, b + 1);
+  if (list.length !== b - a + 1) throw new Error(`${what} ${name}: "${id}" has ${el.words.length} words, counted from 0`);
+  const last = list.at(-1), said = last.said || { t0: last.strokes[0].t0 };
+  if (at.t0 < said.t0 - 1e-6) throw new Error(`${what} ${name}: "${last.w}" is not said yet at that anchor, so it is not on the board; point at that word or a later one`);
+  const lines = [];                        // a group may stand on two lines in one form and on one in the other
+  for (const p of list) if (lines.at(-1)?.[0].by === p.by) lines.at(-1).push(p); else lines.push([p]);
+  return { list, lines, from: Math.max(at.t1, last.strokes.at(-1).t1) };
 }
 function wordStrokes(p, color) {
   const lw = p.cap > 110 ? .085 : .092;
@@ -263,11 +335,11 @@ function wordStrokes(p, color) {
 for (const op of board.ops) {
   if (op.write) {
     const tokens = op.text.split(' ');
-    const over = op.over && (() => { const [id, i] = op.over.split('.'); return elements.get(id).words[+i]; })();
+    const over = op.over && written(op.over, op.from ? anchor(`${op.line}:${op.from}`) : lineWords(op.line)[0], 'over').list[0];
     const big = op.size === 'key';
     const placed = over
       ? [{ w: tokens[0], cap: over.cap, by: over.by - (isBlank(over.w) ? over.cap * .1 : 0), x: over.x + (over.wd - latinWidth(tokens[0], over.cap)) / 2, wd: latinWidth(tokens[0], over.cap) }]
-      : place(tokens, LAYOUT[op.slot], big ? (format === 'vertical' ? 180 : 140) : (format === 'vertical' ? 128 : 100));
+      : place(tokens, slot(op.slot), CAPS[op.size === 'cell' && op.slot.startsWith('t3_') ? 't3' : op.size || 'text']);
     const spoken = lineWords(op.line);
     let k = op.from ? spoken.indexOf(anchor(`${op.line}:${op.from}`)) : 0;
     const el = add(op.write, [], 0, 0);
@@ -276,9 +348,9 @@ for (const op of board.ops) {
       const want = isBlank(p.w) ? 'blank' : norm(p.w);
       const j = spoken.findIndex((s, n) => n >= k && norm(s.w) === want);
       const strokes = wordStrokes(p, (op.accent || []).includes(norm(p.w)) ? ACCENT : 'white');
-      let t0, dur;
+      let t0, dur, said = null;
       if (j >= 0) {
-        const s = spoken[j]; k = j + 1;
+        const s = said = spoken[j]; k = j + 1;
         t0 = Math.max(s.t0, prevEnd);                       // never before the word is said
         const natural = .08 + .075 * p.w.length, room = (spoken[j + 1]?.t0 ?? s.t1 + .4) - s.t0;
         dur = Math.max(.16, Math.min(natural, Math.max(s.t1 - s.t0, room) + .08) - (t0 - s.t0) * .5);
@@ -288,40 +360,62 @@ for (const op of board.ops) {
       } else { t0 = Math.max(free, prevEnd); dur = .3; report.free.push([op.line, p.w]); }
       schedule(strokes, t0, dur); prevEnd = t0 + dur;
       strokes.forEach(s => bake(s, 1.25));
-      el.words.push({ ...p, strokes });
+      el.words.push({ ...p, strokes, said });
       el.strokes.push(...strokes);
     });
     el.t0 = el.strokes[0].t0; el.t1 = prevEnd; el.key = big;
   } else if (op.draw) {
-    const start = anchor(op.at).t0 + (op.delay || 0), [x, y, w, h] = LAYOUT[op.slot];
+    const start = anchor(op.at).t0 + (op.delay || 0), [x, y, w, h] = slot(op.slot);
+    if (!FIGURES[op.figure]) throw new Error('no figure ' + op.figure);
     const size = Math.min(w, h), ox = x + (w - size) / 2, oy = y + (h - size) / 2;
     const strokes = FIGURES[op.figure].map(poly => new Stroke(poly.map(([px, py]) => [ox + px * size / 100, oy + py * size / 100]),
       { w: Math.max(5, size * .013), color: op.color || 'white', wob: size * .0035, wav: size * .3, taper: .15 }));
     schedule(strokes, start, op.dur || 1);
     add(op.draw, strokes, start, start + (op.dur || 1));
   } else if (op.strike) {
-    const [id, i] = op.strike.split('.'), p = elements.get(id).words[+i];
-    const s = new Stroke([[p.x - 10, p.by + p.cap * .18], [p.x + p.wd + 10, p.by - p.cap * 1.05]], { w: p.cap * .075, color: 'white', wob: 1, press: 1 });
-    const t0 = anchor(op.at).t1;
-    schedule([s], t0, .3);
-    add(op.id, [s], t0, t0 + .3);
-  }
+    const { list, lines, from } = written(op.strike, anchor(op.at), 'strike'), flat = list.length > 1, dur = .2 + .1 * lines.length;       // a group of words gets a flatter line
+    const strokes = lines.map(l => { const p = l[0], q = l.at(-1); return new Stroke([[p.x - 10, p.by - p.cap * (flat ? .2 : -.18)], [q.x + q.wd + 10, q.by - q.cap * (flat ? .55 : 1.05)]], { w: p.cap * .075, color: 'white', wob: 1, press: 1 }); });
+    schedule(strokes, from, dur);
+    add(op.id, strokes, from, from + dur);
+  } else if (op.underline) {
+    const { lines, from } = written(op.underline, anchor(op.at), 'underline'), dur = .2 + .1 * lines.length;
+    const strokes = lines.map(l => { const p = l[0], q = l.at(-1), y = p.by + p.cap * .34; return new Stroke([[p.x - 4, y], [q.x + q.wd + 4, y - 3]], { w: p.cap * .08, color: op.color || ACCENT, wob: 1.5, press: 1 }); });
+    schedule(strokes, from, dur);
+    add(op.id, strokes, from, from + dur);
+  } else if (op.card === 'podcast') {
+    // The last picture of every lesson: which podcast comes next, with its number. The number is not spoken.
+    const start = anchor(op.at).t0, strokes = [], words = [];
+    for (const [text, where, cap, color] of [['Podcast', 'card_name', 115, 'white'], [board.id, 'card_id', 160, ACCENT]]) {
+      const [p] = place([text], slot(where), cap);
+      words.push({ ...p, strokes: wordStrokes(p, color) });
+      strokes.push(...words.at(-1).strokes);
+    }
+    const [x, y, w, h] = slot('card_box'), [ax, ay, size] = slot('card_arrow');
+    for (const line of [[[x, y], [x + w, y - 4]], [[x + w, y - 4], [x + w + 3, y + h]], [[x + w + 3, y + h], [x - 2, y + h + 3]], [[x - 2, y + h + 3], [x, y]]])
+      strokes.push(new Stroke(line, { w: 9, color: 'white', wob: 1.5, press: 1 }));
+    for (const poly of FIGURES.arrow) strokes.push(new Stroke(poly.map(([px, py]) => format === 'vertical' ? [ax + (100 - py) * size / 100, ay + px * size / 100] : [ax + px * size / 100, ay + py * size / 100]),
+      { w: Math.max(5, size * .02), color: 'white', wob: size * .0035, wav: size * .3, taper: .15 }));
+    const room = lineWords(+op.at.split(':')[0]).at(-1).t1 + TAIL - .4 - start;
+    schedule(strokes, start, Math.min(2.2, room));
+    Object.assign(add('card', strokes, start, start + Math.min(2.2, room)), { words, key: true });
+  } else if (!op.erase) throw new Error('unknown op ' + JSON.stringify(op));
 }
 // ───── erases
 // A recording can put an erase a moment before the chalk is down. Then the last word, or the drawing, is made faster,
-// from the moment it starts, up to twice as fast. More than that is a mistake in board.json.
+// from the moment it starts, up to twice as fast. When that is not enough the wipe waits, up to WAIT seconds.
+// More than that is a mistake in board.json. The voice is new each time and nobody is there to move an anchor.
+const tail = e => e.words.length ? e.words.at(-1).strokes : e.strokes;
+const soonest = e => { const from = tail(e)[0].t0; return from + (e.t1 - from) / 2; };
 function hurry(e, at) {
-  const tail = e.words.length ? e.words.at(-1).strokes : e.strokes, from = tail[0].t0, rate = (at - from) / (e.t1 - from);
-  if (!(rate >= .5)) return false;
-  for (const s of tail) { s.t0 = from + (s.t0 - from) * rate; s.t1 = from + (s.t1 - from) * rate; }
+  const from = tail(e)[0].t0, rate = (at - from) / (e.t1 - from);
+  for (const s of tail(e)) { s.t0 = from + (s.t0 - from) * rate; s.t1 = from + (s.t1 - from) * rate; }
   e.t1 = at;
-  return true;
 }
 for (const op of board.ops) {
   if (!op.erase) continue;
-  const at = op.at.endsWith(':^') ? anchor(op.at).t0 - LEAD : anchor(op.at).t0;
+  const planned = op.at.endsWith(':^') ? anchor(op.at).t0 - LEAD : anchor(op.at).t0;
   const keep = new Set(op.keep || []);
-  const targets = op.erase === 'all' ? [...elements.values()].filter(e => e.t0 < at && !e.erase && !keep.has(e.id)) : op.erase.map(name => {
+  const targets = op.erase === 'all' ? [...elements.values()].filter(e => e.t0 < planned && !e.erase && !keep.has(e.id)) : op.erase.map(name => {
     const [id, i] = name.split('.');
     if (i === undefined) return elements.get(id);
     const el = elements.get(id), p = el.words[+i];         // split one word off its sentence
@@ -330,14 +424,40 @@ for (const op of board.ops) {
     elements.set(name, part);
     return part;
   });
-  const group = { at, box: null };
+  const at = Math.max(planned, ...targets.map(soonest)), group = { at, planned, box: null };
   for (const e of targets) {
-    if (e.t1 > at + 1e-3 && !hurry(e, at)) throw new Error(`erase at ${at.toFixed(2)} cuts ${e.id}, finished at ${e.t1.toFixed(2)}`);
+    if (at > planned + WAIT) throw new Error(`erase at ${op.at} (${planned.toFixed(1)} s) cuts ${e.id}, which is written until ${e.t1.toFixed(1)} s: erase at a later word, or keep ${e.id}`);
+    if (e.t1 > at + 1e-3) hurry(e, at);
     e.erase = group;
     for (const s of e.strokes) {
       const { x0, y0, W: sw, H: sh, R } = s.sprite, b = [x0, y0, x0 + sw / R, y0 + sh / R];
       group.box = group.box ? [Math.min(group.box[0], b[0]), Math.min(group.box[1], b[1]), Math.max(group.box[2], b[2]), Math.max(group.box[3], b[3])] : b;
     }
+  }
+}
+
+// A word written over another one needs a blank there, or a wiped place. The same word again only gives it a colour.
+for (const op of board.ops) {
+  if (!op.over) continue;
+  const id = op.over.split('.')[0], under = elements.get(id).words[+op.over.split('.')[1]], gone = elements.get(op.over)?.erase || elements.get(id).erase;
+  if (!isBlank(under.w) && norm(under.w) !== norm(op.text) && !(gone && gone.planned <= elements.get(op.write).t0 + .05)) throw new Error(`over ${op.over}: "${under.w}" is still on the board; erase it first`);
+}
+// The voice says "the podcast is next"; the viewer has to see which one.
+if (![...elements.values()].some(e => !e.erase && e.words.some(p => p.w === board.id)))
+  throw new Error(`the last picture does not show ${board.id}: end board.json with {"card": "podcast", "at": "${words.at(-1).line}:podcast"}`);
+
+// Writing on writing, or a drawing through a word, while both are on the board. Strikes and underlines are meant to touch.
+const clashes = [];
+{
+  const until = e => e.erase ? e.erase.planned : Infinity, seen = (a, b) => a.t0 < until(b) - .05 && b.t0 < until(a) - .05;
+  const over = new Set(board.ops.filter(o => o.over).map(o => o.write)), drawn = new Set(board.ops.filter(o => o.draw).map(o => o.draw));
+  const ink = p => [p.x, p.by - p.cap, p.x + p.wd, p.by + p.cap * .12];
+  const words = [...elements.values()].flatMap(e => e.words.map((p, i) => ({ e: elements.get(`${e.id}.${i}`) || e, w: p.w, box: ink(p), id: e.id })));
+  for (const [i, a] of words.entries()) {
+    for (const b of words.slice(i + 1)) if (a.id !== b.id && !over.has(a.id) && !over.has(b.id) && seen(a.e, b.e) &&
+      Math.min(a.box[2], b.box[2]) - Math.max(a.box[0], b.box[0]) > 6 && Math.min(a.box[3], b.box[3]) - Math.max(a.box[1], b.box[1]) > 6) clashes.push([+Math.max(a.e.t0, b.e.t0).toFixed(1), a.w, b.w]);
+    for (const f of elements.values()) if (drawn.has(f.id) && seen(a.e, f) && f.strokes.some(s => s.pts.some(([x, y]) => x > a.box[0] + 6 && x < a.box[2] - 6 && y > a.box[1] + 6 && y < a.box[3] - 6)))
+      clashes.push([+Math.max(a.e.t0, f.t0).toFixed(1), a.w, `(${f.id})`]);
   }
 }
 
@@ -451,4 +571,5 @@ window.SFX = {
 window.REPORT = report;
 window.CUES = cues.map(({ line, t0, end, text, hidden }) => ({ line, t0, end, text, hidden }));
 window.OVERLAPS = overlaps;
+window.CLASHES = clashes;
 window.READY = true;

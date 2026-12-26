@@ -152,3 +152,6 @@ def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Pa
         print(f"{index}/{total} {speaker}: {state}", flush=True)
         parts.append((part, tempo_override or float(spec.get("tempo", DEFAULT_TEMPO)), PAUSE_SECONDS))
     stitch(parts, out)
+    if backend:   # stage 2 keeps this folder between runs: a line that was rewritten must not leave its old reading there
+        for old in set(part_dir.glob("*.wav")) - {part for part, _, _ in parts}:
+            old.unlink()

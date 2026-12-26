@@ -1,4 +1,5 @@
 # Stage 2: từ nội dung đã duyệt tới PR có giọng và 4 video. Không gọi Claude. Chỉ cần 4 khoá R2.
+# Khi xong, R2 chỉ giữ 4 video trong thư mục {ID}/. File trung gian nằm trong _work/ và được dọn ở bước cuối.
 # Giọng và video đi qua kho R2 riêng, không vào Artifacts, vì repo public thì ai cũng tải được Artifacts.
 # Tự chạy khi PR của stage 1 được merge. Chạy tay để làm lại, hoặc cho ID viết tay.
 name: stage-2-video
@@ -101,7 +102,7 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "$ID/$GITHUB_RUN_ID/voice-$SIDE"
+        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "_work/$ID/$GITHUB_RUN_ID/voice-$SIDE"
   render:
     needs: [prep, voice]
     strategy:
@@ -128,7 +129,7 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: sh working-space/tools/ci/r2.sh pull "$ID/$GITHUB_RUN_ID/voice-$SIDE" working-space
+        run: sh working-space/tools/ci/r2.sh pull "_work/$ID/$GITHUB_RUN_ID/voice-$SIDE" working-space
       - name: Render
         run: python3 -B working-space/tools/auto/stage2.py render "$ID" "$SIDE" "$FORM"
       - name: Cất video lên R2
@@ -137,7 +138,7 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "$ID/$GITHUB_RUN_ID/$SIDE-$FORM"
+        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "_work/$ID/$GITHUB_RUN_ID/$SIDE-$FORM"
   finish:
     needs: [prep, render]
     runs-on: ubuntu-latest
@@ -160,7 +161,7 @@ jobs:
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: |
           for part in voice-podcast voice-lesson podcast-long podcast-short lesson-long lesson-short; do
-            sh working-space/tools/ci/r2.sh pull "$ID/$GITHUB_RUN_ID/$part" working-space
+            sh working-space/tools/ci/r2.sh pull "_work/$ID/$GITHUB_RUN_ID/$part" working-space
           done
       - name: Kiểm và mở PR
         env:

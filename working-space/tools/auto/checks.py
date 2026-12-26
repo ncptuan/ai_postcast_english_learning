@@ -13,6 +13,7 @@ sys.path[:0] = [str(HERE.parent), str(HERE)]
 import gate  # noqa: E402
 import narron_paths as P  # noqa: E402
 import select_episode  # noqa: E402
+from status import pair_status  # noqa: E402
 
 TURN = re.compile(r"^(?:[A-Z][\w .'-]*: \S.*|\[pause \d+(?:\.\d+)?\])$")
 
@@ -37,7 +38,11 @@ def pair(ws: Path, ident: str) -> dict:
 
 
 def spec(ws, ident, allowed=("Rồi", "Reviewed")):
-    need((ws / "episodes/scenario" / ident / "spec.md").is_file(), "chưa có spec.md")
+    path = ws / "episodes/scenario" / ident / "spec.md"
+    need(path.is_file(), "chưa có spec.md")
+    if not ident.startswith("NS"):
+        problems = pair_status.check_map(pair_status.lesson_map(path))
+        need(not problems, "; ".join(problems))
     status = select_episode.select(ws, ident)["status"]
     need(status in allowed, f"hàng planning đang là {status!r}, cần {' hoặc '.join(allowed)}")
 
@@ -61,10 +66,10 @@ def scripts(ws, ident):
 def visuals(ws, ident):
     home = P.video_dir(ws, ident, "podcast")
     need((home / "lesson.json").is_file(), "chưa có lesson.json")
-    names = {line.split(":")[0] for line in P.script(ws, ident, "podcast").read_text(encoding="utf-8").splitlines() if ": " in line}
     probe = ("import json,sys;sys.path.insert(0,'tools/render/podcast');import render_video as r;"
-             "r.check_lesson(json.load(open(sys.argv[1])),[{'speaker':n} for n in sys.argv[2:]])")
-    tool(ws, sys.executable, "-c", probe, str(home / "lesson.json"), *sorted(names))
+             "said=r.spoken_lines(open(sys.argv[2],encoding='utf-8').read());lesson=json.load(open(sys.argv[1],encoding='utf-8'));"
+             "r.check_lesson(lesson,said);bad=r.check_strip(lesson,said);sys.exit('; '.join(bad)) if bad else None")
+    tool(ws, sys.executable, "-c", probe, str(home / "lesson.json"), str(P.script(ws, ident, "podcast")))
     board = P.video_dir(ws, ident, "lesson")
     for name in ("board.json", "thumb.json"):
         need((board / name).is_file(), f"chưa có {name}")
@@ -73,6 +78,8 @@ def visuals(ws, ident):
         said = tool(ws, "node", "tools/render/chalk/render.mjs", str(board), "stills", form, "2")
         need(re.search(r"^early 0\b", said, re.M), f"bảng {form}: có chữ hiện trước lời: {said[:300]}")
         need("subtitles over chalk: none" in said, f"bảng {form}: hình đè lên phụ đề: {said[-400:]}")
+        need("chalk on chalk: none" in said, f"bảng {form}: chữ hay hình đè lên nhau: {said[-400:]}")
+    tool(ws, "node", "tools/render/chalk/render.mjs", str(board), "speeds")   # the voice comes later and reads at its own pace
 
 
 def pack(ws, ident):

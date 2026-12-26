@@ -2,19 +2,19 @@
   "_note": "One Claude session per step. {ID} is the episode; {EP} is its folder under working-space/episodes/scenario. `web` lets the step search and open pages. The checks after each step are in checks.py and are run by the workflow, not by Claude.",
   "spec": {
     "skill": "lesson-academic-spec", "web": true, "max_turns": 120,
-    "task": "Lock the lesson spec of {ID}. A source that cannot be opened is a named gap: never fill it from memory. Write each gap to {EP}/auto/gaps.md (what is missing, what was tried, why it matters)."
+    "task": "Lock the lesson spec of {ID}. It covers the whole axis of the planning row at this level, not only what the title or the podcast's story needs: the section `## Bản đồ bài giảng` answers all six questions, and `pair_status.py map {ID}` ends with `bản đồ đủ sáu phần`. (An NS row has no map.) A source that cannot be opened is a named gap: never fill it from memory. Write each gap to {EP}/auto/gaps.md (what is missing, what was tried, why it matters)."
   },
   "spec-review": {
     "skill": "correct-lesson-spec", "web": true, "max_turns": 120,
-    "task": "Correct {EP}/spec.md in place, then set the planning row to Reviewed with the skill's own script. Update {EP}/auto/gaps.md if a gap is closed or a new one is found."
+    "task": "Correct {EP}/spec.md in place. Look for what the map leaves out as hard as for what is wrong: each use, signal word and common mistake two publishers give this axis at this level is in the map, or belongs to a row you can name. Then set the planning row to Reviewed with the skill's own script. Update {EP}/auto/gaps.md if a gap is closed or a new one is found."
   },
   "write": {
     "skill": "narron-episode", "max_turns": 120,
-    "task": "Write both sides of {ID} from {EP}/spec.md: the pair file, the podcast, and the lesson."
+    "task": "Write both sides of {ID} from {EP}/spec.md: the pair file, the podcast, and the lesson. The podcast teaches the rows of the map marked `có`. The lesson teaches every row, with examples from many everyday situations, and is useful to someone who never hears the podcast."
   },
   "review": {
     "skill": "review-narron-episode", "max_turns": 60, "check_marker": true,
-    "task": "Review the podcast, the lesson and the link of {ID}. Write the whole report to {EP}/auto/review.md. Edit no other file."
+    "task": "Review the podcast, the lesson and the link of {ID}. For the lesson, first ask whether it teaches the whole point; an incomplete lesson fails. Write the whole report to {EP}/auto/review.md. Edit no other file."
   },
   "review-fix": {
     "skill": "narron-episode", "max_turns": 120,
@@ -42,7 +42,7 @@
   },
   "visuals": {
     "skill": "narron-video", "max_turns": 160, "chalk": true,
-    "task": "Prepare only the picture data of {ID}. No voice exists yet, so do not record, align, or render a full video, and do not write cues.json.\n1. Podcast: {EP}/video/{ID}/lesson.json, in the shape of A1-05's, with a `look` for every person who is not Narron, taken from the guest sheet.\n2. Lesson: {EP}/video/{ID}-lesson/board.json and thumb.json.\n3. {EP}/video/{ID}-lesson/words.json holds ESTIMATED times, made by the workflow so the board can be checked before the voice exists. Do not edit it. Render stills in both formats, look at them, and fix the board until nothing overlaps, touches the frame, or leaves the board empty while Narron talks about a thing. Real times come later, so anchor every op to a word, never to a guess in seconds.\nIf a figure or slot is missing, add it to page/figures.js or page/board.js; never change one that is there."
+    "task": "Prepare only the picture data of {ID}. No voice exists yet, so do not record, align, or render a full video, and do not write cues.json.\n1. Podcast: {EP}/video/{ID}/lesson.json, in the shape of A2-03's: a `look` for every person who is not Narron, taken from the guest sheet, and the strip at the top, `parts` and `clock`, line by line from the script.\n2. Lesson: {EP}/video/{ID}-lesson/board.json and thumb.json. Verb forms and signal words are tables. The last op is the podcast card.\n3. {EP}/video/{ID}-lesson/words.json holds ESTIMATED times, made by the workflow so the board can be checked before the voice exists. Do not edit it. Render stills in both formats, look at them, and fix the board until the render prints `chalk on chalk: none`, `render.mjs <lesson folder> speeds` prints `all 8 fit`, and nothing overlaps, touches the frame, or leaves the board empty while Narron talks about a thing. Real times come later, so anchor every op to a word, never to a guess in seconds.\nIf a figure or slot is missing, add it to page/figures.js or page/board.js; never change one that is there."
   },
   "pack": {
     "skill": "narron-thumbnail", "max_turns": 80, "chalk": true,

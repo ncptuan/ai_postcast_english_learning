@@ -98,3 +98,69 @@ def test_every_lesson_uses_looks_people_js_can_draw(path):
         assert look["hair"] in names("HAIR")
         assert set(look.get("face", [])) <= names("FACE")
         assert set(look.get("wear", [])) <= names("WEAR")
+
+
+# ── the strip at the top
+TALK = """Narron: [clear] Today you can say I have been.
+Narron: [warmly] It is Friday, six o'clock.
+Ana: [sad] Because of last June. I stayed home.
+Narron: [warmly] Hey, Listener.
+Narron: [steady] I have been. That is all your life.
+Ana: [soft] Lucía, I'm sorry.
+Narron: [gentle] It's half past six.
+Narron: [warmly] Ana, Listener, we are going to say these lines together.
+Ana: [warmly] I have been.
+"""
+SPOKEN = rv.spoken_lines(TALK)
+CUES = [{"speaker": r["speaker"], "text": r["text"], "start": 10.0 * i, "end": 10.0 * i + 8} for i, r in enumerate(SPOKEN)]
+
+
+def strip(**change):
+    return {"cast": [{"name": "Narron"}, {"name": "Ana", "look": {}}],
+            "parts": [{"from": 1, "part": "podcast", "talk": ["Narron", "You"]}, {"from": 3, "part": "podcast"}, {"from": 4, "part": "lesson"},
+                      {"from": 6, "part": "podcast", "talk": ["Ana", "Lucía"]}, {"from": 7, "part": "podcast"}, {"from": 8, "part": "practice"}],
+            "clock": [{"from": 1, "show": "Fri 6:00 PM", "said": "It is Friday, six o\u2019clock"}, {"from": 3, "show": "Last June", "said": "because of last june"},
+                      {"from": 7, "show": "Fri 6:30 PM", "said": "It's half past six"}]} | change
+
+
+def test_the_strip_says_who_talks_to_whom_and_when():
+    assert rv.check_strip(strip(), SPOKEN) == []
+    got = rv.strips_for_cues(SPOKEN, CUES, strip())
+    assert [g["part"] for g in got] == ["podcast"] * 3 + ["lesson"] * 2 + ["podcast"] * 2 + ["practice"] * 2
+    assert [g["talk"] for g in got][2:7] == [("Narron", "Ana"), ("Narron", "You"), ("Narron", "You"), ("Ana", "Lucía"), ("Narron", "Ana")]
+    assert [g["show"] for g in got][1:7] == ["Fri 6:00 PM", "Last June", "Last June", "Last June", "Last June", "Fri 6:30 PM"]
+    assert got[4]["part_at"] == CUES[3]["start"] and got[5]["part_at"] == CUES[5]["start"]      # lit when it changes, not on every line
+    assert got[6]["was"] == "Last June" and got[8]["clock_at"] == CUES[6]["start"]
+    assert rv.strips_for_cues(SPOKEN, CUES, {"cast": strip()["cast"]}) is None
+
+
+def test_story_times_are_read_as_minutes():
+    assert [rv.minutes(s) for s in ("Fri 6:30 PM", "12:05 AM", "12:00 PM", "Last June", "13:00 PM")] == [1110, 5, 720, None, None]
+
+
+@pytest.mark.parametrize("change, words", [
+    ({"clock": []}, "both needed"),
+    ({"parts": [{"from": 2, "part": "podcast"}]}, "starts at the first line"),
+    ({"parts": [{"from": 1, "part": "podcast"}]}, "said to the listener"),
+    ({"parts": [{"from": 1, "part": "chat"}]}, "part is one of"),
+    ({"parts": [{"from": 1, "part": "lesson"}]}, "only Narron speaks"),
+    ({"parts": [{"from": 1, "part": "practice"}, {"from": 5, "part": "podcast", "talk": ["Ana", "Lucía"]}]}, "only Ana speaks"),
+    ({"clock": [{"from": 1, "show": "7:15 PM", "said": "It is a quarter past seven"}]}, "words of the script"),
+    ({"clock": [{"from": 1, "show": "25:00", "said": "six o'clock"}]}, "6:30 PM"),
+    ({"clock": [{"from": 1, "show": "On a Friday long ago", "said": "six o'clock"}]}, "characters"),
+])
+def test_a_wrong_strip_is_named(change, words):
+    assert words in "; ".join(rv.check_strip(strip(**change), SPOKEN))
+
+
+@pytest.mark.parametrize("form", ["landscape", "portrait"])
+def test_a_long_strip_stays_in_the_frame(form):
+    pic = rv.strip_picture(form, "practice", ("Christopher Alexander", "Grandmother"), True, True, "W" * rv.SHOW_MAX, None, 1.0, 1.0)
+    assert pic.width <= rv.STRIPS[form]["wide"] and pic.height == rv.STRIPS[form]["height"]
+
+
+@pytest.mark.parametrize("path", LESSONS, ids=lambda p: p.parent.name)
+def test_every_strip_fits_its_script(path):
+    lesson = json.loads(path.read_text())
+    if lesson.get("parts") or lesson.get("clock"):
+        assert rv.check_strip(lesson, rv.spoken_lines((path.parent / lesson["script"]).resolve().read_text())) == []

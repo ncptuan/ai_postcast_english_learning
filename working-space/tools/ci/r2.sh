@@ -14,6 +14,7 @@
 #   sh r2.sh pull <tiền_tố> <thư_mục_máy>   tải về
 #   sh r2.sh get <đường_dẫn_trên_R2> <file_máy>   tải về MỘT file
 #   sh r2.sh put <file_máy> <đường_dẫn_trên_R2>   tải lên MỘT file
+#   sh r2.sh clean <ID>/<số_lần_chạy>   xoá file trung gian của một lần chạy, CHỈ trong _work/
 #   sh r2.sh exists <đường_dẫn_trên_R2>   mã 0 có, 1 không có, 2 lỗi
 set -eu
 
@@ -64,6 +65,10 @@ case "$cmd" in
     [ $# -eq 2 ] || { echo "Dùng: r2.sh pull <tiền_tố> <thư_mục_máy>" >&2; exit 1; }
     # shellcheck disable=SC2086
     rclone copy $RC_OPTS "$B/$1" "$2" ;;
+  clean)
+    # Chỉ nhận đúng dạng A2-03/123456, nên không thể trỏ ra ngoài _work/
+    printf '%s\n' "${1:-}" | grep -Eqx '[A-Z0-9]+-[0-9]+/[0-9]+' || { echo "x  Dùng: r2.sh clean <ID>/<số_lần_chạy>" >&2; exit 1; }
+    rclone purge "$B/_work/$1" ;;
   exists)
     # mã 0 nếu có file, 1 nếu không có, 2 nếu lỗi mạng/khoá (để không nhầm "không có" với "không hỏi được")
     [ $# -eq 1 ] || { echo "Dùng: r2.sh exists <đường_dẫn_trên_R2>" >&2; exit 2; }
@@ -81,5 +86,5 @@ case "$cmd" in
     # shellcheck disable=SC2086
     rclone copyto $RC_OPTS "$1" "$B/$2" ;;
   *)
-    sed -n '2,17p' "$0" | sed 's/^# \{0,1\}//'; exit 1 ;;
+    sed -n '2,18p' "$0" | sed 's/^# \{0,1\}//'; exit 1 ;;
 esac
