@@ -1,0 +1,659 @@
+1
+00:00:00,000 --> 00:00:03,660
+You're at your front door, and you can't get in.
+
+2
+00:00:03,660 --> 00:00:06,960
+A friend calls and asks, what's wrong?
+
+3
+00:00:07,270 --> 00:00:08,480
+What do you say?
+
+4
+00:00:08,910 --> 00:00:10,520
+I've lost my keys.
+
+5
+00:00:10,800 --> 00:00:13,780
+This form is called the present perfect.
+
+6
+00:00:14,100 --> 00:00:18,380
+I'm Narron, and today we'll learn it part by part.
+
+7
+00:00:18,760 --> 00:00:20,680
+Here is the big idea.
+
+8
+00:00:20,680 --> 00:00:24,310
+The present perfect joins the past and now.
+
+9
+00:00:24,310 --> 00:00:29,360
+Something happened before, or it started before, and it's still important now.
+
+10
+00:00:29,360 --> 00:00:31,770
+We don't say when.
+
+11
+00:00:31,770 --> 00:00:32,670
+Part one.
+
+12
+00:00:32,670 --> 00:00:34,160
+What does it look like?
+
+13
+00:00:34,160 --> 00:00:37,210
+Use have, and the third form of the verb.
+
+14
+00:00:37,210 --> 00:00:39,300
+I have finished my homework.
+
+15
+00:00:39,720 --> 00:00:43,620
+With I, you, we, and they, say have.
+
+16
+00:00:43,620 --> 00:00:47,050
+With he, she, and it, say has.
+
+17
+00:00:47,050 --> 00:00:49,020
+She has visited us.
+
+18
+00:00:49,310 --> 00:00:51,780
+When we talk, we make it short.
+
+19
+00:00:51,780 --> 00:00:54,240
+I have becomes I've.
+
+20
+00:00:54,620 --> 00:00:57,250
+She has becomes she's.
+
+21
+00:00:57,560 --> 00:00:59,710
+Be careful with that S.
+
+22
+00:00:59,710 --> 00:01:01,540
+He's broken his leg.
+
+23
+00:01:01,540 --> 00:01:05,680
+Here, he's means he has, not he is.
+
+24
+00:01:06,090 --> 00:01:09,190
+To say no, use haven't or hasn't.
+
+25
+00:01:09,190 --> 00:01:10,870
+They haven't called me.
+
+26
+00:01:10,870 --> 00:01:12,500
+She hasn't finished.
+
+27
+00:01:12,950 --> 00:01:16,980
+To ask, put have or has first.
+
+28
+00:01:17,490 --> 00:01:19,340
+Have you finished your homework?
+
+29
+00:01:19,950 --> 00:01:22,880
+The short answer is, yes, I have.
+
+30
+00:01:23,480 --> 00:01:25,840
+Or, no, I haven't.
+
+31
+00:01:26,280 --> 00:01:27,480
+Part two.
+
+32
+00:01:27,480 --> 00:01:30,090
+How do we make the third form?
+
+33
+00:01:30,090 --> 00:01:32,490
+A verb has three forms.
+
+34
+00:01:32,490 --> 00:01:35,940
+The first, the second, and the third.
+
+35
+00:01:36,370 --> 00:01:39,560
+With most verbs, add E, D.
+
+36
+00:01:39,560 --> 00:01:42,800
+The second and third forms are the same.
+
+37
+00:01:42,800 --> 00:01:45,560
+Visit, visited, visited.
+
+38
+00:01:45,820 --> 00:01:48,520
+Finish, finished, finished.
+
+39
+00:01:48,870 --> 00:01:50,310
+Watch the spelling.
+
+40
+00:01:50,310 --> 00:01:52,720
+Like, liked, liked.
+
+41
+00:01:52,720 --> 00:01:53,720
+Just add D.
+
+42
+00:01:53,720 --> 00:01:56,520
+Stop, stopped, stopped.
+
+43
+00:01:56,520 --> 00:01:58,530
+Write P two times.
+
+44
+00:01:58,530 --> 00:02:01,270
+Study, studied, studied.
+
+45
+00:02:01,270 --> 00:02:03,580
+The Y changes to I.
+
+46
+00:02:03,950 --> 00:02:05,900
+Other verbs change.
+
+47
+00:02:05,900 --> 00:02:07,640
+Learn these by heart.
+
+48
+00:02:07,640 --> 00:02:09,490
+Go, went, gone.
+
+49
+00:02:09,490 --> 00:02:11,430
+See, saw, seen.
+
+50
+00:02:11,430 --> 00:02:13,360
+Do, did, done.
+
+51
+00:02:13,360 --> 00:02:15,280
+Eat, ate, eaten.
+
+52
+00:02:15,280 --> 00:02:17,100
+Break, broke, broken.
+
+53
+00:02:17,580 --> 00:02:22,520
+With some verbs, the second and third forms are the same.
+
+54
+00:02:22,520 --> 00:02:25,070
+Lose, lost, lost.
+
+55
+00:02:25,370 --> 00:02:27,780
+Buy, bought, bought.
+
+56
+00:02:28,210 --> 00:02:30,600
+Have, had, had.
+
+57
+00:02:30,820 --> 00:02:33,080
+Meet, met, met.
+
+58
+00:02:33,620 --> 00:02:35,670
+And one verb is special.
+
+59
+00:02:35,670 --> 00:02:37,680
+Be, was, been.
+
+60
+00:02:37,680 --> 00:02:38,680
+I've been.
+
+61
+00:02:38,680 --> 00:02:39,700
+She's been.
+
+62
+00:02:39,700 --> 00:02:42,080
+They've been.
+
+63
+00:02:42,310 --> 00:02:43,380
+Part three.
+
+64
+00:02:43,590 --> 00:02:45,280
+When do we use it?
+
+65
+00:02:45,280 --> 00:02:46,700
+For three things.
+
+66
+00:02:47,050 --> 00:02:49,900
+One, your life, up to now.
+
+67
+00:02:49,900 --> 00:02:51,880
+Have you ever been to a concert?
+
+68
+00:02:52,290 --> 00:02:53,580
+Not one time?
+
+69
+00:02:54,050 --> 00:02:56,200
+I've never been to a concert.
+
+70
+00:02:56,420 --> 00:02:59,010
+One time, or ten times?
+
+71
+00:02:59,010 --> 00:03:00,780
+I've been to a concert.
+
+72
+00:03:01,200 --> 00:03:02,780
+We don't say when.
+
+73
+00:03:03,110 --> 00:03:07,770
+Two, it happened before, and we see the result now.
+
+74
+00:03:07,770 --> 00:03:09,650
+I've fixed the problem.
+
+75
+00:03:09,650 --> 00:03:11,400
+Now the computer works.
+
+76
+00:03:11,870 --> 00:03:13,620
+Do you remember the door?
+
+77
+00:03:13,620 --> 00:03:15,200
+I've lost my keys.
+
+78
+00:03:15,450 --> 00:03:18,000
+The result is, I can't get in.
+
+79
+00:03:18,480 --> 00:03:22,960
+Three, it started before, and it's still true now.
+
+80
+00:03:23,270 --> 00:03:25,680
+I've known him for five years.
+
+81
+00:03:26,050 --> 00:03:28,000
+He's still my friend.
+
+82
+00:03:28,400 --> 00:03:30,580
+For tells how long.
+
+83
+00:03:30,580 --> 00:03:31,980
+For five years.
+
+84
+00:03:32,220 --> 00:03:34,120
+Since tells the start.
+
+85
+00:03:34,370 --> 00:03:35,510
+Since May.
+
+86
+00:03:35,510 --> 00:03:37,960
+She has worked here since May.
+
+87
+00:03:38,300 --> 00:03:39,530
+Part four.
+
+88
+00:03:39,530 --> 00:03:41,560
+Which words go with it?
+
+89
+00:03:41,560 --> 00:03:44,750
+Some words stand before the third form.
+
+90
+00:03:44,750 --> 00:03:46,840
+Ever, in a question.
+
+91
+00:03:47,120 --> 00:03:49,660
+Never, for not one time.
+
+92
+00:03:50,000 --> 00:03:53,100
+Just means, a short time before now.
+
+93
+00:03:53,100 --> 00:03:54,740
+I've just eaten.
+
+94
+00:03:54,740 --> 00:03:57,370
+Already means, before now.
+
+95
+00:03:57,370 --> 00:03:59,380
+I've already seen that film.
+
+96
+00:03:59,770 --> 00:04:03,980
+Yet stands at the end, in a question, or with not.
+
+97
+00:04:04,210 --> 00:04:06,640
+Have you finished your homework yet?
+
+98
+00:04:07,060 --> 00:04:09,100
+I haven't finished it yet.
+
+99
+00:04:09,510 --> 00:04:13,120
+Recently means, in the last days or weeks.
+
+100
+00:04:13,370 --> 00:04:16,170
+I've recently started a new job.
+
+101
+00:04:16,170 --> 00:04:18,560
+Before stands at the end.
+
+102
+00:04:18,950 --> 00:04:21,000
+I've seen that film before.
+
+103
+00:04:21,410 --> 00:04:25,480
+Today and this week are fine too, because they are not finished.
+
+104
+00:04:26,050 --> 00:04:28,460
+She hasn't been to school this week.
+
+105
+00:04:28,780 --> 00:04:30,050
+Part five.
+
+106
+00:04:30,050 --> 00:04:31,940
+When do we not use it?
+
+107
+00:04:31,940 --> 00:04:33,740
+When the time is finished.
+
+108
+00:04:33,740 --> 00:04:35,040
+Yesterday.
+
+109
+00:04:35,040 --> 00:04:36,260
+Last week.
+
+110
+00:04:36,260 --> 00:04:37,840
+A long time ago.
+
+111
+00:04:38,350 --> 00:04:42,960
+With these words, use the second form, without have.
+
+112
+00:04:43,850 --> 00:04:46,660
+Don't say, I have seen him yesterday.
+
+113
+00:04:46,860 --> 00:04:49,300
+Say, I saw him yesterday.
+
+114
+00:04:49,560 --> 00:04:51,800
+They met a long time ago.
+
+115
+00:04:52,100 --> 00:04:53,130
+Part six.
+
+116
+00:04:53,130 --> 00:04:54,300
+Three mistakes.
+
+117
+00:04:54,540 --> 00:04:55,260
+One.
+
+118
+00:04:55,260 --> 00:04:57,260
+Don't say, I have saw.
+
+119
+00:04:57,500 --> 00:05:00,290
+After have, use the third form.
+
+120
+00:05:00,290 --> 00:05:01,580
+I have seen.
+
+121
+00:05:02,090 --> 00:05:02,800
+Two.
+
+122
+00:05:02,800 --> 00:05:04,610
+Don't say, I never been.
+
+123
+00:05:04,610 --> 00:05:05,890
+You need have.
+
+124
+00:05:05,890 --> 00:05:07,460
+I've never been.
+
+125
+00:05:07,690 --> 00:05:08,610
+Three.
+
+126
+00:05:08,610 --> 00:05:09,860
+Been, or gone?
+
+127
+00:05:10,080 --> 00:05:11,400
+She's been to Paris.
+
+128
+00:05:11,400 --> 00:05:14,430
+She went, and she came back.
+
+129
+00:05:14,430 --> 00:05:16,080
+She's gone to Paris.
+
+130
+00:05:16,320 --> 00:05:18,060
+She is still there.
+
+131
+00:05:18,470 --> 00:05:20,150
+Now it's your turn.
+
+132
+00:05:20,150 --> 00:05:22,240
+Say your answer out loud.
+
+133
+00:05:22,660 --> 00:05:23,930
+Number one.
+
+134
+00:05:23,930 --> 00:05:25,610
+What is the third form?
+
+135
+00:05:25,610 --> 00:05:27,780
+See, saw, blank.
+
+136
+00:05:30,730 --> 00:05:31,660
+Seen.
+
+137
+00:05:31,660 --> 00:05:33,840
+See, saw, seen.
+
+138
+00:05:34,260 --> 00:05:35,530
+Number two.
+
+139
+00:05:35,530 --> 00:05:38,600
+She, blank, visited us.
+
+140
+00:05:38,600 --> 00:05:40,080
+Have, or has?
+
+141
+00:05:43,200 --> 00:05:43,960
+Has.
+
+142
+00:05:44,200 --> 00:05:46,160
+She has visited us.
+
+143
+00:05:46,450 --> 00:05:47,520
+Number three.
+
+144
+00:05:47,520 --> 00:05:51,140
+I've worked here, blank, five years.
+
+145
+00:05:51,480 --> 00:05:53,200
+For, or since?
+
+146
+00:05:56,510 --> 00:05:57,260
+For.
+
+147
+00:05:57,470 --> 00:05:59,050
+It tells how long.
+
+148
+00:05:59,050 --> 00:06:01,380
+I've worked here for five years.
+
+149
+00:06:01,740 --> 00:06:02,990
+Number four.
+
+150
+00:06:02,990 --> 00:06:05,290
+I have lost my phone yesterday.
+
+151
+00:06:05,290 --> 00:06:06,740
+One thing is wrong.
+
+152
+00:06:06,740 --> 00:06:07,820
+What is it?
+
+153
+00:06:10,740 --> 00:06:12,580
+Yesterday is finished.
+
+154
+00:06:12,580 --> 00:06:14,380
+So use the second form.
+
+155
+00:06:14,380 --> 00:06:16,140
+I lost my phone yesterday.
+
+156
+00:06:16,730 --> 00:06:17,970
+So remember.
+
+157
+00:06:17,970 --> 00:06:20,660
+Have or has, and the third form.
+
+158
+00:06:20,910 --> 00:06:23,720
+It joins the past and now.
+
+159
+00:06:23,990 --> 00:06:26,100
+Now hear it in real life.
+
+160
+00:06:26,100 --> 00:06:32,340
+In our podcast, Andrés needs to tell his daughter something true, before her concert.
+
+161
+00:06:32,740 --> 00:06:34,870
+Listen for his mother.
+
+162
+00:06:34,870 --> 00:06:40,180
+She's never been to a concert, but she was at a festival gate.
+
+163
+00:06:40,180 --> 00:06:42,200
+What did she do there?
+
+164
+00:06:42,480 --> 00:06:44,660
+The podcast is next.
+
+165
+00:06:44,660 --> 00:06:45,760
+See you there.

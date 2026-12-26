@@ -1,0 +1,229 @@
+{
+ "seconds": 746.76,
+ "lines": 144,
+ "words": 2041,
+ "again": [],
+ "listen": [
+  {
+   "line": 1,
+   "at": "0:00",
+   "who": "Narron",
+   "text": "Today you can ask have you ever, and answer with the truth, the way Andrés needs to with his daughter before seven o'clock.",
+   "missed": [],
+   "extra": [
+    "o"
+   ],
+   "misread": false
+  },
+  {
+   "line": 2,
+   "at": "0:08",
+   "who": "Narron",
+   "text": "Welcome back to Narron podcast. This is a podcast for learning English.",
+   "missed": [
+    "narron"
+   ],
+   "extra": [
+    "narin"
+   ],
+   "misread": false
+  },
+  {
+   "line": 3,
+   "at": "0:14",
+   "who": "Narron",
+   "text": "This is Andrés. He lives near me. We're on a bench in the garden in front of his daughter's school. It's Friday, six o'clock, and her concert starts at seven.",
+   "missed": [],
+   "extra": [
+    "o"
+   ],
+   "misread": false
+  },
+  {
+   "line": 18,
+   "at": "1:40",
+   "who": "Andrés",
+   "text": "Not one. I'm forty-three years old, and my daughter is sixteen. She thinks her father knows all about music nights, and just doesn't like them.",
+   "missed": [
+    "forty",
+    "three",
+    "sixteen"
+   ],
+   "extra": [
+    "43",
+    "16"
+   ],
+   "misread": false
+  },
+  {
+   "line": 34,
+   "at": "3:07",
+   "who": "Andrés",
+   "text": "No. She asks her friend's mother to drive her. She sings in her room with the door closed. When I knock, she stops.",
+   "missed": [
+    "asks"
+   ],
+   "extra": [
+    "asked"
+   ],
+   "misread": false
+  },
+  {
+   "line": 42,
+   "at": "3:48",
+   "who": "Andrés",
+   "text": "One ticket cost more money than we got for our corn in one night. So we stayed outside. My mother is sixty-eight now. She still knows all the songs, and she's never been to a concert.",
+   "missed": [
+    "sixty",
+    "eight"
+   ],
+   "extra": [
+    "68"
+   ],
+   "misread": false
+  },
+  {
+   "line": 46,
+   "at": "4:15",
+   "who": "Narron",
+   "text": "I've never been to a concert. Andrés means all his life, from the little boy at that gate to the man on this bench. Not one time. He doesn't need a day or a year for that. We say have, then never, then been. I have gets short, so you hear I've.",
+   "missed": [
+    "gets"
+   ],
+   "extra": [
+    "get"
+   ],
+   "misread": false
+  },
+  {
+   "line": 47,
+   "at": "4:34",
+   "who": "Narron",
+   "text": "Don't say I never been. Say I've never been, with have.",
+   "missed": [
+    "i"
+   ],
+   "extra": [
+    "ive"
+   ],
+   "misread": false
+  },
+  {
+   "line": 55,
+   "at": "5:19",
+   "who": "Andrés",
+   "text": "All right. Narron, have you ever been to a concert?",
+   "missed": [
+    "narron"
+   ],
+   "extra": [
+    "naren"
+   ],
+   "misread": false
+  },
+  {
+   "line": 96,
+   "at": "8:40",
+   "who": "Andrés",
+   "text": "She didn't laugh at me. She's running back to the door. Narron, what do I do with my phone in there?",
+   "missed": [
+    "narron"
+   ],
+   "extra": [
+    "naren"
+   ],
+   "misread": false
+  },
+  {
+   "line": 100,
+   "at": "8:58",
+   "who": "Narron",
+   "text": "It's after eight now, and I'm on the same bench. People are coming out of the hall, and here's Andrés, with wet eyes.",
+   "missed": [],
+   "extra": [
+    "naren"
+   ],
+   "misread": false
+  },
+  {
+   "line": 101,
+   "at": "9:07",
+   "who": "Andrés",
+   "text": "Narron. I've been to a concert.",
+   "missed": [
+    "narron"
+   ],
+   "extra": [],
+   "misread": false
+  },
+  {
+   "line": 110,
+   "at": "9:49",
+   "who": "Narron",
+   "text": "She's calling you back already.",
+   "missed": [
+    "calling"
+   ],
+   "extra": [
+    "courting"
+   ],
+   "misread": false
+  },
+  {
+   "line": 114,
+   "at": "10:03",
+   "who": "Narron",
+   "text": "I've been to a concert. Andrés went into the hall, and now he's out here again. Been to means you went there and you came back. He doesn't say when. His mom hears it, and she knows he did it.",
+   "missed": [
+    "to",
+    "mom"
+   ],
+   "extra": [
+    "two",
+    "mum"
+   ],
+   "misread": false
+  },
+  {
+   "line": 115,
+   "at": "10:16",
+   "who": "Narron",
+   "text": "When you're back from a place, say been to, not gone to.",
+   "missed": [
+    "to",
+    "to"
+   ],
+   "extra": [
+    "two",
+    "too"
+   ],
+   "misread": false
+  },
+  {
+   "line": 116,
+   "at": "10:20",
+   "who": "Narron",
+   "text": "Your mom wants the songs, and I think Lucía wants you too.",
+   "missed": [
+    "mom"
+   ],
+   "extra": [
+    "mum"
+   ],
+   "misread": false
+  },
+  {
+   "line": 121,
+   "at": "10:40",
+   "who": "Narron",
+   "text": "Almost her question from June.",
+   "missed": [
+    "her"
+   ],
+   "extra": [
+    "had"
+   ],
+   "misread": false
+  }
+ ]
+}
