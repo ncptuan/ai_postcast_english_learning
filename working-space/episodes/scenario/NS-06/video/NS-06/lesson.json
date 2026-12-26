@@ -17,5 +17,24 @@
         "wear": ["apron"]
       }
     }
+  ],
+  "parts": [
+    { "from": 1, "part": "podcast", "talk": ["Narron", "You"] },
+    { "from": 5, "part": "podcast" },
+    { "from": 52, "part": "lesson" },
+    { "from": 55, "part": "podcast" },
+    { "from": 65, "part": "lesson" },
+    { "from": 67, "part": "podcast" },
+    { "from": 87, "part": "lesson" },
+    { "from": 90, "part": "podcast" },
+    { "from": 112, "part": "practice" },
+    { "from": 122, "part": "podcast", "talk": ["Narron", "You"] }
+  ],
+  "clock": [
+    { "from": 1, "show": "Sat morning", "said": "It's Saturday morning" },
+    { "from": 24, "show": "Thursday night", "said": "On Thursday night, in bed" },
+    { "from": 27, "show": "Sat morning", "said": "It's Saturday morning" },
+    { "from": 37, "show": "Thursday night", "said": "On Thursday I was so happy" },
+    { "from": 40, "show": "Sat morning", "said": "It's Saturday morning" }
   ]
 }

@@ -19,5 +19,26 @@
         "face": ["earrings"]
       }
     }
+  ],
+  "parts": [
+    { "from": 1, "part": "podcast", "talk": ["Narron", "You"] },
+    { "from": 5, "part": "podcast" },
+    { "from": 57, "part": "podcast", "talk": ["Asha", "Idris"], "phone": true },
+    { "from": 59, "part": "podcast" },
+    { "from": 69, "part": "practice" },
+    { "from": 70, "part": "podcast", "talk": ["Narron", "You"] }
+  ],
+  "clock": [
+    { "from": 1, "show": "Sat afternoon", "said": "It's Saturday afternoon" },
+    { "from": 8, "show": "Two weeks ago", "said": "Two weeks ago" },
+    { "from": 18, "show": "Sat afternoon", "said": "It's Saturday afternoon" },
+    { "from": 21, "show": "A week later", "said": "A week later he wrote" },
+    { "from": 24, "show": "Sat afternoon", "said": "It's Saturday afternoon" },
+    { "from": 29, "show": "Wednesday", "said": "This Wednesday he wrote" },
+    { "from": 32, "show": "Sat afternoon", "said": "It's Saturday afternoon" },
+    { "from": 35, "show": "Friday night", "said": "Friday night, at home" },
+    { "from": 43, "show": "Sat afternoon", "said": "It's Saturday afternoon" },
+    { "from": 46, "show": "This morning", "said": "This morning, at your sink" },
+    { "from": 51, "show": "Sat afternoon", "said": "It's Saturday afternoon" }
   ]
 }

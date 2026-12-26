@@ -18,5 +18,24 @@
         "face": ["glasses"]
       }
     }
+  ],
+  "parts": [
+    { "from": 1, "part": "podcast", "talk": ["Narron", "You"] },
+    { "from": 4, "part": "podcast" },
+    { "from": 27, "part": "lesson" },
+    { "from": 29, "part": "podcast" },
+    { "from": 41, "part": "lesson" },
+    { "from": 43, "part": "podcast" },
+    { "from": 59, "part": "lesson" },
+    { "from": 61, "part": "podcast" },
+    { "from": 97, "part": "practice" },
+    { "from": 98, "part": "podcast", "talk": ["Narron", "You"] }
+  ],
+  "clock": [
+    { "from": 1, "show": "Thu 4:00 PM", "said": "It's Thursday, four o'clock" },
+    { "from": 18, "show": "Last year", "said": "Last year we had a sign" },
+    { "from": 21, "show": "Thu 4:00 PM", "said": "It's Thursday, four o'clock" },
+    { "from": 67, "show": "Thu 4:30 PM", "said": "Tom comes at half past four" },
+    { "from": 69, "show": "Thu 4:45 PM", "said": "it's four forty-five" }
   ]
 }

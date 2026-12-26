@@ -17,5 +17,26 @@
         "face": ["earrings"]
       }
     }
+  ],
+  "parts": [
+    { "from": 1, "part": "podcast", "talk": ["Narron", "You"] },
+    { "from": 4, "part": "podcast" },
+    { "from": 9, "part": "lesson" },
+    { "from": 11, "part": "podcast" },
+    { "from": 54, "part": "lesson" },
+    { "from": 56, "part": "podcast" },
+    { "from": 76, "part": "podcast", "talk": ["Priya", "Greg"], "phone": true },
+    { "from": 79, "part": "podcast" },
+    { "from": 92, "part": "lesson" },
+    { "from": 94, "part": "podcast" },
+    { "from": 111, "part": "practice" },
+    { "from": 117, "part": "podcast", "talk": ["Narron", "You"] }
+  ],
+  "clock": [
+    { "from": 1, "show": "Tonight", "said": "Tonight she sits at my kitchen table" },
+    { "from": 21, "show": "Last month", "said": "How many times were you late last month" },
+    { "from": 26, "show": "Tonight", "said": "Tonight she sits at my kitchen table" },
+    { "from": 37, "show": "In March", "said": "I lost the job in March" },
+    { "from": 40, "show": "Tonight", "said": "Tonight she sits at my kitchen table" }
   ]
 }

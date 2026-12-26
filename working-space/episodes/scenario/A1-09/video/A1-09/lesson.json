@@ -37,5 +37,28 @@
       "mark": "table",
       "show": ["Basia", "Ewa"]
     }
+  ],
+  "parts": [
+    { "from": 1, "part": "podcast", "talk": ["Narron", "You"] },
+    { "from": 4, "part": "podcast" },
+    { "from": 41, "part": "lesson" },
+    { "from": 45, "part": "podcast" },
+    { "from": 49, "part": "lesson" },
+    { "from": 51, "part": "podcast" },
+    { "from": 53, "part": "lesson" },
+    { "from": 55, "part": "podcast" },
+    { "from": 68, "part": "podcast", "talk": ["Ewa", "Basia"] },
+    { "from": 69, "part": "podcast" },
+    { "from": 77, "part": "practice" },
+    { "from": 78, "part": "podcast", "talk": ["Narron", "You"] }
+  ],
+  "clock": [
+    { "from": 1, "show": "Evening", "said": "It's evening" },
+    { "from": 11, "show": "Yesterday", "said": "at the cinema yesterday morning" },
+    { "from": 34, "show": "Evening", "said": "It's evening" },
+    { "from": 38, "show": "Last year", "said": "I read that book to her last year" },
+    { "from": 41, "show": "Evening", "said": "It's evening" },
+    { "from": 46, "show": "Yesterday", "said": "I didn't see Basia yesterday" },
+    { "from": 49, "show": "Evening", "said": "It's evening" }
   ]
 }

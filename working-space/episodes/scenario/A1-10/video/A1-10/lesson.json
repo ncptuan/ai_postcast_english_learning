@@ -18,5 +18,37 @@
         "face": ["beard"]
       }
     }
+  ],
+  "parts": [
+    { "from": 1, "part": "podcast", "talk": ["Narron", "You"] },
+    { "from": 4, "part": "podcast" },
+    { "from": 39, "part": "lesson" },
+    { "from": 42, "part": "podcast" },
+    { "from": 46, "part": "lesson" },
+    { "from": 48, "part": "podcast" },
+    { "from": 68, "part": "podcast", "talk": ["Hugo", "Luz"] },
+    { "from": 69, "part": "podcast" },
+    { "from": 70, "part": "podcast", "talk": ["Hugo", "Luz"] },
+    { "from": 73, "part": "podcast" },
+    { "from": 74, "part": "podcast", "talk": ["Hugo", "Luz"] },
+    { "from": 75, "part": "podcast" },
+    { "from": 77, "part": "podcast", "talk": ["Hugo", "Luz"] },
+    { "from": 78, "part": "podcast" },
+    { "from": 79, "part": "podcast", "talk": ["Hugo", "Luz"] },
+    { "from": 80, "part": "podcast" },
+    { "from": 82, "part": "podcast", "talk": ["Hugo", "Teo"], "phone": true },
+    { "from": 83, "part": "podcast" },
+    { "from": 88, "part": "practice" },
+    { "from": 94, "part": "podcast", "talk": ["Narron", "You"] }
+  ],
+  "clock": [
+    { "from": 1, "show": "Fri afternoon", "said": "It's Friday afternoon" },
+    { "from": 5, "show": "This morning", "said": "What did you say this morning" },
+    { "from": 9, "show": "Fri afternoon", "said": "It's Friday afternoon" },
+    { "from": 18, "show": "After 4:00 PM", "said": "It's after four now" },
+    { "from": 23, "show": "Last summer", "said": "What happened last summer" },
+    { "from": 33, "show": "After 4:00 PM", "said": "It's after four now" },
+    { "from": 66, "show": "Fri 4:50 PM", "said": "Home at ten to five" },
+    { "from": 81, "show": "Fri 4:55 PM", "said": "It's five to five" }
   ]
 }

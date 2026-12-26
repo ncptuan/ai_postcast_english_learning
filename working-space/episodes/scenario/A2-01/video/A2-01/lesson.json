@@ -19,5 +19,20 @@
         "face": ["glasses"]
       }
     }
+  ],
+  "parts": [
+    { "from": 1, "part": "podcast", "talk": ["Narron", "You"] },
+    { "from": 4, "part": "podcast" },
+    { "from": 60, "part": "lesson" },
+    { "from": 62, "part": "podcast" },
+    { "from": 91, "part": "lesson" },
+    { "from": 93, "part": "podcast" },
+    { "from": 115, "part": "practice" },
+    { "from": 125, "part": "podcast", "talk": ["Narron", "You"] }
+  ],
+  "clock": [
+    { "from": 1, "show": "After 7:00 PM", "said": "It's Thursday evening, just after seven" },
+    { "from": 16, "show": "Last spring", "said": "Because of last spring" },
+    { "from": 21, "show": "After 7:00 PM", "said": "It's Thursday evening, just after seven" }
   ]
 }
