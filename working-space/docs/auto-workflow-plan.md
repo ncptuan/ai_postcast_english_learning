@@ -368,7 +368,7 @@ Người vẽ bảng có thêm hai lệnh: `render.mjs … check` báo mọi l�
 
 ### Bước 4. Bật lịch
 - [ ] Chạy tay thêm một ID nữa, không cần sửa code giữa chừng.
-- [ ] Bật lịch 02:00 thứ 3 giờ Việt Nam (`cron: "0 19 * * 1"`, giờ UTC) bằng biến `AUTO_CRON=1`. Còn PR chưa merge thì lượt đó bỏ qua, không mở ID mới.
+- [x] Bật lịch 02:00 thứ 3 giờ Việt Nam (`cron: "0 19 * * 1"`, giờ UTC) bằng biến `AUTO_CRON=1`. Đã bật 2026-12-26, lượt đầu là 02:00 thứ 3 ngày 29/12. Còn PR chưa merge thì lượt đó bỏ qua, không mở ID mới.
 - [ ] Sau vài tuần, xem lại chi phí và mức dùng gói.
 
 ## 8. File sẽ có
