@@ -1,0 +1,167 @@
+{
+ "seconds": 482.02,
+ "lines": 56,
+ "words": 928,
+ "again": [
+  35,
+  38
+ ],
+ "listen": [
+  {
+   "line": 1,
+   "at": "0:00",
+   "who": "Narron",
+   "text": "A new friend asks, what do you do every day? You know the words. Work, bus, cook. But can you make the sentences?",
+   "missed": [],
+   "extra": [
+    "anaron"
+   ],
+   "misread": false
+  },
+  {
+   "line": 2,
+   "at": "0:09",
+   "who": "Narron",
+   "text": "I'm Narron, and today we'll learn the present simple, part by part.",
+   "missed": [
+    "im",
+    "narron"
+   ],
+   "extra": [],
+   "misread": false
+  },
+  {
+   "line": 5,
+   "at": "0:34",
+   "who": "Narron",
+   "text": "With I, you, we, and they, the verb does not change. I work. You work. We work. They work.",
+   "missed": [],
+   "extra": [
+    "work",
+    "we"
+   ],
+   "misread": false
+  },
+  {
+   "line": 7,
+   "at": "0:52",
+   "who": "Narron",
+   "text": "With he, she, and it, in a yes sentence, most verbs get an S. Think of a friend. She never plays football.",
+   "missed": [
+    "a"
+   ],
+   "extra": [
+    "the"
+   ],
+   "misread": false
+  },
+  {
+   "line": 8,
+   "at": "1:04",
+   "who": "Narron",
+   "text": "To say no, use don't or doesn't, and then the verb. We don't eat meat.",
+   "missed": [
+    "use"
+   ],
+   "extra": [
+    "yous"
+   ],
+   "misread": false
+  },
+  {
+   "line": 18,
+   "at": "2:24",
+   "who": "Narron",
+   "text": "Now, how do we spell the S words? Some verbs get E S. Go, goes. Watch, watches. My dad watches the news.",
+   "missed": [
+    "e",
+    "s"
+   ],
+   "extra": [
+    "es"
+   ],
+   "misread": false
+  },
+  {
+   "line": 19,
+   "at": "2:35",
+   "who": "Narron",
+   "text": "Look at study. The Y changes to I, and we add E S. Study, studies. But in play, Y stays. Plays.",
+   "missed": [
+    "e",
+    "s"
+   ],
+   "extra": [
+    "es"
+   ],
+   "misread": false
+  },
+  {
+   "line": 21,
+   "at": "2:54",
+   "who": "Narron",
+   "text": "Now, how do we join two ideas? The word and adds one more. My sister and I share the work. I cook and she cleans.",
+   "missed": [
+    "adds"
+   ],
+   "extra": [
+    "as"
+   ],
+   "misread": false
+  },
+  {
+   "line": 29,
+   "at": "3:56",
+   "who": "Narron",
+   "text": "Often means many times. Sometimes means on some days only. Never means not one time.",
+   "missed": [
+    "some",
+    "days"
+   ],
+   "extra": [
+    "sundays"
+   ],
+   "misread": false
+  },
+  {
+   "line": 38,
+   "at": "5:26",
+   "who": "Narron",
+   "text": "Last, three mistakes. One. Don't say, he have. Say, he has. He has a flat.",
+   "missed": [
+    "has"
+   ],
+   "extra": [
+    "have",
+    "say"
+   ],
+   "misread": false
+  },
+  {
+   "line": 44,
+   "at": "6:17",
+   "who": "Narron",
+   "text": "Watches. With he, watch gets E S. He watches TV every night.",
+   "missed": [
+    "e"
+   ],
+   "extra": [
+    "the"
+   ],
+   "misread": false
+  },
+  {
+   "line": 54,
+   "at": "7:38",
+   "who": "Narron",
+   "text": "In our podcast, a man called Mateo tells us about his normal week. He talks about his sister, Ana.",
+   "missed": [
+    "ana"
+   ],
+   "extra": [
+    "anna"
+   ],
+   "misread": false
+  }
+ ]
+}
