@@ -22,6 +22,17 @@ Read the review and that script. Read the scenario before changing a line it quo
 
 The words of an ending invite are not fixed. The meaning is: name the guest, tell the guest and the listener the lines come next, the invitation is optional, and it stands before the lines. Do not call the listener Listener. A "Hey, Listener" before a stop is a label. Drop it. The invite that names the guest stays.
 
+## Notes that are not about a spoken line of the podcast
+
+A self-review can also be about the lesson video, the picture, or the upload set. It may lie in `episodes/scenario/{ID}/reviews/` or beside the videos in `publish/media/{ID}/`. The rest of this file is only for podcast lines. For any other note, in this order:
+
+1. Find what let it through. Ask: would the next ID have the same fault? Usually yes, and the cause is one of these shared things: the lesson spec (`lesson-academic-spec`), the lesson script (`narron-episode`, `references/lesson.md`), the review (`review-narron-episode`), the board or the podcast picture (`narron-video` and the code in `working-space/tools/render/`), the upload set (`narron-thumbnail`).
+2. Fix the shared thing first. When a machine can see the fault, make the tool refuse it, with a test; a sentence in a skill is the second choice. Edit a skill in `skills/`, then copy it to `.claude/skills/` and `.agents/skills/`.
+3. Then fix this ID with that same skill. "The lesson leaves things out" starts at the map in `spec.md`, not at the script.
+4. Say which voice has to be recorded again and which video has to be rendered again: `python3 {project-root}/working-space/tools/status/pair_status.py {ID}` names them as `đã cũ`.
+
+For these notes the limits below on opening the lesson file and editing the lesson side do not apply.
+
 ## How to judge
 
 Judge the notes in the review. Do not add faults it did not name. Do not edit the review file.

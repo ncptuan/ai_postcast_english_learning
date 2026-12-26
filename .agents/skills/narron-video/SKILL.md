@@ -56,11 +56,38 @@ Narron is built in: headphones, orange coat, left side. The guest is a `look` in
 
 Read the guest profile for age, gender, and work, and pick a look Narron and the guests of the neighbouring IDs do not have. Orange coat and headphones belong to Narron. When the profile needs something the lists do not have, add it to `HAIR`, `WEAR`, or `FACE` in `people.js`; do not draw it for one ID only. No shop name, no logo, no words on a person.
 
-`lesson.json` names the audio, the script, the output `{ID}.mp4`, the cast (Narron first, then the guest), and `cuts` when a line leaves the two-shot. Follow `{project-root}/working-space/episodes/scenario/A1-07/video/A1-07/lesson.json`. Then look at the cast once before the full render:
+`lesson.json` names the audio, the script, the output `{ID}.mp4`, the cast (Narron first, then the guest), and `cuts` when a line leaves the two-shot. Follow `{project-root}/working-space/episodes/scenario/A1-07/video/A1-07/lesson.json` for the cuts and `{project-root}/working-space/episodes/scenario/A2-03/video/A2-03/lesson.json` for everything else. It also holds `parts` and `clock`, which every new episode has: see The strip. Then look at the cast once before the full render:
 
 ```
 python3 {project-root}/working-space/tools/render/podcast/render_video.py {project-root}/working-space/episodes/scenario/{ID}/video/{ID} look --out <temp folder>
 ```
+
+## The strip
+
+A listener who looks up in the middle has to see three things at once: is this the story or is Narron teaching, who is talking to whom, and what time it is in the story. The renderer draws them in a strip at the top of both videos, from two lists in `lesson.json`. Numbers are the 1-based line numbers of the spoken lines in the episode txt (`grep -n "" script/{ID}.txt`).
+
+`parts`, one entry each time the kind of talk changes:
+
+| What is happening | Entry |
+| --- | --- |
+| Narron greets the audience, or closes the episode | `{ "from": 1, "part": "podcast", "talk": ["Narron", "You"] }` |
+| Narron and the guest talk to each other | `{ "from": 4, "part": "podcast" }` |
+| Narron stops the story to teach the listener | `{ "from": 45, "part": "lesson" }` |
+| The guest talks to someone who is not Narron | `{ "from": 86, "part": "podcast", "talk": ["Andrés", "Lucía"] }`, with `"phone": true` on a call |
+| The lines everyone says together, and the invitation to say one of your own | `{ "from": 135, "part": "practice" }` |
+
+1. Go through the script from line 1 to the end. At each line ask: who is speaking, and to whom? When the answer changes, write an entry. When it changes back, write another.
+2. A `talk` entry holds only lines of its first name. When the other person in the room answers, that line starts a new entry.
+3. A name in `talk` is one the listener already knows. Before the name is said, use the word the script uses: `Mom`, `the driver`.
+
+`clock`, one entry each time the story moves to another time:
+
+1. `show` is what the clock says: `Fri 6:30 PM`, or words when the script gives no hour, such as `Last June`. At most 16 characters.
+2. `said` is copied from the script: the words that tell the listener this time. No words in the script, no entry. Never work out a time the script does not give.
+3. A memory told for three lines or more shows its own time, `Last June`; the line that comes back to the bench sets the clock back.
+4. The clock is the time in the story. It is not the time left in the video.
+
+The renderer refuses a list that does not fit the script and says which line. An episode made before this has neither list and is rendered without a strip.
 
 ## The cut
 
@@ -93,7 +120,7 @@ One run writes both files. When the plan says only one mp4 is missing, use `land
 - `{ID}.mp4` is 1920×1080. The two-shot keeps Narron on the left and the guest on the right. A cut shows that cut's `show` list. YouTube.
 - `{ID}.vertical.mp4` is 1080×1920. The two-shot cuts to the person named on the cue and holds them until the next cue starts. A cut shows the same people as the horizontal cut, then the next two-shot cue returns to the named speaker. Subtitle text, speaker name, and timing match the horizontal file. The burned subtitle ends above the channel name and the description, because those cover the bottom of the phone, and the bar grows upward from there. It covers part of the table, never a face. The horizontal subtitle stays at the bottom of its frame. TikTok, Reels, and Shorts.
 
-Each file's duration matches the mp3. Sample the opening, one guest line, one teaching line, the goodbye, and one cut when the episode has one. The subtitle is that script line. In a two-shot the named speaker's mouth is open, and a vertical two-shot holds only that speaker above the channel name and the description. In a cut the people match `show`, and a mouth is open only when the named speaker is among them.
+Each file's duration matches the mp3. Sample the opening, one guest line, one teaching line, one line said to a third person, the goodbye, and one cut when the episode has one. The strip names the right part and people on each, its clock is the time the script gives, and it covers no face. The subtitle is that script line. In a two-shot the named speaker's mouth is open, and a vertical two-shot holds only that speaker above the channel name and the description. In a cut the people match `show`, and a mouth is open only when the named speaker is among them.
 
 When the user asks for a short review before the full files, render the same 10 to 20 second window of both with `both --from <s> --to <s> --out <temp folder>`. The window contains both speakers and ends on a line boundary. The default is both full episodes.
 

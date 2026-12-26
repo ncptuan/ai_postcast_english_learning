@@ -2,6 +2,8 @@
 
 Cập nhật: 2026-12-23. Trạng thái: **đã chốt thiết kế.** Tiến độ thực hiện nằm ở [lesson-plan-thuc-hien.md](lesson-plan-thuc-hien.md).
 
+> **Từ 2026-12-26, mục 5 và mục 6 không còn đúng.** Lesson dạy trọn bài (dạng, cách tạo, dùng khi, từ đi kèm, không dùng khi, lỗi), dài khoảng 5 đến 7 phút, xem được mà không cần nghe podcast. Luật đang dùng: [SPEC lesson](../../_bmad-output/specs/spec-lesson-video/SPEC.md).
+
 ## 1. Tóm tắt
 
 - Mỗi ID có hai video: **lesson** (3–5 phút, Narron giảng bằng hình vẽ) và **podcast** (chuyện của Narron và khách). Lesson để hiểu, podcast để gặp bài trong đời thật.

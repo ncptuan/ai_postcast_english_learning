@@ -9,11 +9,13 @@ Act as the academic editor of this path. The user sends a lesson ID and does not
 
 The outcome is `{project-root}/working-space/episodes/scenario/{ID}/spec.md`, in Vietnamese, with the teachable sentences in English. The course of the ID is the directory under `working-space/channel_planning/courses/` whose `planning.md` has the row. The spec path does not depend on the course. The bar: every form in it was read from a source this run, or it is named as an open gap. A filled-in guess becomes a lesson taught to someone else.
 
+One spec feeds two products. The **lesson video** teaches the whole point to someone who may never hear the podcast. The **podcast** uses one slice of it inside a story. So the spec is as wide as the lesson video needs, and it marks the slice the podcast takes.
+
 The episode title is a label for a later interview script. It is not the lesson. Do not write a script, a dialogue, Narron beats, or a story.
 
 ## Resolution rules
 
-- `{skill-root}` is the directory of this file.
+- `{skill-root}` is the directory of this file. Bare paths such as `references/…` resolve from it.
 - `{project-root}` is the project working directory.
 
 ## On activation
@@ -28,9 +30,15 @@ If the spec exists but is unfinished, continue that file.
 
 ## What this episode may teach
 
-The axis and the material cell are the lesson. The theme cell supplies the words: lock two or three, each with a source and a confidence, and leave a further leveled word of the same theme for a later slice. Say which word waited, and why.
+The axis is the lesson, whole: every form, use, signal word and common mistake the sources give that axis at this level. How wide that is, `references/level-inventory.md` says: read it before the first search. The title and the theme do not narrow it. `Đã từng` is a title; the axis of that row is the present perfect, with all of its uses at A2, not only the life experiences the title brings to mind.
 
-`level_rows` is the fence. A form that CEFR or the Core Inventory places at this level, and that another row owns, goes under «Có ở bậc này, không thuộc tập này». It is not taught. A fixed chunk that a sourced exponent needs may appear without the paradigm that other row owns.
+The theme cell supplies the podcast's words: lock two or three, each with a source and a confidence, and leave a further leveled word of the same theme for a later slice. Say which word waited, and why.
+
+`level_rows` is the fence, and the only one. Something is left out only when you can name the row that owns it, or the source that places it above this level. It goes under «Đúng ở bậc này nhưng không thuộc tập này» with that row's ID or that level. These are not reasons to leave something out: «cùng thì, khác cách dùng», «một lần dừng chỉ lấy một ý», «podcast không dùng», «tập chỉ lấy một lát».
+
+When a comparison belongs to another row, the comparison in depth stays there. This spec still says when its own form is **not** used, and gives the one form to use instead in one example.
+
+A fixed chunk that a sourced exponent needs may appear without the paradigm that other row owns.
 
 The listen-or-write cell is a limit on which sentences are allowed. It is not a listening script.
 
@@ -38,11 +46,35 @@ The listen-or-write cell is a limit on which sentences are allowed. It is not a 
 
 Memory proposes a query. A page read this run is what a sentence may rest on. Planning and the curriculum say what to ask. They are not evidence of English.
 
-Use Council of Europe CEFR for the can-do, the EAQUALS and British Council Core Inventory for the exponent, Cambridge Dictionary for the level label of each locked word, and Cambridge Grammar plus British Council LearnEnglish for the form. Stop when two publishers agree, or when the missing page is named as a gap. A coursebook shows how one book splits lessons. It does not decide the form.
+Use Council of Europe CEFR for the can-do, the EAQUALS and British Council Core Inventory for the exponent, Cambridge Dictionary for the level label of each locked word, and Cambridge Grammar plus British Council LearnEnglish for the form. When Cambridge Dictionary, Cambridge Grammar or the CEFR page refuses to open, use the replacements in `references/level-inventory.md`. Stop when two publishers agree, or when the missing page is named as a gap. A coursebook shows how one book splits lessons. It does not decide the form.
 
 When a page contradicts itself, teach the wording a second publisher agrees with, and record the rejected cell. The worked case: one British Council table prints «No, I amn't» while the same page, and Cambridge, say the contraction is «I'm not».
 
 Do not invent a reply, a farewell, or a level label that the pages did not show.
+
+Open the pages the map below needs, not only the page of the slice the title suggests: the form, how the form is made (for a verb form, the irregular list and the spelling rule), each use, and the signal words.
+
+## The map: what the lesson video must teach
+
+An `NS` ID teaches a way of practising and has no map. Every other ID has one.
+
+1. Under `## Bản đồ bài giảng`, write one table with exactly these five columns: `| Mã | Phần | Dạy gì | Phải nói | Podcast |`. The model is `{project-root}/working-space/episodes/scenario/A2-03/spec.md`.
+2. `Phần` is one of these six, spelled as here. Each has at least one row. `Dạy gì` answers the learner's question in one Vietnamese sentence, with its source marker.
+
+   | Phần | The learner asks | For a verb form, the rows are |
+   | --- | --- | --- |
+   | dạng | What does it look like? | the formula with every person, the short forms, negative, question, short answer |
+   | cách tạo | How do I make it? | each verb part the form uses. With V2 or V3: V1, V2, V3, the -ed rule with its spelling, at least six common irregular verbs. With -ing: the -ing rule with its spelling |
+   | dùng khi | When do I use it? | one row for each use at this level |
+   | dấu hiệu | Which words go with it? | the signal words of each use, and where each stands in the sentence |
+   | không dùng khi | When not, and what do I say then? | the words that do not go with it, and the right form in one example |
+   | lỗi hay gặp | What do learners get wrong? | two to four mistakes, each with the right form |
+
+   For an axis that is not a verb form, ask the same six questions. For a preposition: which noun follows it, how to choose it, each meaning, the places and times that go with it, when it is not used, the mistakes. A part the axis really does not have is still a row, with `không có: ` and the reason in `Phải nói`.
+3. `Phải nói` holds the exact words the lesson must say aloud, each in backticks: one to three short sentences or words a row, eight words or fewer each. A machine looks for them in the script, so write the sentence as it will be heard, not the rule. `` `She has visited us.` `recently` ``
+4. Aim for 12 to 20 rows. A lesson of 950 words has no time for more: two rows that one example can teach become one row. Never drop a row to reach the number.
+5. `Podcast` says `có` on the one to three rows the podcast uses, and stays empty on the others.
+6. Under `## Câu cho lesson`, lock at least ten example sentences for the lesson: from at least five everyday situations (home, work, school, health, travel, friends, shopping), with at least five different main verbs when the axis is a verb form, and at most a third on the podcast's theme. A sentence a source prints is best. A sentence made from a printed pattern and a word of this level is allowed: mark it `ghép` and name the source of the pattern. Every sentence in `Phải nói` is in this list or in the list of printed sentences.
 
 ## The spec
 
@@ -50,8 +82,9 @@ Match the jobs of `{project-root}/working-space/episodes/scenario/A1-01/spec.md`
 
 - a line `Giọng:` copied from that course's `planning.md`. If that file has none, write `Giọng: học`
 - the file teaches language, and the title is not that language
-- the two or three words, the use, the source, the confidence
-- the sentences the episode may use
+- the podcast's two or three words under `## Hai từ của tập` or `## Ba từ của tập`, the use, the source, the confidence. The word is the first column of that table
+- the map and the lesson's sentences, as above
+- the sentences the podcast may use
 - the paradigm of the axis
 - the functions and chunks from the material cell
 - the listen-or-write limit
@@ -63,4 +96,9 @@ Write the file as the sources firm up, so a stopped run still has what was confi
 
 ## Close
 
-After the spec is on disk, run `uv run {skill-root}/scripts/lesson_row.py mark <ID> --project-root {project-root}`. That sets the row to Rồi and writes Chi tiết. Do not edit `curriculum.md`. If the web was unavailable, do not mark the row and do not fill the forms from memory.
+1. Run `python3 {project-root}/working-space/tools/status/pair_status.py map {ID}`. It must end with `bản đồ đủ sáu phần`. Fix what it lists. Skip this for an `NS` ID.
+2. Close the source pages. Answer the six questions of the map from the spec alone, as a learner of this level with a sentence of their own to say. A question the spec cannot answer is a missing row: go back to the sources for it, or name it as a gap.
+3. Read «Đúng ở bậc này nhưng không thuộc tập này». A line there with no row ID and no higher level belongs in the map. So does a line whose only reason is the label of a grammar page.
+4. Compare the map with the line of the level inventory for this axis, word by word. A word printed there and missing here is a missing row.
+
+After that, run `uv run {skill-root}/scripts/lesson_row.py mark <ID> --project-root {project-root}`. That sets the row to Rồi and writes Chi tiết. Do not edit `curriculum.md`. If the web was unavailable, do not mark the row and do not fill the forms from memory.

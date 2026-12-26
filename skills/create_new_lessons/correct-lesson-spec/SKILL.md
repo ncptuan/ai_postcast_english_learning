@@ -30,7 +30,7 @@ The file is the lesson. A research profile it points at is testimony, not eviden
 
 Invoke `bmad-deep-recon` and follow that skill before you open a cited page. Forwarded activation: intent run, headless, decision shape explore, verification high. Name the lesson ID in the decision so a later run can resume that folder. The decision is the printed wording of each teachable form in this file. Retrieve it from Council of Europe CEFR, the EAQUALS and British Council Core Inventory, Cambridge Dictionary, Cambridge Grammar, and British Council LearnEnglish, and compare those pages with each other. A coursebook shows how one book splits lessons. It does not decide the form.
 
-Pass the axis and the forms as the question. Do not put the research profile, this file's citations, or a verdict into the brief.
+Pass the axis and the forms as the question. When the file is not an `NS` one, ask one more thing: which uses, which signal words, and which common mistakes those publishers give this axis at this level. Do not put the research profile, this file's citations, or a verdict into the brief.
 
 Read the `research.md` that run writes. Then open the cited page. A form is confirmed when at least two of those publishers, retrieved this run, print it and the citation contains it. When the citation disagrees with them, teach their wording and keep the rejected cell. When fewer than two publishers were retrieved for a form, leave that form as it stands and name it still open.
 
@@ -50,12 +50,16 @@ These are the failures this kind of file has already produced. Fix the ones that
 - A source page that contradicts itself. Teach the wording a second retrieved publisher agrees with, and keep the rejected cell in the file.
 - Another unit printed inside the same downloaded file. The page header decides the unit. Leave the other unit out, even when the sentences on it are real.
 - A spoken form, a reply, or a farewell the opened pages do not show. Leave it open in the file.
+- A map that leaves something out. `## Bản đồ bài giảng` is everything the lesson video teaches, and the axis cell of the planning row is its size, not the title and not the podcast's story. Each use, signal word and mistake that two retrieved publishers give the axis at this level is a row there, or it stands under «Đúng ở bậc này nhưng không thuộc tập này» with the ID of the row that owns it. «Cùng thì, khác cách dùng» and «podcast không dùng» are not owners. Add the missing row with its source, and a sentence for it under `## Câu cho lesson`. The shape of both is in the section "The map" of `{project-root}/skills/create_new_lessons/lesson-academic-spec/SKILL.md`, and what the level contains is in its `references/level-inventory.md`: compare the map with that line word by word. The label «B1–B2» on a grammar page is not a reason to leave a word out when the A2 inventory prints it.
+- Example sentences that all come from the podcast's theme. The lesson is for the learner's own life: at least five everyday situations, and at least five main verbs when the axis is a verb form.
 
 When the research profile repeats a sentence you have shown to be false, correct that sentence too. Otherwise the next run copies the error back.
 
 Do not restructure the file for length or scanability. Move or retitle a passage only when that is what stops a false lock.
 
-After editing, re-read the sentences you changed. A fix that leaves the old claim anywhere the file still points is not done.
+A spec without a map: when the lesson script does not exist yet, add the map and the lesson's sentences. When the lesson is already written, it is an older file. Say the map is missing, and add it only when the user asked for that.
+
+After editing, re-read the sentences you changed. A fix that leaves the old claim anywhere the file still points is not done. When the file has a map, run `python3 {project-root}/working-space/tools/status/pair_status.py map {ID}`: it must end with `bản đồ đủ sáu phần`.
 
 ## Mark the planning row
 

@@ -35,7 +35,7 @@ Read the lesson file the user gave; for an ID, it is `working-space/episodes/sce
 
 If `{project-root}/working-space/episodes/scenario/{ID}/podcast/scenario.md` already exists and the user is correcting that episode, revise those files. Do not invent a new guest unless they reject the topic.
 
-The lesson's ID is the heading or the name of its folder, like `A1-01`. Its axis, its two or three words, and its exclusion list are the only language facts. Everything else about the people is invented for this lesson. The lesson's `Giọng:` line selects the voice. What that value sounds like is in the spec.
+The lesson's ID is the heading or the name of its folder, like `A1-01`. Its axis, its two or three words, and its exclusion list are the only language facts. When it has `## Bản đồ bài giảng`, the podcast teaches only the rows marked `có` in the column Podcast; the lesson video teaches the whole map. Everything else about the people is invented for this lesson. The lesson's `Giọng:` line selects the voice. What that value sounds like is in the spec.
 
 ## The episode
 

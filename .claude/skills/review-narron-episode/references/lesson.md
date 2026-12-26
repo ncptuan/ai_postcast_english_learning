@@ -6,22 +6,28 @@ Read `episodes/scenario/{ID}/pair.md`, `lesson.md`, `episodes/scenario/{ID}/scri
 
 ## Checks, in order
 
-1. Run `python3 working-space/tools/status/pair_status.py {ID}`. Report every problem it lists: table and txt differ, word count, pauses, a shared sentence missing, the answer said aloud. Do not count these by hand.
-2. Go through the lesson file item by item. Each rule and example in the script is in that file. List items the script should teach and does not.
-3. No sentence that is easy but wrong. No rule that forbids something the lesson file allows.
-4. With the sound off, the Bảng column alone still gives the main idea.
-5. Each picture matches its explanation.
-6. The board writes only words Narron says, outside the recap.
-7. Grammar lesson: a learner at that level can answer the three questions from this video alone. Answer each one yourself using only what the script taught.
+1. Run `python3 working-space/tools/status/pair_status.py {ID}`. Report every problem it lists: table and txt differ, word count, pauses, a row of the map not said, too many of the podcast's own words, a shared sentence missing, the answer said aloud. Do not count these by hand.
+2. **Is it the whole point?** An incomplete lesson is `chưa đạt`, whatever else is good. When the lesson file has `## Bản đồ bài giảng`:
+   - Answer these six questions using only the script, as a learner of this level: what does it look like, how do I make it, when do I use it, which words go with it, when do I not use it and what do I say then, what do learners get wrong. Quote the turn that answers each. A question with no turn, or with a turn that only names the thing, fails.
+   - Look at the map itself. Would a teacher of this level expect a use, a form, or a signal word that is not there and that no other row of `planning.md` owns? Report it as a gap of the lesson file.
+   - Say one sentence about your own day with the point, from a situation the script did not use. If the script does not give you enough to build it, name what is missing.
+   - Read the examples in a row. When most of them are about the podcast's story or theme, or use one verb, fail the lesson and name the turns to change.
+   An older lesson file has no map: say so in one line and go on. An NS lesson has none.
+3. Go through the lesson file item by item. Each rule and form in the script is in that file. An example is in the file, or it is a printed pattern with a word of this level. List items the script should teach and does not.
+4. No sentence that is easy but wrong. No rule that forbids something the lesson file allows.
+5. With the sound off, the Bảng column alone still gives the main idea.
+6. Each picture matches its explanation.
+7. The board writes only words Narron says, outside the recap, numbering, the heads of columns, and the podcast card. The last row of the Bảng column is the podcast card with the ID.
+8. Grammar lesson: a learner at that level can answer the questions of "Your turn" from this video alone, and they ask about different parts of the map. Answer each one yourself using only what the script taught.
    NS lesson: there are no grammar questions. The method has two or three steps, Narron models one short sentence, and the viewer has two turns to copy it, each with its own `[pause …]`. The strength of claim is the one in the NS lesson file: one learner's report or one study is not told as a general rule.
-8. The listening task asks only what the lesson taught or what the podcast says aloud. The script does not tell how the story ends.
-9. The two sides do not teach opposite things. Compare each rule with the podcast's glosses.
+9. The listening task asks only what the lesson taught or what the podcast says aloud. The script does not tell how the story ends.
+10. The two sides do not teach opposite things. Compare each rule with the podcast's glosses.
 
-The **link** verdict is item 1's shared sentences and answer, plus items 8 and 9. A `liên kết đạt` line with a conflict found by 9 is a failed link.
+The **link** verdict is item 1's shared sentences and answer, plus items 9 and 10. A `liên kết đạt` line with a conflict found by 10 is a failed link.
 
 For an NS lesson done at the same time as the speaker, the pause is time to get ready, not time to copy.
 
-The script check cannot do items 2 to 9. A `liên kết đạt` line is not a passing review.
+The script check cannot do items 2 to 10. A `liên kết đạt` line is not a passing review.
 
 ## Report
 
