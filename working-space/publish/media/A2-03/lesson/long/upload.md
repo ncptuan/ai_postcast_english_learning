@@ -9,37 +9,39 @@ File: `publish/media/A2-03/lesson/long/A2-03-lesson.mp4` (chưa render). Thumbna
 Dán vào ô Title. Ngôn ngữ video giữ tiếng Anh.
 
 ```text
-A2-03 | Lesson | Have you ever been? Ever and never | Present perfect for experiences
+A2-03 | Lesson | Present perfect tense: how to make and use it | V1 V2 V3, just, yet, since
 ```
 
-Tiền tố `A2-03 | Lesson` cho biết tập và loại video; sau đó là câu hỏi và điểm ngữ pháp.
+Tiền tố `A2-03 | Lesson` cho biết tập và loại video; sau đó là tên thì và những chữ người học hay gõ để tìm.
 
 ## Mô tả
 
 Dán vào ô Description.
 
 ```text
-Have you ever been? Ever and never.
+Present perfect tense: how to make and use it.
 
-A short chalkboard lesson in easy English. Narron writes the sentences on the board as you hear them.
+A full chalkboard lesson in easy English. Narron writes the words on the board as you hear them.
 
-I've been to a concert: you went there, and you came back. We don't say when.
-I've never been to a concert: not one time.
-Have you ever been to a concert? Yes, I have. / No, I haven't.
-For he or she, use has: Has he ever been to a concert? She's never been to a concert.
+What does it look like? Have or has, and the third form of the verb. I have finished my homework. She has visited us. They haven't called me. Have you finished your homework?
+How do we make the third form? V1, V2, V3: visit, visited, visited. Go, went, gone. Lose, lost, lost.
+When do we use it? For your life up to now: I've never been to a concert. For a result we see now: I've fixed the problem. For something that is still true: I've known him for five years.
+Which words go with it? Ever, never, just, already, yet, recently, before, today, this week, for and since.
+When do we not use it? With yesterday, last week, or a long time ago. Then say: I saw him yesterday.
+Three mistakes to stop: I have saw, I never been, and been or gone.
 
-At the end, it's your turn: three sentences with one word missing.
+At the end, it's your turn: four questions, with time to say your answer.
 
-Then listen to the podcast. Andrés talks about music nights, and about something he needs to tell his daughter. His mother has never been to a concert, but she was at a festival gate. What did she do there?
+Then listen to the podcast A2-03. Andrés needs to tell his daughter something true, before her concert. His mother has never been to a concert, but she was at a festival gate. What did she do there?
 
-Have you ever been to a festival? Answer in one line.
+What have you just finished today? Answer in one line.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
 Facebook: https://www.facebook.com/profile.php?id=61596346096803
 Apple Podcast: https://podcasts.apple.com/us/podcast/narron-english-podcast/id6837269240
 
-#Narron #HaveYouEverBeen
+#Narron #PresentPerfect
 ```
 
 ## Bản dịch tiếng Việt
@@ -49,33 +51,35 @@ Dán vào phần dịch của YouTube.
 ### Tiêu đề
 
 ```text
-A2-03 | Lesson | Bạn đã từng đi chưa? Ever và never | Hiện tại hoàn thành nói trải nghiệm
+A2-03 | Lesson | Thì hiện tại hoàn thành: cách tạo và cách dùng | V1 V2 V3, just, yet, since
 ```
 
 ### Mô tả
 
 ```text
-Bạn đã từng đi chưa? Ever và never.
+Thì hiện tại hoàn thành: cách tạo và cách dùng.
 
-Bài học ngắn trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, câu được viết lên bảng tới đó.
+Bài học đầy đủ trên bảng phấn, bằng tiếng Anh dễ. Narron nói tới đâu, chữ được viết lên bảng tới đó.
 
-I've been to a concert: bạn đã đến đó và đã về. Không nói lúc nào.
-I've never been to a concert: chưa một lần nào.
-Have you ever been to a concert? Yes, I have. / No, I haven't.
-Với he hoặc she, dùng has: Has he ever been to a concert? She's never been to a concert.
+Thì này trông thế nào? Have hoặc has, rồi tới dạng thứ ba của động từ. I have finished my homework. She has visited us. They haven't called me. Have you finished your homework?
+Dạng thứ ba làm thế nào? V1, V2, V3: visit, visited, visited. Go, went, gone. Lose, lost, lost.
+Dùng khi nào? Chuyện trong đời tính đến bây giờ: I've never been to a concert. Kết quả bây giờ còn thấy: I've fixed the problem. Việc bây giờ vẫn đúng: I've known him for five years.
+Từ nào đi kèm? Ever, never, just, already, yet, recently, before, today, this week, for và since.
+Khi nào không dùng? Khi có yesterday, last week, hoặc a long time ago. Lúc đó hãy nói: I saw him yesterday.
+Ba lỗi cần bỏ: I have saw, I never been, và lẫn been với gone.
 
-Cuối bài đến lượt bạn: ba câu, mỗi câu thiếu một từ.
+Cuối bài đến lượt bạn: bốn câu hỏi, có thời gian để bạn nói câu trả lời.
 
-Sau đó hãy nghe podcast. Andrés kể về những đêm nhạc, và về một điều anh cần nói với con gái. Mẹ anh chưa từng đi hoà nhạc, nhưng bà đã ở cổng một lễ hội. Bà làm gì ở đó?
+Sau đó hãy nghe podcast A2-03. Andrés cần nói với con gái một điều thật, trước buổi hoà nhạc của con. Mẹ anh chưa từng đi hoà nhạc, nhưng bà đã ở cổng một lễ hội. Bà làm gì ở đó?
 
-Bạn đã từng đi lễ hội chưa? Trả lời bằng một câu tiếng Anh.
+Hôm nay bạn vừa làm xong việc gì? Trả lời bằng một câu tiếng Anh.
 
 YouTube: https://www.youtube.com/channel/UCZICqYljVvUxFMo06cqMv9w
 TikTok: https://www.tiktok.com/@narron.english.po0?_r=1&_t=ZS-9BXG0uLd9mu
 Facebook: https://www.facebook.com/profile.php?id=61596346096803
 Apple Podcast: https://podcasts.apple.com/us/podcast/narron-english-podcast/id6837269240
 
-#Narron #HaveYouEverBeen
+#Narron #PresentPerfect
 ```
 
 ## Link qua lại

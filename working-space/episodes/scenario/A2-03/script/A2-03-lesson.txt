@@ -1,34 +1,49 @@
-Narron: [clear] Someone asks you about a concert. You want to say, not one time in my life. Which words do you need?
-Narron: [warmly] Hi, I'm Narron. In this short lesson, you will learn three ways to talk about your life.
-Narron: [steady] Here is the big idea. We use have, and a word like been or seen, to talk about our life up to now. We don't say when.
-Narron: [steady] Start here. I've been to a concert.
-Narron: [steady] I went there, and I came back. It happened some time before now. I've is short for I have.
-Narron: [steady] We don't need the day or the year. The important thing is that it happened.
-Narron: [steady] With a film, we say it this way. I've seen that film before.
-Narron: [clear] Be careful with gone. She's gone to Paris for a week. That is, she has gone, and she is not back. But with been, the person is back.
-Narron: [steady] Now, not one time. I've never been to a concert.
-Narron: [steady] Never goes after have, and before been. I've never been to the stadium before.
-Narron: [steady] You can use never for many places. I've never been to a festival.
-Narron: [steady] For she or he, we use has. She's never been to a concert. Here, she's means she has.
-Narron: [steady] He's been to a festival. That is, he has been. It is not he is.
-Narron: [steady] To ask, put have first. Have you ever been to a concert?
-Narron: [steady] First have, then you, then ever, then been.
-Narron: [steady] Ever means at any time in your life. Have you ever been to Australia?
-Narron: [steady] You can answer short. Yes, I have. Or, no, I haven't.
-Narron: [steady] Here is another good answer. Have you ever been to San Francisco? No, but I've been to Los Angeles.
-Narron: [steady] For he or she, start with has. Has he ever been to a concert?
-Narron: [clear] Be careful. Don't add yesterday or last week to these sentences. They are about life up to now.
-Narron: [warmly] Your turn. I'll say a sentence with one word missing. You say the word.
-Narron: [steady] Number one. Have you, blank, been to a festival?
+Narron: [clear] You're at your front door, and you can't get in. A friend calls and asks, what's wrong? What do you say?
+Narron: [warmly] I've lost my keys. This form is called the present perfect. I'm Narron, and today we'll learn it part by part.
+Narron: [steady] Here is the big idea. The present perfect joins the past and now. Something happened before, or it started before, and it's still important now. We don't say when.
+Narron: [clear] Part one. What does it look like? Use have, and the third form of the verb. I have finished my homework.
+Narron: [steady] With I, you, we, and they, say have. With he, she, and it, say has. She has visited us.
+Narron: [steady] When we talk, we make it short. I have becomes I've. She has becomes she's.
+Narron: [clear] Be careful with that S. He's broken his leg. Here, he's means he has, not he is.
+Narron: [steady] To say no, use haven't or hasn't. They haven't called me. She hasn't finished.
+Narron: [steady] To ask, put have or has first. Have you finished your homework? The short answer is, yes, I have. Or, no, I haven't.
+Narron: [clear] Part two. How do we make the third form? A verb has three forms. The first, the second, and the third.
+Narron: [steady] With most verbs, add E, D. The second and third forms are the same. Visit, visited, visited. Finish, finished, finished.
+Narron: [steady] Watch the spelling. Like, liked, liked. Just add D. Stop, stopped, stopped. Write P two times. Study, studied, studied. The Y changes to I.
+Narron: [steady] Other verbs change. Learn these by heart. Go, went, gone. See, saw, seen. Do, did, done. Eat, ate, eaten. Break, broke, broken.
+Narron: [steady] With some verbs, the second and third forms are the same. Lose, lost, lost. Buy, bought, bought. Have, had, had. Meet, met, met.
+Narron: [steady] And one verb is special. Be, was, been. I've been. She's been. They've been.
+Narron: [clear] Part three. When do we use it? For three things.
+Narron: [steady] One, your life, up to now. Have you ever been to a concert?
+Narron: [steady] Not one time? I've never been to a concert. One time, or ten times? I've been to a concert. We don't say when.
+Narron: [steady] Two, it happened before, and we see the result now. I've fixed the problem. Now the computer works.
+Narron: [steady] Do you remember the door? I've lost my keys. The result is, I can't get in.
+Narron: [steady] Three, it started before, and it's still true now. I've known him for five years. He's still my friend.
+Narron: [steady] For tells how long. For five years. Since tells the start. Since May. She has worked here since May.
+Narron: [clear] Part four. Which words go with it? Some words stand before the third form. Ever, in a question. Never, for not one time.
+Narron: [steady] Just means, a short time before now. I've just eaten. Already means, before now. I've already seen that film.
+Narron: [steady] Yet stands at the end, in a question, or with not. Have you finished your homework yet? I haven't finished it yet.
+Narron: [steady] Recently means, in the last days or weeks. I've recently started a new job. Before stands at the end. I've seen that film before.
+Narron: [steady] Today and this week are fine too, because they are not finished. She hasn't been to school this week.
+Narron: [clear] Part five. When do we not use it? When the time is finished. Yesterday. Last week. A long time ago.
+Narron: [steady] With these words, use the second form, without have. Don't say, I have seen him yesterday. Say, I saw him yesterday. They met a long time ago.
+Narron: [clear] Part six. Three mistakes. One. Don't say, I have saw. After have, use the third form. I have seen.
+Narron: [steady] Two. Don't say, I never been. You need have. I've never been.
+Narron: [steady] Three. Been, or gone? She's been to Paris. She went, and she came back. She's gone to Paris. She is still there.
+Narron: [warmly] Now it's your turn. Say your answer out loud.
+Narron: [steady] Number one. What is the third form? See, saw, blank.
 [pause 3]
-Narron: [steady] Ever. Have you ever been to a festival?
-Narron: [steady] Number two. Not one time. I've, blank, been to a festival.
+Narron: [steady] Seen. See, saw, seen.
+Narron: [steady] Number two. She, blank, visited us. Have, or has?
 [pause 3]
-Narron: [steady] Never. I've never been to a festival.
-Narron: [steady] Number three. She, blank, never been to a concert.
+Narron: [steady] Has. She has visited us.
+Narron: [steady] Number three. I've worked here, blank, five years. For, or since?
 [pause 3]
-Narron: [steady] Has. She has never been to a concert. In talk, she's never been.
-Narron: [steady] So, I've been, I've never been, and have you ever been. Three ways to talk about your life up to now.
-Narron: [warmly] In our podcast, Andrés talks about music nights, and about something he needs to tell his daughter.
-Narron: [steady] Listen for his mother. She's never been to a concert. But she was at a festival gate. What did she do there?
+Narron: [steady] For. It tells how long. I've worked here for five years.
+Narron: [steady] Number four. I have lost my phone yesterday. One thing is wrong. What is it?
+[pause 3]
+Narron: [steady] Yesterday is finished. So use the second form. I lost my phone yesterday.
+Narron: [steady] So remember. Have or has, and the third form. It joins the past and now.
+Narron: [warmly] Now hear it in real life. In our podcast, Andrés needs to tell his daughter something true, before her concert.
+Narron: [steady] Listen for his mother. She's never been to a concert, but she was at a festival gate. What did she do there?
 Narron: [warmly] The podcast is next. See you there.

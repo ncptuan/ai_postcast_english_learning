@@ -18,5 +18,39 @@
         "wearColor": "blue"
       }
     }
+  ],
+  "parts": [
+    { "from": 1, "part": "podcast", "talk": ["Narron", "You"] },
+    { "from": 4, "part": "podcast" },
+    { "from": 45, "part": "lesson" },
+    { "from": 48, "part": "podcast" },
+    { "from": 64, "part": "lesson" },
+    { "from": 68, "part": "podcast" },
+    { "from": 86, "part": "podcast", "talk": ["Andrés", "Lucía"] },
+    { "from": 89, "part": "podcast" },
+    { "from": 91, "part": "podcast", "talk": ["Andrés", "Lucía"] },
+    { "from": 92, "part": "podcast" },
+    { "from": 109, "part": "podcast", "talk": ["Andrés", "Mom"], "phone": true },
+    { "from": 110, "part": "podcast" },
+    { "from": 111, "part": "podcast", "talk": ["Andrés", "Mom"], "phone": true },
+    { "from": 112, "part": "podcast" },
+    { "from": 113, "part": "lesson" },
+    { "from": 116, "part": "podcast" },
+    { "from": 118, "part": "podcast", "talk": ["Andrés", "Mom"], "phone": true },
+    { "from": 119, "part": "podcast" },
+    { "from": 125, "part": "podcast", "talk": ["Andrés", "Lucía"] },
+    { "from": 126, "part": "podcast" },
+    { "from": 135, "part": "practice" },
+    { "from": 141, "part": "podcast", "talk": ["Narron", "You"] }
+  ],
+  "clock": [
+    { "from": 1, "show": "Fri 6:00 PM", "said": "It's Friday, six o'clock" },
+    { "from": 20, "show": "Last June", "said": "Because of last June" },
+    { "from": 31, "show": "Fri 6:00 PM", "said": "It's Friday, six o'clock" },
+    { "from": 37, "show": "As a boy in Peru", "said": "You grew up in Peru" },
+    { "from": 45, "show": "Fri 6:00 PM", "said": "It's Friday, six o'clock" },
+    { "from": 83, "show": "Fri 6:30 PM", "said": "It's half past six" },
+    { "from": 99, "show": "Fri 6:55 PM", "said": "It's five to seven" },
+    { "from": 100, "show": "After 8:00 PM", "said": "It's after eight now" }
   ]
 }

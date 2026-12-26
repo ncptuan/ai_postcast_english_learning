@@ -5,10 +5,10 @@
 Dán vào ô Tạo bài viết. Bài này chia sẻ video lesson ngang trên YouTube. Chưa có `publish/media/A2-03/lesson/long/link.md` nên khối dán chưa có URL. Có link rồi thì thêm đúng URL đó thành một dòng riêng.
 
 ```text
-A2-03 | Lesson | Have you ever been? Ever and never
-A short chalkboard lesson in easy English. I've been to a concert. I've never been to a concert. Three questions at the end.
+A2-03 | Lesson | Present perfect tense: how to make and use it
+A full chalkboard lesson in easy English. I've lost my keys. I've just eaten. I've known him for five years. When do we say it, which words go with it, and when do we say "I saw him yesterday"? Four questions at the end.
 
-#Narron #HaveYouEverBeen
+#Narron #PresentPerfect
 ```
 
-Câu này nói bài dạy ever, never và có ba câu hỏi cuối bài.
+Bài viết nói lesson dạy trọn thì hiện tại hoàn thành và có bốn câu hỏi cuối bài.

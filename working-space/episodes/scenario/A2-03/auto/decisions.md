@@ -23,3 +23,12 @@
 - Tiêu đề podcast trên upload.md lấy câu chuyện nào? Giữ «Her dad said he hates festivals» trong pair.md, thêm tiền tố `A2-03 | Podcast`. Vì skill lấy tiêu đề từ pair.md. Narron xem: thoại nói «I don't like them», nhẹ hơn «hates», và đây là một sự việc chứ không phải cả chuyện.
 - Dòng chuyện trên ảnh podcast? «Dad's first concert, and the truth». Vì tóm cả chuyện trong sáu từ.
 - «Bỏ dòng link» gồm cả link kênh không? Chỉ bỏ link video (Watch the lesson, Listen to the story, URL trong bài Facebook); giữ link kênh từ social_link.md. Vì các link kênh đã có thật. Không thêm dòng Donate vì social_link.md không có.
+
+## Sửa theo self-review của Narron, 2026-12-26
+
+- Dạy cách dùng nào của present perfect? Đổi quyết định đầu tiên ở trên: lesson dạy trọn phần của bậc A2 theo sổ tay A2 Key. Podcast giữ nguyên lát trải nghiệm với ever, never. Vì Narron ghi phần giảng dạy chưa đầy đủ.
+- «a long time ago» đặt ở đâu? Ở phần không dùng thì này. Vì các nguồn đã đọc đều đặt ago với quá khứ đơn.
+- Câu «I have fixed the issue» của Narron: dùng «I've fixed the problem.» Vì issue không có trong danh sách từ A2 Key.
+- Đồng hồ trên video podcast chỉ giờ nào? Giờ của câu chuyện, không phải số phút đã chạy. Vì Narron ghi «thể hiện thời gian của câu chuyện». Mốc giờ nằm trong `video/A2-03/lesson.json`.
+- Ảnh bìa lesson có vẽ lại không? Không. Vì been, never, ever vẫn có trong bài mới và đi cặp với ảnh podcast.
+- Podcast có sửa lời không? Không. Hai góp ý về podcast là nhãn và đồng hồ trên hình.

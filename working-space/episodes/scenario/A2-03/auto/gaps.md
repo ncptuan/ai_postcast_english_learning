@@ -43,3 +43,11 @@
 - Đóng một phần: British Council Kids in «They haven't been to a concert.».
 - Đã thử: các trích đoạn Cambridge và trang British Council đã mở; từ điển bị chặn.
 - Vì sao quan trọng: câu dùng từ concert là câu ghép từ mẫu «been to a festival».
+
+# Bổ sung cho lesson, 2026-12-26
+
+- Đóng mục 4: sổ tay A2 Key của Cambridge English (tr. 50) in phần của thì này ở A2: just, yet, already, never, ever, for và since. Không cần dựa riêng vào Core Inventory nữa.
+- Đóng một phần mục 1: EF English Grammar là nhà phát hành thứ hai cho cách dùng và từ đi kèm.
+- Chính tả của dạng thứ ba (stopped, studied): trang đã đọc viết cho quá khứ đơn; dùng được vì V2 và V3 giống nhau.
+- recently, today, this week với thì này: có ở British Council và Core Inventory; bảng ngữ pháp của A2 Key không nhắc tới.
+- Các câu ghi `ghép` trong bảng `Câu cho lesson` của `spec.md` không in nguyên văn ở trang nào đã đọc.
