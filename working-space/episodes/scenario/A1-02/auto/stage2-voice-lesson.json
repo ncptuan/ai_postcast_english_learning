@@ -1,0 +1,150 @@
+{
+ "seconds": 497.94,
+ "lines": 56,
+ "words": 928,
+ "again": [
+  1
+ ],
+ "listen": [
+  {
+   "line": 1,
+   "at": "0:00",
+   "who": "Narron",
+   "text": "A new friend asks, what do you do every day? You know the words. Work, bus, cook. But can you make the sentences?",
+   "missed": [],
+   "extra": [
+    "anaran"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 2,
+   "at": "0:10",
+   "who": "Narron",
+   "text": "I'm Narron, and today we'll learn the present simple, part by part.",
+   "missed": [
+    "im",
+    "narron"
+   ],
+   "extra": [],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 7,
+   "at": "0:52",
+   "who": "Narron",
+   "text": "With he, she, and it, in a yes sentence, most verbs get an S. Think of a friend. She never plays football.",
+   "missed": [
+    "a"
+   ],
+   "extra": [
+    "the"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 8,
+   "at": "1:03",
+   "who": "Narron",
+   "text": "To say no, use don't or doesn't, and then the verb. We don't eat meat.",
+   "missed": [
+    "use"
+   ],
+   "extra": [
+    "yous"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 18,
+   "at": "2:29",
+   "who": "Narron",
+   "text": "Now, how do we spell the S words? Some verbs get E S. Go, goes. Watch, watches. My dad watches the news.",
+   "missed": [
+    "e",
+    "s"
+   ],
+   "extra": [
+    "es"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 19,
+   "at": "2:42",
+   "who": "Narron",
+   "text": "Look at study. The Y changes to I, and we add E S. Study, studies. But in play, Y stays. Plays.",
+   "missed": [
+    "e",
+    "s"
+   ],
+   "extra": [
+    "es"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 35,
+   "at": "5:02",
+   "who": "Narron",
+   "text": "Next, when do we not use it? Not for a thing that is happening right now. Then use am, is, or are, and a verb with I N G. Right now, I'm cooking. That's another lesson.",
+   "missed": [
+    "a"
+   ],
+   "extra": [
+    "the"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 44,
+   "at": "6:30",
+   "who": "Narron",
+   "text": "Watches. With he, watch gets E S. He watches TV every night.",
+   "missed": [
+    "e"
+   ],
+   "extra": [
+    "the"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 53,
+   "at": "7:39",
+   "who": "Narron",
+   "text": "So remember. I work, she works. Don't and doesn't say no. Do and does ask. Always and never go before the verb. She never plays football.",
+   "missed": [
+    "do",
+    "and"
+   ],
+   "extra": [
+    "join"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 54,
+   "at": "7:54",
+   "who": "Narron",
+   "text": "In our podcast, a man called Mateo tells us about his normal week. He talks about his sister, Ana.",
+   "missed": [
+    "ana"
+   ],
+   "extra": [
+    "anna"
+   ],
+   "twice": [],
+   "misread": false
+  }
+ ]
+}
