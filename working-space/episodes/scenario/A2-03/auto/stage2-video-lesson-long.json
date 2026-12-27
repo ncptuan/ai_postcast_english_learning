@@ -1,0 +1,7 @@
+{
+ "seconds": 406.03,
+ "mb": 42,
+ "warnings": [
+  "chữ hiện muộn hơn lời: [[0.39,27,\"finished\"],[0.36,40,\"yesterday.\"],[0.46,41,\"I\"],[0.36,41,\"lost\"],[0.5,41,\"yesterday.\"]]"
+ ]
+}

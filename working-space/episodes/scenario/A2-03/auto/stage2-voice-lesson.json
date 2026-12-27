@@ -1,0 +1,219 @@
+{
+ "seconds": 406.02,
+ "lines": 45,
+ "words": 780,
+ "again": [
+  38
+ ],
+ "listen": [
+  {
+   "line": 2,
+   "at": "0:08",
+   "who": "Narron",
+   "text": "I've lost my keys. This form is called the present perfect. I'm Narron, and today we'll learn it part by part.",
+   "missed": [
+    "narron"
+   ],
+   "extra": [
+    "narin"
+   ],
+   "misread": false
+  },
+  {
+   "line": 4,
+   "at": "0:31",
+   "who": "Narron",
+   "text": "Part one. What does it look like? Use have, and the third form of the verb. I have finished my homework.",
+   "missed": [
+    "have"
+   ],
+   "extra": [
+    "hath"
+   ],
+   "misread": false
+  },
+  {
+   "line": 11,
+   "at": "1:36",
+   "who": "Narron",
+   "text": "With most verbs, add E, D. The second and third forms are the same. Visit, visited, visited. Finish, finished, finished.",
+   "missed": [],
+   "extra": [
+    "wash"
+   ],
+   "misread": false
+  },
+  {
+   "line": 12,
+   "at": "1:48",
+   "who": "Narron",
+   "text": "Watch the spelling. Like, liked, liked. Just add D. Stop, stopped, stopped. Write P two times. Study, studied, studied. The Y changes to I.",
+   "missed": [
+    "watch"
+   ],
+   "extra": [],
+   "misread": false
+  },
+  {
+   "line": 13,
+   "at": "2:03",
+   "who": "Narron",
+   "text": "Other verbs change. Learn these by heart. Go, went, gone. See, saw, seen. Do, did, done. Eat, ate, eaten. Break, broke, broken.",
+   "missed": [
+    "break"
+   ],
+   "extra": [
+    "bork"
+   ],
+   "misread": false
+  },
+  {
+   "line": 14,
+   "at": "2:17",
+   "who": "Narron",
+   "text": "With some verbs, the second and third forms are the same. Lose, lost, lost. Buy, bought, bought. Have, had, had. Meet, met, met.",
+   "missed": [
+    "lose"
+   ],
+   "extra": [
+    "news"
+   ],
+   "misread": false
+  },
+  {
+   "line": 15,
+   "at": "2:33",
+   "who": "Narron",
+   "text": "And one verb is special. Be, was, been. I've been. She's been. They've been.",
+   "missed": [],
+   "extra": [
+    "been",
+    "ive"
+   ],
+   "misread": false
+  },
+  {
+   "line": 16,
+   "at": "2:42",
+   "who": "Narron",
+   "text": "Part three. When do we use it? For three things.",
+   "missed": [
+    "for"
+   ],
+   "extra": [
+    "the"
+   ],
+   "misread": false
+  },
+  {
+   "line": 19,
+   "at": "3:03",
+   "who": "Narron",
+   "text": "Two, it happened before, and we see the result now. I've fixed the problem. Now the computer works.",
+   "missed": [
+    "ive"
+   ],
+   "extra": [
+    "i"
+   ],
+   "misread": false
+  },
+  {
+   "line": 21,
+   "at": "3:18",
+   "who": "Narron",
+   "text": "Three, it started before, and it's still true now. I've known him for five years. He's still my friend.",
+   "missed": [],
+   "extra": [
+    "all"
+   ],
+   "misread": false
+  },
+  {
+   "line": 22,
+   "at": "3:28",
+   "who": "Narron",
+   "text": "For tells how long. For five years. Since tells the start. Since May. She has worked here since May.",
+   "missed": [
+    "for",
+    "for"
+   ],
+   "extra": [
+    "four"
+   ],
+   "misread": false
+  },
+  {
+   "line": 24,
+   "at": "3:50",
+   "who": "Narron",
+   "text": "Just means, a short time before now. I've just eaten. Already means, before now. I've already seen that film.",
+   "missed": [],
+   "extra": [
+    "it"
+   ],
+   "misread": false
+  },
+  {
+   "line": 25,
+   "at": "3:59",
+   "who": "Narron",
+   "text": "Yet stands at the end, in a question, or with not. Have you finished your homework yet? I haven't finished it yet.",
+   "missed": [
+    "yet"
+   ],
+   "extra": [],
+   "misread": false
+  },
+  {
+   "line": 28,
+   "at": "4:28",
+   "who": "Narron",
+   "text": "Part five. When do we not use it? When the time is finished. Yesterday. Last week. A long time ago.",
+   "missed": [
+    "yesterday"
+   ],
+   "extra": [],
+   "misread": false
+  },
+  {
+   "line": 38,
+   "at": "5:46",
+   "who": "Narron",
+   "text": "Number three. I've worked here, blank, five years. For, or since?",
+   "missed": [
+    "for"
+   ],
+   "extra": [
+    "four",
+    "four"
+   ],
+   "misread": false
+  },
+  {
+   "line": 39,
+   "at": "5:56",
+   "who": "Narron",
+   "text": "For. It tells how long. I've worked here for five years.",
+   "missed": [
+    "for"
+   ],
+   "extra": [],
+   "misread": false
+  },
+  {
+   "line": 41,
+   "at": "6:10",
+   "who": "Narron",
+   "text": "Yesterday is finished. So use the second form. I lost my phone yesterday.",
+   "missed": [],
+   "extra": [
+    "the",
+    "first",
+    "time",
+    "face"
+   ],
+   "misread": true
+  }
+ ]
+}
