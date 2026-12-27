@@ -1,347 +1,719 @@
 1
-00:00:00,000 --> 00:00:01,130
-I play.
+00:00:00,000 --> 00:00:04,220
+A new friend asks, what do you do every day?
 
 2
-00:00:01,130 --> 00:00:02,470
-She plays.
+00:00:04,220 --> 00:00:05,800
+You know the words.
 
 3
-00:00:02,470 --> 00:00:06,400
-It is one small letter, and it is easy to forget.
+00:00:05,800 --> 00:00:08,550
+Work, bus, cook.
 
 4
-00:00:06,620 --> 00:00:08,940
-Hi, I'm Narron.
+00:00:08,550 --> 00:00:10,260
+But can you make the sentences?
 
 5
-00:00:08,940 --> 00:00:13,620
-In this short lesson, you will learn to say what people do.
+00:00:10,260 --> 00:00:16,040
+I'm Narron, and today we'll learn the present simple, part by part.
 
 6
-00:00:13,870 --> 00:00:15,750
+00:00:16,500 --> 00:00:18,060
 Here is the big idea.
 
 7
-00:00:15,750 --> 00:00:22,760
-We use the present simple for things that happen again and again, and for things that are true now.
+00:00:18,060 --> 00:00:22,560
+The present simple is for things that happen again and again.
 
 8
-00:00:23,290 --> 00:00:24,620
-Think of your week.
+00:00:22,560 --> 00:00:25,980
+It's also for things that are true for a long time.
 
 9
-00:00:24,840 --> 00:00:27,020
-The same things come back.
+00:00:26,480 --> 00:00:28,640
+First, how do we make it?
 
 10
-00:00:27,020 --> 00:00:28,940
-Let's start with your week.
+00:00:28,640 --> 00:00:31,220
+We go to the beach on Sundays.
 
 11
-00:00:28,940 --> 00:00:30,440
-Look at this sentence.
+00:00:31,690 --> 00:00:33,440
+They live near here.
 
 12
-00:00:30,710 --> 00:00:33,180
-I play football every weekend.
+00:00:34,660 --> 00:00:39,210
+With I, you, we, and they, the verb does not change.
 
 13
-00:00:33,500 --> 00:00:35,360
-One weekend, I play.
+00:00:39,580 --> 00:00:40,610
+I work.
 
 14
-00:00:35,580 --> 00:00:38,100
-The next weekend, I play again.
+00:00:40,960 --> 00:00:41,970
+You work.
 
 15
-00:00:38,370 --> 00:00:40,790
-Football comes back every week.
+00:00:42,180 --> 00:00:43,230
+We work.
 
 16
-00:00:40,790 --> 00:00:42,520
-Now say how often.
+00:00:43,610 --> 00:00:44,650
+They work.
 
 17
-00:00:42,870 --> 00:00:43,760
-Listen.
+00:00:45,000 --> 00:00:47,690
+Now talk about a woman you know.
 
 18
-00:00:43,760 --> 00:00:46,710
-I always go swimming on Tuesdays.
+00:00:47,690 --> 00:00:49,570
+She works in London.
 
 19
-00:00:46,710 --> 00:00:49,180
-Always means every time.
+00:00:49,570 --> 00:00:51,090
+Listen to the end.
 
 20
-00:00:49,180 --> 00:00:52,190
-The word always comes before go.
+00:00:51,400 --> 00:00:52,170
+Works.
 
 21
-00:00:52,190 --> 00:00:58,580
-We can also say usually, often, sometimes, or never, in the same place.
+00:00:52,680 --> 00:00:58,210
+With he, she, and it, in a yes sentence, most verbs get an S.
 
 22
-00:00:58,580 --> 00:01:00,000
-Be careful here.
+00:00:59,390 --> 00:01:00,670
+Think of a friend.
 
 23
-00:01:00,000 --> 00:01:03,050
-We don't usually start with always.
+00:01:01,390 --> 00:01:03,430
+She never plays football.
 
 24
-00:01:03,050 --> 00:01:06,230
-So don't say, always I go swimming.
+00:01:03,860 --> 00:01:08,350
+To say no, use don't or doesn't, and then the verb.
 
 25
-00:01:06,230 --> 00:01:08,980
-Say, I always go swimming.
+00:01:08,350 --> 00:01:10,130
+We don't eat meat.
 
 26
-00:01:09,220 --> 00:01:11,710
-Now talk about another person.
+00:01:10,410 --> 00:01:14,910
+With I, you, we, and they, say don't.
 
 27
-00:01:11,710 --> 00:01:13,580
-She never plays football.
+00:01:14,910 --> 00:01:18,040
+With he, she, and it, say doesn't.
 
 28
-00:01:13,890 --> 00:01:17,450
-One person, and it is not me and not you.
+00:01:18,040 --> 00:01:20,150
+She doesn't drive to work.
 
 29
-00:01:17,450 --> 00:01:19,550
-So play gets an s.
+00:01:20,520 --> 00:01:23,790
+To ask, start with do or does.
 
 30
-00:01:19,550 --> 00:01:24,820
-With he, she, and it, most verbs get an s.
+00:01:24,010 --> 00:01:26,610
+Then the person, then the verb.
 
 31
-00:01:25,130 --> 00:01:27,550
-Look at this longer sentence.
+00:01:26,980 --> 00:01:28,390
+Do you work here?
 
 32
-00:01:27,550 --> 00:01:31,380
-She lives in Switzerland and she goes skiing a lot.
+00:01:28,820 --> 00:01:30,360
+Does he work here?
 
 33
-00:01:31,630 --> 00:01:33,740
-Live becomes lives.
+00:01:30,870 --> 00:01:34,710
+Say do with I, you, we, and they.
 
 34
-00:01:34,010 --> 00:01:36,960
-Go gets an e and an s: goes.
+00:01:34,990 --> 00:01:38,270
+Say does with he, she, and it.
 
 35
-00:01:37,390 --> 00:01:40,900
-The word and puts two ideas together.
+00:01:38,540 --> 00:01:42,450
+The short answer uses do or does again.
 
 36
-00:01:41,250 --> 00:01:44,480
-You can also say why, with because.
+00:01:42,880 --> 00:01:44,370
+Do you work here?
 
 37
-00:01:44,480 --> 00:01:48,260
-I go to bed early because my job starts at seven.
+00:01:44,600 --> 00:01:46,270
+Yes, I do.
 
 38
-00:01:48,610 --> 00:01:51,360
-My job is one thing, like it.
+00:01:46,710 --> 00:01:48,570
+No, I don't.
 
 39
-00:01:51,360 --> 00:01:54,290
-So we don't say, my job start.
+00:01:49,100 --> 00:01:50,510
+Does he work here?
 
 40
-00:01:54,290 --> 00:01:56,840
-We say, my job starts.
+00:01:50,760 --> 00:01:52,110
+Yes, he does.
 
 41
-00:01:57,060 --> 00:01:59,720
-Next, how to say no.
+00:01:52,510 --> 00:01:54,560
+No, he doesn't.
 
 42
-00:01:59,720 --> 00:02:02,360
-I like tennis but I don't like football.
+00:01:54,880 --> 00:01:56,890
+Now look at them together.
 
 43
-00:02:02,680 --> 00:02:05,670
-The word but turns the other way.
+00:01:57,190 --> 00:01:58,190
+I work.
 
 44
-00:02:05,670 --> 00:02:07,550
-Don't means do not.
+00:01:58,720 --> 00:02:00,010
+I don't work.
 
 45
-00:02:07,550 --> 00:02:12,520
-With I, you, we, and they, we say don't.
+00:02:00,390 --> 00:02:01,550
+Do you work?
 
 46
-00:02:12,520 --> 00:02:15,980
-With he, she, or it, we say doesn't.
+00:02:02,010 --> 00:02:03,590
+Yes, I do.
 
 47
-00:02:15,980 --> 00:02:19,000
-She doesn't have a lot of free time.
+00:02:03,980 --> 00:02:05,050
+She works.
 
 48
-00:02:19,000 --> 00:02:22,420
-Look, the s is already in doesn't.
+00:02:05,660 --> 00:02:07,270
+She doesn't work.
 
 49
-00:02:22,820 --> 00:02:25,780
-So we don't say, she doesn't has.
+00:02:07,610 --> 00:02:08,750
+Does she work?
 
 50
-00:02:26,340 --> 00:02:28,800
-We say, she doesn't have.
+00:02:09,210 --> 00:02:10,770
+Yes, she does.
 
 51
-00:02:28,800 --> 00:02:32,150
-Many questions use do or does too.
+00:02:11,300 --> 00:02:14,270
+Do you want to ask where, or how often?
 
 52
-00:02:32,150 --> 00:02:33,340
-Where do you live?
+00:02:14,570 --> 00:02:18,870
+Put those words first, before do or does.
 
 53
-00:02:33,710 --> 00:02:36,080
-Does she play football on Saturdays?
+00:02:19,720 --> 00:02:20,930
+Where do you live?
 
 54
-00:02:36,700 --> 00:02:38,750
-No, she doesn't.
+00:02:22,640 --> 00:02:25,760
+How often asks about the number of times.
 
 55
-00:02:38,750 --> 00:02:43,200
-Does already has the s, so we say play, not plays.
+00:02:25,980 --> 00:02:27,680
+How often do you cook?
 
 56
-00:02:43,460 --> 00:02:45,160
-Now it's your turn.
+00:02:27,680 --> 00:02:28,780
+Every day.
 
 57
-00:02:45,160 --> 00:02:48,370
-I'll say a sentence with one word missing.
+00:02:29,090 --> 00:02:31,740
+Now, how do we spell the S words?
 
 58
-00:02:48,370 --> 00:02:50,190
-You say the word.
+00:02:31,970 --> 00:02:34,820
+Some verbs get E S.
 
 59
-00:02:50,190 --> 00:02:51,230
-Number one.
+00:02:34,820 --> 00:02:36,700
+Go, goes.
 
 60
-00:02:51,230 --> 00:02:53,860
-She never, blank, football.
+00:02:37,080 --> 00:02:39,100
+Watch, watches.
 
 61
-00:02:53,860 --> 00:02:55,660
-Play, or plays?
+00:02:39,580 --> 00:02:42,020
+My dad watches the news.
 
 62
-00:02:58,460 --> 00:02:59,160
-Plays.
+00:02:42,720 --> 00:02:44,080
+Look at study.
 
 63
-00:02:59,400 --> 00:03:01,270
-She never plays football.
+00:02:44,080 --> 00:02:48,120
+The Y changes to I, and we add E S.
 
 64
-00:03:01,270 --> 00:03:04,060
-With she, play gets an s.
+00:02:48,120 --> 00:02:49,780
+Study, studies.
 
 65
-00:03:04,370 --> 00:03:05,440
-Number two.
+00:02:50,150 --> 00:02:52,840
+But in play, Y stays.
 
 66
-00:03:05,440 --> 00:03:10,060
-I like tennis but I, blank, like football.
+00:02:53,090 --> 00:02:53,820
+Plays.
 
 67
-00:03:10,060 --> 00:03:12,020
-Don't, or doesn't?
+00:02:55,250 --> 00:02:57,300
+Two verbs are special.
 
 68
-00:03:14,660 --> 00:03:15,480
-Don't.
+00:02:57,760 --> 00:02:59,820
+I have, she has.
 
 69
-00:03:15,480 --> 00:03:18,550
-I like tennis but I don't like football.
+00:03:00,420 --> 00:03:02,560
+I do, he does.
 
 70
-00:03:18,550 --> 00:03:21,010
-With I, we say don't.
+00:03:03,060 --> 00:03:05,780
+Now, how do we join two ideas?
 
 71
-00:03:21,010 --> 00:03:22,110
-Number three.
+00:03:05,990 --> 00:03:08,470
+The word and adds one more.
 
 72
-00:03:22,110 --> 00:03:25,000
-Blank, she play football on Saturdays?
+00:03:08,470 --> 00:03:10,870
+My sister and I share the work.
 
 73
-00:03:25,290 --> 00:03:26,660
-Do, or does?
+00:03:10,870 --> 00:03:13,200
+I cook and she cleans.
 
 74
-00:03:29,510 --> 00:03:30,380
-Does.
+00:03:13,920 --> 00:03:16,660
+The word but shows a different idea.
 
 75
-00:03:30,380 --> 00:03:32,860
-Does she play football on Saturdays?
+00:03:16,940 --> 00:03:19,920
+I like tennis but I don't like football.
 
 76
-00:03:32,860 --> 00:03:35,500
-With she, we ask with does.
+00:03:20,420 --> 00:03:22,910
+The word because tells why.
 
 77
-00:03:35,730 --> 00:03:39,700
-So, use the present simple for your week.
+00:03:22,910 --> 00:03:26,580
+I go to bed early because my job starts early.
 
 78
-00:03:40,460 --> 00:03:45,360
-With he, she, or it, most verbs get an s.
+00:03:27,320 --> 00:03:29,170
+Next, when do we use it?
 
 79
-00:03:45,830 --> 00:03:49,390
-To say no, use don't or doesn't.
+00:03:29,170 --> 00:03:30,800
+One, for habits.
 
 80
-00:03:49,390 --> 00:03:52,860
-Many questions use do or does.
+00:03:31,020 --> 00:03:34,540
+A habit is a thing you do again and again.
 
 81
-00:03:52,860 --> 00:03:55,720
-Now hear these words in real life.
+00:03:34,540 --> 00:03:36,580
+I get the bus every day.
 
 82
-00:03:56,050 --> 00:04:00,090
-In our podcast, Mateo tells me about his week.
+00:03:37,600 --> 00:03:42,680
+This weekend, next weekend, every weekend, the same game.
 
 83
-00:04:00,090 --> 00:04:05,480
-One time, he says a sentence about his sister, and one word is wrong.
+00:03:42,680 --> 00:03:45,620
+I play football every weekend.
 
 84
-00:04:05,760 --> 00:04:07,360
-Which word is wrong?
+00:03:46,110 --> 00:03:49,890
+Two, for things that are true for a long time.
 
 85
-00:04:07,360 --> 00:04:09,280
-And what is the right word?
+00:03:49,890 --> 00:03:51,400
+I live in London.
 
 86
-00:04:09,510 --> 00:04:11,560
-The podcast is next.
+00:03:51,680 --> 00:03:54,060
+My mum works in a hospital.
 
 87
-00:04:11,560 --> 00:04:12,640
+00:03:54,450 --> 00:03:56,700
+Now, which words go with it?
+
+88
+00:03:56,700 --> 00:03:59,600
+Five small words tell how often.
+
+89
+00:03:59,930 --> 00:04:02,140
+Always means every time.
+
+90
+00:04:02,470 --> 00:04:04,780
+Usually means most times.
+
+91
+00:04:05,360 --> 00:04:07,620
+Often means many times.
+
+92
+00:04:07,620 --> 00:04:10,940
+Sometimes means on some days only.
+
+93
+00:04:11,280 --> 00:04:13,840
+Never means not one time.
+
+94
+00:04:14,220 --> 00:04:16,230
+Where do these words go?
+
+95
+00:04:16,230 --> 00:04:17,600
+Before the verb.
+
+96
+00:04:17,890 --> 00:04:19,580
+I always eat breakfast.
+
+97
+00:04:20,080 --> 00:04:22,520
+I usually walk to school.
+
+98
+00:04:22,920 --> 00:04:25,380
+It's the same with often and sometimes.
+
+99
+00:04:25,720 --> 00:04:28,140
+We often go shopping at the weekend.
+
+100
+00:04:28,430 --> 00:04:29,920
+I sometimes cook.
+
+101
+00:04:30,270 --> 00:04:35,520
+But with am, is, and are, the word comes after.
+
+102
+00:04:35,900 --> 00:04:37,740
+Think of one more friend.
+
+103
+00:04:38,210 --> 00:04:39,920
+She is always late.
+
+104
+00:04:40,520 --> 00:04:43,820
+We don't usually start a sentence with always.
+
+105
+00:04:43,820 --> 00:04:46,760
+Don't say, always I eat breakfast.
+
+106
+00:04:47,020 --> 00:04:49,500
+Say, I always eat breakfast.
+
+107
+00:04:50,660 --> 00:04:53,890
+Longer time words go at the end.
+
+108
+00:04:54,250 --> 00:04:55,870
+I work on Mondays.
+
+109
+00:04:56,560 --> 00:04:58,770
+I read every day.
+
+110
+00:04:59,330 --> 00:05:01,270
+We rest at the weekend.
+
+111
+00:05:02,230 --> 00:05:04,520
+Next, when do we not use it?
+
+112
+00:05:04,720 --> 00:05:08,030
+Not for a thing that is happening right now.
+
+113
+00:05:08,030 --> 00:05:14,190
+Then use am, is, or are, and a verb with I N G.
+
+114
+00:05:14,190 --> 00:05:16,320
+Right now, I'm cooking.
+
+115
+00:05:16,320 --> 00:05:17,890
+That's another lesson.
+
+116
+00:05:18,350 --> 00:05:22,790
+And with am, is, or are, don't use do.
+
+117
+00:05:23,170 --> 00:05:25,030
+Say, Are you tired?
+
+118
+00:05:25,480 --> 00:05:27,690
+Don't say, Do you tired?
+
+119
+00:05:29,140 --> 00:05:33,880
+To ask which person, start with who, and don't add do.
+
+120
+00:05:33,880 --> 00:05:35,340
+Who lives in London?
+
+121
+00:05:36,610 --> 00:05:38,600
+Last, three mistakes.
+
+122
+00:05:38,910 --> 00:05:39,580
+One.
+
+123
+00:05:39,950 --> 00:05:42,200
+Don't say, he have.
+
+124
+00:05:42,530 --> 00:05:44,120
+Say, he has.
+
+125
+00:05:44,660 --> 00:05:46,080
+He has a flat.
+
+126
+00:05:47,160 --> 00:05:47,950
+Two.
+
+127
+00:05:47,950 --> 00:05:51,290
+After does or doesn't, the verb has no S.
+
+128
+00:05:51,290 --> 00:05:53,600
+Don't say, she doesn't has.
+
+129
+00:05:53,600 --> 00:05:56,500
+Say, She doesn't have a car.
+
+130
+00:05:56,860 --> 00:05:58,860
+It's the same in a question.
+
+131
+00:05:59,360 --> 00:06:01,400
+Don't say, does she plays?
+
+132
+00:06:01,970 --> 00:06:04,140
+Say, does she play?
+
+133
+00:06:05,280 --> 00:06:05,940
+Three.
+
+134
+00:06:06,150 --> 00:06:08,980
+A question needs do or does.
+
+135
+00:06:09,510 --> 00:06:11,720
+Don't say, Where you live?
+
+136
+00:06:12,260 --> 00:06:14,580
+Say, Where do you live?
+
+137
+00:06:15,740 --> 00:06:17,350
+Now it's your turn.
+
+138
+00:06:17,800 --> 00:06:20,090
+Say your answer out loud.
+
+139
+00:06:20,640 --> 00:06:21,830
+Number one.
+
+140
+00:06:21,830 --> 00:06:25,020
+He, blank, TV every night.
+
+141
+00:06:25,400 --> 00:06:27,090
+Watch, or watches?
+
+142
+00:06:30,290 --> 00:06:31,320
+Watches.
+
+143
+00:06:31,320 --> 00:06:33,650
+With he, watch gets E S.
+
+144
+00:06:33,650 --> 00:06:36,790
+He watches TV every night.
+
+145
+00:06:37,130 --> 00:06:38,400
+Number two.
+
+146
+00:06:38,400 --> 00:06:41,020
+Blank, your brother like coffee?
+
+147
+00:06:41,020 --> 00:06:42,670
+Do, or does?
+
+148
+00:06:45,630 --> 00:06:46,410
+Does.
+
+149
+00:06:47,000 --> 00:06:48,990
+Your brother means he.
+
+150
+00:06:49,370 --> 00:06:51,290
+Does your brother like coffee?
+
+151
+00:06:51,600 --> 00:06:52,750
+Number three.
+
+152
+00:06:52,750 --> 00:06:54,210
+Put it in order.
+
+153
+00:06:54,210 --> 00:06:56,930
+My boss, late, is, always.
+
+154
+00:06:59,880 --> 00:07:02,410
+Always comes after is.
+
+155
+00:07:02,810 --> 00:07:04,870
+My boss is always late.
+
+156
+00:07:05,760 --> 00:07:07,040
+Number four.
+
+157
+00:07:07,040 --> 00:07:08,600
+Your friend calls.
+
+158
+00:07:09,070 --> 00:07:12,380
+Your book is open in front of you.
+
+159
+00:07:12,380 --> 00:07:13,780
+What do you say?
+
+160
+00:07:14,140 --> 00:07:16,880
+I study, or I'm studying?
+
+161
+00:07:20,100 --> 00:07:22,000
+It's happening as you talk.
+
+162
+00:07:22,000 --> 00:07:24,170
+I'm studying right now.
+
+163
+00:07:25,050 --> 00:07:26,300
+Number five.
+
+164
+00:07:26,830 --> 00:07:27,880
+Now you.
+
+165
+00:07:28,310 --> 00:07:31,060
+Say one thing you do every morning.
+
+166
+00:07:31,060 --> 00:07:32,640
+Start with I.
+
+167
+00:07:35,670 --> 00:07:36,840
+Here is mine.
+
+168
+00:07:37,110 --> 00:07:39,300
+I drink coffee every morning.
+
+169
+00:07:39,780 --> 00:07:40,940
+So remember.
+
+170
+00:07:40,940 --> 00:07:42,840
+I work, she works.
+
+171
+00:07:43,270 --> 00:07:46,040
+Don't and doesn't say no.
+
+172
+00:07:46,280 --> 00:07:47,980
+Do and does ask.
+
+173
+00:07:48,330 --> 00:07:51,180
+Always and never go before the verb.
+
+174
+00:07:51,180 --> 00:07:53,260
+She never plays football.
+
+175
+00:07:54,460 --> 00:08:00,380
+In our podcast, a man called Mateo tells us about his normal week.
+
+176
+00:08:00,740 --> 00:08:03,350
+He talks about his sister, Ana.
+
+177
+00:08:03,640 --> 00:08:09,040
+Mateo says one sentence about her, and one word is wrong.
+
+178
+00:08:09,460 --> 00:08:13,360
+Which word is it, and what is the right one?
+
+179
+00:08:14,400 --> 00:08:16,580
+The podcast is next.
+
+180
+00:08:16,580 --> 00:08:17,670
 See you there.
