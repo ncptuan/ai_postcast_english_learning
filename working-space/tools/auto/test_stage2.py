@@ -43,6 +43,11 @@ class Listen(unittest.TestCase):
         self.assertFalse(stage2.misread({"missed": ["one", "two"], "extra": [], "words": 20}, self.names))
         self.assertTrue(stage2.misread({"missed": ["one", "two"], "extra": [], "words": 4}, self.names))
 
+    def test_a_phrase_said_twice_is_always_read_again(self):
+        found = {"missed": [], "extra": ["work", "we"], "words": 18}
+        self.assertFalse(stage2.misread(found, self.names))
+        self.assertTrue(stage2.misread(found | {"twice": ["we work"]}, self.names))
+
 
 class Get(unittest.TestCase):
     """get with a folder in place of the R2 bucket."""

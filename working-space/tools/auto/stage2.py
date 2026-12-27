@@ -274,8 +274,9 @@ def faults(found: dict, names: set[str]) -> int:
 
 
 def misread(found: dict, names: set[str]) -> bool:
+    """A phrase said twice is always a mistake: a learner hears it at once, and it can be only two words long."""
     n = faults(found, names)
-    return n >= 3 or (n >= 2 and n / found["words"] >= 0.3)
+    return bool(found.get("twice")) or n >= 3 or (n >= 2 and n / found["words"] >= 0.3)
 
 
 def parts_of(ident: str, side: str, line: int) -> list[Path]:
@@ -308,9 +309,13 @@ def best_takes(ident: str, side: str, tmp: Path, take: int, redo: list[int]):
             f.unlink()
     record(ident, side, take)
     words, heard = listen(ident, side, tmp)
-    count = {n: faults(f, names) for n, f in heard.items()}
+    def badness(f: dict) -> int:
+        return faults(f, names) + (10 if f.get("twice") else 0)
+    count = {n: badness(f) for n, f in heard.items()}
+    def doubtful(f: dict) -> bool:   # every word is there and one more: "I'm all". Worth another reading, not a warning
+        return misread(f, names) or bool(f["extra"] and not f["missed"])
     # Kokoro reads the same words the same way every time, so only Narron's cloned voice is worth another try.
-    bad = [n for n, f in heard.items() if misread(f, names) and "kokoro" not in voices[lines[n - 1]["speaker"]]]
+    bad = [n for n, f in heard.items() if doubtful(f) and "kokoro" not in voices[lines[n - 1]["speaker"]]]
     again, best = sorted(bad), {}
     for more in range(1, TAKES):
         if not bad:
@@ -323,8 +328,8 @@ def best_takes(ident: str, side: str, tmp: Path, take: int, redo: list[int]):
                 f.unlink()
         record(ident, side, take * 100 + more)
         words, heard = listen(ident, side, tmp)
-        count = {n: faults(f, names) for n, f in heard.items()}
-        bad = [n for n in bad if n in heard and misread(heard[n], names)]
+        count = {n: badness(f) for n, f in heard.items()}
+        bad = [n for n in bad if n in heard and doubtful(heard[n])]
     worse = [n for n in best if best[n][0] < count.get(n, 0)]
     if worse:
         for n in worse:
@@ -402,7 +407,7 @@ def voice(a) -> int:
     start = {}
     for w in words:
         start.setdefault(w["line"], w["t0"])
-    odd = [{"line": n, "at": clock(start[n]), "who": lines[n - 1]["speaker"], "text": lines[n - 1]["text"], "missed": f["missed"], "extra": f["extra"],
+    odd = [{"line": n, "at": clock(start[n]), "who": lines[n - 1]["speaker"], "text": lines[n - 1]["text"], "missed": f["missed"], "extra": f["extra"], "twice": f.get("twice", []),
             "misread": misread(f, names)} for n, f in heard.items()]
     dur = seconds(mp3)
     write_note(ident, f"voice-{side}", {"seconds": round(dur, 2), "lines": len(lines), "words": len(words), "again": again, "listen": odd})
@@ -502,7 +507,7 @@ def body(ident: str, title: str, branch: str, sides: tuple[str, ...] = SIDES) ->
         v = note[f"voice-{side}"]
         wrong, rest = [o for o in v["listen"] if o["misread"]], [o for o in v["listen"] if not o["misread"]]
         def row(o):
-            return f"- `{o['at']}` câu {o['line']}, {o['who']}: {o['text']}\n  - máy nghe thiếu: {', '.join(o['missed']) or '—'}; nghe thành: {', '.join(o['extra']) or '—'}"
+            return f"- `{o['at']}` câu {o['line']}, {o['who']}: {o['text']}\n  - máy nghe thiếu: {', '.join(o['missed']) or '—'}; nghe thành: {', '.join(o['extra']) or '—'}" + (f"\n  - **đọc lặp:** {', '.join(o['twice'])}" if o.get("twice") else "")
         if wrong:
             look = True
             out += ["", f"**{WHAT[side]}: {len(wrong)} câu nghi đọc sai, nghe kỹ:**", *map(row, wrong)]

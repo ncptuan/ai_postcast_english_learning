@@ -23,14 +23,30 @@ KOKORO = ("hexgrad/Kokoro-82M", "f3ff3571791e39611d31c381e3a41a3af07b4987")
 MAX_CHARS = 280   # Chatterbox drifts on long text, so a long turn is read sentence by sentence
 
 
-def pieces(text: str, limit: int = MAX_CHARS) -> list[str]:
-    """Whole sentences, joined while they stay under the limit."""
+SHORT_WORDS = 5   # "You work. We work. They work." in one breath makes Chatterbox say "we work" twice
+BREATH = 0.25     # seconds between two pieces
+
+
+def alike(a: str, b: str) -> bool:
+    """Two short sentences of one drill: they share a word, or both have the same two or three words' shape."""
+    x, y = (re.findall(r"[a-z]+", s.lower().replace("’", "'").replace("'", "")) for s in (a, b))
+    if max(len(x), len(y)) > SHORT_WORDS:
+        return False
+    return bool(set(x) & set(y)) or 2 <= len(x) == len(y) <= 3
+
+
+def pieces(text: str, limit: int = MAX_CHARS, drills: bool = True) -> list[str]:
+    """Whole sentences, joined while they stay under the limit. Short sentences that are alike are read one by one.
+
+    A single word is too little for the model to read well, so it stays with the sentence before it.
+    """
+    sentences = [s.strip() for s in re.findall(r".+?(?:[.!?]+[\"'”’]*(?=\s|$)|$)", text) if s.strip()]
     out: list[str] = []
-    for sentence in re.findall(r".+?(?:[.!?]+[\"'”’]*(?=\s|$)|$)", text):
-        sentence = sentence.strip()
-        if not sentence:
-            continue
-        if out and len(out[-1]) + 1 + len(sentence) <= limit:
+    for i, sentence in enumerate(sentences):
+        fits = bool(out) and len(out[-1]) + 1 + len(sentence) <= limit
+        apart = drills and i > 0 and len(sentence.split()) > 1 and any(
+            alike(sentences[k], sentences[k + 1]) for k in (i - 2, i - 1, i) if 0 <= k < len(sentences) - 1)
+        if fits and not apart:
             out[-1] += " " + sentence
         else:
             out.append(sentence)
@@ -51,6 +67,10 @@ class LocalBackend:
             raise SystemExit(f"{name}: the local engine has no voice '{spec['profile']}' ({spec['engine']}).")
         return f"local:{CHATTERBOX[1][:8]}:{spec['profile']}", "chatterbox_turbo"
 
+    def reading(self, engine: str, text: str) -> str:
+        """Goes into the name of a recording: a drill recorded in one breath before 2026-12-27 is recorded again."""
+        return "" if engine == "kokoro" or pieces(text) == pieces(text, drills=False) else "|one by one"
+
     def generate(self, voice_id: str, engine: str, text: str, out: Path) -> None:
         import numpy as np
         import soundfile as sf
@@ -64,7 +84,10 @@ class LocalBackend:
             waves = [np.asarray(r.audio) for r in self._load_kokoro()(text, voice=voice, speed=1.0)]
         else:
             model = self._load_chatterbox(voice)
-            waves = [model.generate(piece).squeeze(0).numpy() for piece in pieces(text)]
+            waves = []
+            for piece in pieces(text):
+                waves += [np.zeros(int(24000 * BREATH), dtype="float32")] if waves else []
+                waves.append(model.generate(piece).squeeze(0).numpy())
         partial = out.with_suffix(".partial")
         sf.write(partial, np.concatenate(waves), 24000, format="WAV", subtype="PCM_16")
         partial.replace(out)

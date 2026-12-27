@@ -147,7 +147,8 @@ def render(turns: list[tuple[str | None, str]], voices: dict[str, dict], out: Pa
         if not text:
             continue
         # The name carries a hash of voice and words, so a rerun only redoes what changed.
-        key = hashlib.sha1(f"{profile_id}|{engine}|{text}".encode()).hexdigest()[:10]
+        how = backend.reading(engine, text) if hasattr(backend, "reading") else ""
+        key = hashlib.sha1(f"{profile_id}|{engine}|{text}{how}".encode()).hexdigest()[:10]
         part = part_dir / f"{index:03d}_{speaker}_{key}.wav"
         state = "cached"
         if not part.exists():

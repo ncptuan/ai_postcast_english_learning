@@ -359,6 +359,7 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 | Lần nào cũng dựng cả podcast đã đăng | Chế độ chỉ làm lesson | `stage1.py --only lesson` trả podcast về như cũ |
 | Bảng cũ có thể bị dựng với lời mới | Stage 2 so từng chỗ neo của bảng với kịch bản | `stage2.py prep` |
 | Một nét vẽ không bao giờ hiện vì hai bước trùng tên | `board.js` không nhận hai bước cùng tên | Bảng báo lỗi và dừng ngay; `test_board.mjs` |
+| Giọng nói một cụm hai lần ("we work, we work") ở đoạn dạy cách ghép câu (A1-02, A1-03, 2026-12-27) | `local_engine.py` đọc riêng từng câu ngắn giống nhau, không đọc một hơi. Máy nghe lại coi mọi cụm nói hai lần là lỗi và thu lại, dù chỉ hai chữ | `test_local_engine.py`, `test_align_words.py`, `test_stage2.py`. PR ghi "đọc lặp" nếu vẫn còn |
 | Từ cần tô vàng mà viết hoa thì không vàng | `board.js` hiểu cả chữ hoa, và không nhận từ không có trong câu | Bảng báo lỗi và dừng ngay; `test_board.mjs` |
 | Câu dài xuống dòng sai chỗ ("the / supermarket") | Máy ngắt sau dấu câu, sau một cụm trọn nghĩa như `going to`, không để `the`, `and`, `how` đứng cuối dòng | `test_board.mjs` có 20 câu mẫu |
 | Hai cột chữ to nhỏ khác nhau | Mọi ô của một bảng hai cột dùng chung một cỡ chữ | `test_board.mjs` |

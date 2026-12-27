@@ -85,8 +85,28 @@ def fill(words, silences=()):
         i = j
 
 
+# The same words, said short or long: "we are, we're" and "we are, where" are one thing to a listener.
+LONG = {"im": "i am", "youre": "you are", "your": "you are", "were": "we are", "where": "we are", "theyre": "they are", "there": "they are",
+        "their": "they are", "hes": "he is", "shes": "she is", "its": "it is", "ive": "i have", "youve": "you have", "weve": "we have", "theyve": "they have"}
+
+
+def echoes(tokens):
+    """{phrase: how often it stands right after itself}. "we work we work" has one echo of "we work"."""
+    flat, found = " ".join(LONG.get(t, t) for t in tokens).split(), {}
+    for size in range(2, 7):
+        for i in range(len(flat) - 2 * size + 1):
+            if flat[i:i + size] == flat[i + size:i + 2 * size]:
+                phrase = " ".join(flat[i:i + size])
+                found[phrase] = found.get(phrase, 0) + 1
+    return found
+
+
 def differences(words, script_words, heard, links):
-    """{line: {"missed": [...], "extra": [...], "words": n}} for lines the listener did not hear as written."""
+    """{line: {"missed": [...], "extra": [...], "words": n}} for lines the listener did not hear as written.
+
+    "twice" lists what the voice said once more than the script: right after saying it, or as an extra phrase of the
+    same line somewhere else, like "I work. You work. They work. You work."
+    """
     found, size = {}, {}
     line_of = [words[i]["line"] for i, _ in script_words]
     for line in line_of:
@@ -97,11 +117,23 @@ def differences(words, script_words, heard, links):
         if src not in links:
             at(line_of[src])["missed"].append(token)
     owner = {dst: line_of[src] for src, dst in links.items()}
-    line = line_of[0]
+    line, said, runs = line_of[0], {}, {}
     for dst, word in enumerate(heard):
         line = owner.get(dst, line)
+        said.setdefault(line, []).append(word["t"])
         if dst not in owner:
             at(line)["extra"].append(word["t"])
+            if dst and dst - 1 not in owner and runs.get(line):
+                runs[line][-1].append(word["t"])
+            else:
+                runs.setdefault(line, []).append([word["t"]])
+    for line in found:
+        own = [token for i, token in script_words if words[i]["line"] == line]
+        wanted, text = echoes(own), f" {' '.join(LONG.get(t, t) for t in own)} "
+        twice = [phrase for phrase, n in echoes(said.get(line, [])).items() if n > wanted.get(phrase, 0)]
+        twice = twice or [" ".join(run) for run in runs.get(line, []) if len(run) > 1 and f" {' '.join(run)} " in f" {' '.join(own)} "]
+        if twice and found[line]["extra"]:
+            found[line]["twice"] = [max(reversed(twice), key=lambda phrase: text.count(f" {phrase} "))]   # "we work", not "work we"
     return dict(sorted(found.items()))
 
 
