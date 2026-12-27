@@ -1,0 +1,7 @@
+{
+ "seconds": 444.1,
+ "mb": 42,
+ "warnings": [
+  "chữ hiện muộn hơn lời: [[0.36,7,\"raining.\"],[0.36,9,\"cooking.\"],[0.42,11,\"listening?\"],[0.38,12,\"sleeping.\"],[0.37,12,\"sleeping?\"],[0.37,14,\"sleeping?\"],[0.68,19,\"sleeping\"],[0.68,20,\"studying\"],[0.43,32,\"listening?\"],[0.43"
+ ]
+}

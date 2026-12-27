@@ -1,0 +1,175 @@
+{
+ "seconds": 444.1,
+ "lines": 47,
+ "words": 766,
+ "again": [
+  3,
+  6,
+  7
+ ],
+ "listen": [
+  {
+   "line": 2,
+   "at": "0:10",
+   "who": "Narron",
+   "text": "I'm Narron, and today we'll learn the present continuous, part by part.",
+   "missed": [
+    "narron"
+   ],
+   "extra": [
+    "naren"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 4,
+   "at": "0:28",
+   "who": "Narron",
+   "text": "First, how do we make it? I am cooking. He is cooking. They are cooking.",
+   "missed": [
+    "i",
+    "am"
+   ],
+   "extra": [
+    "im"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 5,
+   "at": "0:38",
+   "who": "Narron",
+   "text": "With I, use am. With he, she, and it, use is. With you, we, and they, use are. We are eating.",
+   "missed": [
+    "use",
+    "is"
+   ],
+   "extra": [
+    "uses"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 10,
+   "at": "1:30",
+   "who": "Narron",
+   "text": "With you, we, and they, we can say aren't. You aren't listening. You're not listening is right too.",
+   "missed": [
+    "arent",
+    "arent",
+    "too"
+   ],
+   "extra": [
+    "ared",
+    "are",
+    "to"
+   ],
+   "twice": [],
+   "misread": true
+  },
+  {
+   "line": 13,
+   "at": "1:54",
+   "who": "Narron",
+   "text": "Now, how do we answer? Are you cooking? Yes, I am. No, I'm not.",
+   "missed": [
+    "no"
+   ],
+   "extra": [
+    "now"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 19,
+   "at": "2:45",
+   "who": "Narron",
+   "text": "Now, how do we make the ing word? Most verbs just add ing. Sleep, sleeping. Eat, eating.",
+   "missed": [
+    "ing",
+    "ing"
+   ],
+   "extra": [
+    "in",
+    "ink"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 20,
+   "at": "2:55",
+   "who": "Narron",
+   "text": "Look at study. The Y stays. Study, studying. I'm studying Italian right now.",
+   "missed": [
+    "y"
+   ],
+   "extra": [
+    "why"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 29,
+   "at": "4:30",
+   "who": "Narron",
+   "text": "Some verbs don't usually take ing. Three of them are like, know, and want. Say, I want tea. Don't say, I'm wanting tea.",
+   "missed": [
+    "know"
+   ],
+   "extra": [
+    "no"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 31,
+   "at": "4:54",
+   "who": "Narron",
+   "text": "Two. Don't forget ing. Don't say, I'm study. Say, I'm studying.",
+   "missed": [
+    "study"
+   ],
+   "extra": [
+    "stardy"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 37,
+   "at": "5:48",
+   "who": "Narron",
+   "text": "Swimming. Write the M two times. She is swimming.",
+   "missed": [
+    "m",
+    "two"
+   ],
+   "extra": [
+    "m2"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 41,
+   "at": "6:22",
+   "who": "Narron",
+   "text": "Drinks. It's a habit, so use the present simple. My dad drinks coffee every morning.",
+   "missed": [
+    "so"
+   ],
+   "extra": [
+    "to"
+   ],
+   "twice": [],
+   "misread": false
+  }
+ ]
+}
