@@ -1,0 +1,140 @@
+{
+ "seconds": 329.01,
+ "lines": 41,
+ "words": 630,
+ "again": [],
+ "listen": [
+  {
+   "line": 3,
+   "at": "0:18",
+   "who": "Narron",
+   "text": "The order comes from one writer's post. First you understand, then you copy. One, take notes. Two, check the script. Three, copy the voice.",
+   "missed": [
+    "one",
+    "two",
+    "three"
+   ],
+   "extra": [
+    "1",
+    "2",
+    "3"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 5,
+   "at": "0:37",
+   "who": "Narron",
+   "text": "Step one. First, play the audio and take notes on what you notice, words you could hear, and parts you couldn't hear.",
+   "missed": [
+    "one"
+   ],
+   "extra": [
+    "1"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 6,
+   "at": "0:47",
+   "who": "Narron",
+   "text": "So make three lines. First, what you notice. Maybe the voice is fast. Write, fast.",
+   "missed": [
+    "write"
+   ],
+   "extra": [
+    "right"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 7,
+   "at": "0:57",
+   "who": "Narron",
+   "text": "Next, words. Maybe you hear, coffee. Then, missed parts. Maybe you miss the end.",
+   "missed": [
+    "miss"
+   ],
+   "extra": [
+    "missed"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 9,
+   "at": "1:09",
+   "who": "Narron",
+   "text": "Step two. Now open the script. Listen to the audio again while checking it against the script.",
+   "missed": [
+    "two"
+   ],
+   "extra": [
+    "2"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 15,
+   "at": "1:55",
+   "who": "Narron",
+   "text": "Step three, copy the voice. Here is an easy way. Listen to the whole sentence. Stop the audio. Then say it.",
+   "missed": [
+    "three",
+    "here"
+   ],
+   "extra": [
+    "3",
+    "hear"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 23,
+   "at": "2:52",
+   "who": "Narron",
+   "text": "Step three. Can you call the doctor before lunch? I stop the audio, and I say it. Can you call the doctor before lunch?",
+   "missed": [
+    "three"
+   ],
+   "extra": [
+    "3"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 27,
+   "at": "3:15",
+   "who": "Narron",
+   "text": "Now write one word you heard, and one part you missed. If you missed nothing, that is fine.",
+   "missed": [
+    "missed"
+   ],
+   "extra": [
+    "miss"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 39,
+   "at": "5:03",
+   "who": "Narron",
+   "text": "Now hear it in a story. In our podcast, Leila gets a voice message from her mother. She copies it right away, with no notes. Then she buys the wrong meat.",
+   "missed": [
+    "a"
+   ],
+   "extra": [
+    "the"
+   ],
+   "twice": [],
+   "misread": false
+  }
+ ]
+}
