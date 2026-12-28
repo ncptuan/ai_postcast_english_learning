@@ -63,6 +63,7 @@ jobs:
       - name: Thử môi trường của Claude (không tốn hạn mức)
         run: python3 -B working-space/tools/auto/probe_shell.py
       - name: Stage 1
+        timeout-minutes: 280   # ngắn hơn job, để còn thì giờ giữ phần dở
         env:
           GH_TOKEN: ${{ github.token }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -79,6 +80,12 @@ jobs:
           case "$STOP_AFTER" in ""|"(chạy hết)") ;; *) args+=(--stop-after "$STOP_AFTER") ;; esac
           if [ "$BELOW_8" = 1 ]; then args+=(--accept-below-8); fi
           python3 -B working-space/tools/auto/stage1.py "${args[@]}"
+      # Stage 1 tự push sau mỗi bước. Bước này lo phần còn lại khi script crash, hết giờ hoặc bị cancel.
+      - name: Giữ phần đang dở
+        if: ${{ failure() || cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B working-space/tools/auto/stage1.py --rescue
       # Nhật ký đầy đủ của Claude không vào log công khai. Có khoá R2 thì cất ở đó, không có thì bỏ.
       - name: Cất nhật ký lên R2
         if: ${{ always() && !inputs.dry_run }}

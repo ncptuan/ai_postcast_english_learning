@@ -2,6 +2,7 @@
 
     python3 working-space/tools/auto/stage1.py [--episode A2-03] [--only lesson] [--dry-run] [--no-remote]
         [--stop-after STEP] [--redo STEP] [--accept-below-8]
+    python3 working-space/tools/auto/stage1.py --rescue       after a crash or a cancel: push what the run left
 
 Progress is episodes/scenario/{ID}/auto/stage1.json on the branch auto/{ID}-script. It is pushed after
 every step, so a stopped run goes on where it was. Merging the pull request approves the content.
@@ -126,13 +127,7 @@ class Stage1:
         """Commit only this episode's files. Anything else a step touched is put back."""
         self.state_file.parent.mkdir(parents=True, exist_ok=True)
         self.state_file.write_text(json.dumps(self.state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        ep, media = f"working-space/episodes/scenario/{self.id}", f"working-space/publish/media/{self.id}"
-        mine = [ep, media, "working-space/channel_planning/courses", *SHARED]
-        finished = [f"{ep}/podcast", f"{ep}/script/{self.id}.txt", f"{ep}/video/{self.id}", f"{ep}/reviews", f"{media}/podcast"] if self.only else []
-        self.git("add", "-A", "--", *[p for p in mine if (self.root / p).exists()], *[f":(exclude){p}" for p in finished])
-        staged = self.git("diff", "--cached", "--name-only")
-        if staged:
-            self.git("-c", f"user.name={BOT[0]}", "-c", f"user.email={BOT[1]}", "commit", "-q", "-m", f"{self.id}: {message}")
+        self.commit(message)
         stray = self.git("status", "--porcelain")
         if stray:
             say(f"  - trả lại file ngoài phạm vi của {'lesson' if self.only else 'tập'}: {', '.join(line.split(maxsplit=1)[1] for line in stray.splitlines()[:6])}")
@@ -140,6 +135,41 @@ class Stage1:
             self.git("clean", "-fdq")
         if self.remote:
             self.git("push", "-q", "origin", f"HEAD:refs/heads/{self.branch}")
+
+    def commit(self, message: str) -> None:
+        ep, media = f"working-space/episodes/scenario/{self.id}", f"working-space/publish/media/{self.id}"
+        mine = [ep, media, "working-space/channel_planning/courses", *SHARED]
+        finished = [f"{ep}/podcast", f"{ep}/script/{self.id}.txt", f"{ep}/video/{self.id}", f"{ep}/reviews", f"{media}/podcast"] if self.only else []
+        self.git("add", "-A", "--", *[p for p in mine if (self.root / p).exists()], *[f":(exclude){p}" for p in finished])
+        staged = self.git("diff", "--cached", "--name-only")
+        if staged:
+            self.git("-c", f"user.name={BOT[0]}", "-c", f"user.email={BOT[1]}", "commit", "-q", "-m", f"{self.id}: {message}")
+
+    def put_aside_back(self) -> None:
+        """What fresh_loop hid from the listener goes back to its place."""
+        for name in ("reviews", "auto"):
+            if (self.private / "aside" / name).is_dir():
+                shutil.rmtree(self.ep / name, ignore_errors=True)
+                shutil.move(self.private / "aside" / name, self.ep / name)
+
+    def rescue(self) -> None:
+        """The run broke before it could save. Commit and push this episode's files as they are; the state is not
+        touched, so the unfinished step runs again. Nothing outside the episode is put back or removed."""
+        (self.root / ".git/index.lock").unlink(missing_ok=True)   # a killed git leaves it
+        self.put_aside_back()
+        ep = f"working-space/episodes/scenario/{self.id}"
+        if gone := [f for f in self.git("ls-files", "-z", "--deleted", "--", ep).split("\0") if f]:
+            self.git("checkout", "-q", "HEAD", "--", *gone)
+        self.commit("giữ phần đang dở")
+        if not self.remote:
+            return
+        try:
+            self.git("push", "-q", "origin", f"HEAD:refs/heads/{self.branch}")
+            say(f"Đã giữ phần đang dở trên nhánh {self.branch}")
+        except SystemExit:   # the branch moved while the run was going
+            other = f"{self.branch}-partial-{os.environ.get('GITHUB_RUN_ID', 'local')}"
+            self.git("push", "-q", "origin", f"HEAD:refs/heads/{other}")
+            say(f"Đã giữ phần đang dở trên nhánh {other}")
 
     # steps
     def do(self, key: str, step: str, review: str = "", note: str = "") -> dict:
@@ -217,7 +247,9 @@ class Stage1:
     def fresh_loop(self) -> dict:
         """One more first hearing by someone who cannot see the earlier reviews, fixed and rescored once."""
         if "fresh-listen" not in self.state["done"]:
-            aside = Path(tempfile.mkdtemp())
+            aside = self.private / "aside"   # a known place, so rescue() finds it if this run is killed
+            shutil.rmtree(aside, ignore_errors=True)
+            aside.mkdir(parents=True)
             for name in ("reviews", "auto"):
                 shutil.move(self.ep / name, aside / name)
             try:
@@ -410,6 +442,19 @@ def unmerged(root: Path) -> list[str]:
     return [b for b in done.stdout.split() if b.startswith("auto/")]
 
 
+def rescue(root: Path, remote: bool) -> int:
+    """For the workflow, when the stage 1 step failed or was cancelled. The branch says which run it was."""
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=root, capture_output=True, text=True)
+    branch = git("branch", "--show-current").stdout.strip()
+    found = re.fullmatch(r"(auto|dryrun)/([A-Z0-9]+-\d{2})-(script|lesson)", branch)
+    if not found or git("rev-parse", "-q", "--verify", "MERGE_HEAD").returncode == 0:
+        say("Không có phần dở nào cần giữ: lượt chạy chưa mở xong nhánh của ID.")
+        return 0
+    Stage1(root, {"id": found[2], "title": ""}, None, remote, found[1] == "dryrun", only="lesson" if found[3] == "lesson" else "").rescue()
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--episode", default="")
@@ -420,8 +465,11 @@ def main() -> int:
     ap.add_argument("--redo", default="", help="forget these steps (comma between them) and run them again")
     ap.add_argument("--accept-below-8", action="store_true")
     ap.add_argument("--root", type=Path, default=HERE.parents[2])
+    ap.add_argument("--rescue", action="store_true", help="push what a broken run left on its branch")
     a = ap.parse_args()
     root = a.root.resolve()
+    if a.rescue:
+        return rescue(root, not a.no_remote)
     if a.only and not a.episode:
         raise SystemExit("Làm lại lesson thì phải điền ID.")
     if a.only and a.stop_after and a.stop_after not in LESSON_ORDER:

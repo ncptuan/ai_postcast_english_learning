@@ -2,6 +2,7 @@
 
 import json
 import shutil
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -102,6 +103,56 @@ class Get(unittest.TestCase):
         self.assertEqual(stage2.P.video_file(self.ws, "A2-98", "lesson", "short").read_text(), "8")
         with self.assertRaises(SystemExit):
             self.get("A2-97")
+
+
+class Rescue(unittest.TestCase):
+    """A broken job stashes its files; the rescue job pushes them to a branch of their own."""
+
+    def setUp(self):
+        self.top = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.top)
+        self.root, self.origin, self.out = self.top / "repo", self.top / "origin.git", self.top / "out"
+        self.ws = self.root / "working-space"
+        self.ep = self.ws / "episodes/scenario/A2-99"
+        self.ep.mkdir(parents=True)
+        (self.root / ".gitignore").write_text("*.mp3\n")
+        (self.ep / "words.json").write_text("old")
+        self.git("init", "-q", "--bare", str(self.origin), at=self.top)
+        self.git("init", "-q", "-b", "main")
+        self.git("add", "-A")
+        self.git("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "start")
+        self.git("remote", "add", "origin", str(self.origin))
+        for name, value in (("ROOT", self.root), ("WS", self.ws), ("say", lambda *_: None)):
+            p = mock.patch.object(stage2, name, value)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def git(self, *args, at=None):
+        return subprocess.run(["git", *args], cwd=at or self.root, check=True, capture_output=True, text=True).stdout
+
+    def pushed(self):
+        return self.git("--git-dir", str(self.origin), "ls-tree", "-r", "--name-only", "auto/A2-99-lesson-video-partial").split()
+
+    def test_stash_takes_new_and_changed_text_only(self):
+        (self.ep / "words.json").write_text("new")
+        (self.ep / "cues.json").write_text("new")
+        (self.ep / "a.mp3").write_text("sound")
+        (self.ep / "a.mp4").write_text("video")
+        (self.ws / "stray.txt").write_text("x")
+        with mock.patch.dict("os.environ", {"STAGE2_OUT": str(self.out)}):
+            stage2.stash(mock.Mock(id="A2-99"))
+        self.assertEqual(sorted(f.name for f in self.out.rglob("*") if f.is_file()), ["cues.json", "words.json"])
+
+    def test_rescue_pushes_a_branch_of_its_own(self):
+        (self.ep / "words.json").write_text("new")
+        (self.ep / "a.mp4").write_text("video")
+        stage2.rescue(mock.Mock(id="A2-99", side="lesson", no_remote=False))
+        self.assertIn("working-space/episodes/scenario/A2-99/words.json", self.pushed())
+        self.assertNotIn("working-space/episodes/scenario/A2-99/a.mp4", self.pushed())
+
+    def test_nothing_made_pushes_nothing(self):
+        stage2.rescue(mock.Mock(id="A2-99", side="both", no_remote=False))
+        self.assertEqual(self.git("--git-dir", str(self.origin), "branch"), "")
 
 
 class Choose(unittest.TestCase):

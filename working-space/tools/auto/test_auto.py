@@ -223,6 +223,72 @@ class LessonOnly(unittest.TestCase):
         full = stage1.Stage1(self.root, {"id": "A2-03", "title": "x"}, self.claude, False, False)
         self.assertRaises(SystemExit, full.open_branch)
 
+    def origin(self) -> Path:
+        there = Path(self.enterContext(tempfile.TemporaryDirectory())) / "origin.git"
+        subprocess.run(["git", "init", "-q", "--bare", str(there)], check=True)
+        self.git("remote", "add", "origin", str(there))
+        return there
+
+    def at_origin(self, there, path, branch="auto/A2-03-lesson"):
+        done = subprocess.run(["git", "--git-dir", str(there), "show", f"{branch}:{path}"], capture_output=True, text=True)
+        return done.stdout if done.returncode == 0 else None
+
+    def rescue(self, runner_temp):
+        env = {"RUNNER_TEMP": str(runner_temp), "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@t"}
+        with mock.patch.dict(os.environ, env), contextlib.redirect_stdout(io.StringIO()):
+            return stage1.rescue(self.root, True)
+
+    def test_a_broken_run_is_pushed(self):
+        there, temp = self.origin(), Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.git("checkout", "-q", "-b", "auto/A2-03-script")
+        ep = "working-space/episodes/scenario/A2-03"
+        aside = temp / "narron-A2-03/aside/reviews"      # killed while the fresh listener could not see them
+        aside.mkdir(parents=True)
+        (aside / "old.md").write_text("earlier review")
+        (self.root / ep / "reviews").mkdir(exist_ok=True)
+        (self.root / ep / "reviews/half.md").write_text("half")
+        self.lesson.write_text("half a lesson\n", encoding="utf-8")
+        (self.root / ep / "spec.md").unlink()
+        stray = self.ws / "stray.txt"
+        stray.write_text("x")
+        (self.root / ".git/index.lock").touch()
+        self.assertEqual(self.rescue(temp), 0)
+        at = lambda path: self.at_origin(there, path, "auto/A2-03-script")
+        self.assertEqual(at(f"{ep}/script/A2-03-lesson.txt"), "half a lesson\n")
+        self.assertEqual(at(f"{ep}/reviews/old.md"), "earlier review")
+        self.assertIsNone(at(f"{ep}/reviews/half.md"))
+        self.assertIsNotNone(at(f"{ep}/spec.md"))
+        self.assertIsNone(at("working-space/stray.txt"))
+        self.assertTrue(stray.exists())
+
+    def test_a_broken_lesson_run_leaves_the_podcast(self):
+        there, temp = self.origin(), Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.git("checkout", "-q", "-b", "auto/A2-03-lesson")
+        self.lesson.write_text("half a lesson\n", encoding="utf-8")
+        self.podcast.write_text("changed\n", encoding="utf-8")
+        self.rescue(temp)
+        ep = "working-space/episodes/scenario/A2-03/script"
+        self.assertEqual(self.at_origin(there, f"{ep}/A2-03-lesson.txt"), "half a lesson\n")
+        self.assertEqual(self.at_origin(there, f"{ep}/A2-03.txt"), self.before)
+
+    def test_a_branch_that_moved_is_not_overwritten(self):
+        there, temp = self.origin(), Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.git("checkout", "-q", "-b", "auto/A2-03-lesson")
+        self.git("commit", "-q", "--allow-empty", "-m", "owner")
+        self.git("push", "-q", "origin", "auto/A2-03-lesson")
+        self.git("reset", "-q", "--hard", "HEAD~1")
+        self.lesson.write_text("half\n", encoding="utf-8")
+        with mock.patch.dict(os.environ, {"GITHUB_RUN_ID": "7", "GITHUB_ACTIONS": ""}):
+            self.rescue(temp)
+        path = "working-space/episodes/scenario/A2-03/script/A2-03-lesson.txt"
+        self.assertEqual(self.at_origin(there, path, "auto/A2-03-lesson-partial-7"), "half\n")
+        self.assertNotEqual(self.at_origin(there, path), "half\n")
+
+    def test_nothing_to_rescue_on_main(self):
+        there = self.origin()
+        self.assertEqual(self.rescue(self.root / "temp"), 0)
+        self.assertEqual(subprocess.run(["git", "--git-dir", str(there), "branch"], capture_output=True, text=True).stdout, "")
+
     def test_no_listener_step_and_no_missing_id(self):
         for args in (["--episode", "A2-03", "--only", "lesson", "--stop-after", "listen"], ["--only", "lesson"]):
             with mock.patch("sys.argv", ["stage1.py", "--no-remote", *args]):

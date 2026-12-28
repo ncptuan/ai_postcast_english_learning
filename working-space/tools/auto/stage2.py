@@ -4,7 +4,9 @@
     stage2.py voice A2-03 podcast|lesson [--redo 14,33]           record, listen back, time the words
     stage2.py render A2-03 podcast|lesson long|short              one video
     stage2.py finish A2-03 [--side lesson] [--no-remote]          check everything, commit, open the pull request
-    stage2.py get A2-03 [A1-02 ...]                               on the Mac: fetch the videos
+    stage2.py stash A2-03                                         a broken job: its text files into $STAGE2_OUT
+    stage2.py rescue A2-03 [--side lesson]                        push them to a -partial branch, no pull request
+    stage2.py get A2-03                                on the Mac: fetch the videos
 
 `prep --episode "A1-02 A1-03" --side lesson` takes many IDs: each lesson is made on its own machines and gets its own
 pull request. A podcast is made one ID at a time, because a new guest's voice is picked from the voices on main.
@@ -530,10 +532,45 @@ def git(*args: str) -> str:
     return done.stdout.strip()
 
 
+def branch_of(ident: str, side: str) -> str:
+    return f"auto/{ident}-{'video' if side == 'both' else side + '-video'}"
+
+
+def paths_of(ident: str) -> list[str]:
+    """What stage 2 may write in git."""
+    return [f"working-space/{p}" for p in (f"episodes/scenario/{ident}", f"publish/media/{ident}", VOICES)]
+
+
+def stash(a) -> int:
+    """In a job that broke: put every new or changed file that belongs in git where the workflow collects them."""
+    out = git("ls-files", "-z", "--modified", "--others", "--exclude-standard", "--", *paths_of(a.id))
+    files = [ROOT / name for name in dict.fromkeys(filter(None, out.split("\0")))]
+    keep(*[f for f in files if f.is_file() and f.suffix not in (".mp3", ".mp4", ".wav")])
+    return 0
+
+
+def rescue(a) -> int:
+    """After a run broke: commit the text files that were collected to a branch of their own. The branch of the
+    pull request is left alone, and nothing is stamped, because none of this is approved."""
+    branch = f"{branch_of(a.id, a.side)}-partial"
+    git("checkout", "-q", "-B", branch)
+    there = [p for p in paths_of(a.id) if (ROOT / p).exists()]
+    if there:
+        git("add", "-A", "--ignore-removal", "--", *there, ":(exclude)*.mp3", ":(exclude)*.mp4", ":(exclude)*.wav")
+    if not git("diff", "--cached", "--name-only"):
+        say(f"{a.id}: không có file chữ nào dở dang để giữ.")
+        return 0
+    git("-c", f"user.name={BOT[0]}", "-c", f"user.email={BOT[1]}", "commit", "-q", "-m", f"{a.id}: phần dở của stage 2")
+    if not a.no_remote:
+        git("push", "-q", "--force", "origin", f"HEAD:refs/heads/{branch}")
+        say(f"{a.id}: đã giữ file dở trên nhánh {branch}. Giọng và video đã xong nằm trên R2 trong _work/{a.id}/.")
+    return 0
+
+
 def finish(a) -> int:
     import select_episode
     sides = sides_of(a.side)
-    ident, title, branch = a.id, select_episode.select(WS, a.id)["title"], f"auto/{a.id}-{'video' if a.side == 'both' else a.side + '-video'}"
+    ident, title, branch = a.id, select_episode.select(WS, a.id)["title"], branch_of(a.id, a.side)
     if found := problems(ident, sides):
         say(f"**{ident} chưa mở PR:** " + "; ".join(found))
         return 1
@@ -547,7 +584,7 @@ def finish(a) -> int:
         say(f"\n(không mở PR)\n{heading}\n\n{text}")
         return 0
     git("checkout", "-q", "-B", branch)
-    git("add", "-A", "--", *[f"working-space/{p}" for p in (f"episodes/scenario/{ident}", f"publish/media/{ident}", VOICES)])
+    git("add", "-A", "--", *paths_of(ident))
     git("-c", f"user.name={BOT[0]}", "-c", f"user.email={BOT[1]}", "commit", "-q", "-m", f"{ident}: audio và video")
     git("push", "-q", "--force", "origin", f"HEAD:refs/heads/{branch}")
     for side in sides:
@@ -561,6 +598,7 @@ def finish(a) -> int:
     if done.returncode:
         raise SystemExit(f"không mở được PR: {done.stderr[-300:]}")
     say(f"\nPR: {there or done.stdout.strip()}")
+    subprocess.run(["git", "push", "-q", "origin", "--delete", f"{branch}-partial"], cwd=ROOT, capture_output=True, env=git_env())   # usually not there
     if subprocess.run(["sh", R2, "clean", f"{ident}/{os.environ['GITHUB_RUN_ID']}"], cwd=ROOT).returncode:
         say("- chưa dọn được file trung gian trên R2 (thư mục _work), video không bị ảnh hưởng")
     return 0
@@ -626,11 +664,17 @@ def main() -> int:
     p.add_argument("id")
     p.add_argument("--side", choices=CHOICES, default="both")
     p.add_argument("--no-remote", action="store_true")
+    p = sub.add_parser("stash")
+    p.add_argument("id")
+    p = sub.add_parser("rescue")
+    p.add_argument("id")
+    p.add_argument("--side", choices=CHOICES, default="both")
+    p.add_argument("--no-remote", action="store_true")
     p = sub.add_parser("get")
     p.add_argument("id", nargs="+")
     p.add_argument("--force", action="store_true")
     a = ap.parse_args()
-    return {"prep": prep, "voice": voice, "render": render, "finish": finish, "get": get}[a.command](a)
+    return {"prep": prep, "voice": voice, "render": render, "finish": finish, "stash": stash, "rescue": rescue, "get": get}[a.command](a)
 
 
 if __name__ == "__main__":

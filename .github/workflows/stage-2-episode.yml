@@ -62,6 +62,7 @@ jobs:
       - name: Cài công cụ
         run: sh working-space/tools/ci/setup-env.sh system align voice rclone ${{ matrix.side == 'lesson' && 'chalk' || '' }}
       - name: Tạo giọng, nghe lại, căn từ
+        timeout-minutes: 160
         env:
           REDO: ${{ matrix.side == 'podcast' && inputs.redo_podcast || matrix.side == 'lesson' && inputs.redo_lesson || '' }}
           # Số khác cho cách đọc khác. Lần đầu luôn là 1 để chạy lại vẫn ra đúng giọng đó.
@@ -72,13 +73,19 @@ jobs:
         with:
           path: working-space/episodes/scenario/${{ inputs.id }}/audio
           key: lines-${{ inputs.id }}-${{ matrix.side }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Gom file dở
+        if: ${{ failure() || cancelled() }}
+        run: python3 -B working-space/tools/auto/stage2.py stash "$ID"
       - name: Cất giọng lên R2
+        if: ${{ always() }}
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "_work/$ID/$GITHUB_RUN_ID/voice-$SIDE"
+        run: |
+          [ -d "$STAGE2_OUT" ] || exit 0
+          sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "_work/$ID/$GITHUB_RUN_ID/voice-$SIDE"
   render:
     needs: voice
     strategy:
@@ -106,14 +113,21 @@ jobs:
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: sh working-space/tools/ci/r2.sh pull "_work/$ID/$GITHUB_RUN_ID/voice-$SIDE" working-space
       - name: Render
+        timeout-minutes: 160
         run: python3 -B working-space/tools/auto/stage2.py render "$ID" "$SIDE" "$FORM"
+      - name: Gom file dở
+        if: ${{ failure() || cancelled() }}
+        run: python3 -B working-space/tools/auto/stage2.py stash "$ID"
       - name: Cất video lên R2
+        if: ${{ always() }}
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "_work/$ID/$GITHUB_RUN_ID/$SIDE-$FORM"
+        run: |
+          [ -d "$STAGE2_OUT" ] || exit 0
+          sh working-space/tools/ci/r2.sh push "$STAGE2_OUT" "_work/$ID/$GITHUB_RUN_ID/$SIDE-$FORM"
   finish:
     needs: render
     runs-on: ubuntu-latest
@@ -148,3 +162,34 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: python3 -B working-space/tools/auto/stage2.py finish "$ID" --side "$WHICH"
+  # Có job lỗi hoặc bị cancel: đưa file chữ đã làm được lên nhánh auto/{ID}-…-partial. Không mở PR.
+  rescue:
+    needs: [voice, render, finish]
+    if: ${{ failure() || cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      WHICH: ${{ inputs.side }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - name: Cài công cụ
+        run: sh working-space/tools/ci/setup-env.sh system rclone
+      - name: Lấy phần đã làm từ R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          for side in $([ "$WHICH" = both ] && echo podcast lesson || echo "$WHICH"); do
+            for part in "voice-$side" "$side-long" "$side-short"; do
+              sh working-space/tools/ci/r2.sh pull "_work/$ID/$GITHUB_RUN_ID/$part" working-space
+            done
+          done
+      - name: Giữ phần đang dở
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B working-space/tools/auto/stage2.py rescue "$ID" --side "$WHICH"
