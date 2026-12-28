@@ -1,10 +1,10 @@
 # Stage 1: từ một hàng planning tới PR có đủ nội dung (đặc tả, kịch bản, bảng phấn, thumbnail, caption).
 # Đây là stage duy nhất dùng Claude. Mặc định là chạy thử, không gọi Claude.
-# Lịch: 02:00 thứ 3 giờ Việt Nam, chỉ chạy khi biến repo AUTO_CRON = 1.
+# Lịch: 00:17 thứ 3 giờ Việt Nam, chỉ chạy khi biến repo AUTO_CRON = 1.
 name: stage-1-content
 on:
   schedule:
-    - cron: "0 19 * * 1"
+    - cron: "17 17 * * 1"
   workflow_dispatch:
     inputs:
       dry_run:

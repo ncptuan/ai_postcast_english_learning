@@ -369,7 +369,7 @@ Người vẽ bảng có thêm hai lệnh: `render.mjs … check` báo mọi l�
 
 ### Bước 4. Bật lịch
 - [ ] Chạy tay thêm một ID nữa, không cần sửa code giữa chừng.
-- [x] Bật lịch 02:00 thứ 3 giờ Việt Nam (`cron: "0 19 * * 1"`, giờ UTC) bằng biến `AUTO_CRON=1`. Đã bật 2026-12-26, lượt đầu là 02:00 thứ 3 ngày 29/12. Còn PR chưa merge thì lượt đó bỏ qua, không mở ID mới.
+- [x] Bật lịch 00:17 thứ 3 giờ Việt Nam (`cron: "17 17 * * 1"`, giờ UTC) bằng biến `AUTO_CRON=1`. Đã bật 2026-12-26, lượt đầu là thứ 3 ngày 29/12. Còn PR chưa merge thì lượt đó bỏ qua, không mở ID mới.
 - [ ] Sau vài tuần, xem lại chi phí và mức dùng gói.
 
 ## 8. File sẽ có
@@ -394,7 +394,7 @@ Khoá cần tạo trong GitHub Secrets: `CLAUDE_CODE_OAUTH_TOKEN` và 4 khoá R2
 | 2 | Tạo giọng | Cách A: GitHub tự tạo (chốt 2026-12-25, sau khi nghe thử A1-05). Cách B là dự phòng |
 | 3 | Mỗi lượt | Cả podcast và lesson |
 | 4 | Thứ tự khoá học | Hết A2 rồi mới tới NS. NS-07 trở đi chạy tay khi cần |
-| 5 | Lịch chạy | 02:00 thứ 3 giờ Việt Nam. Repo mẫu chạy 02:00 thứ 2, cách nhau 24 giờ |
+| 5 | Lịch chạy | 00:17 thứ 3 giờ Việt Nam. Repo mẫu chạy 02:00 thứ 2, cách nhau 24 giờ |
 | 6 | Repo | Public để chạy Actions miễn phí (đổi ngày 2026-12-25), chỉ sau khi xong Bước 0b |
 | 7 | Cổng 8 điểm | `recheck` đạt 8, thêm một lượt nghe mới rồi sửa và chấm lại lần cuối |
 
