@@ -1,0 +1,17 @@
+// Hẹn giờ stage 1. Cách cài: working-space/docs/hen-gio-cloudflare.md
+// Khoá không nằm ở đây: npx wrangler secret put GITHUB_TOKEN / ALERT_URL
+{
+  "name": "narron-timer",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  // Giờ UTC: 00:17, 00:32, 00:47 thứ 3 ở Việt Nam. Cloudflare đếm 1 = Chủ nhật, nên viết MON.
+  "triggers": { "crons": ["17,32,47 17 * * MON"] },
+  "vars": {
+    "REPO": "ncptuan/ai_postcast_english_learning",
+    "WORKFLOW": "stage-1-content.yml",
+    "DRY_RUN": "0"
+  }
+}

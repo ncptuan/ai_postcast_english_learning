@@ -299,7 +299,7 @@ Podcast hiện chỉ cần hai hình tĩnh cho mỗi người (nghỉ và nói),
 
 ### Bước 1. Khung chạy, chưa gọi Claude
 - [x] Stage 1 ở `working-space/tools/auto/`: `stage1.py` (điều khiển), `run_step.py` (gọi Claude), `steps.json` (việc của từng bước), `checks.py` (máy kiểm), `gate.py` (tính điểm), `select_episode.py`, `fake_claude.py` (chạy thử), `test_auto.py`.
-- [x] Workflow `.github/workflows/stage-1-content.yml`. Lịch có sẵn nhưng tắt cho tới khi đặt `AUTO_CRON=1`.
+- [x] Workflow `.github/workflows/stage-1-content.yml`. Lịch nằm ở Cloudflare, xem Bước 4.
 - [x] Thêm mục "Running unattended" vào `AGENTS.md`, tạo `CLAUDE.md`.
 - [x] Chạy giả trên Mac: đạt trọn, không đạt 8, hết hạn mức rồi chạy tiếp, bước hỏng rồi tự sửa, lỗi 2 lần thì khoá, đi tiếp dù dưới 8, `owner-review.md`, push và mở PR (GitHub giả).
 - [x] Chạy giả trên GitHub (`dry_run=true`), rồi đóng PR và xoá nhánh `dryrun/A2-03-script`.
@@ -369,7 +369,8 @@ Người vẽ bảng có thêm hai lệnh: `render.mjs … check` báo mọi l�
 
 ### Bước 4. Bật lịch
 - [ ] Chạy tay thêm một ID nữa, không cần sửa code giữa chừng.
-- [x] Bật lịch 00:17 thứ 3 giờ Việt Nam (`cron: "17 17 * * 1"`, giờ UTC) bằng biến `AUTO_CRON=1`. Đã bật 2026-12-26, lượt đầu là thứ 3 ngày 29/12. Còn PR chưa merge thì lượt đó bỏ qua, không mở ID mới.
+- [x] Bật lịch 00:17 thứ 3 giờ Việt Nam (`cron: "17 17 * * 1"`, giờ UTC) bằng biến `AUTO_CRON=1`. Đã bật 2026-12-26, lượt đầu là thứ 3 ngày 29/12. **GitHub không chạy lượt đó.** Còn PR chưa merge thì lượt đó bỏ qua, không mở ID mới.
+- [ ] Chuyển hẹn giờ sang Cloudflare, vẫn 00:17 thứ 3: code ở `working-space/tools/timer`, cách cài ở [hen-gio-cloudflare.md](hen-gio-cloudflare.md). Bỏ lịch GitHub và `AUTO_CRON`.
 - [ ] Sau vài tuần, xem lại chi phí và mức dùng gói.
 
 ## 8. File sẽ có

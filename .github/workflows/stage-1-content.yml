@@ -1,10 +1,8 @@
 # Stage 1: từ một hàng planning tới PR có đủ nội dung (đặc tả, kịch bản, bảng phấn, thumbnail, caption).
 # Đây là stage duy nhất dùng Claude. Mặc định là chạy thử, không gọi Claude.
-# Lịch: 00:17 thứ 3 giờ Việt Nam, chỉ chạy khi biến repo AUTO_CRON = 1.
+# Lịch: 00:17 thứ 3 giờ Việt Nam, do Cloudflare bấm chạy (working-space/docs/hen-gio-cloudflare.md).
 name: stage-1-content
 on:
-  schedule:
-    - cron: "17 17 * * 1"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -40,7 +38,7 @@ defaults:
     shell: bash
 jobs:
   content:
-    if: ${{ github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.AUTO_CRON == '1') }}
+    if: ${{ github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     permissions:

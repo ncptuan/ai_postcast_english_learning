@@ -14,6 +14,8 @@ working-space/episodes/scenario/*/audio/
 working-space/episodes/scenario/*/video/*-lesson/out/
 working-space/**/.env
 working-space/**/voices.json
+working-space/**/.dev.vars
+working-space/**/.wrangler/
 _migration/manifest.json
 
 # other people's documents and subtitles, kept on this machine only
