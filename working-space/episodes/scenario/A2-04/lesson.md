@@ -29,7 +29,7 @@ Bậc A2. Một giọng: Narron. Bài chung về quá khứ tiếp diễn, dạy
 | 8 | Was your mother talking to you? Yes, she was. The short answer says was or were again. | Viết `Was your mother talking to you?`, `Yes, she was.`. Gạch dưới `was` |
 | 9 | Now a question that wants more than yes or no. What were you doing? Where were you going? | Lau hết. Viết `What were you doing?`, `Where were you going?` |
 | 10 | First the question word, then was or were, then the person, then the verb with I N G. | Viết bốn cột: `what`, `were`, `you`, `doing`, mỗi cột sáng theo lời |
-| 11 | But for a finished thing, ask with did, and use the first form of the verb. When did it happen? How did they travel? | Lau hết. Viết `finished: did`, `When did it happen?`, `How did they travel?` |
+| 11 | But to ask what happened, not what was going on, use did, and the first form of the verb. When did it happen? How did they travel? | Lau hết. Viết `what happened: did`, `When did it happen?`, `How did they travel?` |
 
 ### 4. Bản đồ: cách tạo
 
@@ -47,7 +47,7 @@ Bậc A2. Một giọng: Narron. Bài chung về quá khứ tiếp diễn, dạy
 | 16 | Part three. When do we use it? First, for a thing in the middle at one time. It was eight o'clock. I was writing a letter. | Lau hết. Viết `3. When do we use it?`. Vẽ đồng hồ tám giờ. Viết `It was eight o'clock.`, `I was writing a letter.` |
 | 17 | I started the letter before eight. At eight, it wasn't finished. | Đường thời gian: thanh dài qua mốc `eight`. Viết `before eight`, `not finished` |
 | 18 | Second, one long thing is going on, and a short thing comes in. Caroline was skiing when she broke her leg. | Lau hết. Viết `Caroline was skiing when she broke her leg.`. Vẽ người chống nạng |
-| 19 | The long thing takes was and I N G. The short thing takes the past simple, broke. | Thanh dài ghi `was skiing`, một vạch ngắn cắt ngang ghi **broke** |
+| 19 | The long thing takes was or were, and I N G. The short thing takes the past simple, broke. | Thanh dài ghi `was skiing`, một vạch ngắn cắt ngang ghi **broke** |
 | 20 | Third, two long things happen at the same time. I was studying while she was sleeping. | Lau hết. Hai thanh song song. Viết `I was studying while she was sleeping.` |
 | 21 | Fourth, a thing that filled a long time. We were cleaning the house all morning. | Lau hết. Viết `We were cleaning the house all morning.`, một thanh dài ghi `all morning` |
 | 22 | It also paints the picture when you tell a story. It was raining. Then you tell what happened. | Lau hết. Vẽ mưa. Viết `It was raining.` |
@@ -57,9 +57,9 @@ Bậc A2. Một giọng: Narron. Bài chung về quá khứ tiếp diễn, dạy
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
 | 23 | Part four. Which words go with it? Words for time. At eight o'clock. Last night. Yesterday evening. This time last year. All morning. | Lau hết. Viết `4. Which words go with it?`. Một cột: `at eight o'clock`, `last night`, `yesterday evening`, `this time last year`, `all morning` |
-| 24 | They often stand at the start or the end. What were you doing this time last year? | Viết `What were you doing this time last year?` |
-| 25 | Most of the time, the word when stands before the short thing. I broke my leg when I was skiing. Here, the word when stands before the long thing, and that's fine too. | Lau hết. Viết **when**, `Caroline was skiing when she broke her leg.`, `I broke my leg when I was skiing.` |
-| 26 | Put the word while before the thing that was going on. As can do that too. As I was going to work, I saw an old friend. | Viết **while**, **as**, `As I was going to work, I saw an old friend.` |
+| 24 | They often stand at the start or the end. Last night I was studying. What were you doing this time last year? | Viết `Last night I was studying.`, `What were you doing this time last year?` |
+| 25 | The word when often stands before the short thing. Caroline was skiing when she broke her leg. It can stand before the long thing too. I broke my leg when I was skiing. | Lau hết. Viết **when**, `Caroline was skiing when she broke her leg.`, `I broke my leg when I was skiing.` |
+| 26 | Put the word while before the thing that was going on. The word as can do that too. As I was going to work, I saw an old friend. | Viết **while**, **as**, `As I was going to work, I saw an old friend.` |
 
 ### 7. Bản đồ: không dùng khi
 
@@ -72,10 +72,10 @@ Bậc A2. Một giọng: Narron. Bài chung về quá khứ tiếp diễn, dạy
 
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
-| 29 | Part six. Three mistakes. One. The two forms don't mean the same. Jane was cooking dinner. She started before the guests arrived. | Lau hết. Viết `6. Three mistakes`, `Jane was cooking dinner.`, `before they arrived` |
+| 29 | Part six. Three mistakes. One. The two forms don't mean the same. Jane was cooking dinner. She started before the guests arrived. | Lau hết. Viết `6. Three mistakes`, `Jane was cooking dinner.`, `before the guests arrived` |
 | 30 | Jane cooked dinner. She started after they arrived. | Viết `Jane cooked dinner.`, `after they arrived` |
 | 31 | Two. Don't say, I studying. You need was. I was studying. | Lau hết. Cột ✗: `I studying`, gạch. Cột ✓: **I was studying.** |
-| 32 | Three. A feeling word comes right after was or were, with no I N G. I was worried. We were excited. I was very worried. | Lau hết. Viết `I was worried.`, `We were excited.`, `I was very worried.`, **no ing** |
+| 32 | Three. Worried and excited come after was or were. Don't add I N G to them. I was worried. We were excited. I was very worried. | Lau hết. Viết `I was worried.`, `We were excited.`, `I was very worried.`, **no ing** |
 
 ### 9. Thử làm
 
@@ -83,11 +83,11 @@ Bậc A2. Một giọng: Narron. Bài chung về quá khứ tiếp diễn, dạy
 | --- | --- | --- |
 | 33 | Now it's your turn. Say your answer out loud. | Lau hết. Viết **your turn**. Vẽ người đang nói |
 | 34 | Number one. They, blank, waiting for the bus. Was, or were? | Viết `1. They ___ waiting for the bus.` **Lặng 3 giây** |
-| 35 | Were. With they, say were. They were waiting for the bus. | Viết **were** vào chỗ trống |
+| 35 | The answer is were. With they, say were. They were waiting for the bus. | Viết **were** vào chỗ trống |
 | 36 | Number two. Make the I N G word. Ride, blank. | Viết `2. ride ____` **Lặng 3 giây** |
 | 37 | Riding. The E goes away. She was riding her bike. | Viết **riding** vào chỗ trống, rồi `She was riding her bike.` |
 | 38 | Number three. I was having a shower, blank, the phone rang. When, or while? | Lau hết. Viết `3. I was having a shower ___ the phone rang.` **Lặng 3 giây** |
-| 39 | When. The phone is the short thing. I was having a shower when the phone rang. | Viết **when** vào chỗ trống |
+| 39 | The answer is when. The phone is the short thing. I was having a shower when the phone rang. | Viết **when** vào chỗ trống |
 | 40 | Number four. I was needing a drink. One thing is wrong. What is it? | Viết `4. I was needing a drink.` **Lặng 3 giây** |
 | 41 | Need usually has no I N G. I really needed a drink. | Gạch `was needing`, viết `I really needed a drink.` |
 | 42 | Number five. You want to know about your friend at nine o'clock. What do you ask? | Lau hết. Viết `5. your friend, nine o'clock` **Lặng 3 giây** |
@@ -98,7 +98,7 @@ Bậc A2. Một giọng: Narron. Bài chung về quá khứ tiếp diễn, dạy
 | # | Lời Narron | Bảng |
 | --- | --- | --- |
 | 44 | So remember. Was or were, and the verb with I N G. A thing in the middle, not finished yet. I was sleeping when you called me. | Lau hết. Viết **was or were + ing**, `not finished yet`, `I was sleeping when you called me.` |
-| 45 | Now hear it in real life. In our podcast, Omar has a big evening with his girlfriend, Dina, and something is missing. | Lau hết. Vẽ hai người. Viết `Omar`, `Dina`, `something is missing` |
+| 45 | Now hear it in real life. In our podcast, a man called Omar has a big evening with his girlfriend, Dina, and something is missing. | Lau hết. Vẽ hai người. Viết `Omar`, `Dina`, `something is missing` |
 | 46 | Listen for the day they met. It was raining. What was Dina holding? | Lau hết. Vẽ mưa. Viết `It was raining.`, `What was Dina holding?` |
 | 47 | The podcast is next. See you there. | Thẻ podcast A2-04 |
 

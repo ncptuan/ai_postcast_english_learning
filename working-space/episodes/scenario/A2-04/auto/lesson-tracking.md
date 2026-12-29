@@ -2,7 +2,7 @@
 
 File đã đọc: `spec.md`, `pair.md`, `spec-lesson-video/SPEC.md`, `references/lesson.md`, lesson A2-03 làm mẫu. Đặt ở `auto/` thay vì `docs/tracking/` vì chạy không người.
 
-Bước đã làm: file cặp, podcast, lesson theo mười phần, sinh txt từ cột lời, chạy `pair_status.py A2-04` (liên kết đạt). 47 lượt, khoảng 830 từ.
+Bước đã làm: file cặp, podcast, lesson theo mười phần, sinh txt từ cột lời, chạy `pair_status.py A2-04` (liên kết đạt). 47 lượt, khoảng 850 từ.
 
 ## Bản đồ
 
@@ -32,7 +32,7 @@ Bước đã làm: file cặp, podcast, lesson theo mười phần, sinh txt t�
 | File bài | Lời thiếu | Sửa |
 | --- | --- | --- |
 | N1 nói «thường» | Bản nháp nói như luật chung | Thêm `usually` |
-| when không chỉ đứng trước việc ngắn [2] | Bản nháp nói như luật chung | Thêm `Most of the time` và ví dụ `when I was skiing` |
+| when không chỉ đứng trước việc ngắn [2] | Bản nháp nói như luật chung | Thêm `often` và ví dụ `when I was skiing` |
 
 ## Cố ý bỏ
 

@@ -14,7 +14,7 @@ Lời thu: `working-space/episodes/scenario/A2-04/script/A2-04.txt` — chỉ c�
 | Hướng | Khách tâm sự và tự làm việc. Narron đề nghị gọi hộ, Omar từ chối |
 | Chỗ ngồi | Bàn nhỏ trong bếp nhà Omar, trưa thứ Bảy, mười hai giờ. Máy giặt đang chạy |
 
-Lời thoại khoảng 2.045 từ, khoảng 12,8 phút ở 160 từ/phút. `[clear]` 4 lần: câu mở và ba lần dừng.
+Lời thoại khoảng 2.054 từ, khoảng 12,8 phút ở 160 từ/phút. `[clear]` 4 lần: câu mở và ba lần dừng.
 
 ## Chuyện
 
@@ -42,20 +42,20 @@ Narron nhìn thấy nhẫn. Hadi cười to qua điện thoại, xin đứng bê
 
 ## Lần dừng 1 — việc đang diễn ra thì việc khác xen vào
 
-Mốc: `I was cooking lentil soup`, `I was saying my words to that chair`, `I was talking to the chair when the bell rang`.
+Mốc: `I was cooking lentil soup`, `I was saying my words to that chair when the soup went all over me`, `I was talking to the chair when the bell rang`.
 
 > Hey, Listener.
-> I was talking to the chair when the bell rang. Omar was already talking, and then the bell came in, in the middle. The long thing is was talking. The short thing is rang. When goes right before the short thing.
-> `[clear]` Be careful: I talked to the chair when the bell rang means the bell came first, and then you talked.
+> I was talking to the chair when the bell rang. Omar was already talking, and then the bell came in, in the middle. The talking was long, so he says was talking. The bell was short, so he says rang. Here the word when goes right before rang.
+> `[clear]` Be careful. I talked to the chair when the bell rang means the bell rang first, and then Omar talked.
 
-Quay lại: `So the bell rang, and the box went back on the shelf?`
+Quay lại: `So the bell rang. Where was the box then?`
 
 ## Lần dừng 2 — while
 
 Mốc: `I was looking and looking while the machine was washing`, `While I was washing the pot, Hadi was looking at photos`, `While he was talking about the photos, I was thinking about Dina`.
 
 > Hey, Listener.
-> While I was washing the pot, Hadi was looking at photos. Two things were going on at the same time. Omar was at the sink, and his brother was at the shelf. Both of them take was and the I N G word. While goes before one of the long things.
+> While I was washing the pot, Hadi was looking at photos. Omar puts the word while before the washing, because the washing was going on. Hadi's looking was going on too. So both parts have was and an I N G word.
 > `[clear]` For a quick thing like the bell, say when, not while.
 
 Quay lại: `So near the shelf isn't the same as inside the box.`
@@ -66,7 +66,7 @@ Mốc: `What were you doing?`, `what were you doing when I was washing the pot?`
 
 > Hey, Listener.
 > What was I doing when you came in? Omar asked about one moment at the door, and what was going on then. First what, then was, then I, then doing. With you, say were. What were you doing?
-> `[clear]` Don't say What you were doing, because were goes before you.
+> `[clear]` In this question, don't say, What you were doing? Put the word were before the word you.
 
 Quay lại: `Two minutes. Is your brother still on the phone?`
 
