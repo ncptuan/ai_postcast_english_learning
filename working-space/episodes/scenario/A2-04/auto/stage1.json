@@ -93,6 +93,10 @@
    "changes": 2,
    "turns": 25,
    "secs": 65
+  },
+  "visuals": {
+   "turns": 97,
+   "secs": 447
   }
  },
  "failed": {},
@@ -102,5 +106,11 @@
   "score": 8.0,
   "by": "fresh"
  },
- "before_final": "0df7dabd1b920bb6"
+ "before_final": "0df7dabd1b920bb6",
+ "final": {
+  "podcast": "pass",
+  "lesson": "pass",
+  "link": "pass",
+  "changes": 2
+ }
 }

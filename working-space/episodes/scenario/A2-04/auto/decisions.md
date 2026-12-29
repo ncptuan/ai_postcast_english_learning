@@ -18,3 +18,13 @@
 - Thêm giọng Omar vào voicebox_voices.json không? Không sửa, vì ngoài vùng được ghi. Đề nghị `"Omar": {"kokoro": "am_michael"}` (các giọng nam đều đã dùng một lần, lấy giọng đầu danh sách) trước khi thu. `voices.json` không có trong repo; nếu thu bằng ElevenLabs thì thêm `"Omar": ""`.
 - File tracking lesson để đâu? `auto/lesson-tracking.md`, vì `docs/tracking/` ngoài vùng được ghi.
 - Có chờ duyệt kịch bản không? Không chờ; Narron duyệt trong pull request.
+
+## Dữ liệu hình (chưa có giọng)
+
+- Board có theo đúng cột Bảng của lesson.md không? Theo lời thu khi hai bên khác nhau: viết `it wasn't finished yet` thay cho `not finished yet` ở dòng 3, `was or were, and I N G` thay cho `was or were + ing`.
+- Dòng 10 (thứ tự câu hỏi wh) vẽ thế nào? Giữ `What were you doing?`, gạch dưới từng từ, bên dưới đánh số bốn phần. Vì lời dòng 10 không đọc what / were / you / doing.
+- Bảng từ dấu hiệu? Một cột có gạch ngang dưới từng dòng. Vì bảng hai cột cho chữ quá nhỏ trên điện thoại.
+- Dòng 31 có vẽ cột ✗ ✓ không? Không; câu sai gạch bỏ ở trên, câu đúng ở dưới, chữ to. Vì hai cột cho chữ và dấu rất nhỏ.
+- Thiếu hình không? Thêm `a204_moment`, `a204_going`, `a204_short`, `a204_two` vào page/figures.js và ô `a204_at` vào page/board.js (chỉ thêm). Hai file này ngoài thư mục ID: phải giữ chúng cùng board.json, không thì board không dựng được.
+- Omar trông thế nào? Tóc xoăn đen, râu, áo xanh lá, gi-lê kem. Không vẽ tạp dề vì trong chuyện nó đang ở trong máy giặt.
+- Đồng hồ ở đoạn nhớ lại? `Last night` và `5 years ago`; đoạn gặp Dina (dòng 57–64) không có lời nào chỉ thời gian nên đồng hồ giữ nguyên.
