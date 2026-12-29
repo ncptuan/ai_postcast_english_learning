@@ -37,6 +37,14 @@
   "apply-1": {
    "turns": 13,
    "secs": 30
+  },
+  "recheck-1": {
+   "file": "review-v2.md",
+   "gay": 0,
+   "cung": 0,
+   "score": 8.0,
+   "turns": 5,
+   "secs": 43
   }
  },
  "failed": {},
