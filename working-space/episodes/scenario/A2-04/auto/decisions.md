@@ -28,3 +28,8 @@
 - Thiếu hình không? Thêm `a204_moment`, `a204_going`, `a204_short`, `a204_two` vào page/figures.js và ô `a204_at` vào page/board.js (chỉ thêm). Hai file này ngoài thư mục ID: phải giữ chúng cùng board.json, không thì board không dựng được.
 - Omar trông thế nào? Tóc xoăn đen, râu, áo xanh lá, gi-lê kem. Không vẽ tạp dề vì trong chuyện nó đang ở trong máy giặt.
 - Đồng hồ ở đoạn nhớ lại? `Last night` và `5 years ago`; đoạn gặp Dina (dòng 57–64) không có lời nào chỉ thời gian nên đồng hồ giữ nguyên.
+
+## Bộ đăng
+
+- Dòng chuyện trên ảnh podcast? `Lost ring: ask before you blame`. Vì tóm cả chuyện (nhẫn mất, chuyện đồng hồ, hỏi trước khi trách).
+- Lời kết podcast có nói `donate` và «links are in the description», nhưng `social_link.md` không có link donate. Có thêm không? Không, không bịa link; mô tả cũng không nhắc donate. Narron thêm link vào `social_link.md`, hoặc bỏ chữ donate trong lời thu trước khi thu.

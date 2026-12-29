@@ -1,6 +1,12 @@
 {
+  "lesson.publish": {
+    "episodes/scenario/A2-04/script/A2-04-lesson.txt": "8151c679385f815c0aa49bd88eee0bd6f1a2041171cdc1c0c97cc7a049b9cc9f"
+  },
   "lesson.write": {
     "episodes/scenario/A2-04/spec.md": "392e5bff25f1767eeb6300eeafdab6be40ee99665b43d23308408955cb2bdfee"
+  },
+  "podcast.publish": {
+    "episodes/scenario/A2-04/script/A2-04.txt": "8b453eccffaf6991f05206cb6c954fe97ff1413c5aeb2a9c4c49d7b5c269889c"
   },
   "podcast.write": {
     "episodes/scenario/A2-04/spec.md": "392e5bff25f1767eeb6300eeafdab6be40ee99665b43d23308408955cb2bdfee"
