@@ -29,9 +29,9 @@ Từ cùng chủ đề đang chờ lát sau: **angry**, **tired** và **bored** 
 
 | Mã | Phần | Dạy gì | Phải nói | Podcast |
 | --- | --- | --- | --- | --- |
-| D1 | dạng | was hoặc were, rồi động từ thêm -ing. I, he, she, it đi với was; you, we, they đi với were [2] [4] [8] | `I was studying.` `We were watching television.` | |
+| D1 | dạng | was hoặc were, rồi động từ thêm -ing. I, he, she, it đi với was; you, we, they đi với were [2] [4] [7] | `I was studying.` `We were watching television.` | |
 | D2 | dạng | Phủ định: wasn't, weren't, rồi động từ thêm -ing [2] [4] | `He wasn't listening.` `We weren't playing.` | |
-| D3 | dạng | Câu hỏi có không: đưa was hoặc were lên đầu. Trả lời ngắn lặp lại was hoặc were [4] [7] | `Were you watching TV last night?` `No, I wasn't.` `Yes, she was.` | |
+| D3 | dạng | Câu hỏi có không: đưa was hoặc were lên đầu. Trả lời ngắn lặp lại was hoặc were; mỗi câu đáp đi với đúng câu hỏi của nó [5] [7] | `Were you watching TV last night?` `No, I wasn't.` `Was your mother talking to you?` `Yes, she was.` | |
 | D4 | dạng | Câu hỏi wh về việc đang diễn ra: từ hỏi, was hoặc were, chủ ngữ, động từ thêm -ing [2] [5] | `What were you doing?` `Where were you going?` | có |
 | D5 | dạng | Hỏi về việc đã xong thì dùng quá khứ đơn: từ hỏi, did, chủ ngữ, động từ nguyên [1] [2] | `When did it happen?` `How did they travel?` | |
 | C1 | cách tạo | Thường chỉ thêm -ing. Từ tận cùng bằng e thì bỏ e rồi thêm -ing [9] [10] | `work, working` `have, having` `drive, driving` | |
@@ -40,7 +40,7 @@ Từ cùng chủ đề đang chờ lát sau: **angry**, **tired** và **bored** 
 | U2 | dùng khi | Việc dài đang diễn ra thì một việc ngắn xen vào. Việc dài dùng thì này, việc ngắn dùng quá khứ đơn [2] [4] [5] [7] | `Caroline was skiing when she broke her leg.` | có |
 | U3 | dùng khi | Hai việc cùng đang diễn ra một lúc [5] [7] | `I was studying while she was sleeping.` | |
 | U4 | dùng khi | Việc kéo dài cả một khoảng, và cảnh nền khi kể chuyện [1] [2] [4] | `We were cleaning the house all morning.` `It was raining.` | |
-| S1 | dấu hiệu | Mốc cho biết lúc đang làm dở: giờ, last night, all morning. Thường đứng đầu hoặc cuối câu [2] [3] [7] | `at eight o'clock` `last night` `all morning` | |
+| S1 | dấu hiệu | Mốc cho biết lúc đang làm dở: giờ, last night, yesterday evening, this time last year, all morning. Thường đứng đầu hoặc cuối câu [2] [3] [7] | `at eight o'clock` `last night` `yesterday evening` `this time last year` `all morning` | |
 | S2 | dấu hiệu | when đứng trước việc ngắn xen vào; while đứng trước việc đang diễn ra. as cũng mở được vế đang diễn ra [2] [7] | `when` `while` `As I was going to work` | có |
 | N1 | không dùng khi | Từ chỉ trạng thái, như need, thường không thêm -ing. Dùng quá khứ đơn [3] [4] | `I really needed a shower.` | |
 | N2 | không dùng khi | Việc ngắn xảy ra sau việc kia thì dùng quá khứ đơn, không dùng thì này [2] [3] | `When the guests arrived, Jane cooked dinner.` | |
@@ -56,7 +56,7 @@ Từ cùng chủ đề đang chờ lát sau: **angry**, **tired** và **bored** 
 | 2 | We were watching television. | nhà | in ở [2], vế đầu của «We were watching television when the power went off.» |
 | 3 | He wasn't listening. | bạn bè | in ở [2], vế cuối |
 | 4 | We weren't playing. | giải trí | in trong bảng ở [4] |
-| 5 | Were you watching TV last night? / No, I wasn't. / Yes, she was. | nhà | in ở [7] tr. 7 |
+| 5 | Were you watching TV last night? / No, I wasn't. Was your mother talking to you? / Yes, she was. | nhà | in ở [7] tr. 7 |
 | 6 | What were you doing? | bạn bè | in ở [2], bỏ «at 8 p.m. last night» |
 | 7 | Where were you going? | đi lại | ghép, mẫu What were you doing? [2]; where ở [5] |
 | 8 | When did it happen? / How did they travel? | bạn bè, đi lại | in ở [1] tr. 48 |
@@ -71,6 +71,8 @@ Từ cùng chủ đề đang chờ lát sau: **angry**, **tired** và **bored** 
 | 17 | When the guests arrived, Jane was cooking dinner. / Jane cooked dinner. | ăn uống | in ở [2] |
 | 18 | They were waiting for the bus when the accident happened. | đi lại | in ở [4] |
 | 19 | I was worried. / We were excited. | cảm xúc, câu chung với podcast | ghép, mẫu We were happy there [1] và hai từ của [6] |
+| 20 | What were you doing this time last year? | bạn bè | in ở [2] |
+| 21 | Were we shouting yesterday evening? / No, we weren't. | bạn bè | ghép từ bài điền chỗ trống và đáp án ở [7] tr. 7 |
 
 ## Câu podcast dùng
 
@@ -99,7 +101,7 @@ Hai câu có very theo mẫu «I am very happy with my new job» [1], đổi am 
 
 ## Hình thái
 
-**was / were + động từ-ing** [2] [4] [8].
+**was / were + động từ-ing** [2] [4] [7].
 
 | Chủ ngữ | Khẳng định | Phủ định | Hỏi |
 | --- | --- | --- | --- |
@@ -117,11 +119,11 @@ Bảng của EF in I was playing, He wasn't playing, Were they playing? [4].
 | --- | --- | --- |
 | thường | thêm ing [10] | work, working |
 | tận cùng e | bỏ e, thêm ing | have, having; ride, riding |
-| nguyên âm rồi phụ âm | thường gấp đôi phụ âm cuối | swim, swimming; run, running |
+| nguyên âm rồi phụ âm | thường gấp đôi phụ âm cuối (trang in đúng như vậy, xem câu dưới bảng) | swim, swimming; run, running |
 | nhiều âm tiết, âm cuối không nhấn | không gấp đôi | visit, visiting; open, opening |
 | nhấn ở âm cuối | gấp đôi | begin, beginning |
 
-Lesson chỉ nói cách viết của đúng từ được nêu, không biến «usually» thành luật chung.
+Lesson chỉ nói cách viết của đúng từ được nêu, không biến «usually» thành luật chung. Đặc biệt, không đọc dòng «nguyên âm rồi phụ âm» thành luật: nó không đúng với raining, sleeping, waiting trong các câu của chính file này. Quy tắc bỏ e và gấp đôi mới lấy được từ một nhà phát hành [9].
 
 ## Chức năng và cụm trong tập
 
@@ -146,7 +148,7 @@ Lesson chỉ nói cách viết của đúng từ được nêu, không biến «
 | Quá khứ hoàn thành trong chuyện kể | [1] lưới tr. 39 | B1 |
 | It happened while I was watching television: câu mẫu in ở dải B1 | [1] tr. 54 | B1. while vẫn dạy ở A2 vì [5] ghi «parallel past actions» |
 
-Cách dùng in ở trang không ghi bậc, nên không vào bản đồ và được ghi là chỗ hở: việc lặp đi lặp lại, sự thay đổi dần, always …ing [3]; đổi ý và lời nhờ lịch sự I was wondering [4].
+Cách dùng in ở trang không ghi bậc, nên không vào bản đồ và được ghi là chỗ hở: việc lặp đi lặp lại, sự thay đổi dần, always …ing [3]; đổi ý và lời nhờ lịch sự I was wondering [4], giả định về hiện tại hoặc tương lai [3].
 
 ## Mẫu trông giống nhau mà không thay được
 
@@ -162,7 +164,8 @@ Cách dùng in ở trang không ghi bậc, nên không vào bản đồ và đư
 ## Còn mở
 
 - Không trang nào đã đọc in một danh sách lỗi hay gặp của thì này. L2 và L3 suy từ công thức và ghi rõ như vậy.
-- Trả lời ngắn chỉ có ở một sách Cambridge [7].
+- Trả lời ngắn với was, were chỉ in ở một sách Cambridge [7]. Sổ tay A2 Key [5] xếp câu đáp ngắn vào A2 nhưng ví dụ của nó không phải thì này.
+- Chính tả -ing (bỏ e, gấp đôi phụ âm) mới có một nhà phát hành [9].
 - Chi tiết ở `auto/gaps.md`.
 
 ## Nguồn
