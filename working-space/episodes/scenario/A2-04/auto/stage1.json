@@ -33,6 +33,10 @@
    "score": 6.5,
    "turns": 38,
    "secs": 211
+  },
+  "apply-1": {
+   "turns": 13,
+   "secs": 30
   }
  },
  "failed": {},
