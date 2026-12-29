@@ -1,5 +1,5 @@
 // Hẹn giờ stage 1. Cách cài: working-space/docs/hen-gio-cloudflare.md
-// Khoá không nằm ở đây: npx wrangler secret put GITHUB_TOKEN / ALERT_URL
+// Khoá không nằm ở đây: npx wrangler secret put GITHUB_TOKEN
 {
   "name": "narron-timer",
   "main": "worker.js",

@@ -4,14 +4,13 @@ import { readFileSync } from "node:fs";
 import { beforeEach, test } from "node:test";
 import { tick } from "./worker.js";
 
-const env = { REPO: "o/r", WORKFLOW: "w.yml", GITHUB_TOKEN: "t", ALERT_URL: "https://alert.test/x", DRY_RUN: "0" };
+const env = { REPO: "o/r", WORKFLOW: "w.yml", GITHUB_TOKEN: "t", DRY_RUN: "0" };
 const at = (minute) => Date.parse(`2027-01-04T17:${minute}:00Z`);
-let runs, status, dispatches, messages, queries;
+let runs, status, dispatches, queries;
 
 beforeEach(() => {
-  runs = []; status = 200; dispatches = []; messages = []; queries = [];
+  runs = []; status = 200; dispatches = []; queries = [];
   globalThis.fetch = async (url, init) => {
-    if (url === env.ALERT_URL) { messages.push(init.body); return new Response("ok"); }
     if (status !== 200) return new Response("bad key", { status });
     if (url.endsWith("/dispatches")) {
       dispatches.push(JSON.parse(init.body));
@@ -43,28 +42,16 @@ test("trial mode asks for a trial run", async () => {
   assert.equal(dispatches[0].inputs.dry_run, "true");
 });
 
-test("last tick reports the run and never starts one", async () => {
-  runs = [{ html_url: "https://run" }];
-  await tick(env, at(47));
-  assert.match(messages[0], /đã chạy: https:\/\/run/);
-  assert.equal(dispatches.length, 0);
+test("the last tick still tries when there is no run", async () => {
+  assert.equal(await tick(env, at(47)), "started");
 });
 
-test("last tick reports a missing run", async () => {
-  await assert.rejects(tick(env, at(47)));
-  assert.match(messages[0], /KHÔNG chạy/);
-  assert.equal(dispatches.length, 0);
-});
-
-test("a bad key is reported with its status and never leaks", async () => {
+test("a bad key fails with its status and never leaks", async () => {
   status = 401;
-  await assert.rejects(tick(env, at(17)));
-  await assert.rejects(tick(env, at(47)));
-  assert.match(messages[0], /401/);
-  assert.ok(!messages[0].includes("Bearer"));
+  await assert.rejects(tick(env, at(17)), (e) => /401/.test(e.message) && !e.message.includes("Bearer"));
 });
 
-test("the schedule names Monday, stays in one hour and ends with a report", () => {
+test("the schedule names Monday, and stays in one hour", () => {
   const cron = readFileSync(new URL("./wrangler.jsonc", import.meta.url), "utf8").match(/"crons": \["([^"]+)"/)[1];
   assert.equal(cron, "17,32,47 17 * * MON");
 });
