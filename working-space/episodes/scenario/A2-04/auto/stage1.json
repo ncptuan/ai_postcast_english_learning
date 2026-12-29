@@ -77,6 +77,14 @@
   "final-fix": {
    "turns": 17,
    "secs": 23
+  },
+  "final-recheck": {
+   "file": "review-v3.md",
+   "gay": 0,
+   "cung": 0,
+   "score": 8.0,
+   "turns": 7,
+   "secs": 26
   }
  },
  "failed": {},
