@@ -4,19 +4,14 @@ Lập ngày 2026-12-29. Trạng thái: **code viết theo tài liệu này, chư
 
 ## 1. Vì sao cần
 
-Lịch của stage 1 đáng ra chạy lần đầu lúc 00:17 thứ 3 ngày 29/12/2026. Đến 07:23 vẫn không có lượt nào.
+GitHub chạy lịch rất muộn. Cấu hình của mình không sai.
 
-| Đã kiểm tra | Kết quả |
-|---|---|
-| Cron trên `main` | Đúng giờ, push trước đó khoảng 15 tiếng |
-| Biến `AUTO_CRON` | Bằng `1` |
-| Workflow | Đang bật, chạy tay được |
-| Lượt chạy kiểu `schedule` | Repo chưa từng có lượt nào |
+| Repo | Giờ đặt (Việt Nam) | Giờ chạy thật | Muộn |
+|---|---|---|---|
+| `ai_postcast_english_learning` | 00:17 thứ 3, 29/12/2026 | 08:06 | 7 giờ 49 phút |
+| `ai-historical-video` | 00:17 thứ 2, 28/12/2026 | 05:42 | 5 giờ 25 phút |
 
-Nguyên nhân nằm ở bộ hẹn giờ của GitHub, chưa biết chắc là trường hợp nào:
-
-- **Lịch mới không được đăng ký.** GitHub từng có lỗi này vào [tháng 1/2026](https://github.com/orgs/community/discussions/185024). Ngày 23/11/2026 có người báo lại [triệu chứng giống hệt](https://github.com/orgs/community/discussions/185355).
-- **Lượt bị bỏ do quá tải.** [Tài liệu GitHub](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) ghi rõ việc này có thể xảy ra.
+[Tài liệu GitHub](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) ghi rõ lịch có thể bị trễ hoặc bị bỏ khi quá tải. Mình cần stage 1 xong trong đêm, nên chuyển phần hẹn giờ sang nơi khác.
 
 ## 2. Cách làm
 
@@ -46,6 +41,7 @@ Lệnh gọi giống như bạn tự bấm "Run workflow" với ô `dry_run` t�
 
 ```
 working-space/tools/timer/
+  README.md          cách dùng hàng ngày, chỗ khó, cách sửa lỗi
   worker.js          gọi GitHub, kiểm tra lại, nhắn tin
   wrangler.jsonc     lịch và tên repo
   test_worker.mjs    test, không gọi mạng
@@ -60,7 +56,11 @@ Repo này công khai, nên **không ghi hai giá trị trên vào file nào, và
 
 ## 5. Cài đặt
 
-Làm một lần. Các lệnh chạy trong `working-space/tools/timer`.
+Làm một lần. **Mỗi lần mở Terminal mới, vào thư mục này trước**, nếu không wrangler báo `Could not detect a directory containing static files`:
+
+```
+cd ~/Documents/Work/github/ai_postcast_english_learning/working-space/tools/timer
+```
 
 1. **Tạo khoá GitHub.** Vào GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.
    - Repository access: chỉ chọn `ai_postcast_english_learning`.
@@ -68,6 +68,7 @@ Làm một lần. Các lệnh chạy trong `working-space/tools/timer`.
    - Ghi ngày hết hạn vào lịch của bạn.
 2. **Tạo chỗ nhận tin.** Cài app ntfy trên điện thoại, đăng ký một chủ đề có tên dài và khó đoán. Ai biết tên chủ đề đều đọc được tin. `ALERT_URL` là `https://ntfy.sh/<tên chủ đề>`.
 3. **Đăng nhập Cloudflare:** `npx wrangler login`
+   - Tài khoản chưa dùng Workers bao giờ: mở [dash.cloudflare.com](https://dash.cloudflare.com) → **Workers & Pages** một lần để Cloudflare tạo tên miền `workers.dev`. Thiếu bước này thì deploy báo lỗi `10063` và lịch không được lưu.
 4. **Đưa bản chạy thử lên.** Thay `3` bằng giờ UTC sắp tới (giờ Việt Nam trừ 7). Chừa ít nhất 15 phút trước phút 17, vì Cloudflare cần tới 15 phút để nhận lịch mới.
 
    ```

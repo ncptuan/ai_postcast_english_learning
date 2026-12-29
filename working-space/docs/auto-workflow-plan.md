@@ -369,7 +369,7 @@ Người vẽ bảng có thêm hai lệnh: `render.mjs … check` báo mọi l�
 
 ### Bước 4. Bật lịch
 - [ ] Chạy tay thêm một ID nữa, không cần sửa code giữa chừng.
-- [x] Bật lịch 00:17 thứ 3 giờ Việt Nam (`cron: "17 17 * * 1"`, giờ UTC) bằng biến `AUTO_CRON=1`. Đã bật 2026-12-26, lượt đầu là thứ 3 ngày 29/12. **GitHub không chạy lượt đó.** Còn PR chưa merge thì lượt đó bỏ qua, không mở ID mới.
+- [x] Bật lịch 00:17 thứ 3 giờ Việt Nam (`cron: "17 17 * * 1"`, giờ UTC) bằng biến `AUTO_CRON=1`. Đã bật 2026-12-26, lượt đầu là thứ 3 ngày 29/12. **GitHub chạy lượt đó muộn gần 8 tiếng (08:06).** Còn PR chưa merge thì lượt đó bỏ qua, không mở ID mới.
 - [ ] Chuyển hẹn giờ sang Cloudflare, vẫn 00:17 thứ 3: code ở `working-space/tools/timer`, cách cài ở [hen-gio-cloudflare.md](hen-gio-cloudflare.md). Bỏ lịch GitHub và `AUTO_CRON`.
 - [ ] Sau vài tuần, xem lại chi phí và mức dùng gói.
 
