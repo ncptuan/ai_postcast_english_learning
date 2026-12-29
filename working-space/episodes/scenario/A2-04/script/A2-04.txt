@@ -19,10 +19,10 @@ Omar: [steady] No. He talks to our mother a lot, and our mother talks to the who
 Narron: [gentle] What did you do with it?
 Omar: [unsure] That's the problem. The bell made me jump, and the soup went all over me. I still had my apron on, and the ring was in my fingers. I remember the bell. I remember the door. I don't remember my hand.
 Narron: [warmly] Hey, Listener.
-Narron: [steady] I was talking to the chair when the bell rang. Omar was already talking, and then the bell came in, in the middle. The talking was long, so he says was talking. The bell was short, so he says rang. Here the word when goes before the short thing, the bell rang.
+Narron: [steady] I was talking to the chair when the bell rang. Omar was already talking, and then, in the middle, the bell rang. The talking was long, so he says was talking. The bell was short, so he says rang. Here the word when goes before the short thing, the bell rang.
 Narron: [clear] Be careful. I talked to the chair when the bell rang means the bell rang first, and then Omar talked.
 Narron: [gentle] So the bell rang. Where was the box then?
-Omar: [steady] On the shelf. It was there all night. I thought the ring was in it.
+Omar: [steady] On the shelf. It was there all night. I thought I put the ring back in it, so I didn't look.
 Narron: [gentle] Then what happened with Hadi?
 Omar: [steady] We ate. He talked about his new job at a hotel. He was tired, so he slept on my sofa.
 Narron: [curious] Does he sleep here often?
@@ -42,7 +42,7 @@ Omar: [sad] Five years ago, at home in Alexandria. My father's old watch was gon
 Narron: [gentle] What did you say to him?
 Omar: [sad] You took it. In front of my mother and my father. Hadi was eating when I said it. He put down his spoon.
 Narron: [soft] What did he say?
-Omar: [quiet] He said, I was studying. I was in my room all day, studying. I said, sure you were. Nobody asked him one more thing.
+Omar: [quiet] He said, I was studying. I was in my room all day, studying. I said, sure you were. Nobody asked him anything else.
 Narron: [gentle] And the watch?
 Omar: [sad] Two days later it was in my sports bag. I put it there myself.
 Narron: [soft] Oh.
@@ -86,9 +86,9 @@ Narron: [gentle] When you opened the door, was Hadi looking at you?
 Omar: [quiet] Yes. He was.
 Narron: [steady] Then he knows something you don't.
 Omar: [serious] And if he took it?
-Narron: [steady] Then you'll hear it. But ask him first. What did you not ask him five years ago?
+Narron: [steady] Then you'll find out. But ask him first. What did you not ask him five years ago?
 Omar: [soft] What were you doing?
-Narron: [gentle] Do you want me to call him? He doesn't know me, so it may be easier.
+Narron: [gentle] Do you want me to call him? It may be easier for you.
 Omar: [serious] No. Thank you, but no. Five years ago I didn't ask. I want him to hear the question from me.
 Narron: [gentle] What will you say first?
 Omar: [steady] Not give it back. First the truth. I lost something, and I need your help.
@@ -113,11 +113,11 @@ Omar: [unsure] Yes. He's thinking. He says, I was taking off my shoes. And you w
 Narron: [curious] Strange how?
 Omar: [unsure] He says, you were putting something in your apron pocket.
 Narron: [steady] Your apron. Where is it now?
-Omar: [curious] It had soup on it. I put it in the machine at ten.
+Omar: [curious] It had soup on it. I put it in the machine just before eleven.
 Narron: [steady] It's still turning.
 Omar: [serious] I can stop it, but the door stays closed for two minutes.
 Narron: [gentle] Can a ring get out of that pocket?
-Omar: [unsure] The pocket has a button. I never button it.
+Omar: [unsure] The pocket has a button. I usually leave it open.
 Narron: [soft] Did you button it last night?
 Omar: [quiet] I don't know. I was very worried.
 Narron: [warmly] Hey, Listener.

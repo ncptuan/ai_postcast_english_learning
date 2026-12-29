@@ -14,7 +14,7 @@ Lời thu: `working-space/episodes/scenario/A2-04/script/A2-04.txt` — chỉ c�
 | Hướng | Khách tâm sự và tự làm việc. Narron đề nghị gọi hộ, Omar từ chối |
 | Chỗ ngồi | Bàn nhỏ trong bếp nhà Omar, trưa thứ Bảy, mười hai giờ. Máy giặt đang chạy |
 
-Lời thoại khoảng 2.084 từ, khoảng 13,0 phút ở 160 từ/phút. `[clear]` 4 lần: câu mở và ba lần dừng.
+Lời thoại khoảng 2.087 từ, khoảng 13,0 phút ở 160 từ/phút. `[clear]` 4 lần: câu mở và ba lần dừng.
 
 ## Chuyện
 
@@ -24,7 +24,7 @@ Năm năm trước anh đã làm đúng như vậy: đồng hồ cũ của bố 
 
 Điểm yếu: mất đồ là chọn người có lỗi trước, tìm sau. Quan điểm khác Narron: anh cho rằng lời cầu hôn phải hoàn hảo; Narron cho rằng không cần.
 
-Diễn biến: Omar không để Narron gọi hộ. Anh gọi Hadi, nói thật, hỏi «What was I doing when you came in?». Hadi thấy anh bỏ gì đó vào túi tạp dề. Tạp dề đang quay trong máy giặt từ mười giờ. Trong hai phút chờ cửa máy mở, anh xin lỗi chuyện đồng hồ. Nhẫn ở trong túi, túi không cài nút.
+Diễn biến: Omar không để Narron gọi hộ. Anh gọi Hadi, nói thật, hỏi «What was I doing when you came in?». Hadi thấy anh bỏ gì đó vào túi tạp dề. Tạp dề đang quay trong máy giặt từ gần mười một giờ. Trong hai phút chờ cửa máy mở, anh xin lỗi chuyện đồng hồ. Nhẫn ở trong túi, túi không cài nút.
 
 ## Vật neo
 
@@ -45,7 +45,7 @@ Narron nhìn thấy nhẫn. Hadi cười to qua điện thoại, xin đứng bê
 Mốc: `I was cooking lentil soup`, `I was saying my words to that chair`, `I was talking to the chair when the bell rang`.
 
 > Hey, Listener.
-> I was talking to the chair when the bell rang. Omar was already talking, and then the bell came in, in the middle. The talking was long, so he says was talking. The bell was short, so he says rang. Here the word when goes before the short thing, the bell rang.
+> I was talking to the chair when the bell rang. Omar was already talking, and then, in the middle, the bell rang. The talking was long, so he says was talking. The bell was short, so he says rang. Here the word when goes before the short thing, the bell rang.
 > `[clear]` Be careful. I talked to the chair when the bell rang means the bell rang first, and then Omar talked.
 
 Quay lại: `So the bell rang. Where was the box then?`
