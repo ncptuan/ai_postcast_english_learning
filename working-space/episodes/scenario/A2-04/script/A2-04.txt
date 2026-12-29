@@ -100,7 +100,7 @@ Narron: [steady] Yes. That one can help you.
 Omar: [quiet] It's his lunch break now. I'm calling him. It's ringing.
 Omar: [soft] Hadi, it's me. I'm not angry. I lost something, and I need your help. It's a ring. For Dina.
 Narron: [gentle] What does he say?
-Omar: [smiling] He's shouting. He's very excited. He says, a ring? Does Mum know?
+Omar: [smiling] He's shouting. He's very excited. He says, a ring? Does Mom know?
 Narron: [smiling] And your answer?
 Omar: [smiling] No, and don't call her. Please. Give me one day.
 Narron: [curious] Will he wait?
@@ -155,7 +155,7 @@ Omar: [warmly] I was washing your ring.
 Narron: [smiling] Good luck with that one.
 Omar: [soft] Thank you for stopping me. I nearly called him and said, give it back.
 Narron: [warmly] You asked him, and he was happy to help.
-Omar: [soft] He was happy to be asked. I think that's new for him, with me.
+Omar: [soft] He was happy that I asked him. I think that's new for him, with me.
 Narron: [gentle] And after tonight, when will you see him again?
 Omar: [warmly] Sunday lunch, here. He wants the soup again, and he says this time he'll cook it, because mine was bad.
 Narron: [smiling] Was it?

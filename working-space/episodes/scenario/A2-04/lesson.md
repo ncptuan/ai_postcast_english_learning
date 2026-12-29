@@ -25,7 +25,7 @@ Bậc A2. Một giọng: Narron. Bài chung về quá khứ tiếp diễn, dạy
 | 4 | Part one. What does it look like? I was studying. We were watching television. | Lau hết. Viết `1. What does it look like?`, `I was studying.`, `We were watching television.` |
 | 5 | Use was or were, and then the verb with I N G. With I, he, she, and it, say was. With you, we, and they, say were. | Viết **was or were + ing**. Hai cột: `I he she it` **was**; `you we they` **were** |
 | 6 | To say no, use wasn't or weren't. He wasn't listening. We weren't playing. | Lau hết. Viết **wasn't or weren't**, `He wasn't listening.`, `We weren't playing.` |
-| 7 | To ask, put was or were first. Were you watching TV last night? No, I wasn't. | Lau hết. Viết `was or were first`, `Were you watching TV last night?`, `No, I wasn't.` |
+| 7 | To ask a yes or no question, put was or were first. Were you watching TV last night? No, I wasn't. | Lau hết. Viết `was or were first`, `Were you watching TV last night?`, `No, I wasn't.` |
 | 8 | Was your mother talking to you? Yes, she was. The short answer says was or were again. | Viết `Was your mother talking to you?`, `Yes, she was.`. Gạch dưới `was` |
 | 9 | Now a question that wants more than yes or no. What were you doing? Where were you going? | Lau hết. Viết `What were you doing?`, `Where were you going?` |
 | 10 | First the question word, then was or were, then the person, then the verb with I N G. | Viết bốn cột: `what`, `were`, `you`, `doing`, mỗi cột sáng theo lời |

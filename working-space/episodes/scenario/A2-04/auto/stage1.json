@@ -73,6 +73,10 @@
    "changes": 3,
    "turns": 21,
    "secs": 101
+  },
+  "final-fix": {
+   "turns": 17,
+   "secs": 23
   }
  },
  "failed": {},
@@ -81,5 +85,6 @@
   "passed": true,
   "score": 8.0,
   "by": "fresh"
- }
+ },
+ "before_final": "0df7dabd1b920bb6"
 }
