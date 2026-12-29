@@ -1,0 +1,13 @@
+{
+ "id": "A2-04",
+ "dry_run": false,
+ "done": {
+  "spec": {
+   "turns": 47,
+   "secs": 192
+  }
+ },
+ "failed": {},
+ "rounds": [],
+ "gate": null
+}
