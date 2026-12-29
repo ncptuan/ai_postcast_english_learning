@@ -13,6 +13,14 @@
   "write": {
    "turns": 0,
    "secs": 0
+  },
+  "review": {
+   "podcast": "fail",
+   "lesson": "pass",
+   "link": "pass",
+   "changes": 2,
+   "turns": 0,
+   "secs": 0
   }
  },
  "failed": {},
