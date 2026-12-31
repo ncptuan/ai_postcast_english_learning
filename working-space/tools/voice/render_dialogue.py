@@ -16,7 +16,7 @@ Usage:
     cp voices.example.json voices.json
     python3 render_dialogue.py episodes/episode.example.txt
 
-Local and free (open the Voicebox app first; voices are in voicebox_voices.json):
+Local and free (open the Voicebox app first; voices are in voicebox_voices.json, for a lesson in lesson_voices.json):
     python3 render_dialogue.py episodes/episode.example.txt --engine voicebox
 The same models without the app, on the CPU (Linux runner): --engine local
 More silence before some lines (voicebox, local): --gaps '{"4": 0.76}'. Lines already read are not read again.
@@ -204,9 +204,16 @@ def default_out(script: Path) -> Path:
     return P.audio(P.WORKSPACE, *hit) if hit else HERE / "out" / f"{script.stem}.mp3"
 
 
+def side_of(script: Path) -> str:
+    hit = P.episode_of(script.stem)
+    return hit[1] if hit else "podcast"
+
+
 def render_voicebox(args: argparse.Namespace) -> None:
-    voices_path = args.voices if args.voices != HERE / "voices.json" else HERE / "voicebox_voices.json"
-    voices = json.loads(voices_path.read_text())
+    if args.voices != HERE / "voices.json":
+        voices = json.loads(args.voices.read_text())
+    else:
+        voices = voicebox_engine.voices_of(HERE, side_of(args.script))
     turns = parse_script(args.script.read_text(), voices)
     out = args.out or default_out(args.script)
     if out.exists() and not args.force:
@@ -237,6 +244,9 @@ def main() -> None:
         return
     if args.gaps != "{}":
         raise SystemExit("--gaps works with --engine voicebox or local only.")
+
+    if side_of(args.script) == "lesson" and args.voices == HERE / "voices.json":
+        raise SystemExit("A lesson is read by Teacher, not in Narron's voice. Use --engine voicebox --tempo 0.85 (voices: lesson_voices.json).")
 
     load_env(HERE / ".env")
     api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()

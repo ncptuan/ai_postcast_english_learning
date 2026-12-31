@@ -31,10 +31,11 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path[:0] = [str(HERE.parent), str(HERE), str(HERE.parent / "align"), str(HERE.parent / "status")]
+sys.path[:0] = [str(HERE.parent), str(HERE), str(HERE.parent / "align"), str(HERE.parent / "status"), str(HERE.parent / "voice")]
 import align_cues  # noqa: E402
 import narron_paths as P  # noqa: E402
 import pair_status  # noqa: E402
+import voicebox_engine  # noqa: E402
 from stage1 import BOT, git_env, say  # noqa: E402
 
 WS = P.WORKSPACE
@@ -205,10 +206,12 @@ def prep(a) -> int:
 # ---------------------------------------------------------------- voice
 def cast(ws: Path, ident: str, sides: tuple[str, ...] = SIDES) -> dict[str, str]:
     """Give every new speaker a Kokoro voice: the least used of the right sex. The same answer on every machine."""
+    if "podcast" not in sides:   # a lesson has no guest: its one voice is in lesson_voices.json
+        return {}
     path = ws / VOICES
     voices = json.loads(path.read_text(encoding="utf-8"))
     pool = json.loads((ws / "tools/voice/kokoro_pool.json").read_text(encoding="utf-8"))
-    speakers = list(dict.fromkeys(line["speaker"] for side in sides for line in align_cues.spoken_lines(P.script(ws, ident, side))))
+    speakers = list(dict.fromkeys(line["speaker"] for line in align_cues.spoken_lines(P.script(ws, ident, "podcast"))))
     added = {}
     for name in (s for s in speakers if s not in voices):
         guest = ws / "episodes/scenario" / ident / "podcast/guest_into.md"
@@ -303,7 +306,7 @@ def listen(ident: str, side: str, tmp: Path) -> tuple[list[dict], dict[int, dict
 def best_takes(ident: str, side: str, tmp: Path, take: int, redo: list[int]):
     """Record, listen, and read a wrong line again, up to TAKES times. Each line keeps its best reading."""
     lines = align_cues.spoken_lines(P.script(WS, ident, side))
-    names, voices = names_in(lines), json.loads((WS / VOICES).read_text(encoding="utf-8"))
+    names, voices = names_in(lines), voicebox_engine.voices_of((WS / VOICES).parent, side)
     for n in redo:
         if not 1 <= n <= len(lines):
             raise SystemExit(f"{side} chỉ có {len(lines)} câu, không có câu {n}")
@@ -521,7 +524,7 @@ def body(ident: str, title: str, branch: str, sides: tuple[str, ...] = SIDES) ->
             for form in P.FORMS:
                 out += ["", f"{WHAT[side]} {WHAT[form]}", f"![{side} {form}](https://raw.githubusercontent.com/{repo}/{branch}/working-space/episodes/scenario/{ident}/auto/preview/{side}-{form}.jpg)"]
     out += ["", "**Merge = duyệt giọng và video.** Câu nào đọc chưa ưng: chạy lại `stage-2-video` với ID này, ghi số câu vào ô `redo_podcast` hoặc `redo_lesson`. "
-            + ("Giọng khách đọc lại sẽ y hệt, nên muốn khác thì phải sửa lời." if "podcast" in sides else ""), "", "🤖 Generated with [Claude Code](https://claude.com/claude-code)"]
+            + f"Giọng {' và '.join({'podcast': 'khách', 'lesson': 'lesson'}[s] for s in sides)} đọc lại sẽ y hệt, nên muốn khác thì phải sửa lời.", "", "🤖 Generated with [Claude Code](https://claude.com/claude-code)"]
     return "\n".join(out), look
 
 

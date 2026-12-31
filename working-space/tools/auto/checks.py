@@ -23,6 +23,7 @@ from status import pair_status  # noqa: E402
 
 COACHING = "## Lời hướng dẫn của Narron cho lesson"   # what an NS lesson needs and no source prints
 TURN = re.compile(r"^(?:[A-Z][\w .'-]*: \S.*|\[pause \d+(?:\.\d+)?\])$")
+NOT_NARRON = re.compile(r"\b(I['’]m|I am|my name is|my name['’]s|this is) Narron\b", re.I)
 
 
 class NotMet(Exception):
@@ -70,6 +71,10 @@ def scripts(ws, ident, only=""):
         need(path.is_file(), f"chưa có {path.name}")
         bad = [n for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1) if line.strip() and not TURN.match(line.strip())]
         need(not bad, f"{path.name}: dòng {bad[:8]} không phải 'Tên: [tag] lời' hay '[pause N]'")
+        others = [n for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1) if side == "lesson" and line.strip() and not line.startswith(("Teacher: ", "[pause "))]
+        need(not others, f"{path.name}: dòng {others[:8]} không mở bằng 'Teacher: '. Lesson chỉ có một người nói, tên là Teacher")
+        claims = [n for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1) if side == "lesson" and NOT_NARRON.search(line)]
+        need(not claims, f"{path.name}: dòng {claims} xưng là Narron, mà lesson do giọng khác đọc. Bỏ câu đó, ở cả lesson.md")
     now = pair(ws, ident)
     for side in sides(only):
         need(now[side]["write"]["state"] == "co", f"{side}: phần viết {now[side]['write']}")

@@ -1,25 +1,25 @@
 # A1-02 — Lesson: Present simple
 
-Bậc A1. Một giọng: Narron. Bài chung về hiện tại đơn, trạng từ tần suất và and, but, because; dạy trọn 19 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-02-lesson.txt](script/A1-02-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Teacher. Bài chung về hiện tại đơn, trạng từ tần suất và and, but, because; dạy trọn 19 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-02-lesson.txt](script/A1-02-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | A new friend asks, what do you do every day? You know the words. Work, bus, cook. But can you make the sentences? | Vẽ hai người đang nói chuyện. Viết `what do you do every day?`, rồi `work`, `bus`, `cook`, mỗi từ một hàng, cạnh cái bus |
-| 2 | I'm Narron, and today we'll learn the present simple, part by part. | Viết **present simple** |
+| 2 | Today we'll learn the present simple, part by part. | Viết **present simple** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. The present simple is for things that happen again and again. It's also for things that are true for a long time. | Lau hết. Vẽ bảy ô của tuần. Viết **again and again**, đánh dấu từng ô. Viết `true for a long time` |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, how do we make it? We go to the beach on Sundays. They live near here. | Lau hết. Viết `1. How do we make it?`, `We go to the beach on Sundays.`, `They live near here.` |
 | 5 | With I, you, we, and they, the verb does not change. I work. You work. We work. They work. | Cột `I you we they`, bên cạnh cột **work** |
@@ -38,7 +38,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại đơn, trạng t�
 
 ### 3. Bản đồ: cách tạo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 18 | Now, how do we spell the S words? Some verbs get E S. Go, goes. Watch, watches. My dad watches the news. | Lau hết. Viết `2. Spelling`. Hai hàng: `go` và **goes**; `watch` và **watches**. Vẽ cái TV, viết `My dad watches the news.` |
 | 19 | Look at study. The Y changes to I, and we add E S. Study, studies. But in play, Y stays. Plays. | Hàng `study` và **studies**, khoanh chữ i. Hàng `play` và **plays**, khoanh chữ y |
@@ -49,7 +49,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại đơn, trạng t�
 
 ### 3. Bản đồ: dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 24 | Next, when do we use it? One, for habits. A habit is a thing you do again and again. I get the bus every day. | Lau hết. Viết `3. When?`, **habits**, `I get the bus every day.`, vẽ cái bus |
 | 25 | This weekend, next weekend, every weekend, the same game. I play football every weekend. | Vẽ ba ô cuối tuần, mỗi ô một quả bóng. Viết `I play football every weekend.` |
@@ -57,7 +57,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại đơn, trạng t�
 
 ### 3. Bản đồ: dấu hiệu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 27 | Now, which words go with it? Five small words tell how often. | Lau hết. Viết `4. How often?`, kẻ một thang dọc còn trống, cạnh đó bảy ô của tuần |
 | 28 | Always means every time. Usually means most times. | Trên thang: **always** ở đỉnh, tô cả bảy ô; **usually** bên dưới, tô năm ô |
@@ -70,7 +70,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại đơn, trạng t�
 
 ### 3. Bản đồ: không dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 35 | Next, when do we not use it? Not for a thing that is happening right now. Then use am, is, or are, and a verb with I N G. Right now, I'm cooking. That's another lesson. | Lau hết. Viết `5. Not now`, **right now**, `am is are + ing`, `Right now, I'm cooking.`, vẽ cái đồng hồ |
 | 36 | And with am, is, or are, don't use do. Say, Are you tired? Don't say, Do you tired? | Lau hết. Viết `Are you tired?` kèm dấu tick. Viết `Do you tired?` rồi gạch bỏ ngay |
@@ -78,7 +78,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại đơn, trạng t�
 
 ### 3. Bản đồ: lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 38 | Last, three mistakes. One. Don't say, he have. Say, he has. He has a flat. | Lau hết. Viết `6. Mistakes`, `he have` rồi gạch bỏ ngay, viết **he has**, `He has a flat.` |
 | 39 | Two. After does or doesn't, the verb has no S. Don't say, she doesn't has. Say, She doesn't have a car. | Viết `she doesn't has` rồi gạch bỏ ngay. Viết `She doesn't have a car.` |
@@ -87,7 +87,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại đơn, trạng t�
 
 ### 4. Phần tự làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 42 | Now it's your turn. Say your answer out loud. | Lau hết. Viết `Your turn` |
 | 43 | Number one. He, blank, TV every night. Watch, or watches? | Viết `1. He ___ TV every night.` và `watch / watches` |
@@ -103,7 +103,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại đơn, trạng t�
 
 ### 5. Sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 53 | So remember. I work, she works. Don't and doesn't say no. Do and does ask. Always and never go before the verb. She never plays football. | Lau hết. Viết `I work, she works.`, **don't doesn't**, **do does**, `always never`, rồi cả câu `She never plays football.` |
 | 54 | In our podcast, a man called Mateo tells us about his normal week. He talks about his sister, Ana. | Vẽ hai người, ghi `Mateo` và `Ana` |

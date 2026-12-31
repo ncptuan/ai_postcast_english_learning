@@ -1,25 +1,25 @@
 # A1-01 — Lesson: am, is, are
 
-Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-01-lesson.txt](script/A1-01-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Teacher. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-01-lesson.txt](script/A1-01-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | I French. France country. Where you from? Something is missing in each one. It is a small word, but the sentence needs it. | Viết `I French.`, rồi `France country.`, rồi `Where you from?`, mỗi câu khi nói tới |
 | 2 | Hi, I'm Narron. In this short lesson, you will learn am, is, and are. | Lau hết. Viết **am**, **is**, **are** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. We use am, is, and are to say who you are and where you are from. We also use them to say what a thing is. | Giữ ba từ trên một hàng. Ở hàng dưới, vẽ người khi nói `who you are`, ghim khi nói `where you are from`, hộp khi nói `what a thing is`. Không đặt hình thẳng dưới từng từ: mỗi hình không thuộc riêng am, is hay are |
 
 ### 3. Điểm một: am, is, are
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | Look at this sentence. I am French. French is the word for a person from France. | Lau hết. Viết `I am French.`, vẽ người |
 | 5 | Here is one more. I am from France. From France tells us where I start. It does not tell us where I live now. | Viết `I am from France.` Vẽ ghim, rồi mũi tên đi ra từ ghim |
@@ -31,7 +31,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 ### 4. Điểm hai: not
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 11 | Now, how do we say no? Put not after am, is, or are. I'm not French. | Lau hết. Viết `I'm not French.`, chữ **not** màu |
 | 12 | For he or she, there are two good ways. He isn't French. He's not French. Both are correct. | Viết `He isn't French.` và `He's not French.` |
@@ -39,7 +39,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 ### 5. Điểm ba: câu hỏi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 14 | The last point is questions. You are French. Now move are to the front. Are you French? | Lau hết. Viết `You are French.`, rồi mũi tên, rồi `Are you French?` |
 | 15 | A short answer is, yes, I am. Or, no, I'm not. | Viết `Yes, I am.` và `No, I'm not.` |
@@ -49,7 +49,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 ### 6. Thử làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 19 | Now it's your turn. Three small questions. Say your answer out loud. | Lau hết. Viết `Your turn` |
 | 20 | Number one. France, blank, a country. | Viết `1. France ___ a country.` **Lặng 3 giây sau câu này** |
@@ -61,7 +61,7 @@ Bậc A1. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 ### 7. Tổng kết và nối sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 26 | So remember. Am, is, and are. Put not after them to say no. Put them at the front to ask a yes or no question. | Lau hết. Viết **am**, **is**, **are**, rồi `+ not`, rồi `Are you ...?` |
 | 27 | Now hear these words in real life. In our podcast, Emilia is from France, and she has a new job at a café in America. | Lau hết. Vẽ cửa hàng, rồi người trước cửa |

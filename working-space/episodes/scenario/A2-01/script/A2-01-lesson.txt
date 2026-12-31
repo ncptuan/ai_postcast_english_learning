@@ -1,53 +1,53 @@
-Narron: [clear] Your friend asks, what are you doing on Saturday? You have a plan with Jane. How do you tell your friend?
-Narron: [warmly] I'm meeting Jane on Saturday. This form is the present continuous. I'm Narron, and today we'll learn how to talk about plans.
-Narron: [steady] Here is the big idea. Use it for a plan that is already fixed. You know the time, and often another person knows it too.
-Narron: [clear] First, what does it look like? Use am, is, or are, then a verb with I N G. I'm meeting Jane on Saturday.
-Narron: [steady] Say am with the word I. Say is with he, she, and it. Say are with you, we, and they.
-Narron: [steady] When we talk, we make it short. I am becomes I'm. She is becomes she's. She's coming on Sunday.
-Narron: [steady] They are becomes they're. They're coming on Sunday. We're, you're, and he's work the same way.
-Narron: [clear] Now, how do we say no? Add the word not. I'm not working on Saturday.
-Narron: [steady] With she, we often say isn't. She isn't coming tonight. With we, say aren't. We aren't having dinner at home.
-Narron: [steady] To ask, put am, is, or are first. Are you coming tonight? Is Sasha arriving today?
-Narron: [steady] The short answer has no second verb. Are you coming tonight? Yes, I am. No, I'm not.
-Narron: [steady] Is your sister coming? Yes, she is. No, she isn't.
-Narron: [steady] Now look at them together. I'm working. I'm not working. Are you working? Yes, I am.
-Narron: [steady] She's working. She isn't working. Is she working? Yes, she is.
-Narron: [steady] Do you want to ask about a friend's plan? Start with what. What are you doing this weekend?
-Narron: [steady] The word what comes first. Then are, you, and doing. The time comes at the end. You can answer, I'm having dinner with friends.
-Narron: [clear] Next, how do we make the I N G word? With many verbs, just add I N G. Meet, meeting.
-Narron: [steady] Many verbs end in E. Take the E away, then add I N G. Come, coming. Have, having.
-Narron: [steady] Some short verbs write the last letter two times. Swim, swimming. I'm swimming on Sunday.
-Narron: [clear] Now, when do we use it? When the plan is fixed. We are meeting John at 8 o'clock. John knows the time too.
-Narron: [steady] Here is another plan. We are having dinner with friends tonight. Our friends are waiting for us.
-Narron: [steady] This form can also mean now. But add the word tomorrow, and you talk about later. I'm seeing the dentist tomorrow.
-Narron: [clear] Which words go with it? Words that tell the time. Tonight, tomorrow, this weekend, next week.
-Narron: [steady] Use the word on with a day, like on Saturday. Use the word at with a time, like at 8 o'clock.
-Narron: [steady] These words often come at the end. I'm playing football next week.
-Narron: [clear] Now, when do we not use it? Maybe you decided, but nothing is fixed. Then say, I'm going to see John. Later, John gives you a time. Now say, I'm seeing John at six.
-Narron: [steady] A guess is not a plan. Nobody can plan the rain. So don't say, it is raining tomorrow. Say, I think it will rain tomorrow.
-Narron: [steady] For bus and plane times, we often use the present simple. The plane lands at six.
-Narron: [clear] Last, three mistakes. One. Don't say, I meeting Jane. You need the word am. I am meeting Jane.
-Narron: [steady] Two. Don't say, he is work tonight. The verb needs I N G. He is working tonight.
-Narron: [steady] Three. In a question, don't say, what you are doing? Say, what are you doing tonight?
-Narron: [warmly] Now it's your turn. Say your answer out loud.
-Narron: [steady] Number one. The verb is come. He, blank, on Monday.
+Teacher: [clear] Your friend asks, what are you doing on Saturday? You have a plan with Jane. How do you tell your friend?
+Teacher: [warmly] I'm meeting Jane on Saturday. This form is the present continuous. Today we'll learn how to talk about plans.
+Teacher: [steady] Here is the big idea. Use it for a plan that is already fixed. You know the time, and often another person knows it too.
+Teacher: [clear] First, what does it look like? Use am, is, or are, then a verb with I N G. I'm meeting Jane on Saturday.
+Teacher: [steady] Say am with the word I. Say is with he, she, and it. Say are with you, we, and they.
+Teacher: [steady] When we talk, we make it short. I am becomes I'm. She is becomes she's. She's coming on Sunday.
+Teacher: [steady] They are becomes they're. They're coming on Sunday. We're, you're, and he's work the same way.
+Teacher: [clear] Now, how do we say no? Add the word not. I'm not working on Saturday.
+Teacher: [steady] With she, we often say isn't. She isn't coming tonight. With we, say aren't. We aren't having dinner at home.
+Teacher: [steady] To ask, put am, is, or are first. Are you coming tonight? Is Sasha arriving today?
+Teacher: [steady] The short answer has no second verb. Are you coming tonight? Yes, I am. No, I'm not.
+Teacher: [steady] Is your sister coming? Yes, she is. No, she isn't.
+Teacher: [steady] Now look at them together. I'm working. I'm not working. Are you working? Yes, I am.
+Teacher: [steady] She's working. She isn't working. Is she working? Yes, she is.
+Teacher: [steady] Do you want to ask about a friend's plan? Start with what. What are you doing this weekend?
+Teacher: [steady] The word what comes first. Then are, you, and doing. The time comes at the end. You can answer, I'm having dinner with friends.
+Teacher: [clear] Next, how do we make the I N G word? With many verbs, just add I N G. Meet, meeting.
+Teacher: [steady] Many verbs end in E. Take the E away, then add I N G. Come, coming. Have, having.
+Teacher: [steady] Some short verbs write the last letter two times. Swim, swimming. I'm swimming on Sunday.
+Teacher: [clear] Now, when do we use it? When the plan is fixed. We are meeting John at 8 o'clock. John knows the time too.
+Teacher: [steady] Here is another plan. We are having dinner with friends tonight. Our friends are waiting for us.
+Teacher: [steady] This form can also mean now. But add the word tomorrow, and you talk about later. I'm seeing the dentist tomorrow.
+Teacher: [clear] Which words go with it? Words that tell the time. Tonight, tomorrow, this weekend, next week.
+Teacher: [steady] Use the word on with a day, like on Saturday. Use the word at with a time, like at 8 o'clock.
+Teacher: [steady] These words often come at the end. I'm playing football next week.
+Teacher: [clear] Now, when do we not use it? Maybe you decided, but nothing is fixed. Then say, I'm going to see John. Later, John gives you a time. Now say, I'm seeing John at six.
+Teacher: [steady] A guess is not a plan. Nobody can plan the rain. So don't say, it is raining tomorrow. Say, I think it will rain tomorrow.
+Teacher: [steady] For bus and plane times, we often use the present simple. The plane lands at six.
+Teacher: [clear] Last, three mistakes. One. Don't say, I meeting Jane. You need the word am. I am meeting Jane.
+Teacher: [steady] Two. Don't say, he is work tonight. The verb needs I N G. He is working tonight.
+Teacher: [steady] Three. In a question, don't say, what you are doing? Say, what are you doing tonight?
+Teacher: [warmly] Now it's your turn. Say your answer out loud.
+Teacher: [steady] Number one. The verb is come. He, blank, on Monday.
 [pause 3]
-Narron: [steady] He is coming. The verb come loses the E. He is coming on Monday.
-Narron: [steady] Number two. Say no. She is working on Sunday.
+Teacher: [steady] He is coming. The verb come loses the E. He is coming on Monday.
+Teacher: [steady] Number two. Say no. She is working on Sunday.
 [pause 3]
-Narron: [steady] Say isn't with she. She isn't working on Sunday.
-Narron: [steady] Number three. Ask your friend about next week. Start with what.
+Teacher: [steady] Say isn't with she. She isn't working on Sunday.
+Teacher: [steady] Number three. Ask your friend about next week. Start with what.
 [pause 3]
-Narron: [steady] The word are comes before you. What are you doing next week?
-Narron: [steady] Number four. Your doctor gave you a time on Friday. Tell me your plan. Use the verb see.
+Teacher: [steady] The word are comes before you. What are you doing next week?
+Teacher: [steady] Number four. Your doctor gave you a time on Friday. Tell me your plan. Use the verb see.
 [pause 3]
-Narron: [steady] The time is fixed. I'm seeing the doctor on Friday.
-Narron: [steady] Number five. Is your brother coming tonight? Give a short answer with no.
+Teacher: [steady] The time is fixed. I'm seeing the doctor on Friday.
+Teacher: [steady] Number five. Is your brother coming tonight? Give a short answer with no.
 [pause 3]
-Narron: [steady] Your brother means he. No, he isn't.
-Narron: [steady] So remember. Am, is, or are, a verb with I N G, and a time. I'm meeting Jane on Saturday.
-Narron: [steady] Say not for a no sentence. To ask, put am, is, or are first. What are you doing tomorrow morning?
-Narron: [warmly] In our podcast, a man called Minjun gets ready for his father's visit. His father is flying to America.
-Narron: [steady] Minjun says, His flight is arriving at seven fifteen. My father is buying his own ticket tomorrow morning.
-Narron: [steady] Listen for this. Where is Minjun going tonight, and why?
-Narron: [warmly] The podcast is next. See you there.
+Teacher: [steady] Your brother means he. No, he isn't.
+Teacher: [steady] So remember. Am, is, or are, a verb with I N G, and a time. I'm meeting Jane on Saturday.
+Teacher: [steady] Say not for a no sentence. To ask, put am, is, or are first. What are you doing tomorrow morning?
+Teacher: [warmly] In our podcast, a man called Minjun gets ready for his father's visit. His father is flying to America.
+Teacher: [steady] Minjun says, His flight is arriving at seven fifteen. My father is buying his own ticket tomorrow morning.
+Teacher: [steady] Listen for this. Where is Minjun going tonight, and why?
+Teacher: [warmly] The podcast is next. See you there.

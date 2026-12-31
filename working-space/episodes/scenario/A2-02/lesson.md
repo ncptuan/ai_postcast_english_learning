@@ -1,11 +1,11 @@
 # A2-02 — Lesson: will and going to
 
-Bậc A2. Một giọng: Narron. Bài chung về will và going to, dạy trọn 17 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A2-02-lesson.txt](script/A2-02-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A2. Một giọng: Teacher. Bài chung về will và going to, dạy trọn 17 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A2-02-lesson.txt](script/A2-02-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Cách đọc cột Bảng
 
 - **Viết:** chữ chạy theo từng từ đang nói. Từ **in đậm** dùng phấn màu.
-- **Vẽ:** nét bắt đầu đúng lúc Narron gọi tên vật.
+- **Vẽ:** nét bắt đầu đúng lúc Teacher gọi tên vật.
 - **Lau:** xoá phần được nêu.
 - **Lặng 3 giây:** bảng đứng yên. Trong file txt là dòng `[pause 3]` ngay sau câu hỏi.
 
@@ -13,20 +13,20 @@ Bậc A2. Một giọng: Narron. Bài chung về will và going to, dạy trọn
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | You open the fridge, and there's no milk. You want to tell your friend that you can get some. What do you say? | Vẽ tủ lạnh trống bằng một cái hộp mở và hai người. Viết `There's no milk.` |
-| 2 | I'll buy some. We often use will or going to when we talk about the future. I'm Narron, and today we'll learn them, part by part. | Viết `I'll buy some.`, rồi hai đầu cột **will** và **going to** |
+| 2 | I'll buy some. We often use will or going to when we talk about the future. Today we'll learn them, part by part. | Viết `I'll buy some.`, rồi hai đầu cột **will** và **going to** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. When did you decide? Did you decide before now? Use going to for that plan. Did you decide right now? The word will is for that. | Lau hết. Vẽ đường thời gian, chấm **now**. Viết `When did you decide?`. Bên trái `before now` và **going to**; ở chấm `right now` và **will** |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, what does it look like? We start with the plan form. Use am, is, or are, then going to, then a verb. | Lau hết. Viết `1. What does it look like?` và `am / is / are + going to + verb` |
 | 5 | I'm going to phone Mum after dinner. He's going to buy a car. They're going to watch a film. | Ba dòng dưới công thức, gạch dưới **I'm**, **He's**, **They're** |
@@ -42,14 +42,14 @@ Bậc A2. Một giọng: Narron. Bài chung về will và going to, dạy trọn
 
 ### 3. Bản đồ: cách tạo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 15 | Next, how do we make it? After going to, the verb does not change. He's going to buy a car. Say buy, not buys. | Lau hết. Viết `2. How do we make it?`, `He's going to buy a car.`, gạch dưới **buy**; viết `buys` rồi gạch bỏ ngay |
 | 16 | It's the same after the word will. She'll help you. Say help, not helps. Don't put the word to before that verb. | Thêm `She'll help you.`, gạch dưới **help**; viết `helps` rồi gạch bỏ ngay. Viết `no to` |
 
 ### 3. Bản đồ: dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 17 | Now, when do we use them? One, use going to for a plan from before now. | Lau hết. Viết `3. When?`, **plan**, `before now`, **going to** |
 | 18 | You talked with your friend John last week, and you chose a day. I'm going to see John on Saturday. | Vẽ tờ lịch, khoanh Saturday. Viết `I'm going to see John on Saturday.` |
@@ -61,20 +61,20 @@ Bậc A2. Một giọng: Narron. Bài chung về will và going to, dạy trọn
 
 ### 3. Bản đồ: dấu hiệu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 24 | Which words go with them? Think of tonight, tomorrow, this weekend, and on Saturday. They tell when, and they usually stand at the end. | Lau hết. Viết `4. When?`, cột `tonight`, `tomorrow`, `this weekend`, `on Saturday` |
 | 25 | These words don't choose the form for you. A friend looks at the dirty plates. You decide now and say, I'll do it after dinner. | Giữ cột. Viết `I'll do it after dinner.`, gạch dưới **after dinner**, vẽ bữa tối |
 
 ### 3. Bản đồ: không dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 26 | When do we not use the word will? For a plan from before. Yesterday you chose to phone your friend Louisa, so say, I'm going to call Louisa tonight. | Lau hết. Viết `5. A plan from before`, `I'm going to call Louisa tonight.`, gạch dưới **going to** |
 
 ### 3. Bản đồ: lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 27 | Last, three mistakes. One. Don't say, I going to phone. Say, I'm going to phone. The word am must be there. | Lau hết. Viết `6. Mistakes`, `I going to phone.` rồi gạch bỏ ngay. Viết **I'm going to phone.** |
 | 28 | Two. Don't say, I'll to buy. Say, I'll buy. | Viết `I'll to buy.`, gạch **to** ngay. Viết **I'll buy.** và giữ đứng ít nhất hai giây |
@@ -83,7 +83,7 @@ Bậc A2. Một giọng: Narron. Bài chung về will và going to, dạy trọn
 
 ### 4. Phần tự làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 31 | Now it's your turn. Say your answer out loud. | Lau hết. Viết `Your turn` |
 | 32 | Number one. He, blank, going to buy a new phone. Am, is, or are? | Viết `1. He ___ going to buy a new phone.` **Lặng 3 giây sau câu này** |
@@ -99,7 +99,7 @@ Bậc A2. Một giọng: Narron. Bài chung về will và going to, dạy trọn
 
 ### 5. Sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 42 | So remember. Use going to for a plan from before. Use the word will for a new choice, help, or a promise. I'm going to phone Mum after dinner. I'll help you. | Lau hết. Hai cột: **going to**, `before`, `I'm going to phone Mum after dinner.`; **will**, `now, help, promise`, `I'll help you.` |
 | 43 | In our podcast, a man called Bruno is waiting for a train, and tonight he can't be late. | Lau hết. Vẽ ghế, người ngồi, tờ vé. Viết `Bruno` |

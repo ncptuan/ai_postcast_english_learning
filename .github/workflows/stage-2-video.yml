@@ -21,7 +21,7 @@ on:
         description: "Podcast: số các câu cần đọc lại, ví dụ 14,33. Các câu khác giữ nguyên"
         default: ""
       redo_lesson:
-        description: "Lesson: số các câu cần đọc lại"
+        description: "Lesson: số các câu cần đọc lại. Giọng lesson đọc lại y hệt, muốn khác thì sửa lời"
         default: ""
       again:
         description: "Làm lại dù video đã được duyệt"

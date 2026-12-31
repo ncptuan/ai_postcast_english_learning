@@ -296,6 +296,12 @@ class LessonOnly(unittest.TestCase):
 
 
 class Pack(unittest.TestCase):
+    def test_a_lesson_does_not_say_it_is_narron(self):
+        """Another voice reads the lesson. The podcast may say it, and the label is not speech."""
+        for line in ("Teacher: [warmly] Hi, I'm Narron. Today we start.", "Teacher: My name is Narron."):
+            self.assertTrue(checks.NOT_NARRON.search(line))
+        self.assertFalse(checks.NOT_NARRON.search("Teacher: [warmly] Hi. Today we start."))
+
     def test_the_sheet_has_the_title_of_the_new_script(self):
         want, got = checks.titles(REAL, "A2-03", "lesson")
         self.assertEqual(want, got)

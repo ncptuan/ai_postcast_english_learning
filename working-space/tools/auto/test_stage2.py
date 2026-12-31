@@ -295,6 +295,15 @@ class Takes(unittest.TestCase):
         *_, heard, _, again = self.go()
         self.assertEqual((list(heard), again), ([2], []))
 
+    def test_a_lesson_is_not_read_again(self):
+        """Its voice is a Kokoro voice too, whatever the podcast's Narron is."""
+        ep = self.ws / "episodes/scenario/A2-99"
+        (ep / "script/A2-99-lesson.txt").write_text("Teacher: one two three four.\nTeacher: five six.\nTeacher: nine ten.\n")
+        (self.ws / "tools/voice/lesson_voices.json").write_text(json.dumps({"Teacher": {"kokoro": "af_heart"}}))
+        self.wrong = {(1, "1"): 4}
+        *_, heard, _, again = stage2.best_takes("A2-99", "lesson", self.ws, 1, [])
+        self.assertEqual((list(heard), again), ([1], []))
+
     def test_the_best_reading_is_kept(self):
         self.wrong = {(1, "1"): 3, (1, "101"): 4, (1, "102"): 4}
         self.go()
@@ -347,9 +356,10 @@ class Rest(unittest.TestCase):
         (ep / "script").mkdir(parents=True)
         (ep / "podcast").mkdir()
         (ep / "script/A2-99.txt").write_text("Narron: Hi.\nZoé: Hello.\n")
-        (ep / "script/A2-99-lesson.txt").write_text("Narron: Hi.\n")
+        (ep / "script/A2-99-lesson.txt").write_text("Teacher: Hi.\n")
         (ep / "podcast/guest_into.md").write_text("| Mục | Giá trị |\n| --- | --- |\n| Tên | Zoé |\n| Giới tính | nữ |\n")
         before = json.loads((ws / stage2.VOICES).read_text())
+        self.assertEqual(stage2.cast(ws, "A2-99", ("lesson",)), {})   # Teacher is not a guest
         added = stage2.cast(ws, "A2-99")
         self.assertTrue(added["Zoé"].startswith("af_"))
         self.assertEqual(json.loads((ws / stage2.VOICES).read_text()), before | {"Zoé": {"kokoro": added["Zoé"]}})

@@ -1,8 +1,9 @@
-import json
 import unittest
 from pathlib import Path
 
 from local_engine import LocalBackend, pieces
+from render_dialogue import side_of
+from voicebox_engine import voices_of
 
 HERE = Path(__file__).resolve().parent
 
@@ -32,9 +33,17 @@ class LocalEngineTest(unittest.TestCase):
         self.assertEqual(engine.reading("kokoro", "I work. You work."), "")
 
     def test_every_speaker_has_a_local_voice(self):
-        voices = json.loads((HERE / "voicebox_voices.json").read_text())
-        for name, spec in voices.items():
-            LocalBackend().resolve(name, spec)
+        for side in ("podcast", "lesson"):
+            for name, spec in voices_of(HERE, side).items():
+                LocalBackend().resolve(name, spec)
+
+    def test_only_the_podcast_has_narrons_own_voice(self):
+        podcast, lesson = voices_of(HERE, "podcast"), voices_of(HERE, "lesson")
+        self.assertEqual(podcast["Narron"]["profile"], "Narron")
+        self.assertEqual(list(lesson), ["Teacher"])
+        self.assertIn("kokoro", lesson["Teacher"])
+        self.assertNotIn("Teacher", podcast)
+        self.assertEqual([side_of(Path(f"{n}.txt")) for n in ("A1-05", "A1-05-lesson", "episode.example")], ["podcast", "lesson", "podcast"])
 
     def test_unknown_profile_stops(self):
         with self.assertRaises(SystemExit):

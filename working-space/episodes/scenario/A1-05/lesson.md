@@ -1,25 +1,25 @@
 # A1-05 — Lesson: in, on, at, directions and commands
 
-Bậc A1. Một giọng: Narron. Bài chung về giới từ nơi chốn, chỉ đường và câu mệnh lệnh; dạy trọn 19 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-05-lesson.txt](script/A1-05-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Teacher. Bài chung về giới từ nơi chốn, chỉ đường và câu mệnh lệnh; dạy trọn 19 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-05-lesson.txt](script/A1-05-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | A new neighbour asks you, where is the bank? You know where it is. But how do you say it? | Vẽ hai người. Viết `where is the bank?` |
-| 2 | I'm Narron. Today you'll learn to say where things are, and how to show someone the way. | Vẽ dấu ghim. Viết **where**, rồi **the way** |
+| 2 | Today you'll learn to say where things are, and how to show someone the way. | Vẽ dấu ghim. Viết **where**, rồi **the way** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. Small words like in, on, and at tell where. And to tell someone the way, start with the verb. | Lau hết. Viết **in**, **on**, **at** cạnh một cái hộp. Viết **verb** cạnh một mũi tên |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, what does it look like? Put the small word before a noun. In the kitchen. On the desk. At school. | Lau hết. Viết `1. What does it look like?`. Ba dòng: **in** `the kitchen`, **on** `the desk`, **at** `school` |
 | 5 | To ask about a place, start with where. Where is the bank? It's on the High Street. | Lau hết. Viết `Where is the bank?`, rồi `It's on the High Street.`, vẽ con phố |
@@ -31,14 +31,14 @@ Bậc A1. Một giọng: Narron. Bài chung về giới từ nơi chốn, chỉ 
 
 ### 3. Bản đồ: cách tạo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 11 | How do we make these sentences? Start with the verb. Open, sit, turn, go. They're all verbs. | Lau hết. Viết `2. How do we make it?`. Cột **verb**: `open`, `sit`, `turn`, `go` |
 | 12 | Don't say you. To tell a friend to do it, we don't usually say, you open the door. We say, open the door. | Viết `you open the door`, gạch bỏ chữ **you**. Để lại `open the door` |
 
 ### 3. Bản đồ: dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 13 | Next, when do we use each word? Use in when something is inside. I am in the kitchen. | Lau hết. Viết `3. When?`, **in**, vẽ hộp có người bên trong. Viết `I am in the kitchen.` |
 | 14 | The same word goes with a city or a country. They live in Helsinki. My friends live in Vietnam. | Vẽ thành phố. Viết `They live in Helsinki.` và `My friends live in Vietnam.` |
@@ -62,20 +62,20 @@ Bậc A1. Một giọng: Narron. Bài chung về giới từ nơi chốn, chỉ 
 
 ### 3. Bản đồ: dấu hiệu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 32 | Now, some groups of words to learn as one piece. At home, at school, at work. | Lau hết. Viết `4. Learn these`. Cột: `at home`, `at school`, `at work` |
 | 33 | With these, we usually don't use the word the. I'm at home. My sister is at school. | Thêm `I'm at home.` và `My sister is at school.` cạnh cột |
 
 ### 3. Bản đồ: không dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 34 | When do we not say on? A car is small, so we say in. In a car, in a taxi. | Lau hết. Viết `5. Be careful`. Vẽ xe buýt ghi **on**, xe con ghi **in**. Viết `in a car`, `in a taxi` |
 
 ### 3. Bản đồ: lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 35 | Here are some common mistakes. Don't say, in the left. Don't say, at the left. Say on the left. | Lau hết. Viết `in the left` và gạch, `at the left` và gạch. Viết **on the left**, đánh dấu đúng |
 | 36 | Don't say, on Helsinki. Helsinki is a city, so say in Helsinki. | Lau hết. Viết `on Helsinki`, gạch. Viết **in Helsinki** |
@@ -83,7 +83,7 @@ Bậc A1. Một giọng: Narron. Bài chung về giới từ nơi chốn, chỉ 
 
 ### 4. Thử làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 38 | Now it's your turn. Say your answer before I do. | Lau hết. Viết `Your turn` |
 | 39 | Number one. You can't find your keys. Then you see them on top of the table. My keys are, blank, the table. | Vẽ bàn, chìa khoá trên mặt bàn. Viết `1. My keys are ___ the table.` |
@@ -97,7 +97,7 @@ Bậc A1. Một giọng: Narron. Bài chung về giới từ nơi chốn, chỉ 
 
 ### 5. Sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 47 | So, use in for inside, on for a surface or a street, and at for a point. To show the way, start with the verb. | Lau hết. Ba khối: **in** và hộp, **on** và mặt bàn, **at** và dấu ghim. Dưới là **verb** và mũi tên |
 | 48 | Say one whole sentence with me. Go to the end of the road and turn right. | Viết `Go to the end of the road and turn right.` |

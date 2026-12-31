@@ -1,59 +1,59 @@
-Narron: [clear] It's Monday morning. A friend asks, what did you do yesterday? You want to talk about your day. How do you say it?
-Narron: [warmly] I'm Narron, and today we'll learn the past simple, part by part.
-Narron: [steady] Here is the big idea. The past simple is for something that happened before now, and it's finished.
-Narron: [clear] First, what does it look like? To say what happened, use the past form of the verb. I worked. She worked. They worked.
-Narron: [steady] The verb stays the same for everyone. I, you, he, she, it, we, and they.
-Narron: [steady] To say no, use the word didn't, and then the simple verb. I didn't work. They didn't work.
-Narron: [steady] It's the same for he and she. Think of a friend. She didn't call.
-Narron: [steady] To ask, start with the word did. Then the person, then the simple verb. Did they work? Did he call?
-Narron: [steady] It can be a thing, not a person. Did the film start?
-Narron: [steady] Now the short answer. Did you go to the cinema? Yes, I did.
-Narron: [steady] Did you sleep well? No, I didn't.
-Narron: [clear] Now look at them together. I worked. I didn't work. Did you work? Yes, I did.
-Narron: [steady] Do you want to ask what, or where? Put that word first, before the word did. What did you do yesterday?
-Narron: [steady] Or ask about a place. Where did you go?
-Narron: [clear] Next, how do we make the past form? With most verbs, add E, D. Watch, watched. I watched a film on Saturday.
-Narron: [steady] If the verb ends in E, just add D. Live, lived. I lived in Paris for six months.
-Narron: [steady] Watch the spelling. Stop, stopped. Write P two times. The bus stopped at my school.
-Narron: [steady] Study, studied. The Y changes to I. I studied English last night.
-Narron: [steady] But in play, the Y stays. Play, played. We played tennis on Sunday.
-Narron: [clear] Now listen to the end of three words. Worked ends with a T sound. Played ends with a D sound.
-Narron: [steady] Wanted is different. We hear one more part. Wanted. I wanted a coffee.
-Narron: [steady] Some verbs don't use E, D. They have their own past form. Go, went. After lunch, we went to a park.
-Narron: [steady] See, saw. Eat, ate. I saw my friend. We ate pizza.
-Narron: [steady] Buy, bought. Do, did. I bought a dictionary. I did my homework last night.
-Narron: [steady] Have, had. Get, got. Say, said. I got home at six. She said yes.
-Narron: [steady] Break, broke. Fall, fell. She fell and broke her leg.
-Narron: [clear] The verb read is special. In the past, it looks the same, but it sounds like the color red. I read that book last year.
-Narron: [clear] Now, when do we use it? When the time is finished. It can be one time, or many times.
-Narron: [steady] Think about your last holiday. We went to the beach. We played tennis. The holiday is over now.
-Narron: [steady] Which words go with it? Words that tell a finished time. Yesterday. Last week. Last year.
-Narron: [steady] The word ago comes after the time. Two days ago. She called me two days ago.
-Narron: [steady] These words often go at the end. He met his friend last week. We didn't go home after work yesterday.
-Narron: [clear] When do we not use the word did? With the verb be. Say, I was at home. Were you at home? Don't say, Did you was at home.
-Narron: [steady] For a thing you do every day now, we don't use the past form. I work every day. But for one day that is finished, say, I worked yesterday.
-Narron: [clear] Last, the mistakes. After did or didn't, don't use the past form. The word did already shows the past.
-Narron: [steady] Don't say, they didn't went. Say, they didn't go. They didn't go to Spain last year.
-Narron: [steady] It's the same with see. Don't say, I didn't saw you. Say, I didn't see you yesterday.
-Narron: [steady] And in a question, don't say, did you watched? Say, Did you watch?
-Narron: [steady] One more. After the word to, keep the simple verb. Don't say, I went to saw a film. Say, I went to see a film.
-Narron: [warmly] Now it's your turn. Say your answer out loud.
-Narron: [steady] Number one. Today she buys bread. And yesterday? She, blank, bread.
+Teacher: [clear] It's Monday morning. A friend asks, what did you do yesterday? You want to talk about your day. How do you say it?
+Teacher: [warmly] Today we'll learn the past simple, part by part.
+Teacher: [steady] Here is the big idea. The past simple is for something that happened before now, and it's finished.
+Teacher: [clear] First, what does it look like? To say what happened, use the past form of the verb. I worked. She worked. They worked.
+Teacher: [steady] The verb stays the same for everyone. I, you, he, she, it, we, and they.
+Teacher: [steady] To say no, use the word didn't, and then the simple verb. I didn't work. They didn't work.
+Teacher: [steady] It's the same for he and she. Think of a friend. She didn't call.
+Teacher: [steady] To ask, start with the word did. Then the person, then the simple verb. Did they work? Did he call?
+Teacher: [steady] It can be a thing, not a person. Did the film start?
+Teacher: [steady] Now the short answer. Did you go to the cinema? Yes, I did.
+Teacher: [steady] Did you sleep well? No, I didn't.
+Teacher: [clear] Now look at them together. I worked. I didn't work. Did you work? Yes, I did.
+Teacher: [steady] Do you want to ask what, or where? Put that word first, before the word did. What did you do yesterday?
+Teacher: [steady] Or ask about a place. Where did you go?
+Teacher: [clear] Next, how do we make the past form? With most verbs, add E, D. Watch, watched. I watched a film on Saturday.
+Teacher: [steady] If the verb ends in E, just add D. Live, lived. I lived in Paris for six months.
+Teacher: [steady] Watch the spelling. Stop, stopped. Write P two times. The bus stopped at my school.
+Teacher: [steady] Study, studied. The Y changes to I. I studied English last night.
+Teacher: [steady] But in play, the Y stays. Play, played. We played tennis on Sunday.
+Teacher: [clear] Now listen to the end of three words. Worked ends with a T sound. Played ends with a D sound.
+Teacher: [steady] Wanted is different. We hear one more part. Wanted. I wanted a coffee.
+Teacher: [steady] Some verbs don't use E, D. They have their own past form. Go, went. After lunch, we went to a park.
+Teacher: [steady] See, saw. Eat, ate. I saw my friend. We ate pizza.
+Teacher: [steady] Buy, bought. Do, did. I bought a dictionary. I did my homework last night.
+Teacher: [steady] Have, had. Get, got. Say, said. I got home at six. She said yes.
+Teacher: [steady] Break, broke. Fall, fell. She fell and broke her leg.
+Teacher: [clear] The verb read is special. In the past, it looks the same, but it sounds like the color red. I read that book last year.
+Teacher: [clear] Now, when do we use it? When the time is finished. It can be one time, or many times.
+Teacher: [steady] Think about your last holiday. We went to the beach. We played tennis. The holiday is over now.
+Teacher: [steady] Which words go with it? Words that tell a finished time. Yesterday. Last week. Last year.
+Teacher: [steady] The word ago comes after the time. Two days ago. She called me two days ago.
+Teacher: [steady] These words often go at the end. He met his friend last week. We didn't go home after work yesterday.
+Teacher: [clear] When do we not use the word did? With the verb be. Say, I was at home. Were you at home? Don't say, Did you was at home.
+Teacher: [steady] For a thing you do every day now, we don't use the past form. I work every day. But for one day that is finished, say, I worked yesterday.
+Teacher: [clear] Last, the mistakes. After did or didn't, don't use the past form. The word did already shows the past.
+Teacher: [steady] Don't say, they didn't went. Say, they didn't go. They didn't go to Spain last year.
+Teacher: [steady] It's the same with see. Don't say, I didn't saw you. Say, I didn't see you yesterday.
+Teacher: [steady] And in a question, don't say, did you watched? Say, Did you watch?
+Teacher: [steady] One more. After the word to, keep the simple verb. Don't say, I went to saw a film. Say, I went to see a film.
+Teacher: [warmly] Now it's your turn. Say your answer out loud.
+Teacher: [steady] Number one. Today she buys bread. And yesterday? She, blank, bread.
 [pause 3]
-Narron: [steady] Bought. Buy has its own past form. She bought bread.
-Narron: [steady] Number two. He played football. Now make a question.
+Teacher: [steady] Bought. Buy has its own past form. She bought bread.
+Teacher: [steady] Number two. He played football. Now make a question.
 [pause 3]
-Narron: [steady] Put the word did first, and say play. Did he play football?
-Narron: [steady] Number three. I work late every day. But yesterday? Say the sentence.
+Teacher: [steady] Put the word did first, and say play. Did he play football?
+Teacher: [steady] Number three. I work late every day. But yesterday? Say the sentence.
 [pause 3]
-Narron: [steady] Yesterday is finished, so say worked. I worked late yesterday.
-Narron: [steady] Number four. The car, blank, at my door. Use the verb stop, in the past.
+Teacher: [steady] Yesterday is finished, so say worked. I worked late yesterday.
+Teacher: [steady] Number four. The car, blank, at my door. Use the verb stop, in the past.
 [pause 3]
-Narron: [steady] Stopped, with two Ps. The car stopped at my door.
-Narron: [steady] Number five. Now you. Say one thing you did yesterday. Start with I.
+Teacher: [steady] Stopped, with two Ps. The car stopped at my door.
+Teacher: [steady] Number five. Now you. Say one thing you did yesterday. Start with I.
 [pause 3]
-Narron: [warmly] Here is mine. I cooked rice yesterday.
-Narron: [steady] So remember. I worked. I didn't work. Did you work? After did and didn't, use the simple verb. She fell and broke her leg.
-Narron: [warmly] In our podcast, a woman called Ewa took two children to see a film.
-Narron: [steady] Later, they went to a doctor. There, one child, a boy, held something. Hold, held. What was it? Listen for the words, he held.
-Narron: [warmly] The podcast is next. See you there.
+Teacher: [warmly] Here is mine. I cooked rice yesterday.
+Teacher: [steady] So remember. I worked. I didn't work. Did you work? After did and didn't, use the simple verb. She fell and broke her leg.
+Teacher: [warmly] In our podcast, a woman called Ewa took two children to see a film.
+Teacher: [steady] Later, they went to a doctor. There, one child, a boy, held something. Hold, held. What was it? Listen for the words, he held.
+Teacher: [warmly] The podcast is next. See you there.

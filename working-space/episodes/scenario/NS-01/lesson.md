@@ -1,26 +1,26 @@
 # NS-01 — Lesson: hiểu trước, rồi mới nói lại
 
-Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-01-lesson.txt](script/NS-01-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
+Bậc A2. Một giọng: Teacher. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-01-lesson.txt](script/NS-01-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
 
 ## Kịch bản
 
 ### 1. Chỗ hay vướng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | You hear an English message. You copy it right away. But you do not know what it means. | Vẽ điện thoại đang phát audio. Viết `copy`, rồi dấu hỏi lớn khi nói “means” |
-| 2 | Hi, I'm Narron. Today we practice shadowing. That means copying a voice. But first, you understand it. | Lau dấu hỏi. Viết **shadowing**, `= copying a voice`, rồi `first, understand` |
+| 2 | Hi. Today we practice shadowing. That means copying a voice. But first, you understand it. | Lau dấu hỏi. Viết **shadowing**, `= copying a voice`, rồi `first, understand` |
 
 ### 2. Cách làm: ba bước
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | The order comes from one writer's post. First you understand, then you copy. One, take notes. Two, check the script. Three, copy the voice. | Lau hết. Viết danh sách `1. take notes`, `2. check the script`, `3. copy the voice`. Danh sách đứng ở góc bảng đến hết phần 4; bước đang làm được tô sáng |
 | 4 | The script is the written words. In a video, that can be the subtitles. | Giữ danh sách. Viết `script = written words`, rồi `subtitles` |
 
 #### Bước một: nghe và ghi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 5 | Step one. First, play the audio and take notes on what you notice, words you could hear, and parts you couldn't hear. | Giữ danh sách, tô bước 1. Lau hai dòng từ. Viết ba đầu dòng `what you notice`, `words you could hear`, `parts you couldn't hear` |
 | 6 | So make three lines. First, what you notice. Maybe the voice is fast. Write, fast. | Viết `fast` cạnh dòng một |
@@ -29,7 +29,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 #### Bước hai: đối chiếu chữ
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 9 | Step two. Now open the script. Listen to the audio again while checking it against the script. | Lau ba dòng, giữ danh sách, tô bước 2. Vẽ `paper` cạnh điện thoại, mũi tên hai chiều giữa hai hình |
 | 10 | Follow the words with your eyes. Find the parts you missed. | Viết `listen + look`, rồi `missed parts` |
@@ -40,15 +40,15 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 #### Bước ba: copy the voice
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 15 | Step three, copy the voice. Here is an easy way. Listen to the whole sentence. Stop the audio. Then say it. | Lau, giữ danh sách, tô bước 3. Viết `listen`, `stop`, `say it` nối bằng mũi tên |
 | 16 | The writer says shadowing is simple. You copy the English you hear, just as it is. Keep the same speed. | Viết `just as it is`, rồi `same speed` |
 | 17 | The writer also says, if you do not know the meaning, copying does not help much. | Lau các dòng dưới. Viết **meaning first** |
 
-### 3. Narron làm mẫu
+### 3. Teacher làm mẫu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 18 | Watch me first. I only listen. | Lau, giữ danh sách, tô bước 1. Viết `Listen` |
 | 19 | Can you call the doctor before lunch? | Không viết câu |
@@ -59,7 +59,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 ### 4. Người xem làm theo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 24 | Your turn. Get a pen and some paper. | Lau câu mẫu và ghi chép, giữ danh sách, tô bước 1. Viết `Your turn`. **Lặng 3 giây sau câu này** |
 | 25 | First, just listen. | Viết `listen` |
@@ -74,7 +74,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 ### 5. Ngày mai
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 34 | Now, tomorrow. Take a short audio with a script. Two or three sentences are enough. You can use a part of our podcast. The words are on the screen, so do not look the first time. | Lau hết. Viết **Tomorrow**, dòng `1. a short audio + script (2–3 sentences)`, dưới đó `our podcast: don't look first` |
 | 35 | Listen and write three lines. Open the script, find new words, and follow the voice. | Thêm `2. listen, write 3 lines`, `3. open the script, new words, follow` |
@@ -83,7 +83,7 @@ Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). 
 
 ### 6. Tổng kết và nối sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 38 | So remember. Take notes. Check the script. Then copy the voice. First you understand, then you copy. | Lau hết. Ba bước thành danh sách, cả câu `First you understand, then you copy.` bên dưới |
 | 39 | Now hear it in a story. In our podcast, Leila gets a voice message from her mother. She copies it right away, with no notes. Then she buys the wrong meat. | Lau hết. Vẽ điện thoại |

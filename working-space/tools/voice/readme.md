@@ -4,7 +4,7 @@ Có hai cách. Cả hai đọc `episodes/scenario/{ID}/script/{ID}.txt` và ghi 
 
 | Cách | Chi phí | Giọng gán ở |
 |---|---|---|
-| **Voicebox** (chạy trên máy) | Không tốn phí | `voicebox_voices.json` |
+| **Voicebox** (chạy trên máy) | Không tốn phí | `voicebox_voices.json`; lesson: `lesson_voices.json` |
 | **ElevenLabs** (mặc định của script) | Tính phí | `voices.json` |
 
 Các lệnh ở mục A chạy từ **gốc repo**.
@@ -49,7 +49,8 @@ Một dòng riêng `[pause 3]` chèn 3 giây lặng sau lượt ngay trên nó. 
 
 ### Giọng
 
-- Narron dùng giọng clone, chạy bằng Chatterbox Turbo.
+- Podcast: Narron dùng giọng clone, chạy bằng Chatterbox Turbo.
+- Lesson: không dùng giọng Narron. Kịch bản ghi `Teacher:`, và `lesson_voices.json` gán nhãn đó cho giọng Mỹ chuẩn `af_heart` (Kokoro). Muốn đổi giọng cho mọi lesson, sửa một dòng trong file này. Giọng này đọc lại một câu luôn y hệt, muốn khác thì sửa lời.
 - Khách dùng giọng Kokoro, chọn theo giới tính và tuổi. Skill `narron-episode` tự thêm khách mới vào `voicebox_voices.json`. Danh sách giọng được chọn nằm ở `kokoro_pool.json`.
 - Muốn đổi giọng một khách, sửa `voice_id` của họ trong `voicebox_voices.json`. Nghe mẫu các giọng ở `out/voicebox-test/kokoro-voices/` (thư mục này không theo git).
 - Voicebox không giả accent theo quốc tịch. Tập nào cần đúng accent thì dùng ElevenLabs.

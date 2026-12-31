@@ -25,9 +25,9 @@ Order in one run: pair file, podcast, lesson, link check.
 
 ## 2. Lesson script
 
-Write `episodes/scenario/{ID}/lesson.md`: a table `| # | Lời Narron | Bảng |`, numbered from 1 through the whole file, in the parts below. The Bảng cell says what the board does: viết, vẽ, gạch, lau, để trống.
+Write `episodes/scenario/{ID}/lesson.md`: a table `| # | Lời giảng | Bảng |`, numbered from 1 through the whole file, in the parts below. The Bảng cell says what the board does: viết, vẽ, gạch, lau, để trống.
 
-Then write `episodes/scenario/{ID}/script/{ID}-lesson.txt` from the Lời column: one `Narron: [tag] words` line per row, same words, same order, with delivery tags as in `A2-03-lesson.txt`. A `[pause 3]` line goes right after each question and before its answer.
+Then write `episodes/scenario/{ID}/script/{ID}-lesson.txt` from the Lời column: one `Teacher: [tag] words` line per row, same words, same order, with delivery tags as in `A2-03-lesson.txt`. A `[pause 3]` line goes right after each question and before its answer.
 
 **The lesson teaches the point, not the podcast.** Someone who never hears the podcast must be able to use the point in their own life after this video. "The podcast does not have it" is never a reason to leave something out.
 
@@ -55,12 +55,12 @@ Grammar lesson (A1 to C2), in this order:
 
 Rules for every lesson:
 
-1. Narron only. Easy English: one idea in a sentence, words of this level.
+1. One speaker only, `Teacher:`. Narron is the podcast's host and is not in the lesson. Easy English: one idea in a sentence, words of this level. The label is not spoken, and the lesson never says `I'm Narron`: another voice reads it. Open with the point: `Today we'll learn the past simple, part by part.` A1-01 was posted with it; do not copy that.
 2. Forms and rules come only from the lesson file. Its wrong-use section supplies the "be careful" parts.
 3. The explanation matches the picture. If the point is the table, do not point at the chair.
-4. The board writes only words Narron says. Three things may stand there unspoken: numbering, the heads of columns (V1 V2 V3), and the podcast card. The recap is the one place old words come back.
+4. The board writes only words Teacher says. Three things may stand there unspoken: numbering, the heads of columns (V1 V2 V3), and the podcast card. The recap is the one place old words come back.
 5. Verb forms and signal words go on the board as columns, so the viewer can stop the video and copy them. The yes sentence, the no sentence, the question and the short answer stand there together once, and stay until the talk leaves the form.
-6. The last row's Bảng cell is always `Thẻ podcast {ID}`. Narron does not have to say the ID; the board has to show it.
+6. The last row's Bảng cell is always `Thẻ podcast {ID}`. Teacher does not have to say the ID; the board has to show it.
 7. Do not tell how the podcast ends. Do not say the answer words.
 8. A wrong sentence is called wrong where it appears, in the opening too: `Don't say, she have.` before it, or a strike on the board before the next line. A viewer who looks up for one second must not learn it as right.
 9. A person of the podcast is introduced before the name is used alone: `In our podcast, a new student, Aino, is looking for her hotel.`
@@ -74,7 +74,7 @@ NS lesson (a way of practising, not grammar; 400 to 650 spoken words, no map). T
    | --- | --- |
    | 1. The mistake | where learners go wrong when they practise, in one picture they recognise |
    | 2. The method | two or three steps, as a list on the board. The list stays until the whole list has been said. Then each step: what to do, with what, how long |
-   | 3. The model | Narron does it with one short sentence |
+   | 3. The model | Teacher does it with one short sentence |
    | 4. You do it | at least two turns with `[pause …]`, done **the way that NS lesson file describes**. Every step that can be tried inside a video is tried once |
    | 5. Tomorrow | what to take (which clip, how long), the steps, how many times, and what to look at to know it worked. A list on the board. The word `tomorrow` is said |
    | 6. To the podcast | the steps again and one whole sentence that is the rule of the method (`First you understand, then you copy.`), then one thing to listen for |

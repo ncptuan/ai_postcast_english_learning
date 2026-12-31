@@ -1,25 +1,25 @@
 # A1-04 — Lesson: there is, there are
 
-Bậc A1. Một giọng: Narron. Dạy trọn 15 mục của bản đồ trong [spec.md](spec.md): there is / there are, sở hữu, tính từ thông dụng; xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-04-lesson.txt](script/A1-04-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Teacher. Dạy trọn 15 mục của bản đồ trong [spec.md](spec.md): there is / there are, sở hữu, tính từ thông dụng; xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-04-lesson.txt](script/A1-04-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | You see a letter on the table. You want to tell your sister that it is there. You know the words letter and table. But how do you start? | Vẽ cái bàn và lá thư trên bàn. Viết `letter`, `table`, rồi một dấu hỏi lớn ở chỗ đầu câu |
-| 2 | I'm Narron, and today we'll learn there is and there are, part by part. | Viết **There** vào ô trống. Lau sau câu này, rồi viết **there is / there are** |
+| 2 | Today we'll learn there is and there are, part by part. | Viết **There** vào ô trống. Lau sau câu này, rồi viết **there is / there are** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. We say there is for one, and there are for two or more. | Lau hết. Vẽ một cái túi cạnh `there is`, hai cái túi cạnh `there are` |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, what does it look like? There is a restaurant in the station. There are two shops in the village. | Lau hết. Viết hai câu, một dưới một. Vẽ nhà ga, hai cửa hàng |
 | 5 | One restaurant, so we say there is. Two shops, so we say there are. When we speak, we often say there's. | Gạch dưới **is** và **are**. Viết `there is` → `there's` |
@@ -36,7 +36,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 15 mục của bản đồ trong [
 
 ### 3. Bản đồ: cách tạo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 16 | Next, whose is it? These small words go before a thing, and tell us whose. I, my. You, your. | Lau hết. Viết `Whose?`, rồi bảng hai cột: `I` → **my**, `you` → **your** |
 | 17 | He, his. She, her. | Thêm hàng `he` → **his**, `she` → **her** |
@@ -49,7 +49,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 15 mục của bản đồ trong [
 
 ### 3. Bản đồ: dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 24 | Now, when do we use there is? To tell someone that a person or a thing is in a place. There's a man at the door. | Lau hết. Vẽ cửa, một người. Viết `There's a man at the door.` |
 | 25 | You can help a visitor too. There's a bank near the station. | Lau hết. Vẽ nhà ghi `bank`. Viết `There's a bank near the station.` |
@@ -59,7 +59,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 15 mục của bản đồ trong [
 
 ### 3. Bản đồ: dấu hiệu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 29 | Which words go with it? Say there is with a or one. With things you can count, say there are with two, some, or a lot of. | Lau hết. Hai cột: **there is**: `a`, `one`; **there are**: `two`, `some`, `a lot of` |
 | 30 | There are some books on the table. There are a lot of seats. | Viết hai câu dưới hai cột, gạch dưới **some**, **a lot of** |
@@ -67,14 +67,14 @@ Bậc A1. Một giọng: Narron. Dạy trọn 15 mục của bản đồ trong [
 
 ### 3. Bản đồ: không dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 32 | Now be careful. You see a new letter for your friend. Don't say, it's a letter on your desk. Say, there's a letter on your desk. | Lau hết. Viết `It's a letter on your desk.`, gạch bỏ ngay. Dưới đó `There's a letter on your desk.` |
 | 33 | And keep the word there. In a yes sentence, don't say, are two shops. Say, there are two shops. | Viết `Are two shops.`, gạch bỏ ngay. Viết `There are two shops.` |
 
 ### 3. Bản đồ: lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 34 | Last, three mistakes. One. The word for whose follows the person, not the thing. Tom has a bag. It's his bag. | Lau hết. Viết `Tom` → `his bag`, vẽ người và túi |
 | 35 | Anna has a bag. It's her bag. | Viết `Anna` → `her bag`, vẽ người phụ nữ và cùng cái túi |
@@ -83,7 +83,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 15 mục của bản đồ trong [
 
 ### 4. Thử làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 38 | Now it's your turn. Say your answer out loud. | Lau hết. Viết `Your turn` |
 | 39 | Number one. Blank, a lot of students in my class. There is, or there are? | Viết `1. ___ a lot of students in my class.` **Lặng 3 giây sau câu này** |
@@ -99,7 +99,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 15 mục của bản đồ trong [
 
 ### 5. Tổng kết và nối sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 49 | So remember. There is for one, there are for two or more. The words my, his, and her tell us whose. Words like big go before the thing. There are two big bags. | Lau hết. Dựng lại bảng `there is` 1, `there are` 2+, `my his her`, rồi cả câu `There are two big bags.` |
 | 50 | Now hear it in real life. In our podcast, Saskia is at her kitchen table. She wants her sister Lotte to get the right bag. | Lau hết. Vẽ bàn, cửa, hai túi |

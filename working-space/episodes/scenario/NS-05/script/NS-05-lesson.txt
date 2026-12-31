@@ -1,39 +1,39 @@
-Narron: [clear] You read one English line again and again. It sounds good. Then a friend asks you something, and the words do not come.
-Narron: [warmly] Hi, I'm Narron. Today we practice shadowing. That means you copy a voice while it is still talking.
-Narron: [steady] Researchers wrote a review of forty-four studies. A review is one paper about many studies. It says shadowing can help you speak more clearly.
-Narron: [steady] There is a long word for one part of this. Comprehensibility is how easy you were to follow.
-Narron: [steady] But most of the studies tested people who already knew the words. Reading better may not mean talking better. For talking freely, in your own words, we are not sure yet.
-Narron: [steady] So here is my advice, in two steps. One, copy the voice. Two, talk freely.
-Narron: [steady] Step one, copy the voice. Take one short sentence, with the written words. Listen once, and read along.
-Narron: [steady] Then look away from the words. Play it again, and speak with the voice, at the same time.
-Narron: [steady] Here is an easy way to start. You read the words first, and then you speak.
-Narron: [steady] Step two, talk freely. That means you choose the words while you speak.
-Narron: [steady] Stay with the same topic. Do not read. Ten seconds is enough to start.
-Narron: [warmly] Watch me first. I play one sentence about lunch, and I read along.
-Narron: [steady] I usually have lunch at my desk.
-Narron: [steady] Now I look away and play it again. The voice and I speak at the same time.
-Narron: [steady] I usually have lunch at my desk.
-Narron: [steady] Now step two. The topic is still lunch, but I use my own words.
-Narron: [steady] Today I had soup. Um, it was very hot. So I ate it slowly.
-Narron: [warmly] It was not perfect, and that is fine. I did not read it.
-Narron: [warmly] Your turn. Listen to this sentence and read it.
-Narron: [steady] I take the bus to work.
-Narron: [steady] Now look away from the words. You will say it with me. Get ready.
+Teacher: [clear] You read one English line again and again. It sounds good. Then a friend asks you something, and the words do not come.
+Teacher: [warmly] Hi. Today we practice shadowing. That means you copy a voice while it is still talking.
+Teacher: [steady] Researchers wrote a review of forty-four studies. A review is one paper about many studies. It says shadowing can help you speak more clearly.
+Teacher: [steady] There is a long word for one part of this. Comprehensibility is how easy you were to follow.
+Teacher: [steady] But most of the studies tested people who already knew the words. Reading better may not mean talking better. For talking freely, in your own words, we are not sure yet.
+Teacher: [steady] So here is my advice, in two steps. One, copy the voice. Two, talk freely.
+Teacher: [steady] Step one, copy the voice. Take one short sentence, with the written words. Listen once, and read along.
+Teacher: [steady] Then look away from the words. Play it again, and speak with the voice, at the same time.
+Teacher: [steady] Here is an easy way to start. You read the words first, and then you speak.
+Teacher: [steady] Step two, talk freely. That means you choose the words while you speak.
+Teacher: [steady] Stay with the same topic. Do not read. Ten seconds is enough to start.
+Teacher: [warmly] Watch me first. I play one sentence about lunch, and I read along.
+Teacher: [steady] I usually have lunch at my desk.
+Teacher: [steady] Now I look away and play it again. The voice and I speak at the same time.
+Teacher: [steady] I usually have lunch at my desk.
+Teacher: [steady] Now step two. The topic is still lunch, but I use my own words.
+Teacher: [steady] Today I had soup. Um, it was very hot. So I ate it slowly.
+Teacher: [warmly] It was not perfect, and that is fine. I did not read it.
+Teacher: [warmly] Your turn. Listen to this sentence and read it.
+Teacher: [steady] I take the bus to work.
+Teacher: [steady] Now look away from the words. You will say it with me. Get ready.
 [pause 2]
-Narron: [steady] Three, two, one. I take the bus to work.
-Narron: [steady] Good. One more time, together. Get ready.
+Teacher: [steady] Three, two, one. I take the bus to work.
+Teacher: [steady] Good. One more time, together. Get ready.
 [pause 2]
-Narron: [steady] Three, two, one. I take the bus to work.
-Narron: [warmly] Now step two. How do you go to work or school? Tell me in your own words. Start now.
+Teacher: [steady] Three, two, one. I take the bus to work.
+Teacher: [warmly] Now step two. How do you go to work or school? Tell me in your own words. Start now.
 [pause 10]
-Narron: [steady] Did you stop to look for a word? That is all right. I think free talking needs its own practice.
-Narron: [warmly] Now, tomorrow. Take a clip with a script. A clip is a short piece of audio, and the script is the written words.
-Narron: [steady] You can use our podcast, because the words are on the screen. Choose one short sentence.
-Narron: [steady] Listen and read. Then look away, play it, and speak with the voice. Start with three times.
-Narron: [steady] After that, stop the audio. Talk about the same topic for ten seconds, in your own words.
-Narron: [steady] Now record your voice. Say the short sentence without the audio, then talk for ten seconds again. Listen. Can you understand every word you said? Did you say one whole sentence of your own?
-Narron: [steady] Two yes answers mean you did it. If not, try again the next day.
-Narron: [steady] So remember. Copy the voice, then talk freely. First you copy, then you use your own words.
-Narron: [warmly] Now hear it in a story. In our podcast, a woman called Asha can read a card well. But she has something to tell her friend Idris, and it is not on the card.
-Narron: [steady] Asha sends Idris a recording of the card. Listen. What does Idris write back?
-Narron: [warmly] The podcast is next. See you there.
+Teacher: [steady] Did you stop to look for a word? That is all right. I think free talking needs its own practice.
+Teacher: [warmly] Now, tomorrow. Take a clip with a script. A clip is a short piece of audio, and the script is the written words.
+Teacher: [steady] You can use our podcast, because the words are on the screen. Choose one short sentence.
+Teacher: [steady] Listen and read. Then look away, play it, and speak with the voice. Start with three times.
+Teacher: [steady] After that, stop the audio. Talk about the same topic for ten seconds, in your own words.
+Teacher: [steady] Now record your voice. Say the short sentence without the audio, then talk for ten seconds again. Listen. Can you understand every word you said? Did you say one whole sentence of your own?
+Teacher: [steady] Two yes answers mean you did it. If not, try again the next day.
+Teacher: [steady] So remember. Copy the voice, then talk freely. First you copy, then you use your own words.
+Teacher: [warmly] Now hear it in a story. In our podcast, a woman called Asha can read a card well. But she has something to tell her friend Idris, and it is not on the card.
+Teacher: [steady] Asha sends Idris a recording of the card. Listen. What does Idris write back?
+Teacher: [warmly] The podcast is next. See you there.

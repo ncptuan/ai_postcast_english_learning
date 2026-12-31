@@ -1,25 +1,25 @@
 # A1-06 — Lesson: I'd like, how much, how many, numbers, prices, time
 
-Bậc A1. Một giọng: Narron. Dạy trọn 20 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-06-lesson.txt](script/A1-06-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Teacher. Dạy trọn 20 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-06-lesson.txt](script/A1-06-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | You're in a shop in a new town. You want something to drink. You know some words, but how do you ask? And can you understand the price? | Vẽ cửa hàng, quầy, một người. Viết `how do you ask?`, rồi `price?` cạnh nhãn giá |
-| 2 | I'm Narron. Today we'll learn I'd like, prices, numbers, and the time. | Lau hết. Viết bốn hàng: **I'd like**, **prices**, **numbers**, **time** |
+| 2 | Today we'll learn I'd like, prices, numbers, and the time. | Lau hết. Viết bốn hàng: **I'd like**, **prices**, **numbers**, **time** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. When you want something now, say I'd like, and then the thing. For a price or the time, ask a question, and listen for the number. | Lau hết. Viết **I'd like**, mũi tên tới `?`, mũi tên tới `5` |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, how do we ask for a thing? I'd like a cup of coffee. | Lau hết. Viết `1. I'd like`. Vẽ cái cốc. Viết `I'd like a cup of coffee.` |
 | 5 | I'd like is short for I would like. It's a polite way to say I want. | Viết `I would like` → **I'd like** |
@@ -37,7 +37,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 20 mục của bản đồ trong [
 
 ### 3. Bản đồ: không dùng khi và lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 17 | Be careful with one small sound. I like coffee means you enjoy it. It doesn't ask for a cup. | Lau hết. Viết `I like coffee.`, vẽ trái tim |
 | 18 | Do you want a cup now? Then don't forget the D sound. Say, I'd like a cup of coffee. | Bên dưới viết `I'd like a cup of coffee.`, khoanh chữ **d**, vẽ cái cốc |
@@ -45,7 +45,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 20 mục của bản đồ trong [
 
 ### 3. Bản đồ: cách tạo, số đếm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 20 | Next, numbers. You need them for prices and for time. Say them with me. | Lau hết. Viết `2. Numbers` |
 | 21 | One, two, three, four, five. | Hàng số `1 2 3 4 5`, dưới mỗi số viết chữ |
@@ -58,7 +58,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 20 mục của bản đồ trong [
 
 ### 3. Bản đồ: hỏi và trả lời how many, how much
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 28 | Now, how do we ask about a number of things? How many sisters do you have? Two. | Lau hết. Vẽ hai người. Viết `How many sisters do you have?` và `Two.` |
 | 29 | We can count sisters, one, two. So we ask how many, and we say sisters, with an S. | Viết **how many** + `sisters`, khoanh chữ **s** |
@@ -69,7 +69,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 20 mục của bản đồ trong [
 
 ### 3. Bản đồ: giá tiền
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 34 | Next, how do we ask the price? Use how much. How much is that? | Lau hết. Viết `3. Price`, vẽ nhãn giá, `How much is that?` |
 | 35 | You can also say, How much does this cost? | Viết `How much does this cost?` |
@@ -81,7 +81,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 20 mục của bản đồ trong [
 
 ### 3. Bản đồ: hỏi và nói giờ
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 41 | Now, the time. How do we ask? What's the time? | Lau hết. Vẽ đồng hồ. Viết `4. Time`, `What's the time?` |
 | 42 | You can also ask, what time is it? | Viết `What time is it?` |
@@ -97,7 +97,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 20 mục của bản đồ trong [
 
 ### 4. Phần tự làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 52 | Now it's your turn. Say each answer out loud. | Lau hết. Viết `Your turn` |
 | 53 | Number one. You want to sit down. Say it with I'd like. | Viết `1. I'd like ...`, vẽ cái ghế **Lặng 3 giây sau câu này** |
@@ -113,7 +113,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 20 mục của bản đồ trong [
 
 ### 5. Tổng kết và nối sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 63 | So remember. Say I'd like for what you want, and how much for a price. I'd like that one, please. How much does this cost? | Lau hết. Viết **I'd like** và **how much**, rồi hai câu `I'd like that one, please.`, `How much does this cost?` |
 | 64 | In our podcast, a woman called Noor is in her brother's food shop. She wants some bread for a train trip. | Lau hết. Vẽ quầy, một người, ổ bánh, con tàu. Viết `Noor` |

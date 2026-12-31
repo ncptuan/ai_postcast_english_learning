@@ -51,7 +51,8 @@ jobs:
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.cache/huggingface
-          key: hf-voice-749d1c1a-f3ff3571
+          # Lesson chỉ tải Kokoro. Kho riêng, để không cất thiếu model Narron của podcast.
+          key: hf-voice-749d1c1a-f3ff3571${{ matrix.side == 'lesson' && '-lesson' || '' }}
       # Từng câu đã thu của ID này. Lần chạy lại chỉ thu câu mới hoặc câu được yêu cầu.
       - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:

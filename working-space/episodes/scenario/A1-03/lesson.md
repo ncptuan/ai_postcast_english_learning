@@ -1,25 +1,25 @@
 # A1-03 — Lesson: Present continuous
 
-Bậc A1. Một giọng: Narron. Bài chung về hiện tại tiếp diễn; dạy trọn 16 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-03-lesson.txt](script/A1-03-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Teacher. Bài chung về hiện tại tiếp diễn; dạy trọn 16 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-03-lesson.txt](script/A1-03-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | A friend calls and asks, what are you doing? You're in the kitchen. You know the word cook. But what do you say? | Vẽ điện thoại và người đứng trong bếp. Viết `what are you doing?`, rồi `cook` |
-| 2 | I'm Narron, and today we'll learn the present continuous, part by part. | Viết **present continuous** |
+| 2 | Today we'll learn the present continuous, part by part. | Viết **present continuous** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. The present continuous is for an action that is happening now. We use am, is, or are, and a verb with ing. | Lau hết. Vẽ đồng hồ. Viết `action happening now`, rồi `am / is / are` + `verb-ing`, chữ **ing** màu |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, how do we make it? I am cooking. He is cooking. They are cooking. | Lau hết. Viết `1. How do we make it?`, ba câu thẳng hàng `I am cooking.`, `He is cooking.`, `They are cooking.` |
 | 5 | With I, use am. With he, she, and it, use is. With you, we, and they, use are. We are eating. | Lau hết. Bảng ba hàng: `I` **am**; `he she it` **is**; `you we they` **are**. Dưới bảng `We are eating.` Giữ bảng |
@@ -39,7 +39,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại tiếp diễn; d�
 
 ### 3. Bản đồ: cách tạo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 19 | Now, how do we make the ing word? Most verbs just add ing. Sleep, sleeping. Eat, eating. | Lau hết. Viết `2. The ing word`. Hai hàng: `sleep` **sleeping**; `eat` **eating** |
 | 20 | Look at study. The Y stays. Study, studying. I'm studying Italian right now. | Thêm `study` **studying**, khoanh chữ y. Viết `I'm studying Italian right now.` |
@@ -48,7 +48,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại tiếp diễn; d�
 
 ### 3. Bản đồ: dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 23 | Next, when do we use it? One, for an action happening now. The children are sleeping. They're in bed as I talk. | Lau hết. Viết `3. When?`, **now**, `The children are sleeping.`, vẽ trẻ ngủ trên giường |
 | 24 | Two, for something that is true for a short time, like a few weeks. My brother is living with me this month. | Lau hết. Viết **for a short time**, vẽ tờ lịch, `My brother is living with me this month.` |
@@ -56,21 +56,21 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại tiếp diễn; d�
 
 ### 3. Bản đồ: dấu hiệu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 26 | Now, which words go with it? Listen for the words now and right now. They often come at the end. He's watching TV now. We're eating right now. | Lau hết. Viết `4. Which words?`, **now**, **right now**, `He's watching TV now.`, `We're eating right now.` |
 | 27 | The words look and listen help you too. Look! The bus is coming. Listen! Someone is singing. | Viết **Look!** `The bus is coming.`, vẽ cái bus. Viết **Listen!** `Someone is singing.` |
 
 ### 3. Bản đồ: không dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 28 | Next, when do we not use it? Not for things you do every day. For those, use the present simple. I cook every day. But right now, I'm eating. | Lau hết. Hai cột: `every day` `I cook every day.`; `right now` `I'm eating.` |
 | 29 | Some verbs don't usually take ing. Three of them are like, know, and want. Say, I want tea. Don't say, I'm wanting tea. | Lau hết. Viết **like  know  want**, `I want tea.` kèm dấu tick. Viết `I'm wanting tea.` rồi gạch bỏ ngay |
 
 ### 3. Bản đồ: lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 30 | Last, three mistakes. One. Don't say, he eating now. You need is. Say, he is eating now. | Lau hết. Viết `5. Mistakes`, `he eating now` rồi gạch bỏ ngay, viết `He is eating now.`, chữ **is** màu |
 | 31 | Two. Don't forget ing. Don't say, I'm study. Say, I'm studying. | Viết `I'm study` rồi gạch bỏ ngay. Viết `I'm studying.` |
@@ -78,7 +78,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại tiếp diễn; d�
 
 ### 4. Phần tự làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 33 | Now it's your turn. Say your answer out loud. | Lau hết. Viết `Your turn` |
 | 34 | Number one. My parents, blank, watching TV. Am, is, or are? | Viết `1. My parents ___ watching TV.` **Lặng 3 giây** |
@@ -94,7 +94,7 @@ Bậc A1. Một giọng: Narron. Bài chung về hiện tại tiếp diễn; d�
 
 ### 5. Sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 44 | So remember. For an action now, use am, is, or are, and then the verb with ing. She is cooking. She isn't cooking. Is she cooking? | Lau hết. Viết `am / is / are` + `verb-ing`, rồi ba câu `She is cooking.`, `She isn't cooking.`, `Is she cooking?` |
 | 45 | Now hear it in real life. In our podcast, a woman called Yara is studying at my table, the night before an exam. | Lau hết. Vẽ bàn, người, sách |

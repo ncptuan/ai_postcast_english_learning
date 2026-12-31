@@ -1,25 +1,25 @@
 # A1-10 — Lesson: be going to
 
-Bậc A1. Một giọng: Narron. Dạy trọn 14 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-10-lesson.txt](script/A1-10-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Teacher. Dạy trọn 14 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-10-lesson.txt](script/A1-10-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | Your friend asks about tonight. You want to cook dinner at home. How do you tell your friend that plan in English? | Vẽ hai người đang nói chuyện, rồi cái bát. Viết `tonight?` và `cook dinner` |
-| 2 | I'm going to cook dinner. This is called be going to. I'm Narron, and today we'll learn it part by part. | Viết `I'm going to cook dinner.`, **going to** màu. Viết **be going to** |
+| 2 | I'm going to cook dinner. This is called be going to. Today we'll learn it part by part. | Viết `I'm going to cook dinner.`, **going to** màu. Viết **be going to** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. We use be going to for a plan. You think first, and you say it after. | Lau hết. Viết **be going to**, `a plan`. Vẽ mũi tên từ `think` tới `say` |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, what does it look like? We are going to make a pizza this evening. | Lau hết. Viết `1. What does it look like?`, `We are going to make a pizza this evening.`, vẽ pizza |
 | 5 | We say am, is, or are. Then we say going to, and then the verb. Here, the verb is make. | Dưới câu trên, ba ô: `am is are`, **going to**, `verb`. Gạch dưới **make** |
@@ -42,7 +42,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 14 mục của bản đồ trong [
 
 ### 3. Bản đồ: cách tạo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 22 | Next, how do we make it? The verb after going to does not change. Going to make. Going to see. Going to study. | Lau hết. Viết `2. The verb`. Cột `going to make`, `going to see`, `going to study` |
 | 23 | She is going to visit her friend. No S on visit, and no I N G. | Viết `She is going to visit her friend.`, gạch dưới **visit** |
@@ -50,14 +50,14 @@ Bậc A1. Một giọng: Narron. Dạy trọn 14 mục của bản đồ trong [
 
 ### 3. Bản đồ: dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 25 | Now, when do we use it? For a plan. You decided it before you speak. | Lau hết. Viết `3. When?`, **a plan**, `decided before` |
 | 26 | Mia put her swim things in her bag this morning. Now Mia says, I'm going to swim after work. | Vẽ cái túi, rồi người đang bơi. Viết `I'm going to swim after work.` |
 
 ### 3. Bản đồ: dấu hiệu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 27 | Which words go with it? Words about a later time. Tonight. Tomorrow. This weekend. Next week. | Lau hết. Viết `4. When is the plan?`. Cột `tonight`, `tomorrow`, `this weekend`, `next week` |
 | 28 | We often put these words at the end. I'm going to call the doctor tomorrow. | Giữ cột. Viết `I'm going to call the doctor tomorrow.`, gạch dưới **tomorrow** |
@@ -65,21 +65,21 @@ Bậc A1. Một giọng: Narron. Dạy trọn 14 mục của bản đồ trong [
 
 ### 3. Bản đồ: không dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 30 | Now, when is it different? Sometimes a place comes after going to. I'm going to London. That sentence is right. | Lau hết. Viết `5. A place`, `I'm going to London.`, dấu tick, vẽ thành phố |
 | 31 | There, the word going comes from the verb go, and London is a place. To say your plan there, add a verb. We're going to visit London. | Ghi `go` cạnh **going**, `place` cạnh **London**. Bên dưới `We're going to visit London.`, **visit** màu |
 
 ### 3. Bản đồ: lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 32 | Last, two mistakes. One. Don't say, I going to study. Say, I'm going to study. You need am, is, or are here. | Lau hết. Viết `6. Mistakes`, `I going to study.` rồi gạch bỏ ngay. Viết `I'm going to study.`, **'m** màu |
 | 33 | Two. Don't say, she's going to cooks. Say, she's going to cook. The verb stays the same. | Viết `she's going to cooks` rồi gạch bỏ ngay. Viết `she's going to cook` |
 
 ### 4. Phần tự làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 34 | Now it's your turn. Say your answer out loud. | Lau hết. Viết `Your turn` |
 | 35 | Number one. My parents, blank, going to buy a new table. Am, is, or are? | Viết `1. My parents ___ going to buy a new table.` và `am / is / are` |
@@ -95,7 +95,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 14 mục của bản đồ trong [
 
 ### 5. Sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 45 | So remember. Say am, is, or are, then going to, then the verb. The word not says no. To ask, put am, is, or are first. I'm going to cook dinner. | Lau hết. Viết `am is are` + **going to** + `verb`, **not**, `Am…? Is…? Are…?`, rồi cả câu `I'm going to cook dinner.` |
 | 46 | In our podcast, a man called Hugo is waiting at his front door for his wife. His brother, Teo, sends him a message. | Lau hết. Vẽ người ngồi trước cửa, rồi tờ giấy làm tin nhắn. Viết `Hugo` và `Teo` |

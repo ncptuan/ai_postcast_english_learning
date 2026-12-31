@@ -1,6 +1,6 @@
 # NS-05 — Lesson: chép giọng, rồi tự nói
 
-Bậc A2. Một giọng: Narron. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-05-lesson.txt](script/NS-05-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
+Bậc A2. Một giọng: Teacher. Liên kết với podcast: [pair.md](pair.md). Lời thu: [NS-05-lesson.txt](script/NS-05-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause]` không tính số.
 
 File bài nói về kết quả nghiên cứu, không khóa một cách luyện. Lesson đặt kết quả thành một ý (ba lượt), rồi lấy từ đó hai việc nhỏ. Hai việc đó là lời khuyên của Narron.
 
@@ -8,16 +8,16 @@ File bài nói về kết quả nghiên cứu, không khóa một cách luyện.
 
 ### 1. Chỗ hay vướng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | You read one English line again and again. It sounds good. Then a friend asks you something, and the words do not come. | Vẽ tờ giấy, viết `read, read, read`. Ở “friend” vẽ người, ở “do not come” viết `...?` |
-| 2 | Hi, I'm Narron. Today we practice shadowing. That means you copy a voice while it is still talking. | Lau hết. Viết **shadowing**, `= copy a voice while it talks` |
+| 2 | Hi. Today we practice shadowing. That means you copy a voice while it is still talking. | Lau hết. Viết **shadowing**, `= copy a voice while it talks` |
 
 ### 2. Cách làm: hai bước
 
 #### Vì sao hai bước
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Researchers wrote a review of forty-four studies. A review is one paper about many studies. It says shadowing can help you speak more clearly. | Lau hết. Viết `a review: 44 studies`, rồi `can help: speak more clearly` |
 | 4 | There is a long word for one part of this. Comprehensibility is how easy you were to follow. | Viết `comprehensibility = easy to follow` |
@@ -25,7 +25,7 @@ File bài nói về kết quả nghiên cứu, không khóa một cách luyện.
 
 #### Hai bước
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 6 | So here is my advice, in two steps. One, copy the voice. Two, talk freely. | Lau hết. Viết danh sách `1. copy the voice`, `2. talk freely`. Danh sách đứng ở góc bảng đến hết phần 4; bước đang làm được tô sáng |
 | 7 | Step one, copy the voice. Take one short sentence, with the written words. Listen once, and read along. | Giữ danh sách, tô bước 1. Viết `1 short sentence`, rồi `listen + read` |
@@ -34,9 +34,9 @@ File bài nói về kết quả nghiên cứu, không khóa một cách luyện.
 | 10 | Step two, talk freely. That means you choose the words while you speak. | Lau các dòng dưới, giữ danh sách, tô bước 2. Viết `talk freely = you choose the words` |
 | 11 | Stay with the same topic. Do not read. Ten seconds is enough to start. | Viết `same topic`, `no reading`, `10 seconds` |
 
-### 3. Narron làm mẫu
+### 3. Teacher làm mẫu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 12 | Watch me first. I play one sentence about lunch, and I read along. | Lau các dòng dưới, giữ danh sách, tô bước 1. Viết `lunch` |
 | 13 | I usually have lunch at my desk. | Viết `I usually have lunch at my desk.` theo nhịp nói |
@@ -48,7 +48,7 @@ File bài nói về kết quả nghiên cứu, không khóa một cách luyện.
 
 ### 4. Người xem làm theo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 19 | Your turn. Listen to this sentence and read it. | Lau hết trừ danh sách, tô bước 1. Viết `Your turn` |
 | 20 | I take the bus to work. | Viết `I take the bus to work.` theo nhịp nói |
@@ -61,7 +61,7 @@ File bài nói về kết quả nghiên cứu, không khóa một cách luyện.
 
 ### 5. Ngày mai
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 27 | Now, tomorrow. Take a clip with a script. A clip is a short piece of audio, and the script is the written words. | Lau hết. Viết **Tomorrow**, dòng `1. a clip + script` |
 | 28 | You can use our podcast, because the words are on the screen. Choose one short sentence. | Thêm dưới dòng 1 `our podcast`, rồi `2. one short sentence` |
@@ -72,7 +72,7 @@ File bài nói về kết quả nghiên cứu, không khóa một cách luyện.
 
 ### 6. Tổng kết và nối sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 33 | So remember. Copy the voice, then talk freely. First you copy, then you use your own words. | Lau hết. Viết `1. copy the voice`, `2. talk freely`, dưới đó cả câu `First you copy, then you use your own words.` |
 | 34 | Now hear it in a story. In our podcast, a woman called Asha can read a card well. But she has something to tell her friend Idris, and it is not on the card. | Lau hết. Vẽ tờ giấy, viết `Asha`, `Idris` |

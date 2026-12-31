@@ -1,25 +1,25 @@
 # A2-01 — Lesson: Present continuous for fixed plans
 
-Bậc A2. Một giọng: Narron. Dạy trọn điểm ngữ pháp theo 16 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A2-01-lesson.txt](script/A2-01-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A2. Một giọng: Teacher. Dạy trọn điểm ngữ pháp theo 16 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A2-01-lesson.txt](script/A2-01-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | Your friend asks, what are you doing on Saturday? You have a plan with Jane. How do you tell your friend? | Vẽ hai người. Viết `what are you doing on Saturday?`, vẽ tờ lịch, ghi `Jane` |
-| 2 | I'm meeting Jane on Saturday. This form is the present continuous. I'm Narron, and today we'll learn how to talk about plans. | Viết `I'm meeting Jane on Saturday.`, rồi **present continuous** |
+| 2 | I'm meeting Jane on Saturday. This form is the present continuous. Today we'll learn how to talk about plans. | Viết `I'm meeting Jane on Saturday.`, rồi **present continuous** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. Use it for a plan that is already fixed. You know the time, and often another person knows it too. | Lau hết. Vẽ tờ lịch, một dấu tích, hai người. Viết `a fixed plan` |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, what does it look like? Use am, is, or are, then a verb with I N G. I'm meeting Jane on Saturday. | Lau hết. Viết `1. What does it look like?`, **am is are** + **verb + ing**, rồi `I'm meeting Jane on Saturday.` |
 | 5 | Say am with the word I. Say is with he, she, and it. Say are with you, we, and they. | Ba hàng: `I` và **am**; `he she it` và **is**; `you we they` và **are** |
@@ -37,7 +37,7 @@ Bậc A2. Một giọng: Narron. Dạy trọn điểm ngữ pháp theo 16 mục 
 
 ### 3. Bản đồ: cách tạo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 17 | Next, how do we make the I N G word? With many verbs, just add I N G. Meet, meeting. | Lau hết. Viết `2. Spelling`, **+ ing**, `meet, meeting` |
 | 18 | Many verbs end in E. Take the E away, then add I N G. Come, coming. Have, having. | Hàng `come, coming` và `have, having`, gạch chữ e ở `come`, `have` |
@@ -45,7 +45,7 @@ Bậc A2. Một giọng: Narron. Dạy trọn điểm ngữ pháp theo 16 mục 
 
 ### 3. Bản đồ: dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 20 | Now, when do we use it? When the plan is fixed. We are meeting John at 8 o'clock. John knows the time too. | Lau hết. Viết `3. When?`, **fixed plan**, `We are meeting John at 8 o'clock.`, vẽ đồng hồ và hai người |
 | 21 | Here is another plan. We are having dinner with friends tonight. Our friends are waiting for us. | Lau hết. Viết `We are having dinner with friends tonight.`, vẽ bàn ăn |
@@ -53,7 +53,7 @@ Bậc A2. Một giọng: Narron. Dạy trọn điểm ngữ pháp theo 16 mục 
 
 ### 3. Bản đồ: dấu hiệu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 23 | Which words go with it? Words that tell the time. Tonight, tomorrow, this weekend, next week. | Lau hết. Viết `4. Time words`, một cột: `tonight`, `tomorrow`, `this weekend`, `next week` |
 | 24 | Use the word on with a day, like on Saturday. Use the word at with a time, like at 8 o'clock. | Thêm cột hai: **on** `Saturday`; **at** `8 o'clock` |
@@ -61,7 +61,7 @@ Bậc A2. Một giọng: Narron. Dạy trọn điểm ngữ pháp theo 16 mục 
 
 ### 3. Bản đồ: không dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 26 | Now, when do we not use it? Maybe you decided, but nothing is fixed. Then say, I'm going to see John. Later, John gives you a time. Now say, I'm seeing John at six. | Lau hết. Viết `5. Not fixed`, `I'm going to see John.` cạnh một đầu người; dưới đó `I'm seeing John at six.` cạnh đồng hồ và hai người |
 | 27 | A guess is not a plan. Nobody can plan the rain. So don't say, it is raining tomorrow. Say, I think it will rain tomorrow. | Lau hết. Vẽ mưa. Viết `it is raining tomorrow` rồi gạch bỏ ngay. Viết `I think it will rain tomorrow.` |
@@ -69,7 +69,7 @@ Bậc A2. Một giọng: Narron. Dạy trọn điểm ngữ pháp theo 16 mục 
 
 ### 3. Bản đồ: lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 29 | Last, three mistakes. One. Don't say, I meeting Jane. You need the word am. I am meeting Jane. | Lau hết. Viết `6. Mistakes`, `I meeting Jane.` rồi gạch bỏ ngay. Viết `I am meeting Jane.` |
 | 30 | Two. Don't say, he is work tonight. The verb needs I N G. He is working tonight. | Viết `he is work tonight` rồi gạch bỏ ngay. Viết `He is working tonight.` |
@@ -77,7 +77,7 @@ Bậc A2. Một giọng: Narron. Dạy trọn điểm ngữ pháp theo 16 mục 
 
 ### 4. Phần tự làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 32 | Now it's your turn. Say your answer out loud. | Lau hết. Viết `Your turn` |
 | 33 | Number one. The verb is come. He, blank, on Monday. | Viết `1. He ___ on Monday. (come)` |
@@ -93,7 +93,7 @@ Bậc A2. Một giọng: Narron. Dạy trọn điểm ngữ pháp theo 16 mục 
 
 ### 5. Tổng kết và sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 43 | So remember. Am, is, or are, a verb with I N G, and a time. I'm meeting Jane on Saturday. | Lau hết. Viết **am is are** + **ing** + `time`, rồi cả câu `I'm meeting Jane on Saturday.` |
 | 44 | Say not for a no sentence. To ask, put am, is, or are first. What are you doing tomorrow morning? | Thêm `not`, `?`, rồi `What are you doing tomorrow morning?` |

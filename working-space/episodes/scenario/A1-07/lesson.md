@@ -1,25 +1,25 @@
 # A1-07 — Lesson: can, can't, could, couldn't
 
-Bậc A1. Một giọng: Narron. Bài chung về can, can't, could, couldn't; dạy trọn 16 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-07-lesson.txt](script/A1-07-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Teacher. Bài chung về can, can't, could, couldn't; dạy trọn 16 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-07-lesson.txt](script/A1-07-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | A new friend asks, can you drive? Your answer is no. What do you say? | Vẽ xe buýt và hai người. Viết `Can you drive?` và một dấu `?` cạnh đó |
-| 2 | You say, no, I can't. I'm Narron, and today we'll learn can and could, part by part. | Viết **No, I can't.** Viết **can** và **could** làm đầu bài |
+| 2 | You say, no, I can't. In this lesson, we'll learn can and could, part by part. | Viết **No, I can't.** Viết **can** và **could** làm đầu bài |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. Think about the things you know how to do. The word can is for now. The word could is for the past. | Lau hết. Vẽ mũi tên thời gian: **could** bên trái, ghi `past`; **can** bên phải, ghi `now` |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, what does it look like? Say can, and then a verb. A verb is an action word. I can cook. I can ride a bike. | Lau hết. Viết `1. can + verb`, `I can cook.`, `I can ride a bike.`, vẽ cái tô và người đi xe đạp |
 | 5 | To say no, say can't. I can't swim. You can also write cannot. Cannot is one word. | Lau hết. Viết `I can't swim.`, gạch dưới **can't**. Dưới đó viết `can't = cannot` |
@@ -31,7 +31,7 @@ Bậc A1. Một giọng: Narron. Bài chung về can, can't, could, couldn't; d�
 
 ### 3. Bản đồ: cách tạo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 11 | Now, how do we make it? After can and could, the verb does not change. Drive, not drives. Drive, not to drive. | Giữ bảng bốn dòng một nhịp rồi lau. Viết `2. After can / could`, **drive**, gạch chéo `drives` và `to drive` |
 | 12 | So there is no S, and no to. She can read English. He can drive. | Viết `She can read English.` và `He can drive.`, gạch dưới **read**, **drive** |
@@ -39,7 +39,7 @@ Bậc A1. Một giọng: Narron. Bài chung về can, can't, could, couldn't; d�
 
 ### 3. Bản đồ: dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 14 | Next, when do we use it? One, for things you know how to do now. He can swim like a fish. That means he swims very well. | Lau hết. Viết `3. When?`, `now`, `He can swim like a fish.`, vẽ người bơi |
 | 15 | They can't dance very well, but they can sing. | Viết `They can't dance very well, but they can sing.`, vẽ người nhảy. Giữ cả hai |
@@ -53,14 +53,14 @@ Bậc A1. Một giọng: Narron. Bài chung về can, can't, could, couldn't; d�
 
 ### 3. Bản đồ: dấu hiệu
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 23 | Now, which words go with could? Words about a time in the past. When I was young. When I was five. Last year. | Lau hết. Viết `4. could + when?`, cột `when I was young`, `when I was five`, `last year` |
 | 24 | These words can come first. When I was five, I couldn't read. Or they can come last. I could run when I was four. | Viết `When I was five, I couldn't read.` và `I could run when I was four.`, khoanh cụm thời gian ở đầu và ở cuối |
 
 ### 3. Bản đồ: không dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 25 | Next, what don't we use? We don't use do with can or could. Don't say, I don't can. Say, I can't. | Lau hết. Viết `5. No do`, `I don't can` rồi gạch bỏ ngay; viết **I can't** |
 | 26 | It's the same in the past. Don't say, I didn't could. Say, I couldn't. | Viết `I didn't could` rồi gạch bỏ ngay; viết **I couldn't** |
@@ -70,7 +70,7 @@ Bậc A1. Một giọng: Narron. Bài chung về can, can't, could, couldn't; d�
 
 ### 3. Bản đồ: lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 30 | Last, three mistakes. One. Don't say, she can drives. Say, she can drive. | Lau hết. Viết `6. Mistakes`, `she can drives` rồi gạch bỏ ngay; viết **she can drive** |
 | 31 | Two. Don't say, she can to drive. Say, she can drive. | Viết `she can to drive` rồi gạch bỏ ngay; chỉ lại **she can drive** |
@@ -78,7 +78,7 @@ Bậc A1. Một giọng: Narron. Bài chung về can, can't, could, couldn't; d�
 
 ### 4. Phần tự làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 33 | Now it's your turn. Say your answer out loud. | Lau hết. Viết `Your turn` |
 | 34 | Number one. My sister can, blank, a bus. Drive, or drives? | Viết `1. My sister can ___ a bus.` và `drive / drives` |
@@ -94,7 +94,7 @@ Bậc A1. Một giọng: Narron. Bài chung về can, can't, could, couldn't; d�
 
 ### 5. Sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 44 | So remember. The word can is for now, and could is for the past. After them, the verb does not change. | Lau hết. Viết **can** `now`, **could** `past`, `+ verb` |
 | 45 | I can drive. I can't drive. Can you drive? Yes, I can. | Bảng bốn dòng: `I can drive.`, `I can't drive.`, `Can you drive?`, `Yes, I can.` Giữ đứng yên để chép |

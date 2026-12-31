@@ -12,7 +12,7 @@ Skip this section only when `episodes/scenario/{ID}/stamps.json` has `lesson.aud
 
 1. Run the word-times command in `AGENTS.md`. It writes `words.json` and prints two things: the script words it did not hear (`guessed`) and everything it `heard`.
 2. Compare `heard` with the script line by line, and read every guessed word. A changed, extra, or missing word is a misread line. Names and "I am" / "I'm" are often heard wrong when the voice is right: list them for Narron, do not record them again on your own.
-3. For a misread line, delete only that line's wav in `episodes/scenario/{ID}/audio/{ID}-lesson-voicebox-parts/` (the number at the start of its name is the line number), run the recording command again with `--force`, then go back to 1. The other lines are reused. After three tries, stop and tell Narron which line. An mp3 recorded another way has no such folder: tell Narron which line instead.
+3. The lesson voice is a Kokoro voice from `tools/voice/lesson_voices.json`, not Narron's own. It reads the same words the same way every time, so recording a misread line again changes nothing. Tell Narron which line and suggest other words for it. After the script is corrected, run the recording command again with `--force`, then go back to 1. The other lines are reused.
 4. Give Narron the mp3 path, the lines recorded again, and the words to listen for. Stop until Narron has listened and approved.
 5. After approval, from `{project-root}`: `python3 working-space/tools/status/pair_status.py record {ID} lesson audio`.
 

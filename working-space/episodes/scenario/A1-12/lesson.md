@@ -1,25 +1,25 @@
 # A1-12 — Lesson: comparatives, superlatives, very
 
-Bậc A1. Một giọng: Narron. Dạy trọn 18 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-12-lesson.txt](script/A1-12-lesson.txt), mỗi dòng `Narron:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
+Bậc A1. Một giọng: Teacher. Dạy trọn 18 mục của bản đồ trong [spec.md](spec.md), xem được mà không cần nghe podcast. Liên kết với podcast: [pair.md](pair.md). Lời thu: [A1-12-lesson.txt](script/A1-12-lesson.txt), mỗi dòng `Teacher:` ứng với một số thứ tự dưới đây. Dòng `[pause 3]` không tính số.
 
 ## Kịch bản
 
 ### 1. Vấn đề
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 1 | You look at a family photo. Your brother's head is high above your head. You want to say that in English. | Vẽ ảnh gia đình: một người cao, một người thấp đứng cạnh nhau |
-| 2 | I'm Narron. Today we'll compare people and things, step by step. | Viết **compare** |
+| 2 | Today we'll compare people and things, step by step. | Viết **compare** |
 
 ### 2. Ý chính
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 3 | Here is the big idea. We compare two, or we pick one from a group. | Lau hết. Vẽ hai người, rồi một nhóm người. Viết `compare two` và `one from a group` |
 
 ### 3. Bản đồ: dạng
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 4 | First, how do we compare two? My brother is taller than my dad. | Lau hết. Viết `1. Two`, rồi `My brother is taller than my dad.` |
 | 5 | We add E R to tall, and we get taller. The word than comes next. Then we name the other person. | Viết `tall → taller`, **er** phấn màu. Khoanh **than** trong câu |
@@ -39,7 +39,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 18 mục của bản đồ trong [
 
 ### 3. Bản đồ: cách tạo
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 19 | Now, how do we spell these words? Most short words just add E R or E S T. Old, older, the oldest. | Lau hết. Viết `3. Spelling`, ba cột. Hàng đầu: `old`, `older`, `the oldest` |
 | 20 | My phone is older than your phone. | Vẽ hai điện thoại. Viết `My phone is older than your phone.` |
@@ -53,7 +53,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 18 mục của bản đồ trong [
 
 ### 3. Bản đồ: dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 28 | So when do we use each one? For two people or two things, use E R, and then the word than. | Lau hết. Viết `two people or two things`, `older than` |
 | 29 | For one in a group, use the word the with E S T. | Viết `one in a group`, `the oldest` |
@@ -63,7 +63,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 18 mục của bản đồ trong [
 
 ### 3. Bản đồ: không dùng khi
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 33 | Be careful. The word very does not compare. My room is very small. That is about one room. | Lau hết. Vẽ một phòng nhỏ. Viết `My room is very small.` |
 | 34 | To compare two rooms, say this. My room is smaller than your room. | Vẽ thêm một phòng to. Viết `My room is smaller than your room.` |
@@ -71,7 +71,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 18 mục của bản đồ trong [
 
 ### 3. Bản đồ: lỗi hay gặp
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 36 | Now two mistakes. One. Don't say, more taller, or very taller. Just say, taller. | Viết `more taller`, `very taller`, gạch bỏ ngay. Viết **taller** |
 | 37 | Two. Don't say, gooder or more good. Say, better. Her English is better than my English. | Viết `gooder`, `more good`, gạch bỏ ngay. Viết `Her English is better than my English.` |
@@ -80,7 +80,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 18 mục của bản đồ trong [
 
 ### 4. Phần tự làm
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 40 | Now it's your turn. Say the whole sentence out loud. | Lau hết. Viết `Your turn` |
 | 41 | Number one. The word is big. My bag is, blank, than your bag. | Viết `1. My bag is ___ than your bag. (big)`. **Lặng 3 giây sau câu này** |
@@ -96,7 +96,7 @@ Bậc A1. Một giọng: Narron. Dạy trọn 18 mục của bản đồ trong [
 
 ### 5. Sang podcast
 
-| # | Lời Narron | Bảng |
+| # | Lời giảng | Bảng |
 | --- | --- | --- |
 | 51 | So remember. For two, we say older than. For one in a group, we say the oldest. The word very makes a word stronger. | Lau hết. Viết ba dòng: **older than**, **the oldest**, **very old** |
 | 52 | Here is one whole sentence to keep. Anna is the tallest in the class. | Dưới ba dòng viết `Anna is the tallest in the class.` |

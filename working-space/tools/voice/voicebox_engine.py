@@ -4,6 +4,7 @@ Used by render_dialogue.py --engine voicebox. Speaker settings are in voicebox_v
     {"profile": "Narron", "engine": "chatterbox_turbo"}  a cloned voice saved in Voicebox
     {"kokoro": "af_heart"}                               a Kokoro preset voice
 "tempo" is optional (ffmpeg atempo, default 0.9).
+A chalkboard lesson has one speaker, Teacher, in lesson_voices.json. Podcasts never read that file.
 """
 
 from __future__ import annotations
@@ -30,6 +31,12 @@ CHATTERBOX_TAGS = {
     "angry", "crying", "dramatic", "fear", "happy", "narration", "sarcastic", "surprised",
     "whispering", "advertisement",
 }
+
+
+def voices_of(folder: Path, side: str) -> dict[str, dict]:
+    """Speaker settings for one side of an ID. The two casts are apart, so a lesson cannot be read in Narron's voice."""
+    name = "lesson_voices.json" if side == "lesson" else "voicebox_voices.json"
+    return json.loads((folder / name).read_text(encoding="utf-8"))
 
 
 def call(path: str, body: dict | None = None):
