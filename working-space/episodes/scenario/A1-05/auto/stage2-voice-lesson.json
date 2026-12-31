@@ -1,0 +1,62 @@
+{
+ "seconds": 345.5,
+ "lines": 51,
+ "words": 868,
+ "again": [],
+ "listen": [
+  {
+   "line": 1,
+   "at": "0:00",
+   "who": "Teacher",
+   "text": "A new neighbour asks you, where is the bank? You know where it is. But how do you say it?",
+   "missed": [
+    "is"
+   ],
+   "extra": [],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 21,
+   "at": "2:17",
+   "who": "Teacher",
+   "text": "What about the words next to and near? The bank is next to the shop. They're side by side.",
+   "missed": [
+    "and"
+   ],
+   "extra": [
+    "a"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 30,
+   "at": "3:13",
+   "who": "Teacher",
+   "text": "Signs start with the verb, too. Keep left. This means, stay on the left side.",
+   "missed": [
+    "too"
+   ],
+   "extra": [
+    "to"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 49,
+   "at": "5:27",
+   "who": "Teacher",
+   "text": "In our podcast, Linnea is waiting in a shop. Her mum, Aino, is on a bus, and needs to find that shop.",
+   "missed": [
+    "mum"
+   ],
+   "extra": [
+    "mom"
+   ],
+   "twice": [],
+   "misread": false
+  }
+ ]
+}
