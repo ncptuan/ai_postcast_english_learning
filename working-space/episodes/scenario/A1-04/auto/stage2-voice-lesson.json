@@ -1,0 +1,138 @@
+{
+ "seconds": 358.47,
+ "lines": 52,
+ "words": 887,
+ "again": [],
+ "listen": [
+  {
+   "line": 8,
+   "at": "0:54",
+   "who": "Teacher",
+   "text": "How do we say no? For one, say there isn't. There isn't a bus at ten o'clock.",
+   "missed": [],
+   "extra": [
+    "o"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 18,
+   "at": "1:51",
+   "who": "Teacher",
+   "text": "It, its. We, our. They, their.",
+   "missed": [
+    "their"
+   ],
+   "extra": [
+    "there"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 20,
+   "at": "2:01",
+   "who": "Teacher",
+   "text": "Back to Saskia. She has another sister, Lotte, and one bag is for Lotte's shoes. The red one is Lotte's. It's her bag.",
+   "missed": [
+    "lotte",
+    "lottes",
+    "lottes"
+   ],
+   "extra": [
+    "lot",
+    "lot",
+    "lots"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 28,
+   "at": "2:59",
+   "who": "Teacher",
+   "text": "We use my, your, or our to say whose a thing is. That's our house. Is this your pen?",
+   "missed": [
+    "our"
+   ],
+   "extra": [
+    "are"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 29,
+   "at": "3:06",
+   "who": "Teacher",
+   "text": "Which words go with it? Say there is with a or one. With things you can count, say there are with two, some, or a lot of.",
+   "missed": [
+    "a",
+    "two"
+   ],
+   "extra": [
+    "to"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 36,
+   "at": "3:55",
+   "who": "Teacher",
+   "text": "Two. The word its, for whose, has no apostrophe. The cat is in its box. With the apostrophe, it's means it is.",
+   "missed": [
+    "its"
+   ],
+   "extra": [
+    "it"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 47,
+   "at": "5:11",
+   "who": "Teacher",
+   "text": "Number five. Put it in order. A, house, small, there's.",
+   "missed": [
+    "theres"
+   ],
+   "extra": [
+    "theirs"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 50,
+   "at": "5:36",
+   "who": "Teacher",
+   "text": "Now hear it in real life. In our podcast, Saskia is at her kitchen table. She wants her sister Lotte to get the right bag.",
+   "missed": [
+    "lotte"
+   ],
+   "extra": [
+    "a",
+    "lot"
+   ],
+   "twice": [],
+   "misread": false
+  },
+  {
+   "line": 51,
+   "at": "5:46",
+   "who": "Teacher",
+   "text": "Listen for a happy phone call after a run. Lotte says something about the little hole in her shoe. What does she say?",
+   "missed": [
+    "lotte"
+   ],
+   "extra": [
+    "lot"
+   ],
+   "twice": [],
+   "misread": false
+  }
+ ]
+}
