@@ -26,3 +26,4 @@ working-space/docs/NS-06/kaken*.pdf
 # RicksClips: its licence forbids publishing the files
 **/ricksclips/
 **/RicksClipsSkill/
+.wrangler/
