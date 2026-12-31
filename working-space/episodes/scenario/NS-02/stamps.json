@@ -1,11 +1,14 @@
 {
+  "lesson.audio": {
+    "episodes/scenario/NS-02/script/NS-02-lesson.txt": "94f69126a01c55f9e52e5ff3bce2615aa235d16cc93836f00d27f260854cf109"
+  },
   "lesson.publish": {
     "episodes/scenario/NS-02/script/NS-02-lesson.txt": "94f69126a01c55f9e52e5ff3bce2615aa235d16cc93836f00d27f260854cf109"
   },
   "lesson.video": {
-    "episodes/scenario/NS-02/audio/NS-02-lesson.mp3": "25348b5570b2bbe7ac8a0a596ea82ee845a08d178328b6254bcbd22e5158193f",
-    "episodes/scenario/NS-02/video/NS-02-lesson/board.json": "b67f7e10889868a349750d5dde27bc6fcb98daaf3ae16faa095462eb2a157364",
-    "episodes/scenario/NS-02/video/NS-02-lesson/words.json": "3b447ca168833a709e1c7aa1d6207f8df27e45887796d8ebfb713bffddeda64d"
+    "episodes/scenario/NS-02/audio/NS-02-lesson.mp3": "4b6e358eddfe7f37019f4f6a6a598a2bbb28392bcbfea0e6f981ea93135002ce",
+    "episodes/scenario/NS-02/video/NS-02-lesson/board.json": "382b5f1523d9f4414f3667b14efba002d536eed84730fa66e603c4d699de55f6",
+    "episodes/scenario/NS-02/video/NS-02-lesson/words.json": "64580ef905bd75767b793816dc5901dd5c87df0f682588fec7c7209f55eda894"
   },
   "lesson.write": {
     "episodes/scenario/NS-02/spec.md": "c9c10ed49375f6ecfc043c589df4ded31d7e311f8d612648dc5d7b8a2a98c3e9"
