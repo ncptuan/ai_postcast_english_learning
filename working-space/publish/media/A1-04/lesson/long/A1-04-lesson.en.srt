@@ -1,303 +1,611 @@
 1
-00:00:00,000 --> 00:00:02,360
-Is a letter on the table.
+00:00:00,350 --> 00:00:02,420
+You see a letter on the table.
 
 2
-00:00:02,360 --> 00:00:04,790
-Are two bags by the door.
+00:00:02,420 --> 00:00:05,000
+You want to tell your sister that it is there.
 
 3
-00:00:04,790 --> 00:00:08,180
-Each one needs a little word at the start.
+00:00:05,000 --> 00:00:07,240
+You know the words letter and table.
 
 4
-00:00:08,440 --> 00:00:10,060
-Hi, I'm Narron.
+00:00:07,440 --> 00:00:08,700
+But how do you start?
 
 5
-00:00:10,060 --> 00:00:13,970
-In this short lesson, you will say what is in a place.
+00:00:09,730 --> 00:00:13,080
+Today we'll learn there is and there are, part by part.
 
 6
-00:00:13,970 --> 00:00:16,260
+00:00:13,970 --> 00:00:15,800
 Here is the big idea.
 
 7
-00:00:16,260 --> 00:00:21,120
-We say there is for one thing, and there are for two or more.
+00:00:15,800 --> 00:00:18,960
+We say there is for one, and there are for two or more.
 
 8
-00:00:21,340 --> 00:00:22,120
-Look.
+00:00:20,070 --> 00:00:21,960
+First, what does it look like?
 
 9
-00:00:22,120 --> 00:00:25,800
-There's a letter for Fleur on the table, by my cup.
+00:00:21,960 --> 00:00:23,930
+There is a restaurant in the station.
 
 10
-00:00:26,010 --> 00:00:29,400
-There is one letter, so we say there is.
+00:00:24,160 --> 00:00:26,170
+There are two shops in the village.
 
 11
-00:00:29,400 --> 00:00:32,740
-When we speak, we often say there's.
+00:00:27,180 --> 00:00:29,810
+One restaurant, so we say there is.
 
 12
-00:00:32,740 --> 00:00:34,200
-Now look at the door.
+00:00:29,810 --> 00:00:31,980
+Two shops, so we say there are.
 
 13
-00:00:34,460 --> 00:00:37,520
-There are two bags just inside the kitchen door.
+00:00:31,980 --> 00:00:34,510
+When we speak, we often say there's.
 
 14
-00:00:37,520 --> 00:00:39,780
-Two bags, more than one.
+00:00:35,380 --> 00:00:38,030
+Now here is a sentence from our podcast.
 
 15
-00:00:39,780 --> 00:00:42,310
-So we say there are.
+00:00:38,480 --> 00:00:42,590
+A woman, Saskia, writes a letter to her sister Fleur.
 
 16
-00:00:42,310 --> 00:00:46,840
-We use these words to tell someone that a thing is in a place.
+00:00:42,590 --> 00:00:43,790
+She says this.
 
 17
-00:00:48,140 --> 00:00:50,600
-There's a bank near the station.
+00:00:44,020 --> 00:00:47,010
+There's a letter for Fleur on the table, by my cup.
 
 18
-00:00:50,920 --> 00:00:51,980
-Be careful.
+00:00:47,960 --> 00:00:50,010
+Saskia also says this.
 
 19
-00:00:51,980 --> 00:00:55,580
-We don't say, it's a letter on your desk.
+00:00:50,010 --> 00:00:52,930
+There are two bags just inside the kitchen door.
 
 20
-00:00:55,580 --> 00:00:58,980
-We say, there's a letter on your desk.
+00:00:54,140 --> 00:00:55,490
+How do we say no?
 
 21
-00:00:58,980 --> 00:01:00,500
-And don't drop there.
+00:00:55,490 --> 00:00:57,350
+For one, say there isn't.
 
 22
-00:01:00,500 --> 00:01:02,990
-We don't say, are two bags.
-
-23
-00:01:02,990 --> 00:01:05,830
-We say, there are two bags.
-
-24
-00:01:05,830 --> 00:01:07,370
-Now say no.
-
-25
-00:01:07,370 --> 00:01:10,100
-For one thing, we say there isn't.
-
-26
-00:01:10,100 --> 00:01:12,700
+00:00:57,350 --> 00:00:59,300
 There isn't a bus at ten o'clock.
 
-27
-00:01:12,700 --> 00:01:15,740
-For more than one, we say there aren't any.
+23
+00:01:00,350 --> 00:01:02,920
+For two or more, we say there aren't any.
 
-28
-00:01:16,030 --> 00:01:18,140
+24
+00:01:02,920 --> 00:01:04,500
 There aren't any seats left.
 
-29
-00:01:18,140 --> 00:01:21,130
-We can also say no before the word.
+25
+00:01:05,530 --> 00:01:07,990
+We can also use no before the thing.
 
-30
-00:01:21,130 --> 00:01:23,300
+26
+00:01:07,990 --> 00:01:09,960
 There are no eggs in the fridge.
 
-31
-00:01:23,760 --> 00:01:27,420
-To ask about one thing, move is to the front.
+27
+00:01:10,270 --> 00:01:12,280
+Don't use not and no together.
 
-32
-00:01:27,770 --> 00:01:30,200
+28
+00:01:13,590 --> 00:01:14,710
+How do we ask?
+
+29
+00:01:14,710 --> 00:01:16,800
+The word is moves to the front.
+
+30
+00:01:16,800 --> 00:01:18,890
 Is there a supermarket near here?
 
+31
+00:01:19,890 --> 00:01:22,910
+For two or more, the word are moves to the front.
+
+32
+00:01:22,910 --> 00:01:24,090
+Are there any chairs?
+
 33
-00:01:30,200 --> 00:01:31,740
-One more thing.
+00:01:25,640 --> 00:01:27,110
+Now the short answers.
 
 34
-00:01:31,740 --> 00:01:32,960
-Whose is it?
+00:01:27,310 --> 00:01:28,290
+Is there a bank?
 
 35
-00:01:32,960 --> 00:01:36,360
-Put apostrophe s after a person's name.
+00:01:28,290 --> 00:01:29,370
+Yes, there is.
 
 36
-00:01:36,360 --> 00:01:38,500
-Lotte, Lotte's.
+00:01:29,370 --> 00:01:30,630
+No, there isn't.
 
 37
-00:01:38,500 --> 00:01:39,760
-Look at the bag.
+00:01:31,490 --> 00:01:32,740
+Are there any shops?
 
 38
-00:01:39,980 --> 00:01:42,240
-The red one is Lotte's.
+00:01:32,740 --> 00:01:33,670
+Yes, there are.
 
 39
-00:01:42,500 --> 00:01:45,710
-That means the red bag is her bag.
+00:01:33,670 --> 00:01:34,790
+No, there aren't.
 
 40
-00:01:45,710 --> 00:01:48,490
-We also have small words before a thing.
+00:01:36,120 --> 00:01:38,160
+After yes, say there is in full.
 
 41
-00:01:48,490 --> 00:01:49,560
-My seat.
+00:01:38,160 --> 00:01:39,920
+Don't say, yes, there's.
 
 42
-00:01:49,560 --> 00:01:50,600
-Your pen.
+00:01:41,480 --> 00:01:42,940
+Next, whose is it?
 
 43
-00:01:50,600 --> 00:01:51,480
-Her coat.
+00:01:42,940 --> 00:01:45,470
+These small words go before a thing, and tell us whose.
 
 44
-00:01:51,680 --> 00:01:54,630
-The word there's means there is.
+00:01:45,470 --> 00:01:46,810
+I, my.
 
 45
-00:01:55,190 --> 00:02:00,880
-But in Lotte's bag, apostrophe s shows that the bag belongs to Lotte.
+00:01:46,810 --> 00:01:47,870
+You, your.
 
 46
-00:02:01,130 --> 00:02:02,860
-Now it's your turn.
+00:01:48,800 --> 00:01:49,430
+He, his.
 
 47
-00:02:03,110 --> 00:02:04,840
-Three small questions.
+00:01:49,430 --> 00:01:50,430
+She, her.
 
 48
-00:02:05,080 --> 00:02:07,490
-Say your answer out loud.
+00:01:51,280 --> 00:01:51,750
+It, its.
 
 49
-00:02:07,490 --> 00:02:08,690
-Number one.
+00:01:51,750 --> 00:01:52,290
+We, our.
 
 50
-00:02:08,690 --> 00:02:11,640
-Blank, two chairs in the room.
+00:01:52,290 --> 00:01:53,260
+They, their.
 
 51
-00:02:14,520 --> 00:02:15,560
-There are.
+00:01:54,370 --> 00:01:56,410
+With a name, add apostrophe s.
 
 52
-00:02:15,560 --> 00:02:18,110
-There are two chairs in the room.
+00:01:56,410 --> 00:01:58,550
+My friend Simon has a phone.
 
 53
-00:02:18,110 --> 00:02:20,660
-Two chairs, so we use are.
+00:01:58,550 --> 00:02:00,290
+Simon's phone is new.
 
 54
-00:02:20,660 --> 00:02:21,880
-Number two.
+00:02:01,290 --> 00:02:02,840
+Back to Saskia.
 
 55
-00:02:21,880 --> 00:02:23,460
-There is a bank near here.
+00:02:02,840 --> 00:02:06,630
+She has another sister, Lotte, and one bag is for Lotte's shoes.
 
 56
-00:02:23,460 --> 00:02:24,740
-Make it a question.
+00:02:06,870 --> 00:02:08,500
+The red one is Lotte's.
 
 57
-00:02:27,680 --> 00:02:29,520
-Is there a bank near here?
+00:02:08,500 --> 00:02:09,590
+It's her bag.
 
 58
-00:02:29,520 --> 00:02:31,400
-Is moves to the front.
+00:02:10,640 --> 00:02:12,680
+The word there's means there is.
 
 59
-00:02:31,400 --> 00:02:32,590
-Number three.
+00:02:12,890 --> 00:02:16,640
+But after a name, apostrophe s can show whose it is.
 
 60
-00:02:32,590 --> 00:02:34,350
-Mary has a coat.
+00:02:17,490 --> 00:02:20,060
+Now, words like big or new.
 
 61
-00:02:34,350 --> 00:02:35,840
-Whose coat is it?
+00:02:20,060 --> 00:02:21,980
+They tell us what a thing is like.
 
 62
-00:02:35,840 --> 00:02:37,720
-Use apostrophe s.
+00:02:21,980 --> 00:02:23,560
+Put them before the thing.
 
 63
-00:02:40,450 --> 00:02:41,740
-Mary's coat.
+00:02:23,560 --> 00:02:24,950
+There's a big table.
 
 64
-00:02:41,740 --> 00:02:46,400
-The name comes first, then apostrophe s, then the thing.
+00:02:24,950 --> 00:02:26,520
+That's a beautiful phone.
 
 65
-00:02:46,760 --> 00:02:47,870
-So remember.
+00:02:27,590 --> 00:02:30,650
+These words can also go after is or are.
 
 66
-00:02:47,870 --> 00:02:49,510
-There is for one.
+00:02:30,650 --> 00:02:32,260
+Their house is beautiful.
 
 67
-00:02:49,510 --> 00:02:51,540
-There are for two or more.
+00:02:33,640 --> 00:02:35,680
+Now, when do we use there is?
 
 68
-00:02:51,740 --> 00:02:55,370
-And apostrophe s shows whose it is.
+00:02:35,680 --> 00:02:38,670
+To tell someone that a person or a thing is in a place.
 
 69
-00:02:55,370 --> 00:02:57,630
-Now hear it in real life.
+00:02:38,670 --> 00:02:40,910
+There's a man at the door.
 
 70
-00:02:57,840 --> 00:03:02,770
-In our podcast, Saskia is at her kitchen table.
+00:02:41,880 --> 00:02:43,780
+You can help a visitor too.
 
 71
-00:03:02,770 --> 00:03:08,080
-There are bags by the door, and she needs the right one for her sister.
+00:02:43,780 --> 00:02:45,570
+There's a bank near the station.
 
 72
-00:03:08,370 --> 00:03:11,490
-Listen for a happy phone call after a run.
+00:02:46,610 --> 00:02:48,660
+Now you want to say more about it.
 
 73
-00:03:11,490 --> 00:03:15,680
-Lotte says something about the little hole in her shoe.
+00:02:48,660 --> 00:02:50,650
+Use the word it for one thing.
 
 74
-00:03:16,040 --> 00:03:17,460
-What does she say?
+00:02:50,650 --> 00:02:52,000
+There's a new cafe.
 
 75
-00:03:17,760 --> 00:03:20,070
-The podcast is next.
+00:02:52,000 --> 00:02:52,950
+It's small.
 
 76
-00:03:20,070 --> 00:03:21,100
+00:02:53,920 --> 00:02:56,100
+The word they is for more than one.
+
+77
+00:02:56,100 --> 00:02:57,270
+There are two bags.
+
+78
+00:02:57,270 --> 00:02:58,170
+They are red.
+
+79
+00:02:59,330 --> 00:03:02,530
+We use my, your, or our to say whose a thing is.
+
+80
+00:03:02,530 --> 00:03:03,750
+That's our house.
+
+81
+00:03:03,750 --> 00:03:04,940
+Is this your pen?
+
+82
+00:03:06,120 --> 00:03:07,600
+Which words go with it?
+
+83
+00:03:07,600 --> 00:03:09,460
+Say there is with a or one.
+
+84
+00:03:09,820 --> 00:03:13,940
+With things you can count, say there are with two, some, or a lot of.
+
+85
+00:03:14,980 --> 00:03:16,750
+There are some books on the table.
+
+86
+00:03:16,750 --> 00:03:18,010
+There are a lot of seats.
+
+87
+00:03:19,060 --> 00:03:21,910
+In a yes sentence, we usually say some.
+
+88
+00:03:22,180 --> 00:03:25,650
+In a no sentence or a question, we usually say any.
+
+89
+00:03:26,680 --> 00:03:27,940
+Now be careful.
+
+90
+00:03:27,940 --> 00:03:30,040
+You see a new letter for your friend.
+
+91
+00:03:30,290 --> 00:03:32,710
+Don't say, it's a letter on your desk.
+
+92
+00:03:32,710 --> 00:03:35,060
+Say, there's a letter on your desk.
+
+93
+00:03:35,950 --> 00:03:37,530
+And keep the word there.
+
+94
+00:03:37,530 --> 00:03:40,470
+In a yes sentence, don't say, are two shops.
+
+95
+00:03:40,470 --> 00:03:42,200
+Say, there are two shops.
+
+96
+00:03:43,320 --> 00:03:44,980
+Last, three mistakes.
+
+97
+00:03:45,270 --> 00:03:46,090
+One.
+
+98
+00:03:46,090 --> 00:03:49,060
+The word for whose follows the person, not the thing.
+
+99
+00:03:49,060 --> 00:03:50,260
+Tom has a bag.
+
+100
+00:03:50,260 --> 00:03:51,320
+It's his bag.
+
+101
+00:03:52,260 --> 00:03:53,520
+Anna has a bag.
+
+102
+00:03:53,520 --> 00:03:54,640
+It's her bag.
+
+103
+00:03:55,680 --> 00:03:56,300
+Two.
+
+104
+00:03:56,300 --> 00:03:59,080
+The word its, for whose, has no apostrophe.
+
+105
+00:03:59,330 --> 00:04:00,680
+The cat is in its box.
+
+106
+00:04:00,680 --> 00:04:03,960
+With the apostrophe, it's means it is.
+
+107
+00:04:04,830 --> 00:04:05,260
+Three.
+
+108
+00:04:05,260 --> 00:04:06,890
+Don't say, a table big.
+
+109
+00:04:06,890 --> 00:04:08,380
+Say, a big table.
+
+110
+00:04:09,370 --> 00:04:10,590
+Now it's your turn.
+
+111
+00:04:10,590 --> 00:04:12,240
+Say your answer out loud.
+
+112
+00:04:13,300 --> 00:04:14,300
+Number one.
+
+113
+00:04:14,300 --> 00:04:16,780
+Blank, a lot of students in my class.
+
+114
+00:04:16,780 --> 00:04:18,470
+There is, or there are?
+
+115
+00:04:22,040 --> 00:04:22,460
+There are.
+
+116
+00:04:22,460 --> 00:04:24,680
+A lot of means more than one.
+
+117
+00:04:24,680 --> 00:04:26,820
+There are a lot of students in my class.
+
+118
+00:04:27,770 --> 00:04:28,780
+Number two.
+
+119
+00:04:28,780 --> 00:04:30,620
+There is a lift in this hotel.
+
+120
+00:04:30,620 --> 00:04:31,860
+Make it a question.
+
+121
+00:04:35,500 --> 00:04:37,630
+The word is moves to the front.
+
+122
+00:04:37,630 --> 00:04:39,600
+Is there a lift in this hotel?
+
+123
+00:04:40,750 --> 00:04:41,820
+Number three.
+
+124
+00:04:41,820 --> 00:04:44,990
+A friend asks, are there any shops near your flat?
+
+125
+00:04:44,990 --> 00:04:46,350
+You can see two.
+
+126
+00:04:46,350 --> 00:04:48,600
+Say yes, and then say how many.
+
+127
+00:04:52,190 --> 00:04:54,020
+Start with the short answer.
+
+128
+00:04:54,020 --> 00:04:55,230
+Yes, there are.
+
+129
+00:04:55,230 --> 00:04:57,260
+There are two shops near my flat.
+
+130
+00:04:58,390 --> 00:04:59,440
+Number four.
+
+131
+00:04:59,440 --> 00:05:00,510
+Ben is a man.
+
+132
+00:05:00,510 --> 00:05:01,930
+He has a new phone.
+
+133
+00:05:01,930 --> 00:05:04,090
+Is it his phone, or her phone?
+
+134
+00:05:07,730 --> 00:05:09,530
+His, because Ben is a man.
+
+135
+00:05:09,530 --> 00:05:10,690
+It's his phone.
+
+136
+00:05:11,860 --> 00:05:12,840
+Number five.
+
+137
+00:05:12,840 --> 00:05:13,900
+Put it in order.
+
+138
+00:05:13,900 --> 00:05:15,810
+A, house, small, there's.
+
+139
+00:05:19,330 --> 00:05:21,770
+The word small goes before house.
+
+140
+00:05:21,770 --> 00:05:23,260
+There's a small house.
+
+141
+00:05:24,420 --> 00:05:25,440
+So remember.
+
+142
+00:05:25,800 --> 00:05:28,340
+There is for one, there are for two or more.
+
+143
+00:05:28,580 --> 00:05:31,360
+The words my, his, and her tell us whose.
+
+144
+00:05:31,600 --> 00:05:34,010
+Words like big go before the thing.
+
+145
+00:05:34,010 --> 00:05:35,620
+There are two big bags.
+
+146
+00:05:36,640 --> 00:05:38,850
+Now hear it in real life.
+
+147
+00:05:38,850 --> 00:05:42,580
+In our podcast, Saskia is at her kitchen table.
+
+148
+00:05:42,850 --> 00:05:45,480
+She wants her sister Lotte to get the right bag.
+
+149
+00:05:46,450 --> 00:05:49,750
+Listen for a happy phone call after a run.
+
+150
+00:05:49,750 --> 00:05:52,830
+Lotte says something about the little hole in her shoe.
+
+151
+00:05:52,830 --> 00:05:53,940
+What does she say?
+
+152
+00:05:55,110 --> 00:05:56,750
+The podcast is next.
+
+153
+00:05:56,750 --> 00:05:57,840
 See you there.
