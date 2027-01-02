@@ -1,0 +1,60 @@
+{
+  "audio": "../../audio/A2-04.mp3",
+  "script": "../../script/A2-04.txt",
+  "out": "A2-04.mp4",
+  "cast": [
+    {
+      "name": "Narron",
+      "color": [255, 196, 176]
+    },
+    {
+      "name": "Omar",
+      "color": [200, 224, 172],
+      "look": {
+        "hair": "curls",
+        "hairColor": "dark",
+        "coat": "green",
+        "wear": ["vest"],
+        "wearColor": "kid",
+        "face": ["beard"]
+      }
+    }
+  ],
+  "parts": [
+    { "from": 1, "part": "podcast", "talk": ["Narron", "You"] },
+    { "from": 4, "part": "podcast" },
+    { "from": 21, "part": "lesson" },
+    { "from": 24, "part": "podcast" },
+    { "from": 76, "part": "lesson" },
+    { "from": 79, "part": "podcast" },
+    { "from": 101, "part": "podcast", "talk": ["Omar", "Hadi"], "phone": true },
+    { "from": 102, "part": "podcast" },
+    { "from": 105, "part": "podcast", "talk": ["Omar", "Hadi"], "phone": true },
+    { "from": 106, "part": "podcast" },
+    { "from": 110, "part": "podcast", "talk": ["Omar", "Hadi"], "phone": true },
+    { "from": 111, "part": "podcast" },
+    { "from": 123, "part": "lesson" },
+    { "from": 126, "part": "podcast" },
+    { "from": 130, "part": "podcast", "talk": ["Omar", "Hadi"], "phone": true },
+    { "from": 131, "part": "podcast" },
+    { "from": 133, "part": "podcast", "talk": ["Omar", "Hadi"], "phone": true },
+    { "from": 134, "part": "podcast" },
+    { "from": 141, "part": "podcast", "talk": ["Omar", "Hadi"], "phone": true },
+    { "from": 142, "part": "podcast" },
+    { "from": 148, "part": "podcast", "talk": ["Omar", "Hadi"], "phone": true },
+    { "from": 149, "part": "podcast" },
+    { "from": 165, "part": "practice" },
+    { "from": 171, "part": "podcast", "talk": ["Narron", "You"] }
+  ],
+  "clock": [
+    { "from": 1, "show": "Sat 12:00 PM", "said": "It's Saturday, twelve o'clock" },
+    { "from": 10, "show": "Last night", "said": "Last night" },
+    { "from": 30, "show": "Sat 12:00 PM", "said": "it's twelve o'clock" },
+    { "from": 41, "show": "5 years ago", "said": "Five years ago" },
+    { "from": 50, "show": "Sat 12:00 PM", "said": "it's twelve o'clock" },
+    { "from": 70, "show": "Last night", "said": "last night, after dinner" },
+    { "from": 88, "show": "Sat 12:00 PM", "said": "it's twelve o'clock" },
+    { "from": 130, "show": "5 years ago", "said": "Five years ago" },
+    { "from": 134, "show": "Sat 12:00 PM", "said": "it's twelve o'clock" }
+  ]
+}

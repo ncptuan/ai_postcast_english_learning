@@ -1,0 +1,1719 @@
+{
+ "id": "A2-04",
+ "ops": [
+  {
+   "draw": "ph1",
+   "figure": "phone",
+   "at": "1:called",
+   "slot": "pic_c",
+   "dur": 1.2
+  },
+  {
+   "write": "wh1",
+   "line": 1,
+   "text": "what happened?",
+   "slot": "row_5",
+   "size": "line",
+   "from": "what:1"
+  },
+  {
+   "erase": "all",
+   "at": "2:^"
+  },
+  {
+   "draw": "book2",
+   "figure": "book_open",
+   "at": "2:studying",
+   "slot": "pic_c",
+   "dur": 1.2
+  },
+  {
+   "write": "st2",
+   "line": 2,
+   "text": "I was studying.",
+   "slot": "t_head",
+   "size": "line",
+   "from": "I:1",
+   "accent": [
+    "was",
+    "studying"
+   ]
+  },
+  {
+   "write": "pc2",
+   "line": 2,
+   "text": "past continuous",
+   "slot": "row_5",
+   "size": "key",
+   "from": "past",
+   "accent": [
+    "past",
+    "continuous"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "3:^"
+  },
+  {
+   "write": "h3",
+   "line": 3,
+   "text": "one moment in the past",
+   "slot": "t_head",
+   "size": "line",
+   "from": "one",
+   "accent": [
+    "moment"
+   ]
+  },
+  {
+   "draw": "tl3",
+   "figure": "a203_timeline",
+   "at": "3:Think",
+   "slot": "tl_line",
+   "dur": 1.4
+  },
+  {
+   "draw": "m3",
+   "figure": "a204_moment",
+   "at": "3:moment",
+   "slot": "tl_line",
+   "dur": 0.7,
+   "color": "yellow"
+  },
+  {
+   "draw": "g3",
+   "figure": "a204_going",
+   "at": "3:started",
+   "slot": "tl_line",
+   "dur": 1.4,
+   "color": "yellow"
+  },
+  {
+   "write": "nf3",
+   "line": 3,
+   "text": "it wasn't finished yet",
+   "slot": "row_4",
+   "size": "line",
+   "from": "it:2",
+   "accent": [
+    "finished",
+    "yet"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "4:^"
+  },
+  {
+   "write": "t4",
+   "line": 4,
+   "text": "1. What does it look like?",
+   "slot": "t_head",
+   "size": "line",
+   "from": "What"
+  },
+  {
+   "write": "a4",
+   "line": 4,
+   "text": "I was studying.",
+   "slot": "row_2",
+   "size": "line",
+   "from": "I:1",
+   "accent": [
+    "was",
+    "studying"
+   ]
+  },
+  {
+   "write": "b4",
+   "line": 4,
+   "text": "We were watching television.",
+   "slot": "row_4",
+   "size": "line",
+   "from": "We",
+   "accent": [
+    "were",
+    "watching"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "5:^"
+  },
+  {
+   "write": "t5",
+   "line": 5,
+   "text": "was or were, and I N G",
+   "slot": "t_head",
+   "size": "line",
+   "from": "was:1",
+   "accent": [
+    "was",
+    "were",
+    "I",
+    "N",
+    "G"
+   ]
+  },
+  {
+   "write": "hl5",
+   "line": 5,
+   "text": "was",
+   "slot": "c2_hl",
+   "size": "cell",
+   "from": "With:2",
+   "accent": [
+    "was"
+   ]
+  },
+  {
+   "write": "l51",
+   "line": 5,
+   "text": "I",
+   "slot": "c2_l1",
+   "size": "cell",
+   "from": "I:2"
+  },
+  {
+   "write": "l52",
+   "line": 5,
+   "text": "he",
+   "slot": "c2_l2",
+   "size": "cell",
+   "from": "he"
+  },
+  {
+   "write": "l53",
+   "line": 5,
+   "text": "she",
+   "slot": "c2_l3",
+   "size": "cell",
+   "from": "she"
+  },
+  {
+   "write": "l54",
+   "line": 5,
+   "text": "it",
+   "slot": "c2_l4",
+   "size": "cell",
+   "from": "it"
+  },
+  {
+   "write": "hr5",
+   "line": 5,
+   "text": "were",
+   "slot": "c2_hr",
+   "size": "cell",
+   "from": "With:3",
+   "accent": [
+    "were"
+   ]
+  },
+  {
+   "write": "r51",
+   "line": 5,
+   "text": "you",
+   "slot": "c2_r1",
+   "size": "cell",
+   "from": "you"
+  },
+  {
+   "write": "r52",
+   "line": 5,
+   "text": "we",
+   "slot": "c2_r2",
+   "size": "cell",
+   "from": "we"
+  },
+  {
+   "write": "r53",
+   "line": 5,
+   "text": "they",
+   "slot": "c2_r3",
+   "size": "cell",
+   "from": "they"
+  },
+  {
+   "erase": "all",
+   "at": "6:^"
+  },
+  {
+   "write": "t6",
+   "line": 6,
+   "text": "wasn't or weren't",
+   "slot": "t_head",
+   "size": "line",
+   "from": "wasnt:1",
+   "accent": [
+    "wasnt",
+    "werent"
+   ]
+  },
+  {
+   "write": "a6",
+   "line": 6,
+   "text": "He wasn't listening.",
+   "slot": "row_2",
+   "size": "line",
+   "from": "He",
+   "accent": [
+    "wasnt"
+   ]
+  },
+  {
+   "write": "b6",
+   "line": 6,
+   "text": "We weren't playing.",
+   "slot": "row_4",
+   "size": "line",
+   "from": "We",
+   "accent": [
+    "werent"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "7:^"
+  },
+  {
+   "write": "t7",
+   "line": 7,
+   "text": "was or were first",
+   "slot": "t_head",
+   "size": "line",
+   "from": "was",
+   "accent": [
+    "was",
+    "were"
+   ]
+  },
+  {
+   "write": "q7",
+   "line": 7,
+   "text": "Were you watching TV last night?",
+   "slot": "row_2",
+   "size": "line",
+   "from": "Were:2",
+   "accent": [
+    "Were"
+   ]
+  },
+  {
+   "write": "n7",
+   "line": 7,
+   "text": "No, I wasn't.",
+   "slot": "row_3",
+   "size": "line",
+   "from": "No:2",
+   "accent": [
+    "wasnt"
+   ]
+  },
+  {
+   "write": "q8",
+   "line": 8,
+   "text": "Was your mother talking to you?",
+   "slot": "row_4",
+   "size": "line",
+   "from": "Was",
+   "accent": [
+    "Was"
+   ]
+  },
+  {
+   "write": "y8",
+   "line": 8,
+   "text": "Yes, she was.",
+   "slot": "row_5",
+   "size": "line",
+   "from": "Yes",
+   "accent": [
+    "was"
+   ]
+  },
+  {
+   "underline": "y8.2",
+   "id": "u8",
+   "at": "8:again",
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "9:What"
+  },
+  {
+   "write": "q9",
+   "line": 9,
+   "text": "What were you doing?",
+   "slot": "t_head",
+   "size": "line",
+   "from": "What",
+   "accent": [
+    "were"
+   ],
+   "lines": 1
+  },
+  {
+   "write": "w9",
+   "line": 9,
+   "text": "Where were you going?",
+   "slot": "row_2",
+   "size": "line",
+   "from": "Where",
+   "accent": [
+    "were"
+   ]
+  },
+  {
+   "erase": [
+    "w9"
+   ],
+   "at": "10:^"
+  },
+  {
+   "write": "o1",
+   "line": 10,
+   "text": "1. question word",
+   "slot": "row_2",
+   "size": "line",
+   "from": "question"
+  },
+  {
+   "underline": "q9.0",
+   "id": "u101",
+   "at": "10:word",
+   "color": "yellow"
+  },
+  {
+   "write": "o2",
+   "line": 10,
+   "text": "2. was or were",
+   "slot": "row_3",
+   "size": "line",
+   "from": "was",
+   "accent": [
+    "was",
+    "were"
+   ]
+  },
+  {
+   "underline": "q9.1",
+   "id": "u102",
+   "at": "10:were",
+   "color": "yellow"
+  },
+  {
+   "write": "o3",
+   "line": 10,
+   "text": "3. the person",
+   "slot": "row_4",
+   "size": "line",
+   "from": "the:2"
+  },
+  {
+   "underline": "q9.2",
+   "id": "u103",
+   "at": "10:person",
+   "color": "yellow"
+  },
+  {
+   "write": "o4",
+   "line": 10,
+   "text": "4. verb with I N G",
+   "slot": "row_5",
+   "size": "line",
+   "from": "verb"
+  },
+  {
+   "underline": "q9.3",
+   "id": "u104",
+   "at": "10:verb",
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "11:^"
+  },
+  {
+   "write": "t11",
+   "line": 11,
+   "text": "what happened?",
+   "slot": "t_head",
+   "size": "line",
+   "from": "what:1"
+  },
+  {
+   "write": "d11",
+   "line": 11,
+   "text": "did and the first form",
+   "slot": "row_2",
+   "size": "line",
+   "from": "did",
+   "accent": [
+    "did",
+    "first"
+   ]
+  },
+  {
+   "write": "a11",
+   "line": 11,
+   "text": "When did it happen?",
+   "slot": "row_4",
+   "size": "line",
+   "from": "When",
+   "accent": [
+    "did"
+   ]
+  },
+  {
+   "write": "b11",
+   "line": 11,
+   "text": "How did they travel?",
+   "slot": "row_5",
+   "size": "line",
+   "from": "How",
+   "accent": [
+    "did"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "12:^"
+  },
+  {
+   "write": "t12",
+   "line": 12,
+   "text": "2. How do we make the I N G word?",
+   "slot": "t_head",
+   "size": "line",
+   "from": "How"
+  },
+  {
+   "write": "hl12",
+   "line": 12,
+   "text": "verb",
+   "slot": "c2_hl",
+   "size": "cell"
+  },
+  {
+   "write": "hr12",
+   "line": 12,
+   "text": "I N G",
+   "slot": "c2_hr",
+   "size": "cell",
+   "from": "I:1",
+   "accent": [
+    "I",
+    "N",
+    "G"
+   ]
+  },
+  {
+   "write": "l1",
+   "line": 12,
+   "text": "work",
+   "slot": "c2_l1",
+   "size": "cell",
+   "from": "Work"
+  },
+  {
+   "write": "r1",
+   "line": 12,
+   "text": "working",
+   "slot": "c2_r1",
+   "size": "cell",
+   "from": "working",
+   "accent": [
+    "working"
+   ]
+  },
+  {
+   "erase": [
+    "t12"
+   ],
+   "at": "13:^"
+  },
+  {
+   "write": "t13",
+   "line": 13,
+   "text": "take the E away",
+   "slot": "t_head",
+   "size": "line",
+   "from": "Take",
+   "accent": [
+    "E"
+   ]
+  },
+  {
+   "write": "l2",
+   "line": 13,
+   "text": "have",
+   "slot": "c2_l2",
+   "size": "cell",
+   "from": "Have"
+  },
+  {
+   "write": "r2",
+   "line": 13,
+   "text": "having",
+   "slot": "c2_r2",
+   "size": "cell",
+   "from": "having",
+   "accent": [
+    "having"
+   ]
+  },
+  {
+   "write": "l3",
+   "line": 13,
+   "text": "drive",
+   "slot": "c2_l3",
+   "size": "cell",
+   "from": "Drive"
+  },
+  {
+   "write": "r3",
+   "line": 13,
+   "text": "driving",
+   "slot": "c2_r3",
+   "size": "cell",
+   "from": "driving",
+   "accent": [
+    "driving"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "14:^"
+  },
+  {
+   "write": "t14",
+   "line": 14,
+   "text": "the last letter two times",
+   "slot": "t_head",
+   "size": "line",
+   "from": "the",
+   "accent": [
+    "two"
+   ]
+  },
+  {
+   "write": "hl14",
+   "line": 14,
+   "text": "verb",
+   "slot": "c2_hl",
+   "size": "cell"
+  },
+  {
+   "write": "hr14",
+   "line": 14,
+   "text": "I N G",
+   "slot": "c2_hr",
+   "size": "cell",
+   "accent": [
+    "I",
+    "N",
+    "G"
+   ]
+  },
+  {
+   "write": "l4",
+   "line": 14,
+   "text": "swim",
+   "slot": "c2_l1",
+   "size": "cell",
+   "from": "Swim"
+  },
+  {
+   "write": "r4",
+   "line": 14,
+   "text": "swimming",
+   "slot": "c2_r1",
+   "size": "cell",
+   "from": "swimming"
+  },
+  {
+   "underline": "r4.0",
+   "id": "u141",
+   "at": "14:swimming",
+   "color": "yellow"
+  },
+  {
+   "write": "l5",
+   "line": 14,
+   "text": "run",
+   "slot": "c2_l2",
+   "size": "cell",
+   "from": "Run"
+  },
+  {
+   "write": "r5",
+   "line": 14,
+   "text": "running",
+   "slot": "c2_r2",
+   "size": "cell",
+   "from": "running"
+  },
+  {
+   "underline": "r5.0",
+   "id": "u142",
+   "at": "14:running",
+   "color": "yellow"
+  },
+  {
+   "write": "l6",
+   "line": 15,
+   "text": "visit",
+   "slot": "c2_l3",
+   "size": "cell",
+   "from": "Visit"
+  },
+  {
+   "write": "r6",
+   "line": 15,
+   "text": "visiting",
+   "slot": "c2_r3",
+   "size": "cell",
+   "from": "visiting",
+   "accent": [
+    "visiting"
+   ]
+  },
+  {
+   "write": "one15",
+   "line": 15,
+   "text": "only one T",
+   "slot": "row_5",
+   "size": "line",
+   "from": "only",
+   "accent": [
+    "one",
+    "T"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "16:^"
+  },
+  {
+   "write": "t16",
+   "line": 16,
+   "text": "3. When do we use it?",
+   "slot": "t_head",
+   "size": "line",
+   "from": "When"
+  },
+  {
+   "draw": "cf16",
+   "figure": "clock_face",
+   "at": "16:thing",
+   "slot": "pic_c",
+   "dur": 1
+  },
+  {
+   "draw": "ch16",
+   "figure": "hands_800",
+   "at": "16:eight",
+   "slot": "pic_c",
+   "dur": 0.6,
+   "color": "yellow"
+  },
+  {
+   "write": "a16",
+   "line": 16,
+   "text": "I was writing a letter.",
+   "slot": "row_5",
+   "size": "line",
+   "from": "I",
+   "accent": [
+    "was",
+    "writing"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "17:^"
+  },
+  {
+   "draw": "tl17",
+   "figure": "a203_timeline",
+   "at": "17:I",
+   "slot": "tl_line",
+   "dur": 1
+  },
+  {
+   "draw": "g17",
+   "figure": "a204_going",
+   "at": "17:started",
+   "slot": "tl_line",
+   "dur": 1.1,
+   "color": "yellow"
+  },
+  {
+   "write": "bf17",
+   "line": 17,
+   "text": "before",
+   "slot": "tl_start",
+   "size": "cell",
+   "from": "before"
+  },
+  {
+   "draw": "m17",
+   "figure": "a204_moment",
+   "at": "17:eight:1",
+   "slot": "tl_line",
+   "dur": 0.6
+  },
+  {
+   "write": "e17",
+   "line": 17,
+   "text": "eight",
+   "slot": "a204_at",
+   "size": "cell",
+   "from": "eight:2",
+   "accent": [
+    "eight"
+   ]
+  },
+  {
+   "write": "s17",
+   "line": 17,
+   "text": "At eight, it wasn't finished.",
+   "slot": "row_4",
+   "size": "line",
+   "from": "At",
+   "accent": [
+    "wasnt",
+    "finished"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "18:Caroline"
+  },
+  {
+   "write": "c18",
+   "line": 18,
+   "text": "Caroline was skiing when she broke her leg.",
+   "slot": "t_head",
+   "size": "line",
+   "from": "Caroline",
+   "accent": [
+    "was",
+    "skiing",
+    "broke"
+   ]
+  },
+  {
+   "draw": "leg18",
+   "figure": "cast_leg",
+   "at": "18:broke",
+   "slot": "pic_c",
+   "dur": 1.4
+  },
+  {
+   "erase": [
+    "leg18"
+   ],
+   "at": "19:^"
+  },
+  {
+   "draw": "tl19",
+   "figure": "a203_timeline",
+   "at": "19:The:1",
+   "slot": "tl_line",
+   "dur": 0.8
+  },
+  {
+   "draw": "g19",
+   "figure": "a204_going",
+   "at": "19:long",
+   "slot": "tl_line",
+   "dur": 1.2,
+   "color": "yellow"
+  },
+  {
+   "write": "a19",
+   "line": 19,
+   "text": "was or were, and I N G",
+   "slot": "tl_row1",
+   "size": "line",
+   "from": "was",
+   "accent": [
+    "was",
+    "were"
+   ]
+  },
+  {
+   "draw": "s19",
+   "figure": "a204_short",
+   "at": "19:short",
+   "slot": "tl_line",
+   "dur": 0.8
+  },
+  {
+   "write": "b19",
+   "line": 19,
+   "text": "past simple: broke",
+   "slot": "tl_row2",
+   "size": "line",
+   "from": "past",
+   "accent": [
+    "broke"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "20:^"
+  },
+  {
+   "write": "s20",
+   "line": 20,
+   "text": "I was studying while she was sleeping.",
+   "slot": "t_head",
+   "size": "line",
+   "from": "I",
+   "accent": [
+    "while"
+   ]
+  },
+  {
+   "draw": "two20",
+   "figure": "a204_two",
+   "at": "20:two",
+   "slot": "pic_c",
+   "dur": 1.4,
+   "color": "yellow"
+  },
+  {
+   "erase": "all",
+   "at": "21:^"
+  },
+  {
+   "write": "s21",
+   "line": 21,
+   "text": "We were cleaning the house all morning.",
+   "slot": "t_head",
+   "size": "line",
+   "from": "We",
+   "accent": [
+    "were",
+    "cleaning"
+   ]
+  },
+  {
+   "draw": "bar21",
+   "figure": "long_bar",
+   "at": "21:thing",
+   "slot": "pic_c",
+   "dur": 1.2,
+   "color": "yellow"
+  },
+  {
+   "write": "am21",
+   "line": 21,
+   "text": "all morning",
+   "slot": "row_5",
+   "size": "key",
+   "from": "all",
+   "accent": [
+    "all",
+    "morning"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "22:^"
+  },
+  {
+   "write": "t22",
+   "line": 22,
+   "text": "tell a story",
+   "slot": "t_head",
+   "size": "line",
+   "from": "tell:1"
+  },
+  {
+   "draw": "rain22",
+   "figure": "rain",
+   "at": "22:story",
+   "slot": "pic_c",
+   "dur": 1.3
+  },
+  {
+   "write": "r22",
+   "line": 22,
+   "text": "It was raining.",
+   "slot": "row_5",
+   "size": "line",
+   "from": "It:2",
+   "accent": [
+    "was",
+    "raining"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "23:^"
+  },
+  {
+   "write": "t23",
+   "line": 23,
+   "text": "4. Which words go with it?",
+   "slot": "t_head",
+   "size": "line",
+   "from": "Which"
+  },
+  {
+   "write": "h23",
+   "line": 23,
+   "text": "words for time",
+   "slot": "do_1",
+   "size": "cell",
+   "from": "Words",
+   "accent": [
+    "words",
+    "for",
+    "time"
+   ]
+  },
+  {
+   "underline": "h23.0-2",
+   "id": "u230",
+   "at": "23:time",
+   "color": "yellow"
+  },
+  {
+   "write": "w1",
+   "line": 23,
+   "text": "at eight o'clock",
+   "slot": "do_2",
+   "size": "cell",
+   "from": "At"
+  },
+  {
+   "underline": "w1.0-2",
+   "id": "u231",
+   "at": "23:oclock",
+   "color": "white"
+  },
+  {
+   "write": "w2",
+   "line": 23,
+   "text": "last night",
+   "slot": "do_3",
+   "size": "cell",
+   "from": "Last:1"
+  },
+  {
+   "underline": "w2.0-1",
+   "id": "u232",
+   "at": "23:night",
+   "color": "white"
+  },
+  {
+   "write": "w3",
+   "line": 23,
+   "text": "yesterday evening",
+   "slot": "do_4",
+   "size": "cell",
+   "from": "Yesterday"
+  },
+  {
+   "underline": "w3.0-1",
+   "id": "u233",
+   "at": "23:evening",
+   "color": "white"
+  },
+  {
+   "write": "w4",
+   "line": 23,
+   "text": "this time last year",
+   "slot": "do_5",
+   "size": "cell",
+   "from": "This"
+  },
+  {
+   "underline": "w4.0-3",
+   "id": "u234",
+   "at": "23:year",
+   "color": "white"
+  },
+  {
+   "write": "w5",
+   "line": 23,
+   "text": "all morning",
+   "slot": "do_6",
+   "size": "cell",
+   "from": "All"
+  },
+  {
+   "erase": "all",
+   "at": "24:^"
+  },
+  {
+   "write": "t24",
+   "line": 24,
+   "text": "at the start or the end",
+   "slot": "t_head",
+   "size": "line",
+   "from": "at",
+   "accent": [
+    "start",
+    "end"
+   ]
+  },
+  {
+   "write": "a24",
+   "line": 24,
+   "text": "Last night I was studying.",
+   "slot": "row_2",
+   "size": "line",
+   "from": "Last",
+   "accent": [
+    "Last",
+    "night"
+   ]
+  },
+  {
+   "write": "b24",
+   "line": 24,
+   "text": "What were you doing this time last year?",
+   "slot": "row_4",
+   "size": "line",
+   "from": "What",
+   "accent": [
+    "this",
+    "time",
+    "last",
+    "year"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "25:^"
+  },
+  {
+   "write": "t25",
+   "line": 25,
+   "text": "when",
+   "slot": "t_head",
+   "size": "key",
+   "from": "when",
+   "accent": [
+    "when"
+   ]
+  },
+  {
+   "write": "a25",
+   "line": 25,
+   "text": "Caroline was skiing",
+   "slot": "row_2",
+   "size": "line",
+   "from": "Caroline"
+  },
+  {
+   "write": "a25b",
+   "line": 25,
+   "text": "when she broke her leg.",
+   "slot": "row_3",
+   "size": "line",
+   "from": "when:2",
+   "accent": [
+    "when"
+   ]
+  },
+  {
+   "write": "b25",
+   "line": 25,
+   "text": "I broke my leg",
+   "slot": "row_4",
+   "size": "line",
+   "from": "I:1"
+  },
+  {
+   "write": "b25b",
+   "line": 25,
+   "text": "when I was skiing.",
+   "slot": "row_5",
+   "size": "line",
+   "from": "when:3",
+   "accent": [
+    "when"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "26:^"
+  },
+  {
+   "write": "t26",
+   "line": 26,
+   "text": "while",
+   "slot": "t_head",
+   "size": "key",
+   "from": "while",
+   "accent": [
+    "while"
+   ]
+  },
+  {
+   "write": "g26",
+   "line": 26,
+   "text": "the thing that was going on",
+   "slot": "row_2",
+   "size": "line",
+   "from": "the:2"
+  },
+  {
+   "write": "as26",
+   "line": 26,
+   "text": "as",
+   "slot": "row_3",
+   "size": "key",
+   "from": "as:1",
+   "accent": [
+    "as"
+   ]
+  },
+  {
+   "write": "s26",
+   "line": 26,
+   "text": "As I was going to work,",
+   "slot": "row_4",
+   "size": "line",
+   "from": "As:2",
+   "accent": [
+    "As"
+   ]
+  },
+  {
+   "write": "s26b",
+   "line": 26,
+   "text": "I saw an old friend.",
+   "slot": "row_5",
+   "size": "line",
+   "from": "I:2"
+  },
+  {
+   "erase": "all",
+   "at": "27:^"
+  },
+  {
+   "write": "t27",
+   "line": 27,
+   "text": "5. When do we not use it?",
+   "slot": "t_head",
+   "size": "line",
+   "from": "When"
+  },
+  {
+   "write": "nd27",
+   "line": 27,
+   "text": "need",
+   "slot": "row_2",
+   "size": "key",
+   "from": "need",
+   "accent": [
+    "need"
+   ]
+  },
+  {
+   "write": "x27",
+   "line": 27,
+   "text": "I was needing a shower.",
+   "slot": "row_3",
+   "size": "line",
+   "from": "I:1"
+  },
+  {
+   "strike": "x27.1-2",
+   "id": "sk27",
+   "at": "27:Say:2"
+  },
+  {
+   "write": "ok27",
+   "line": 27,
+   "text": "I really needed a shower.",
+   "slot": "row_4",
+   "size": "line",
+   "from": "I:2",
+   "accent": [
+    "needed"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "28:^"
+  },
+  {
+   "write": "t28",
+   "line": 28,
+   "text": "use the past simple",
+   "slot": "t_head",
+   "size": "line",
+   "from": "use",
+   "accent": [
+    "past",
+    "simple"
+   ]
+  },
+  {
+   "write": "s28",
+   "line": 28,
+   "text": "When the guests arrived,",
+   "slot": "row_2",
+   "size": "line",
+   "from": "When",
+   "accent": [
+    "arrived"
+   ]
+  },
+  {
+   "write": "s28b",
+   "line": 28,
+   "text": "Jane cooked dinner.",
+   "slot": "row_3",
+   "size": "line",
+   "from": "Jane",
+   "accent": [
+    "cooked"
+   ]
+  },
+  {
+   "write": "one28",
+   "line": 28,
+   "text": "1. arrived",
+   "slot": "row_4",
+   "size": "line",
+   "from": "arrived"
+  },
+  {
+   "write": "two28",
+   "line": 28,
+   "text": "2. cooked",
+   "slot": "row_5",
+   "size": "line",
+   "from": "cooked"
+  },
+  {
+   "erase": "all",
+   "at": "29:^"
+  },
+  {
+   "write": "t29",
+   "line": 29,
+   "text": "6. Three mistakes",
+   "slot": "t_head",
+   "size": "line",
+   "from": "Three"
+  },
+  {
+   "write": "a29",
+   "line": 29,
+   "text": "Jane was cooking dinner.",
+   "slot": "row_2",
+   "size": "line",
+   "from": "Jane:1",
+   "accent": [
+    "was",
+    "cooking"
+   ]
+  },
+  {
+   "write": "b29",
+   "line": 29,
+   "text": "before the guests arrived",
+   "slot": "row_3",
+   "size": "line",
+   "from": "before",
+   "accent": [
+    "before"
+   ]
+  },
+  {
+   "write": "a30",
+   "line": 30,
+   "text": "Jane cooked dinner.",
+   "slot": "row_4",
+   "size": "line",
+   "from": "Jane",
+   "accent": [
+    "cooked"
+   ]
+  },
+  {
+   "write": "b30",
+   "line": 30,
+   "text": "after they arrived",
+   "slot": "row_5",
+   "size": "line",
+   "from": "after",
+   "accent": [
+    "after"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "31:^"
+  },
+  {
+   "write": "no31",
+   "line": 31,
+   "text": "I studying",
+   "slot": "row_2",
+   "size": "key",
+   "from": "I:1"
+  },
+  {
+   "strike": "no31.0-1",
+   "id": "sk31",
+   "at": "31:You"
+  },
+  {
+   "write": "ok31",
+   "line": 31,
+   "text": "I was studying.",
+   "slot": "row_4",
+   "size": "key",
+   "from": "I:2",
+   "accent": [
+    "was"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "32:^"
+  },
+  {
+   "write": "t32",
+   "line": 32,
+   "text": "worried, excited",
+   "slot": "t_head",
+   "size": "line",
+   "from": "Worried",
+   "accent": [
+    "worried",
+    "excited"
+   ]
+  },
+  {
+   "write": "no32",
+   "line": 32,
+   "text": "don't add I N G",
+   "slot": "row_5",
+   "size": "line",
+   "from": "Dont",
+   "accent": [
+    "dont"
+   ]
+  },
+  {
+   "write": "a32",
+   "line": 32,
+   "text": "I was worried.",
+   "slot": "row_2",
+   "size": "line",
+   "from": "I:2",
+   "accent": [
+    "worried"
+   ]
+  },
+  {
+   "write": "b32",
+   "line": 32,
+   "text": "We were excited.",
+   "slot": "row_3",
+   "size": "line",
+   "from": "We",
+   "accent": [
+    "excited"
+   ]
+  },
+  {
+   "write": "c32",
+   "line": 32,
+   "text": "I was very worried.",
+   "slot": "row_4",
+   "size": "line",
+   "from": "I:3",
+   "accent": [
+    "worried"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "33:^"
+  },
+  {
+   "write": "t33",
+   "line": 33,
+   "text": "your turn",
+   "slot": "t_head",
+   "size": "key",
+   "from": "your:1",
+   "accent": [
+    "your",
+    "turn"
+   ]
+  },
+  {
+   "draw": "say33",
+   "figure": "ns06_talker",
+   "at": "33:Say",
+   "slot": "pic_c",
+   "dur": 1.3
+  },
+  {
+   "erase": [
+    "say33"
+   ],
+   "at": "34:^"
+  },
+  {
+   "write": "q1",
+   "line": 34,
+   "text": "1. They ___ waiting for the bus.",
+   "slot": "row_2",
+   "size": "line",
+   "from": "They"
+  },
+  {
+   "write": "a35",
+   "line": 35,
+   "text": "were",
+   "over": "q1.2",
+   "from": "were:1",
+   "accent": [
+    "were"
+   ]
+  },
+  {
+   "write": "q2",
+   "line": 36,
+   "text": "2. ride ___",
+   "slot": "row_3",
+   "size": "line",
+   "from": "Ride"
+  },
+  {
+   "write": "a37",
+   "line": 37,
+   "text": "riding",
+   "over": "q2.2",
+   "from": "Riding",
+   "accent": [
+    "riding"
+   ]
+  },
+  {
+   "write": "s37",
+   "line": 37,
+   "text": "She was riding her bike.",
+   "slot": "row_4",
+   "size": "line",
+   "from": "She",
+   "accent": [
+    "riding"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "38:^"
+  },
+  {
+   "write": "q3",
+   "line": 38,
+   "text": "3. I was having a shower ___",
+   "slot": "row_2",
+   "size": "line",
+   "from": "I"
+  },
+  {
+   "write": "q3b",
+   "line": 38,
+   "text": "the phone rang.",
+   "slot": "row_3",
+   "size": "line",
+   "from": "the"
+  },
+  {
+   "write": "a39",
+   "line": 39,
+   "text": "when",
+   "over": "q3.6",
+   "from": "when:1",
+   "accent": [
+    "when"
+   ]
+  },
+  {
+   "write": "q4",
+   "line": 40,
+   "text": "4. I was needing a drink.",
+   "slot": "row_4",
+   "size": "line",
+   "from": "I"
+  },
+  {
+   "strike": "q4.2-3",
+   "id": "sk41",
+   "at": "41:Need"
+  },
+  {
+   "write": "ok41",
+   "line": 41,
+   "text": "I really needed a drink.",
+   "slot": "row_5",
+   "size": "line",
+   "from": "I:2",
+   "accent": [
+    "needed"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "42:your"
+  },
+  {
+   "write": "q5",
+   "line": 42,
+   "text": "5. your friend, nine o'clock",
+   "slot": "row_2",
+   "size": "line",
+   "from": "your"
+  },
+  {
+   "write": "a43",
+   "line": 43,
+   "text": "What were you doing at nine o'clock?",
+   "slot": "row_4",
+   "size": "line",
+   "from": "What:2",
+   "accent": [
+    "were"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "44:^"
+  },
+  {
+   "write": "t44",
+   "line": 44,
+   "text": "was or were, and I N G",
+   "slot": "t_head",
+   "size": "line",
+   "from": "Was",
+   "accent": [
+    "was",
+    "were"
+   ]
+  },
+  {
+   "write": "n44",
+   "line": 44,
+   "text": "not finished yet",
+   "slot": "row_2",
+   "size": "line",
+   "from": "not",
+   "accent": [
+    "finished",
+    "yet"
+   ]
+  },
+  {
+   "write": "s44",
+   "line": 44,
+   "text": "I was sleeping when you called me.",
+   "slot": "row_4",
+   "size": "line",
+   "from": "I:2",
+   "accent": [
+    "was",
+    "when"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "45:podcast"
+  },
+  {
+   "draw": "man45",
+   "figure": "person",
+   "at": "45:podcast",
+   "slot": "pic_l",
+   "dur": 1
+  },
+  {
+   "draw": "wom45",
+   "figure": "woman",
+   "at": "45:Dina",
+   "slot": "pic_r",
+   "dur": 1
+  },
+  {
+   "write": "om45",
+   "line": 45,
+   "text": "Omar, Dina",
+   "slot": "t_head",
+   "size": "line",
+   "from": "Omar"
+  },
+  {
+   "write": "sm45",
+   "line": 45,
+   "text": "something is missing",
+   "slot": "row_5",
+   "size": "line",
+   "from": "something",
+   "accent": [
+    "missing"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "46:^"
+  },
+  {
+   "draw": "rain46",
+   "figure": "rain",
+   "at": "46:raining",
+   "slot": "pic_c",
+   "dur": 1
+  },
+  {
+   "write": "r46",
+   "line": 46,
+   "text": "It was raining.",
+   "slot": "t_head",
+   "size": "line",
+   "from": "It",
+   "accent": [
+    "was",
+    "raining"
+   ]
+  },
+  {
+   "write": "h46",
+   "line": 46,
+   "text": "What was Dina holding?",
+   "slot": "row_5",
+   "size": "line",
+   "from": "What",
+   "accent": [
+    "was",
+    "holding"
+   ]
+  },
+  {
+   "erase": "all",
+   "at": "47:^"
+  },
+  {
+   "card": "podcast",
+   "at": "47:podcast"
+  }
+ ]
+}

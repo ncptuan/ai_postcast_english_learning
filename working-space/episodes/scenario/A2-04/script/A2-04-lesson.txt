@@ -1,0 +1,52 @@
+Teacher: [clear] Your friend called last night, and you didn't answer. Today your friend asks, what happened? You want to say what was going on then.
+Teacher: [warmly] I was studying. This form is called the past continuous. Today we'll learn it part by part.
+Teacher: [steady] Here is the big idea. Think of one moment in the past. Something started before it, and it wasn't finished yet.
+Teacher: [clear] Part one. What does it look like? I was studying. We were watching television.
+Teacher: [steady] Use was or were, and then the verb with I N G. With I, he, she, and it, say was. With you, we, and they, say were.
+Teacher: [steady] To say no, use wasn't or weren't. He wasn't listening. We weren't playing.
+Teacher: [steady] To ask a yes or no question, put was or were first. Were you watching TV last night? No, I wasn't.
+Teacher: [steady] Was your mother talking to you? Yes, she was. The short answer says was or were again.
+Teacher: [steady] Now a question that wants more than yes or no. What were you doing? Where were you going?
+Teacher: [steady] First the question word, then was or were, then the person, then the verb with I N G.
+Teacher: [clear] But to ask what happened, not what was going on, use did, and the first form of the verb. When did it happen? How did they travel?
+Teacher: [clear] Part two. How do we make the I N G word? Most of the time, just add I N G. Work, working.
+Teacher: [steady] Some words end with E. Take the E away, and then add I N G. Have, having. Drive, driving.
+Teacher: [steady] Some words write the last letter two times. Swim, swimming. Run, running.
+Teacher: [steady] Not every word does that. Visit, visiting. It has only one T.
+Teacher: [clear] Part three. When do we use it? First, for a thing in the middle at one time. It was eight o'clock. I was writing a letter.
+Teacher: [steady] I started the letter before eight. At eight, it wasn't finished.
+Teacher: [steady] Second, one long thing is going on, and a short thing comes in. Caroline was skiing when she broke her leg.
+Teacher: [steady] The long thing takes was or were, and I N G. The short thing takes the past simple, broke.
+Teacher: [steady] Third, two long things happen at the same time. I was studying while she was sleeping.
+Teacher: [steady] Fourth, a thing that filled a long time. We were cleaning the house all morning.
+Teacher: [steady] It also paints the picture when you tell a story. It was raining. Then you tell what happened.
+Teacher: [clear] Part four. Which words go with it? Words for time. At eight o'clock. Last night. Yesterday evening. This time last year. All morning.
+Teacher: [steady] They often stand at the start or the end. Last night I was studying. What were you doing this time last year?
+Teacher: [steady] The word when often stands before the short thing. Caroline was skiing when she broke her leg. It can stand before the long thing too. I broke my leg when I was skiing.
+Teacher: [steady] Put the word while before the thing that was going on. The word as can do that too. As I was going to work, I saw an old friend.
+Teacher: [clear] Part five. When do we not use it? Some words are not actions, like need. We usually don't add I N G to them. Don't say, I was needing a shower. Say, I really needed a shower.
+Teacher: [steady] Also, when one short thing comes after another, use the past simple. When the guests arrived, Jane cooked dinner.
+Teacher: [clear] Part six. Three mistakes. One. The two forms don't mean the same. Jane was cooking dinner. She started before the guests arrived.
+Teacher: [steady] Jane cooked dinner. She started after they arrived.
+Teacher: [steady] Two. Don't say, I studying. You need was. I was studying.
+Teacher: [steady] Three. Worried and excited come after was or were. Don't add I N G to them. I was worried. We were excited. I was very worried.
+Teacher: [warmly] Now it's your turn. Say your answer out loud.
+Teacher: [steady] Number one. They, blank, waiting for the bus. Was, or were?
+[pause 3]
+Teacher: [steady] The answer is were. With they, say were. They were waiting for the bus.
+Teacher: [steady] Number two. Make the I N G word. Ride, blank.
+[pause 3]
+Teacher: [steady] Riding. The E goes away. She was riding her bike.
+Teacher: [steady] Number three. I was having a shower, blank, the phone rang. When, or while?
+[pause 3]
+Teacher: [steady] The answer is when. The phone is the short thing. I was having a shower when the phone rang.
+Teacher: [steady] Number four. I was needing a drink. One thing is wrong. What is it?
+[pause 3]
+Teacher: [steady] Need usually has no I N G. I really needed a drink.
+Teacher: [steady] Number five. You want to know about your friend at nine o'clock. What do you ask?
+[pause 3]
+Teacher: [steady] Start with what, then were. What were you doing at nine o'clock?
+Teacher: [steady] So remember. Was or were, and the verb with I N G. A thing in the middle, not finished yet. I was sleeping when you called me.
+Teacher: [warmly] Now hear it in real life. In our podcast, a man called Omar has a big evening with his girlfriend, Dina, and something is missing.
+Teacher: [steady] Listen for the day they met. It was raining. What was Dina holding?
+Teacher: [warmly] The podcast is next. See you there.
